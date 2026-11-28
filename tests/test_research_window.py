@@ -50,3 +50,26 @@ class ResearchWindowTests(unittest.TestCase):
         for axis, totals in window["includingProposals"].items():
             self.assertEqual(totals["missingMinutes"] + totals["scoredMinutes"], 5376)
             self.assertEqual(window["approved"][axis]["scoredMinutes"], 0)
+
+    def test_organizational_proposals_reconcile_with_november_airtime(self):
+        # All represented guests in this reviewed window appeared in one capacity
+        # per episode. Every current candidate predates the earliest interview.
+        source = ROOT/"data/research"
+        window = json.loads((source/"windows/2026-11-27.json").read_text())
+        proposals = json.loads((source/"organization-proposals.json").read_text())
+        for axis in ("economic", "cultural"):
+            active = {}
+            for proposal in proposals:
+                if proposal["axis"] != axis:
+                    continue
+                if proposal.get("until") and proposal["until"] <= window["first"]:
+                    continue
+                self.assertLessEqual(proposal["since"], window["first"])
+                self.assertIsNone(proposal.get("until"))
+                name = proposal["organization"]
+                self.assertNotIn(name, active)
+                self.assertEqual(proposal["decision"], "pending")
+                self.assertTrue(proposal["evidence"]["quote"].strip())
+                active[name] = proposal["proposedScore"]
+            minutes = sum(window["organizationMinutes"][name] for name in active)
+            self.assertEqual(minutes, window["includingProposals"][axis]["scoredMinutes"])

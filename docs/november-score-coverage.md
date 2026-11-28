@@ -9,15 +9,15 @@ The durations use planned slots for complete interviews. An interview with two e
 | External guest airtime in the seven reviewed shows | Economic | Cultural |
 | --- | ---: | ---: |
 | Minutes with approved assessments | 0 | 0 |
-| Minutes covered if all current institutional proposals were approved | 887 | 926 |
-| Distinct guests with proposed scores | 16 | 16 |
-| Guest–episode appearances in confirmed premieres with proposed scores | 18 | 18 |
-| Conditional coverage | 9.9% | 10.3% |
-| Additional minutes needed to reach 60% after those approvals | 4,489 | 4,450 |
+| Minutes covered if all current institutional proposals were approved | 1,030 | 1,151 |
+| Distinct guests with proposed scores | 19 | 20 |
+| Guest–episode appearances in confirmed premieres with proposed scores | 21 | 22 |
+| Conditional coverage | 11.5% | 12.8% |
+| Additional minutes needed to reach 60% after those approvals | 4,346 | 4,225 |
 
 The 60% threshold is 5,376 minutes per axis for this sample. Documented organizations currently account for 4,364 minutes. Even scoring every such organization would cover 48.7%. The remaining 4,596 minutes have no assigned organization. An additional 1,012 of those minutes would need newly verified representation or personal evidence even in that best case. A party programme, an academic's publication, and a statement made by the guest on their own behalf establish different things. The data retain unknown positions on each axis independently.
 
-[358 broadcast times, credited external minutes and ČRo source links](../data/research/airtime/2026-11-27.csv) · [Window totals by programme and organization](../data/research/windows/2026-11-27.json) · [Dated institutional proposals and exact evidence](../data/research/organization-proposals.json) · [Rules for publication](../METHODOLOGY.md)
+[Research on the most frequent organizations](november-organization-research.md) · [358 broadcast times, credited external minutes and ČRo source links](../data/research/airtime/2026-11-27.csv) · [Window totals by programme and organization](../data/research/windows/2026-11-27.json) · [Dated institutional proposals and exact evidence](../data/research/organization-proposals.json) · [Rules for publication](../METHODOLOGY.md)
 
 ## Reproduce the calculation
 

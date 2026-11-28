@@ -371,18 +371,18 @@
   },
   "includingProposals": {
     "economic": {
-      "scoredMinutes": 887.0,
-      "scoredGuests": 16,
-      "firstAppearances": 18,
-      "coverage": 0.09899553571428571,
-      "missingMinutes": 4489.0
+      "scoredMinutes": 1030.0,
+      "scoredGuests": 19,
+      "firstAppearances": 21,
+      "coverage": 0.11495535714285714,
+      "missingMinutes": 4346.0
     },
     "cultural": {
-      "scoredMinutes": 926.0,
-      "scoredGuests": 16,
-      "firstAppearances": 18,
-      "coverage": 0.10334821428571428,
-      "missingMinutes": 4450.0
+      "scoredMinutes": 1151.0,
+      "scoredGuests": 20,
+      "firstAppearances": 22,
+      "coverage": 0.12845982142857143,
+      "missingMinutes": 4225.0
     }
   }
 }

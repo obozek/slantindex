@@ -41,6 +41,7 @@
     "proposedScore": -1,
     "decision": "pending",
     "since": "2024-02-28",
+    "until": "2025-07-08",
     "evidence": {
       "author": "KDU-ČSL",
       "date": "2024-02-28",
@@ -50,6 +51,42 @@
     },
     "reason": "Doklad spojuje podporu partnerských práv se zachováním rozdílu v přístupu k manželství. Hodnocení se opírá o jednu oblast.",
     "additionalSources": []
+  },
+  {
+    "organization": "KDU-ČSL",
+    "axis": "cultural",
+    "proposedScore": -2,
+    "decision": "pending",
+    "since": "2025-07-08",
+    "evidence": {
+      "author": "Marek Výborný a předsednictvo KDU-ČSL",
+      "date": "2025-07-08",
+      "locator": "Artikuly, Manželství a Odmítáme eutanazii",
+      "quote": "Odmítáme zavedení eutanazie",
+      "url": "https://www.kdu.cz/artikuly"
+    },
+    "reason": "Artikuly spojují zachování vymezení manželství, odmítnutí náhradního mateřství a zachování zákazu eutanazie. Jde o právní omezení ve více oblastech. Strana současně podporuje paliativní péči a připouští svobodu svědomí jednotlivých poslanců.",
+    "additionalSources": [
+      "https://www.kdu.cz/getattachment/Aktualne/Ruzne/Artikuly-krestanskych-demokratu/Artikuly-krestanskych-demokratu.pdf.aspx"
+    ]
+  },
+  {
+    "organization": "Motoristé sobě",
+    "axis": "cultural",
+    "proposedScore": -1,
+    "decision": "pending",
+    "since": "2025-06-26",
+    "evidence": {
+      "author": "Motoristé sobě",
+      "date": "2025-06-26",
+      "locator": "První odstavec stanoviska",
+      "quote": "Politická strana Motoristé sobě důrazně odsuzuje nařízení Ministerstva zdravotnictví, které umožňuje úřední změnu pohlaví bez nutnosti chirurgického zákroku.",
+      "url": "https://motoristesobe.cz/boris-stastny-narizeni-umoznujici-zmenu-pohlavi-bez-operace-je-desivym-krokem-zadame-navrat-k-normalu-3170"
+    },
+    "reason": "Stanovisko požaduje návrat k přísnější podmínce pro úřední změnu pohlaví. Doklad se vztahuje k jedné oblasti.",
+    "additionalSources": [
+      "https://motoristesobe.cz/program2025"
+    ]
   },
   {
     "organization": "Motoristé sobě",
@@ -66,6 +103,24 @@
     },
     "reason": "Program vyčísluje omezení dotací a dávek. Snížení daní podmiňuje budoucím vyrovnáním rozpočtu. Proto zatím navržena pouze mírně záporná hodnota.",
     "additionalSources": []
+  },
+  {
+    "organization": "ODS",
+    "axis": "economic",
+    "proposedScore": -1,
+    "decision": "pending",
+    "since": "2026-06-13",
+    "evidence": {
+      "author": "ODS, Jan Skopeček na ideové konferenci",
+      "date": "2026-06-13",
+      "locator": "Blok 1, Fiskální ústava",
+      "quote": "Důraz na větší podíl soukromých zdrojů ve zdravotnictví, penzích a soc. službách",
+      "url": "https://www.ods.cz/ideova-konference-2026/ekonomika-finance-infrastruktura"
+    },
+    "reason": "Strana chce výdajovou brzdu a větší podíl soukromého financování tří dosud převážně veřejných systémů. Samotný přesun od zdanění práce ke spotřebním či majetkovým daním má výpadek nahradit. Návrh −1 stojí na omezení veřejného financování. Čistý objem změny nebyl vyčíslen.",
+    "additionalSources": [
+      "https://www.ods.cz/kongres/2026/nominacni-projevy/clanek/27930-nominacni-projev-martina-kupky-pred-volbou-predsedy-ods"
+    ]
   },
   {
     "organization": "Piráti",
@@ -182,5 +237,23 @@
     },
     "reason": "Strana prosadila projednání rovného manželství včetně možnosti adopce a společného jmění. Jde o jednu oblast rodinného práva.",
     "additionalSources": []
+  },
+  {
+    "organization": "ČSOB",
+    "axis": "cultural",
+    "proposedScore": 1,
+    "decision": "pending",
+    "since": "2023-09-04",
+    "evidence": {
+      "author": "ČSOB a další podepsaní zaměstnavatelé",
+      "date": "2023-09-04",
+      "locator": "Str. 1 žádost premiérovi, str. 2 signatář ČSOB",
+      "quote": "se na Vás obracíme s žádostí o Vaši podporu pro manželství stejnopohlavních párů.",
+      "url": "https://www.vodafone.cz/_sys_/FileStorage/download/3/2340/dopis-premierovi.pdf"
+    },
+    "reason": "Za ČSOB se k přijetí rovného manželství přihlásil výkonný ředitel strategie a HR skupiny. Jde o stanovisko zaměstnavatele k rodinnému právu. O postoji ekonoma banky ani daňové politice podpis nevypovídá.",
+    "additionalSources": [
+      "https://www.darujspravne.cz/sbirka/csob-je-fer-a-podporuje-manzelstvi-pro-vsechny"
+    ]
   }
 ]
