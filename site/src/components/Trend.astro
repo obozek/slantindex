@@ -14,7 +14,7 @@ function line(axis: "economic" | "cultural") {
 ---
 <section class="history" aria-labelledby="trend"><div class="sectionHeading"><h2 id="trend">Vývoj v čase</h2>
 <div class="legend"><span>Ekonomická osa</span><span>Kulturní osa</span></div></div>
-<p class="muted">Každý bod shrnuje předchozích {points[0]?.length} dní včetně uvedeného data.</p>
+{points.length > 0 && <p class="muted">Každý bod shrnuje předchozích {points[0].length} dní včetně uvedeného data.</p>}
 <div class="plot">
 <svg viewBox="0 0 720 178" role="img" aria-label="Vývoj ekonomického a kulturního indexu od −2 do +2. Hodnoty jsou také v tabulce.">
   {[-2,-1,0,1,2].map(t => <g><line x1="38" x2="694" y1={y(t)} y2={y(t)} stroke={t===0?"#8c9c98":"#dfe3da"} stroke-dasharray={t===0?"4 3":undefined}/>
@@ -33,5 +33,5 @@ function line(axis: "economic" | "cultural") {
 {points.slice().reverse().map(p=><tr><th>{p.credits?<a href={url(p)}>{dateText(p.end)}</a>:dateText(p.end)}</th><td>{signed(p.economic)}</td><td>{signed(p.cultural)}</td></tr>)}</tbody></table></div></details>}
 </section>
 <style>
-.history{padding:1.4rem clamp(1rem,3vw,2.5rem);border:1px solid var(--line);background:#fffefa;border-radius:.45rem;margin-top:1.25rem}.history h2{font-size:clamp(1.55rem,3vw,2.05rem)}.history p,.dates,.legend{font-size:.85rem;color:var(--muted)}.legend,.dates{display:flex;gap:1rem}.legend{flex-wrap:wrap}.legend span:before{content:"";display:inline-block;width:1.45rem;border-top:3px solid #24645f;margin-right:.4rem;vertical-align:middle}.legend span+span:before{border-color:#76588c;border-top-style:dashed}.plot{position:relative}.plot svg{width:100%;height:clamp(8rem,19vw,15rem);display:block}.plot text{fill:var(--muted);font:11px system-ui,sans-serif}.economic{color:#24645f}.cultural{color:#76588c}.plot-empty{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);background:#fffefa;padding:.35rem .8rem;text-align:center;color:#566660;font-size:.87rem;min-width:min(85%,23rem)}.dates{justify-content:space-between;margin-bottom:.4rem}
+.history{padding:1.4rem clamp(1rem,3vw,2.5rem);border:1px solid var(--line);background:#fffefa;border-radius:.45rem;margin-top:1.25rem}.history h2{font-size:clamp(1.55rem,3vw,2.05rem)}.history p,.dates,.legend{font-size:.85rem;color:var(--muted)}.legend,.dates{display:flex;gap:1rem}.legend{flex-wrap:wrap}.legend span:before{content:"";display:inline-block;width:1.45rem;border-top:3px solid #24645f;margin-right:.4rem;vertical-align:middle}.legend span+span:before{border-color:#76588c;border-top-style:dashed}.plot{position:relative}.plot svg{width:100%;height:clamp(8rem,19vw,15rem);display:block}.plot text{fill:var(--muted);font:11px system-ui,sans-serif}.plot a{color:inherit}.economic{color:#24645f}.cultural{color:#76588c}.plot-empty{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);background:#fffefa;padding:.35rem .8rem;text-align:center;color:#566660;font-size:.87rem;min-width:min(85%,23rem)}.dates{justify-content:space-between;margin-bottom:.4rem}
 </style>
