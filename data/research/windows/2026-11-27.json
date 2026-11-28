@@ -246,11 +246,11 @@
   ],
   "scheduleDays": 30,
   "scheduleSlots": 2594,
-  "guests": 200,
-  "episodes": 176,
-  "airings": 456,
-  "minutes": 11578.0,
-  "representedMinutes": 6154.0,
+  "guests": 211,
+  "episodes": 192,
+  "airings": 498,
+  "minutes": 12667.0,
+  "representedMinutes": 6197.666666666667,
   "organizationMinutes": {
     "ANO": 365.6666666666667,
     "Alarm": 69.0,
@@ -268,6 +268,7 @@
     "Echo24": 97.5,
     "Evropská federace novinářů": 50.0,
     "FTV Prima": 25.0,
+    "Filosofický ústav AV ČR": 17.666666666666668,
     "Harvardova univerzita": 76.0,
     "Hospodářská komora ČR": 13.5,
     "IKEM": 25.0,
@@ -303,7 +304,7 @@
     "TOP 09": 65.0,
     "Trikolora": 52.5,
     "Univerzita Karlova": 459.0,
-    "Vysoká škola ekonomická v Praze": 52.0,
+    "Vysoká škola ekonomická v Praze": 78.0,
     "Západočeská univerzita v Plzni": 49.0,
     "Ústav výzkumu globální změny AV ČR": 50.0,
     "Útvar rychlého nasazení": 80.0,
@@ -317,6 +318,12 @@
     "Člověk v tísni": 50.0
   },
   "shows": {
+    "Chyba systému": {
+      "guests": 4,
+      "episodes": 2,
+      "airings": 2,
+      "minutes": 106.0
+    },
     "Dvacet minut Radiožurnálu": {
       "guests": 21,
       "episodes": 21,
@@ -334,6 +341,12 @@
       "episodes": 22,
       "airings": 63,
       "minutes": 1628.0
+    },
+    "Jak to bylo doopravdy": {
+      "guests": 4,
+      "episodes": 5,
+      "airings": 13,
+      "minutes": 332.0
     },
     "Jak to vidí...": {
       "guests": 16,
@@ -359,6 +372,12 @@
       "airings": 9,
       "minutes": 219.0
     },
+    "Na Východ!": {
+      "guests": 2,
+      "episodes": 2,
+      "airings": 8,
+      "minutes": 192.0
+    },
     "Online Plus": {
       "guests": 1,
       "episodes": 5,
@@ -374,8 +393,14 @@
     "Peníze a vliv": {
       "guests": 3,
       "episodes": 3,
-      "airings": 9,
-      "minutes": 219.0
+      "airings": 8,
+      "minutes": 173.0
+    },
+    "Portréty": {
+      "guests": 3,
+      "episodes": 6,
+      "airings": 15,
+      "minutes": 375.0
     },
     "Pro a proti": {
       "guests": 43,
@@ -383,17 +408,17 @@
       "airings": 77,
       "minutes": 2011.0
     },
-    "Vertikála - 2. část": {
+    "Vertikála": {
       "guests": 8,
       "episodes": 4,
-      "airings": 4,
-      "minutes": 108.0
+      "airings": 8,
+      "minutes": 212.0
     },
     "Vinohradská 12": {
       "guests": 16,
-      "episodes": 17,
-      "airings": 44,
-      "minutes": 1019.0
+      "episodes": 18,
+      "airings": 45,
+      "minutes": 1045.0
     },
     "Řečí peněz": {
       "guests": 5,
@@ -414,14 +439,14 @@
       "scoredGuests": 0,
       "firstAppearances": 0,
       "coverage": 0.0,
-      "missingMinutes": 6946.8
+      "missingMinutes": 7600.2
     },
     "cultural": {
       "scoredMinutes": 0.0,
       "scoredGuests": 0,
       "firstAppearances": 0,
       "coverage": 0.0,
-      "missingMinutes": 6946.8
+      "missingMinutes": 7600.2
     }
   },
   "includingProposals": {
@@ -429,15 +454,15 @@
       "scoredMinutes": 1375.5,
       "scoredGuests": 31,
       "firstAppearances": 35,
-      "coverage": 0.11880290205562273,
-      "missingMinutes": 5571.3
+      "coverage": 0.10858924765137759,
+      "missingMinutes": 6224.7
     },
     "cultural": {
       "scoredMinutes": 1320.1666666666667,
       "scoredGuests": 28,
       "firstAppearances": 32,
-      "coverage": 0.11402372315310647,
-      "missingMinutes": 5626.633333333333
+      "coverage": 0.10422094155416962,
+      "missingMinutes": 6280.033333333334
     }
   }
 }
