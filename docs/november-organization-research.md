@@ -1,23 +1,73 @@
-# Most frequent organizations on ČRo Plus, 29 October–27 November 2026
+# Organizace ve vysílání od 29. října do 27. listopadu 2026
 
-The table covers all twelve organizations represented in at least two distinct interviews in the seven reviewed programmes, plus ČSOB, which ranks eleventh in minutes. A repeat adds estimated minutes and one airing. It adds no distinct interview. Organizations are ordered by estimated airtime. The numbers are editorial proposals for the November window. A dash means the reviewed material is insufficient for that axis. No row in this table has an approved score. [Window totals](../data/research/windows/2026-11-27.json) · [Source passages, effective dates and alternative evidence](../data/research/organization-proposals.json)
+Tabulka obsahuje všech 63 organizací s přidělenými minutami externích vystoupení. Jeden díl může zahrnovat více organizací. Repríza přidává termín a odhadované minuty. Kliknutím na návrh skóre otevřete původní doklad. Pomlčka označuje osu bez doloženého číselného návrhu. Žádný návrh zatím nemá redakční schválení.
 
-| Organization | Interviews | Airings | Minutes | Economic | Cultural | Evidence and limits |
-| --- | ---: | ---: | ---: | ---: | ---: | --- |
-| ANO | 6 | 20 | 311.5 | −1 | — | Its programme promises lower aggregate taxes. November advocacy of a refinery levy limits confidence. Its parliamentary group allowed a free vote on equal marriage. [Programme](https://www.anobudelip.cz/file/edee/ke-stazeni/volebni-program-2025.pdf) · [Group leader on the vote](https://www.seznamzpravy.cz/clanek/domaci-politika-snatky-podle-ano-nejaka-prava-podporime-ale-nerekneme-jaka-246690) |
-| STAN | 6 | 17 | 307 | +1 | +2 | The programme proposes higher public revenue through progressive taxes, equal marriage and a choice of medically assisted dying under stated conditions. [Programme](https://www.starostove.cz/dobry-program-detailne) |
-| Seznam Zprávy | 3 | 9 | 237 | — | — | The newsroom code defines how reporting and opinion are produced. It provides no editorial position on the overall tax burden or the legal rights in the rubric. [Newsroom code](https://www.seznamzpravy.cz/clanek/redakce-redakcni-eticky-kodex-247186) |
-| KDU-ČSL | 4 | 12 | 204.5 | — | −2 | The party leadership defends exclusive male–female marriage, opposes surrogacy and rejects legalizing euthanasia. This extends the narrower family-law evidence behind the earlier −1. The economic programme lead discussed raising aggregate revenue but said the plan was still being prepared. [Leadership declaration](https://www.kdu.cz/artikuly) · [Interview on the draft tax plan](https://www.echoprime.cz/a/H7ELk/ve-vedeni-neni-ani-jeden-liberal-rika-po-sjezdu-lidovcu-cincila) |
-| Columbia University | 2 | 7 | 178 | — | — | Its advisory committee describes when the university should speak as an institution. A professor's research or interview cannot establish either institutional score. [Committee report, June 2025](https://www.columbia.edu/content/sites/www.columbia.edu.content/files/content/about/FINAL_Institutional_Voice_Report_2025.pdf) |
-| ODS | 3 | 11 | 143 | −1 | — | Its finance platform aims to replace revenue lost from labour taxes. The economic proposal rests on expenditure limits and shifting more health, pension and social-service financing to private sources. Their net size is uncertain. The party leadership has allowed a conscience vote on equal marriage. [Finance platform](https://www.ods.cz/ideova-konference-2026/ekonomika-finance-infrastruktura) · [Conscience vote](https://www.ods.cz/clanek/21692-lide-me-zadaji-abych-je-zbavil-babise-a-vyhnal-ho) |
-| Svobodní | 3 | 9 | 141.5 | −2 | −1 | The programme proposes broad tax and spending cuts. The party chair defended the existing definition of marriage when speaking for the party. The cultural source is older and addresses a single issue. [Programme](https://svobodni.cz/politicky-program/) · [Chair's response, 2023](https://svobodni.cz/svobodni-v-mediich/rozhovor-libora-vondracka-pro-konzervativni-noviny/) |
-| Motoristé sobě | 3 | 8 | 127 | −1 | −1 | The party proposes reducing subsidies and conditions tax cuts on a balanced budget. It explicitly opposed legal gender recognition without surgery. [Economic programme](https://motoristesobe.cz/program2025) · [Statement, June 2025](https://motoristesobe.cz/boris-stastny-narizeni-umoznujici-zmenu-pohlavi-bez-operace-je-desivym-krokem-zadame-navrat-k-normalu-3170) |
-| Masaryk University | 2 | 5 | 125 | — | — | Its statement of values commits to academic freedom, solidarity and respect. It does not specify tax or family-law reforms. [Mission and values](https://www.muni.cz/o-univerzite/uredni-deska/poslani-hodnoty-a-vize) |
-| Milion chvilek pro demokracii | 2 | 6 | 117 | — | — | Its stated mission is constitutional democracy. Speakers called for equal marriage at a rally it organized. The account does not establish that the association itself adopted every speaker's demand. [Association FAQ](https://milionchvilek.cz/faq) · [Rally coverage](https://www.echo24.cz/a/SUE6h/zpravy-domaci-demonstrace-milion-chvilek-demokracie-cesko-vaclavske-namesti) |
-| ČSOB | 1 | 4 | 98 | — | +1 | Its strategy and HR director signed a letter asking the prime minister to support equal marriage. The request is on page one and the bank's signature on page two. A bank forecast does not establish a preferred national tax burden. [Signed letter, September 2023](https://www.vodafone.cz/_sys_/FileStorage/download/3/2340/dopis-premierovi.pdf) |
-| Metropolitan University Prague | 2 | 4 | 95 | — | — | The interview identifies a Middle East specialist and discusses Israeli politics. Neither an institutional tax platform nor a domestic civil-rights position follows from it. [ČRo interview, November 2026](https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/babis-jede-do-izraele-narychlo-navsteva-prichazi-v-dobe-kdy-maji-izraelci) |
-| SPD | 2 | 7 | 91.5 | — | −1 | Its parliamentary group supports preserving an exclusive definition of marriage. The economic programme shifts resources between sectors. Its support for a sectoral levy in November complicates the aggregate tax direction. [Family law](https://spd.cz/cely-klub-spd-hlasoval-proti-novele-zakona-upravujici-manzelstvi-pro-vsechny/) · [Economic programme](https://spd.cz/wp-content/uploads/2025/09/Program-SPD-pro-volby-do-Poslanecke-snemovny-2025.pdf) |
+| Organizace | Díly | Termíny | Odhad minut | Ekonomická osa | Kulturní osa |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Univerzita Karlova | 7 | 20 | 459 | — | — |
+| Deník N | 5 | 18 | 422 | — | — |
+| ANO | 10 | 24 | 365.67 | [-1](https://www.anobudelip.cz/file/edee/ke-stazeni/volebni-program-2025.pdf) | — |
+| STAN | 9 | 20 | 348.67 | [+1](https://www.starostove.cz/dobry-program-detailne) | [+2](https://www.starostove.cz/dobry-program-detailne) |
+| Seznam Zprávy | 3 | 9 | 237 | — | — |
+| KDU-ČSL | 5 | 13 | 217 | — | [-2](https://www.kdu.cz/artikuly) |
+| Masarykova univerzita | 3 | 8 | 194 | — | — |
+| Kolumbijská univerzita | 2 | 7 | 178 | — | — |
+| ODS | 5 | 13 | 172.17 | [-1](https://www.ods.cz/ideova-konference-2026/ekonomika-finance-infrastruktura) | — |
+| Metropolitní univerzita Praha | 3 | 7 | 164 | — | — |
+| České vysoké učení technické v Praze | 2 | 6 | 153 | — | — |
+| Česká televize | 2 | 6 | 147 | — | — |
+| Svobodní | 3 | 9 | 141.5 | [-2](https://svobodni.cz/politicky-program/) | [-1](https://svobodni.cz/svobodni-v-mediich/rozhovor-libora-vondracka-pro-konzervativni-noviny/) |
+| Motoristé sobě | 4 | 9 | 139.5 | [-1](https://motoristesobe.cz/program2025) | [-1](https://motoristesobe.cz/boris-stastny-narizeni-umoznujici-zmenu-pohlavi-bez-operace-je-desivym-krokem-zadame-navrat-k-normalu-3170) |
+| Milion chvilek pro demokracii | 2 | 6 | 117 | — | — |
+| SPD | 4 | 9 | 116.5 | — | [-1](https://spd.cz/cely-klub-spd-hlasoval-proti-novele-zakona-upravujici-manzelstvi-pro-vsechny/) |
+| Respekt | 2 | 6 | 108.5 | — | — |
+| ČSOB | 1 | 4 | 98 | — | [+1](https://www.vodafone.cz/_sys_/FileStorage/download/3/2340/dopis-premierovi.pdf) |
+| Echo24 | 2 | 6 | 97.5 | — | — |
+| Asociace soukromého zemědělství ČR | 1 | 3 | 80 | — | — |
+| Útvar rychlého nasazení | 1 | 3 | 80 | — | — |
+| Institut mezinárodních studií FSV UK | 1 | 3 | 78 | — | — |
+| Ochránce práv dětí | 1 | 3 | 78 | — | — |
+| Svět motorů | 1 | 3 | 78 | — | — |
+| KDH | 1 | 3 | 77 | [-1](https://kdh.sk/znizenie-tarify-je-krok-spravnym-smerom-naklady-na-elektrinu-vsak-treba-znizovat-systemovo/) | [-1](https://kdh.sk/ziadosti-o-zapis-zahranicnych-manzelstiev-osob-rovnakeho-pohlavia-treba-riadne-vybavit-a-odmietnut/) |
+| Praha sobě | 1 | 3 | 77 | — | — |
+| Harvardova univerzita | 1 | 3 | 76 | — | — |
+| Alarm | 1 | 3 | 69 | — | — |
+| Sinopsis | 1 | 3 | 69 | — | — |
+| TOP 09 | 2 | 5 | 65 | [-1](https://www.top09.cz/co-delame/tiskove-zpravy/top-09-predklada-konkretni-plan-jak-setrit-tam-kde-stat-plytva-a-soucasne-posilit-obranu-statu-vedu-a-zdravotnictvi-32901.html) | [+1](https://www.top09.cz/co-delame/tiskove-zpravy/manzelstvi-pro-vsechny-projedna-snemovna-ve-druhem-cteni-31359.html) |
+| Piráti | 2 | 5 | 64.5 | — | [+2](https://www.pirati.cz/jak-pirati-pracuji/stejna-laska-stejna-prava-pirati-chteji-ve-snemovne-znovu-otevrit-manzelstvi-pro-vsechny-davaji-dohromady-podporu-napric-stranami/) |
+| Asociace pro mezinárodní otázky (AMO) | 1 | 2 | 53 | — | — |
+| Ministerstvo školství, mládeže a tělovýchovy | 1 | 4 | 52.5 | — | — |
+| Society for All | 1 | 4 | 52.5 | — | — |
+| Trikolora | 1 | 4 | 52.5 | [-2](https://volimtrikoloru.cz/wp-content/uploads/2022/02/program-trikolora-2022.pdf) | [-1](https://volimtrikoloru.cz/wp-content/uploads/2022/02/program-trikolora-2022.pdf) |
+| Vysoká škola ekonomická v Praze | 2 | 2 | 52 | — | — |
+| Aperio | 1 | 2 | 50 | — | — |
+| Asociace krajů ČR | 1 | 2 | 50 | — | — |
+| Aspen Institute Central Europe | 1 | 2 | 50 | — | — |
+| Centrum pro dětský sluch Tamtam | 1 | 2 | 50 | — | — |
+| Deník Referendum | 1 | 2 | 50 | — | — |
+| Evropská federace novinářů | 1 | 2 | 50 | — | — |
+| Ministr zdraví | 1 | 2 | 50 | — | — |
+| Sdružení pro integraci a migraci | 1 | 2 | 50 | — | — |
+| Skoala | 1 | 2 | 50 | — | — |
+| Soudcovská unie | 1 | 2 | 50 | — | — |
+| Ústav výzkumu globální změny AV ČR | 1 | 2 | 50 | — | — |
+| Český hydrometeorologický ústav | 1 | 2 | 50 | — | — |
+| Člověk v tísni | 1 | 2 | 50 | — | — |
+| Západočeská univerzita v Plzni | 1 | 2 | 49 | — | — |
+| Česká spořitelna | 1 | 2 | 46 | — | — |
+| Anglo-americká vysoká škola | 1 | 2 | 45 | — | — |
+| Mezinárodní filmový festival Karlovy Vary | 1 | 2 | 45 | — | — |
+| Česká filharmonie | 1 | 2 | 45 | — | — |
+| BESIP | 1 | 3 | 39 | — | — |
+| Deník | 1 | 3 | 39 | — | — |
+| Městský soud v Praze | 1 | 3 | 39 | — | — |
+| Právo | 1 | 1 | 26 | — | — |
+| FTV Prima | 1 | 1 | 25 | — | — |
+| IKEM | 1 | 1 | 25 | — | — |
+| Ostravská univerzita | 1 | 1 | 24 | — | — |
+| Hospodářská komora ČR | 1 | 1 | 13.5 | — | — |
+| ČMKOS | 1 | 1 | 13.5 | [+2](https://www.cmkos.cz/24871/cmkos-snizit-schodek-rozpoctu-lze-o-150-miliard-i-bez-poskozovani-zamestnancu/) | — |
 
-A zero requires evidence that an organization endorses a middle position on the relevant axis. A revenue-neutral tax swap establishes the projected effect of that particular measure. Other proposals may still change redistribution. Editorial impartiality, an academic mandate, or no published position supplies no numerical value.
+U hosta vystupujícího v odborné roli dokládá příslušnost představení v konkrétním pořadu. Současný životopis sám o sobě nestačí. Přidělený čas v rozhovorech zahrnuje otázky moderátora a u panelu se odhaduje rovným dílem. Zaokrouhlení v tabulce může ovlivnit součet zobrazených minut.
 
-The previous proposals covered 887 economic minutes and 926 cultural minutes. ODS adds 143 economic minutes. Motoristé sobě and ČSOB add 127 and 98 cultural minutes. The KDU-ČSL revision changes the proposed value for 204.5 minutes already covered. No extra airtime is credited. The resulting hypothetical coverage is 1,030 and 1,151 minutes out of 8,960. [Calculation and publication threshold](november-score-coverage.md)
+[Zdroje a odůvodnění návrhů](../data/research/organization-proposals.json) · [Posouzení politických stran](politicke-strany-listopad.md) · [Výpočet publikačního prahu](november-score-coverage.md)

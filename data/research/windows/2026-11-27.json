@@ -246,13 +246,15 @@
   ],
   "scheduleDays": 30,
   "scheduleSlots": 2594,
-  "guests": 152,
-  "episodes": 133,
-  "airings": 352,
-  "minutes": 8960.0,
-  "representedMinutes": 4364.0,
+  "guests": 200,
+  "episodes": 176,
+  "airings": 456,
+  "minutes": 11578.0,
+  "representedMinutes": 6154.0,
   "organizationMinutes": {
-    "ANO": 311.5,
+    "ANO": 365.6666666666667,
+    "Alarm": 69.0,
+    "Anglo-americká vysoká škola": 45.0,
     "Aperio": 50.0,
     "Asociace krajů ČR": 50.0,
     "Asociace pro mezinárodní otázky (AMO)": 53.0,
@@ -261,51 +263,56 @@
     "BESIP": 39.0,
     "Centrum pro dětský sluch Tamtam": 50.0,
     "Deník": 39.0,
+    "Deník N": 422.0,
     "Deník Referendum": 50.0,
-    "Echo24": 52.5,
+    "Echo24": 97.5,
     "Evropská federace novinářů": 50.0,
     "FTV Prima": 25.0,
+    "Harvardova univerzita": 76.0,
     "Hospodářská komora ČR": 13.5,
     "IKEM": 25.0,
     "Institut mezinárodních studií FSV UK": 78.0,
     "KDH": 77.0,
-    "KDU-ČSL": 204.5,
+    "KDU-ČSL": 217.0,
     "Kolumbijská univerzita": 178.0,
-    "Masarykova univerzita": 125.0,
-    "Metropolitní univerzita Praha": 95.0,
+    "Masarykova univerzita": 194.0,
+    "Metropolitní univerzita Praha": 164.0,
     "Mezinárodní filmový festival Karlovy Vary": 45.0,
     "Milion chvilek pro demokracii": 117.0,
     "Ministerstvo školství, mládeže a tělovýchovy": 52.5,
     "Ministr zdraví": 50.0,
-    "Motoristé sobě": 127.0,
+    "Motoristé sobě": 139.5,
     "Městský soud v Praze": 39.0,
-    "ODS": 143.0,
+    "ODS": 172.16666666666666,
     "Ochránce práv dětí": 78.0,
     "Ostravská univerzita": 24.0,
-    "Piráti": 52.0,
+    "Piráti": 64.5,
     "Praha sobě": 77.0,
     "Právo": 26.0,
-    "Respekt": 39.5,
-    "SPD": 91.5,
-    "STAN": 307.0,
+    "Respekt": 108.5,
+    "SPD": 116.5,
+    "STAN": 348.6666666666667,
     "Sdružení pro integraci a migraci": 50.0,
     "Seznam Zprávy": 237.0,
+    "Sinopsis": 69.0,
     "Skoala": 50.0,
     "Society for All": 52.5,
     "Soudcovská unie": 50.0,
     "Svobodní": 141.5,
     "Svět motorů": 78.0,
-    "TOP 09": 52.5,
+    "TOP 09": 65.0,
     "Trikolora": 52.5,
-    "Univerzita Karlova": 45.0,
+    "Univerzita Karlova": 459.0,
+    "Vysoká škola ekonomická v Praze": 52.0,
+    "Západočeská univerzita v Plzni": 49.0,
     "Ústav výzkumu globální změny AV ČR": 50.0,
     "Útvar rychlého nasazení": 80.0,
     "ČMKOS": 13.5,
     "ČSOB": 98.0,
     "Česká filharmonie": 45.0,
     "Česká spořitelna": 46.0,
-    "Česká televize": 78.0,
-    "České vysoké učení technické v Praze": 80.0,
+    "Česká televize": 147.0,
+    "České vysoké učení technické v Praze": 153.0,
     "Český hydrometeorologický ústav": 50.0,
     "Člověk v tísni": 50.0
   },
@@ -334,11 +341,41 @@
       "airings": 31,
       "minutes": 700.0
     },
+    "Klub 40": {
+      "guests": 3,
+      "episodes": 3,
+      "airings": 4,
+      "minutes": 107.0
+    },
+    "Kulatý stůl": {
+      "guests": 15,
+      "episodes": 4,
+      "airings": 4,
+      "minutes": 200.0
+    },
+    "Leonardo Plus": {
+      "guests": 3,
+      "episodes": 3,
+      "airings": 9,
+      "minutes": 219.0
+    },
+    "Online Plus": {
+      "guests": 1,
+      "episodes": 5,
+      "airings": 18,
+      "minutes": 422.0
+    },
     "Osobnost Plus": {
       "guests": 29,
       "episodes": 26,
       "airings": 80,
       "minutes": 2130.0
+    },
+    "Peníze a vliv": {
+      "guests": 3,
+      "episodes": 3,
+      "airings": 9,
+      "minutes": 219.0
     },
     "Pro a proti": {
       "guests": 43,
@@ -346,11 +383,29 @@
       "airings": 77,
       "minutes": 2011.0
     },
+    "Vertikála - 2. část": {
+      "guests": 8,
+      "episodes": 4,
+      "airings": 4,
+      "minutes": 108.0
+    },
+    "Vinohradská 12": {
+      "guests": 16,
+      "episodes": 17,
+      "airings": 44,
+      "minutes": 1019.0
+    },
     "Řečí peněz": {
       "guests": 5,
       "episodes": 5,
       "airings": 18,
       "minutes": 438.0
+    },
+    "Žárovky": {
+      "guests": 4,
+      "episodes": 4,
+      "airings": 12,
+      "minutes": 324.0
     }
   },
   "approved": {
@@ -359,30 +414,30 @@
       "scoredGuests": 0,
       "firstAppearances": 0,
       "coverage": 0.0,
-      "missingMinutes": 5376.0
+      "missingMinutes": 6946.8
     },
     "cultural": {
       "scoredMinutes": 0.0,
       "scoredGuests": 0,
       "firstAppearances": 0,
       "coverage": 0.0,
-      "missingMinutes": 5376.0
+      "missingMinutes": 6946.8
     }
   },
   "includingProposals": {
     "economic": {
-      "scoredMinutes": 1030.0,
-      "scoredGuests": 19,
-      "firstAppearances": 21,
-      "coverage": 0.11495535714285714,
-      "missingMinutes": 4346.0
+      "scoredMinutes": 1375.5,
+      "scoredGuests": 31,
+      "firstAppearances": 35,
+      "coverage": 0.11880290205562273,
+      "missingMinutes": 5571.3
     },
     "cultural": {
-      "scoredMinutes": 1151.0,
-      "scoredGuests": 20,
-      "firstAppearances": 22,
-      "coverage": 0.12845982142857143,
-      "missingMinutes": 4225.0
+      "scoredMinutes": 1320.1666666666667,
+      "scoredGuests": 28,
+      "firstAppearances": 32,
+      "coverage": 0.11402372315310647,
+      "missingMinutes": 5626.633333333333
     }
   }
 }
