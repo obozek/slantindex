@@ -1,4 +1,4 @@
-name: Verify archived PAQ segments against both station recordings
+name: Check Czech Radio catalogue relationships and programme dates
 on:
   push:
     branches: [review/pr-2-screens-cbda54a]
@@ -8,48 +8,22 @@ jobs:
   inspect:
     runs-on: ubuntu-24.04
     steps:
-      - run: python -m pip -q install numpy scipy imageio-ffmpeg
+      - run: python -m pip -q install pypdf
       - run: |
           python - <<'PY'
-          import urllib.request as u, xml.etree.ElementTree as ET, subprocess as sub, tempfile,os,datetime,email.utils,gzip,json
-          import numpy as np
-          from scipy.signal import correlate
-          from scipy.ndimage import uniform_filter1d
-          from concurrent.futures import ThreadPoolExecutor
-          def features(url):
-              with tempfile.NamedTemporaryFile(suffix='.mp3') as f:
-                  try:
-                      with u.urlopen(url,timeout=45) as r:
-                          while chunk:=r.read(262144):f.write(chunk)
-                      f.flush()
-                      data=sub.check_output([__import__('imageio_ffmpeg').get_ffmpeg_exe(),'-hide_banner','-loglevel','error','-i',f.name,'-ac','1','-ar','4000','-f','s16le','-'])
-                  except Exception as e:
-                      print('UNAVAILABLE',url,str(e),flush=True);return None
-              x=np.frombuffer(data,dtype='<i2').astype('float32');win=np.hanning(512)
-              out=np.lib.stride_tricks.sliding_window_view(x,512)[::400]
-              bands=[]
-              for part in np.array_split(out,max(1,len(out)//5000)):
-                  amps=np.abs(np.fft.rfft(part*win,axis=1))
-                  bands.append(np.log1p(amps[:,4:244].reshape(-1,24,10).mean(2)).astype('float32'))
-              v=np.concatenate(bands);v-=uniform_filter1d(v,31,axis=0);v-=v.mean(axis=1,keepdims=True)
-              return v/np.maximum(0.1,np.linalg.norm(v,axis=1,keepdims=True))
-          def score(v,keys):
-              if v is None:return []
-              results=[]
-              for seconds,x in keys:
-                  # Average spectral similarity for an eight-second anchor; search the entire hour.
-                  s=sum(correlate(v[:,i],x[:,i],mode='valid',method='fft') for i in range(x.shape[1]))/len(x)
-                  j=np.argmax(s);results.append((seconds,round(j/10,1),round(float(s[j]),3)))
-              return results
-          tree=ET.parse(u.urlopen('https://api.mujrozhlas.cz/rss/podcast/e9c2642e-2062-3cd1-92eb-9c178c714f6c.rss'))
-          for item in tree.findall('.//item'):
-              day=email.utils.parsedate_to_datetime(item.findtext('pubDate')).date()
-              if not datetime.date(2026,10,29)<=day<=datetime.date(2026,11,27):continue
-              ep=item.find('enclosure').get('url');ref=features(ep.replace('https://dts.podtrac.com/redirect.mp3/','https://'))
-              if ref is None:continue
-              keys=[(k,ref[k*10:k*10+80]) for k in (45,150,360,540,720,900) if len(ref)>k*10+80]
-              def check(st):
-                  url=f'https://croaod.cz/download/audiolog/{st}/{day:%Y/%m/%d}/11.mp3'
-                  print('COMPARE',str(day),st,len(ref)/10,score(features(url),keys),url,flush=True)
-              with ThreadPoolExecutor(2) as pool:list(pool.map(check,['plus','radiozurnal']))
+          import urllib.request as u, urllib.error,json,io,concurrent.futures
+          from pypdf import PdfReader
+          base='https://api.mujrozhlas.cz'
+          show='f4133d64-ccb2-30e7-a70f-23e9c54d8e76'
+          paths=['/episodes/fec0c90d-8db9-31cf-aa06-bc912887dec1','/shows/'+show,'/shows/'+show+'/episodes','/shows/'+show+'/relationships/episodes','/episodes?filter%5Bshow%5D='+show+'&page%5Blimit%5D=3']
+          def test(path):
+           try:
+            with u.urlopen(base+path, timeout=20) as r:data=json.load(r)
+            ds=data.get('data');d=ds[0] if isinstance(ds,list) and ds else ds or {};print('API',path,len(ds or []),list(d.get('attributes',{})),str(d.get('relationships',{}))[:2500],str(data.get('links'))[:800])
+           except Exception as e:print('FAIL',path,str(e))
+          with concurrent.futures.ThreadPoolExecutor(5) as pool:list(pool.map(test,paths))
+          try:
+           b=u.urlopen('https://volimtrikoloru.cz/wp-content/uploads/2022/02/program-trikolora-2022.pdf',timeout=35)
+           print('TRIKOLORA',b.headers.get('Last-Modified'),PdfReader(io.BytesIO(b.read())).metadata)
+          except Exception as e:print('FAIL',str(e))
           PY
