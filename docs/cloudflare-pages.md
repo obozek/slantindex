@@ -1,4 +1,10 @@
-# Isolated Cloudflare Pages deployments
+# Deploying SlantIndex
+
+## Custom domains
+
+GitHub Actions deploys the observed build to `staging.slantindex.tap2.dev` after a push to `main`. Publishing a stable GitHub Release deploys the observed build from the release tag to `slantindex.tap2.dev`. Both paths require passing observed and demo checks, the repository variable `SLANTINDEX_CUSTOM_DOMAINS=true`, and the Actions secret `CLOUDFLARE_API_TOKEN`. The [workflow](../.github/workflows/check.yml) downloads the tested artifact and checks the public files over HTTPS. See the [repository deployment settings](../README.md#optional-custom-domain-deployment) for credentials and target configuration.
+
+## Separate Pages sites
 
 | Pages project | Data mode | Public HTTPS hostname | Private D1 binding |
 | --- | --- | --- | --- |
