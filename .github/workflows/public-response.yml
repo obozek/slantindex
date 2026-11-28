@@ -1,0 +1,19 @@
+name: Inspect public response for the two Pages projects
+on:
+  push:
+    branches: ['pages-probe/**']
+jobs:
+  response:
+    runs-on: ubuntu-24.04
+    steps:
+      - run: |
+          for host in slantindex-plus.pages.dev 76ccfc5d.slantindex-plus.pages.dev slantindex-plus-demo.pages.dev; do
+            for path in / /data.json /opravy/ /api/corrections; do
+              echo "$host$path"
+              curl -sS --max-time 15 -o /tmp/body -D /tmp/headers "https://$host$path"
+              head -1 /tmp/headers
+              grep -iE '^(cf-mitigated|server|location|content-type|cf-ray):' /tmp/headers
+              head -c 220 /tmp/body
+              echo
+            done
+          done
