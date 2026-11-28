@@ -34,7 +34,7 @@ type ResearchWindow = {organizationMinutes:Record<string,number>;first:string; l
   shows:Record<string,{minutes:number; guests:number; episodes:number; airings:number}>;
   approved:Record<Axis,Coverage>; includingProposals:Record<Axis,Coverage>};
 type PositionSource = {organization:string; axis:Axis; date:string; quote:string; url:string; locator:string};
-type Release = {emptyTrends:Record<string,Point[]>;airtime:{show:string; start:string; end:string; minutes:number; recording:string; schedule:string}[];positionSources:PositionSource[]; researchWindow:ResearchWindow|null; broadcasts:Broadcast[];institutions:InstitutionProfile[];mode:"demo"|"observed";first:string;last:string;days:Day[];archive:Day[];recovered:number;
+type Release = {station:string;emptyTrends:Record<string,Point[]>;airtime:{show:string; start:string; end:string; minutes:number; recording:string; schedule:string}[];positionSources:PositionSource[]; researchWindow:ResearchWindow|null; broadcasts:Broadcast[];institutions:InstitutionProfile[];mode:"demo"|"observed";first:string;last:string;days:Day[];archive:Day[];recovered:number;
   slots:number|null; repeats:number|null; coveredSeconds:number|null;knownBroadcasts:number;views:Record<string,View>;
   records:Records;ledger:Record<string,{axes:Record<Axis,Applied>;roles:string[];seconds:number;estimated:number}>};
 export const data = input as unknown as Release;
@@ -54,8 +54,10 @@ export const airKinds:Record<string,string>={first:"Ověřená premiéra na stan
 export const number=(n:number|null,digits=1) => n===null ? "—" : n.toLocaleString("cs-CZ",{maximumFractionDigits:digits});
 export const signed=(n:number|null) => n===null ? "—" : (n>0?"+":"")+number(n,2);
 export const percentage=(n:number|null) => n===null?"—":number(100*n)+" %";
-export const dateText=(d:string) => new Intl.DateTimeFormat("cs-CZ",{dateStyle:"medium",timeZone:"Europe/Prague"}).format(new Date(d));
-export const timeText=(d:string) => new Intl.DateTimeFormat("cs-CZ",{dateStyle:"medium",timeStyle:"short",timeZone:"Europe/Prague"}).format(new Date(d));
+const pragueDate = new Intl.DateTimeFormat("cs-CZ",{dateStyle:"medium",timeZone:"Europe/Prague"});
+export const dateText=(d:string) => pragueDate.format(new Date(d));
+const pragueTime = new Intl.DateTimeFormat("cs-CZ",{dateStyle:"medium",timeStyle:"short",timeZone:"Europe/Prague"});
+export const timeText=(d:string) => pragueTime.format(new Date(d));
 export const entityUrl=(id:string) => "/"+(data.records.entity[id].type==="person"?"osoba":"instituce")+"/"+id+"/";
 export const viewUrl=(slug:string,filter="externi") => (slug==="prehled"?"":"/"+slug)+(filter==="externi" ? "/" : "/role/"+filter+"/");
 export const evidenceUrl=(url:string) => url.startsWith("#") ? "/metodika/"+url : url;

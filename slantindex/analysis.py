@@ -61,7 +61,7 @@ def contributions(records, station):
         if r["decision"] == "approved" and r["publishable"]:
             reviews[r["subject"], r["axis"]].append(r)
     rows = {}
-    intervals = defaultdict(list)
+    events = defaultdict(lambda: [[], []])
     for air in records["airing"].values():
         if air["station"] != station:
             continue
@@ -79,23 +79,32 @@ def contributions(records, station):
                 "spans": [], "axes": applied_scores(ep, p, app, reviews),
             }
         for p, left, right, share, estimated in allocations:
-            intervals[p].append((left, right, (air["id"], p), share, estimated))
-    # Two records may describe the same person's airtime. Sweep on UTC time.
-    # Conflicting simultaneous episode identities leave the overlap uncredited.
-    for spans in intervals.values():
-        events = defaultdict(lambda: [[], []])
-        for span in spans:
-            events[span[0]][1].append(span)
-            events[span[1]][0].append(span)
-        active = set()
-        last = None
-        for point, (ends, starts) in sorted(events.items()):
-            if active and len({rows[s[2]]["episode"] for s in active}) == 1:
-                chosen = min(active, key=lambda s: (s[3], s[4], s[2]))
-                rows[chosen[2]]["spans"].append((last, point, chosen[3], chosen[4]))
-            active.difference_update(ends)
-            active.update(starts)
-            last = point
+            key = (air["id"], p)
+            events[left][1].append((key, share, estimated))
+            events[right][0].append(key)
+
+    # A station has one timeline. When two candidate airings disagree about the
+    # episode or the active people, leave the overlap unassigned for everybody.
+    active = {}
+    previous = None
+    for point, (ends, starts) in sorted(events.items()):
+        by_airing = defaultdict(dict)
+        for (airing, person), timing in active.items():
+            by_airing[airing][person] = timing
+        if by_airing:
+            identity = {(records["airing"][airing]["episode"],
+                         frozenset((p, timing[0]) for p, timing in people.items()))
+                        for airing, people in by_airing.items()}
+            if len(identity) == 1:
+                canonical = min(by_airing, key=lambda a: (records["airing"][a]["kind"] != "first", a))
+                for person, (share, _) in by_airing[canonical].items():
+                    estimated = any(people[person][1] for people in by_airing.values())
+                    rows[canonical, person]["spans"].append((previous, point, share, estimated))
+        for key in ends:
+            del active[key]
+        for key, share, estimated in starts:
+            active[key] = (share, estimated)
+        previous = point
     return sorted(rows.values(), key=lambda r: (r["airing"], r["person"]))
 
 

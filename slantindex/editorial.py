@@ -120,7 +120,25 @@ def write_pack(db, pack, *, allow_identifiable=False):
     require(db.in_transaction, "Editorial writes need an active transaction")
     mode = pack["mode"]
     require(mode in ("demo","observed"), "Unknown collection mode")
-    require(mode == "demo" or allow_identifiable, "An operator privacy decision is required")
+    if mode == "observed":
+        decision = pack.get("privacyDecision") or {}
+        required = ("reference", "controller", "purpose", "lawfulBasis", "retention", "reviewer")
+        require(allow_identifiable and all(isinstance(decision.get(k), str) and decision[k].strip()
+                                           for k in required), "A documented operator privacy decision is required")
+        for assessment in pack.get("assessment", []):
+            if assessment.get("withdrawn"):
+                continue
+            entities = {row["id"]: row for row in pack.get("entity", [])}
+            subject = assessment["subject"]
+            if subject not in entities:
+                saved = db.execute("SELECT document FROM current_record WHERE kind='entity' AND id=?", (subject,)).fetchone()
+                require(saved, "Unknown assessment subject")
+                entity = json.loads(saved[0])
+            else:
+                entity = entities[subject]
+            if entity["type"] == "person":
+                require(assessment.get("personalDecisionReference") and decision.get("sensitiveBasis"),
+                        "Missing documented decision for identifiable scoring")
     db.execute("INSERT OR IGNORE INTO collection VALUES (1,?)", (mode,))
     require(db.execute("SELECT mode FROM collection").fetchone()[0] == mode, "Mixed collections")
     for kind in KINDS:

@@ -91,6 +91,8 @@ class ReleaseBoundaries(unittest.TestCase):
         pack = demo_pack(LAST)
         # Fictional records with valid external evidence exercise the observed export in isolation.
         pack["mode"] = "observed"
+        pack["privacyDecision"] = {key: "synthetic verification" for key in
+            ("reference","controller","purpose","lawfulBasis","retention","reviewer","sensitiveBasis")}
         url = "https://example.org/fixture"
         for item in pack["episode"] + pack["airing"]:
             item["source"] = url
@@ -99,6 +101,7 @@ class ReleaseBoundaries(unittest.TestCase):
                 credit["source"] = url
         for assessment in pack["assessment"]:
             assessment["evidence"]["url"] = url
+            assessment["personalDecisionReference"] = "fixture private decision"
         with closing(connect(":memory:")) as db:
             import_pack(db, pack, allow_identifiable=True)
             with self.assertRaisesRegex(ValueError, "Missing publication approval"):
@@ -124,6 +127,22 @@ class ReleaseBoundaries(unittest.TestCase):
                         m = selected["summary"]["axes"][axis]["time"]
                         self.assertEqual(m["index"], point[axis])
                         self.assertEqual(m["index"] is not None, complete)
+
+    def test_withdrawal_and_older_import_cannot_republish_a_name(self):
+        policy = {key: "synthetic" for key in ("reference","controller","purpose","lawfulBasis","retention","reviewer")}
+        entity = dict(id="person", revision=1, type="person", name="SYNTHETIC-WITHDRAWN-MARKER")
+        pack = {"mode":"observed", "entity":[entity], "privacyDecision":policy}
+        with closing(connect(":memory:")) as db:
+            with self.assertRaisesRegex(ValueError, "documented operator"):
+                import_pack(db, dict(pack, privacyDecision={}), allow_identifiable=True)
+            import_pack(db, pack, allow_identifiable=True)
+            with self.assertRaisesRegex(ValueError, "publication approval"):
+                release.build(db, LAST, "observed", self.root)
+            import_pack(db, dict(pack,entity=[dict(entity,revision=2,withdrawn=True)]), allow_identifiable=True)
+            import_pack(db, pack, allow_identifiable=True)
+            public = release.build(db, LAST, "observed", self.root)
+            self.assertNotIn(entity["name"], json.dumps(public, default=release.json_value))
+            self.assertNotIn("osoba/person", public["views"])
 
     def test_deployment_rejects_stale_html_css_and_data(self):
         (self.root / "_astro").mkdir()
