@@ -1,27 +1,95 @@
-name: Read monthly interview schedule
+name: Capture actual detail pages
 on:
   push:
     branches: [review/pr-2-screens-cbda54a]
 permissions:
+  actions: read
   contents: read
 jobs:
-  collect:
+  screenshots:
     runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [observed, demo]
+    env:
+      MODE: ${{ matrix.mode }}
     steps:
-      - name: Inspect public interview slots
+      - uses: actions/download-artifact@v4
+        with:
+          name: slantindex-${{ matrix.mode }}
+          path: dist
+          run-id: 46182948282
+          github-token: ${{ github.token }}
+      - run: pip install playwright==1.55.0 pillow
+      - name: Follow dashboard links in Chrome
         run: |
           python - <<'PY'
-          import urllib.request,xml.etree.ElementTree as ET,json,base64,zlib,email.utils
-          from datetime import date
-          items=[]
-          for show,uid in [('Interview Plus','1235fcbc-baa9-3656-9488-857fca2eb987'),('Osobnost Plus','ad21758a-b517-328e-9bb0-2a2e2819f0b5'),('Pro a proti','0bc5da25-f081-33b6-94a3-3181435cc0a0')]:
-              feed='https://api.mujrozhlas.cz/rss/podcast/'+uid+'.rss'
-              with urllib.request.urlopen(feed,timeout=40) as res: root=ET.parse(res)
-              for row in root.findall('.//item'):
-                  day=email.utils.parsedate_to_datetime(row.findtext('pubDate')).date()
-                  if date(2026,10,22)<=day<=date(2026,11,28):
-                      items.append([show,str(day),*[row.findtext(k) for k in ['title','link','guid','description','{http://www.itunes.com/dtds/podcast-1.0.dtd}duration']]])
-          print('Count',len(items))
-          b=base64.b64encode(zlib.compress(json.dumps(items,ensure_ascii=False).encode())).decode()
-          for i in range(0,len(b),900):print('FEEDROWS',i,b[i:i+900])
+          from playwright.sync_api import sync_playwright
+          from functools import partial
+          from pathlib import Path
+          from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+          from threading import Thread
+          from PIL import Image
+          import base64, io, os
+          mode=os.environ['MODE']
+          class Silent(SimpleHTTPRequestHandler):
+              def log_message(self,*args): pass
+          server=ThreadingHTTPServer(('127.0.0.1',0),partial(Silent,directory='dist'))
+          Thread(target=server.serve_forever,daemon=True).start()
+          base=f'http://127.0.0.1:{server.server_port}'
+          with sync_playwright() as pw:
+              browser=pw.chromium.launch(channel='chrome')
+              page=browser.new_page(viewport={'width':1140,'height':750},device_scale_factor=1)
+              page.set_default_timeout(6000)
+              def snap(name, target=None,pad=18):
+                  if target:
+                      target.evaluate('(el,pad)=>window.scrollBy(0,el.getBoundingClientRect().top-pad)',pad)
+                  raw=page.screenshot(animations='disabled')
+                  img=Image.open(io.BytesIO(raw))
+                  buf=io.BytesIO()
+                  img.convert("RGB").save(buf,"WEBP",lossless=True,method=4)
+                  data=base64.b64encode(buf.getvalue()).decode()
+                  for i in range(0,len(data),900):
+                      print('PIC',name,i,data[i:i+900])
+                  print('CAPTURED',name,page.url.removeprefix(base))
+              page.goto(base)
+              if mode=='observed':
+                  overview=page.get_by_role('heading',name='Pořady ve sledovaném období')
+                  snap('01-porady',overview)
+                  page.get_by_role('link',name='ANO',exact=True).click()
+                  assert page.locator('#org-ano').get_attribute('open') is not None
+                  snap('02-organizace',page.locator('#organizace h2'))
+                  panel=page.locator('#org-ano')
+                  panel.get_by_role('link',name='Pro a proti · Výběr předsedy ÚOHS').click()
+                  ep=page.locator('details:target')
+                  assert ep.get_attribute('open') is not None
+                  snap('03-epizoda',ep,45)
+                  page.get_by_role('link',name='Instituce',exact=True).click()
+                  page.get_by_role('link',name='Asociace pro mezinárodní otázky (AMO)',exact=True).click()
+                  snap('04-instituce',page.locator('#amo'))
+              else:
+                  page.get_by_role('link',name='Detail · Ekonomická osa').click()
+                  graph=page.locator('#detail-economic')
+                  graph.locator('summary').filter(has_text='Počty, nejistota a epizodní vážení').click()
+                  snap('05-skore',graph)
+                  graph.locator('a[href="#economic-bin--1"]').click()
+                  box=page.locator('#economic-bin--1')
+                  snap('06-minuty',box,20)
+                  box.locator('a[href^="/vysilani/"]').first.click()
+                  person=page.locator('article:target')
+                  snap('07-ucast',person,45)
+                  person.get_by_role('link',name='Podklad pro skóre').first.click()
+                  snap('08-doklad')
+                  page.get_by_role('link',name='Přehled stanice').click()
+                  page.locator('.directory-grid a[href^="/porad/"]').first.click()
+                  snap('09-porad',page.locator('h1'),58)
+                  voices=page.locator('.rank a')
+                  snap('10-poradi',page.locator('h2').filter(has_text='Doložené hlasy'))
+                  voices.first.click()
+                  snap('11-osoba',page.locator('h1'),58)
+                  page.get_by_role('link',name='Přehled stanice').click()
+                  page.locator('.history svg a').last.click(force=True)
+                  snap('12-obdobi')
+              browser.close()
           PY
