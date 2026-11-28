@@ -1,0 +1,65 @@
+name: Verify released public pages and private receipt
+on:
+  push:
+    branches: ['pages-check/**']
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright==1.55.0 pillow && python -m playwright install chromium
+      - name: Wait for both verified snapshots
+        run: |
+          for i in {1..80}; do
+            if curl -fsS https://slantindex-plus.pages.dev/data.json | jq -e '(.archive | length) == 819' >/dev/null && curl -fsS https://slantindex-plus-demo.pages.dev/summary.json | jq -e '.mode == "demo"' >/dev/null; then exit 0; fi
+            sleep 5
+          done
+          exit 1
+      - run: python scripts/browser_check.py . --url https://slantindex-plus.pages.dev
+      - run: python scripts/browser_check.py . --url https://slantindex-plus-demo.pages.dev
+      - name: Compare published data and HTML
+        run: |
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          from pathlib import Path
+          from PIL import Image
+          import base64,io
+          with sync_playwright() as p:
+              browser=p.chromium.launch()
+              for host, mode in [('slantindex-plus','observed'),('slantindex-plus-demo','demo')]:
+                  page=browser.new_page()
+                  assert page.goto('https://'+host+'.pages.dev/').ok
+                  read=lambda u:page.evaluate('async u => (await fetch(u)).json()',u)
+                  data,small=read('/data.json'),read('/summary.json')
+                  guide=page.evaluate("async () => (await fetch('/llms.txt')).text()")
+                  assert small['mode']==data['mode']==mode and data['last'] in guide and data['first'] in guide
+                  assert (mode=='demo')==('Modelová ukázka' in guide)
+                  assert small['schedule']['slots']==data['slots']
+                  assert small['axes']['economic']['index']==data['views']['prehled']['filters']['externi']['summary']['axes']['economic']['time']['index']
+                  assert page.evaluate("async () => new TextDecoder().decode((await (await fetch('/slantindex.sqlite')).arrayBuffer()).slice(0,15))")=='SQLite format 3'
+                  if mode=='observed':
+                      assert (data['recovered'],data['slots'],len(data['archive']))==(30,2594,819)
+                      assert data['emptyTrends']['90'][0]['days']==90
+                      assert small['auditedSample']['estimatedMinutes']==8960
+                      assert all(row['coverage']==0 and row['index'] is None for row in small['axes'].values())
+                      print('LIVE EDITION',small['period'],small['auditedSample'],small['matched'])
+                  page.close()
+              browser.close()
+          for width in (390,1280):
+              image=Image.open(Path('build/screenshots')/f'observed-{width}.png').convert('RGB')
+              image.thumbnail((760,840))
+              b=io.BytesIO()
+              image.save(b,format='JPEG',quality=65)
+              print('PAGE_IMAGE',width,base64.b64encode(b.getvalue()).decode())
+          PY
+      - run: python scripts/check_intake.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: published-screenshots
+          path: build/screenshots
