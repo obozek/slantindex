@@ -9,6 +9,7 @@ import tempfile
 
 from .analysis import contributions, public_measure, summarize, window_rows
 from .archive import connect, dates, snapshot
+from .broadcasts import observed_broadcasts
 from .demo import demo_pack
 from .editorial import AXES, FILTERS, catalog, import_pack, require
 from .schedule import PRAGUE, STATION, day_bounds, source_url
@@ -146,6 +147,7 @@ def build(db, last, mode, monthly):
                 repeats=sum(d["repeatSlots"] for d in available) if available else None,
                 coveredSeconds=sum(d["coveredSeconds"] for d in available) if available else None,
                 knownBroadcasts=len(active_airings),views=views,records=public,
+                broadcasts=observed_broadcasts(ROOT/"data/research/broadcasts", first, last) if mode=="observed" else [],
                 institutions=json.loads((ROOT/"data/research/institutions.json").read_text()) if mode=="observed" else [],
                 ledger={r["airing"]+"/"+r["person"]:dict(axes=r["axes"], roles=r["roles"],
                         seconds=sum((Fraction(b-a,n) for a,b,n,e in r["spans"]), Fraction()),

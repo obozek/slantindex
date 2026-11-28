@@ -1,6 +1,6 @@
 # SlantIndex
 
-SlantIndex studies who gets airtime on Czech Radio Plus. The first working slice measures schedule coverage. It imports planned broadcasts into SQLite, precomputes daily counts and renders a static site for Cloudflare.
+SlantIndex studies who gets airtime on Czech Radio Plus. The site pairs the station schedule with archived recordings, documents organizational appearances and publishes indices when the evidence meets the methodology.
 
 [Architecture](ARCHITECTURE.md) · [Product design](DESIGN.md) · [Archive pilot](docs/archive-pilot.md) · [Methodology](METHODOLOGY.md) · [Testing](TESTING.md)
 
@@ -22,6 +22,8 @@ npm install
 npm run build
 npm run preview
 ```
+
+For 29 October to 27 November 2026, the [broadcast baseline](docs/broadcast-baseline.md) matches all 220 scheduled slots across three interview shows to 70 recordings. The public site lists each match and its sources at `/porady/`.
 
 The observed snapshot ends on the newest completed day in the versioned archive. The date range appears on the dashboard. The institution directory at `/instituce/` links five editorially selected organizations to their own work and to dated examples from the broadcaster. These examples establish a guest's published affiliation. Calculating airtime and political scores requires separate broadcast and assessment evidence. For the labelled synthetic example, follow the demo export and matching Astro build command in [TESTING.md](TESTING.md).
 

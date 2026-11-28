@@ -1,5 +1,6 @@
 ---
 import {data, number, dateText, axes, axisName, ends, signed, name, entityUrl, viewUrl, filters, kinds} from "../lib/data";
+import {anchor, organizations as broadcastOrgs, shows as broadcastShows, slotCount} from "../lib/broadcasts";
 import {institutionRows} from "../lib/institutions";
 import Layout from "./Layout.astro";
 import Dial from "./Dial.astro";
@@ -46,21 +47,28 @@ const examples = data.institutions.map(profile => profile.example)
   </article>;
 })}</div>
 {selected.trend && <Trend points={selected.trend} scope={slug} filter={filter}/>}
+{station && data.broadcasts.length > 0 && filter === "externi" && <section class="breakdown">
+<div class="sectionHeading"><h2>Pořady ve sledovaném období</h2><a href="/porady/">Díly a nahrávky ↗</a></div>
+<p>{data.broadcasts.length} různých dílů ve {slotCount(data.broadcasts)} vysílacích termínech podle programu ČRo.</p>
+<ul class="source-list">{broadcastShows.map(([show, entries]) => <li><a href={"/porady/#"+anchor(show)}>{show}</a><small>Různé díly: {entries.length} · Termíny v programu: {slotCount(entries)}</small></li>)}</ul>
+<h3>Nejčastěji doložené organizace v těchto pořadech</h3>
+<table><thead><tr><th>Organizace hosta</th><th>Různé díly</th><th>Termíny v programu</th></tr></thead><tbody>{broadcastOrgs.slice(0,5).map(org => <tr><th><a href={"/porady/#org-"+anchor(org.name)}>{org.name}</a></th><td>{org.episodes.length}</td><td>{org.slots}</td></tr>)}</tbody></table>
+<a href="/porady/#organizace">Všechny doložené organizace ↗</a></section>}
 {station && <>
 <section class="breakdown"><div class="sectionHeading"><h2>Instituce a think-tanky</h2>
 {data.institutions.length>0 && <a href="/instituce/">Profily institucí ↗</a>}</div>
 <p>{hasCounts ? "Počet doložených vysílání se zástupcem organizace v tomto období. Více zástupců ve stejném vysílání počítáme jednou. Ukazatele zachycují hodnocení instituce ke konci období." :
-"U těchto organizací máme zdroje a rozhovory z archivu. Pro sestavení pořadí zatím chybí ověřené údaje o účasti."}</p>
+"Výběr výzkumných a profesních organizací s odkazy na jejich práci a vystoupení v archivu ČRo."}</p>
 <ul class="organizations">{organizations.map(row => <li><div class="org-name"><a href={row.href}>{row.name}</a>
 {hasCounts && <small>{number(row.count)} doložených vysílání</small>}</div><InstitutionMarks id={row.id}/></li>)}</ul>
 </section>
-<section class="breakdown"><h2>Pořady a redaktoři</h2>
+{(directories.length > 0 || !data.broadcasts.length) && <section class="breakdown"><h2>Pořady a redaktoři</h2>
 {directories.length ? <div class="directory-grid">
 {directories.map(({label, entries}) =>
   <div><h3>{label}</h3><ul>{entries.map(([key,v]) => <li><a href={viewUrl(key)}>{v.title}</a></li>)}</ul></div>)}</div> :
 <><p>Ověřené odkazy na pořady ve sledovaném období. Profily redaktorů se zobrazí po ověření moderovaných vysílání.</p>
 <ul class="source-list">{examples.map(example=><li><a href={example.url}>{example.show} · {example.topic} ↗</a><small>{dateText(example.date)}</small></li>)}</ul></>}
-</section></>}
+</section>}</>}
 {!station && <section><h2>{view.kind==="journalist"?"Hosté v pořadech":"Doložené hlasy"}</h2>
 {summary.voices.length ? <ol class="rank">{summary.voices.map(([p,seconds])=><li><a href={entityUrl(p)}>{name(p)}</a>
 <meter aria-label="Podíl započteného času" value={seconds} max={summary.seconds||1}></meter><b>{number(seconds/60)} min</b></li>)}</ol> : <p>Pro toto období zatím chybí doložené příspěvky.</p>}
