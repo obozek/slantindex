@@ -29,6 +29,14 @@ jobs:
             LAST=${range#*_}
           fi
           python3 -m slantindex.history --from "$FIRST" --to "$LAST" --out build/months
+      - name: Print non-personal monthly counts
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import json, pathlib
+          for path in sorted(pathlib.Path("build/months").glob("*.json")):
+              print("MONTH " + json.dumps({d:v["counts"] for d,v in json.loads(path.read_text()).items()},separators=(",",":")))
+          PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
