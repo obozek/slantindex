@@ -11,27 +11,17 @@ jobs:
       - name: Inspect public interview slots
         run: |
           python - <<'PY'
-          import base64,datetime,json,urllib.request,time,zlib
-          rows=[]
-          for i in range(30):
-              day=datetime.date(2026,10,29)+datetime.timedelta(days=i)
-              url=f'https://api.rozhlas.cz/data/v2/schedule/day/{day:%Y/%m/%d}/plus.json'
-              for attempt in range(4):
-                  try:
-                      req=urllib.request.Request(url,headers={'User-Agent':'SlantIndex archive research/1'})
-                      with urllib.request.urlopen(req,timeout=30) as response: items=json.load(response)['data']
-                      break
-                  except OSError:
-                      if attempt==3: raise
-                      time.sleep(2**attempt)
-              for row in items:
-                  label=(row.get('edition') or {}).get('title','') or (row.get('edition') or {}).get('name','')
-                  if i==0 and len(rows)==0 and 'Interview Plus' in json.dumps(row,ensure_ascii=False):
-                      print('SAMPLE',str(row)[:5500])
-                  if label in ('Interview Plus','Osobnost Plus','Pro a proti') or row.get('title') in ('Interview Plus','Osobnost Plus','Pro a proti'):
-                      rows.append(row)
-              time.sleep(.2)
-          print('Rows',len(rows))
-          b=base64.b64encode(zlib.compress(json.dumps(rows,ensure_ascii=False).encode())).decode()
-          for i in range(0,len(b),900): print('MONTHROWS',i,b[i:i+900])
+          import urllib.request,xml.etree.ElementTree as ET,json,base64,zlib,email.utils
+          from datetime import date
+          items=[]
+          for show,uid in [('Interview Plus','1235fcbc-baa9-3656-9488-857fca2eb987'),('Osobnost Plus','ad21758a-b517-328e-9bb0-2a2e2819f0b5'),('Pro a proti','0bc5da25-f081-33b6-94a3-3181435cc0a0')]:
+              feed='https://api.mujrozhlas.cz/rss/podcast/'+uid+'.rss'
+              with urllib.request.urlopen(feed,timeout=40) as res: root=ET.parse(res)
+              for row in root.findall('.//item'):
+                  day=email.utils.parsedate_to_datetime(row.findtext('pubDate')).date()
+                  if date(2026,10,22)<=day<=date(2026,11,28):
+                      items.append([show,str(day),*[row.findtext(k) for k in ['title','link','guid','description','{http://www.itunes.com/dtds/podcast-1.0.dtd}duration']]])
+          print('Count',len(items))
+          b=base64.b64encode(zlib.compress(json.dumps(items,ensure_ascii=False).encode())).decode()
+          for i in range(0,len(b),900):print('FEEDROWS',i,b[i:i+900])
           PY
