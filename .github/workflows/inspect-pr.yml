@@ -1,123 +1,29 @@
-name: Capture actual detail pages
+name: Audit monthly station programmes
 on:
   push:
     branches: [review/pr-2-screens-cbda54a]
 permissions:
-  actions: read
   contents: read
 jobs:
-  screenshots:
+  archive:
     runs-on: ubuntu-24.04
-    strategy:
-      fail-fast: false
-      matrix:
-        mode: [observed]
-    env:
-      MODE: ${{ matrix.mode }}
     steps:
-      - uses: actions/download-artifact@v4
-        with:
-          name: slantindex-${{ matrix.mode }}
-          path: dist
-          run-id: 46182948282
-          github-token: ${{ github.token }}
-      - run: pip install playwright==1.55.0 pillow
-      - name: Follow dashboard links in Chrome
+      - name: Read all Czech Radio station metadata
         run: |
           python - <<'PY'
-          from playwright.sync_api import sync_playwright
-          from functools import partial
-          from pathlib import Path
-          from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
-          from threading import Thread
-          from PIL import Image
-          import base64, io, os
-          mode=os.environ['MODE']
-          class Silent(SimpleHTTPRequestHandler):
-              def log_message(self,*args): pass
-          server=ThreadingHTTPServer(('127.0.0.1',0),partial(Silent,directory='dist'))
-          Thread(target=server.serve_forever,daemon=True).start()
-          base=f'http://127.0.0.1:{server.server_port}'
-          with sync_playwright() as pw:
-              browser=pw.chromium.launch(channel='chrome')
-              page=browser.new_page(viewport={'width':1140,'height':750},device_scale_factor=1)
-              page.set_default_timeout(6000)
-              def snap(name, target=None,pad=18):
-                  if target:
-                      target.evaluate('(el,pad)=>window.scrollBy(0,el.getBoundingClientRect().top-pad)',pad)
-                  raw=page.screenshot(animations='disabled')
-                  img=Image.open(io.BytesIO(raw))
-                  buf=io.BytesIO()
-                  img.convert("RGB").save(buf,"WEBP",lossless=True,method=4)
-                  data=base64.b64encode(buf.getvalue()).decode()
-                  for i in range(0,len(data),900):
-                      print('PIC',name,i,data[i:i+900])
-                  print('CAPTURED',name,page.url.removeprefix(base))
-              page.goto(base)
-              if mode=='observed':
-                  overview=page.get_by_role('heading',name='Pořady ve sledovaném období')
-                  snap('01-porady',overview)
-                  page.get_by_role('link',name='ANO',exact=True).click()
-                  assert page.locator('#org-ano').get_attribute('open') is not None
-                  snap('02-organizace',page.locator('#organizace h2'))
-                  panel=page.locator('#org-ano')
-                  panel.get_by_role('link',name='Pro a proti · Výběr předsedy ÚOHS').click()
-                  ep=page.locator('details:target')
-                  ep.locator('summary').wait_for()
-                  page.wait_for_timeout(300)
-                  if not ep.evaluate('(el)=>el.open'): ep.locator('summary').click()
-                  page.wait_for_function('document.querySelector(\'details:target\').open')
-                  snap('03-epizoda',ep,45)
-                  page.get_by_role('link',name='Instituce',exact=True).click()
-                  page.get_by_role('link',name='Asociace pro mezinárodní otázky (AMO)',exact=True).click()
-                  snap('04-instituce',page.locator('#amo'))
-              else:
-                  page.get_by_role('link',name='Detail · Ekonomická osa').click()
-                  graph=page.locator('#detail-economic')
-                  graph.locator('summary').filter(has_text='Počty, nejistota a epizodní vážení').click()
-                  snap('05-skore',graph)
-                  graph.locator('a[href="#economic-bin--1"]').click()
-                  box=page.locator('#economic-bin--1')
-                  snap('06-minuty',box,20)
-                  box.locator('a[href^="/vysilani/"]').first.click()
-                  person=page.locator('article:target')
-                  snap('07-ucast',person,45)
-                  person.get_by_role('link',name='Podklad pro skóre').first.click()
-                  snap('08-doklad')
-                  page.get_by_role('link',name='Přehled stanice').click()
-                  page.locator('.directory-grid a[href^="/porad/"]').first.click()
-                  snap('09-porad',page.locator('h1'),58)
-                  voices=page.locator('.rank a')
-                  snap('10-poradi',page.locator('h2').filter(has_text='Doložené hlasy'))
-                  voices.first.click()
-                  snap('11-osoba',page.locator('h1'),58)
-                  page.get_by_role('link',name='Přehled stanice').click()
-                  page.locator('.history svg a').last.click(force=True)
-                  snap('12-obdobi')
-              browser.close()
-          PY
-      - name: Read public station schedule fields for the monthly database
-        run: |
-          python - <<'PY'
-          import json,gzip,base64,datetime,urllib.request,time
-          result={}
-          for i in range(30):
-              day=datetime.date(2026,10,29)+datetime.timedelta(days=i)
+          import json,urllib.request as u,gzip,base64,time,datetime as dt
+          from concurrent.futures import ThreadPoolExecutor
+          def pull(day):
               url=f'https://api.rozhlas.cz/data/v2/schedule/day/{day:%Y/%m/%d}/plus.json'
-              for try_no in range(4):
+              for i in range(4):
                   try:
-                      with urllib.request.urlopen(url,timeout=30) as f: rows=json.load(f)['data']
-                      break
+                      with u.urlopen(url,timeout=25) as f:rows=json.load(f)['data']
+                      return str(day),rows
                   except OSError:
-                      if try_no==3:raise
-                      time.sleep(1+try_no)
-              result[str(day)]=[{k:item.get(k) for k in ('id','title','since','till','description','repetition')} for item in rows if item['title'] in ('Dvacet minut Radiožurnálu','Řečí peněz','Jak to vidí...','Hovory','Názory a argumenty')]
-          import xml.etree.ElementTree as ET,email.utils
-          feeds={}
-          for name,uid in [('Dvacet minut Radiožurnálu','5734245c-946d-3b10-9bfb-d295580f3752'),('Řečí peněz','63761799-2285-3e98-87ad-b8195caee670'),('Jak to vidí...','40320ba0-7431-3f00-ab27-d5e6480106a8'),('Hovory','49ed63aa-a811-3386-8b95-f9e5da4e42f5'),('Názory a argumenty','f4133d64-ccb2-30e7-a70f-23e9c54d8e76')]:
-              root=ET.parse(urllib.request.urlopen('https://api.mujrozhlas.cz/rss/podcast/'+uid+'.rss',timeout=40))
-              feeds[name]=[[str(email.utils.parsedate_to_datetime(item.findtext('pubDate')).date()),item.findtext('title'),item.findtext('link'),item.findtext('description').split('<br><br>')[0]] for item in root.findall('.//item') if '2026-10-22'<=str(email.utils.parsedate_to_datetime(item.findtext('pubDate')).date())<='2026-11-27']
-          result={'schedule':result,'feeds':feeds}
-          val=base64.b64encode(gzip.compress(json.dumps(result).encode())).decode()
-          for i in range(0,len(val),900):print('MONTH',i,val[i:i+900])
+                      if i==3:raise
+                      time.sleep(i+1)
+          days=[dt.date(2026,10,29)+dt.timedelta(days=i) for i in range(30)]
+          with ThreadPoolExecutor(3) as pool: data=dict(pool.map(pull,days))
+          val=base64.b64encode(gzip.compress(json.dumps(data,ensure_ascii=False).encode())).decode()
+          for i in range(0,len(val),900): print('FULL',i,val[i:i+900])
           PY
