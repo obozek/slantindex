@@ -1,6 +1,6 @@
 # Podklady za 29. října až 27. listopadu 2026
 
-Denní program ČRo Plus obsahuje 2 594 položek ve 30 pražských dnech. [Katalog nahrávek](../data/research/broadcasts/) spojuje 341 různých dílů se 786 termíny. U 192 dílů a 498 termínů evidujeme externího hosta či komentátora. Ve 19 pořadech jde celkem o 211 různých lidí a 12 667 odhadovaných minut. Čas v pořadu s nedoloženým složením panelu či délkou příspěvku zůstává nepřidělený.
+Denní program ČRo Plus obsahuje 2 594 položek ve 30 pražských dnech. [Katalog nahrávek](../data/research/broadcasts/) spojuje 385 různých dílů s 960 termíny. U 192 dílů a 498 termínů evidujeme externího hosta či komentátora. Ve 19 pořadech jde celkem o 211 různých lidí a 12 667 odhadovaných minut. Čas v pořadu s nedoloženým složením panelu či délkou příspěvku zůstává nepřidělený.
 
 | Ukazatel | Ekonomická osa | Kulturní osa |
 | --- | ---: | ---: |
@@ -33,3 +33,11 @@ SELECT name, score FROM axis;
 ## Hlavní zprávy
 
 Ke všem 45 publicistickým blokům Hlavních zpráv v programu Plusu je přiřazena nahrávka. U každé najdete také stránku Radiožurnálu, kde redakce uvádí hosty a jejich role. Rozhoduje datum a polední či podvečerní vydání. Vydání z 29. října má v podcastovém katalogu další obecnou položku pro tutéž hodinu; v programu ji počítáme jednou. Počet organizací se opírá o představení hostů. V položce s několika po sobě jdoucími rozhovory zůstává délka každého bez ověření hranic nepřidělená. [Všech 45 vazeb mezi termínem, nahrávkou a zdrojem obsazení](../data/research/broadcasts/2026-10-29_2026-11-27_zpravodajstvi.json)
+
+## Komentáře a další dokumentované pořady
+
+U Názorů a argumentů se podařilo přiřadit nahrávku ke všem 133 termínům. Jde o 30 různých vydání. Do začátku okna spadají i dvě noční reprízy z 28. října. K vydání jsme připojili opakování se shodnou programovou anotací až do dalšího nového dílu. Kde se během víkendu opakuje stejné obecné znění, rozlišuje vydání datum nové relace, moderátor a pořadí repríz. Za samostatný díl nepočítáme každý úryvek, který má ČRo ve svém podcastovém kanálu. Bez ověřených délek jednotlivých komentářů ani redakčních rolí se celé vydání nepřipisuje jedné osobě.
+
+Stejný katalog zahrnuje také všechna čtyři týdenní vydání Týdne Plus a Světa ve 20 minutách a šest očíslovaných dílů rozhlasové dokumentární série. [Vydání, termíny a nahrávky](../data/research/broadcasts/2026-10-29_2026-11-27_publicistika.json)
+
+Profily PAQ Research, Centra veřejných financí a IDEA odkazují na společně vydanou daňovou reformu. Doložené účasti každé ze tří institucí se počítají zvlášť. Díl Hlavních zpráv z 27. listopadu představuje hosta konkrétně za Centrum veřejných financí při IES FSV UK. Případný postoj centra proto nepřevádíme na celou univerzitu. [Společná publikace](https://idea.cerge-ei.cz/zpravy/chytrejsi-dane-navrh-reformy-pro-odolne-a-prosperujici-cesko) · [Obsazení vysílání](https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620)

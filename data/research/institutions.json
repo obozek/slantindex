@@ -7,7 +7,12 @@
     "about": "https://amo.cz/temata",
     "finding": "V říjnu 2026 vydala rozbor toho, jak českou zahraniční politiku utvářejí vláda, prezident, opozice, státní správa a soukromý sektor. Sleduje mimo jiné vztah k Ukrajině, EU a NATO.",
     "publication": "https://amo.cz/publikace/reading-the-map-actors-motives-and-trajectories-in-czech-foreign-policy",
-    "example": {"date": "2026-11-27", "show": "Osobnost Plus", "topic": "Podpora Ukrajiny a bezpečnost Evropy", "url": "https://plus.rozhlas.cz/osud-evropy-je-spojeny-s-ukrajinou-kdyz-nezastavime-rusko-neobstojime-ani-jinak-9659485"}
+    "example": {
+      "date": "2026-11-27",
+      "show": "Osobnost Plus",
+      "topic": "Podpora Ukrajiny a bezpečnost Evropy",
+      "url": "https://plus.rozhlas.cz/osud-evropy-je-spojeny-s-ukrajinou-kdyz-nezastavime-rusko-neobstojime-ani-jinak-9659485"
+    }
   },
   {
     "id": "asz-cr",
@@ -17,7 +22,12 @@
     "about": "https://www.asz.cz/o-asz/",
     "finding": "K návrhu povinně oznamovat prodej půdy asociace zveřejnila rozhovor se svým předsedou. Upozornil, že samotná informace o prodeji menší farmě nepomůže přeplatit větší podnik.",
     "publication": "https://www.asz.cz/clanek/16901/sebestyan-chce-zavest-hlaseni-prodeje-pudy-vetsi-podniky-nas-stejne-preplati-rika-sef-asociace-farmaru/",
-    "example": {"date": "2026-11-02", "show": "Interview Plus", "topic": "Předkupní právo a oznamování prodeje zemědělské půdy", "url": "https://plus.rozhlas.cz/zemedelec-stefl-predkupni-pravo-najemcu-pudy-bylo-protiustavni-oznamovaci-9653872"}
+    "example": {
+      "date": "2026-11-02",
+      "show": "Interview Plus",
+      "topic": "Předkupní právo a oznamování prodeje zemědělské půdy",
+      "url": "https://plus.rozhlas.cz/zemedelec-stefl-predkupni-pravo-najemcu-pudy-bylo-protiustavni-oznamovaci-9653872"
+    }
   },
   {
     "id": "idea",
@@ -27,7 +37,12 @@
     "about": "https://idea.cerge-ei.cz/o-nas/",
     "finding": "Studie z listopadu 2024 vyčísluje dopad nedostatku míst v mateřských školách na veřejné rozpočty. Porovnává náklady na další místa s příjmy spojenými s návratem rodičů do práce.",
     "publication": "https://idea.cerge-ei.cz/studies/verejna-podpora-mist-ve-skolkach-se-stale-vyplati-analyza-vynosu-a-nakladu",
-    "example": {"date": "2026-04-09", "show": "Řečí peněz", "topic": "Kapacity středních škol a úloha rodiny při přijímacích zkouškách", "url": "https://plus.rozhlas.cz/zkousky-na-stredni-skoly-jsou-nastaveny-pro-deti-ktere-se-narodily-do-dobre-9608326"}
+    "example": {
+      "date": "2026-04-09",
+      "show": "Řečí peněz",
+      "topic": "Kapacity středních škol a úloha rodiny při přijímacích zkouškách",
+      "url": "https://plus.rozhlas.cz/zkousky-na-stredni-skoly-jsou-nastaveny-pro-deti-ktere-se-narodily-do-dobre-9608326"
+    }
   },
   {
     "id": "paq-research",
@@ -37,7 +52,18 @@
     "about": "https://www.paqresearch.cz/",
     "finding": "Společně s Centrem veřejných financí a IDEA navrhuje snížit zdanění práce a zvýšit výběr z majetku a spotřeby. Vůči roku 2024 vyčíslili autoři čistý přírůstek na 73 miliard Kč.",
     "publication": "https://chytrejsidane.cz/Studie_Chytrejsi_dane.pdf#page=51",
-    "example": {"date": "2020-02-17", "show": "Interview Plus", "topic": "Chudoba, exekuce a přístup ke vzdělání v regionech", "url": "https://plus.rozhlas.cz/chude-regiony-se-vylidnuji-lide-pracuji-na-cerno-noveho-kantora-tam-nedostanete-8149468"}
+    "example": {
+      "date": "2020-02-17",
+      "show": "Interview Plus",
+      "topic": "Chudoba, exekuce a přístup ke vzdělání v regionech",
+      "url": "https://plus.rozhlas.cz/chude-regiony-se-vylidnuji-lide-pracuji-na-cerno-noveho-kantora-tam-nedostanete-8149468"
+    },
+    "verification": {
+      "first": "2026-10-29",
+      "last": "2026-11-27",
+      "text": "V pořadu Život k nezaplacení jsme porovnali čtyři listopadové rozhovory s hodinovými záznamy obou stanic. Všechny čtyři zazněly ve středu po 11. hodině na Radiožurnálu. Ve stejných čtyřech hodinách na Plusu jsme je nenašli. Jiné časy tato kontrola nepokrývá.",
+      "source": "https://github.com/obozek/slantindex/blob/6e9bd42105189a2f6fd3bd0f3c8eb9199b2a9a2b/docs/paq-listopad.md"
+    }
   },
   {
     "id": "stem",
@@ -47,6 +73,71 @@
     "about": "https://www.stem.cz/?metodologie=standardni-model-stem-od-roku-2026",
     "finding": "V září 2026 se ústav ptal na fungování demokracie a výsledky srovnal s dřívějšími šetřeními. Zjištěné postoje patří dotazovaným lidem.",
     "publication": "https://www.stem.cz/pohled-ceske-verejnosti-na-fungovani-demokracie-se-rok-po-volbach-do-ps-mirne-zhorsil/",
-    "example": {"date": "2024-02-29", "show": "Interview Plus", "topic": "Jak Češi vnímají Evropu a členství v EU", "url": "https://plus.rozhlas.cz/evropska-unie-je-jedno-z-mala-temat-na-ktere-cesi-nejsou-experty-glosuje-9184990"}
+    "example": {
+      "date": "2024-02-29",
+      "show": "Interview Plus",
+      "topic": "Jak Češi vnímají Evropu a členství v EU",
+      "url": "https://plus.rozhlas.cz/evropska-unie-je-jedno-z-mala-temat-na-ktere-cesi-nejsou-experty-glosuje-9184990"
+    }
+  },
+  {
+    "id": "centrum-verejnych-financi",
+    "name": "Centrum veřejných financí",
+    "kind": "Ekonomické výzkumné centrum",
+    "description": "Centrum působí při Institutu ekonomických studií FSV UK. Zkoumá příjmy a výdaje veřejných rozpočtů i pravidla jejich sestavování.",
+    "about": "https://centrumverejnychfinanci.cz/o-nas/",
+    "finding": "Společně s PAQ Research a IDEA vydalo návrh, který přesouvá část zdanění z práce na majetek a spotřebu. Součástí modelu je také odhad celkové změny příjmů veřejných rozpočtů.",
+    "publication": "https://idea.cerge-ei.cz/zpravy/chytrejsi-dane-navrh-reformy-pro-odolne-a-prosperujici-cesko",
+    "example": {
+      "date": "2026-11-27",
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "topic": "Dopad navržené daně z rafinerií na rozpočet",
+      "url": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620"
+    }
+  },
+  {
+    "id": "europeum",
+    "name": "Institut pro evropskou politiku EUROPEUM",
+    "kind": "Výzkumný institut",
+    "description": "EUROPEUM se zabývá evropskou integrací a jejími důsledky pro Česko. Publikuje podklady k rozhodování o evropských politikách.",
+    "about": "https://www.europeum.org/",
+    "finding": "Ve studii o rozpočtu EU pro roky 2028–2034 její spoluautor Filip Křenek rozebírá s Josefem Bičem priority Česka a možné zdroje příjmů Unie.",
+    "publication": "https://www.europeum.org/wp-content/uploads/Doporuceni_28.3.2025.pdf",
+    "example": {
+      "date": "2026-11-27",
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "topic": "Spory o víceletý rozpočet Evropské unie",
+      "url": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531"
+    }
+  },
+  {
+    "id": "dtest",
+    "name": "dTest",
+    "kind": "Spotřebitelská organizace",
+    "description": "dTest se věnuje ochraně spotřebitelů. Poskytuje poradenství a připravuje vzdělávací materiály také pro obchodníky.",
+    "about": "https://www.dtest.cz/",
+    "finding": "V kurzu pro podnikatele vysvětluje, jak rozpoznat nekalé obchodní praktiky včetně zavádějících slev.",
+    "publication": "https://podnikatel.dtest.cz/vzdelavaci_kurzy/jak-se-vyhnout-nekalym-obchodnim-praktikam/",
+    "example": {
+      "date": "2026-11-27",
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "topic": "Zavádějící slevy v internetových obchodech",
+      "url": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531"
+    }
+  },
+  {
+    "id": "platforma-pro-socialni-bydleni",
+    "name": "Platforma pro sociální bydlení",
+    "kind": "Odborná a advokační platforma",
+    "description": "Platforma se zabývá bytovou nouzí, dostupností bydlení a nastavením veřejné podpory domácnostem.",
+    "about": "https://socialnibydleni.org/",
+    "finding": "Ve společném vyjádření z 5. listopadu 2026 popsala, jak výpočet uznatelných nákladů na bydlení ovlivňuje nájemníky v dražších městech a nízkopříjmové vlastníky.",
+    "publication": "https://socialnibydleni.org/aktuality/vladni-uprava-normativu-problemy-superdavky-nevyresila-rodinam-hrozi-ze-prijdou-o-bydleni-socialni-sluzby-kritizuji-rozbeh-davkove-reformy",
+    "example": {
+      "date": "2026-11-05",
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "topic": "Výpočet nákladů na bydlení v nové sociální dávce",
+      "url": "https://radiozurnal.rozhlas.cz/zmeny-ve-vypoctu-superdavky-deset-let-vezeni-pro-studentskeho-lidra-wonga-9654549"
+    }
   }
 ]

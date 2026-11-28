@@ -18,6 +18,42 @@
     ]
   },
   {
+    "organization": "Centrum veřejných financí",
+    "axis": "economic",
+    "proposedScore": 1,
+    "decision": "pending",
+    "since": "2025-09-11",
+    "evidence": {
+      "author": "PAQ Research, Centrum veřejných financí a IDEA při CERGE-EI",
+      "date": "2025-09-11",
+      "locator": "Chytřejší daně, s. 50, oddíl 1.5.4",
+      "quote": "o 73 mld. Kč navíc vůči roku 2024",
+      "url": "https://chytrejsidane.cz/Studie_Chytrejsi_dane.pdf#page=51"
+    },
+    "reason": "Instituce návrh spolu s dalšími dvěma organizacemi podepsala a společně publikovala. Návrh snižuje odvody z nízkých mezd a zvyšuje celkový výběr o přibližně jedno procento HDP proti roku 2024. Ekonomické +1 se vztahuje k tomuto návrhu. Podíl na studii nedokládá postoj celé univerzity ani jednotlivého hosta.",
+    "additionalSources": [
+      "https://idea.cerge-ei.cz/zpravy/chytrejsi-dane-navrh-reformy-pro-odolne-a-prosperujici-cesko"
+    ]
+  },
+  {
+    "organization": "Institut pro demokracii a ekonomickou analýzu (IDEA)",
+    "axis": "economic",
+    "proposedScore": 1,
+    "decision": "pending",
+    "since": "2025-09-11",
+    "evidence": {
+      "author": "PAQ Research, Centrum veřejných financí a IDEA při CERGE-EI",
+      "date": "2025-09-11",
+      "locator": "Chytřejší daně, s. 50, oddíl 1.5.4",
+      "quote": "o 73 mld. Kč navíc vůči roku 2024",
+      "url": "https://chytrejsidane.cz/Studie_Chytrejsi_dane.pdf#page=51"
+    },
+    "reason": "Instituce návrh spolu s dalšími dvěma organizacemi podepsala a společně publikovala. Návrh snižuje odvody z nízkých mezd a zvyšuje celkový výběr o přibližně jedno procento HDP proti roku 2024. Ekonomické +1 se vztahuje k tomuto návrhu. Podíl na studii nedokládá postoj celé univerzity ani jednotlivého hosta.",
+    "additionalSources": [
+      "https://idea.cerge-ei.cz/zpravy/chytrejsi-dane-navrh-reformy-pro-odolne-a-prosperujici-cesko"
+    ]
+  },
+  {
     "organization": "KDH",
     "axis": "cultural",
     "proposedScore": -1,
