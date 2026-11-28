@@ -41,3 +41,23 @@ U Názorů a argumentů se podařilo přiřadit nahrávku ke všem 133 termínů
 Stejný katalog zahrnuje také všechna čtyři týdenní vydání Týdne Plus a Světa ve 20 minutách a šest očíslovaných dílů rozhlasové dokumentární série. [Vydání, termíny a nahrávky](../data/research/broadcasts/2026-10-29_2026-11-27_publicistika.json)
 
 Profily PAQ Research, Centra veřejných financí a IDEA odkazují na společně vydanou daňovou reformu. Doložené účasti každé ze tří institucí se počítají zvlášť. Díl Hlavních zpráv z 27. listopadu představuje hosta konkrétně za Centrum veřejných financí při IES FSV UK. Případný postoj centra proto nepřevádíme na celou univerzitu. [Společná publikace](https://idea.cerge-ei.cz/zpravy/chytrejsi-dane-navrh-reformy-pro-odolne-a-prosperujici-cesko) · [Obsazení vysílání](https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620)
+
+## Rozhovory Ranního Plusu
+
+U devíti klipů z 16.–27. listopadu jsme ověřili účast 14 jmenovaných lidí podle doprovodných článků a popisků přehrávače ČRo. Zvuk každého klipu jsme porovnali s hodinovým záznamem Plusu. U pěti rozhovorů s jediným uvedeným hostem má každá osmivteřinová sonda od začátku až po poslední měřitelnou sekundu stejný posun. Dohromady jde o 43 minut a 40 sekund ověřeného rozhovoru včetně otázek.
+
+| Datum | Host | Souvislá shoda |
+| --- | --- | ---: |
+| 16. 11. | Jitka Uhrová | 8:38 |
+| 18. 11. | Radek Špicar | 11:24 |
+| 19. 11. | Petr Smejkal | 8:49 |
+| 26. 11. | Petr Zahradník | 7:29 |
+| 27. 11. | Aleš Kuda | 7:20 |
+
+Klip o ODS z 23. listopadu obsahuje střih. V čase 12:48 klipu přeskočí shoda v hodinovém záznamu z 21:04,6 na 33:48,3. U diskusí s více hlasy je třeba ještě doložit rozdělení mezi účastníky. Čas ve zvukovém souboru je relativní k jeho začátku. Před připsáním k programovému termínu je třeba ověřit jeho časovou polohu. Měsíční součty zatím tyto podklady nezahrnují.
+
+[Podklady pro všech devět klipů, zdroje, SHA-256 souborů a ověřené intervaly](../data/research/airtime/ranni-plus-audio-2026-11.json). Pro zopakování kontroly posledního rozhovoru stáhněte soubory z polí `clip` a `aircheck` a porovnejte je tímto příkazem. Výsledných 55 sond má posun +740,7 sekundy.
+
+```sh
+python3 scripts/compare_audio.py clip.mp3 aircheck.mp3 --anchors $(seq 0 8 432)
+```
