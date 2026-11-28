@@ -1,11 +1,8 @@
 ---
 import Layout from "../components/Layout.astro";
-import {data, dateText, timeText} from "../lib/data";
+import {axisName, data, dateText, timeText} from "../lib/data";
 import {anchor, organizations, shows, slotCount} from "../lib/broadcasts";
-const notes: Record<string, {axis:string; note:string; url:string}> = {
-  "ANO": {axis:"Ekonomická osa", note:"V programu pro sněmovní volby 2025 hnutí navrhlo snížit daň z příjmů firem z 21 % na 19 % a obnovit některé daňové slevy.", url:"https://www.anobudelip.cz/file/edee/ke-stazeni/volebni-program-2025.pdf"},
-  "STAN": {axis:"Kulturní osa", note:"V programu pro sněmovní volby 2025 hnutí navrhlo zpřístupnit manželství stejnopohlavním párům se stejnými právy a povinnostmi.", url:"https://www.starostove.cz/dobry-program-detailne"},
-};
+const sources = Map.groupBy(data.positionSources, item => item.organization);
 const episodeId = (ep: typeof data.broadcasts[number]) => "dil-" + ep.slots[0].id;
 ---
 <Layout title="Pořady a zastoupené organizace"><a href="/">Přehled stanice</a>
@@ -23,7 +20,8 @@ const episodeId = (ep: typeof data.broadcasts[number]) => "dil-" + ep.slots[0].i
 <p>Počítáme organizaci uvedenou u vystupujícího hosta jednou za vysílací termín. Samotná zmínka v debatě se nezapočítává. Počty popisují pouze zde uvedené pořady.</p>
 {organizations.map(org => <details id={"org-"+anchor(org.name)}><summary>{org.name} · díly {org.episodes.length} · termíny {org.slots}</summary>
 <ul>{org.episodes.map(ep => <li><a href={"#"+episodeId(ep)}>{ep.show} · {ep.topic}</a></li>)}</ul>
-{notes[org.name] && <p><strong>{notes[org.name].axis} · programový podklad.</strong> {notes[org.name].note} <a href={notes[org.name].url}>Program organizace ↗</a></p>}
+{sources.get(org.name)?.map(item => <p><strong>{axisName[item.axis]} · veřejné stanovisko</strong><br/>
+<q>{item.quote}</q><br/><a href={item.url}>{item.locator} ↗</a> · {item.date}</p>)}
 </details>)}</section>}
 <script is:inline>
 function openTarget() {

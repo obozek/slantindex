@@ -27,6 +27,12 @@ flowchart TD
 
 Bootstrap with the last 30 completed Prague days. Refresh the last seven days on subsequent runs, then export the entire display window. Each successful day commits independently. A failed refresh exits nonzero and retains the previous successful version of that day. Chain import, export, build and deploy on success so readers keep the last published build during a failure. Historical reruns accept explicit inclusive dates. The SQLite database belongs on persistent storage. A periodic runner and backups are deployment work for the import host.
 
+## Data updates and releases
+
+The initial observed baseline is a dated research snapshot. Additional historical data can be reviewed in a separate pull request against a compatible application version. Small synthetic inputs and expected calculation results belong with the code.
+
+The current archive workflow runs on demand and uploads a temporary Actions artifact. Routine operation requires a scheduled importer with persistent SQLite storage and backups. Schedule changes can be ingested automatically. Editorial assessments retain their evidence, effective dates and approval history. Publish a versioned public export after validation, record its content digest with the application revision, and build staging from those inputs. A production release should promote that same verified pair. This lets the team replay a release after a source changes and restore a previous version.
+
 ## Subsequent releases
 
 - Match transmissions to stable mujRozhlas episode IDs and retain evidence for each on-air credit. A repeat may point to a previous episode. Check uncertain matches before counting appearances. Complete the privacy and retention decisions in the design before storing identifiable material.

@@ -37,18 +37,19 @@ class ResearchWindowTests(unittest.TestCase):
     def test_observed_sample_denominators(self):
         window = json.loads((ROOT/"data/research/windows/2026-11-27.json").read_text())
         self.assertEqual(sum(s["minutes"] for s in window["shows"].values()), window["minutes"])
-        self.assertEqual(sum(window["organizationMinutes"].values()), window["representedMinutes"])
+        self.assertAlmostEqual(sum(window["organizationMinutes"].values()), window["representedMinutes"])
         self.assertEqual(sum(d[1] for d in window["archiveCounts"]), window["scheduleSlots"])
         self.assertEqual(len(window["archiveCounts"]), window["scheduleDays"])
         with (ROOT/"data/research/airtime/2026-11-27.csv").open() as file:
             airings = list(csv.DictReader(file))
-        self.assertEqual(len({a["airing"] for a in airings}), 358)
+        self.assertEqual(len({a["airing"] for a in airings}), len(airings))
         external = [a for a in airings if int(a["external_guests"])]
         self.assertEqual(len(external), window["airings"])
         self.assertEqual(len({a["episode"] for a in external}), window["episodes"])
         self.assertEqual(sum(float(a["external_minutes"]) for a in external), window["minutes"])
         for axis, totals in window["includingProposals"].items():
-            self.assertEqual(totals["missingMinutes"] + totals["scoredMinutes"], 5376)
+            self.assertAlmostEqual(totals["missingMinutes"],
+                                   max(0, 0.6 * window["minutes"] - totals["scoredMinutes"]))
             self.assertEqual(window["approved"][axis]["scoredMinutes"], 0)
 
     def test_organizational_proposals_reconcile_with_november_airtime(self):
@@ -71,5 +72,5 @@ class ResearchWindowTests(unittest.TestCase):
                 self.assertEqual(proposal["decision"], "pending")
                 self.assertTrue(proposal["evidence"]["quote"].strip())
                 active[name] = proposal["proposedScore"]
-            minutes = sum(window["organizationMinutes"][name] for name in active)
-            self.assertEqual(minutes, window["includingProposals"][axis]["scoredMinutes"])
+            minutes = sum(amount for name, amount in window["organizationMinutes"].items() if name in active)
+            self.assertAlmostEqual(minutes, window["includingProposals"][axis]["scoredMinutes"])

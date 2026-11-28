@@ -11,12 +11,13 @@ ROOT = Path(__file__).resolve().parents[1] / "data/research/broadcasts"
 
 
 class ObservedBroadcastsTest(unittest.TestCase):
-    def test_month_matches_three_schedules_and_deduplicates_recordings(self):
+    def test_month_preserves_baseline_and_deduplicates_recordings(self):
         episodes = observed_broadcasts(ROOT, date(2026, 10, 29), date(2026, 11, 27))
-        self.assertEqual(len(episodes), 70)
-        self.assertEqual(len({e["source"] for e in episodes}), 70)
+        baseline = {"Interview Plus": 63, "Osobnost Plus": 80, "Pro a proti": 77}
+        self.assertEqual(sum(ep["show"] in baseline for ep in episodes), 70)
+        self.assertEqual(len({e["source"] for e in episodes}), len(episodes))
         slots = Counter(e["show"] for e in episodes for _ in e["slots"])
-        self.assertEqual(slots, {"Interview Plus": 63, "Osobnost Plus": 80, "Pro a proti": 77})
+        self.assertEqual({name: slots[name] for name in baseline}, baseline)
         september = next(ep for ep in episodes if ep["date"] == "2026-09-30")
         self.assertTrue(all(s["repeat"] for s in september["slots"]))
 

@@ -151,7 +151,16 @@ def build(db, last, mode, monthly):
                 and checked["archiveCounts"] == [[day["date"], day["slots"], day["coveredSeconds"],
                         day["repeatSlots"], day["unknownRepeatSlots"], day["missingShowId"]] for day in available]):
             research_window = checked
+    # Display the organization's own source in the directory, independently of editorial decisions.
+    position_sources = []
+    if mode == "observed":
+        for item in json.loads((ROOT/"data/research/organization-proposals.json").read_text()):
+            if item["since"] <= str(last) and (not item.get("until") or str(last) < item["until"]):
+                evidence = item["evidence"]
+                position_sources.append(dict(organization=item["organization"], axis=item["axis"],
+                                             **{k: evidence[k] for k in ("date", "quote", "url", "locator")}))
     return dict(version=1,mode=mode,station=STATION,first=str(first),last=str(last),days=month_days,
+                positionSources=position_sources,
                 researchWindow=research_window,
                 archive=list(sorted((d for d in archive.values() if d["date"]<=str(last)),key=lambda d:d["date"])),
                 recovered=len(available),slots=sum(d["slots"] for d in available) if available else None,
