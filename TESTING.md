@@ -1,0 +1,46 @@
+# Testing SlantIndex
+
+Run the commands from the repository root. CI uses Python 3.12, Node.js 24 and Ubuntu 24.04. The Python suite uses the standard library and the Europe/Prague time zone.
+
+## Python suite
+
+```sh
+python3 -m unittest discover -s tests -v
+```
+
+| Suite | What it exercises |
+| --- | --- |
+| `tests/test_schedule.py` | Local day boundaries and DST, interval union, midnight carryover, repeated imports, manual corrections, duplicate IDs and missing fields |
+| `tests/test_analysis.py` | Hand-calculated indices and threshold boundaries, overlapping segments, repeats, role filters, historical score revisions, source selection and import rollback |
+| `tests/test_institutions.py` | Profile IDs, required text, parsable example dates, HTTPS links and the broadcaster hostname |
+
+The profile test checks the structure of citations. A reviewer still needs to open the sources and verify the affiliation, date and description. The Python suite does not contact ČRo or Cloudflare.
+
+## Static site and browser
+
+Install frontend dependencies and the same Chromium driver as CI. Use an isolated Python environment for Playwright.
+
+```sh
+(cd site && npm install --no-audit --no-fund)
+python3 -m venv build/browser-venv
+build/browser-venv/bin/python -m pip install playwright==1.55.0
+build/browser-venv/bin/python -m playwright install chromium
+```
+
+Build and check each mode in turn. The inputs and `site/dist/` are shared paths. If the build mode differs from the data mode, Astro rejects the build.
+
+```sh
+python3 -m slantindex.release --mode observed --latest-archived
+(cd site && SLANTINDEX_MODE=observed npm run build)
+build/browser-venv/bin/python scripts/browser_check.py site/dist
+
+python3 -m slantindex.release --mode demo
+(cd site && SLANTINDEX_MODE=demo npm run build)
+build/browser-venv/bin/python scripts/browser_check.py site/dist
+```
+
+The browser script starts its own local server and checks desktop (1280 px) and mobile (390 px). Both modes exercise keyboard access, role navigation and the archive. In observed mode it also verifies the institutional profile links in the rendered directory. In demo mode it follows a chart bin through a broadcast and a score to its evidence. Screenshots are written to `build/screenshots/`. To inspect the last build manually, run `(cd site && npm run preview)`.
+
+## What a green PR verifies
+
+GitHub runs the build matrix, uploads each static site and its screenshots, and dry-runs both Cloudflare targets against the observed site. See [.github/workflows/check.yml](.github/workflows/check.yml). These checks do not call the live schedule API, validate real deployment credentials, issue a certificate, or reach a deployed hostname. The post-deployment HTTPS check runs on staging after a push to `main` and on production after publication of a stable release.
