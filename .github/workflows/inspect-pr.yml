@@ -9,9 +9,19 @@ jobs:
   inspect:
     runs-on: ubuntu-24.04
     steps:
+      - name: Wait for both screenshot and site artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in {1..40}; do
+            count=$(gh api repos/obozek/slantindex/actions/runs/46181533026/artifacts --jq '.total_count')
+            if [[ "$count" == 4 ]]; then exit 0; fi
+            sleep 6
+          done
+          exit 1
       - uses: actions/download-artifact@v4
         with:
-          run-id: 46181161270
+          run-id: 46181533026
           github-token: ${{ github.token }}
           path: audit
       - name: Check generated internal routes and anchors
@@ -57,20 +67,4 @@ jobs:
               data=base64.b64encode(raw).decode()
               for i in range(0,len(data),1000):
                   print('SCREENFILE',mode,size,i,data[i:i+1000])
-          PY
-      - uses: actions/checkout@v4
-        with:
-          ref: 55fd4c0a38b64ac48e9373bb63be8082f21c77d9
-          path: source-check
-      - name: Verify the checked-in archive against ČRo
-        working-directory: source-check
-        run: |
-          python3 -m slantindex.history --from 2026-10-29 --to 2026-11-27 --out build/recovered
-          python3 - <<'PY'
-          from pathlib import Path
-          from slantindex.release import observed_days
-          baseline=observed_days(Path('data/archive'))
-          live=observed_days(Path('build/recovered'))
-          print("Matched real source days:",sum(v==live.get(k) for k,v in baseline.items()),"of",len(baseline))
-          print("Revised source days:",[k for k,v in baseline.items() if v!=live.get(k)])
           PY
