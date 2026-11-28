@@ -25,10 +25,10 @@ The command below bootstraps a real 30-day window in a separate database. Both d
 
 ```sh
 python3 -m slantindex import --station cro-plus --from 2026-10-29 --to 2026-11-27
-python3 -m slantindex export --from 2026-10-29 --to 2026-11-27 --out site/src/generated/schedule.json
+python3 -m slantindex.release --mode observed --db build/slantindex.sqlite --to 2026-11-27
 ```
 
-For subsequent runs, `python3 -m slantindex import` refreshes the last seven complete Prague days. An export without date arguments covers the last 30. Use the exit status to gate publication. Re-run a failed range to retry it. The source API can revise old dates.
+For subsequent runs, `python3 -m slantindex import` refreshes the last seven complete Prague days. The release builder uses a 30-day display window. To refresh the versioned archive used by CI, run `python3 -m slantindex.history --from YYYY-MM-DD --to YYYY-MM-DD` for the desired completed dates and commit the updated files in `data/archive/`. Use the exit status to gate publication. Re-run a failed range to retry it. The source API can revise old dates.
 
 ## Deployments
 

@@ -51,7 +51,13 @@ def main():
                     page.get_by_role("link",name="Otevřít původní doklad").click()
                     assert page.url.endswith("/metodika/#doklad-model")
                 else:
-                    assert page.get_by_text("Index neurčen",exact=True).count()==2
+                    measures = data["views"]["prehled"]["filters"]["komentatori"]["summary"]["axes"]
+                    for axis, measure in measures.items():
+                        indicator = page.locator(f'article[aria-labelledby="{axis}"] .index')
+                        if measure["time"]["index"] is None:
+                            expect(indicator).to_have_text("Index neurčen")
+                        else:
+                            expect(indicator).not_to_have_text("Index neurčen")
                 if mode == "observed":
                     page.get_by_role("link", name="Instituce", exact=True).click()
                     for profile in data["institutions"]:

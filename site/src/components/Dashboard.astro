@@ -8,6 +8,10 @@ const {slug="prehled",filter="externi"}=Astro.props;
 const view=data.views[slug];
 const selected=view.filters[filter], summary=selected.summary;
 const station=view.kind==="station";
+const availableSeconds = data.days.reduce((sum, day) => sum + (day.secondsInDay ?? 0), 0);
+const recentProfiles = data.institutions.filter(profile =>
+  profile.example.date >= data.first && profile.example.date <= data.last
+);
 ---
 <Layout title={station?"Kdo dostává prostor na Plusu?":view.title}>
 <div class="hero"><div><div class="kicker">{kinds[view.kind]} <span class="dot"></span> {station?"Český rozhlas Plus":"ČRo Plus"}</div>
@@ -16,13 +20,16 @@ const station=view.kind==="station";
 <p class="period">{dateText(data.first)} – {dateText(data.last)}</p></div>
 {station && <div class="coverageCard"><span class="kicker">Pokrytí programu</span><strong>{data.recovered}<small> / {data.days.length} dní</small></strong>
 <div class="strip">{data.days.map(d=><a href={"/archiv/#den-"+d.date} aria-label={dateText(d.date)+(d.available?" – program dostupný":" – chybí")} class:list={[d.available?"ok":"gap"]}></a>)}</div>
-<p>{data.slots===null?"Program v tomto období chybí.":number(data.slots)+" položek programu"} · <a href="/archiv/">Zobrazit podrobnosti</a></p></div>}</div>
+{data.mode==="observed" && data.coveredSeconds !== null && availableSeconds > 0 && <p>
+  Program pokrývá {percentage(data.coveredSeconds / availableSeconds)} času ve dnech s dostupnými daty.
+</p>}
+<p>{data.slots===null?"Program v tomto období chybí.":number(data.slots)+" položek programu, z toho "+number(data.repeats)+" označených repríz"} · <a href="/archiv/">Zobrazit podrobnosti</a></p></div>}</div>
 <nav class="filters" aria-label="Vyberte vysílací role">{Object.entries(filters).map(([key,label])=><a href={viewUrl(slug,key)} aria-current={filter===key?"page":undefined}>{label}</a>)}</nav>
 {station && data.institutions.length > 0 && <section aria-labelledby="instituce">
   <div class="sectionHeading"><h2 id="instituce">Instituce ve vysílání</h2><a href="/instituce/">Všechny profily ({data.institutions.length})</a></div>
-  <p>Výběr z archivu ČRo Plus. Datum u každého rozhovoru odkazuje na původní pořad.</p>
-  <ul class="directory">{data.institutions.filter(p => p.example.date >= data.first && p.example.date <= data.last)
-    .map(p => <li><a href={"/instituce/#"+p.id}>{p.name}</a><small>{p.example.show} · <a href={p.example.url}>{dateText(p.example.date)}</a> · {p.example.topic}</small></li>)}</ul>
+  {recentProfiles.length ? <p>Rozhovory z tohoto období v našem výběru. Datum odkazuje na stránku pořadu.</p>
+    : <p>Pro toto období ve výběru zatím chybí rozhovor. V profilech najdete příklady ze staršího vysílání.</p>}
+  <ul class="directory">{recentProfiles.map(p => <li><a href={"/instituce/#"+p.id}>{p.name}</a><small>{p.example.show} · <a href={p.example.url}>{dateText(p.example.date)}</a> · {p.example.topic}</small></li>)}</ul>
 </section>}
 <section id="osy"><div class="sectionHeading"><h2>Jaké postoje dostaly prostor</h2><a href="/metodika/">Jak číst index ↗</a></div>
 <p>Osy popisují výběr hlasů podle veřejně doložených postojů. Z čísel nelze vyvozovat názor redakce ani obsah jednotlivého rozhovoru.</p>
