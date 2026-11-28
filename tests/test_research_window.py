@@ -6,6 +6,7 @@ import unittest
 
 from slantindex.analysis import contributions, window_rows
 from slantindex.archive import connect
+from slantindex.broadcasts import observed_broadcasts
 from slantindex.demo import demo_pack
 from slantindex.editorial import catalog, import_pack
 from slantindex.release import ROOT
@@ -51,6 +52,24 @@ class ResearchWindowTests(unittest.TestCase):
             self.assertAlmostEqual(totals["missingMinutes"],
                                    max(0, 0.6 * window["minutes"] - totals["scoredMinutes"]))
             self.assertEqual(window["approved"][axis]["scoredMinutes"], 0)
+
+    def test_recordings_and_monthly_ledger_match_on_source_and_both_timestamps(self):
+        source = ROOT / "data/research"
+        last = date(2026, 11, 27)
+        records = observed_broadcasts(source / "broadcasts", date(2026, 10, 29), last)
+        linked = {s["id"]: (s["start"], s["end"], ep["source"], s["source"])
+                  for ep in records for s in ep["slots"]}
+        with (source / "airtime" / f"{last}.csv").open() as f:
+            ledger = {int(row["airing"].removeprefix("cro-")): (
+                row["start"], row["end"], row["episode_source"], row["schedule_source"]) for row in csv.DictReader(f)}
+        for key, evidence in linked.items():
+            self.assertEqual(ledger[key], evidence)
+        inventory = source / "programy" / f"{last}.csv"
+        if inventory.exists():
+            with inventory.open() as f:
+                rows = list(csv.DictReader(f))
+            self.assertEqual(sum(int(r["matched_recording"]) for r in rows), len(linked))
+            self.assertEqual(ledger, linked)
 
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity

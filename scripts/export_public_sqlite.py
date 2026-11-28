@@ -21,6 +21,10 @@ CREATE TABLE airtime(recording TEXT NOT NULL, show TEXT NOT NULL, start TEXT NOT
                      minutes REAL NOT NULL CHECK(minutes >= 0), schedule TEXT NOT NULL, PRIMARY KEY(start, recording));
 CREATE TABLE axis(name TEXT PRIMARY KEY, score REAL CHECK(score BETWEEN -2 AND 2),
                   coverage REAL CHECK(coverage BETWEEN 0 AND 1), reasons_json TEXT NOT NULL);
+CREATE TABLE sample(guests INTEGER NOT NULL, recordings INTEGER NOT NULL, airings INTEGER NOT NULL,
+                    estimated_minutes REAL NOT NULL);
+CREATE TABLE show_sample(show TEXT PRIMARY KEY, guests INTEGER NOT NULL, recordings INTEGER NOT NULL,
+                         airings INTEGER NOT NULL, estimated_minutes REAL NOT NULL);
 CREATE TABLE organization_minutes(organization TEXT PRIMARY KEY, estimated_minutes REAL NOT NULL);
 CREATE TABLE research_coverage(axis TEXT NOT NULL REFERENCES axis(name), scenario TEXT NOT NULL,
                                scored_minutes REAL NOT NULL, scored_guests INTEGER NOT NULL,
@@ -50,6 +54,10 @@ def populate(db, data):
         db.execute("INSERT INTO axis VALUES(?,?,?,?)", (key, m["index"], m["coverage"], json.dumps(m["reasons"])))
     audit = data["researchWindow"]
     if audit:
+        columns = ("guests", "episodes", "airings", "minutes")
+        db.execute("INSERT INTO sample VALUES(?,?,?,?)", tuple(audit[k] for k in columns))
+        db.executemany("INSERT INTO show_sample VALUES(?,?,?,?,?)", [
+            (name, *(show[k] for k in columns)) for name, show in audit["shows"].items()])
         db.executemany("INSERT INTO organization_minutes VALUES(?,?)", audit["organizationMinutes"].items())
         for scenario in ("approved", "includingProposals"):
             for axis, row in audit[scenario].items():

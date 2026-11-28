@@ -53,3 +53,14 @@ The rendered link checker validates internal pages and fragments in both builds.
 The same rendered check compares every value in `/summary.json` to `/data.json`, checks the mode and dates in `/llms.txt`, and resolves its links in the built site.
 
 The demo CI job also runs `python -m scripts.check_methodology_site`. It renders the four-guest arithmetic fixture in an isolated Astro directory, verifies its private numerical result and opens the release in Chromium to check that the public gauge withholds the index.
+
+
+## Matching a recording against a station aircheck
+
+Install NumPy and FFmpeg only for this optional research step. Give the script the downloaded original programme and the hourly recording of the station being checked.
+
+```sh
+python3 scripts/compare_audio.py episode.mp3 aircheck.mp3 --anchors 45 150 360 540 720 900
+```
+
+Each row locates an eight-second excerpt independently. Repeated similar offsets provide evidence that the recordings share content. Compare a different station or date as a control. Similarity from a single excerpt is insufficient for attributing airtime. An edited rebroadcast can have several offsets. Check both ends of a contribution before assigning its duration.

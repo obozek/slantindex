@@ -1,0 +1,59 @@
+"""Locate short excerpts of a recording in an aircheck (optional NumPy and FFmpeg)."""
+import argparse
+import csv
+from pathlib import Path
+import subprocess
+import sys
+
+import numpy as np
+
+
+def features(path):
+    # Local paths only. The two source recordings can have different encodings.
+    audio = subprocess.check_output(["ffmpeg", "-nostdin", "-loglevel", "error", "-i", str(path.resolve()),
+                                     "-ac", "1", "-ar", "4000", "-f", "s16le", "-"])
+    samples = np.frombuffer(audio, dtype="<i2")
+    if len(samples) < 512:
+        raise ValueError(f"Too little audio to compare: {path}")
+    frames = np.lib.stride_tricks.sliding_window_view(samples, 512)[::400]
+    window = np.hanning(512)
+    chunks = []
+    for start in range(0, len(frames), 5000):
+        spectrum = np.abs(np.fft.rfft(frames[start:start + 5000] * window, axis=1))
+        chunks.append(np.log1p(spectrum[:, 4:244].reshape(-1, 24, 10).mean(axis=2)).astype("float32"))
+    bands = np.concatenate(chunks)
+    # Remove the local level over 31 frames, reflecting at both signal edges.
+    padded = np.pad(bands, ((15, 15), (0, 0)), mode="symmetric")
+    local_mean = np.lib.stride_tricks.sliding_window_view(padded, 31, axis=0).mean(axis=2, dtype="float64")
+    bands -= local_mean
+    bands -= bands.mean(axis=1, keepdims=True)
+    return bands / np.maximum(0.1, np.linalg.norm(bands, axis=1, keepdims=True))
+
+
+def compare(reference, aircheck, anchors):
+    if len(aircheck) < 80:
+        raise ValueError("Aircheck needs at least eight seconds of usable frames")
+    for second in anchors:
+        excerpt = reference[second * 10:second * 10 + 80]
+        if second < 0 or len(excerpt) != 80:
+            raise ValueError(f"Eight-second excerpt at {second}s is outside the source recording")
+        similarity = sum(np.correlate(track, probe, mode="valid") for track, probe in zip(aircheck.T, excerpt.T)) / 80
+        index = int(similarity.argmax())
+        yield second, index / 10, round(index / 10 - second, 1), round(float(similarity[index]), 3)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("recording", type=Path)
+    parser.add_argument("aircheck", type=Path)
+    parser.add_argument("--anchors", type=int, nargs="+", default=[45, 150, 360, 540, 720, 900],
+                        help="Excerpt starts in whole seconds in the source recording")
+    args = parser.parse_args()
+    results = list(compare(features(args.recording), features(args.aircheck), args.anchors))
+    writer = csv.writer(sys.stdout, lineterminator="\n")
+    writer.writerow(("episode_second", "aircheck_second", "offset_seconds", "similarity"))
+    writer.writerows(results)
+
+
+if __name__ == "__main__":
+    main()

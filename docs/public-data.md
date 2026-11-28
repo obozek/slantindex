@@ -26,7 +26,7 @@ FROM affiliation AS a JOIN airing AS b ON b.recording = a.recording
 GROUP BY a.organization ORDER BY airings DESC, a.organization;
 ```
 
-Read `organization_minutes` for attributed airtime. Joining a panel's whole duration to each organization would count it several times. The `axis` table uses SQL NULL for a withheld index. `research_coverage` keeps approved evidence and the hypothetical inclusion of pending proposals in separate rows. Rebuild with `python3 scripts/export_public_sqlite.py data.json slantindex.sqlite`.
+Read `sample` for distinct guests in the whole window, `show_sample` for the same measures per programme, and `organization_minutes` for attributed airtime. Guests can appear on several programmes. Joining a panel's whole duration to each organization would count it several times. The `axis` table uses SQL NULL for a withheld index. `research_coverage` keeps approved evidence and the hypothetical inclusion of pending proposals in separate rows. Rebuild with `python3 scripts/export_public_sqlite.py data.json slantindex.sqlite`.
 
 ## Updating research independently
 

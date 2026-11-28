@@ -43,6 +43,10 @@ def check(root):
         assert db.execute("SELECT count(*) FROM airing").fetchone()[0] == summary["matched"]["airings"]
         assert db.execute("SELECT count(*) FROM airtime").fetchone()[0] == len(release["airtime"])
         if audit:
+            assert db.execute("SELECT * FROM sample").fetchone() == tuple(
+                audit[k] for k in ("guests", "episodes", "airings", "minutes"))
+            assert dict(db.execute("SELECT show, guests FROM show_sample")) == {
+                name: row["guests"] for name, row in audit["shows"].items()}
             minutes = db.execute("SELECT coalesce(sum(minutes), 0) FROM airtime").fetchone()[0]
             assert abs(minutes - audit["minutes"]) < 1e-6
     print("Public summary, provenance and guide links match the full release.")
