@@ -1,4 +1,4 @@
-"""Compare the public homepage, data and fingerprinted frontend assets to the CI build."""
+"""Compare the public homepage, data downloads and frontend assets to the CI build."""
 import argparse
 from pathlib import Path
 from urllib.parse import quote
@@ -9,7 +9,8 @@ def verify(directory, origin, revision, fetch=urlopen):
     assets = sorted(path for path in (directory / "_astro").rglob("*") if path.is_file())
     if not assets:
         raise ValueError("The build contains no frontend assets")
-    for path in [directory / "index.html", directory / "data.json", *assets]:
+    public_files = ["index.html", "data.json", "summary.json", "schedule.json", "llms.txt", "slantindex.sqlite"]
+    for path in [directory / name for name in public_files] + assets:
         route = "/" if path.name == "index.html" else "/" + path.relative_to(directory).as_posix()
         url = origin.rstrip("/") + quote(route) + "?revision=" + quote(revision, safe="")
         request = Request(url, headers={"Cache-Control": "no-cache", "Accept-Encoding": "identity"})

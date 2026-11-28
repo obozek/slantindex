@@ -146,7 +146,9 @@ class ReleaseBoundaries(unittest.TestCase):
 
     def test_deployment_rejects_stale_html_css_and_data(self):
         (self.root / "_astro").mkdir()
-        paths = {"/":"index.html", "/data.json":"data.json", "/_astro/main.css":"_astro/main.css"}
+        paths = {"/": "index.html", "/_astro/main.css": "_astro/main.css"}
+        for name in ("data.json", "summary.json", "schedule.json", "llms.txt", "slantindex.sqlite"):
+            paths["/" + name] = name
         for path in paths.values():
             (self.root/path).write_text(path)
         for stale in (None, *paths):
