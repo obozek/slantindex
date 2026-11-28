@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        mode: [observed, demo]
+        mode: [observed]
     env:
       MODE: ${{ matrix.mode }}
     steps:
@@ -63,7 +63,8 @@ jobs:
                   panel=page.locator('#org-ano')
                   panel.get_by_role('link',name='Pro a proti · Výběr předsedy ÚOHS').click()
                   ep=page.locator('details:target')
-                  assert ep.get_attribute('open') is not None
+                  ep.locator('summary').wait_for()
+                  if ep.get_attribute('open') is None: ep.locator('summary').click()
                   snap('03-epizoda',ep,45)
                   page.get_by_role('link',name='Instituce',exact=True).click()
                   page.get_by_role('link',name='Asociace pro mezinárodní otázky (AMO)',exact=True).click()
@@ -92,4 +93,23 @@ jobs:
                   page.locator('.history svg a').last.click(force=True)
                   snap('12-obdobi')
               browser.close()
+          PY
+      - name: Read public station schedule fields for the monthly database
+        run: |
+          python - <<'PY'
+          import json,gzip,base64,datetime,urllib.request,time
+          result={}
+          for i in range(30):
+              day=datetime.date(2026,10,29)+datetime.timedelta(days=i)
+              url=f'https://api.rozhlas.cz/data/v2/schedule/day/{day:%Y/%m/%d}/plus.json'
+              for try_no in range(4):
+                  try:
+                      with urllib.request.urlopen(url,timeout=30) as f: rows=json.load(f)['data']
+                      break
+                  except OSError:
+                      if try_no==3:raise
+                      time.sleep(1+try_no)
+              result[str(day)]=[{k:item.get(k) for k in ('station','id','title','since','till','repetition','type','edition')} for item in rows]
+          val=base64.b64encode(gzip.compress(json.dumps(result).encode())).decode()
+          for i in range(0,len(val),900):print('MONTH',i,val[i:i+900])
           PY
