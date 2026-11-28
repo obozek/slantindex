@@ -52,6 +52,13 @@ def main():
                     assert page.url.endswith("/metodika/#doklad-model")
                 else:
                     assert page.get_by_text("Index neurčen",exact=True).count()==2
+                if mode == "observed":
+                    page.get_by_role("link", name="Instituce", exact=True).click()
+                    for profile in data["institutions"]:
+                        card = page.locator("article#" + profile["id"])
+                        expect(card.get_by_role("heading")).to_have_text(profile["name"])
+                        expect(card.get_by_role("link", name="Původní podklad ↗")).to_have_attribute("href", profile["publication"])
+                        expect(card.get_by_role("link", name=profile["example"]["topic"], exact=False)).to_have_attribute("href", profile["example"]["url"])
                 page.get_by_role("link",name="Archiv",exact=True).click()
                 assert page.locator("tbody tr").count()==30
                 assert not errors,errors

@@ -4,21 +4,20 @@ SlantIndex studies who gets airtime on Czech Radio Plus. The first working slice
 
 [Architecture](ARCHITECTURE.md) · [Product design](DESIGN.md) · [Archive pilot](docs/archive-pilot.md) · [Methodology](METHODOLOGY.md)
 
-## Run a synthetic example
+## Build the website
 
-Use Python 3.11+ with the IANA timezone database, Node.js 24 and npm. Run from the repository root.
+Use Python 3.11+ with the IANA timezone database and Node.js 24. Run the checks and generate the observed baseline before building Astro.
 
 ```sh
 python3 -m unittest discover -s tests -v
-python3 -m slantindex --db build/demo.sqlite import --fixtures tests/fixtures --from 2026-11-22 --to 2026-11-22
-python3 -m slantindex --db build/demo.sqlite export --from 2026-11-16 --to 2026-11-22 --out site/src/generated/schedule.json
+python3 -m slantindex.release --mode observed --latest-archived
 cd site
 npm install
 npm run build
 npm run preview
 ```
 
-The fixture yields three slots, one scheduled repeat and 45 covered minutes on 22 November. The six preceding days are marked missing. The sample label appears on every build containing fixture data.
+The observed snapshot ends on the newest completed day in the versioned archive. The date range appears on the dashboard. The institution directory at `/instituce/` links five editorially selected organizations to their own work and to dated examples from the broadcaster. These examples establish a guest's published affiliation. Calculating airtime and political scores requires separate broadcast and assessment evidence. To build the labelled synthetic example, generate the data with `python3 -m slantindex.release --mode demo` instead.
 
 ## Import the Plus schedule
 
@@ -31,6 +30,14 @@ python3 -m slantindex export --from 2026-10-29 --to 2026-11-27 --out site/src/ge
 
 For subsequent runs, `python3 -m slantindex import` refreshes the last seven complete Prague days. An export without date arguments covers the last 30. Use the exit status to gate publication. Re-run a failed range to retry it. The source API can revise old dates.
 
-## Publish to Cloudflare
+## Deployments
 
-Run the Astro build after generating the desired export. Inspect the HTML and its linked JSON using `npm run preview`. From `site/`, an authenticated Cloudflare CLI can publish the finished directory with `cf deploy ./dist`. The project name is `slantindex`. CI builds and checks the fixture site. Production publication is a separate operation. [Cloudflare deployment reference](https://developers.cloudflare.com/cf/projects/#deploy-a-static-assets-directory)
+GitHub Actions verifies the observed and demo builds, exercises both in Chromium and validates both Cloudflare configurations. Each deployment downloads the verified observed artifact from its own workflow run.
+
+| Event | Destination |
+| --- | --- |
+| Push to the default branch (`main`), including a merged PR | https://staging.slantindex.tap2.dev |
+| Published stable GitHub Release | https://slantindex.tap2.dev |
+| Pull request, draft release or prerelease | No deployment |
+
+The first deploy attaches the matching Workers Custom Domain. Configure the GitHub Actions secret `CLOUDFLARE_API_TOKEN` at repository level or in the `staging` and `production` environments. Grant Workers Scripts Edit for the configured account and Workers Routes Edit for the `tap2.dev` zone. The workflow checks the published JSON against the verified artifact over HTTPS. [Cloudflare CI authentication](https://developers.cloudflare.com/workers/ci-cd/external-cicd/github-actions/) · [Workers Custom Domains](https://developers.cloudflare.com/workers/configuration/routing/custom-domains/)

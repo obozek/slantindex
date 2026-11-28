@@ -1,0 +1,52 @@
+[
+  {
+    "id": "amo",
+    "name": "Asociace pro mezinárodní otázky (AMO)",
+    "kind": "Výzkumná a vzdělávací organizace",
+    "description": "AMO se věnuje mezinárodním vztahům. Sleduje mimo jiné českou zahraniční politiku a vývoj ve východní Evropě.",
+    "about": "https://amo.cz/temata",
+    "finding": "V říjnu 2026 vydala rozbor toho, jak českou zahraniční politiku utvářejí vláda, prezident, opozice, státní správa a soukromý sektor. Sleduje mimo jiné vztah k Ukrajině, EU a NATO.",
+    "publication": "https://amo.cz/publikace/reading-the-map-actors-motives-and-trajectories-in-czech-foreign-policy",
+    "example": {"date": "2026-11-27", "show": "Osobnost Plus", "topic": "Podpora Ukrajiny a bezpečnost Evropy", "url": "https://plus.rozhlas.cz/osud-evropy-je-spojeny-s-ukrajinou-kdyz-nezastavime-rusko-neobstojime-ani-jinak-9659485"}
+  },
+  {
+    "id": "asz-cr",
+    "name": "Asociace soukromého zemědělství ČR",
+    "kind": "Profesní sdružení",
+    "description": "Asociace hájí zájmy soukromých zemědělců. Za základ zemědělství a života na venkově považuje rodinné farmy.",
+    "about": "https://www.asz.cz/o-asz/",
+    "finding": "K návrhu povinně oznamovat prodej půdy asociace zveřejnila rozhovor se svým předsedou. Upozornil, že samotná informace o prodeji menší farmě nepomůže přeplatit větší podnik.",
+    "publication": "https://www.asz.cz/clanek/16901/sebestyan-chce-zavest-hlaseni-prodeje-pudy-vetsi-podniky-nas-stejne-preplati-rika-sef-asociace-farmaru/",
+    "example": {"date": "2026-11-02", "show": "Interview Plus", "topic": "Předkupní právo a oznamování prodeje zemědělské půdy", "url": "https://plus.rozhlas.cz/zemedelec-stefl-predkupni-pravo-najemcu-pudy-bylo-protiustavni-oznamovaci-9653872"}
+  },
+  {
+    "id": "idea",
+    "name": "Institut pro demokracii a ekonomickou analýzu (IDEA)",
+    "kind": "Ekonomický think-tank",
+    "description": "IDEA při Ekonomickém ústavu Akademie věd ČR vyhodnocuje veřejné politiky a předkládá vlastní návrhy. Je součástí výzkumného prostředí CERGE-EI.",
+    "about": "https://idea.cerge-ei.cz/o-nas/",
+    "finding": "Studie z listopadu 2024 vyčísluje dopad nedostatku míst v mateřských školách na veřejné rozpočty. Porovnává náklady na další místa s příjmy spojenými s návratem rodičů do práce.",
+    "publication": "https://idea.cerge-ei.cz/studies/verejna-podpora-mist-ve-skolkach-se-stale-vyplati-analyza-vynosu-a-nakladu",
+    "example": {"date": "2026-04-09", "show": "Řečí peněz", "topic": "Kapacity středních škol a úloha rodiny při přijímacích zkouškách", "url": "https://plus.rozhlas.cz/zkousky-na-stredni-skoly-jsou-nastaveny-pro-deti-ktere-se-narodily-do-dobre-9608326"}
+  },
+  {
+    "id": "paq-research",
+    "name": "PAQ Research",
+    "kind": "Výzkumná organizace",
+    "description": "PAQ Research zkoumá sociální a regionální rozdíly v Česku. Zveřejňuje také analýzy daní a financování obcí.",
+    "about": "https://www.paqresearch.cz/",
+    "finding": "Ve studii o zdanění nemovitostí modeluje přesun části daňové zátěže z práce na držení nemovitostí. Výši daně navrhuje těsněji svázat s hodnotou nemovitosti.",
+    "publication": "https://www.paqresearch.cz/content/files/2025/04/PAQ_Nemovitosti_Studie.pdf",
+    "example": {"date": "2020-02-17", "show": "Interview Plus", "topic": "Chudoba, exekuce a přístup ke vzdělání v regionech", "url": "https://plus.rozhlas.cz/chude-regiony-se-vylidnuji-lide-pracuji-na-cerno-noveho-kantora-tam-nedostanete-8149468"}
+  },
+  {
+    "id": "stem",
+    "name": "STEM – Ústav empirických výzkumů",
+    "kind": "Ústav výzkumu veřejného mínění",
+    "description": "STEM sleduje postoje obyvatel Česka. V sérii Trendy sbírá srovnatelné údaje o veřejném mínění od roku 1993.",
+    "about": "https://www.stem.cz/?metodologie=standardni-model-stem-od-roku-2026",
+    "finding": "V září 2026 se ústav ptal na fungování demokracie a výsledky srovnal s dřívějšími šetřeními. Zjištěné postoje patří dotazovaným lidem.",
+    "publication": "https://www.stem.cz/pohled-ceske-verejnosti-na-fungovani-demokracie-se-rok-po-volbach-do-ps-mirne-zhorsil/",
+    "example": {"date": "2024-02-29", "show": "Interview Plus", "topic": "Jak Češi vnímají Evropu a členství v EU", "url": "https://plus.rozhlas.cz/evropska-unie-je-jedno-z-mala-temat-na-ktere-cesi-nejsou-experty-glosuje-9184990"}
+  }
+]

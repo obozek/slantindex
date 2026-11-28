@@ -127,6 +127,7 @@ def build(db, last, mode, monthly):
                 repeats=sum(d["repeatSlots"] for d in available) if available else None,
                 coveredSeconds=sum(d["coveredSeconds"] for d in available) if available else None,
                 knownBroadcasts=len(active_airings),views=views,records=public,
+                institutions=json.loads((ROOT/"data/research/institutions.json").read_text()) if mode=="observed" else [],
                 ledger={r["airing"]+"/"+r["person"]:dict(axes=r["axes"], roles=r["roles"],
                         seconds=sum((Fraction(b-a,n) for a,b,n,e in r["spans"]), Fraction()),
                         estimated=sum((Fraction(b-a,n) for a,b,n,e in r["spans"] if e), Fraction()))
@@ -143,11 +144,24 @@ def main():
     cli=argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--mode",choices=["demo","observed"],default="observed")
     cli.add_argument("--db",type=Path)
-    cli.add_argument("--to",type=date.fromisoformat,default=datetime.now(PRAGUE).date()-timedelta(days=1))
+    period = cli.add_mutually_exclusive_group()
+    period.add_argument("--to", type=date.fromisoformat)
+    period.add_argument("--latest-archived", action="store_true",
+                        help="End on the newest completed day in the versioned schedule archive")
     cli.add_argument("--months",type=Path,default=ROOT/"data/archive")
     cli.add_argument("--out",type=Path,default=ROOT/"site/src/generated/release.json")
     args=cli.parse_args()
-    require(args.to < datetime.now(PRAGUE).date(),"A release ends on a completed Prague day")
+    today = datetime.now(PRAGUE).date()
+    if args.latest_archived:
+        if args.mode != "observed" or args.db:
+            cli.error("--latest-archived requires the observed monthly archive")
+        completed = [d for d in observed_days(args.months) if d < today.isoformat()]
+        if not completed:
+            cli.error("The archive has no completed days")
+        args.to = date.fromisoformat(max(completed))
+    elif args.to is None:
+        args.to = today - timedelta(days=1)
+    require(args.to < today, "A release ends on a completed Prague day")
     if args.db and not args.db.is_file():
         cli.error("Database does not exist")
     with closing(connect(args.db or ":memory:")) as db:
