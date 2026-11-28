@@ -1,47 +1,30 @@
-name: Read linked Czech Radio episode feeds
+name: Inspect the broadcast archive and its dated station recordings
 on:
   push:
     branches: [review/pr-2-screens-cbda54a]
 permissions:
   contents: read
 jobs:
-  feeds:
+  inspect:
     runs-on: ubuntu-24.04
     steps:
+      - run: pip install playwright==1.55.0
       - run: |
           python - <<'PY'
-          import json,urllib.request as u,gzip,base64,time,datetime as dt,re,xml.etree.ElementTree as ET,email.utils as eu,html
-          from concurrent.futures import ThreadPoolExecutor
-          def fetch(url):
-              for i in range(3):
-                  try:
-                      with u.urlopen(url,timeout=22) as f:return f.geturl(),f.read()
-                  except OSError:
-                      if i==2:raise
-                      time.sleep(i+1)
-          names={}
-          for offset in [0,2,3,4,8,9,11,16,20,24,28]:
-              day=dt.date(2026,10,29)+dt.timedelta(days=offset)
-              for r in json.loads(fetch(f'https://api.rozhlas.cz/data/v2/schedule/day/{day:%Y/%m/%d}/plus.json')[1])['data']:
-                  e=r.get('edition') or {}
-                  if e.get('archive'):names[r['title']]=e
-          names['Život k nezaplacení']={'id':8742595,'archive':'https://api.mujrozhlas.cz/show-redirect/8742595','profile':'https://plus.rozhlas.cz/zivot-k-nezaplaceni-8742595'}
-          def get(item):
-              name,e=item
-              try:
-                  url,body=fetch(e['archive']);body=body.decode()
-                  rss=re.search(r'https?[^"\s<>]*?/rss/podcast/[a-z0-9-]+\.rss',body,re.I)
-                  if not rss:
-                      url2,body2=fetch(e['profile']);rss=re.search(r'https?[^"\s<>]*?/rss/podcast/[a-z0-9-]+\.rss',body2.decode(),re.I)
-                  if not rss:raise ValueError(url+' '+body[:160])
-                  feed=rss.group().replace('&amp;','&'); root=ET.fromstring(fetch(feed)[1]);res=[]
-                  for v in root.findall('.//item'):
-                      ds=eu.parsedate_to_datetime(v.findtext('pubDate')).date().isoformat()
-                      if '2026-10-01'<=ds<='2026-11-27':
-                          res.append([ds,v.findtext('title'),v.findtext('link'),html.unescape((v.findtext('description') or '').split('<br><br>')[0]),v.findtext('{http://www.itunes.com/dtds/podcast-1.0.dtd}duration')])
-                  return name,[feed,res]
-              except Exception as err:return name,[None,str(err)]
-          with ThreadPoolExecutor(4) as pool:data=dict(pool.map(get,names.items()))
-          val=base64.b64encode(gzip.compress(json.dumps(data,ensure_ascii=False).encode())).decode()
-          for i in range(0,len(val),900): print('FEEDS',i,val[i:i+900])
+          from playwright.sync_api import sync_playwright
+          from urllib.parse import urlsplit
+          with sync_playwright() as p:
+              browser=p.chromium.launch(channel='chrome',args=['--autoplay-policy=no-user-gesture-required'])
+              page=browser.new_page()
+              def seen(request):
+                  url=request.url
+                  if any(w in url for w in ('/schedule','/stream','/archive','/zaznam','api.rozhlas','api.mujrozhlas','mp3','m3u8')): print('REQUEST',url[:500])
+              page.on('request',seen)
+              page.goto('https://program.rozhlas.cz/zaznamy#/plus/2026-11-25',wait_until='domcontentloaded')
+              page.wait_for_timeout(4500)
+              print('TEXT',page.locator('body').inner_text()[-4500:])
+              print('LINKS',page.locator('a[href*="plus"]').evaluate_all('(ls)=>ls.slice(-12).map(x=>[x.innerText,x.href])'))
+              print('BUTTONS',page.locator('button,[role="button"]').evaluate_all('(ls)=>ls.slice(-65).map(x=>[x.innerText,x.className,x.title])'))
+              print('MEDIA',page.locator('audio,source').evaluate_all('(ls)=>ls.map(x=>x.outerHTML)'))
+              browser.close()
           PY
