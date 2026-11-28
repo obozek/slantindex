@@ -2,11 +2,11 @@
 import Dial from "./Dial.astro";
 import {axes, axisName, signed} from "../lib/data";
 import {institutionAssessment} from "../lib/institutions";
-interface Props {id: string}
-const {id} = Astro.props;
+interface Props {id: string; subject?: string | null}
+const {id, subject = id} = Astro.props;
 ---
 <div class="marks">{axes.map(axis => {
-  const result = institutionAssessment(id, axis);
+  const result = subject ? institutionAssessment(subject, axis) : undefined;
   const value = result?.[1].score ?? null;
   return <div class="mark-axis">
     <Dial compact axis={axis} value={value} id={"scale-"+id+"-"+axis}/>

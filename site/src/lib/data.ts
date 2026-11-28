@@ -25,9 +25,9 @@ type Records = {
     evidence:{author:string;date:string;quote:string;url:string;locator?:string}|null;
     since:string;until:string|null;revision:number;reviewedAt:string}>;
 };
-type InstitutionProfile = {id:string; name:string; kind:string; description:string; about:string;
+type InstitutionProfile = {verification?:{first:string; last:string; text:string; source:string}; id:string; name:string; kind:string; description:string; about:string;
   finding:string; publication:string; example:{date:string; show:string; topic:string; url:string}};
-export type Broadcast = {show:string; date:string; topic:string; source:string; creditSource?:string; organizations:string[];
+export type Broadcast = {show:string; date:string; topic:string; source:string; creditSource?:string; clips?:{topic:string;source:string;archiveSeconds:number}[]; organizations:string[];
   slots:{id:number;start:string;end:string;repeat:boolean;source:string}[]};
 type Coverage = {scoredMinutes:number; scoredGuests:number; firstAppearances:number; coverage:number|null; missingMinutes:number};
 type ResearchWindow = {organizationMinutes:Record<string,number>;first:string; last:string; minutes:number; guests:number; airings:number; episodes:number;

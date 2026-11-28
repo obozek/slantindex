@@ -23,6 +23,17 @@ def observed_broadcasts(directory, first, last):
             meta = {key: record[key] for key in ("source", "show", "date", "topic", "organizations")}
             require(all(isinstance(meta[key], str) and meta[key].strip() for key in ("show", "topic")),
                     "Missing broadcast title")
+            if "clips" in record:
+                clips = []
+                for clip in record["clips"]:
+                    media = urlsplit(clip["source"])
+                    require(media.scheme == "https" and media.netloc in RECORDING_HOSTS
+                            and isinstance(clip["topic"], str) and clip["topic"].strip()
+                            and type(clip["archiveSeconds"]) is int and clip["archiveSeconds"] > 0,
+                            "Invalid archived clip")
+                    clips.append({k: clip[k] for k in ("topic", "source", "archiveSeconds")})
+                require(len({c["source"] for c in clips}) == len(clips), "Duplicate archived clip")
+                meta["clips"] = clips
             if "creditSource" in record:
                 credit_url = urlsplit(record["creditSource"])
                 require(credit_url.scheme == "https" and credit_url.netloc in (

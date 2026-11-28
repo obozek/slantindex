@@ -16,10 +16,17 @@ class ResearchBundleTests(unittest.TestCase):
             for filename in ("institutions.json", "organization-proposals.json"):
                 (bundle / filename).write_text("[]")
             (bundle / "broadcasts").mkdir()
-            entry = json.loads(next((ROOT / "data/research/broadcasts").glob("*.json")).read_text())[0]
+            entry = {"source": "https://plus.rozhlas.cz/test-recording", "date": "2026-11-05",
+                     "show": "Test", "topic": "Fixture", "organizations": [],
+                     "clips": [{"topic": "Excerpt", "source": "https://plus.rozhlas.cz/test-clip",
+                                "archiveSeconds": 77, "internalNote": "private fixture"}],
+                     "slots": [{"id": 1, "start": "2026-11-05T12:00:00+01:00",
+                                "end": "2026-11-05T12:15:00+01:00", "repeat": False}]}
             (bundle / "broadcasts/checked.json").write_text(json.dumps([entry]))
             release = build(db, date(2026, 11, 27), "observed", ROOT / "data/archive", research_dir=bundle)
             self.assertEqual([ep["source"] for ep in release["broadcasts"]], [entry["source"]])
+            self.assertEqual(release["broadcasts"][0]["clips"], [
+                {"topic": "Excerpt", "source": "https://plus.rozhlas.cz/test-clip", "archiveSeconds": 77}])
             self.assertEqual(release["institutions"], [])
             self.assertEqual(release["positionSources"], [])
             self.assertEqual(release["airtime"], [])

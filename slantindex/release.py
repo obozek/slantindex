@@ -83,6 +83,12 @@ def institutions(research_dir):
     for item in json.loads((research_dir / "institutions.json").read_text()):
         profile = {field: item[field] for field in ("id", "name", "kind", "description", "about", "finding", "publication")}
         profile["example"] = {field: item["example"][field] for field in ("date", "show", "topic", "url")}
+        if "verification" in item:
+            note = item["verification"]
+            require(date.fromisoformat(note["first"]) <= date.fromisoformat(note["last"]), "Invalid verification period")
+            require(urlsplit(note["source"]).scheme == "https" and bool(urlsplit(note["source"]).hostname),
+                    "Invalid verification source")
+            profile["verification"] = {k: note[k] for k in ("first", "last", "text", "source")}
         profiles.append(profile)
     return profiles
 
