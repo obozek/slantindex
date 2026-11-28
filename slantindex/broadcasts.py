@@ -20,11 +20,17 @@ def observed_broadcasts(directory, first, last):
             meta = {key: record[key] for key in ("source", "show", "date", "topic", "organizations")}
             require(all(isinstance(meta[key], str) and meta[key].strip() for key in ("show", "topic")),
                     "Missing broadcast title")
+            if "creditSource" in record:
+                credit_url = urlsplit(record["creditSource"])
+                require(credit_url.scheme == "https" and credit_url.netloc in (
+                    "radiozurnal.rozhlas.cz", "plus.rozhlas.cz", "www.irozhlas.cz", "www.mujrozhlas.cz"
+                ), "Invalid broadcaster credit source")
+                meta["creditSource"] = record["creditSource"]
             orgs = meta["organizations"]
             require(isinstance(orgs, list) and all(isinstance(org, str) and org.strip() for org in orgs)
                     and len(set(orgs)) == len(orgs), "Invalid organization credits")
             existing = episodes.setdefault(url, {**meta, "slots": []})
-            require(all(existing[k] == v for k, v in meta.items()), "Conflicting episode metadata")
+            require({k: v for k, v in existing.items() if k != "slots"} == meta, "Conflicting episode metadata")
             for slot in record["slots"]:
                 key = slot["id"]
                 require(type(key) is int and key > 0 and key not in seen_slots, "Duplicate or invalid slot ID")

@@ -9,7 +9,7 @@ Start with `/summary.json`. All routes below are static files on the same host a
 | `matched` | Distinct public recording matches and their scheduled airings, including repeats. |
 | `auditedSample` | Curated observed window with attributable external participants. Guest and recording counts are distinct within the window. Estimated minutes can include interviewer questions. Null means this build has no matching aggregate audit. |
 
-The homepage and the summary read the same release. To trace one recording in an observed build, use the published snapshot and preserve both source URLs. Replace the host with the deployment under review.
+The homepage and the summary read the same release. To trace one recording in an observed build, use the published snapshot and preserve both source URLs. Where an edition lists guests on a separate broadcaster page, `broadcasts[].creditSource` and `recording.credit_source` point to that introduction. Replace the host with the deployment under review.
 
 ```sh
 curl -fsS "$SITE/summary.json" | jq '{mode, period, axes, matched, auditedSample}'

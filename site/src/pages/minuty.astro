@@ -5,5 +5,5 @@ import {data, number, timeText} from "../lib/data";
 <Layout title="Započtené minuty"><p class="crumb"><a href="/">Přehled stanice</a> / Minutáž</p><h1>Započtené minuty</h1>
 <p>Odhad prostoru externích hostů podle vysílacích termínů. U každého termínu můžete porovnat nahrávku s původním programem.</p>
 {data.airtime.length ? <div class="tablebox"><table><thead><tr><th>Vysílání</th><th>Pořad</th><th>Minuty</th><th>Podklad</th></tr></thead><tbody>
-{data.airtime.map(row => <tr><th>{timeText(row.start)}</th><td>{row.show}</td><td>{number(row.minutes)}</td><td><a href={row.recording}>Nahrávka ↗</a> · <a href={row.schedule}>Program ↗</a></td></tr>)}
+{data.airtime.map(row => <tr><th>{timeText(row.start)}</th><td>{row.show}</td><td>{row.minutes > 0 ? number(row.minutes) : "Bez přiřazených minut"}</td><td><a href={row.recording}>Nahrávka ↗</a> · <a href={row.schedule}>Program ↗</a></td></tr>)}
 </tbody></table></div> : <p>Pro toto období chybí soupis ověřených minut z archivu ČRo.</p>}</Layout>
