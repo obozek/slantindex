@@ -1,4 +1,4 @@
-name: Compare November recordings with both station airchecks
+name: Verify archived PAQ segments against both station recordings
 on:
   push:
     branches: [review/pr-2-screens-cbda54a]
@@ -8,7 +8,7 @@ jobs:
   inspect:
     runs-on: ubuntu-24.04
     steps:
-      - run: pip install numpy scipy
+      - run: python -m pip -q install numpy scipy imageio-ffmpeg
       - run: |
           python - <<'PY'
           import urllib.request as u, xml.etree.ElementTree as ET, subprocess as sub, tempfile,os,datetime,email.utils,gzip,json
@@ -22,7 +22,7 @@ jobs:
                       with u.urlopen(url,timeout=45) as r:
                           while chunk:=r.read(262144):f.write(chunk)
                       f.flush()
-                      data=sub.check_output(['ffmpeg','-hide_banner','-loglevel','error','-i',f.name,'-ac','1','-ar','4000','-f','s16le','-'])
+                      data=sub.check_output([__import__('imageio_ffmpeg').get_ffmpeg_exe(),'-hide_banner','-loglevel','error','-i',f.name,'-ac','1','-ar','4000','-f','s16le','-'])
                   except Exception as e:
                       print('UNAVAILABLE',url,str(e),flush=True);return None
               x=np.frombuffer(data,dtype='<i2').astype('float32');win=np.hanning(512)
@@ -45,7 +45,7 @@ jobs:
           for item in tree.findall('.//item'):
               day=email.utils.parsedate_to_datetime(item.findtext('pubDate')).date()
               if not datetime.date(2026,10,29)<=day<=datetime.date(2026,11,27):continue
-              ep=item.find('enclosure').get('url');ref=features(ep)
+              ep=item.find('enclosure').get('url');ref=features(ep.replace('https://dts.podtrac.com/redirect.mp3/','https://'))
               if ref is None:continue
               keys=[(k,ref[k*10:k*10+80]) for k in (45,150,360,540,720,900) if len(ref)>k*10+80]
               def check(st):
