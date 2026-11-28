@@ -1,0 +1,59 @@
+name: Inspect PR 2 build artifacts
+on:
+  push:
+    branches: [review/pr-2-screens-cbda54a]
+permissions:
+  actions: read
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 46177769490
+          github-token: ${{ github.token }}
+          path: audit
+      - name: Check generated internal routes and anchors
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from urllib.parse import urlsplit, urljoin, unquote
+          from html.parser import HTMLParser
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.links, self.anchors = set(), set()
+              def handle_starttag(self, tag, attrs):
+                  a = dict(attrs)
+                  if 'id' in a: self.anchors.add(a['id'])
+                  if tag == 'a' and a.get('href'): self.links.add(a['href'])
+          for mode in ['observed','demo']:
+              root=Path('audit/slantindex-'+mode)
+              pages={}
+              for f in root.rglob('*.html'):
+                  p=Links(); p.feed(f.read_text()); pages[f.relative_to(root).as_posix()]=p
+              errors=set()
+              for route,p in pages.items():
+                  for link in p.links:
+                      base='https://site.invalid/'+route
+                      u=urlsplit(urljoin(base,link))
+                      if u.netloc!='site.invalid': continue
+                      target=u.path.lstrip('/')
+                      if not target or target.endswith('/'): target+='index.html'
+                      if not (root/target).is_file() or (u.fragment and target in pages and unquote(u.fragment) not in pages[target].anchors):
+                          errors.add((route,link))
+              print(mode,'pages',len(pages),'unresolved internal links',len(errors),sorted(errors)[:8])
+          PY
+      - name: Export dashboard contact sheet for the review
+        run: |
+          /usr/bin/python3 - <<'PY'
+          from PIL import Image
+          import base64, io
+          for mode,size in [('observed',1280),('demo',1280),('observed',390)]:
+              path=f'audit/screenshots-{mode}/{mode}-{size}.png'
+              im=Image.open(path).convert('RGB'); b=io.BytesIO(); im.save(b,format='JPEG',quality=88)
+              data=base64.b64encode(b.getvalue()).decode()
+              for i in range(0,len(data),1000):
+                  print('SCREENFILE',mode,size,i,data[i:i+1000])
+          PY
