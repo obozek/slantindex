@@ -1,0 +1,12 @@
+name: Compare pilot schedules
+on:
+  push:
+    branches: ['pilot-run/**']
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m slantindex.pilot
