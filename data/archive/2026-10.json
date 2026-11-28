@@ -1,1 +1,32 @@
-{"2026-10-29": [87, 22, 0, 20, 85020], "2026-10-30": [88, 23, 0, 20, 85080], "2026-10-31": [86, 26, 0, 18, 86220]}
+{
+  "2026-10-29": {
+    "counts": [
+      87,
+      22,
+      0,
+      20,
+      85020
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/29/plus.json"
+  },
+  "2026-10-30": {
+    "counts": [
+      88,
+      23,
+      0,
+      20,
+      85080
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/30/plus.json"
+  },
+  "2026-10-31": {
+    "counts": [
+      86,
+      26,
+      0,
+      18,
+      86220
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/31/plus.json"
+  }
+}

@@ -98,9 +98,13 @@ def verify(records, demo):
             for a, b in intervals.setdefault((person, review["axis"]), []):
                 require(start >= b or end <= a, "Overlapping approved assessments")
             intervals[person, review["axis"]].append((start,end))
-            if status == "scored":
-                evidence = review["evidence"]
-                require(all(evidence.get(k) for k in ("author","date","quote","url")), "Missing score evidence")
+            evidence = review.get("evidence")
+            if status == "scored" or evidence is not None:
+                require(isinstance(evidence, dict) and all(
+                    isinstance(evidence.get(k), str) and evidence[k].strip()
+                    for k in ("author", "date", "quote", "url")
+                ), "Missing score evidence")
+                require(isinstance(evidence.get("locator", ""), str), "Invalid evidence locator")
                 date.fromisoformat(evidence["date"])
                 source(evidence["url"], demo)
 

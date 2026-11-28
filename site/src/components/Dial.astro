@@ -1,0 +1,30 @@
+---
+import {axisName, signed} from "../lib/data";
+import type {Axis} from "../lib/data";
+
+interface Props { axis: Axis; value: number | null; id: string; compact?: boolean }
+const {axis, value, id, compact = false} = Astro.props;
+const angle = value === null ? 0 : value * 45;
+const colors = axis === "economic"
+  ? ["#245c82", "#f3ede0", "#a83240"]
+  : ["#775523", "#f3ede0", "#674495"];
+const ticks = [-2, -1, 0, 1, 2];
+const label = axisName[axis] + " · " + (value === null ? "bez skóre" : signed(value));
+---
+<svg viewBox="0 0 256 136" role="img" aria-label={label} class:list={["dial", {compact}]} data-axis={axis} data-value={value ?? "unknown"}>
+  <defs><linearGradient id={id} x1="0" x2="1" y1="0" y2="0">
+    <stop offset="0" stop-color={colors[0]}/><stop offset=".5" stop-color={colors[1]}/><stop offset="1" stop-color={colors[2]}/>
+  </linearGradient></defs>
+  <path d="M 22 118 A 106 106 0 0 1 234 118" fill="none" stroke={"url(#"+id+")"} stroke-width={compact ? 24 : 20}/>
+  {!compact && ticks.map(t => <g transform={`rotate(${t*45} 128 118)`}>
+    <path d="M128 27v5" stroke="#64706c" stroke-width="1.5"/>
+    <text x="128" y="46" text-anchor="middle" transform={`rotate(${-t*45} 128 42)`}>{signed(t)}</text>
+  </g>)}
+  {value !== null ? <g class="needle" transform={`rotate(${angle} 128 118)`}>
+    <path d="M123 118 L128 37 L133 118 Z" fill="#243837"/>
+    <circle cx="128" cy="118" r="7" fill="#243837" stroke="#fffdf7" stroke-width="2"/>
+  </g> : <text x="128" y="119" text-anchor="middle" class="unknown-symbol">{compact ? "?" : "—"}</text>}
+</svg>
+<style>
+.dial{display:block;width:min(100%,20rem);margin:0 auto;overflow:visible}.dial text{fill:#465957;font:10px system-ui,sans-serif;font-variant-numeric:tabular-nums}.dial .unknown-symbol{font:600 24px Georgia,serif}.dial.compact{width:3rem;margin:0}.compact .unknown-symbol{font-size:58px}
+</style>

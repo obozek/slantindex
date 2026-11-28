@@ -33,7 +33,7 @@ def applied_scores(ep, person, app, reviews):
         result[axis] = {
             "subject": subject, "assessment": chosen["id"] if chosen else None,
             "status": chosen["status"] if chosen else "awaiting",
-            "score": chosen["score"] if chosen else None,
+            "score": chosen.get("score") if chosen else None,
         }
     return result
 
@@ -160,20 +160,22 @@ def measure(rows, axis, weighting="time"):
                 guests=len(scored_people), appearances=len(originals), reasons=reasons)
 
 
-def public_measure(rows, axis, weighting):
+def public_measure(rows, axis, weighting, *, complete=True):
     data = measure(rows, axis, weighting)
+    if not complete:
+        data["reasons"].append("schedule")
     if data["reasons"]:
         data.update(index=None, sensitivity=None)
     return data
 
 
-def summarize(rows):
+def summarize(rows, *, complete=True):
     voices = defaultdict(Fraction)
     for r in rows:
         voices[r["person"]] += r["seconds"]
     seconds = sum(voices.values())
     return {
-        "axes": {axis:{w:public_measure(rows, axis, w) for w in ("time","episode")} for axis in AXES},
+        "axes": {axis:{w:public_measure(rows, axis, w, complete=complete) for w in ("time","episode")} for axis in AXES},
         "seconds": seconds, "estimated": sum(r["estimated"] for r in rows),
         "voiceCount": len(voices), "originals": len({(r["episode"],r["person"]) for r in rows if r["original"]}),
         "voices": sorted(voices.items(), key=lambda kv:(-kv[1],kv[0])),

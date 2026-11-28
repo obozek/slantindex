@@ -1,4 +1,5 @@
 ---
+import InstitutionMarks from "../components/InstitutionMarks.astro";
 import Layout from "../components/Layout.astro";
 import { data, dateText } from "../lib/data";
 ---
@@ -12,6 +13,7 @@ import { data, dateText } from "../lib/data";
       {data.institutions.map(profile => <article id={profile.id} class="person">
         <h2>{profile.name}</h2>
         <p class="kicker">{profile.kind}</p>
+        <InstitutionMarks id={profile.id}/>
         <p>{profile.description} <a href={profile.about}>O organizaci ↗</a></p>
         <p>{profile.finding} <a href={profile.publication}>Původní podklad ↗</a></p>
         <p>{profile.example.show} · <time datetime={profile.example.date}>{dateText(profile.example.date)}</time><br/>

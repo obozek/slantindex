@@ -1,16 +1,19 @@
-"""Import month-sized batches and serialize compact, non-personal archive facts."""
+"""Import completed Prague schedule days and retain the source of each monthly row."""
 import argparse
-import json
-import sys
 from contextlib import closing
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
+import json
 from pathlib import Path
+import sys
+import tempfile
 from time import sleep
 from urllib.error import HTTPError
 
 from .__main__ import fetch
 from .archive import connect, dates, import_day, snapshot
-from .schedule import STATION, source_url
+from .schedule import PRAGUE, STATION, source_url
+
+COUNT_FIELDS = ("slots", "repeatSlots", "unknownRepeatSlots", "missingShowId", "coveredSeconds")
 
 
 def months(first, last):
@@ -21,19 +24,25 @@ def months(first, last):
 
 
 def write_month(db, start, end, directory):
-    days = snapshot(db, start, end)["days"]
     result = {}
-    for day in days:
-        if day["available"]:
-            result[day["date"]] = [
-                day[key] for key in ("slots", "repeatSlots", "unknownRepeatSlots",
-                                     "missingShowId", "coveredSeconds")
-            ]
+    for day in snapshot(db, start, end)["days"]:
+        if not day["available"]:
+            continue
+        if day["source"] != source_url(date.fromisoformat(day["date"])):
+            raise ValueError(f"Unverified schedule source for {day['date']}")
+        result[day["date"]] = {"source": day["source"], "counts": [day[key] for key in COUNT_FIELDS]}
+    if not result:
+        return result
     directory.mkdir(parents=True, exist_ok=True)
     path = directory / f"{start:%Y-%m}.json"
     existing = json.loads(path.read_text()) if path.exists() else {}
     existing.update(result)
-    path.write_text(json.dumps(existing, sort_keys=True, indent=None) + "\n")
+    if any(not isinstance(row, dict) for row in existing.values()):
+        raise ValueError(f"Refresh the full month to replace legacy rows in {path}")
+    with tempfile.NamedTemporaryFile("w", dir=directory, delete=False) as file:
+        json.dump(existing, file, sort_keys=True, indent=2)
+        file.write("\n")
+    Path(file.name).replace(path)
     return result
 
 
@@ -45,26 +54,34 @@ def main():
     parser.add_argument("--out", type=Path, default=Path("data/archive"))
     parser.add_argument("--refresh", action="store_true")
     args = parser.parse_args()
+    if args.first > args.last or args.last >= datetime.now(PRAGUE).date():
+        parser.error("Choose an inclusive range of completed Prague days")
     args.db.parent.mkdir(parents=True, exist_ok=True)
+    failed = False
     with closing(connect(args.db)) as db:
         for start, end in months(args.first, args.last):
             for day in dates(start, end):
-                if not args.refresh and db.execute("SELECT 1 FROM schedule_day WHERE station=? AND day=?",
-                                                  (STATION, day.isoformat())).fetchone():
-                    continue
                 url = source_url(day)
+                if not args.refresh and db.execute(
+                    "SELECT 1 FROM schedule_day WHERE station=? AND day=? AND source_url=?",
+                    (STATION, day.isoformat(), url),
+                ).fetchone():
+                    continue
                 try:
                     import_day(db, day, fetch(url), url)
                 except HTTPError as exc:
                     if exc.code not in (404, 410):
                         raise
+                    failed = True
                     print(f"Missing {day} (HTTP {exc.code})", file=sys.stderr)
                 except ValueError as exc:
+                    failed = True
                     print(f"Unusable {day}: {exc}", file=sys.stderr)
                 sleep(0.25)
             result = write_month(db, start, end, args.out)
-            print("ARCHIVE " + json.dumps(result, separators=(",", ":")), flush=True)
+            print(f"{start} to {end}: {len(result)} retained days", flush=True)
+    return int(failed)
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

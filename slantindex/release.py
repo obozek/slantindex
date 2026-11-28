@@ -21,25 +21,31 @@ SHOW_WINDOW = 90
 def observed_days(directory):
     result = {}
     for path in sorted(directory.glob("????-??.json")):
-        for key, values in json.loads(path.read_text()).items():
+        for key, row in json.loads(path.read_text()).items():
             day = date.fromisoformat(key)
+            require(isinstance(row, dict) and row.get("source") == source_url(day),
+                    f"Unverified archive source for {key}; refresh this month from ČRo")
+            values = row.get("counts", [])
             require(key[:7] == path.stem and len(values)==5 and all(type(n) is int and n>=0 for n in values),
                     "Invalid monthly archive")
             slots, repeats, unknown, missing, seconds = values
             start,end = day_bounds(day)
             require(seconds <= end-start and repeats+unknown<=slots and missing<=slots,"Invalid archive counts")
-            result[key] = dict(date=key, available=True, source=source_url(day),
+            result[key] = dict(date=key, available=True, source=row["source"],
                                secondsInDay=end-start, slots=slots, repeatSlots=repeats,
                                unknownRepeatSlots=unknown, missingShowId=missing, coveredSeconds=seconds)
     return result
+
+
+def available_days(days, first, last):
+    return sum(bool(days.get(str(day), {}).get("available")) for day in dates(first, last))
 
 
 def rolling(rows, days, first, last, length, roles, scope):
     points = []
     for day in dates(first,last):
         start = day-timedelta(days=length-1)
-        window = [days.get(str(d)) for d in dates(start,day)]
-        recovered = sum(bool(d and d["available"]) for d in window)
+        recovered = available_days(days, start, day)
         point = dict(end=str(day), start=str(start), days=recovered, length=length,
                      economic=None, cultural=None)
         if recovered == length and rows:
@@ -96,13 +102,16 @@ def build(db, last, mode, monthly):
             scopes.append(("instituce/"+k,"institution",v["name"],{"institution":k}))
     views = {}
     for slug,kind,title,scope in scopes:
+        length = SHOW_WINDOW if kind == "show" else WINDOW
+        window_first = last - timedelta(days=length - 1)
+        complete = available_days(archive, window_first, last) == length
         filters = {}
         for f,roles in FILTERS.items():
-            selected = window_rows(rows,lower,upper,roles,**scope)
-            filters[f] = {"summary":summarize(selected), "credits":selected}
+            selected = window_rows(rows,day_bounds(window_first)[0],upper,roles,**scope)
+            filters[f] = {"summary":summarize(selected, complete=complete), "credits":selected}
             if kind in ("station","show"):
-                filters[f]["trend"]=rolling(rows,archive,history_start,last,SHOW_WINDOW if kind=="show" else WINDOW,roles,scope)
-        views[slug] = dict(kind=kind,title=title,filters=filters)
+                filters[f]["trend"]=rolling(rows,archive,history_start,last,length,roles,scope)
+        views[slug] = dict(kind=kind,title=title,first=str(window_first),filters=filters)
         if kind=="journalist":
             own = window_rows(rows,lower,upper,("staff",),person=scope["journalist"])
             views[slug]["commentary"] = own
@@ -113,9 +122,19 @@ def build(db, last, mode, monthly):
                 "airing":("id","episode","start","end","kind","station","source")}[kind]
         public[kind]={k:{f:v[f] for f in fields} for k,v in records[kind].items()}
     # Only explicitly public fields cross the boundary. Proposals and editorial notes stay private.
-    public["assessment"]={k:{field:v[field] for field in ("subject","axis","score","status","reason",
-        "evidence","since","until","revision","reviewedAt")} for k,v in records["assessment"].items()
-        if v["publishable"] and v["decision"]=="approved"}
+    public["assessment"] = {}
+    for key, assessment in records["assessment"].items():
+        if not assessment["publishable"] or assessment["decision"] != "approved":
+            continue
+        entry = {field: assessment[field] for field in (
+            "subject", "axis", "status", "reason", "since", "until", "revision", "reviewedAt"
+        )}
+        entry["score"] = assessment.get("score")
+        evidence = assessment.get("evidence")
+        entry["evidence"] = {field: evidence[field] for field in (
+            "author", "date", "quote", "url", "locator"
+        ) if field in evidence} if evidence else None
+        public["assessment"][key] = entry
     public["episode"]={k:dict(v,appearances={p:{f:a.get(f) for f in ("roles","capacity","represents","source","passage")}
         for p,a in v["appearances"].items()}) for k,v in public["episode"].items()}
     available = [archive[str(d)] for d in dates(first,last) if str(d) in archive]
@@ -164,6 +183,9 @@ def main():
     require(args.to < today, "A release ends on a completed Prague day")
     if args.db and not args.db.is_file():
         cli.error("Database does not exist")
+    if args.db and (args.out.resolve() == args.db.resolve()
+                    or (args.out.exists() and args.out.samefile(args.db))):
+        cli.error("Choose an output path distinct from the database")
     with closing(connect(args.db or ":memory:")) as db:
         if args.mode=="demo" and not args.db:
             import_pack(db,demo_pack(args.to))

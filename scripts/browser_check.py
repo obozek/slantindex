@@ -31,33 +31,49 @@ def main():
                 assert page.goto(base+"/").ok
                 assert page.locator("html").get_attribute("lang")=="cs"
                 assert page.locator(".demo").count()==int(mode=="demo")
-                page.keyboard.press("Tab")
-                assert page.locator(".skip").evaluate("(el)=>document.activeElement===el")
-                assert page.locator(".skip").evaluate("(el)=>getComputedStyle(el).outlineStyle!=='none'")
+                assert page.locator("nav.filters, .coverageCard").count() == 0
+                assert page.locator(".instrument").count() == 2
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
                 page.screenshot(path=str(args.screenshots/f"{mode}-{size}.png"))
-                assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
-                page.get_by_role("link",name="Externí komentáře",exact=True).click()
-                assert page.locator('[aria-current="page"]').inner_text()=="Externí komentáře"
-                if mode=="demo":
-                    expected=data["views"]["prehled"]["filters"]["komentatori"]["summary"]["axes"]["economic"]["time"]
-                    cell=page.locator("#economic").locator("..").locator(".index")
-                    if expected["index"] is None:
-                        assert cell.inner_text()=="Index neurčen"
+                page.locator(".history").screenshot(path=str(args.screenshots/f"trend-{mode}-{size}.png"))
+                page.keyboard.press("Tab")
+                expect(page.locator(".skip")).to_be_focused()
+                assert page.locator(".skip").evaluate("(el)=>getComputedStyle(el).outlineStyle!=='none'")
+                selection = data["views"]["prehled"]["filters"]["externi"]
+                for axis in ("economic", "cultural"):
+                    value = selection["summary"]["axes"][axis]["time"]["index"]
+                    dial = page.locator(f'.instrument svg[data-axis="{axis}"]')
+                    if value is None:
+                        expect(dial).to_have_attribute("data-value", "unknown")
+                        assert dial.locator(".needle").count() == 0
+                    else:
+                        assert float(dial.get_attribute("data-value")) == value
+                        assert dial.locator(".needle").count() == 1
+                page.get_by_role("link", name="Detail · Ekonomická osa").click()
+                expect(page.locator("#detail-economic")).to_have_js_property("open", True)
+                if mode == "demo":
+                    org = page.locator(".organizations li").filter(has_text="Modelový ústav")
+                    expected = {row["airing"] for row in selection["credits"] if row["represents"] == "ustav"}
+                    expect(org.locator(".org-name small")).to_have_text(f"{len(expected)} doložených vysílání")
+                    assert org.locator('svg[data-axis="economic"]').get_attribute("data-value") == "-1"
+                    org.get_by_role("link", name="Modelový ústav").click()
+                    expect(page.locator("h1")).to_have_text("Modelový ústav")
+                    page.get_by_role("link", name="Přehled stanice").click()
+                    page.locator(".directory-grid a").first.click()
+                    expect(page.locator(".crumb")).to_contain_text("Pořad")
+                    page.get_by_role("link", name="Přehled stanice").click()
+                    page.locator(".history svg a").first.focus()
+                    page.keyboard.press("Enter")
+                    expect(page.locator("h1")).to_have_text("Podklady k bodu trendu")
+                    page.get_by_role("link", name="Přehled stanice").click()
+                    page.get_by_role("link", name="Detail · Ekonomická osa").click()
                     page.locator('a[href="#economic-bin--1"]').click()
-                    panel=page.locator("#economic-bin--1")
+                    panel = page.locator("#economic-bin--1")
                     expect(panel).to_have_js_property("open", True)
                     panel.locator('a[href^="/vysilani/"]').first.click()
                     page.get_by_role("link",name="Podklad pro skóre").first.click()
                     page.get_by_role("link",name="Otevřít původní doklad").click()
                     assert page.url.endswith("/metodika/#doklad-model")
-                else:
-                    measures = data["views"]["prehled"]["filters"]["komentatori"]["summary"]["axes"]
-                    for axis, measure in measures.items():
-                        indicator = page.locator(f'article[aria-labelledby="{axis}"] .index')
-                        if measure["time"]["index"] is None:
-                            expect(indicator).to_have_text("Index neurčen")
-                        else:
-                            expect(indicator).not_to_have_text("Index neurčen")
                 if mode == "observed":
                     page.get_by_role("link", name="Instituce", exact=True).click()
                     for profile in data["institutions"]:

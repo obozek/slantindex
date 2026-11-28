@@ -12,6 +12,7 @@ python3 -m unittest discover -s tests -v
 | --- | --- |
 | `tests/test_schedule.py` | Local day boundaries and DST, interval union, midnight carryover, repeated imports, manual corrections, duplicate IDs and missing fields |
 | `tests/test_analysis.py` | Hand-calculated indices and threshold boundaries, overlapping segments, repeats, role filters, historical score revisions, source selection and import rollback |
+| `tests/test_release_boundaries.py` | Database output collisions, archive provenance and partial failure, public evidence fields, publication windows and stale deployment assets |
 | `tests/test_institutions.py` | Profile IDs, required text, parsable example dates, HTTPS links and the broadcaster hostname |
 
 The profile test checks the structure of citations. A reviewer still needs to open the sources and verify the affiliation, date and description. The Python suite does not contact ČRo or Cloudflare.
@@ -39,8 +40,8 @@ python3 -m slantindex.release --mode demo
 build/browser-venv/bin/python scripts/browser_check.py site/dist
 ```
 
-The browser script starts its own local server and checks desktop (1280 px) and mobile (390 px). Both modes exercise keyboard access, role navigation and the archive. In observed mode it also verifies the institutional profile links in the rendered directory. In demo mode it follows a chart bin through a broadcast and a score to its evidence. Screenshots are written to `build/screenshots/`. To inspect the last build manually, run `(cd site && npm run preview)`.
+The browser script starts its own local server and checks desktop (1280 px) and mobile (390 px). Both modes check keyboard access, gauges, page width and the archive. In observed mode it also verifies the institutional profile links in the rendered directory. In demo mode it checks institution counts, pictograms and navigation to shows and historical windows, then follows a chart bin through a broadcast and a score to its evidence. Screenshots are written to `build/screenshots/`. To inspect the last build manually, run `(cd site && npm run preview)`.
 
 ## What a green PR verifies
 
-GitHub runs the build matrix, uploads each static site and its screenshots, and dry-runs both Cloudflare targets against the observed site. See [.github/workflows/check.yml](.github/workflows/check.yml). These checks do not call the live schedule API, validate real deployment credentials, issue a certificate, or reach a deployed hostname. The post-deployment HTTPS check runs on staging after a push to `main` and on production after publication of a stable release.
+GitHub runs the build matrix, uploads each static site and its screenshots, and dry-runs both Cloudflare targets against the observed site. See [.github/workflows/check.yml](.github/workflows/check.yml). These checks do not call the live schedule API, validate real deployment credentials, issue a certificate, or reach a deployed hostname. The post-deployment HTTPS check compares the homepage, data download and fingerprinted frontend assets. It runs on staging after a push to `main` and on production after publication of a stable release.

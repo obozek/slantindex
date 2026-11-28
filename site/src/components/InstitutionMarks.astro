@@ -1,0 +1,18 @@
+---
+import Dial from "./Dial.astro";
+import {axes, axisName, signed} from "../lib/data";
+import {institutionAssessment} from "../lib/institutions";
+interface Props {id: string}
+const {id} = Astro.props;
+---
+<div class="marks">{axes.map(axis => {
+  const result = institutionAssessment(id, axis);
+  const value = result?.[1].score ?? null;
+  return <div class="mark-axis">
+    <Dial compact axis={axis} value={value} id={"scale-"+id+"-"+axis}/>
+    <small>{axisName[axis]}<br/>{result ? <a href={"/posudek/"+result[0]+"/"}>{signed(value)}</a> : "Bez skóre"}</small>
+  </div>;
+})}</div>
+<style>
+.marks,.mark-axis{display:flex;align-items:center;gap:.55rem}.marks{gap:clamp(.7rem,3vw,2.5rem)}small{color:var(--muted);line-height:1.3;font-size:.72rem}.mark-axis{white-space:nowrap}
+</style>

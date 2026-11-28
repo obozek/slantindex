@@ -12,7 +12,7 @@ export type Summary = {axes: Record<Axis,Record<"time"|"episode",Measure>>; seco
 export type Point = {end:string; start:string; days:number; length:number; economic:number|null; cultural:number|null;
   credits?:[string,string,number,number,boolean][]};
 export type Selection = {summary:Summary; credits:Credit[]; trend?:Point[]};
-export type View = {kind:string; title:string; filters:Record<string,Selection>; commentary?:Credit[]};
+export type View = {first:string;kind:string; title:string; filters:Record<string,Selection>; commentary?:Credit[]};
 export type Day = {date:string; available:boolean; source:string|null; slots?:number; repeatSlots?:number;
   secondsInDay?:number; coveredSeconds?:number};
 type Appearance = {roles:string[]; capacity:string; represents:string|null; source:string; passage:string};
@@ -33,13 +33,13 @@ type Release = {institutions:InstitutionProfile[];mode:"demo"|"observed";first:s
 export const data = input as unknown as Release;
 export const axes:Axis[] = ["economic","cultural"];
 export const axisName = {economic:"Ekonomická osa", cultural:"Kulturní osa"};
-export const ends = {economic:["Nižší daně a přerozdělování","Vyšší daně a přerozdělování"],
+export const ends = {economic:["Menší přerozdělování","Větší přerozdělování"],
   cultural:["Konzervativní postoje","Progresivní postoje"]};
 export const roleNames:Record<string,string>={guest:"host", commentator:"externí komentář", staff:"redakční komentář", presenter:"moderování"};
 export const filters:Record<string,string>={externi:"Hosté a externí komentáře",hoste:"Hosté",komentatori:"Externí komentáře",
   redakce:"Redakční komentáře",moderatori:"Moderování",vsichni:"Všechny role"};
 export const reasons:Record<string,string>={guests:"méně než 3 zařazení hosté",appearances:"méně než 10 zařazených vystoupení v premiérách",
-  coverage:"pokrytí skórem pod 60 % nebo chybí jmenovatel"};
+  schedule:"neúplný program za období", coverage:"pokrytí skórem pod 60 % nebo chybí jmenovatel"};
 export const statuses:Record<string,string>={scored:"zařazeno",disputed:"rozporné podklady",insufficient:"málo důkazů",
   inapplicable:"osa se neuplatní",awaiting:"čeká na posouzení"};
 export const kinds:Record<string,string>={station:"Stanice",show:"Pořad",person:"Osoba",institution:"Instituce",journalist:"Novinář"};

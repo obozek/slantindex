@@ -1,56 +1,91 @@
 ---
-import {data,number,percentage,dateText,axes,axisName,signed,name,entityUrl,viewUrl,filters,kinds} from "../lib/data";
+import {data, number, dateText, axes, axisName, ends, signed, name, entityUrl, viewUrl, filters, kinds} from "../lib/data";
+import {institutionRows} from "../lib/institutions";
 import Layout from "./Layout.astro";
+import Dial from "./Dial.astro";
 import Distribution from "./Distribution.astro";
+import InstitutionMarks from "./InstitutionMarks.astro";
 import Credits from "./Credits.astro";
 import Trend from "./Trend.astro";
-const {slug="prehled",filter="externi"}=Astro.props;
-const view=data.views[slug];
-const selected=view.filters[filter], summary=selected.summary;
-const station=view.kind==="station";
-const availableSeconds = data.days.reduce((sum, day) => sum + (day.secondsInDay ?? 0), 0);
-const recentProfiles = data.institutions.filter(profile =>
-  profile.example.date >= data.first && profile.example.date <= data.last
-);
+
+const {slug = "prehled", filter = "externi"} = Astro.props;
+const view = data.views[slug];
+const selected = view.filters[filter];
+const {summary} = selected;
+const station = view.kind === "station";
+const title = station ? "Názorový index ČRo Plus" : view.title;
+const organizations = station ? institutionRows(selected.credits) : [];
+const hasCounts = organizations.some(row => row.count > 0);
+const shows = Object.entries(data.views).filter(([,v]) => v.kind === "show");
+const journalists = Object.entries(data.views).filter(([,v]) => v.kind === "journalist");
+const directories = [{label: "Pořady", entries: shows}, {label: "Redaktoři", entries: journalists}]
+  .filter(directory => directory.entries.length);
+const examples = data.institutions.map(profile => profile.example)
+  .filter(example => example.date >= view.first && example.date <= data.last)
+  .sort((a,b) => b.date.localeCompare(a.date));
 ---
-<Layout title={station?"Kdo dostává prostor na Plusu?":view.title}>
-<div class="hero"><div><div class="kicker">{kinds[view.kind]} <span class="dot"></span> {station?"Český rozhlas Plus":"ČRo Plus"}</div>
-<h1>{station ? <>Kdo dostává prostor<br/>na <em>Plusu?</em></> : view.title}</h1>
-<p class="lead">{station?"Sledujeme, kdo ve vysílání vystupuje, kolik času dostává a jaké veřejně doložené postoje tyto hlasy zastupují.":view.kind==="journalist"?"Výběr hostů v moderovaných dílech a vlastní redakční komentáře.":"Vystoupení v pořadech Českého rozhlasu Plus a podklady k jejich zařazení."}</p>
-<p class="period">{dateText(data.first)} – {dateText(data.last)}</p></div>
-{station && <div class="coverageCard"><span class="kicker">Pokrytí programu</span><strong>{data.recovered}<small> / {data.days.length} dní</small></strong>
-<div class="strip">{data.days.map(d=><a href={"/archiv/#den-"+d.date} aria-label={dateText(d.date)+(d.available?" – program dostupný":" – chybí")} class:list={[d.available?"ok":"gap"]}></a>)}</div>
-{data.mode==="observed" && data.coveredSeconds !== null && availableSeconds > 0 && <p>
-  Program pokrývá {percentage(data.coveredSeconds / availableSeconds)} času ve dnech s dostupnými daty.
-</p>}
-<p>{data.slots===null?"Program v tomto období chybí.":number(data.slots)+" položek programu, z toho "+number(data.repeats)+" označených repríz"} · <a href="/archiv/">Zobrazit podrobnosti</a></p></div>}</div>
-<nav class="filters" aria-label="Vyberte vysílací role">{Object.entries(filters).map(([key,label])=><a href={viewUrl(slug,key)} aria-current={filter===key?"page":undefined}>{label}</a>)}</nav>
-{station && data.institutions.length > 0 && <section aria-labelledby="instituce">
-  <div class="sectionHeading"><h2 id="instituce">Instituce ve vysílání</h2><a href="/instituce/">Všechny profily ({data.institutions.length})</a></div>
-  {recentProfiles.length ? <p>Rozhovory z tohoto období v našem výběru. Datum odkazuje na stránku pořadu.</p>
-    : <p>Pro toto období ve výběru zatím chybí rozhovor. V profilech najdete příklady ze staršího vysílání.</p>}
-  <ul class="directory">{recentProfiles.map(p => <li><a href={"/instituce/#"+p.id}>{p.name}</a><small>{p.example.show} · <a href={p.example.url}>{dateText(p.example.date)}</a> · {p.example.topic}</small></li>)}</ul>
-</section>}
-<section id="osy"><div class="sectionHeading"><h2>Jaké postoje dostaly prostor</h2><a href="/metodika/">Jak číst index ↗</a></div>
-<p>Osy popisují výběr hlasů podle veřejně doložených postojů. Z čísel nelze vyvozovat názor redakce ani obsah jednotlivého rozhovoru.</p>
-{data.mode==="observed" && !data.knownBroadcasts && <p class="notice">Program je dostupný. Jmenné obsazení a podklady pro skóre zatím čekají na ověření. Podíl jednotlivých postojů proto neznáme.</p>}
-<div class="axes">{axes.map(axis=><Distribution axis={axis} m={summary.axes[axis].time} episodes={summary.axes[axis].episode}/>)}</div></section>
-<section><h2>{view.kind==="journalist"?"Koho novinář pozval":"Kdo měl nejvíc prostoru"}</h2><p>{summary.voiceCount} doložených hlasů · {summary.originals} vystoupení v premiérách · {number(summary.seconds/60)} započtených minut</p>
-{summary.voices.length>0 ? <><ol class="rank">{summary.voices.map(([p,seconds])=><li><a href={entityUrl(p)}>{name(p)}</a><meter aria-label="Podíl započteného času" value={seconds} max={summary.seconds||1}></meter><b>{number(seconds/60)} min</b></li>)}</ol>
-<p>Největší individuální podíl {percentage(summary.largestShare)}. Odhadnutá minutáž {number(summary.estimated/60)} min.</p></>:<p class="empty">Pro vybrané role chybějí doložené údaje o účasti. Pořadí hlasů zatím nelze sestavit.</p>}</section>
-{view.commentary && <section><h2>Vlastní redakční komentáře</h2><Credits rows={view.commentary}/></section>}
+<Layout title={title}>
+<header class="index-heading">
+  {station ? <p class="kicker">Český rozhlas Plus</p> : <p class="crumb"><a href="/">Přehled stanice</a> / {kinds[view.kind]}</p>}
+  <h1>{station ? "Názorový index" : title}</h1>
+  <p>{station ? "Hodnoty vycházejí z programu ČRo Plus za posledních 30 dní sledovaného období." :
+    view.kind === "journalist" ? "Postoje hostů v moderovaných pořadech." : "Postoje zastoupené v doložených vysíláních."}
+    <strong>{dateText(view.first)} – {dateText(data.last)}</strong></p>
+  {filter !== "externi" && <p>{filters[filter]} · <a href={viewUrl(slug)}>Základní pohled</a></p>}
+</header>
+<div class="instrument-grid">{axes.map(axis => {
+  const value = summary.axes[axis].time.index;
+  return <article class="instrument" aria-labelledby={"label-"+axis}>
+    <div class="instrument-title"><h2 id={"label-"+axis}>{axisName[axis]}</h2>
+      <a href={"#detail-"+axis} aria-label={"Podklady · "+axisName[axis]}>Podklady ↘</a></div>
+    <a class="gauge-link" href={"#detail-"+axis} aria-label={"Detail · "+axisName[axis]}>
+      <Dial axis={axis} value={value} id={"face-"+axis}/>
+    </a>
+    <div class="reading">{value === null ? "Skóre neurčeno" : signed(value)}</div>
+    <div class="poles"><span>{ends[axis][0]}</span><span>{ends[axis][1]}</span></div>
+  </article>;
+})}</div>
 {selected.trend && <Trend points={selected.trend} scope={slug} filter={filter}/>}
-<section><h2>Od skóre k vysílání</h2><p>Vyberte stupeň škály. U jednotlivých vysílání najdete započtený čas, původ hodnocení a zdroj.</p>
-<div class="drill">{axes.map(axis=><div><h3>{axisName[axis]}</h3>{[-2,-1,0,1,2,"unknown"].map(bin=>{
+{station && <>
+<section class="breakdown"><div class="sectionHeading"><h2>Instituce a think-tanky</h2>
+{data.institutions.length>0 && <a href="/instituce/">Profily institucí ↗</a>}</div>
+<p>{hasCounts ? "Počet doložených vysílání se zástupcem organizace v tomto období. Více zástupců ve stejném vysílání počítáme jednou. Ukazatele zachycují hodnocení instituce ke konci období." :
+"U těchto organizací máme zdroje a rozhovory z archivu. Pro sestavení pořadí zatím chybí ověřené údaje o účasti."}</p>
+<ul class="organizations">{organizations.map(row => <li><div class="org-name"><a href={row.href}>{row.name}</a>
+{hasCounts && <small>{number(row.count)} doložených vysílání</small>}</div><InstitutionMarks id={row.id}/></li>)}</ul>
+</section>
+<section class="breakdown"><h2>Pořady a redaktoři</h2>
+{directories.length ? <div class="directory-grid">
+{directories.map(({label, entries}) =>
+  <div><h3>{label}</h3><ul>{entries.map(([key,v]) => <li><a href={viewUrl(key)}>{v.title}</a></li>)}</ul></div>)}</div> :
+<><p>Ověřené odkazy na pořady ve sledovaném období. Profily redaktorů se zobrazí po ověření moderovaných vysílání.</p>
+<ul class="source-list">{examples.map(example=><li><a href={example.url}>{example.show} · {example.topic} ↗</a><small>{dateText(example.date)}</small></li>)}</ul></>}
+</section></>}
+{!station && <section><h2>{view.kind==="journalist"?"Hosté v pořadech":"Doložené hlasy"}</h2>
+{summary.voices.length ? <ol class="rank">{summary.voices.map(([p,seconds])=><li><a href={entityUrl(p)}>{name(p)}</a>
+<meter aria-label="Podíl započteného času" value={seconds} max={summary.seconds||1}></meter><b>{number(seconds/60)} min</b></li>)}</ol> : <p>Pro toto období zatím chybí doložené příspěvky.</p>}
+</section>}
+{view.commentary && <section><h2>Vlastní redakční komentáře</h2><Credits rows={view.commentary}/></section>}
+<section class="evidence"><div class="sectionHeading"><h2>Podklady k indexu</h2><a href="/metodika/">Metodika ↗</a></div>
+{axes.map(axis => <details id={"detail-"+axis}><summary>{axisName[axis]} · rozložení minut a zdroje</summary>
+<Distribution axis={axis} m={summary.axes[axis].time} episodes={summary.axes[axis].episode}/>
+{[-2,-1,0,1,2,"unknown"].map(bin=>{
 const rows=selected.credits.filter(r=>bin==="unknown"?r.axes[axis].score===null:r.axes[axis].score===bin);
-return <details id={axis+"-bin-"+bin}><summary>{bin==="unknown"?"Bez skóre":"Skóre "+signed(Number(bin))} <span>({rows.length})</span></summary><Credits rows={rows}/></details>})}</div>)}</div></section>
-{station && Object.keys(data.records.show).length>0 && <section><h2>Pořady a profily</h2><ul class="directory">{Object.entries(data.views).filter(([key])=>key!=="prehled").map(([key,v])=><li><a href={viewUrl(key)}>{v.title}</a><small>{kinds[v.kind]}</small></li>)}</ul></section>}
+return <details id={axis+"-bin-"+bin}><summary>{bin==="unknown"?"Bez skóre":"Skóre "+signed(Number(bin))} · {rows.length}</summary><Credits rows={rows}/></details>})}
+</details>)}</section>
 <script is:inline>
-  function revealBin() {
-    const target = document.getElementById(location.hash.slice(1));
-    if (target instanceof HTMLDetailsElement) target.open = true;
+  function revealEvidence() {
+    let panel = document.getElementById(location.hash.slice(1));
+    while (panel) {
+      if (panel instanceof HTMLDetailsElement) panel.open = true;
+      panel = panel.parentElement;
+    }
   }
-  addEventListener("hashchange",revealBin);
-  revealBin();
+  addEventListener("hashchange", revealEvidence);
+  revealEvidence();
 </script>
 </Layout>
+<style>
+.index-heading{margin:0 0 1.7rem}.index-heading h1{font-size:clamp(2.65rem,6vw,4.8rem);line-height:1;margin:.35rem 0 .75rem}.index-heading p:last-child{color:var(--muted);max-width:none}.index-heading strong{white-space:nowrap;font-size:.9rem;font-weight:550}.instrument-grid,.directory-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}.instrument{border-radius:.45rem;background:#fffdf8;border:1px solid #ccd0c6;padding:1.1rem clamp(1.1rem,2.4vw,2rem) .95rem;box-shadow:0 2px 4px #192e2110}.instrument-title,.poles,.organizations li{display:flex;align-items:center;justify-content:space-between;gap:.75rem}.instrument-title h2,.breakdown h2,.evidence h2{font-size:clamp(1.6rem,3vw,2rem);margin:0}.instrument-title a,.sectionHeading>a{font-size:.84rem}.gauge-link{display:block;margin:1rem 0 .3rem}.reading{text-align:center;font:600 clamp(1.2rem,3vw,2rem) var(--serif);font-variant-numeric:tabular-nums}.poles{border-top:1px solid #e2e3da;padding-top:.7rem;margin-top:.7rem;font-size:.82rem;color:var(--muted)}.poles span:last-child{text-align:right}.organizations,.directory-grid ul,.source-list{padding:0;list-style:none}.organizations li,.source-list li{padding:1rem 0;border-bottom:1px solid var(--line)}.org-name small,.source-list small{display:block;margin-top:.15rem}.org-name a{font-weight:600}.breakdown>p{color:var(--muted);margin-top:.8rem}.directory-grid li{margin:.5rem 0}.evidence>details{padding:.45rem 0}.evidence>details>summary{font-weight:650}.breakdown h3{margin-top:1rem}
+@media(max-width:42rem){.instrument-grid,.directory-grid{grid-template-columns:1fr;gap:.75rem}.organizations li{align-items:flex-start;flex-direction:column}.gauge-link{margin:.65rem auto 0;width:min(100%,15rem)}.index-heading strong{display:block;margin-top:.3rem}}
+</style>
