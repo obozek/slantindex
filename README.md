@@ -4,6 +4,12 @@ SlantIndex studies who gets airtime on Czech Radio Plus. The first working slice
 
 [Architecture](ARCHITECTURE.md) · [Product design](DESIGN.md) · [Archive pilot](docs/archive-pilot.md) · [Methodology](METHODOLOGY.md) · [Testing](TESTING.md)
 
+## Dashboard preview
+
+The example shows both 30-day indices and their history using the fictional demo dataset.
+
+![Czech demo dashboard with economic and cultural gauges above the historical chart](docs/images/dashboard-demo.png)
+
 ## Build the website
 
 Use Python 3.11+ with the IANA timezone database and Node.js 24. Run the checks and generate the observed baseline before building Astro.
