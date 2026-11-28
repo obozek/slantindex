@@ -40,9 +40,13 @@ python3 -m slantindex.release --mode observed --db build/slantindex.sqlite --to 
 
 For subsequent runs, `python3 -m slantindex import` refreshes the last seven complete Prague days. The release builder uses a 30-day display window. To refresh the versioned archive used by CI, run `python3 -m slantindex.history --from YYYY-MM-DD --to YYYY-MM-DD` for the desired completed dates and commit the updated files in `data/archive/`. Use the exit status to gate publication. Re-run a failed range to retry it. The source API can revise old dates.
 
-## Deployments
+## Public deployments
 
-GitHub Actions verifies the observed and demo builds, exercises both in Chromium and validates both Cloudflare configurations. Each deployment downloads the verified observed artifact from its own workflow run.
+The [observed site](https://slantindex-plus.pages.dev) and the [synthetic demo](https://slantindex-plus-demo.pages.dev) each run in their own Cloudflare Pages project. See [build settings, HTTPS verification and the private correction queue](docs/cloudflare-pages.md).
+
+## Optional custom-domain deployment
+
+If the repository variable SLANTINDEX_CUSTOM_DOMAINS is enabled, GitHub Actions deploys the optional Workers targets below. CI verifies the observed and demo builds, exercises both in Chromium and validates both Cloudflare configurations. Each deployment downloads the verified observed artifact from its own workflow run.
 
 | Event | Destination |
 | --- | --- |

@@ -11,8 +11,8 @@ export type Summary = {axes: Record<Axis,Record<"time"|"episode",Measure>>; seco
   estimated:number; voiceCount:number; originals:number; voices:[string,number][]; largestShare:number|null};
 export type Point = {end:string; start:string; days:number; length:number; economic:number|null; cultural:number|null;
   credits?:[string,string,number,number,boolean][]};
-export type Selection = {summary:Summary; credits:Credit[]; trend?:Point[]};
-export type View = {first:string;kind:string; title:string; filters:Record<string,Selection>; commentary?:Credit[]};
+export type Selection = {summary:Summary; credits:Credit[]; trendWindow?:number; trend?:Point[]};
+export type View = {recordings?:Broadcast[];first:string;kind:string; title:string; filters:Record<string,Selection>; commentary?:Credit[]};
 export type Day = {date:string; available:boolean; source:string|null; slots?:number; repeatSlots?:number;
   secondsInDay?:number; coveredSeconds?:number};
 type Appearance = {roles:string[]; capacity:string; represents:string|null; source:string; passage:string};
@@ -34,7 +34,7 @@ type ResearchWindow = {organizationMinutes:Record<string,number>;first:string; l
   shows:Record<string,{minutes:number; guests:number; episodes:number; airings:number}>;
   approved:Record<Axis,Coverage>; includingProposals:Record<Axis,Coverage>};
 type PositionSource = {organization:string; axis:Axis; date:string; quote:string; url:string; locator:string};
-type Release = {airtime:{show:string; start:string; end:string; minutes:number; recording:string; schedule:string}[];positionSources:PositionSource[]; researchWindow:ResearchWindow|null; broadcasts:Broadcast[];institutions:InstitutionProfile[];mode:"demo"|"observed";first:string;last:string;days:Day[];archive:Day[];recovered:number;
+type Release = {emptyTrends:Record<string,Point[]>;airtime:{show:string; start:string; end:string; minutes:number; recording:string; schedule:string}[];positionSources:PositionSource[]; researchWindow:ResearchWindow|null; broadcasts:Broadcast[];institutions:InstitutionProfile[];mode:"demo"|"observed";first:string;last:string;days:Day[];archive:Day[];recovered:number;
   slots:number|null; repeats:number|null; coveredSeconds:number|null;knownBroadcasts:number;views:Record<string,View>;
   records:Records;ledger:Record<string,{axes:Record<Axis,Applied>;roles:string[];seconds:number;estimated:number}>};
 export const data = input as unknown as Release;

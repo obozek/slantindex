@@ -13,6 +13,7 @@ const {slug = "prehled", filter = "externi"} = Astro.props;
 const view = data.views[slug];
 const selected = view.filters[filter];
 const {summary} = selected;
+const trend = selected.trend ?? data.emptyTrends[selected.trendWindow ?? 0];
 const station = view.kind === "station";
 const audit = station && filter === "externi" ? data.researchWindow : null;
 const rankedOrganizations = Object.entries(audit?.organizationMinutes ?? {}).sort((a,b) => b[1] - a[1]).slice(0,5);
@@ -55,7 +56,7 @@ const examples = data.institutions.map(profile => profile.example)
 <p>Součet odhadnutých minut hostů podle doložené organizace v {Object.keys(audit.shows).length} zpracovaných pořadech.</p>
 <ol class="rank">{rankedOrganizations.map(([org,m]) => <li><span>{org}</span><meter aria-label="Minuty v ověřeném vzorku" max={rankedOrganizations[0][1]} value={m}></meter><b>{number(m)} min</b></li>)}</ol>
 <a href="/minuty/">Vysílání a podklady pro minutáž ↗</a></section>}
-{selected.trend && <Trend points={selected.trend} scope={slug} filter={filter}/>}
+{trend && <Trend points={trend} scope={slug} filter={filter}/>}
 {station && data.broadcasts.length > 0 && filter === "externi" && <section class="breakdown">
 <div class="sectionHeading"><h2>Pořady ve sledovaném období</h2><a href="/porady/">Díly a nahrávky ↗</a></div>
 <p>{data.broadcasts.length} různých dílů ve {slotCount(data.broadcasts)} vysílacích termínech podle programu ČRo.</p>
@@ -82,6 +83,10 @@ const examples = data.institutions.map(profile => profile.example)
 {summary.voices.length ? <ol class="rank">{summary.voices.map(([p,seconds])=><li><a href={entityUrl(p)}>{name(p)}</a>
 <meter aria-label="Podíl započteného času" value={seconds} max={summary.seconds||1}></meter><b>{number(seconds/60)} min</b></li>)}</ol> : <p>Pro toto období zatím chybí doložené příspěvky.</p>}
 </section>}
+{view.recordings?.length && <section><h2>Ověřené nahrávky pořadu</h2>
+<p>Soupis obsahuje pouze termíny spárované s konkrétní nahrávkou v tomto 90denním okně.</p>
+<ul class="source-list">{view.recordings.map(ep=><li><a href={ep.source}>{ep.topic} ↗</a>
+<small>{ep.slots.length} termínů · <a href={ep.slots[0].source}>Program ČRo z {dateText(ep.slots[0].start)} ↗</a></small></li>)}</ul></section>}
 {view.commentary && <section><h2>Vlastní redakční komentáře</h2><Credits rows={view.commentary}/></section>}
 <details><summary>Filtrovat podle role · {filters[filter]}</summary><nav aria-label="Role ve vysílání" class="filters">
 {Object.entries(filters).map(([key,label]) => <a href={viewUrl(slug,key)} aria-current={filter===key?"page":undefined}>{label}</a>)}</nav></details>

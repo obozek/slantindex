@@ -8,6 +8,8 @@ import json
 from pathlib import Path
 from urllib.parse import urlsplit
 import tempfile
+import unicodedata
+import re
 
 from .analysis import contributions, public_measure, summarize, window_rows
 from .archive import connect, dates, snapshot
@@ -61,6 +63,27 @@ def rolling(rows, days, first, last, length, roles, scope):
                                     for r in selected]
         points.append(point)
     return points
+
+
+def public_research_window(raw):
+    totals = ("guests", "episodes", "airings", "minutes")
+    assessment = ("scoredMinutes", "scoredGuests", "firstAppearances", "coverage", "missingMinutes")
+    result = {key: raw[key] for key in (*totals, "station", "first", "last", "scheduleDays", "scheduleSlots",
+                                        "representedMinutes", "archiveCounts")}
+    result["shows"] = {name: {k: row[k] for k in totals} for name, row in raw["shows"].items()}
+    result["organizationMinutes"] = {name: float(minutes) for name, minutes in raw["organizationMinutes"].items()}
+    for scenario in ("approved", "includingProposals"):
+        result[scenario] = {axis: {k: raw[scenario][axis][k] for k in assessment} for axis in AXES}
+    return result
+
+
+def institutions():
+    profiles = []
+    for item in json.loads((ROOT / "data/research/institutions.json").read_text()):
+        profile = {field: item[field] for field in ("id", "name", "kind", "description", "about", "finding", "publication")}
+        profile["example"] = {field: item["example"][field] for field in ("date", "show", "topic", "url")}
+        profiles.append(profile)
+    return profiles
 
 
 def public_airtime(audit):
@@ -131,6 +154,20 @@ def build(db, last, mode, monthly, *, approvals=None):
     history_start = max(last-timedelta(days=730-1),min([first]+[date.fromisoformat(k) for k in archive if k <= str(last)]))
     scopes = [("prehled", "station", "Český rozhlas Plus", {})]
     scopes.extend(("porad/"+k, "show",v["name"],{"show":k}) for k,v in records["show"].items())
+    broadcast_path = ROOT / "data/research/broadcasts"
+    observed = observed_broadcasts(broadcast_path, first, last) if mode == "observed" else []
+    reviewed_shows = {}
+    if mode == "observed" and not collection:
+        for episode in observed_broadcasts(broadcast_path, last - timedelta(days=SHOW_WINDOW-1), last):
+            title = episode["show"]
+            ascii_name = unicodedata.normalize("NFKD", title).encode("ascii","ignore").decode().lower()
+            key = "porad/" + re.sub("[^a-z0-9]+", "-", ascii_name).strip("-")
+            if key not in reviewed_shows:
+                reviewed_shows[key] = []
+                scopes.append((key, "show", title, {}))
+            require(not reviewed_shows[key] or reviewed_shows[key][0]["show"] == title, "Ambiguous show slug")
+            reviewed_shows[key].append(episode)
+    empty_trends = {}
     hosts = {p for row in rows for p in row["journalists"]}
     for k,v in records["entity"].items():
         if v["type"]=="person":
@@ -148,9 +185,16 @@ def build(db, last, mode, monthly, *, approvals=None):
         for f,roles in FILTERS.items():
             selected = window_rows(rows,day_bounds(window_first)[0],upper,roles,**scope)
             filters[f] = {"summary":summarize(selected, complete=complete), "credits":selected}
-            if kind in ("station","show"):
-                filters[f]["trend"]=rolling(rows,archive,history_start,last,length,roles,scope)
+            if kind in ("station", "show"):
+                if rows:
+                    filters[f]["trend"] = rolling(rows, archive, history_start, last, length, roles, scope)
+                else:
+                    if length not in empty_trends:
+                        empty_trends[length] = rolling([], archive, history_start, last, length, (), {})
+                    filters[f]["trendWindow"] = length
         views[slug] = dict(kind=kind,title=title,first=str(window_first),filters=filters)
+        if slug in reviewed_shows:
+            views[slug]["recordings"] = reviewed_shows[slug]
         if kind=="journalist":
             own = window_rows(rows,lower,upper,("staff",),person=scope["journalist"])
             views[slug]["commentary"] = own
@@ -188,7 +232,7 @@ def build(db, last, mode, monthly, *, approvals=None):
                 and checked["scheduleDays"] == len(available)
                 and checked["archiveCounts"] == [[day["date"], day["slots"], day["coveredSeconds"],
                         day["repeatSlots"], day["unknownRepeatSlots"], day["missingShowId"]] for day in available]):
-            research_window = checked
+            research_window = public_research_window(checked)
     # Display the organization's own source in the directory, independently of editorial decisions.
     position_sources = []
     if mode == "observed":
@@ -199,14 +243,14 @@ def build(db, last, mode, monthly, *, approvals=None):
                                              **{k: evidence[k] for k in ("date", "quote", "url", "locator")}))
     return dict(version=1,mode=mode,station=STATION,first=str(first),last=str(last),days=month_days,
                 positionSources=position_sources, airtime=public_airtime(research_window),
-                researchWindow=research_window,
+                researchWindow=research_window, emptyTrends=empty_trends,
                 archive=list(sorted((d for d in archive.values() if d["date"]<=str(last)),key=lambda d:d["date"])),
                 recovered=len(available),slots=sum(d["slots"] for d in available) if available else None,
                 repeats=sum(d["repeatSlots"] for d in available) if available else None,
                 coveredSeconds=sum(d["coveredSeconds"] for d in available) if available else None,
                 knownBroadcasts=len(active_airings),views=views,records=public,
-                broadcasts=observed_broadcasts(ROOT/"data/research/broadcasts", first, last) if mode=="observed" else [],
-                institutions=json.loads((ROOT/"data/research/institutions.json").read_text()) if mode=="observed" else [],
+                broadcasts=observed,
+                institutions=institutions() if mode=="observed" else [],
                 ledger={r["airing"]+"/"+r["person"]:dict(axes=r["axes"], roles=r["roles"],
                         seconds=sum((Fraction(b-a,n) for a,b,n,e in r["spans"]), Fraction()),
                         estimated=sum((Fraction(b-a,n) for a,b,n,e in r["spans"] if e), Fraction()))

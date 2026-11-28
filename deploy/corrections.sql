@@ -6,6 +6,7 @@ CREATE TABLE IF NOT EXISTS submission (
   source TEXT,
   created INTEGER NOT NULL,
   state TEXT NOT NULL DEFAULT 'pending' CHECK (state IN ('pending','accepted','rejected')),
+  build_revision TEXT,
   closed INTEGER
 );
 CREATE INDEX IF NOT EXISTS submission_created ON submission(created);

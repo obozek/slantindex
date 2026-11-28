@@ -13,5 +13,5 @@ const demo=data.mode==="demo";
 <header class="mast"><div class="wrap nav"><a class="brand" href="/" aria-label="SlantIndex, úvod"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>SlantIndex</a>
 <nav aria-label="Hlavní navigace"><a href="/">Přehled</a><a href="/archiv/">Archiv</a>{data.institutions.length > 0 && <a href="/instituce/">Instituce</a>}<a href="/metodika/">Metodika</a></nav></div></header>
 <main id="obsah" class="wrap"><slot/></main>
-<footer><div class="wrap"><strong>SlantIndex</strong><span>Nezávislý datový projekt o výběru hlasů ve vysílání.</span><a href="/opravy/">Opravy a soukromí</a><a href="/data.json">Data ke stažení</a></div></footer>
+<footer><div class="wrap"><strong>SlantIndex</strong><span>Nezávislý datový projekt o výběru hlasů ve vysílání.</span><a href={"/opravy/?stranka="+encodeURIComponent(Astro.url.pathname)}>Opravy a soukromí</a><a href="/data.json">Data ke stažení</a></div></footer>
 </body></html>

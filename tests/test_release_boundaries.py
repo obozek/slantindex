@@ -64,8 +64,8 @@ class ReleaseBoundaries(unittest.TestCase):
         def run(first):
             with patch.object(sys, "argv", ["history","--from",str(first),"--to",str(FIXTURE_DATE),
                     "--db",str(self.root/"data.sqlite"),"--out",str(self.root)]), patch.object(
-                    history, "fetch", side_effect=lambda u: FIXTURE.read_bytes() if u == source_url(FIXTURE_DATE)
-                    and first != FIXTURE_DATE else b'{"data":[]}'), patch.object(history, "sleep"):
+                    history, "refresh", side_effect=lambda db, d: import_day(db, d, FIXTURE.read_bytes()
+                    if d == FIXTURE_DATE and first != FIXTURE_DATE else b'{"data":[]}', source_url(d))), patch.object(history, "sleep"):
                 return history.main()
         self.assertEqual(run(FIXTURE_DATE), 1)
         self.assertFalse((self.root/"2026-11.json").exists())

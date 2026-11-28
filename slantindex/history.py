@@ -9,8 +9,8 @@ import tempfile
 from time import sleep
 from urllib.error import HTTPError
 
-from .__main__ import fetch
-from .archive import connect, dates, import_day, snapshot
+from .retrieval import refresh
+from .archive import connect, dates, snapshot
 from .schedule import PRAGUE, STATION, source_url
 
 COUNT_FIELDS = ("slots", "repeatSlots", "unknownRepeatSlots", "missingShowId", "coveredSeconds")
@@ -68,13 +68,16 @@ def main():
                 ).fetchone():
                     continue
                 try:
-                    import_day(db, day, fetch(url), url)
+                    refresh(db, day)
                 except HTTPError as exc:
-                    if exc.code not in (404, 410):
-                        raise
+                    if exc.code == 429 or exc.headers.get("Retry-After"):
+                        write_month(db, start, end, args.out)
+                        print(f"Rate limited on {day}. Retry after {exc.headers.get('Retry-After', 'a later run')}.",
+                              file=sys.stderr)
+                        return 1
                     failed = True
                     print(f"Missing {day} (HTTP {exc.code})", file=sys.stderr)
-                except ValueError as exc:
+                except (ValueError, OSError, KeyError, TypeError) as exc:
                     failed = True
                     print(f"Unusable {day}: {exc}", file=sys.stderr)
                 sleep(0.25)

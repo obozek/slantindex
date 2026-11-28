@@ -7,6 +7,7 @@ const url = (p: Point) => "/okno/" + scope + "/" + filter + "/" + p.end + "/";
 const x = (i: number) => 38 + 656 * i / Math.max(1, points.length - 1);
 const y = (v: number) => 88 - 35 * v;
 const hasValues = points.some(p => axes.some(axis => p[axis] !== null));
+const incomplete = points.filter(p => p.days < p.length).length;
 function line(axis: "economic" | "cultural") {
   return points.map((p,i) => p[axis] === null ? "" :
     ((i && points[i-1][axis] !== null) ? "L" : "M") + x(i) + " " + y(p[axis]!)).join(" ");
@@ -29,8 +30,9 @@ function line(axis: "economic" | "cultural") {
 {!hasValues && <span class="plot-empty">Pro toto období zatím chybí zveřejnitelné skóre.</span>}
 </div>
 {points.length>0 && <div class="dates"><span>{dateText(points[0].end)}</span><span>{dateText(points[points.length-1].end)}</span></div>}
-{hasValues && <details><summary>Hodnoty po dnech a jejich podklady</summary><div class="tablebox"><table><thead><tr><th>Konec období</th><th>Ekonomická osa</th><th>Kulturní osa</th></tr></thead><tbody>
-{points.slice().reverse().map(p=><tr><th>{p.credits?<a href={url(p)}>{dateText(p.end)}</a>:dateText(p.end)}</th><td>{signed(p.economic)}</td><td>{signed(p.cultural)}</td></tr>)}</tbody></table></div></details>}
+{incomplete > 0 && <p>U {incomplete} koncových dat chybí část denních programů potřebných pro celé okno.</p>}
+{points.length > 0 && <details><summary>Hodnoty po dnech a jejich podklady</summary><div class="tablebox"><table><thead><tr><th>Konec období</th><th>Ekonomická osa</th><th>Kulturní osa</th><th>Dnů programu v okně</th></tr></thead><tbody>
+{points.slice().reverse().map(p=><tr><th>{p.credits?<a href={url(p)}>{dateText(p.end)}</a>:dateText(p.end)}</th><td>{signed(p.economic)}</td><td>{signed(p.cultural)}</td><td>{p.days} / {p.length}</td></tr>)}</tbody></table></div></details>}
 </section>
 <style>
 .history{padding:1.4rem clamp(1rem,3vw,2.5rem);border:1px solid var(--line);background:#fffefa;border-radius:.45rem;margin-top:1.25rem}.history h2{font-size:clamp(1.55rem,3vw,2.05rem)}.history p,.dates,.legend{font-size:.85rem;color:var(--muted)}.legend,.dates{display:flex;gap:1rem}.legend{flex-wrap:wrap}.legend span:before{content:"";display:inline-block;width:1.45rem;border-top:3px solid #24645f;margin-right:.4rem;vertical-align:middle}.legend span+span:before{border-color:#76588c;border-top-style:dashed}.plot{position:relative}.plot svg{width:100%;height:clamp(8rem,19vw,15rem);display:block}.plot text{fill:var(--muted);font:11px system-ui,sans-serif}.plot a{color:inherit}.economic{color:#24645f}.cultural{color:#76588c}.plot-empty{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);background:#fffefa;padding:.35rem .8rem;text-align:center;color:#566660;font-size:.87rem;min-width:min(85%,23rem)}.dates{justify-content:space-between;margin-bottom:.4rem}
