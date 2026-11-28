@@ -36,7 +36,7 @@ Ke všem 45 publicistickým blokům Hlavních zpráv v programu Plusu je přiřa
 
 ## Komentáře a další dokumentované pořady
 
-U Názorů a argumentů se podařilo přiřadit nahrávku ke všem 133 termínům. Jde o 30 různých vydání. Do začátku okna spadají i dvě noční reprízy z 28. října. K vydání jsme připojili opakování se shodnou programovou anotací až do dalšího nového dílu. Kde se během víkendu opakuje stejné obecné znění, rozlišuje vydání datum nové relace, moderátor a pořadí repríz. Za samostatný díl nepočítáme každý úryvek, který má ČRo ve svém podcastovém kanálu. Bez ověřených délek jednotlivých komentářů ani redakčních rolí se celé vydání nepřipisuje jedné osobě.
+U Názorů a argumentů se podařilo přiřadit nahrávku ke všem 133 termínům. Jde o 30 různých vydání. Do začátku okna spadají i dvě noční reprízy z 28. října. K vydání jsme připojili opakování se shodnou programovou anotací až do dalšího nového dílu. Kde se během víkendu opakuje stejné obecné znění, rozlišuje vydání datum nové relace, moderátor a pořadí repríz. U deseti vydání z 18.–27. listopadu je navíc 40 odkazů na 39 samostatných nahrávek komentářů. Jeden komentář zazněl v popisu dvou vydání. Zdrojem párování je výslovně uvedené téma ve skladbě vydání a odpovídající nahrávka v archivu. Archivní délky souborů jsou v sekundách v tabulce `clip`. Za samostatný díl nepočítáme každý úryvek, který má ČRo ve svém podcastovém kanálu. Bez ověřených délek jednotlivých komentářů ani redakčních rolí se celé vydání nepřipisuje jedné osobě.
 
 Stejný katalog zahrnuje také všechna čtyři týdenní vydání Týdne Plus a Světa ve 20 minutách a šest očíslovaných dílů rozhlasové dokumentární série. [Vydání, termíny a nahrávky](../data/research/broadcasts/2026-10-29_2026-11-27_publicistika.json)
 

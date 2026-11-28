@@ -16,3 +16,15 @@ V denním programu Plusu byla po jedenácté uvedena zpravodajská relace. Na ni
 **Stanovisko instituce.** Návrh PAQ Research na ekonomické ose je +1. PAQ je spoluautorem reformy, která má podle modelu snížit zdanění práce a v součtu vybrat o 73 miliard Kč více než systém roku 2024. Tento výsledek odpovídá zhruba jednomu procentu HDP. Návrh je v redakčním posouzení. [Studie, oddíl 1.5.4](https://chytrejsidane.cz/Studie_Chytrejsi_dane.pdf#page=51) · [Vydání studie](https://idea.cerge-ei.cz/zpravy/chytrejsi-dane-navrh-reformy-pro-odolne-a-prosperujici-cesko)
 
 **Zmínka ve vysílání.** V epizodě Peníze a vliv z 24. listopadu ČRo odkazuje na propočty PAQ. Jako hosta uvádí právníka a v reportáži cituje i ekonoma z IDEA a prezidenta Svazu průmyslu a dopravy. Pro PAQ odtud plyne odkaz na výzkum, nikoli doložený čas jejího mluvčího. [ČRo Plus](https://plus.rozhlas.cz/zamestnanec-nebo-osvc-skaceme-do-toho-po-hlave-a-nevime-ani-kam-varuje-pravnik-9658331)
+
+
+### Zopakování kontroly
+
+Nástroj `scripts/compare_audio.py` bere dva místní zvukové soubory. Pro každý úryvek vypíše nejlepší nalezený čas, rozdíl proti zdrojové nahrávce a podobnost. Pro jednu listopadovou epizodu použijte po stažení epizody a obou archivních hodin tyto příkazy.
+
+```sh
+python3 scripts/compare_audio.py epizoda.mp3 plus-11.mp3
+python3 scripts/compare_audio.py epizoda.mp3 radiozurnal-11.mp3
+```
+
+U řízené kontroly s řečí nebo měnícím se signálem vloženým za sedm sekund úvodu je očekávaný posun +7,0 s. Uložená listopadová měření používají šest časů uvedených výše.
