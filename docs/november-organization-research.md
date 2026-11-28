@@ -1,10 +1,10 @@
 # Organizace ve vysílání od 29. října do 27. listopadu 2026
 
-Tabulka obsahuje všech 64 organizací s přidělenými minutami externích vystoupení. Jeden díl může zahrnovat více organizací. Repríza přidává termín a odhadované minuty. Kliknutím na návrh skóre otevřete původní doklad. Pomlčka označuje osu bez doloženého číselného návrhu. Žádný návrh zatím nemá redakční schválení.
+Tabulka obsahuje všech 65 organizací s přidělenými minutami externích vystoupení. Jeden díl může zahrnovat více organizací. Repríza přidává termín a odhadované minuty. Kliknutím na návrh skóre otevřete původní doklad. Pomlčka označuje osu bez doloženého číselného návrhu. Žádný návrh zatím nemá redakční schválení.
 
 | Organizace | Díly | Termíny | Odhad minut | Ekonomická osa | Kulturní osa |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Univerzita Karlova | 7 | 20 | 459 | — | — |
+| Univerzita Karlova | 8 | 23 | 532 | — | — |
 | Deník N | 5 | 18 | 422 | — | — |
 | ANO | 10 | 24 | 365,67 | [-1](https://www.anobudelip.cz/file/edee/ke-stazeni/volebni-program-2025.pdf) | — |
 | STAN | 9 | 20 | 348,67 | [+1](https://www.starostove.cz/dobry-program-detailne) | [+2](https://www.starostove.cz/dobry-program-detailne) |
@@ -17,10 +17,10 @@ Tabulka obsahuje všech 64 organizací s přidělenými minutami externích vyst
 | České vysoké učení technické v Praze | 2 | 6 | 153 | — | — |
 | Česká televize | 2 | 6 | 147 | — | — |
 | Svobodní | 3 | 9 | 141,5 | [-2](https://svobodni.cz/politicky-program/) | [-1](https://svobodni.cz/svobodni-v-mediich/rozhovor-libora-vondracka-pro-konzervativni-noviny/) |
-| Motoristé sobě | 4 | 9 | 139,5 | [-1](https://motoristesobe.cz/program2025) | [-1](https://motoristesobe.cz/boris-stastny-narizeni-umoznujici-zmenu-pohlavi-bez-operace-je-desivym-krokem-zadame-navrat-k-normalu-3170) |
 | Milion chvilek pro demokracii | 2 | 6 | 117 | — | — |
 | SPD | 4 | 9 | 116,5 | — | [-1](https://spd.cz/cely-klub-spd-hlasoval-proti-novele-zakona-upravujici-manzelstvi-pro-vsechny/) |
 | Respekt | 2 | 6 | 108,5 | — | — |
+| Motoristé sobě | 3 | 6 | 100,5 | [-1](https://motoristesobe.cz/program2025) | [-1](https://motoristesobe.cz/boris-stastny-narizeni-umoznujici-zmenu-pohlavi-bez-operace-je-desivym-krokem-zadame-navrat-k-normalu-3170) |
 | ČSOB | 1 | 4 | 98 | — | [+1](https://www.vodafone.cz/_sys_/FileStorage/download/3/2340/dopis-premierovi.pdf) |
 | Echo24 | 2 | 6 | 97,5 | — | — |
 | Asociace soukromého zemědělství ČR | 1 | 3 | 80 | — | — |
@@ -61,6 +61,7 @@ Tabulka obsahuje všech 64 organizací s přidělenými minutami externích vyst
 | BESIP | 1 | 3 | 39 | — | — |
 | Deník | 1 | 3 | 39 | — | — |
 | Městský soud v Praze | 1 | 3 | 39 | — | — |
+| Evropští konzervativci a reformisté (ECR) | 1 | 3 | 39 | — | — |
 | Právo | 1 | 1 | 26 | — | — |
 | FTV Prima | 1 | 1 | 25 | — | — |
 | IKEM | 1 | 1 | 25 | — | — |
@@ -72,3 +73,5 @@ Tabulka obsahuje všech 64 organizací s přidělenými minutami externích vyst
 U hosta vystupujícího v odborné roli dokládá příslušnost představení v konkrétním pořadu. Současný životopis sám o sobě nestačí. Přidělený čas v rozhovorech zahrnuje otázky moderátora a u panelu se odhaduje rovným dílem. Zaokrouhlení v tabulce může ovlivnit součet zobrazených minut.
 
 [Zdroje a odůvodnění návrhů](../data/research/organization-proposals.json) · [Posouzení politických stran](politicke-strany-listopad.md) · [Výpočet publikačního prahu](november-score-coverage.md)
+
+Pro Leonardo Plus z 1. listopadu počítáme tři termíny a dohromady 73 minut Univerzitě Karlově. ČRo uvádí Marii Šabackou jako polární ekoložku její přírodovědecké fakulty. Příslušnost ke katedře ekologie potvrzuje i univerzita. V této epizodě jí nepřidáváme druhou instituci podle dřívějšího životopisu. [Rozhovor](https://plus.rozhlas.cz/uz-jsme-ztratili-polovinu-ledovcu-v-alpach-rika-polarni-ekolozka-sabacka-vede-i-9652719) · [Univerzita Karlova](https://is.cuni.cz/webapps/whois2/osoba/1998682544458570/?lang=cs)

@@ -250,7 +250,7 @@
   "episodes": 192,
   "airings": 498,
   "minutes": 12667.0,
-  "representedMinutes": 6197.666666666667,
+  "representedMinutes": 6270.666666666667,
   "organizationMinutes": {
     "ANO": 365.6666666666667,
     "Alarm": 69.0,
@@ -267,6 +267,7 @@
     "Deník Referendum": 50.0,
     "Echo24": 97.5,
     "Evropská federace novinářů": 50.0,
+    "Evropští konzervativci a reformisté (ECR)": 39.0,
     "FTV Prima": 25.0,
     "Filosofický ústav AV ČR": 17.666666666666668,
     "Harvardova univerzita": 76.0,
@@ -282,7 +283,7 @@
     "Milion chvilek pro demokracii": 117.0,
     "Ministerstvo školství, mládeže a tělovýchovy": 52.5,
     "Ministr zdraví": 50.0,
-    "Motoristé sobě": 139.5,
+    "Motoristé sobě": 100.5,
     "Městský soud v Praze": 39.0,
     "ODS": 172.16666666666666,
     "Ochránce práv dětí": 78.0,
@@ -303,7 +304,7 @@
     "Svět motorů": 78.0,
     "TOP 09": 65.0,
     "Trikolora": 52.5,
-    "Univerzita Karlova": 459.0,
+    "Univerzita Karlova": 532.0,
     "Vysoká škola ekonomická v Praze": 78.0,
     "Západočeská univerzita v Plzni": 49.0,
     "Ústav výzkumu globální změny AV ČR": 50.0,
@@ -451,18 +452,18 @@
   },
   "includingProposals": {
     "economic": {
-      "scoredMinutes": 1375.5,
-      "scoredGuests": 31,
-      "firstAppearances": 35,
-      "coverage": 0.10858924765137759,
-      "missingMinutes": 6224.7
+      "scoredMinutes": 1336.5,
+      "scoredGuests": 30,
+      "firstAppearances": 34,
+      "coverage": 0.10551038130575512,
+      "missingMinutes": 6263.7
     },
     "cultural": {
-      "scoredMinutes": 1320.1666666666667,
-      "scoredGuests": 28,
-      "firstAppearances": 32,
-      "coverage": 0.10422094155416962,
-      "missingMinutes": 6280.033333333334
+      "scoredMinutes": 1281.1666666666667,
+      "scoredGuests": 27,
+      "firstAppearances": 31,
+      "coverage": 0.10114207520854715,
+      "missingMinutes": 6319.033333333333
     }
   }
 }
