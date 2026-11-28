@@ -12,6 +12,7 @@ export function GET() {
 
 - [Souhrn vydání](/summary.json) obsahuje časově vážené indexy z hlavní stránky pro externí hosty a komentátory. Rozsah obou os je −2 až +2. Hodnota null znamená, že výsledek nelze zveřejnit. Nula je doložený výsledek.
 - [Veřejný export](/data.json) obsahuje výpočty, doklady a odkazy na zdrojové nahrávky. V broadcasts je jeden díl na nahrávku, v jeho slots každý termín včetně repríz. Pro citaci použijte zdroj nahrávky a denní program u příslušného termínu.
+- [SQLite](/slantindex.sqlite) nabízí termíny, organizační příslušnost u jednotlivých dílů, ověřenou minutáž a výsledek na každé ose ke stažení.
 - [Denní souhrny programu](/schedule.json) uvádějí dostupnost rozpisu ve sledovaném období. Samotná položka programu nedokládá účast hosta ani jeho postoj.
 
 ## Jak čísla ověřit

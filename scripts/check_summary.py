@@ -1,6 +1,8 @@
 """Compare the small public snapshot with its rendered release in either mode."""
+from contextlib import closing
 import json
 import re
+import sqlite3
 import sys
 from pathlib import Path
 
@@ -26,6 +28,20 @@ def check(root):
     for url in re.findall(r"\]\((/[^)]+)\)", guide):
         path = root / url.lstrip("/")
         assert (path / "index.html" if url.endswith("/") else path).is_file(), url
+    path = (root / "slantindex.sqlite").resolve()
+    with closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True)) as db:
+        assert db.execute("PRAGMA integrity_check").fetchone() == ("ok",)
+        assert not db.execute("PRAGMA foreign_key_check").fetchall()
+        assert db.execute("SELECT mode, first, last FROM edition").fetchone() == (
+            release["mode"], release["first"], release["last"])
+        assert dict(db.execute("SELECT name, score FROM axis")) == {
+            axis: row["index"] for axis, row in summary["axes"].items()}
+        assert db.execute("SELECT count(*) FROM recording").fetchone()[0] == summary["matched"]["recordings"]
+        assert db.execute("SELECT count(*) FROM airing").fetchone()[0] == summary["matched"]["airings"]
+        assert db.execute("SELECT count(*) FROM airtime").fetchone()[0] == len(release["airtime"])
+        if audit:
+            minutes = db.execute("SELECT coalesce(sum(minutes), 0) FROM airtime").fetchone()[0]
+            assert abs(minutes - audit["minutes"]) < 1e-6
     print("Public summary, provenance and guide links match the full release.")
 
 

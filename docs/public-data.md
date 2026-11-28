@@ -17,3 +17,13 @@ curl -fsS "$SITE/data.json" | jq '.broadcasts[] | select(.show == "Interview Plu
 ```
 
 An organization's appearance count measures appearances in a documented capacity. A policy citation alone supplies no airtime. Pending proposals never fill a missing index. See [methodology](../METHODOLOGY.md) for the threshold and [testing](../TESTING.md) for builds from local inputs.
+
+The same build publishes `/slantindex.sqlite`. The file contains broadcast and organization data from the public release. In a demo, `axis` contains the synthetic dashboard results and the observed recording catalogue is empty. In an observed release, this query gives one row per organization regardless of how many times an episode aired.
+
+```sql
+SELECT a.organization, COUNT(DISTINCT a.recording) AS recordings, COUNT(*) AS airings
+FROM affiliation AS a JOIN airing AS b ON b.recording = a.recording
+GROUP BY a.organization ORDER BY airings DESC, a.organization;
+```
+
+Read `organization_minutes` for attributed airtime. Joining a panel's whole duration to each organization would count it several times. The `axis` table uses SQL NULL for a withheld index. `research_coverage` keeps approved evidence and the hypothetical inclusion of pending proposals in separate rows. Rebuild with `python3 scripts/export_public_sqlite.py data.json slantindex.sqlite`.
