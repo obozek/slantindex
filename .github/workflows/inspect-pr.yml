@@ -48,12 +48,12 @@ jobs:
       - name: Export dashboard contact sheet for the review
         run: |
           /usr/bin/python3 - <<'PY'
-          from PIL import Image
+          from pathlib import Path
           import base64, io
           for mode,size in [('observed',1280),('demo',1280),('observed',390)]:
               path=f'audit/screenshots-{mode}/{mode}-{size}.png'
-              im=Image.open(path).convert('RGB'); b=io.BytesIO(); im.save(b,format='JPEG',quality=88)
-              data=base64.b64encode(b.getvalue()).decode()
+              raw=Path(path).read_bytes()
+              data=base64.b64encode(raw).decode()
               for i in range(0,len(data),1000):
                   print('SCREENFILE',mode,size,i,data[i:i+1000])
           PY
