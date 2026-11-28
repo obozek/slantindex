@@ -22,4 +22,10 @@ class InstitutionalBaselineTests(TestCase):
                 for url in (p["about"], p["publication"], example["url"]):
                     self.assertEqual(urlsplit(url).scheme, "https")
                     self.assertTrue(urlsplit(url).hostname)
-                self.assertEqual(urlsplit(example["url"]).hostname, "plus.rozhlas.cz")
+                hostname = urlsplit(example["url"]).hostname
+                self.assertIn(hostname, {"plus.rozhlas.cz", "radiozurnal.rozhlas.cz"})
+                if hostname == "radiozurnal.rozhlas.cz":
+                    records = (ep for path in (ROOT / "data/research/broadcasts").glob("*.json")
+                               for ep in json.loads(path.read_text()))
+                    self.assertTrue(any(ep.get("creditSource") == example["url"] and ep["date"] == example["date"]
+                                        and p["name"] in ep["organizations"] for ep in records))
