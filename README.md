@@ -25,9 +25,9 @@ npm run build
 npm run preview
 ```
 
-For 29 October to 27 November 2026, the [broadcast baseline](docs/broadcast-baseline.md) matches all 220 scheduled slots across three interview shows to 70 recordings. The public site lists each match and its sources at `/porady/`.
+The [broadcast baseline](docs/broadcast-baseline.md) describes the dated recording matches. The public site lists the checked shows and sources at `/porady/` and the credited minutes for each broadcast at `/minuty/`.
 
-The observed snapshot ends on the newest completed day in the versioned archive. The date range appears on the dashboard. The institution directory at `/instituce/` links five editorially selected organizations to their own work and to dated examples from the broadcaster. These examples establish a guest's published affiliation. Calculating airtime and political scores requires separate broadcast and assessment evidence. For the labelled synthetic example, follow the demo export and matching Astro build command in [TESTING.md](TESTING.md).
+The observed snapshot ends on the newest completed day in the versioned archive. The date range appears on the dashboard. The institution directory at `/instituce/` links editorially selected organizations to their own work and to dated examples from the broadcaster. These examples establish a guest's published affiliation. Calculating airtime and political scores requires separate broadcast and assessment evidence. For the labelled synthetic example, follow the demo export and matching Astro build command in [TESTING.md](TESTING.md).
 
 ## Import the Plus schedule
 

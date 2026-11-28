@@ -5,7 +5,7 @@
 | slantindex-plus | observed | https://slantindex-plus.pages.dev | CORRECTIONS → slantindex-plus-corrections |
 | slantindex-plus-demo | demo | https://slantindex-plus-demo.pages.dev | none |
 
-Both projects use the connected obozek/slantindex repository, root directory, destination site/dist, Node 24 and Python 3.12. The selected release branch is feat/plus-schedule-archive. Preview builds and automatic production builds are disabled on these projects. The release operator can select a tested revision and trigger the two builds in Pages. The only dynamic route is /api/corrections. All reader pages, assets and downloads are precomputed.
+Both projects use the connected obozek/slantindex repository, root directory, destination site/dist, Node 24 and Python 3.12. The selected release branch is release/pages. Preview builds and automatic production builds are disabled on these projects. The release branch combines the verified application revision with the reviewed public research inputs. Advance it with a fast-forward or an ordinary merge, wait for the observed and demo CI checks, then trigger the two builds in Pages. The code and dated research pull requests remain independently reviewable. The only dynamic route is /api/corrections. All reader pages, assets and downloads are precomputed.
 
 ## Build and verify
 
