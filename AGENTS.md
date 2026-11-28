@@ -13,3 +13,5 @@ SlantIndex measures airtime on ČRo Plus. Read [DESIGN.md](DESIGN.md) for the re
 ## Verification
 
 Use [TESTING.md](TESTING.md) for the observed and synthetic builds. For a calculation change, include a small example with the expected result worked out independently. For a data import change, check repeat runs and failed refreshes against the same database. Use disposable databases for CLI tests.
+
+The compact public contract and an example tracing a number to its sources are in [docs/public-data.md](docs/public-data.md). Keep the homepage, `/summary.json` and `/llms.txt` consistent in both build modes.

@@ -54,7 +54,7 @@ const examples = data.institutions.map(profile => profile.example)
 })}</div>
 {audit && rankedOrganizations.length > 0 && <section class="breakdown"><h2>Koho zastupovali hosté s největší minutáží</h2>
 <p>Součet odhadnutých minut hostů podle doložené organizace v {Object.keys(audit.shows).length} zpracovaných pořadech.</p>
-<ol class="rank">{rankedOrganizations.map(([org,m]) => <li><span>{org}</span><meter aria-label="Minuty v ověřeném vzorku" max={rankedOrganizations[0][1]} value={m}></meter><b>{number(m)} min</b></li>)}</ol>
+<ol class="rank">{rankedOrganizations.map(([org,m]) => <li>{broadcastOrgs.some(entry => entry.name === org) ? <a href={"/porady/#org-"+anchor(org)}>{org}</a> : <span>{org}</span>}<meter aria-label="Minuty v ověřeném vzorku" max={rankedOrganizations[0][1]} value={m}></meter><b>{number(m)} min</b></li>)}</ol>
 <a href="/minuty/">Vysílání a podklady pro minutáž ↗</a></section>}
 {trend && <Trend points={trend} scope={slug} filter={filter}/>}
 {station && data.broadcasts.length > 0 && filter === "externi" && <section class="breakdown">

@@ -1,4 +1,5 @@
 """Check rendered internal routes and fragments, including targets hidden inside openable details."""
+from check_summary import check as check_summary
 from html.parser import HTMLParser
 from pathlib import Path
 import sys
@@ -46,4 +47,6 @@ def check(root):
 
 
 if __name__ == "__main__":
-    check(Path(sys.argv[1]))
+    root = Path(sys.argv[1])
+    check(root)
+    check_summary(root)

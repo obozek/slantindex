@@ -49,3 +49,5 @@ The browser script starts its own local server and checks desktop (1280 px) and 
 GitHub runs the build matrix, uploads each static site and its screenshots, and dry-runs both Cloudflare targets against the observed site. See [.github/workflows/check.yml](.github/workflows/check.yml). These checks do not call the live schedule API, validate real deployment credentials, issue a certificate, or reach a deployed hostname. The post-deployment HTTPS check compares the homepage, data download and fingerprinted frontend assets. It runs on staging after a push to `main` and on production after publication of a stable release.
 
 The rendered link checker validates internal pages and fragments in both builds. Run `python scripts/check_links.py site/dist` after each build. The Pages verification procedure also exercises both canonical HTTPS deployments. [Pages runbook](docs/cloudflare-pages.md)
+
+The same rendered check compares every value in `/summary.json` to `/data.json`, checks the mode and dates in `/llms.txt`, and resolves its links in the built site.

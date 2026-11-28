@@ -13,7 +13,7 @@ const episodeId = (ep: typeof data.broadcasts[number]) => "dil-" + ep.slots[0].i
 {shows.map(([show, episodes]) => <section id={anchor(show)}><h2>{show}</h2>
 {episodes.map(ep => <details id={episodeId(ep)}><summary><time>{dateText(ep.slots[0].start)}</time> · {ep.topic}</summary>
 <p><a href={ep.source}>Nahrávka na mujRozhlasu ↗</a> · Archiv zveřejněn {dateText(ep.date)}.</p>
-{ep.organizations.length > 0 && <p>Doložené organizace: {ep.organizations.join(", ")}.</p>}
+{ep.organizations.length > 0 && <p>Doložené organizace: {ep.organizations.map((name, i) => <>{i > 0 && ", "}<a href={"#org-"+anchor(name)}>{name}</a></>)}.</p>}
 <ul>{ep.slots.map(slot => <li><a href={slot.source}>{timeText(slot.start)} · denní program ↗</a>{slot.repeat && " · označeno jako repríza"}</li>)}</ul>
 </details>)}</section>)}
 {organizations.length > 0 && <section id="organizace"><h2>Organizace ve vybraných pořadech</h2>
