@@ -1,6 +1,6 @@
 # Podklady za 29. října až 27. listopadu 2026
 
-Denní program ČRo Plus obsahuje 2 594 položek ve 30 pražských dnech. [Katalog nahrávek](../data/research/broadcasts/) spojuje 296 různých dílů s 741 termíny. U 192 dílů a 498 termínů evidujeme externího hosta či komentátora. Ve 19 pořadech jde celkem o 211 různých lidí a 12 667 odhadovaných minut. Čas v pořadu s nedoloženým složením panelu či délkou příspěvku zůstává nepřidělený.
+Denní program ČRo Plus obsahuje 2 594 položek ve 30 pražských dnech. [Katalog nahrávek](../data/research/broadcasts/) spojuje 341 různých dílů se 786 termíny. U 192 dílů a 498 termínů evidujeme externího hosta či komentátora. Ve 19 pořadech jde celkem o 211 různých lidí a 12 667 odhadovaných minut. Čas v pořadu s nedoloženým složením panelu či délkou příspěvku zůstává nepřidělený.
 
 | Ukazatel | Ekonomická osa | Kulturní osa |
 | --- | ---: | ---: |
@@ -29,3 +29,7 @@ SELECT name, score FROM axis;
 ```
 
 Řádek `includingProposals` ukazuje dopad případného schválení návrhů platných ke vzniku dílů. Veřejný index čte pouze schválené posudky. Sestavení ze zdrojů popisuje [veřejný datový formát](../docs/public-data.md).
+
+## Hlavní zprávy
+
+Ke všem 45 publicistickým blokům Hlavních zpráv v programu Plusu je přiřazena nahrávka. U každé najdete také stránku Radiožurnálu, kde redakce uvádí hosty a jejich role. Rozhoduje datum a polední či podvečerní vydání. Vydání z 29. října má v podcastovém katalogu další obecnou položku pro tutéž hodinu; v programu ji počítáme jednou. Počet organizací se opírá o představení hostů. V položce s několika po sobě jdoucími rozhovory zůstává délka každého bez ověření hranic nepřidělená. [Všech 45 vazeb mezi termínem, nahrávkou a zdrojem obsazení](../data/research/broadcasts/2026-10-29_2026-11-27_zpravodajstvi.json)
