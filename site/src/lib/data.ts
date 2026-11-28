@@ -30,11 +30,11 @@ type InstitutionProfile = {id:string; name:string; kind:string; description:stri
 export type Broadcast = {show:string; date:string; topic:string; source:string; organizations:string[];
   slots:{id:number;start:string;end:string;repeat:boolean;source:string}[]};
 type Coverage = {scoredMinutes:number; scoredGuests:number; firstAppearances:number; coverage:number|null; missingMinutes:number};
-type ResearchWindow = {first:string; last:string; minutes:number; guests:number; airings:number; episodes:number;
+type ResearchWindow = {organizationMinutes:Record<string,number>;first:string; last:string; minutes:number; guests:number; airings:number; episodes:number;
   shows:Record<string,{minutes:number; guests:number; episodes:number; airings:number}>;
   approved:Record<Axis,Coverage>; includingProposals:Record<Axis,Coverage>};
 type PositionSource = {organization:string; axis:Axis; date:string; quote:string; url:string; locator:string};
-type Release = {positionSources:PositionSource[]; researchWindow:ResearchWindow|null; broadcasts:Broadcast[];institutions:InstitutionProfile[];mode:"demo"|"observed";first:string;last:string;days:Day[];archive:Day[];recovered:number;
+type Release = {airtime:{show:string; start:string; end:string; minutes:number; recording:string; schedule:string}[];positionSources:PositionSource[]; researchWindow:ResearchWindow|null; broadcasts:Broadcast[];institutions:InstitutionProfile[];mode:"demo"|"observed";first:string;last:string;days:Day[];archive:Day[];recovered:number;
   slots:number|null; repeats:number|null; coveredSeconds:number|null;knownBroadcasts:number;views:Record<string,View>;
   records:Records;ledger:Record<string,{axes:Record<Axis,Applied>;roles:string[];seconds:number;estimated:number}>};
 export const data = input as unknown as Release;

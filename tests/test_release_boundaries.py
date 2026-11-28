@@ -101,6 +101,11 @@ class ReleaseBoundaries(unittest.TestCase):
             assessment["evidence"]["url"] = url
         with closing(connect(":memory:")) as db:
             import_pack(db, pack, allow_identifiable=True)
+            with self.assertRaisesRegex(ValueError, "Missing publication approval"):
+                release.build(db, LAST, "observed", self.root)
+            approvals = {f"{r['kind']}/{r['id']}": dict(digest=r["digest"], formats=["pages","download"],
+                         reviewer="fixture", decisionReference="synthetic-test")
+                         for r in db.execute("SELECT * FROM current_record")}
             for complete in (False, True):
                 if complete:
                     months = {}
@@ -109,7 +114,7 @@ class ReleaseBoundaries(unittest.TestCase):
                         months.setdefault(str(day)[:7], {})[str(day)] = {"source":source_url(day),"counts":[1,0,0,0,600]}
                     for key, rows in months.items():
                         (self.root / (key+".json")).write_text(json.dumps(rows))
-                result = release.build(db, LAST, "observed", self.root)
+                result = release.build(db, LAST, "observed", self.root, approvals=approvals)
                 for slug in ("prehled","porad/rozhovor"):
                     view = result["views"][slug]
                     selected = view["filters"]["externi"]

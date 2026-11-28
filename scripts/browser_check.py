@@ -5,6 +5,7 @@ from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from threading import Thread
+from urllib.request import urlopen
 
 from playwright.sync_api import expect, sync_playwright
 
@@ -13,13 +14,20 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("directory",type=Path)
     parser.add_argument("--screenshots",type=Path,default=Path("build/screenshots"))
+    parser.add_argument("--url", choices=["https://slantindex-plus.pages.dev","https://slantindex-plus-demo.pages.dev"],
+                        help="Exercise the isolated HTTPS deployment directly")
     args=parser.parse_args()
-    data=json.loads((args.directory/"data.json").read_text())
+    if args.url:
+        with urlopen(args.url + "/data.json", timeout=20) as response:
+            data = json.load(response)
+        assert data["mode"] == ("demo" if "-demo." in args.url else "observed")
+    else:
+        data=json.loads((args.directory/"data.json").read_text())
     mode=data["mode"]
     args.screenshots.mkdir(parents=True,exist_ok=True)
     server=ThreadingHTTPServer(("127.0.0.1",0),partial(SimpleHTTPRequestHandler,directory=str(args.directory)))
     Thread(target=server.serve_forever,daemon=True).start()
-    base=f"http://127.0.0.1:{server.server_port}"
+    base=args.url or f"http://127.0.0.1:{server.server_port}"
     try:
         with sync_playwright() as playwright:
             browser=playwright.chromium.launch()
@@ -31,7 +39,11 @@ def main():
                 assert page.goto(base+"/").ok
                 assert page.locator("html").get_attribute("lang")=="cs"
                 assert page.locator(".demo").count()==int(mode=="demo")
-                assert page.locator("nav.filters, .coverageCard").count() == 0
+                picker = page.locator("details").filter(has=page.get_by_role("navigation", name="Role ve vysílání", include_hidden=True)).first
+                picker.locator("summary").first.click()
+                picker.get_by_role("link", name="Hosté", exact=True).click()
+                assert page.url.endswith("/role/hoste/")
+                page.get_by_role("link", name="Základní pohled").click()
                 assert page.locator(".instrument").count() == 2
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
                 page.screenshot(path=str(args.screenshots/f"{mode}-{size}.png"))
@@ -76,6 +88,10 @@ def main():
                     assert page.url.endswith("/metodika/#doklad-model")
                 if mode == "observed" and data.get("researchWindow"):
                     audit = data["researchWindow"]
+                    page.get_by_role("link", name="Vysílání a podklady pro minutáž ↗").click()
+                    expect(page.locator("tbody tr")).to_have_count(len(data["airtime"]))
+                    expect(page.get_by_role("link", name="Nahrávka ↗").first).to_have_attribute("href", data["airtime"][0]["recording"])
+                    page.get_by_role("link", name="Přehled stanice").click()
                     page.get_by_role("link", name="Podklady k hodnotě · Kulturní osa").click()
                     detail = page.locator("#detail-cultural")
                     expect(detail).to_have_js_property("open", True)

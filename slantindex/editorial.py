@@ -110,27 +110,33 @@ def verify(records, demo):
 
 
 def import_pack(db, pack, *, allow_identifiable=False):
+    with db:
+        db.execute("BEGIN IMMEDIATE")
+        write_pack(db, pack, allow_identifiable=allow_identifiable)
+
+
+def write_pack(db, pack, *, allow_identifiable=False):
+    """Append revisions inside the caller's transaction, including its correction decision."""
+    require(db.in_transaction, "Editorial writes need an active transaction")
     mode = pack["mode"]
     require(mode in ("demo","observed"), "Unknown collection mode")
     require(mode == "demo" or allow_identifiable, "An operator privacy decision is required")
-    with db:
-        db.execute("BEGIN IMMEDIATE")
-        db.execute("INSERT OR IGNORE INTO collection VALUES (1,?)", (mode,))
-        require(db.execute("SELECT mode FROM collection").fetchone()[0] == mode, "Mixed collections")
-        for kind in KINDS:
-            for doc in pack.get(kind, []):
-                key, rev = doc["id"], doc["revision"]
-                require(re.fullmatch(r"[a-z0-9][a-z0-9-]{0,90}", key), "Invalid record ID")
-                require(type(rev) is int and rev > 0, "Invalid revision")
-                payload = json.dumps(doc, ensure_ascii=False, sort_keys=True, separators=(",",":"))
-                digest = hashlib.sha256(payload.encode()).hexdigest()
-                current = db.execute("SELECT digest FROM editorial_record WHERE kind=? AND id=? AND revision=?",
-                                     (kind, key, rev)).fetchone()
-                if current:
-                    require(current[0] == digest, "A revision is immutable")
-                else:
-                    db.execute("INSERT INTO editorial_record VALUES (?,?,?,?,?)", (kind,key,rev,payload,digest))
-        verify(catalog(db), mode == "demo")
+    db.execute("INSERT OR IGNORE INTO collection VALUES (1,?)", (mode,))
+    require(db.execute("SELECT mode FROM collection").fetchone()[0] == mode, "Mixed collections")
+    for kind in KINDS:
+        for doc in pack.get(kind, []):
+            key, rev = doc["id"], doc["revision"]
+            require(re.fullmatch(r"[a-z0-9][a-z0-9-]{0,90}", key), "Invalid record ID")
+            require(type(rev) is int and rev > 0, "Invalid revision")
+            payload = json.dumps(doc, ensure_ascii=False, sort_keys=True, separators=(",",":"))
+            digest = hashlib.sha256(payload.encode()).hexdigest()
+            current = db.execute("SELECT digest FROM editorial_record WHERE kind=? AND id=? AND revision=?",
+                                 (kind, key, rev)).fetchone()
+            if current:
+                require(current[0] == digest, "A revision is immutable")
+            else:
+                db.execute("INSERT INTO editorial_record VALUES (?,?,?,?,?)", (kind,key,rev,payload,digest))
+    verify(catalog(db), mode == "demo")
 
 
 def match_episode(slot, candidates):

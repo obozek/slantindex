@@ -15,6 +15,7 @@ const selected = view.filters[filter];
 const {summary} = selected;
 const station = view.kind === "station";
 const audit = station && filter === "externi" ? data.researchWindow : null;
+const rankedOrganizations = Object.entries(audit?.organizationMinutes ?? {}).sort((a,b) => b[1] - a[1]).slice(0,5);
 const title = station ? "Názorový index ČRo Plus" : view.title;
 const organizations = station ? institutionRows(selected.credits) : [];
 const hasCounts = organizations.some(row => row.count > 0);
@@ -33,6 +34,9 @@ const examples = data.institutions.map(profile => profile.example)
   <p>{station ? "Hodnoty vycházejí z programu ČRo Plus za posledních 30 dní sledovaného období." :
     view.kind === "journalist" ? "Postoje hostů v moderovaných pořadech." : "Postoje zastoupené v doložených vysíláních."}
     <strong>{dateText(view.first)} – {dateText(data.last)}</strong></p>
+  {station && <p>Index popisuje výběr hlasů ve vysílání. Skóre patří doloženému postoji hosta nebo organizace, kterou zastupoval.</p>}
+  {station && <p><a href="/archiv/">Získaný program</a> · {data.recovered} z {data.days.length} dní · {number(data.slots)} položek.
+    {audit && <> V ověřeném vzorku vystoupilo {number(audit.guests)} externích hostů, kterým připadá odhadem {number(audit.minutes)} minut.</>}</p>}
   {filter !== "externi" && <p>{filters[filter]} · <a href={viewUrl(slug)}>Základní pohled</a></p>}
 </header>
 <div class="instrument-grid">{axes.map(axis => {
@@ -47,6 +51,10 @@ const examples = data.institutions.map(profile => profile.example)
     <div class="poles"><span>{ends[axis][0]}</span><span>{ends[axis][1]}</span></div>
   </article>;
 })}</div>
+{audit && rankedOrganizations.length > 0 && <section class="breakdown"><h2>Koho zastupovali hosté s největší minutáží</h2>
+<p>Součet odhadnutých minut hostů podle doložené organizace v {Object.keys(audit.shows).length} zpracovaných pořadech.</p>
+<ol class="rank">{rankedOrganizations.map(([org,m]) => <li><span>{org}</span><meter aria-label="Minuty v ověřeném vzorku" max={rankedOrganizations[0][1]} value={m}></meter><b>{number(m)} min</b></li>)}</ol>
+<a href="/minuty/">Vysílání a podklady pro minutáž ↗</a></section>}
 {selected.trend && <Trend points={selected.trend} scope={slug} filter={filter}/>}
 {station && data.broadcasts.length > 0 && filter === "externi" && <section class="breakdown">
 <div class="sectionHeading"><h2>Pořady ve sledovaném období</h2><a href="/porady/">Díly a nahrávky ↗</a></div>
@@ -70,15 +78,20 @@ const examples = data.institutions.map(profile => profile.example)
 <><p>Ověřené odkazy na pořady ve sledovaném období. Profily redaktorů se zobrazí po ověření moderovaných vysílání.</p>
 <ul class="source-list">{examples.map(example=><li><a href={example.url}>{example.show} · {example.topic} ↗</a><small>{dateText(example.date)}</small></li>)}</ul></>}
 </section>}</>}
-{!station && <section><h2>{view.kind==="journalist"?"Hosté v pořadech":"Doložené hlasy"}</h2>
+{(!station || summary.voices.length > 0) && <section><h2>{view.kind==="journalist"?"Hosté v pořadech":"Doložené hlasy"}</h2>
 {summary.voices.length ? <ol class="rank">{summary.voices.map(([p,seconds])=><li><a href={entityUrl(p)}>{name(p)}</a>
 <meter aria-label="Podíl započteného času" value={seconds} max={summary.seconds||1}></meter><b>{number(seconds/60)} min</b></li>)}</ol> : <p>Pro toto období zatím chybí doložené příspěvky.</p>}
 </section>}
 {view.commentary && <section><h2>Vlastní redakční komentáře</h2><Credits rows={view.commentary}/></section>}
+<details><summary>Filtrovat podle role · {filters[filter]}</summary><nav aria-label="Role ve vysílání" class="filters">
+{Object.entries(filters).map(([key,label]) => <a href={viewUrl(slug,key)} aria-current={filter===key?"page":undefined}>{label}</a>)}</nav></details>
+{!selected.credits.length && !audit && <p>Pro tento výběr chybějí zveřejněné údaje o jednotlivých vystoupeních.</p>}
 <section class="evidence"><div class="sectionHeading"><h2>Podklady k indexu</h2><a href="/metodika/">Metodika ↗</a></div>
 {axes.map(axis => <details id={"detail-"+axis}><summary>{axisName[axis]} · rozložení minut a zdroje</summary>
 {audit ? <div>
 <p>V {Object.keys(audit.shows).length} zpracovaných pořadech jsme přiřadili {number(audit.minutes)} minut externím hostům a komentátorům. Základem je plánovaná délka rozhovoru. U společných debat se čas dělí mezi hosty.</p>
+<p>Schválené skóre pokrývá {audit.approved[axis].coverage === null ? "neurčený podíl" : number(100*audit.approved[axis].coverage)+" %"} započtené minutáže. Zařazení hosté: {audit.approved[axis].scoredGuests}. Zařazená vystoupení v premiérách: {audit.approved[axis].firstAppearances}.</p>
+{audit.approved[axis].scoredMinutes === 0 && <p>V každém pásmu od −2 do +2 je 0 schválených minut. Bez skóre zůstává {number(audit.minutes)} minut. <a href="/minuty/">Vysílání a zdroje ↗</a></p>}
 <dl class="facts"><dt>Minuty se schváleným skóre</dt><dd>{number(audit.approved[axis].scoredMinutes)} min</dd>
 <dt>Minuty po případném schválení všech současných návrhů</dt><dd>{number(audit.includingProposals[axis].scoredMinutes)} min</dd>
 <dt>Do hranice 60 % by potom zbývalo</dt><dd>{number(audit.includingProposals[axis].missingMinutes)} min</dd></dl>

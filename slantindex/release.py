@@ -1,10 +1,12 @@
 """Build a single public read model from an immutable SQLite read transaction."""
 import argparse
+import csv
 from contextlib import closing
 from datetime import date, datetime, timedelta
 from fractions import Fraction
 import json
 from pathlib import Path
+from urllib.parse import urlsplit
 import tempfile
 
 from .analysis import contributions, public_measure, summarize, window_rows
@@ -61,14 +63,50 @@ def rolling(rows, days, first, last, length, roles, scope):
     return points
 
 
-def build(db, last, mode, monthly):
+def public_airtime(audit):
+    if not audit:
+        return []
+    timings = []
+    seen = set()
+    path = ROOT / "data/research/airtime" / (audit["last"] + ".csv")
+    with path.open() as file:
+        for row in csv.DictReader(file):
+            start = datetime.fromisoformat(row["start"])
+            day = start.astimezone(PRAGUE).date()
+            require(start.utcoffset() is not None and audit["first"] <= str(day) <= audit["last"] and
+                    row["schedule_source"] == source_url(day), "Invalid broadcast day or source")
+            url = urlsplit(row["episode_source"])
+            minutes = float(row["external_minutes"])
+            require(url.scheme == "https" and url.netloc == "www.mujrozhlas.cz" and
+                    row["airing"] not in seen and minutes >= 0, "Invalid broadcast evidence")
+            seen.add(row["airing"])
+            timings.append(dict(show=row["show"], start=row["start"], end=row["end"], minutes=minutes,
+                                recording=row["episode_source"], schedule=row["schedule_source"]))
+    require(abs(sum(row["minutes"] for row in timings) - audit["minutes"]) < 0.01,
+            "Broadcast minutes disagree with the research window")
+    return timings
+
+
+def check_publication(db, approvals):
+    """An editor must approve every current revision for both rendered pages and bulk JSON."""
+    for row in db.execute("SELECT kind,id,digest FROM current_record"):
+        key = f"{row['kind']}/{row['id']}"
+        approval = (approvals or {}).get(key, {})
+        require(approval.get("digest") == row["digest"] and
+                set(approval.get("formats", [])) == {"pages", "download"} and
+                approval.get("reviewer") and approval.get("decisionReference"),
+                f"Missing publication approval for {key}")
+
+
+def build(db, last, mode, monthly, *, approvals=None):
     first = last-timedelta(days=WINDOW-1)
-    collection = db.execute("SELECT mode FROM collection").fetchone()
-    require(not collection or collection[0]==mode,"Editorial collection differs from build mode")
-    require(mode != "demo" or collection, "Demo needs an explicit fixture collection")
-    # snapshot() also supports callers that use it on its own.
     with db:
         db.execute("BEGIN")
+        collection = db.execute("SELECT mode FROM collection").fetchone()
+        require(not collection or collection[0] == mode, "Editorial collection differs from build mode")
+        require(mode != "demo" or collection, "Demo needs an explicit fixture collection")
+        if mode == "observed" and collection:
+            check_publication(db, approvals)
         records = catalog(db)
         dates_db = db.execute("SELECT min(day),max(day) FROM schedule_day").fetchone()
         archive = observed_days(monthly) if mode=="observed" else {}
@@ -160,7 +198,7 @@ def build(db, last, mode, monthly):
                 position_sources.append(dict(organization=item["organization"], axis=item["axis"],
                                              **{k: evidence[k] for k in ("date", "quote", "url", "locator")}))
     return dict(version=1,mode=mode,station=STATION,first=str(first),last=str(last),days=month_days,
-                positionSources=position_sources,
+                positionSources=position_sources, airtime=public_airtime(research_window),
                 researchWindow=research_window,
                 archive=list(sorted((d for d in archive.values() if d["date"]<=str(last)),key=lambda d:d["date"])),
                 recovered=len(available),slots=sum(d["slots"] for d in available) if available else None,
@@ -185,6 +223,7 @@ def main():
     cli=argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--mode",choices=["demo","observed"],default="observed")
     cli.add_argument("--db",type=Path)
+    cli.add_argument("--approvals", type=Path, help="Private revision approvals for named observed output")
     period = cli.add_mutually_exclusive_group()
     period.add_argument("--to", type=date.fromisoformat)
     period.add_argument("--latest-archived", action="store_true",
@@ -211,7 +250,8 @@ def main():
     with closing(connect(args.db or ":memory:")) as db:
         if args.mode=="demo" and not args.db:
             import_pack(db,demo_pack(args.to))
-        output=build(db,args.to,args.mode,args.months)
+        approvals = json.loads(args.approvals.read_text()) if args.approvals else None
+        output=build(db,args.to,args.mode,args.months,approvals=approvals)
     args.out.parent.mkdir(parents=True,exist_ok=True)
     with tempfile.NamedTemporaryFile("w",dir=args.out.parent,delete=False) as file:
         json.dump(output,file,ensure_ascii=False,default=json_value,separators=(",",":"),allow_nan=False)
