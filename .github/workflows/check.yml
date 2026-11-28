@@ -8,6 +8,11 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        mode: [observed, demo]
+    env:
+      SLANTINDEX_MODE: ${{ matrix.mode }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -17,20 +22,17 @@ jobs:
         with:
           node-version: '24'
       - run: python -m unittest discover -s tests -v
-      - run: |
-          python -m slantindex import --fixtures tests/fixtures --from 2026-11-22 --to 2026-11-22
-          python -m slantindex export --from 2026-11-16 --to 2026-11-22 --out site/src/generated/schedule.json
+      - run: python -m slantindex.release --mode "$SLANTINDEX_MODE"
       - run: npm install --no-audit --no-fund && npm run build
         working-directory: site
-      - run: |
-          python - <<'PY'
-          import json
-          from pathlib import Path
-          dist = Path("site/dist")
-          assert "Synthetic schedule data" in (dist / "index.html").read_text()
-          assert json.loads((dist / "schedule.json").read_text()) == json.loads(Path("site/src/generated/schedule.json").read_text())
-          PY
+      - run: pip install playwright==1.55.0 && python -m playwright install chromium
+      - run: python scripts/browser_check.py site/dist
       - uses: actions/upload-artifact@v4
         with:
-          name: static-site
+          name: slantindex-${{ matrix.mode }}
           path: site/dist/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshots-${{ matrix.mode }}
+          path: build/screenshots/

@@ -1,0 +1,53 @@
+import input from "../generated/release.json";
+
+export type Axis = "economic" | "cultural";
+export type Applied = {subject: string | null; assessment: string | null; score: number | null; status: string};
+export type Credit = {person: string; airing: string; episode: string; roles: string[]; seconds: number;
+  original: boolean; estimated: number; axes: Record<Axis, Applied>};
+export type Measure = {index: number | null; coverage: number | null; reviewed: number | null;
+  sensitivity: number[] | null; bins: Record<string, number>; missing: Record<string,number>;
+  total: number; guests:number; appearances:number; reasons:string[]};
+export type Summary = {axes: Record<Axis,Record<"time"|"episode",Measure>>; seconds:number;
+  estimated:number; voiceCount:number; originals:number; voices:[string,number][]; largestShare:number|null};
+export type Point = {end:string; start:string; days:number; length:number; economic:number|null; cultural:number|null;
+  credits?:[string,string,number,number,boolean][]};
+export type Selection = {summary:Summary; credits:Credit[]; trend?:Point[]};
+export type View = {kind:string; title:string; filters:Record<string,Selection>; commentary?:Credit[]};
+export type Day = {date:string; available:boolean; source:string|null; slots?:number; repeatSlots?:number;
+  secondsInDay?:number; coveredSeconds?:number};
+type Appearance = {roles:string[]; capacity:string; represents:string|null; source:string; passage:string};
+type Records = {
+  entity:Record<string,{id:string;name:string;type:string}>;
+  show:Record<string,{id:string;name:string;genre:string}>;
+  episode:Record<string,{id:string;title:string;source:string;show:string;made:string|null;appearances:Record<string,Appearance>}>;
+  airing:Record<string,{id:string;episode:string;start:string;end:string;kind:string;source:string;station:string}>;
+  assessment:Record<string,{subject:string;axis:Axis;score:number|null;status:string;reason:string;
+    evidence:{author:string;date:string;quote:string;url:string;locator?:string}|null;
+    since:string;until:string|null;revision:number;reviewedAt:string}>;
+};
+type Release = {mode:"demo"|"observed";first:string;last:string;days:Day[];archive:Day[];recovered:number;
+  slots:number|null; repeats:number|null; coveredSeconds:number|null;knownBroadcasts:number;views:Record<string,View>;
+  records:Records;ledger:Record<string,{axes:Record<Axis,Applied>;roles:string[];seconds:number;estimated:number}>};
+export const data = input as unknown as Release;
+export const axes:Axis[] = ["economic","cultural"];
+export const axisName = {economic:"Ekonomická osa", cultural:"Kulturní osa"};
+export const ends = {economic:["Nižší daně a přerozdělování","Vyšší daně a přerozdělování"],
+  cultural:["Konzervativní postoje","Progresivní postoje"]};
+export const roleNames:Record<string,string>={guest:"host", commentator:"externí komentář", staff:"redakční komentář", presenter:"moderování"};
+export const filters:Record<string,string>={externi:"Hosté a externí komentáře",hoste:"Hosté",komentatori:"Externí komentáře",
+  redakce:"Redakční komentáře",moderatori:"Moderování",vsichni:"Všechny role"};
+export const reasons:Record<string,string>={guests:"méně než 3 zařazení hosté",appearances:"méně než 10 zařazených vystoupení v premiérách",
+  coverage:"pokrytí skórem pod 60 % nebo chybí jmenovatel"};
+export const statuses:Record<string,string>={scored:"zařazeno",disputed:"rozporné podklady",insufficient:"málo důkazů",
+  inapplicable:"osa se neuplatní",awaiting:"čeká na posouzení"};
+export const kinds:Record<string,string>={station:"Stanice",show:"Pořad",person:"Osoba",institution:"Instituce",journalist:"Novinář"};
+export const airKinds:Record<string,string>={first:"Ověřená premiéra na stanici", repeat:"Repríza", unknown:"Premiéra neověřena"};
+export const number=(n:number|null,digits=1) => n===null ? "—" : n.toLocaleString("cs-CZ",{maximumFractionDigits:digits});
+export const signed=(n:number|null) => n===null ? "—" : (n>0?"+":"")+number(n,2);
+export const percentage=(n:number|null) => n===null?"—":number(100*n)+" %";
+export const dateText=(d:string) => new Intl.DateTimeFormat("cs-CZ",{dateStyle:"medium",timeZone:"Europe/Prague"}).format(new Date(d));
+export const timeText=(d:string) => new Intl.DateTimeFormat("cs-CZ",{dateStyle:"medium",timeStyle:"short",timeZone:"Europe/Prague"}).format(new Date(d));
+export const entityUrl=(id:string) => "/"+(data.records.entity[id].type==="person"?"osoba":"instituce")+"/"+id+"/";
+export const viewUrl=(slug:string,filter="externi") => (slug==="prehled"?"":"/"+slug)+(filter==="externi" ? "/" : "/role/"+filter+"/");
+export const evidenceUrl=(url:string) => url.startsWith("#") ? "/metodika/"+url : url;
+export const name=(k:string) => data.records.entity[k].name;

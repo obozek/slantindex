@@ -1,0 +1,9 @@
+---
+import Layout from "../components/Layout.astro";
+import {data,dateText,number,evidenceUrl} from "../lib/data";
+const byMonth=Map.groupBy(data.archive,d=>d.date.slice(0,7));
+---
+<Layout title="Archiv vysílání"><p class="kicker">Český rozhlas Plus</p><h1>Archiv vysílání</h1>
+<p class="lead">Podklady z denního programu. Délky se počítají ze skutečně pokrytých časových intervalů v časovém pásmu Prahy.</p>
+<h2>Posledních 30 úplných dní</h2><div class="tablebox"><table><thead><tr><th>Datum</th><th>Položky</th><th>Reprízy</th><th>Pokryté minuty</th><th>Zdroj</th></tr></thead><tbody>{data.days.slice().reverse().map(d=><tr id={"den-"+d.date}><th>{dateText(d.date)}</th><td>{d.available?d.slots:"—"}</td><td>{d.available?d.repeatSlots:"—"}</td><td>{d.available?number(d.coveredSeconds!/60):"Chybí den"}</td><td>{d.source?<a href={evidenceUrl(d.source)}>Program ↗</a>:"—"}</td></tr>)}</tbody></table></div>
+<h2>Historie získaných programů</h2><div class="months">{Array.from(byMonth.entries()).reverse().map(([month,days])=><details><summary>{month} · {days.length} dní</summary><ul>{days.map(d=><li><a href={evidenceUrl(d.source!)}>{dateText(d.date)}</a> · {d.slots} položek</li>)}</ul></details>)}</div></Layout>

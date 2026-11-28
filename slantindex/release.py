@@ -1,0 +1,165 @@
+"""Build a single public read model from an immutable SQLite read transaction."""
+import argparse
+from contextlib import closing
+from datetime import date, datetime, timedelta
+from fractions import Fraction
+import json
+from pathlib import Path
+import tempfile
+
+from .analysis import contributions, public_measure, summarize, window_rows
+from .archive import connect, dates, snapshot
+from .demo import demo_pack
+from .editorial import AXES, FILTERS, catalog, import_pack, require
+from .schedule import PRAGUE, STATION, day_bounds, source_url
+
+ROOT = Path(__file__).resolve().parents[1]
+WINDOW = 30
+SHOW_WINDOW = 90
+
+
+def observed_days(directory):
+    result = {}
+    for path in sorted(directory.glob("????-??.json")):
+        for key, values in json.loads(path.read_text()).items():
+            day = date.fromisoformat(key)
+            require(key[:7] == path.stem and len(values)==5 and all(type(n) is int and n>=0 for n in values),
+                    "Invalid monthly archive")
+            slots, repeats, unknown, missing, seconds = values
+            start,end = day_bounds(day)
+            require(seconds <= end-start and repeats+unknown<=slots and missing<=slots,"Invalid archive counts")
+            result[key] = dict(date=key, available=True, source=source_url(day),
+                               secondsInDay=end-start, slots=slots, repeatSlots=repeats,
+                               unknownRepeatSlots=unknown, missingShowId=missing, coveredSeconds=seconds)
+    return result
+
+
+def rolling(rows, days, first, last, length, roles, scope):
+    points = []
+    for day in dates(first,last):
+        start = day-timedelta(days=length-1)
+        window = [days.get(str(d)) for d in dates(start,day)]
+        recovered = sum(bool(d and d["available"]) for d in window)
+        point = dict(end=str(day), start=str(start), days=recovered, length=length,
+                     economic=None, cultural=None)
+        if recovered == length and rows:
+            selected = window_rows(rows,day_bounds(start)[0],day_bounds(day)[1],roles,**scope)
+            for axis in AXES:
+                result = public_measure(selected,axis,"time")
+                point[axis] = result["index"]
+            if any(point[axis] is not None for axis in AXES):
+                point["credits"] = [[r["airing"], r["person"], r["seconds"], r["estimated"], r["original"]]
+                                    for r in selected]
+        points.append(point)
+    return points
+
+
+def build(db, last, mode, monthly):
+    first = last-timedelta(days=WINDOW-1)
+    collection = db.execute("SELECT mode FROM collection").fetchone()
+    require(not collection or collection[0]==mode,"Editorial collection differs from build mode")
+    require(mode != "demo" or collection, "Demo needs an explicit fixture collection")
+    # snapshot() also supports callers that use it on its own.
+    with db:
+        db.execute("BEGIN")
+        records = catalog(db)
+        dates_db = db.execute("SELECT min(day),max(day) FROM schedule_day").fetchone()
+        archive = observed_days(monthly) if mode=="observed" else {}
+        if dates_db[0]:
+            for day in snapshot(db,date.fromisoformat(dates_db[0]),date.fromisoformat(dates_db[1]))["days"]:
+                if day["available"]:
+                    require(day["source"] == source_url(date.fromisoformat(day["date"])) if mode=="observed"
+                            else day["source"].startswith("fixture:"), "Schedule differs from build mode")
+                    archive[day["date"]] = day
+        if mode=="demo":
+            # Each day in this controlled fixture is known. The schedule contains only fixture broadcasts.
+            for day in dates(last-timedelta(days=119),last):
+                key = str(day)
+                items=[a for a in records["airing"].values() if a["start"][:10]==key]
+                start,end=day_bounds(day)
+                archive[key]=dict(date=key,available=True,source="#doklad-model",slots=len(items),
+                                  repeatSlots=sum(a["kind"]=="repeat" for a in items),
+                                  unknownRepeatSlots=0,missingShowId=0,secondsInDay=end-start,
+                                  coveredSeconds=sum(int((datetime.fromisoformat(a["end"])-datetime.fromisoformat(a["start"])).total_seconds()) for a in items))
+    rows = contributions(records,STATION)
+    lower,upper = day_bounds(first)[0],day_bounds(last)[1]
+    history_start = max(last-timedelta(days=730-1),min([first]+[date.fromisoformat(k) for k in archive if k <= str(last)]))
+    scopes = [("prehled", "station", "Český rozhlas Plus", {})]
+    scopes.extend(("porad/"+k, "show",v["name"],{"show":k}) for k,v in records["show"].items())
+    hosts = {p for row in rows for p in row["journalists"]}
+    for k,v in records["entity"].items():
+        if v["type"]=="person":
+            scopes.append(("osoba/"+k,"person",v["name"],{"person":k}))
+            if k in hosts:
+                scopes.append(("novinar/"+k,"journalist",v["name"],{"journalist":k}))
+        else:
+            scopes.append(("instituce/"+k,"institution",v["name"],{"institution":k}))
+    views = {}
+    for slug,kind,title,scope in scopes:
+        filters = {}
+        for f,roles in FILTERS.items():
+            selected = window_rows(rows,lower,upper,roles,**scope)
+            filters[f] = {"summary":summarize(selected), "credits":selected}
+            if kind in ("station","show"):
+                filters[f]["trend"]=rolling(rows,archive,history_start,last,SHOW_WINDOW if kind=="show" else WINDOW,roles,scope)
+        views[slug] = dict(kind=kind,title=title,filters=filters)
+        if kind=="journalist":
+            own = window_rows(rows,lower,upper,("staff",),person=scope["journalist"])
+            views[slug]["commentary"] = own
+    public = {}
+    for kind in ("show","entity","episode","airing"):
+        fields={"show":("id","name","genre"),"entity":("id","type","name"),
+                "episode":("id","title","made","source","show","appearances"),
+                "airing":("id","episode","start","end","kind","station","source")}[kind]
+        public[kind]={k:{f:v[f] for f in fields} for k,v in records[kind].items()}
+    # Only explicitly public fields cross the boundary. Proposals and editorial notes stay private.
+    public["assessment"]={k:{field:v[field] for field in ("subject","axis","score","status","reason",
+        "evidence","since","until","revision","reviewedAt")} for k,v in records["assessment"].items()
+        if v["publishable"] and v["decision"]=="approved"}
+    public["episode"]={k:dict(v,appearances={p:{f:a.get(f) for f in ("roles","capacity","represents","source","passage")}
+        for p,a in v["appearances"].items()}) for k,v in public["episode"].items()}
+    available = [archive[str(d)] for d in dates(first,last) if str(d) in archive]
+    month_days=[archive.get(str(d),dict(date=str(d),available=False,source=None)) for d in dates(first,last)]
+    active_airings = {r["airing"] for r in window_rows(rows,lower,upper,("guest","commentator","presenter","staff"))}
+    return dict(version=1,mode=mode,station=STATION,first=str(first),last=str(last),days=month_days,
+                archive=list(sorted((d for d in archive.values() if d["date"]<=str(last)),key=lambda d:d["date"])),
+                recovered=len(available),slots=sum(d["slots"] for d in available) if available else None,
+                repeats=sum(d["repeatSlots"] for d in available) if available else None,
+                coveredSeconds=sum(d["coveredSeconds"] for d in available) if available else None,
+                knownBroadcasts=len(active_airings),views=views,records=public,
+                ledger={r["airing"]+"/"+r["person"]:dict(axes=r["axes"], roles=r["roles"],
+                        seconds=sum((Fraction(b-a,n) for a,b,n,e in r["spans"]), Fraction()),
+                        estimated=sum((Fraction(b-a,n) for a,b,n,e in r["spans"] if e), Fraction()))
+                        for r in rows})
+
+
+def json_value(value):
+    if isinstance(value,Fraction):
+        return float(value)
+    raise TypeError(type(value).__name__)
+
+
+def main():
+    cli=argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--mode",choices=["demo","observed"],default="observed")
+    cli.add_argument("--db",type=Path)
+    cli.add_argument("--to",type=date.fromisoformat,default=datetime.now(PRAGUE).date()-timedelta(days=1))
+    cli.add_argument("--months",type=Path,default=ROOT/"data/archive")
+    cli.add_argument("--out",type=Path,default=ROOT/"site/src/generated/release.json")
+    args=cli.parse_args()
+    require(args.to < datetime.now(PRAGUE).date(),"A release ends on a completed Prague day")
+    if args.db and not args.db.is_file():
+        cli.error("Database does not exist")
+    with closing(connect(args.db or ":memory:")) as db:
+        if args.mode=="demo" and not args.db:
+            import_pack(db,demo_pack(args.to))
+        output=build(db,args.to,args.mode,args.months)
+    args.out.parent.mkdir(parents=True,exist_ok=True)
+    with tempfile.NamedTemporaryFile("w",dir=args.out.parent,delete=False) as file:
+        json.dump(output,file,ensure_ascii=False,default=json_value,separators=(",",":"),allow_nan=False)
+    Path(file.name).replace(args.out)
+    print(f"{args.mode}: {output['first']} to {output['last']}, {output['recovered']} recovered days")
+
+
+if __name__=="__main__":
+    main()

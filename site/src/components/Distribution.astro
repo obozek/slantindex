@@ -1,0 +1,21 @@
+---
+import {axisName,ends,signed,number,percentage,reasons,statuses} from "../lib/data";
+import type {Axis,Measure} from "../lib/data";
+interface Props {axis:Axis; m:Measure; episodes:Measure;}
+const {axis,m,episodes}=Astro.props;
+const max=Math.max(1,...Object.values(m.bins));
+---
+<article class="axis" aria-labelledby={axis}><div class="headingLine"><h3 id={axis}>{axisName[axis]}</h3><strong class="index">{m.index===null?"Index neurčen":signed(m.index)}</strong></div>
+<div class="axisEnds"><span>− {ends[axis][0]}</span><span>+ {ends[axis][1]}</span></div>
+<div class="bins" aria-label="Rozložení započtených minut">{[-2,-1,0,1,2].map((s)=>
+  <a href={"#"+axis+"-bin-"+s} class:list={["bin",s<0?"neg":s>0?"pos":"zero"]} aria-label={`Skóre ${signed(s)}, ${number(m.bins[s]/60)} minut. Zobrazit vysílání.`}>
+    <span class="barFrame"><span class="bar" style={`height:${m.bins[s]/max*100}%`}></span></span>
+    <b>{signed(s)}</b><small>{number(m.bins[s]/60)} min</small></a>)}</div>
+<p>{m.total===0 ? "Pro tento výběr chybí doložená minutáž." : `Skórem pokryto ${percentage(m.coverage)}, redakčně posouzeno ${percentage(m.reviewed)} započteného času.`}</p>
+{m.reasons.length>0 && <p class="note">Pro zveřejnění chybí dostatečný vzorek ({m.reasons.map(k=>reasons[k]).join(", ")}).</p>}
+<details><summary>Počty, nejistota a epizodní vážení</summary><dl class="facts">
+<dt>Zařazení hosté / vystoupení v premiérách</dt><dd>{m.guests} / {m.appearances}</dd>
+<dt>Rozsah při chybějících skóre</dt><dd>{m.sensitivity?m.sensitivity.map(signed).join(" až "):"Neurčen"}</dd>
+<dt>Epizodní index</dt><dd>{signed(episodes.index)}</dd><dt>Pokrytí podle vystoupení</dt><dd>{percentage(episodes.coverage)}</dd>
+</dl>{episodes.reasons.length>0 && <p>Epizodní index nelze zveřejnit ({episodes.reasons.map(k=>reasons[k]).join(", ")}).</p>}
+{Object.entries(m.missing).map(([k,v])=><p>{statuses[k]} · {number(v/60)} min</p>)}</details></article>

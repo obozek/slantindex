@@ -1,0 +1,13 @@
+---
+import Layout from "../components/Layout.astro";
+import {data} from "../lib/data";
+const live=import.meta.env.PUBLIC_CORRECTIONS_ENABLED==="true" && data.mode==="observed";
+---
+<Layout title="Opravy a soukromí"><div class="prose"><h1>Opravy a soukromí</h1>
+<p class="lead">Nesrovnalost můžete doložit odkazem na vysílání nebo na původní veřejný zdroj.</p>
+{live?<><p>Podnět dostane editor do soukromé fronty. Údaje uveďte jen v rozsahu nutném k ověření opravy. Osobní kontakty ani citlivé údaje neposílejte.</p><form action="/api/corrections" method="post">
+<label for="target">Stránka nebo vysílání na tomto webu</label><input id="target" name="target" required maxlength="300" placeholder="/archiv/"/>
+<label for="reason">Co je třeba opravit a proč?</label><textarea id="reason" name="reason" required minlength="10" maxlength="1800" rows="5"></textarea>
+<label for="link">Odkaz na veřejný podklad (volitelné)</label><input id="link" name="source" type="url" maxlength="800"/>
+<button>Odeslat soukromý podnět</button></form></>:<p class="notice">{data.mode==="demo"?"V modelové ukázce je příjem skutečných podnětů vypnutý.":"Příjem soukromých podnětů bude dostupný po zveřejnění kontaktu na provozovatele."}</p>}
+<p>Veřejná verze obsahuje rozpis programu a souhrnné počty. Přehled pokrytí vychází z programu ČRo. Odkazy na rozhlasové zdroje vedou na stránky třetí strany.</p></div></Layout>

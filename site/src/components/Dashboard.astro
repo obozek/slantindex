@@ -1,0 +1,43 @@
+---
+import {data,number,percentage,dateText,axes,axisName,signed,name,entityUrl,viewUrl,filters,kinds} from "../lib/data";
+import Layout from "./Layout.astro";
+import Distribution from "./Distribution.astro";
+import Credits from "./Credits.astro";
+import Trend from "./Trend.astro";
+const {slug="prehled",filter="externi"}=Astro.props;
+const view=data.views[slug];
+const selected=view.filters[filter], summary=selected.summary;
+const station=view.kind==="station";
+---
+<Layout title={station?"Kdo dostává prostor na Plusu?":view.title}>
+<div class="hero"><div><div class="kicker">{kinds[view.kind]} <span class="dot"></span> {station?"Český rozhlas Plus":"ČRo Plus"}</div>
+<h1>{station ? <>Kdo dostává prostor<br/>na <em>Plusu?</em></> : view.title}</h1>
+<p class="lead">{station?"Sledujeme, kdo ve vysílání vystupuje, kolik času dostává a jaké veřejně doložené postoje tyto hlasy zastupují.":view.kind==="journalist"?"Výběr hostů v moderovaných dílech a vlastní redakční komentáře.":"Vystoupení v pořadech Českého rozhlasu Plus a podklady k jejich zařazení."}</p>
+<p class="period">{dateText(data.first)} – {dateText(data.last)}</p></div>
+{station && <div class="coverageCard"><span class="kicker">Pokrytí programu</span><strong>{data.recovered}<small> / {data.days.length} dní</small></strong>
+<div class="strip">{data.days.map(d=><a href={"/archiv/#den-"+d.date} aria-label={dateText(d.date)+(d.available?" – program dostupný":" – chybí")} class:list={[d.available?"ok":"gap"]}></a>)}</div>
+<p>{data.slots===null?"Program v tomto období chybí.":number(data.slots)+" položek programu"} · <a href="/archiv/">Zobrazit podrobnosti</a></p></div>}</div>
+<nav class="filters" aria-label="Vyberte vysílací role">{Object.entries(filters).map(([key,label])=><a href={viewUrl(slug,key)} aria-current={filter===key?"page":undefined}>{label}</a>)}</nav>
+<section id="osy"><div class="sectionHeading"><h2>Jaké postoje dostaly prostor</h2><a href="/metodika/">Jak číst index ↗</a></div>
+<p>Osy popisují výběr hlasů podle veřejně doložených postojů. Z čísel nelze vyvozovat názor redakce ani obsah jednotlivého rozhovoru.</p>
+{data.mode==="observed" && !data.knownBroadcasts && <p class="notice">Program je dostupný. Jmenné obsazení a podklady pro skóre zatím čekají na ověření. Podíl jednotlivých postojů proto neznáme.</p>}
+<div class="axes">{axes.map(axis=><Distribution axis={axis} m={summary.axes[axis].time} episodes={summary.axes[axis].episode}/>)}</div></section>
+<section><h2>{view.kind==="journalist"?"Koho novinář pozval":"Kdo měl nejvíc prostoru"}</h2><p>{summary.voiceCount} doložených hlasů · {summary.originals} vystoupení v premiérách · {number(summary.seconds/60)} započtených minut</p>
+{summary.voices.length>0 ? <><ol class="rank">{summary.voices.map(([p,seconds])=><li><a href={entityUrl(p)}>{name(p)}</a><meter aria-label="Podíl započteného času" value={seconds} max={summary.seconds||1}></meter><b>{number(seconds/60)} min</b></li>)}</ol>
+<p>Největší individuální podíl {percentage(summary.largestShare)}. Odhadnutá minutáž {number(summary.estimated/60)} min.</p></>:<p class="empty">Pro vybrané role chybějí doložené údaje o účasti. Pořadí hlasů zatím nelze sestavit.</p>}</section>
+{view.commentary && <section><h2>Vlastní redakční komentáře</h2><Credits rows={view.commentary}/></section>}
+{selected.trend && <Trend points={selected.trend} scope={slug} filter={filter}/>}
+<section><h2>Od skóre k vysílání</h2><p>Vyberte stupeň škály. U jednotlivých vysílání najdete započtený čas, původ hodnocení a zdroj.</p>
+<div class="drill">{axes.map(axis=><div><h3>{axisName[axis]}</h3>{[-2,-1,0,1,2,"unknown"].map(bin=>{
+const rows=selected.credits.filter(r=>bin==="unknown"?r.axes[axis].score===null:r.axes[axis].score===bin);
+return <details id={axis+"-bin-"+bin}><summary>{bin==="unknown"?"Bez skóre":"Skóre "+signed(Number(bin))} <span>({rows.length})</span></summary><Credits rows={rows}/></details>})}</div>)}</div></section>
+{station && Object.keys(data.records.show).length>0 && <section><h2>Pořady a profily</h2><ul class="directory">{Object.entries(data.views).filter(([key])=>key!=="prehled").map(([key,v])=><li><a href={viewUrl(key)}>{v.title}</a><small>{kinds[v.kind]}</small></li>)}</ul></section>}
+</Layout>
+<script>
+  function revealBin() {
+    const target = document.getElementById(location.hash.slice(1));
+    if (target instanceof HTMLDetailsElement) target.open = true;
+  }
+  addEventListener("hashchange",revealBin);
+  revealBin();
+</script>

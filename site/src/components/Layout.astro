@@ -1,0 +1,17 @@
+---
+import {data} from "../lib/data";
+import "../lib/site.css";
+const {title} = Astro.props;
+const demo=data.mode==="demo";
+---
+<!doctype html><html lang="cs"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>{title} · SlantIndex</title>{demo && <meta name="robots" content="noindex,nofollow"/>}
+<meta name="description" content="Kdo dostává prostor na Českém rozhlase Plus. Data o vysílání, hostech a doložených veřejných postojích."/>
+</head><body>
+<a class="skip" href="#obsah">Přejít na obsah</a>
+{demo && <aside class="demo"><strong>Modelová ukázka</strong> · Všechny osoby, pořady, doklady i výsledky jsou smyšlené.</aside>}
+<header class="mast"><div class="wrap nav"><a class="brand" href="/" aria-label="SlantIndex, úvod"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>SlantIndex</a>
+<nav aria-label="Hlavní navigace"><a href="/">Přehled</a><a href="/archiv/">Archiv</a><a href="/metodika/">Metodika</a></nav></div></header>
+<main id="obsah" class="wrap"><slot/></main>
+<footer><div class="wrap"><strong>SlantIndex</strong><span>Nezávislý datový projekt o výběru hlasů ve vysílání.</span><a href="/opravy/">Opravy a soukromí</a><a href="/data.json">Data ke stažení</a></div></footer>
+</body></html>

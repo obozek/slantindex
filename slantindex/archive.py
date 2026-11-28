@@ -16,11 +16,12 @@ def connect(path: Path) -> sqlite3.Connection:
     try:
         db.execute("PRAGMA foreign_keys = ON")
         version = db.execute("PRAGMA user_version").fetchone()[0]
-        if version == 0:
-            sql = Path(__file__).with_name("migrations") / "001_schedule.sql"
-            db.executescript(sql.read_text())
-        elif version != 1:
+        directory = Path(__file__).with_name("migrations")
+        migrations = sorted(directory.glob("*.sql"))
+        if version > len(migrations):
             raise ValueError(f"Unsupported database schema {version}")
+        for migration in migrations[version:]:
+            db.executescript(migration.read_text())
     except Exception:
         db.close()
         raise
@@ -58,28 +59,30 @@ def dates(first: date, last: date):
 
 
 def snapshot(db, first: date, last: date) -> dict:
+    if not db.in_transaction:
+        with db:
+            db.execute("BEGIN")
+            return snapshot(db, first, last)
     days = []
-    with db:
-        db.execute("BEGIN")
-        for day in dates(first, last):
-            station_day = (STATION, day.isoformat())
-            record = db.execute(
-                "SELECT source_url FROM schedule_day WHERE station=? AND day=?", station_day
-            ).fetchone()
-            rows = db.execute(
-                "SELECT * FROM reviewed_broadcast WHERE station=? AND day=?", station_day
-            ).fetchall()
-            lower, upper = day_bounds(day)
-            starts = [r for r in rows if lower <= r["start_utc"] < upper]
-            days.append({
-                "date": day.isoformat(), "available": bool(record),
-                "source": record[0] if record else None,
-                "secondsInDay": upper - lower, "slots": len(starts),
-                "repeatSlots": sum(r["repeat"] == 1 for r in starts),
-                "unknownRepeatSlots": sum(r["repeat"] is None for r in starts),
-                "missingShowId": sum(r["show_id"] is None for r in starts),
-                "coveredSeconds": covered_seconds(
-                    [(r["start_utc"], r["end_utc"]) for r in rows], lower, upper
-                ),
-            })
+    for day in dates(first, last):
+        station_day = (STATION, day.isoformat())
+        record = db.execute(
+            "SELECT source_url FROM schedule_day WHERE station=? AND day=?", station_day
+        ).fetchone()
+        rows = db.execute(
+            "SELECT * FROM reviewed_broadcast WHERE station=? AND day=?", station_day
+        ).fetchall()
+        lower, upper = day_bounds(day)
+        starts = [r for r in rows if lower <= r["start_utc"] < upper]
+        days.append({
+            "date": day.isoformat(), "available": bool(record),
+            "source": record[0] if record else None,
+            "secondsInDay": upper - lower, "slots": len(starts),
+            "repeatSlots": sum(r["repeat"] == 1 for r in starts),
+            "unknownRepeatSlots": sum(r["repeat"] is None for r in starts),
+            "missingShowId": sum(r["show_id"] is None for r in starts),
+            "coveredSeconds": covered_seconds(
+                [(r["start_utc"], r["end_utc"]) for r in rows], lower, upper
+            ),
+        })
     return {"station": STATION, "from": first.isoformat(), "to": last.isoformat(), "days": days}

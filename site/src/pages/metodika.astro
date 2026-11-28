@@ -1,0 +1,12 @@
+---
+import Layout from "../components/Layout.astro";
+import {data} from "../lib/data";
+---
+<Layout title="Jak číst SlantIndex"><div class="prose"><p class="kicker">Metodika</p><h1>Jak číst index</h1><p class="lead">Měříme prostor, který ve vysílání dostaly hlasy s doloženými veřejnými postoji.</p>
+<h2>Co znamenají obě osy</h2><p>Ekonomická osa vede od nižších daní a menšího přerozdělování (−) k vyšším daním a většímu přerozdělování (+). Kulturní osa vede od konzervativních (−) k progresivním postojům (+). Jednička vyjadřuje dílčí preferenci, dvojka výraznou. Nula vyžaduje doloženou středovou pozici. Rozporné nebo chybějící podklady zůstávají bez skóre.</p>
+<h2>Čí postoj se započítá</h2><p>U politika má na každé ose přednost schválený veřejný osobní profil, jinak použijeme profil tehdy zastupované strany. Platí to také pro ministry. U ostatních hostů rozhoduje, zda hovoří za sebe, nebo jako zástupce instituce. Rozhodné je datum původního dílu.</p>
+<h2>Minuty a premiéry</h2><p>V rozhovoru s jedním hostem přidělíme hostovi celý čas včetně otázek. U více hostů bez známého rozdělení dělíme společný úsek rovným dílem a označíme odhad. V magazínu počítáme pouze doložený úsek. Repríza přidá minuty podle skutečně zařazených částí. Premiéra dává jeden hlas dvojici host–epizoda na dané stanici. Přepnutí role přidělený čas hosta nemění.</p>
+<h2>Kdy číslo zveřejníme</h2><p>Pro danou osu musí být zařazeni alespoň tři různí hosté, deset jejich vystoupení v premiérách v období a alespoň 60 % doložené minutáže. Při epizodním vážení počítáme hranici 60 % z vystoupení. Započítání neznámých skóre krajními hodnotami ukazuje možný rozsah výsledku. Případy označené „osa se neuplatní“ do tohoto rozsahu nevstupují.</p>
+<h2>Stejný průměr, jiná skladba</h2><p>Hodina doloženého středu má průměr 0. Stejný průměr má půlhodina na každém z protilehlých pólů. Proto u každé osy ukazujeme čas ve všech pěti stupních.</p>
+<h2>Mezery a opravy</h2><p>Pokrytí programu říká, pro kolik dní a minut jsme získali rozpis. Pokrytí skórem se počítá pouze z doložených příspěvků. Chybějící rozpis nebo neurčené obsazení může skrývat další hlasy. Zpřesnění podkladu opraví i historii. Doložená změna postoje nebo instituce platí až od příslušného data.</p>
+{data.mode==="demo" && <section id="doklad-model"><h2>Podklad modelového příkladu</h2><p>Tento doklad patří výhradně syntetickému vzorku. Písmena zastupují smyšlené účastníky. Časové úseky a stanoviska vznikly pro test výpočtů.</p><a href="/data.json">Otevřít veřejný modelový záznam</a></section>}</div></Layout>
