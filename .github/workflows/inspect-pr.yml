@@ -1,4 +1,4 @@
-name: Check Czech Radio catalogue relationships and programme dates
+name: Inspect public radio archive pagination for November commentary
 on:
   push:
     branches: [review/pr-2-screens-cbda54a]
@@ -8,22 +8,17 @@ jobs:
   inspect:
     runs-on: ubuntu-24.04
     steps:
-      - run: python -m pip -q install pypdf
+      - run: python -m pip -q install beautifulsoup4 requests
       - run: |
           python - <<'PY'
-          import urllib.request as u, urllib.error,json,io,concurrent.futures
-          from pypdf import PdfReader
-          base='https://api.mujrozhlas.cz'
-          show='f4133d64-ccb2-30e7-a70f-23e9c54d8e76'
-          paths=['/episodes/fec0c90d-8db9-31cf-aa06-bc912887dec1','/shows/'+show,'/shows/'+show+'/episodes','/shows/'+show+'/relationships/episodes','/episodes?filter%5Bshow%5D='+show+'&page%5Blimit%5D=3']
-          def test(path):
+          import requests,bs4,concurrent.futures as cf
+          def get(path):
            try:
-            with u.urlopen(base+path, timeout=20) as r:data=json.load(r)
-            ds=data.get('data');d=ds[0] if isinstance(ds,list) and ds else ds or {};print('API',path,len(ds or []),list(d.get('attributes',{})),str(d.get('relationships',{}))[:2500],str(data.get('links'))[:800])
-           except Exception as e:print('FAIL',path,str(e))
-          with concurrent.futures.ThreadPoolExecutor(5) as pool:list(pool.map(test,paths))
-          try:
-           b=u.urlopen('https://volimtrikoloru.cz/wp-content/uploads/2022/02/program-trikolora-2022.pdf',timeout=35)
-           print('TRIKOLORA',b.headers.get('Last-Modified'),PdfReader(io.BytesIO(b.read())).metadata)
-          except Exception as e:print('FAIL',str(e))
+            r=requests.get(path,timeout=25);s=bs4.BeautifulSoup(r.text,'html.parser')
+            print('PAGE',path,r.status_code,len(r.content),s.title.get_text(strip=True)[:60] if s.title else None)
+            for a in s.select('article')[:2]: print('ARTICLE',path,str(a)[:2400])
+            for a in s.select('audio, [data-player], iframe, [data-audio], [data-source], time')[:4]:print('ELEMENT',path,str(a)[:1300])
+            print('MATCH',path,[(a.get_text(strip=True)[:43],a.get('href')) for a in s.select('a[href]') if any(x in str(a.get('href','')) for x in ['?page=','komentare-s','mujrozhlas.cz/rapi','croaod.cz'])][:15])
+           except Exception as e:print('FAIL',path,e)
+          with cf.ThreadPoolExecutor(4) as p:list(p.map(get,['https://plus.rozhlas.cz/nazory-a-argumenty-6504158?page=2','https://plus.rozhlas.cz/poslechnete-si-vsechny-patecni-komentare-s-petrem-schwarzem-9654658','https://www.mujrozhlas.cz/nazory-argumenty?page=2','https://www.mujrozhlas.cz/nazory-argumenty/poslechnete-si-vsechny-ctvrtecni-komentare-s-ondrejem-konradem-3666008']))
           PY
