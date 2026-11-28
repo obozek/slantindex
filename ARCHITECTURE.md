@@ -1,6 +1,6 @@
 # SlantIndex architecture
 
-The public site is precomputed. Python runs on the import host, SQLite holds the private working data, and Astro converts a consistent export into static HTML and JSON. Cloudflare Workers Static Assets serves the resulting directory. A reader can open the site while the import host is offline.
+The public site is precomputed. Python runs on the import host, SQLite holds the private working data, and Astro converts a consistent export into static HTML and JSON. Dedicated Cloudflare Pages projects serve the observed site and the synthetic demo. A reader can open the site while the import host is offline.
 
 ```mermaid
 flowchart TD
@@ -9,7 +9,10 @@ flowchart TD
     Editor["Editorial corrections"] --> DB
     DB --> Export["Snapshot export"]
     Export --> Astro["Astro static build"]
-    Astro --> Assets["Cloudflare Workers Static Assets"]
+    Astro --> Assets["Cloudflare Pages"]
+    Reader --> Intake["Correction function"]
+    Intake --> Queue["Private D1 queue"]
+    Queue --> Editor
     Reader["Reader"] --> Assets
 ```
 
@@ -33,10 +36,10 @@ The initial observed baseline is a dated research snapshot. Additional historica
 
 The current archive workflow runs on demand and uploads a temporary Actions artifact. Routine operation requires a scheduled importer with persistent SQLite storage and backups. Schedule changes can be ingested automatically. Editorial assessments retain their evidence, effective dates and approval history. Publish a versioned public export after validation, record its content digest with the application revision, and build staging from those inputs. A production release should promote that same verified pair. This lets the team replay a release after a source changes and restore a previous version.
 
-## Subsequent releases
+## Computation and publication
 
-- Match transmissions to stable mujRozhlas episode IDs and retain evidence for each on-air credit. A repeat may point to a previous episode. Check uncertain matches before counting appearances. Complete the privacy and retention decisions in the design before storing identifiable material.
-- Extend the same build-time export with credited segments, approved assessments and coverage thresholds. Store provenance and revisions in the private database. Rebuild an affected period after an accepted correction.
-- The public correction form introduces a small request-time write path. A Worker accepts submissions into a private D1 queue. An editor applies a decision locally and triggers the next static build. Public page reads continue to use static assets.
+The editorial store keeps immutable revisions of entities, shows, original episodes, broadcasts, credited segments and assessments. Overlapping segments are allocated in UTC before role or entity filtering. The recording date determines the applicable assessment and represented organization even on an edited repeat. The same Python summaries power Astro and the downloadable JSON. Person-level observed records require separate publication approval of each revision. Curated organizational citations, archive counts and dated aggregate research are reviewed release inputs.
+
+The observed project accepts corrections through one Pages Function backed by a dedicated private D1 database. Accepted corrections update the source SQLite store before the next build. See the [Pages deployment and correction procedure](docs/cloudflare-pages.md).
 
 [Product scope](DESIGN.md) · [Source and matching rules](SOURCES.md) · [Scoring rules](METHODOLOGY.md) · [Archive pilot](docs/archive-pilot.md)

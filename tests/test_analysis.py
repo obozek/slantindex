@@ -88,6 +88,16 @@ class EditorialIntegration(unittest.TestCase):
         self.assertEqual(sum(r["seconds"] for r in selection),1500)
         self.assertEqual(sum(r["original"] for r in selection),4)
 
+    def test_conflicting_simultaneous_credits_do_not_multiply_airtime(self):
+        original = self.pack["airing"][0]
+        conflicting = deepcopy(original)
+        conflicting.update(id="other-copy", kind="unknown")
+        conflicting["segments"] = [dict(start=60, end=120, people=["a"], estimated=False, complete=True)]
+        import_pack(self.db, {"mode":"demo", "airing":[conflicting]})
+        rows = window_rows(self.rows(), timestamp(original["start"]), timestamp(original["end"]), ("guest",))
+        self.assertEqual(sum(r["seconds"] for r in rows), 1500 - 60)
+        self.assertEqual(sum(r["original"] for r in rows), 4)
+
     def test_revision_and_actual_change_on_a_repeat(self):
         original=next(r for r in self.pack["assessment"] if r["id"]=="ustav-economic")
         import_pack(self.db,{"mode":"demo","assessment":[dict(original,revision=2,score=-2)]})

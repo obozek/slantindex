@@ -1,4 +1,284 @@
 {
+  "2026-10-01": {
+    "counts": [
+      88,
+      22,
+      0,
+      20,
+      85080
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/01/plus.json"
+  },
+  "2026-10-02": {
+    "counts": [
+      88,
+      23,
+      0,
+      20,
+      85080
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/02/plus.json"
+  },
+  "2026-10-03": {
+    "counts": [
+      86,
+      28,
+      0,
+      19,
+      86220
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/03/plus.json"
+  },
+  "2026-10-04": {
+    "counts": [
+      87,
+      33,
+      0,
+      22,
+      85920
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/04/plus.json"
+  },
+  "2026-10-05": {
+    "counts": [
+      88,
+      21,
+      0,
+      21,
+      85080
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/05/plus.json"
+  },
+  "2026-10-06": {
+    "counts": [
+      86,
+      19,
+      0,
+      18,
+      84960
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/06/plus.json"
+  },
+  "2026-10-07": {
+    "counts": [
+      84,
+      22,
+      0,
+      17,
+      82731
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/07/plus.json"
+  },
+  "2026-10-08": {
+    "counts": [
+      85,
+      23,
+      0,
+      17,
+      83342
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/08/plus.json"
+  },
+  "2026-10-09": {
+    "counts": [
+      88,
+      24,
+      0,
+      20,
+      83452
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/09/plus.json"
+  },
+  "2026-10-10": {
+    "counts": [
+      61,
+      19,
+      0,
+      12,
+      84925
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/10/plus.json"
+  },
+  "2026-10-11": {
+    "counts": [
+      86,
+      33,
+      0,
+      19,
+      83806
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/11/plus.json"
+  },
+  "2026-10-12": {
+    "counts": [
+      85,
+      23,
+      0,
+      17,
+      83177
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/12/plus.json"
+  },
+  "2026-10-13": {
+    "counts": [
+      88,
+      24,
+      0,
+      22,
+      82472
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/13/plus.json"
+  },
+  "2026-10-14": {
+    "counts": [
+      86,
+      24,
+      0,
+      20,
+      82662
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/14/plus.json"
+  },
+  "2026-10-15": {
+    "counts": [
+      86,
+      25,
+      0,
+      19,
+      82657
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/15/plus.json"
+  },
+  "2026-10-16": {
+    "counts": [
+      88,
+      26,
+      0,
+      20,
+      83170
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/16/plus.json"
+  },
+  "2026-10-17": {
+    "counts": [
+      85,
+      23,
+      0,
+      18,
+      86220
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/17/plus.json"
+  },
+  "2026-10-18": {
+    "counts": [
+      87,
+      33,
+      0,
+      22,
+      85920
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/18/plus.json"
+  },
+  "2026-10-19": {
+    "counts": [
+      87,
+      22,
+      0,
+      20,
+      85080
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/19/plus.json"
+  },
+  "2026-10-20": {
+    "counts": [
+      88,
+      22,
+      0,
+      20,
+      84960
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/20/plus.json"
+  },
+  "2026-10-21": {
+    "counts": [
+      86,
+      22,
+      0,
+      19,
+      84960
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/21/plus.json"
+  },
+  "2026-10-22": {
+    "counts": [
+      87,
+      23,
+      0,
+      19,
+      85020
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/22/plus.json"
+  },
+  "2026-10-23": {
+    "counts": [
+      88,
+      23,
+      0,
+      20,
+      85080
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/23/plus.json"
+  },
+  "2026-10-24": {
+    "counts": [
+      88,
+      27,
+      0,
+      19,
+      86220
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/24/plus.json"
+  },
+  "2026-10-25": {
+    "counts": [
+      89,
+      34,
+      0,
+      21,
+      89490
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/25/plus.json"
+  },
+  "2026-10-26": {
+    "counts": [
+      87,
+      20,
+      0,
+      22,
+      85080
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/26/plus.json"
+  },
+  "2026-10-27": {
+    "counts": [
+      88,
+      22,
+      0,
+      23,
+      84960
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/27/plus.json"
+  },
+  "2026-10-28": {
+    "counts": [
+      76,
+      28,
+      0,
+      18,
+      85020
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/28/plus.json"
+  },
   "2026-10-29": {
     "counts": [
       87,

@@ -1,9 +1,23 @@
 ---
 import Layout from "../components/Layout.astro";
 import {data} from "../lib/data";
+const revision = process.env.CF_PAGES_COMMIT_SHA || process.env.GITHUB_SHA;
 const contact = data.mode === "observed" && import.meta.env.PUBLIC_CORRECTIONS_EMAIL;
+const enabled = data.mode === "observed" && import.meta.env.PUBLIC_CORRECTIONS_ENABLED === "true";
 ---
 <Layout title="Opravy a soukromí"><div class="prose"><h1>Opravy a soukromí</h1>
 <p class="lead">Nesrovnalost můžete doložit odkazem na vysílání nebo na původní veřejný zdroj.</p>
-{contact ? <p>Pošlete odkaz na stránku a popis opravy na <a href={"mailto:"+contact}>{contact}</a>.</p>:<p class="notice">{data.mode==="demo"?"V modelové ukázce je příjem skutečných podnětů vypnutý.":"Příjem soukromých podnětů bude dostupný po zveřejnění kontaktu na provozovatele."}</p>}
-<p>Veřejná verze obsahuje rozpis programu a souhrnné počty. Přehled pokrytí vychází z programu ČRo. Odkazy na rozhlasové zdroje vedou na stránky třetí strany.</p></div></Layout>
+{enabled && <form action="/api/corrections" method="post"><input type="hidden" name="release" value={data.last}/>
+{revision && <input type="hidden" name="revision" value={revision}/>}
+<label for="target">Cesta ke stránce s chybou</label><input id="target" name="target" value="/archiv/" required maxlength="240"/>
+<label for="reason">Co potřebuje opravu a proč?</label><textarea id="reason" name="reason" rows="5" minlength="10" maxlength="1800" required></textarea>
+<label for="source">Odkaz na veřejný podklad (volitelné)</label><input id="source" name="source" type="url" maxlength="800"/>
+<p>Podnět je soukromý a slouží k ověření a opravě údajů. Uchováváme ho v databázi projektu u Cloudflare. Při zpracování nových podnětů mažeme vyřízené podněty starší než 90 dní od uzavření a nevyřízené starší než 90 dní od přijetí. Do formuláře nevkládejte osobní kontakty ani citlivé údaje.</p><button>Odeslat soukromý podnět</button></form>}
+{contact ? <p>Kontakt na provozovatele: <a href={"mailto:"+contact}>{contact}</a>.</p>:!enabled && <p class="notice">{data.mode==="demo"?"V modelové ukázce je příjem skutečných podnětů vypnutý.":"Příjem soukromých podnětů zatím není aktivní."}</p>}
+<p>Rozpis a souhrnné počty vycházejí z programu ČRo. Zdroje na rozhlasových webech mají vlastní podmínky zpracování údajů.</p></div></Layout>
+
+<script>
+  const target = document.querySelector<HTMLInputElement>("#target");
+  const path = new URLSearchParams(location.search).get("stranka");
+  if (target && path && /^\/(?!\/)[a-z0-9/#_-]{0,240}$/.test(path)) target.value = path;
+</script>

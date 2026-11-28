@@ -11,6 +11,7 @@ from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 from .archive import connect, dates, import_day, snapshot
+from .retrieval import refresh
 from .schedule import PRAGUE, STATION, source_url
 
 
@@ -59,11 +60,9 @@ def main():
             try:
                 if args.fixtures:
                     body = (args.fixtures / f"{day}.json").read_bytes()
-                    url = f"fixture:{day}"
+                    import_day(db, day, body, f"fixture:{day}")
                 else:
-                    url = source_url(day)
-                    body = fetch(url)
-                import_day(db, day, body, url)
+                    refresh(db, day)
                 print(f"{day} imported")
             except HTTPError as exc:
                 print(f"{day} failed: HTTP {exc.code}", file=sys.stderr)

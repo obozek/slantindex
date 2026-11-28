@@ -13,16 +13,29 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("directory",type=Path)
     parser.add_argument("--screenshots",type=Path,default=Path("build/screenshots"))
+    parser.add_argument("--url", choices=["https://slantindex-plus.pages.dev","https://slantindex-plus-demo.pages.dev"],
+                        help="Exercise the isolated HTTPS deployment directly")
     args=parser.parse_args()
-    data=json.loads((args.directory/"data.json").read_text())
-    mode=data["mode"]
+    data = None if args.url else json.loads((args.directory/"data.json").read_text())
     args.screenshots.mkdir(parents=True,exist_ok=True)
     server=ThreadingHTTPServer(("127.0.0.1",0),partial(SimpleHTTPRequestHandler,directory=str(args.directory)))
     Thread(target=server.serve_forever,daemon=True).start()
-    base=f"http://127.0.0.1:{server.server_port}"
+    base=args.url or f"http://127.0.0.1:{server.server_port}"
     try:
         with sync_playwright() as playwright:
             browser=playwright.chromium.launch()
+            if args.url:
+                probe = browser.new_page()
+                result = probe.goto(args.url + "/")
+                assert result.ok, (result.status, probe.title())
+                data = probe.evaluate("""async () => {
+                    const response = await fetch('/data.json');
+                    if (!response.ok) throw Error('Public data HTTP ' + response.status);
+                    return response.json();
+                }""")
+                probe.close()
+                assert data["mode"] == ("demo" if "-demo." in args.url else "observed")
+            mode = data["mode"]
             for size in [390,1280]:
                 page=browser.new_page(viewport={"width":size,"height":900})
                 errors=[]
@@ -31,7 +44,11 @@ def main():
                 assert page.goto(base+"/").ok
                 assert page.locator("html").get_attribute("lang")=="cs"
                 assert page.locator(".demo").count()==int(mode=="demo")
-                assert page.locator("nav.filters, .coverageCard").count() == 0
+                picker = page.locator("details").filter(has=page.get_by_role("navigation", name="Role ve vysílání", include_hidden=True)).first
+                picker.locator("summary").first.click()
+                picker.get_by_role("link", name="Hosté", exact=True).click()
+                assert page.url.endswith("/role/hoste/")
+                page.get_by_role("link", name="Základní pohled").click()
                 assert page.locator(".instrument").count() == 2
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
                 page.screenshot(path=str(args.screenshots/f"{mode}-{size}.png"))
@@ -76,6 +93,10 @@ def main():
                     assert page.url.endswith("/metodika/#doklad-model")
                 if mode == "observed" and data.get("researchWindow"):
                     audit = data["researchWindow"]
+                    page.get_by_role("link", name="Vysílání a podklady pro minutáž ↗").click()
+                    expect(page.locator("tbody tr")).to_have_count(len(data["airtime"]))
+                    expect(page.get_by_role("link", name="Nahrávka ↗").first).to_have_attribute("href", data["airtime"][0]["recording"])
+                    page.get_by_role("link", name="Přehled stanice").click()
                     page.get_by_role("link", name="Podklady k hodnotě · Kulturní osa").click()
                     detail = page.locator("#detail-cultural")
                     expect(detail).to_have_js_property("open", True)
@@ -90,7 +111,7 @@ def main():
                     recording = data["broadcasts"][0]
                     panel = page.locator(f"#dil-{recording['slots'][0]['id']}")
                     panel.locator("summary").click()
-                    expect(panel.get_by_role("link", name="Nahrávka na mujRozhlasu ↗")).to_have_attribute(
+                    expect(panel.get_by_role("link", name="Nahrávka ČRo ↗")).to_have_attribute(
                         "href", recording["source"])
                     assert panel.locator("li").count() == len(recording["slots"])
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")

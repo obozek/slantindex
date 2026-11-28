@@ -8,11 +8,11 @@ export type Measure = {index: number | null; coverage: number | null; reviewed: 
   sensitivity: number[] | null; bins: Record<string, number>; missing: Record<string,number>;
   total: number; guests:number; appearances:number; reasons:string[]};
 export type Summary = {axes: Record<Axis,Record<"time"|"episode",Measure>>; seconds:number;
-  estimated:number; voiceCount:number; originals:number; voices:[string,number][]; largestShare:number|null};
+  estimated:number; voiceCount:number; originals:number|null; voices:[string,number][]; largestShare:number|null};
 export type Point = {end:string; start:string; days:number; length:number; economic:number|null; cultural:number|null;
   credits?:[string,string,number,number,boolean][]};
-export type Selection = {summary:Summary; credits:Credit[]; trend?:Point[]};
-export type View = {first:string;kind:string; title:string; filters:Record<string,Selection>; commentary?:Credit[]};
+export type Selection = {summary:Summary; credits:Credit[]; trendWindow?:number; trend?:Point[]};
+export type View = {recordings?:Broadcast[];first:string;kind:string; title:string; filters:Record<string,Selection>; commentary?:Credit[]};
 export type Day = {date:string; available:boolean; source:string|null; slots?:number; repeatSlots?:number;
   secondsInDay?:number; coveredSeconds?:number};
 type Appearance = {roles:string[]; capacity:string; represents:string|null; source:string; passage:string};
@@ -27,14 +27,14 @@ type Records = {
 };
 type InstitutionProfile = {id:string; name:string; kind:string; description:string; about:string;
   finding:string; publication:string; example:{date:string; show:string; topic:string; url:string}};
-export type Broadcast = {show:string; date:string; topic:string; source:string; organizations:string[];
+export type Broadcast = {show:string; date:string; topic:string; source:string; creditSource?:string; organizations:string[];
   slots:{id:number;start:string;end:string;repeat:boolean;source:string}[]};
 type Coverage = {scoredMinutes:number; scoredGuests:number; firstAppearances:number; coverage:number|null; missingMinutes:number};
-type ResearchWindow = {first:string; last:string; minutes:number; guests:number; airings:number; episodes:number;
+type ResearchWindow = {organizationMinutes:Record<string,number>;first:string; last:string; minutes:number; guests:number; airings:number; episodes:number;
   shows:Record<string,{minutes:number; guests:number; episodes:number; airings:number}>;
   approved:Record<Axis,Coverage>; includingProposals:Record<Axis,Coverage>};
 type PositionSource = {organization:string; axis:Axis; date:string; quote:string; url:string; locator:string};
-type Release = {positionSources:PositionSource[]; researchWindow:ResearchWindow|null; broadcasts:Broadcast[];institutions:InstitutionProfile[];mode:"demo"|"observed";first:string;last:string;days:Day[];archive:Day[];recovered:number;
+type Release = {station:string;emptyTrends:Record<string,Point[]>;airtime:{show:string; start:string; end:string; minutes:number; recording:string; schedule:string}[];positionSources:PositionSource[]; researchWindow:ResearchWindow|null; broadcasts:Broadcast[];institutions:InstitutionProfile[];mode:"demo"|"observed";first:string;last:string;days:Day[];archive:Day[];recovered:number;
   slots:number|null; repeats:number|null; coveredSeconds:number|null;knownBroadcasts:number;views:Record<string,View>;
   records:Records;ledger:Record<string,{axes:Record<Axis,Applied>;roles:string[];seconds:number;estimated:number}>};
 export const data = input as unknown as Release;
@@ -47,15 +47,17 @@ export const filters:Record<string,string>={externi:"Hosté a externí komentá�
   redakce:"Redakční komentáře",moderatori:"Moderování",vsichni:"Všechny role"};
 export const reasons:Record<string,string>={guests:"méně než 3 zařazení hosté",appearances:"méně než 10 zařazených vystoupení v premiérách",
   schedule:"neúplný program za období", coverage:"pokrytí skórem pod 60 % nebo chybí jmenovatel"};
-export const statuses:Record<string,string>={scored:"zařazeno",disputed:"rozporné podklady",insufficient:"málo důkazů",
+export const statuses:Record<string,string>={unclassified:"stav revize není zveřejněn",scored:"zařazeno",disputed:"rozporné podklady",insufficient:"málo důkazů",
   inapplicable:"osa se neuplatní",awaiting:"čeká na posouzení"};
 export const kinds:Record<string,string>={station:"Stanice",show:"Pořad",person:"Osoba",institution:"Instituce",journalist:"Novinář"};
 export const airKinds:Record<string,string>={first:"Ověřená premiéra na stanici", repeat:"Repríza", unknown:"Premiéra neověřena"};
 export const number=(n:number|null,digits=1) => n===null ? "—" : n.toLocaleString("cs-CZ",{maximumFractionDigits:digits});
 export const signed=(n:number|null) => n===null ? "—" : (n>0?"+":"")+number(n,2);
 export const percentage=(n:number|null) => n===null?"—":number(100*n)+" %";
-export const dateText=(d:string) => new Intl.DateTimeFormat("cs-CZ",{dateStyle:"medium",timeZone:"Europe/Prague"}).format(new Date(d));
-export const timeText=(d:string) => new Intl.DateTimeFormat("cs-CZ",{dateStyle:"medium",timeStyle:"short",timeZone:"Europe/Prague"}).format(new Date(d));
+const pragueDate = new Intl.DateTimeFormat("cs-CZ",{dateStyle:"medium",timeZone:"Europe/Prague"});
+export const dateText=(d:string) => pragueDate.format(new Date(d));
+const pragueTime = new Intl.DateTimeFormat("cs-CZ",{dateStyle:"medium",timeStyle:"short",timeZone:"Europe/Prague"});
+export const timeText=(d:string) => pragueTime.format(new Date(d));
 export const entityUrl=(id:string) => "/"+(data.records.entity[id].type==="person"?"osoba":"instituce")+"/"+id+"/";
 export const viewUrl=(slug:string,filter="externi") => (slug==="prehled"?"":"/"+slug)+(filter==="externi" ? "/" : "/role/"+filter+"/");
 export const evidenceUrl=(url:string) => url.startsWith("#") ? "/metodika/"+url : url;

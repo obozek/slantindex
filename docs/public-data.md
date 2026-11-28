@@ -1,0 +1,42 @@
+# Reading a published SlantIndex snapshot
+
+Start with `/summary.json`. All routes below are static files on the same host as the dashboard. Check `mode` and the inclusive Prague dates before citing any figure. A demo is synthetic. A staging period can differ from the live period.
+
+| Field in summary version 1 | Meaning |
+| --- | --- |
+| `axes.economic`, `axes.cultural` | Station overview for external voices, weighted by time. `index` is a number from −2 to +2 or null. `coverage` is a fraction from 0 to 1 or null when there is no denominator. `reasons` lists failed publication conditions. |
+| `schedule` | Days with a recovered schedule and the number of scheduled entries in the period. |
+| `matched` | Distinct public recording matches and their scheduled airings, including repeats. |
+| `auditedSample` | Curated observed window with attributable external participants. Guest and recording counts are distinct within the window. Estimated minutes can include interviewer questions. Null means this build has no matching aggregate audit. |
+
+The homepage and the summary read the same release. To trace one recording in an observed build, use the published snapshot and preserve both source URLs. Where an edition lists guests on a separate broadcaster page, `broadcasts[].creditSource` and `recording.credit_source` point to that introduction. Replace the host with the deployment under review.
+
+```sh
+curl -fsS "$SITE/summary.json" | jq '{mode, period, axes, matched, auditedSample}'
+curl -fsS "$SITE/data.json" | jq '.broadcasts[] | select(.show == "Interview Plus") | {topic, recording: .source, airings: [.slots[] | {start, end, repeat, schedule: .source}]}'
+```
+
+An organization's appearance count measures appearances in a documented capacity. A policy citation alone supplies no airtime. Pending proposals never fill a missing index. See [methodology](../METHODOLOGY.md) for the threshold and [testing](../TESTING.md) for builds from local inputs.
+
+The same build publishes `/slantindex.sqlite`. The file contains broadcast and organization data from the public release. In a demo, `axis` contains the synthetic dashboard results and the observed recording catalogue is empty. In an observed release, this query gives one row per organization regardless of how many times an episode aired.
+
+```sql
+SELECT a.organization, COUNT(DISTINCT a.recording) AS recordings, COUNT(*) AS airings
+FROM affiliation AS a JOIN airing AS b ON b.recording = a.recording
+GROUP BY a.organization ORDER BY airings DESC, a.organization;
+```
+
+Read `organization_minutes` for attributed airtime. Joining a panel's whole duration to each organization would count it several times. The `axis` table uses SQL NULL for a withheld index. `research_coverage` keeps approved evidence and the hypothetical inclusion of pending proposals in separate rows. Rebuild with `python3 scripts/export_public_sqlite.py data.json slantindex.sqlite`.
+
+## Updating research independently
+
+A build can take a reviewed research directory from outside the checkout. Its layout matches `data/research/`. The archive of daily counts is a separate input. A monthly audit is attached only if its dates and daily counts match the archive used in that build.
+
+```sh
+python3 -m slantindex.release --mode observed --to 2026-11-27 \
+  --months "$ARCHIVE_DIR" --research-dir "$RESEARCH_DIR" --out site/src/generated/release.json
+(cd site && SLANTINDEX_MODE=observed npm run build)
+python3 scripts/check_links.py site/dist
+```
+
+Supply a complete, reviewed snapshot. Keep its immutable version or checksum with the published release. The repository directory is the default for CI. Fetching and approving the next dataset are separate operational steps.

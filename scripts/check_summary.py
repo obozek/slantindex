@@ -1,0 +1,52 @@
+"""Compare the small public snapshot with its rendered release in either mode."""
+from contextlib import closing
+import json
+import re
+import sqlite3
+import sys
+from pathlib import Path
+
+
+def check(root):
+    release = json.loads((root / "data.json").read_text())
+    summary = json.loads((root / "summary.json").read_text())
+    guide = (root / "llms.txt").read_text()
+    assert summary["version"] == 1
+    assert summary["mode"] == release["mode"] and summary["station"] == release["station"]
+    assert summary["period"] == dict(first=release["first"], last=release["last"], timeZone="Europe/Prague")
+    assert summary["schedule"] == dict(availableDays=release["recovered"], slots=release["slots"])
+    assert summary["matched"] == dict(recordings=len(release["broadcasts"]),
+                                      airings=sum(len(ep["slots"]) for ep in release["broadcasts"]))
+    source = release["views"]["prehled"]["filters"]["externi"]["summary"]["axes"]
+    for axis in ("economic", "cultural"):
+        assert summary["axes"][axis] == {k: source[axis]["time"][k] for k in ("index", "coverage", "reasons")}
+    audit = release["researchWindow"]
+    assert summary["auditedSample"] == (None if audit is None else dict(
+        guests=audit["guests"], recordings=audit["episodes"], airings=audit["airings"], estimatedMinutes=audit["minutes"]))
+    if audit:
+        for axis, approved in audit["approved"].items():
+            assert summary["axes"][axis]["coverage"] == approved["coverage"]
+    assert release["first"] in guide and release["last"] in guide
+    assert ("Modelová ukázka" in guide) == (release["mode"] == "demo")
+    for url in re.findall(r"\]\((/[^)]+)\)", guide):
+        path = root / url.lstrip("/")
+        assert (path / "index.html" if url.endswith("/") else path).is_file(), url
+    path = (root / "slantindex.sqlite").resolve()
+    with closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True)) as db:
+        assert db.execute("PRAGMA integrity_check").fetchone() == ("ok",)
+        assert not db.execute("PRAGMA foreign_key_check").fetchall()
+        assert db.execute("SELECT mode, first, last FROM edition").fetchone() == (
+            release["mode"], release["first"], release["last"])
+        assert dict(db.execute("SELECT name, score FROM axis")) == {
+            axis: row["index"] for axis, row in summary["axes"].items()}
+        assert db.execute("SELECT count(*) FROM recording").fetchone()[0] == summary["matched"]["recordings"]
+        assert db.execute("SELECT count(*) FROM airing").fetchone()[0] == summary["matched"]["airings"]
+        assert db.execute("SELECT count(*) FROM airtime").fetchone()[0] == len(release["airtime"])
+        if audit:
+            minutes = db.execute("SELECT coalesce(sum(minutes), 0) FROM airtime").fetchone()[0]
+            assert abs(minutes - audit["minutes"]) < 1e-6
+    print("Public summary, provenance and guide links match the full release.")
+
+
+if __name__ == "__main__":
+    check(Path(sys.argv[1]))

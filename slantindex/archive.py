@@ -28,7 +28,7 @@ def connect(path: Path) -> sqlite3.Connection:
     return db
 
 
-def import_day(db, day: date, body: bytes, url: str):
+def import_day(db, day: date, body: bytes, url: str, *, metadata=None):
     slots = [astuple(slot) for slot in parse_day(body, day)]
     digest = hashlib.sha256(json.dumps(slots).encode()).hexdigest()
     keys = (STATION, day.isoformat())
@@ -37,18 +37,24 @@ def import_day(db, day: date, body: bytes, url: str):
         current = db.execute(
             "SELECT projection_hash, source_url FROM schedule_day WHERE station=? AND day=?", keys
         ).fetchone()
-        if current and tuple(current) == (digest, url):
-            return
-        db.execute("""
-            INSERT INTO schedule_day VALUES (?, ?, ?, ?, ?)
-            ON CONFLICT(station, day) DO UPDATE SET source_url=excluded.source_url,
-                projection_hash=excluded.projection_hash, retrieved_at=excluded.retrieved_at
-        """, (*keys, url, digest, datetime.now(timezone.utc).isoformat()))
-        db.execute("DELETE FROM broadcast WHERE station=? AND day=?", keys)
-        db.executemany("""
-            INSERT INTO broadcast (station, day, source_id, start_utc, end_utc, show_id, genre, repeat)
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?)
-        """, [(*keys, *slot) for slot in slots])
+        if not current or tuple(current) != (digest, url):
+            db.execute("""
+                INSERT INTO schedule_day VALUES (?, ?, ?, ?, ?)
+                ON CONFLICT(station, day) DO UPDATE SET source_url=excluded.source_url,
+                    projection_hash=excluded.projection_hash, retrieved_at=excluded.retrieved_at
+            """, (*keys, url, digest, datetime.now(timezone.utc).isoformat()))
+            db.execute("DELETE FROM broadcast WHERE station=? AND day=?", keys)
+            db.executemany("""
+                INSERT INTO broadcast (station, day, source_id, start_utc, end_utc, show_id, genre, repeat)
+                VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+            """, [(*keys, *slot) for slot in slots])
+        if metadata:
+            version, status, etag, modified = metadata
+            db.execute("""INSERT OR REPLACE INTO retrieval VALUES (?,?,?,?,?,?,?,?,?)""",
+                       (*keys, url, hashlib.sha256(body).hexdigest(), version, status, etag, modified,
+                        datetime.now(timezone.utc).isoformat()))
+        elif not current or tuple(current) != (digest, url):
+            db.execute("DELETE FROM retrieval WHERE station=? AND day=?", keys)
 
 
 def dates(first: date, last: date):

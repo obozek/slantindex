@@ -20,14 +20,14 @@ Use Python 3.11+ with the IANA timezone database and Node.js 24. Run the checks 
 python3 -m unittest discover -s tests -v
 python3 -m slantindex.release --mode observed --latest-archived
 cd site
-npm install
+npm ci
 npm run build
 npm run preview
 ```
 
-For 29 October to 27 November 2026, the [broadcast baseline](docs/broadcast-baseline.md) matches all 220 scheduled slots across three interview shows to 70 recordings. The public site lists each match and its sources at `/porady/`.
+The [broadcast baseline](docs/broadcast-baseline.md) describes the dated recording matches. The public site lists the checked shows and sources at `/porady/` and the credited minutes for each broadcast at `/minuty/`.
 
-The observed snapshot ends on the newest completed day in the versioned archive. The date range appears on the dashboard. The institution directory at `/instituce/` links five editorially selected organizations to their own work and to dated examples from the broadcaster. These examples establish a guest's published affiliation. Calculating airtime and political scores requires separate broadcast and assessment evidence. For the labelled synthetic example, follow the demo export and matching Astro build command in [TESTING.md](TESTING.md).
+The observed snapshot ends on the newest completed day in the versioned archive. The date range appears on the dashboard. The institution directory at `/instituce/` links editorially selected organizations to their own work and to dated examples from the broadcaster. These examples establish a guest's published affiliation. Calculating airtime and political scores requires separate broadcast and assessment evidence. For the labelled synthetic example, follow the demo export and matching Astro build command in [TESTING.md](TESTING.md).
 
 ## Import the Plus schedule
 
@@ -40,9 +40,13 @@ python3 -m slantindex.release --mode observed --db build/slantindex.sqlite --to 
 
 For subsequent runs, `python3 -m slantindex import` refreshes the last seven complete Prague days. The release builder uses a 30-day display window. To refresh the versioned archive used by CI, run `python3 -m slantindex.history --from YYYY-MM-DD --to YYYY-MM-DD` for the desired completed dates and commit the updated files in `data/archive/`. Use the exit status to gate publication. Re-run a failed range to retry it. The source API can revise old dates.
 
-## Deployments
+## Public deployments
 
-GitHub Actions verifies the observed and demo builds, exercises both in Chromium and validates both Cloudflare configurations. Each deployment downloads the verified observed artifact from its own workflow run.
+The [observed site](https://slantindex-plus.pages.dev) and the [synthetic demo](https://slantindex-plus-demo.pages.dev) each run in their own Cloudflare Pages project. See [build settings, HTTPS verification and the private correction queue](docs/cloudflare-pages.md).
+
+## Optional custom-domain deployment
+
+If the repository variable SLANTINDEX_CUSTOM_DOMAINS is enabled, GitHub Actions deploys the optional Workers targets below. CI verifies the observed and demo builds, exercises both in Chromium and validates both Cloudflare configurations. Each deployment downloads the verified observed artifact from its own workflow run.
 
 | Event | Destination |
 | --- | --- |

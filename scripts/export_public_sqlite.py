@@ -1,0 +1,76 @@
+"""Build a queryable SQLite copy of the datasets in the public station snapshot."""
+import argparse
+from contextlib import closing
+import json
+import os
+from pathlib import Path
+import sqlite3
+import tempfile
+
+
+SCHEMA = """
+CREATE TABLE edition(version INTEGER NOT NULL, mode TEXT NOT NULL, station TEXT NOT NULL,
+                     first TEXT NOT NULL, last TEXT NOT NULL);
+CREATE TABLE day(date TEXT PRIMARY KEY, available INTEGER NOT NULL, slots INTEGER, source TEXT);
+CREATE TABLE recording(source TEXT PRIMARY KEY, show TEXT NOT NULL, published TEXT NOT NULL, topic TEXT NOT NULL, credit_source TEXT);
+CREATE TABLE airing(id INTEGER PRIMARY KEY, recording TEXT NOT NULL REFERENCES recording(source),
+                    start TEXT NOT NULL, end TEXT NOT NULL, repeat INTEGER NOT NULL, schedule TEXT NOT NULL);
+CREATE TABLE affiliation(recording TEXT NOT NULL REFERENCES recording(source), organization TEXT NOT NULL,
+                         PRIMARY KEY(recording, organization));
+CREATE TABLE airtime(recording TEXT NOT NULL, show TEXT NOT NULL, start TEXT NOT NULL, end TEXT NOT NULL,
+                     minutes REAL NOT NULL CHECK(minutes >= 0), schedule TEXT NOT NULL, PRIMARY KEY(start, recording));
+CREATE TABLE axis(name TEXT PRIMARY KEY, score REAL CHECK(score BETWEEN -2 AND 2),
+                  coverage REAL CHECK(coverage BETWEEN 0 AND 1), reasons_json TEXT NOT NULL);
+CREATE TABLE organization_minutes(organization TEXT PRIMARY KEY, estimated_minutes REAL NOT NULL);
+CREATE TABLE research_coverage(axis TEXT NOT NULL REFERENCES axis(name), scenario TEXT NOT NULL,
+                               scored_minutes REAL NOT NULL, scored_guests INTEGER NOT NULL,
+                               first_appearances INTEGER NOT NULL, coverage REAL, missing_minutes REAL NOT NULL,
+                               PRIMARY KEY(axis, scenario));
+"""
+
+
+def populate(db, data):
+    if data["version"] != 1 or data["mode"] not in ("observed", "demo"):
+        raise ValueError("Unsupported public release")
+    db.execute("PRAGMA foreign_keys=ON")
+    db.executescript(SCHEMA)
+    db.execute("INSERT INTO edition VALUES(?,?,?,?,?)",
+               tuple(data[k] for k in ("version", "mode", "station", "first", "last")))
+    db.executemany("INSERT INTO day VALUES(?,?,?,?)",
+                   [(d["date"], d["available"], d.get("slots"), d["source"]) for d in data["days"]])
+    for ep in data["broadcasts"]:
+        db.execute("INSERT INTO recording VALUES(?,?,?,?,?)", (ep["source"], ep["show"], ep["date"], ep["topic"], ep.get("creditSource")))
+        db.executemany("INSERT INTO airing VALUES(?,?,?,?,?,?)",
+                       [(s["id"], ep["source"], s["start"], s["end"], s["repeat"], s["source"]) for s in ep["slots"]])
+        db.executemany("INSERT INTO affiliation VALUES(?,?)", [(ep["source"], org) for org in ep["organizations"]])
+    db.executemany("INSERT INTO airtime VALUES(?,?,?,?,?,?)",
+                   [(r["recording"], r["show"], r["start"], r["end"], r["minutes"], r["schedule"]) for r in data["airtime"]])
+    for key, weights in data["views"]["prehled"]["filters"]["externi"]["summary"]["axes"].items():
+        m = weights["time"]
+        db.execute("INSERT INTO axis VALUES(?,?,?,?)", (key, m["index"], m["coverage"], json.dumps(m["reasons"])))
+    audit = data["researchWindow"]
+    if audit:
+        db.executemany("INSERT INTO organization_minutes VALUES(?,?)", audit["organizationMinutes"].items())
+        for scenario in ("approved", "includingProposals"):
+            for axis, row in audit[scenario].items():
+                db.execute("INSERT INTO research_coverage VALUES(?,?,?,?,?,?,?)", (axis, scenario, row["scoredMinutes"],
+                           row["scoredGuests"], row["firstAppearances"], row["coverage"], row["missingMinutes"]))
+
+
+def export(source, target):
+    if target.exists() and source.samefile(target):
+        raise ValueError("Source JSON and destination must differ")
+    data = json.loads(source.read_text())
+    with tempfile.TemporaryDirectory(dir=target.parent) as folder:
+        staged = Path(folder) / "public.sqlite"
+        with closing(sqlite3.connect(staged)) as db, db:
+            populate(db, data)
+        os.replace(staged, target)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("source", type=Path, help="Compiled public data.json")
+    parser.add_argument("target", type=Path, help="SQLite file to create or replace")
+    args = parser.parse_args()
+    export(args.source, args.target)
