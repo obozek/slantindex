@@ -132,6 +132,17 @@ def window_rows(rows, lower, upper, roles, *, person=None, show=None, institutio
     return result
 
 
+def publication_reasons(guests, appearances, coverage):
+    reasons = []
+    if guests < MIN_GUESTS:
+        reasons.append("guests")
+    if appearances < MIN_APPEARANCES:
+        reasons.append("appearances")
+    if coverage is None or coverage < MIN_COVERAGE:
+        reasons.append("coverage")
+    return reasons
+
+
 def measure(rows, axis, weighting="time"):
     """Return exact underlying statistics. Only public_measure crosses the publication boundary."""
     bins = {i: Fraction() for i in range(-2,3)}
@@ -156,13 +167,7 @@ def measure(rows, axis, weighting="time"):
     uncertain = sensitive_total - known
     coverage = known/total if total else None
     reviewed = (total-missing.get("awaiting",0))/total if total else None
-    reasons = []
-    if len(scored_people) < MIN_GUESTS:
-        reasons.append("guests")
-    if len(originals) < MIN_APPEARANCES:
-        reasons.append("appearances")
-    if coverage is None or coverage < MIN_COVERAGE:
-        reasons.append("coverage")
+    reasons = publication_reasons(len(scored_people), len(originals), coverage)
     return dict(index=weighted/known if known else None, coverage=coverage, reviewed=reviewed,
                 sensitivity=[(weighted+bound*uncertain)/sensitive_total for bound in (-2,2)]
                 if sensitive_total else None, bins=bins, missing=dict(missing), total=total,

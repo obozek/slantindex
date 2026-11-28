@@ -11,7 +11,7 @@ import tempfile
 import unicodedata
 import re
 
-from .analysis import contributions, public_measure, summarize, window_rows
+from .analysis import contributions, publication_reasons, public_measure, summarize, window_rows
 from .archive import connect, dates, snapshot
 from .broadcasts import observed_broadcasts
 from .demo import demo_pack
@@ -215,6 +215,22 @@ def build(db, last, mode, monthly, *, approvals=None, research_dir=RESEARCH):
         if kind=="journalist":
             own = window_rows(rows,lower,upper,("staff",),person=scope["journalist"])
             views[slug]["commentary"] = own
+    if research_window:
+        # The audited aggregate has a measured denominator even while its underlying names stay private.
+        sample = views["prehled"]["filters"]["externi"]["summary"]
+        seconds = Fraction(str(research_window["minutes"])) * 60
+        sample.update(seconds=seconds, estimated=seconds, voiceCount=research_window["guests"], originals=None)
+        for axis in AXES:
+            audited = research_window["approved"][axis]
+            require(audited["scoredMinutes"] == 0,
+                    "A graded aggregate needs public score bins and evidence before publication")
+            reading = sample["axes"][axis]["time"]
+            reading.update(total=seconds, missing={"unclassified":seconds}, reviewed=None, coverage=audited["coverage"], guests=audited["scoredGuests"],
+                           appearances=audited["firstAppearances"])
+            reading["reasons"] = publication_reasons(reading["guests"], reading["appearances"], reading["coverage"])
+            if len(available) < WINDOW:
+                reading["reasons"].append("schedule")
+            require(reading["reasons"], "Publishable aggregate requires graded minute bins and evidence")
     public = {}
     for kind in ("show","entity","episode","airing"):
         fields={"show":("id","name","genre"),"entity":("id","type","name"),

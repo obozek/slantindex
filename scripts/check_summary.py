@@ -23,6 +23,9 @@ def check(root):
     audit = release["researchWindow"]
     assert summary["auditedSample"] == (None if audit is None else dict(
         guests=audit["guests"], recordings=audit["episodes"], airings=audit["airings"], estimatedMinutes=audit["minutes"]))
+    if audit:
+        for axis, approved in audit["approved"].items():
+            assert summary["axes"][axis]["coverage"] == approved["coverage"]
     assert release["first"] in guide and release["last"] in guide
     assert ("Modelová ukázka" in guide) == (release["mode"] == "demo")
     for url in re.findall(r"\]\((/[^)]+)\)", guide):

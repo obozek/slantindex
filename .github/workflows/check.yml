@@ -36,6 +36,7 @@ jobs:
       - run: npm ci --no-audit --no-fund && npm run build
         working-directory: site
       - run: python scripts/check_links.py site/dist
+      - run: python scripts/check_summary.py site/dist
       - run: pip install playwright==1.55.0 && python -m playwright install chromium
       - run: python scripts/browser_check.py site/dist
       - name: Render the hand-calculated methodology example

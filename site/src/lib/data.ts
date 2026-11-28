@@ -8,7 +8,7 @@ export type Measure = {index: number | null; coverage: number | null; reviewed: 
   sensitivity: number[] | null; bins: Record<string, number>; missing: Record<string,number>;
   total: number; guests:number; appearances:number; reasons:string[]};
 export type Summary = {axes: Record<Axis,Record<"time"|"episode",Measure>>; seconds:number;
-  estimated:number; voiceCount:number; originals:number; voices:[string,number][]; largestShare:number|null};
+  estimated:number; voiceCount:number; originals:number|null; voices:[string,number][]; largestShare:number|null};
 export type Point = {end:string; start:string; days:number; length:number; economic:number|null; cultural:number|null;
   credits?:[string,string,number,number,boolean][]};
 export type Selection = {summary:Summary; credits:Credit[]; trendWindow?:number; trend?:Point[]};
@@ -47,7 +47,7 @@ export const filters:Record<string,string>={externi:"Hosté a externí komentá�
   redakce:"Redakční komentáře",moderatori:"Moderování",vsichni:"Všechny role"};
 export const reasons:Record<string,string>={guests:"méně než 3 zařazení hosté",appearances:"méně než 10 zařazených vystoupení v premiérách",
   schedule:"neúplný program za období", coverage:"pokrytí skórem pod 60 % nebo chybí jmenovatel"};
-export const statuses:Record<string,string>={scored:"zařazeno",disputed:"rozporné podklady",insufficient:"málo důkazů",
+export const statuses:Record<string,string>={unclassified:"stav revize není zveřejněn",scored:"zařazeno",disputed:"rozporné podklady",insufficient:"málo důkazů",
   inapplicable:"osa se neuplatní",awaiting:"čeká na posouzení"};
 export const kinds:Record<string,string>={station:"Stanice",show:"Pořad",person:"Osoba",institution:"Instituce",journalist:"Novinář"};
 export const airKinds:Record<string,string>={first:"Ověřená premiéra na stanici", repeat:"Repríza", unknown:"Premiéra neověřena"};
