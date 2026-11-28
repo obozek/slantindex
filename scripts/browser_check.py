@@ -116,11 +116,27 @@ def main():
                     assert panel.locator("li").count() == len(recording["slots"])
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
                 if mode == "observed":
+                    if any(ep["organizations"] for ep in data["broadcasts"]):
+                        page.goto(base + "/porady/#organizace")
+                        query = page.get_by_role("searchbox", name="Hledat podle názvu organizace")
+                        query.fill("neni-takova-organizace-999")
+                        expect(page.locator("#org-count")).to_have_text("Nalezené organizace: 0")
+                        first = page.locator("[data-organization]").first
+                        page.evaluate("(id) => { location.hash = id; }", first.get_attribute("id"))
+                        expect(first).to_be_visible()
+                        expect(first).to_have_js_property("open", True)
+                        expect(first.locator("svg[data-axis]")).to_have_count(2)
+                        expect(query).to_have_value("")
+                        first.screenshot(path=str(args.screenshots / f"organization-{mode}-{size}.png"))
                     page.get_by_role("link", name="Instituce", exact=True).click()
                     for profile in data["institutions"]:
                         card = page.locator("article#" + profile["id"])
                         expect(card.get_by_role("heading")).to_have_text(profile["name"])
                         expect(card.get_by_role("link", name="Původní podklad ↗")).to_have_attribute("href", profile["publication"])
+                        if profile.get("verification"):
+                            expect(card.get_by_role("link", name="Porovnání a zdrojové nahrávky ↗")).to_have_attribute(
+                                "href", profile["verification"]["source"])
+                            card.screenshot(path=str(args.screenshots / f"institution-{profile['id']}-{size}.png"))
                         expect(card.get_by_role("link", name=profile["example"]["topic"], exact=False)).to_have_attribute("href", profile["example"]["url"])
                 page.get_by_role("link",name="Archiv",exact=True).click()
                 assert page.locator("tbody tr").count()==30

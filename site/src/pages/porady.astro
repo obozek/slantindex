@@ -1,7 +1,10 @@
 ---
+import InstitutionMarks from "../components/InstitutionMarks.astro";
 import Layout from "../components/Layout.astro";
-import {axisName, data, dateText, timeText} from "../lib/data";
+import {axisName, data, dateText, number, timeText} from "../lib/data";
 import {anchor, organizations, shows, slotCount} from "../lib/broadcasts";
+const profiles = new Map(data.institutions.map(profile => [profile.name, profile]));
+const subjects = new Map(Object.values(data.records.entity).filter(e => e.type !== "person").map(e => [e.name, e.id]));
 const sources = Map.groupBy(data.positionSources, item => item.organization);
 const episodeId = (ep: typeof data.broadcasts[number]) => "dil-" + ep.slots[0].id;
 ---
@@ -9,6 +12,7 @@ const episodeId = (ep: typeof data.broadcasts[number]) => "dil-" + ep.slots[0].i
 <h1>Pořady a zastoupené organizace</h1>
 <p class="lead">{dateText(data.first)} – {dateText(data.last)} · {data.broadcasts.length} různých dílů · {slotCount(data.broadcasts)} termínů v programu.</p>
 {data.broadcasts.length === 0 ? <p>Ve zvoleném období zatím nemáme spárované díly.</p> : <p>Každý díl má odkaz na nahrávku Českého rozhlasu a na denní program ČRo. Stejný rozhovor počítáme jako jeden díl i při opakovaném zařazení do programu. Časy jsou plánované.</p>}
+{organizations.length > 0 && <p><a href="#organizace">Najít organizaci ve vysílání ↓</a></p>}
 <nav aria-label="Pořady">{shows.map(([show, episodes]) => <a href={"#"+anchor(show)}>{show} ({episodes.length})</a>)}</nav>
 {shows.map(([show, episodes]) => <section id={anchor(show)}><h2>{show}</h2>
 {episodes.map(ep => <details id={episodeId(ep)}><summary><time>{dateText(ep.slots[0].start)}</time> · {ep.topic}</summary>
@@ -18,18 +22,44 @@ const episodeId = (ep: typeof data.broadcasts[number]) => "dil-" + ep.slots[0].i
 </details>)}</section>)}
 {organizations.length > 0 && <section id="organizace"><h2>Organizace ve vybraných pořadech</h2>
 <p>Počítáme organizaci uvedenou u vystupujícího hosta jednou za vysílací termín. Samotná zmínka v debatě se nezapočítává. Počty popisují pouze zde uvedené pořady.</p>
-{organizations.map(org => <details id={"org-"+anchor(org.name)}><summary>{org.name} · díly {org.episodes.length} · termíny {org.slots}</summary>
+<div id="org-search" hidden><label for="org-query">Hledat podle názvu organizace</label>
+<input type="search" id="org-query" autocomplete="off"/><small id="org-count" role="status"></small></div>
+{organizations.map((org, i) => <details id={"org-"+anchor(org.name)} data-organization={org.name}><summary>{org.name} · díly {org.episodes.length} · termíny {org.slots}</summary>
+<InstitutionMarks id={"adresar-"+i} subject={subjects.get(org.name) ?? null}/>
+{profiles.has(org.name) && <p><a href={"/instituce/#"+profiles.get(org.name)!.id}>Profil a výzkum organizace ↗</a></p>}
+{data.researchWindow?.organizationMinutes[org.name] !== undefined &&
+  <p>Přidělený čas v ověřeném vzorku: {number(data.researchWindow.organizationMinutes[org.name])} min.</p>}
 <ul>{org.episodes.map(ep => <li><a href={"#"+episodeId(ep)}>{ep.show} · {ep.topic}</a></li>)}</ul>
 {sources.get(org.name)?.map(item => <p><strong>{axisName[item.axis]} · veřejné stanovisko</strong><br/>
 <q>{item.quote}</q><br/><a href={item.url}>{item.locator} ↗</a> · {item.date}</p>)}
 </details>)}</section>}
 <script is:inline>
+const search = document.getElementById("org-query");
+const cards = Array.from(document.querySelectorAll("[data-organization]"));
+const normalize = value => value.normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase("cs").trim();
+function filterCards() {
+  const query = normalize(search.value);
+  let count = 0;
+  for (const card of cards) {
+    card.hidden = !normalize(card.dataset.organization).includes(query);
+    if (!card.hidden) count++;
+  }
+  document.getElementById("org-count").textContent = query ? "Nalezené organizace: " + count : "";
+}
+if (search) {
+  document.getElementById("org-search").hidden = false;
+  search.addEventListener("input", filterCards);
+}
 function openTarget() {
   const el = document.getElementById(location.hash.slice(1));
-  if (el instanceof HTMLDetailsElement) el.open = true;
+  if (el instanceof HTMLDetailsElement) {
+    if (el.hidden && search) { search.value = ""; filterCards(); }
+    el.open = true;
+  }
 }
 openTarget();
 addEventListener("hashchange", openTarget);
 </script>
 </Layout>
-<style>nav{display:flex;gap:1rem;flex-wrap:wrap}details{padding:.6rem 0;border-bottom:1px solid var(--line)}summary{cursor:pointer}details p,details li{font-size:.95rem}time{white-space:nowrap}</style>
+<style>nav{display:flex;gap:1rem;flex-wrap:wrap}details{padding:.6rem 0;border-bottom:1px solid var(--line)}summary{cursor:pointer}details p,details li{font-size:.95rem}time{white-space:nowrap}#org-search:not([hidden]){display:grid;gap:.35rem;max-width:27rem;margin:1rem 0}#org-query{font:inherit;color:inherit;padding:.55rem .7rem;border:1px solid var(--line);border-radius:.3rem;background:var(--paper,#fff)}
+</style>
