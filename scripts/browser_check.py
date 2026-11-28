@@ -5,7 +5,6 @@ from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from threading import Thread
-from urllib.request import urlopen
 
 from playwright.sync_api import expect, sync_playwright
 
@@ -17,13 +16,7 @@ def main():
     parser.add_argument("--url", choices=["https://slantindex-plus.pages.dev","https://slantindex-plus-demo.pages.dev"],
                         help="Exercise the isolated HTTPS deployment directly")
     args=parser.parse_args()
-    if args.url:
-        with urlopen(args.url + "/data.json", timeout=20) as response:
-            data = json.load(response)
-        assert data["mode"] == ("demo" if "-demo." in args.url else "observed")
-    else:
-        data=json.loads((args.directory/"data.json").read_text())
-    mode=data["mode"]
+    data = None if args.url else json.loads((args.directory/"data.json").read_text())
     args.screenshots.mkdir(parents=True,exist_ok=True)
     server=ThreadingHTTPServer(("127.0.0.1",0),partial(SimpleHTTPRequestHandler,directory=str(args.directory)))
     Thread(target=server.serve_forever,daemon=True).start()
@@ -31,6 +24,18 @@ def main():
     try:
         with sync_playwright() as playwright:
             browser=playwright.chromium.launch()
+            if args.url:
+                probe = browser.new_page()
+                result = probe.goto(args.url + "/")
+                assert result.ok, (result.status, probe.title())
+                data = probe.evaluate("""async () => {
+                    const response = await fetch('/data.json');
+                    if (!response.ok) throw Error('Public data HTTP ' + response.status);
+                    return response.json();
+                }""")
+                probe.close()
+                assert data["mode"] == ("demo" if "-demo." in args.url else "observed")
+            mode = data["mode"]
             for size in [390,1280]:
                 page=browser.new_page(viewport={"width":size,"height":900})
                 errors=[]

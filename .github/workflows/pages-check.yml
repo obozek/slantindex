@@ -1,0 +1,23 @@
+name: Check canonical Pages sites
+on:
+  push:
+    branches: ['pages-check/**']
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright==1.55.0 && python -m playwright install chromium
+      - run: python scripts/browser_check.py . --url https://slantindex-plus.pages.dev
+      - run: python scripts/browser_check.py . --url https://slantindex-plus-demo.pages.dev
+      - run: python scripts/check_intake.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: published-screenshots
+          path: build/screenshots
