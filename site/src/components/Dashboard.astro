@@ -32,8 +32,7 @@ const station=view.kind==="station";
 const rows=selected.credits.filter(r=>bin==="unknown"?r.axes[axis].score===null:r.axes[axis].score===bin);
 return <details id={axis+"-bin-"+bin}><summary>{bin==="unknown"?"Bez skóre":"Skóre "+signed(Number(bin))} <span>({rows.length})</span></summary><Credits rows={rows}/></details>})}</div>)}</div></section>
 {station && Object.keys(data.records.show).length>0 && <section><h2>Pořady a profily</h2><ul class="directory">{Object.entries(data.views).filter(([key])=>key!=="prehled").map(([key,v])=><li><a href={viewUrl(key)}>{v.title}</a><small>{kinds[v.kind]}</small></li>)}</ul></section>}
-</Layout>
-<script>
+<script is:inline>
   function revealBin() {
     const target = document.getElementById(location.hash.slice(1));
     if (target instanceof HTMLDetailsElement) target.open = true;
@@ -41,3 +40,4 @@ return <details id={axis+"-bin-"+bin}><summary>{bin==="unknown"?"Bez skóre":"Sk
   addEventListener("hashchange",revealBin);
   revealBin();
 </script>
+</Layout>

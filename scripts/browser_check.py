@@ -6,7 +6,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from threading import Thread
 
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import expect, sync_playwright
 
 
 def main():
@@ -45,7 +45,7 @@ def main():
                         assert cell.inner_text()=="Index neurčen"
                     page.locator('a[href="#economic-bin--1"]').click()
                     panel=page.locator("#economic-bin--1")
-                    assert panel.get_attribute("open") is not None
+                    expect(panel).to_have_js_property("open", True)
                     panel.locator('a[href^="/vysilani/"]').first.click()
                     page.get_by_role("link",name="Podklad pro skóre").first.click()
                     page.get_by_role("link",name="Otevřít původní doklad").click()
