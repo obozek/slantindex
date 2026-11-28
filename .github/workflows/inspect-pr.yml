@@ -64,7 +64,9 @@ jobs:
                   panel.get_by_role('link',name='Pro a proti · Výběr předsedy ÚOHS').click()
                   ep=page.locator('details:target')
                   ep.locator('summary').wait_for()
-                  if ep.get_attribute('open') is None: ep.locator('summary').click()
+                  page.wait_for_timeout(300)
+                  if not ep.evaluate('(el)=>el.open'): ep.locator('summary').click()
+                  page.wait_for_function('document.querySelector(\'details:target\').open')
                   snap('03-epizoda',ep,45)
                   page.get_by_role('link',name='Instituce',exact=True).click()
                   page.get_by_role('link',name='Asociace pro mezinárodní otázky (AMO)',exact=True).click()
@@ -109,7 +111,13 @@ jobs:
                   except OSError:
                       if try_no==3:raise
                       time.sleep(1+try_no)
-              result[str(day)]=[{k:item.get(k) for k in ('station','id','title','since','till','repetition','type','edition')} for item in rows]
+              result[str(day)]=[{k:item.get(k) for k in ('id','title','since','till','description','repetition')} for item in rows if item['title'] in ('Dvacet minut Radiožurnálu','Řečí peněz','Jak to vidí...','Hovory','Názory a argumenty')]
+          import xml.etree.ElementTree as ET,email.utils
+          feeds={}
+          for name,uid in [('Dvacet minut Radiožurnálu','5734245c-946d-3b10-9bfb-d295580f3752'),('Řečí peněz','63761799-2285-3e98-87ad-b8195caee670'),('Jak to vidí...','40320ba0-7431-3f00-ab27-d5e6480106a8'),('Hovory','49ed63aa-a811-3386-8b95-f9e5da4e42f5'),('Názory a argumenty','f4133d64-ccb2-30e7-a70f-23e9c54d8e76')]:
+              root=ET.parse(urllib.request.urlopen('https://api.mujrozhlas.cz/rss/podcast/'+uid+'.rss',timeout=40))
+              feeds[name]=[[str(email.utils.parsedate_to_datetime(item.findtext('pubDate')).date()),item.findtext('title'),item.findtext('link'),item.findtext('description').split('<br><br>')[0]] for item in root.findall('.//item') if '2026-10-22'<=str(email.utils.parsedate_to_datetime(item.findtext('pubDate')).date())<='2026-11-27']
+          result={'schedule':result,'feeds':feeds}
           val=base64.b64encode(gzip.compress(json.dumps(result).encode())).decode()
           for i in range(0,len(val),900):print('MONTH',i,val[i:i+900])
           PY
