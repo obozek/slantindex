@@ -1,0 +1,52 @@
+from copy import deepcopy
+from datetime import date
+import csv
+import json
+import unittest
+
+from slantindex.analysis import contributions, window_rows
+from slantindex.archive import connect
+from slantindex.demo import demo_pack
+from slantindex.editorial import catalog, import_pack
+from slantindex.release import ROOT
+from slantindex.research_window import axis_totals, projected_rows
+from slantindex.schedule import STATION, day_bounds
+
+
+class ResearchWindowTests(unittest.TestCase):
+    def test_projection_keeps_unscored_minutes_and_never_changes_reviews(self):
+        pack = demo_pack(date(2026, 11, 27))
+        with connect(":memory:") as db:
+            import_pack(db, pack)
+            records = catalog(db)
+        candidate = records["assessment"]["ustav-economic"]
+        candidate.update(decision="pending", publishable=False)
+        rows = window_rows(contributions(records, STATION), day_bounds(date(2026, 10, 29))[0],
+                           day_bounds(date(2026, 11, 27))[1], ("guest", "commentator"))
+        expected = sum(r["seconds"] for r in rows if r["represents"] == "ustav") / 60
+        approved = axis_totals(rows, "economic")
+        projected = axis_totals(projected_rows(rows, records), "economic")
+        self.assertEqual(projected["scoredMinutes"] - approved["scoredMinutes"], expected)
+        self.assertEqual(candidate["decision"], "pending")
+        self.assertEqual(axis_totals(rows, "economic"), approved)
+        records["assessment"]["other"] = deepcopy(candidate)
+        self.assertEqual(axis_totals(projected_rows(rows, records), "economic"), approved)
+        candidate["decision"] = "approved"  # A private decision still takes precedence.
+        self.assertEqual(axis_totals(projected_rows(rows, records), "economic"), approved)
+
+    def test_observed_sample_denominators(self):
+        window = json.loads((ROOT/"data/research/windows/2026-11-27.json").read_text())
+        self.assertEqual(sum(s["minutes"] for s in window["shows"].values()), window["minutes"])
+        self.assertEqual(sum(window["organizationMinutes"].values()), window["representedMinutes"])
+        self.assertEqual(sum(d[1] for d in window["archiveCounts"]), window["scheduleSlots"])
+        self.assertEqual(len(window["archiveCounts"]), window["scheduleDays"])
+        with (ROOT/"data/research/airtime/2026-11-27.csv").open() as file:
+            airings = list(csv.DictReader(file))
+        self.assertEqual(len({a["airing"] for a in airings}), 358)
+        external = [a for a in airings if int(a["external_guests"])]
+        self.assertEqual(len(external), window["airings"])
+        self.assertEqual(len({a["episode"] for a in external}), window["episodes"])
+        self.assertEqual(sum(float(a["external_minutes"]) for a in external), window["minutes"])
+        for axis, totals in window["includingProposals"].items():
+            self.assertEqual(totals["missingMinutes"] + totals["scoredMinutes"], 5376)
+            self.assertEqual(window["approved"][axis]["scoredMinutes"], 0)

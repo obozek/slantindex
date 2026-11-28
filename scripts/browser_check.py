@@ -74,6 +74,15 @@ def main():
                     page.get_by_role("link",name="Podklad pro skóre").first.click()
                     page.get_by_role("link",name="Otevřít původní doklad").click()
                     assert page.url.endswith("/metodika/#doklad-model")
+                if mode == "observed" and data.get("researchWindow"):
+                    audit = data["researchWindow"]
+                    page.get_by_role("link", name="Podklady k hodnotě · Kulturní osa").click()
+                    detail = page.locator("#detail-cultural")
+                    expect(detail).to_have_js_property("open", True)
+                    detail.get_by_text("Rozpis podle pořadů", exact=True).click()
+                    expect(detail.locator("tbody tr")).to_have_count(len(audit["shows"]))
+                    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+                    detail.screenshot(path=str(args.screenshots/f"research-{mode}-{size}.png"))
                 if mode == "observed" and data["broadcasts"]:
                     page.goto(base + "/")
                     page.get_by_role("link", name="Díly a nahrávky ↗").click()

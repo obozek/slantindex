@@ -10,6 +10,8 @@ The example shows both 30-day indices and their history using the fictional demo
 
 ![Czech demo dashboard with economic and cultural gauges above the historical chart](docs/images/dashboard-demo.png)
 
+[Screenshots of the 12 detail views](docs/dashboard-details.pdf) · [November airtime and score coverage](docs/november-score-coverage.md)
+
 ## Build the website
 
 Use Python 3.11+ with the IANA timezone database and Node.js 24. Run the checks and generate the observed baseline before building Astro.

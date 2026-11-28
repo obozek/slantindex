@@ -141,7 +141,18 @@ def build(db, last, mode, monthly):
     available = [archive[str(d)] for d in dates(first,last) if str(d) in archive]
     month_days=[archive.get(str(d),dict(date=str(d),available=False,source=None)) for d in dates(first,last)]
     active_airings = {r["airing"] for r in window_rows(rows,lower,upper,("guest","commentator","presenter","staff"))}
+    research_window = None
+    research_path = ROOT/"data"/"research"/"windows"/f"{last}.json"
+    if mode == "observed" and not collection and research_path.is_file():
+        checked = json.loads(research_path.read_text())
+        # A corrected archive must not silently inherit a previous audit's denominator.
+        if (checked["station"] == STATION and checked["first"] == str(first) and checked["last"] == str(last)
+                and checked["scheduleDays"] == len(available)
+                and checked["archiveCounts"] == [[day["date"], day["slots"], day["coveredSeconds"],
+                        day["repeatSlots"], day["unknownRepeatSlots"], day["missingShowId"]] for day in available]):
+            research_window = checked
     return dict(version=1,mode=mode,station=STATION,first=str(first),last=str(last),days=month_days,
+                researchWindow=research_window,
                 archive=list(sorted((d for d in archive.values() if d["date"]<=str(last)),key=lambda d:d["date"])),
                 recovered=len(available),slots=sum(d["slots"] for d in available) if available else None,
                 repeats=sum(d["repeatSlots"] for d in available) if available else None,

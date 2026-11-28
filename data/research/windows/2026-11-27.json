@@ -1,0 +1,388 @@
+{
+  "station": "cro-plus",
+  "first": "2026-10-29",
+  "last": "2026-11-27",
+  "archiveCounts": [
+    [
+      "2026-10-29",
+      87,
+      85020,
+      22,
+      0,
+      20
+    ],
+    [
+      "2026-10-30",
+      88,
+      85080,
+      23,
+      0,
+      20
+    ],
+    [
+      "2026-10-31",
+      86,
+      86220,
+      26,
+      0,
+      18
+    ],
+    [
+      "2026-11-01",
+      87,
+      84300,
+      33,
+      0,
+      22
+    ],
+    [
+      "2026-11-02",
+      87,
+      85080,
+      19,
+      0,
+      22
+    ],
+    [
+      "2026-11-03",
+      77,
+      79853,
+      53,
+      0,
+      53
+    ],
+    [
+      "2026-11-04",
+      83,
+      85020,
+      20,
+      0,
+      18
+    ],
+    [
+      "2026-11-05",
+      88,
+      85020,
+      23,
+      0,
+      20
+    ],
+    [
+      "2026-11-06",
+      88,
+      85080,
+      23,
+      0,
+      20
+    ],
+    [
+      "2026-11-07",
+      88,
+      86220,
+      27,
+      0,
+      19
+    ],
+    [
+      "2026-11-08",
+      87,
+      85920,
+      33,
+      0,
+      20
+    ],
+    [
+      "2026-11-09",
+      87,
+      85080,
+      19,
+      0,
+      23
+    ],
+    [
+      "2026-11-10",
+      87,
+      84960,
+      21,
+      0,
+      21
+    ],
+    [
+      "2026-11-11",
+      86,
+      84960,
+      21,
+      0,
+      21
+    ],
+    [
+      "2026-11-12",
+      88,
+      85020,
+      23,
+      0,
+      22
+    ],
+    [
+      "2026-11-13",
+      88,
+      85080,
+      23,
+      0,
+      22
+    ],
+    [
+      "2026-11-14",
+      86,
+      86220,
+      27,
+      0,
+      21
+    ],
+    [
+      "2026-11-15",
+      88,
+      85920,
+      36,
+      0,
+      21
+    ],
+    [
+      "2026-11-16",
+      87,
+      85080,
+      21,
+      0,
+      22
+    ],
+    [
+      "2026-11-17",
+      79,
+      83940,
+      31,
+      0,
+      18
+    ],
+    [
+      "2026-11-18",
+      84,
+      84420,
+      20,
+      0,
+      19
+    ],
+    [
+      "2026-11-19",
+      88,
+      85020,
+      24,
+      0,
+      20
+    ],
+    [
+      "2026-11-20",
+      88,
+      85080,
+      24,
+      0,
+      20
+    ],
+    [
+      "2026-11-21",
+      88,
+      86220,
+      29,
+      0,
+      19
+    ],
+    [
+      "2026-11-22",
+      87,
+      85920,
+      35,
+      0,
+      22
+    ],
+    [
+      "2026-11-23",
+      87,
+      85080,
+      22,
+      0,
+      22
+    ],
+    [
+      "2026-11-24",
+      88,
+      84960,
+      23,
+      0,
+      22
+    ],
+    [
+      "2026-11-25",
+      86,
+      84960,
+      23,
+      0,
+      19
+    ],
+    [
+      "2026-11-26",
+      88,
+      85020,
+      24,
+      0,
+      20
+    ],
+    [
+      "2026-11-27",
+      88,
+      85080,
+      24,
+      0,
+      20
+    ]
+  ],
+  "scheduleDays": 30,
+  "scheduleSlots": 2594,
+  "guests": 152,
+  "episodes": 133,
+  "airings": 352,
+  "minutes": 8960.0,
+  "representedMinutes": 4364.0,
+  "organizationMinutes": {
+    "ANO": 311.5,
+    "Aperio": 50.0,
+    "Asociace krajů ČR": 50.0,
+    "Asociace pro mezinárodní otázky (AMO)": 53.0,
+    "Asociace soukromého zemědělství ČR": 80.0,
+    "Aspen Institute Central Europe": 50.0,
+    "BESIP": 39.0,
+    "Centrum pro dětský sluch Tamtam": 50.0,
+    "Deník": 39.0,
+    "Deník Referendum": 50.0,
+    "Echo24": 52.5,
+    "Evropská federace novinářů": 50.0,
+    "FTV Prima": 25.0,
+    "Hospodářská komora ČR": 13.5,
+    "IKEM": 25.0,
+    "Institut mezinárodních studií FSV UK": 78.0,
+    "KDH": 77.0,
+    "KDU-ČSL": 204.5,
+    "Kolumbijská univerzita": 178.0,
+    "Masarykova univerzita": 125.0,
+    "Metropolitní univerzita Praha": 95.0,
+    "Mezinárodní filmový festival Karlovy Vary": 45.0,
+    "Milion chvilek pro demokracii": 117.0,
+    "Ministerstvo školství, mládeže a tělovýchovy": 52.5,
+    "Ministr zdraví": 50.0,
+    "Motoristé sobě": 127.0,
+    "Městský soud v Praze": 39.0,
+    "ODS": 143.0,
+    "Ochránce práv dětí": 78.0,
+    "Ostravská univerzita": 24.0,
+    "Piráti": 52.0,
+    "Praha sobě": 77.0,
+    "Právo": 26.0,
+    "Respekt": 39.5,
+    "SPD": 91.5,
+    "STAN": 307.0,
+    "Sdružení pro integraci a migraci": 50.0,
+    "Seznam Zprávy": 237.0,
+    "Skoala": 50.0,
+    "Society for All": 52.5,
+    "Soudcovská unie": 50.0,
+    "Svobodní": 141.5,
+    "Svět motorů": 78.0,
+    "TOP 09": 52.5,
+    "Trikolora": 52.5,
+    "Univerzita Karlova": 45.0,
+    "Ústav výzkumu globální změny AV ČR": 50.0,
+    "Útvar rychlého nasazení": 80.0,
+    "ČMKOS": 13.5,
+    "ČSOB": 98.0,
+    "Česká filharmonie": 45.0,
+    "Česká spořitelna": 46.0,
+    "Česká televize": 78.0,
+    "České vysoké učení technické v Praze": 80.0,
+    "Český hydrometeorologický ústav": 50.0,
+    "Člověk v tísni": 50.0
+  },
+  "shows": {
+    "Dvacet minut Radiožurnálu": {
+      "guests": 21,
+      "episodes": 21,
+      "airings": 39,
+      "minutes": 974.0
+    },
+    "Hovory": {
+      "guests": 22,
+      "episodes": 21,
+      "airings": 44,
+      "minutes": 1079.0
+    },
+    "Interview Plus": {
+      "guests": 22,
+      "episodes": 22,
+      "airings": 63,
+      "minutes": 1628.0
+    },
+    "Jak to vidí...": {
+      "guests": 16,
+      "episodes": 16,
+      "airings": 31,
+      "minutes": 700.0
+    },
+    "Osobnost Plus": {
+      "guests": 29,
+      "episodes": 26,
+      "airings": 80,
+      "minutes": 2130.0
+    },
+    "Pro a proti": {
+      "guests": 43,
+      "episodes": 22,
+      "airings": 77,
+      "minutes": 2011.0
+    },
+    "Řečí peněz": {
+      "guests": 5,
+      "episodes": 5,
+      "airings": 18,
+      "minutes": 438.0
+    }
+  },
+  "approved": {
+    "economic": {
+      "scoredMinutes": 0.0,
+      "scoredGuests": 0,
+      "firstAppearances": 0,
+      "coverage": 0.0,
+      "missingMinutes": 5376.0
+    },
+    "cultural": {
+      "scoredMinutes": 0.0,
+      "scoredGuests": 0,
+      "firstAppearances": 0,
+      "coverage": 0.0,
+      "missingMinutes": 5376.0
+    }
+  },
+  "includingProposals": {
+    "economic": {
+      "scoredMinutes": 887.0,
+      "scoredGuests": 16,
+      "firstAppearances": 18,
+      "coverage": 0.09899553571428571,
+      "missingMinutes": 4489.0
+    },
+    "cultural": {
+      "scoredMinutes": 926.0,
+      "scoredGuests": 16,
+      "firstAppearances": 18,
+      "coverage": 0.10334821428571428,
+      "missingMinutes": 4450.0
+    }
+  }
+}

@@ -14,6 +14,7 @@ python3 -m unittest discover -s tests -v
 | `tests/test_analysis.py` | Hand-calculated indices and threshold boundaries, overlapping segments, repeats, role filters, historical score revisions, source selection and import rollback |
 | `tests/test_release_boundaries.py` | Database output collisions, archive provenance and partial failure, public evidence fields, publication windows and stale deployment assets |
 | `tests/test_institutions.py` | Profile IDs, required text, parsable example dates, HTTPS links and the broadcaster hostname |
+| `tests/test_research_window.py` | Coverage with pending or conflicting evidence, public broadcast ledger and monthly totals |
 
 The profile test checks the structure of citations. A reviewer still needs to open the sources and verify the affiliation, date and description. The Python suite does not contact ČRo or Cloudflare.
 

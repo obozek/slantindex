@@ -14,6 +14,7 @@ const view = data.views[slug];
 const selected = view.filters[filter];
 const {summary} = selected;
 const station = view.kind === "station";
+const audit = station && filter === "externi" ? data.researchWindow : null;
 const title = station ? "Názorový index ČRo Plus" : view.title;
 const organizations = station ? institutionRows(selected.credits) : [];
 const hasCounts = organizations.some(row => row.count > 0);
@@ -42,7 +43,7 @@ const examples = data.institutions.map(profile => profile.example)
     <a class="gauge-link" href={"#detail-"+axis} aria-label={"Detail · "+axisName[axis]}>
       <Dial axis={axis} value={value} id={"face-"+axis}/>
     </a>
-    <div class="reading">{value === null ? "Skóre neurčeno" : signed(value)}</div>
+    <div class="reading"><a href={"#detail-"+axis} aria-label={"Podklady k hodnotě · "+axisName[axis]}>{value === null ? "Skóre neurčeno" : signed(value)}</a></div>
     <div class="poles"><span>{ends[axis][0]}</span><span>{ends[axis][1]}</span></div>
   </article>;
 })}</div>
@@ -76,10 +77,17 @@ const examples = data.institutions.map(profile => profile.example)
 {view.commentary && <section><h2>Vlastní redakční komentáře</h2><Credits rows={view.commentary}/></section>}
 <section class="evidence"><div class="sectionHeading"><h2>Podklady k indexu</h2><a href="/metodika/">Metodika ↗</a></div>
 {axes.map(axis => <details id={"detail-"+axis}><summary>{axisName[axis]} · rozložení minut a zdroje</summary>
-<Distribution axis={axis} m={summary.axes[axis].time} episodes={summary.axes[axis].episode}/>
+{audit ? <div>
+<p>V {Object.keys(audit.shows).length} zpracovaných pořadech jsme přiřadili {number(audit.minutes)} minut externím hostům a komentátorům. Základem je plánovaná délka rozhovoru. U společných debat se čas dělí mezi hosty.</p>
+<dl class="facts"><dt>Minuty se schváleným skóre</dt><dd>{number(audit.approved[axis].scoredMinutes)} min</dd>
+<dt>Minuty po případném schválení všech současných návrhů</dt><dd>{number(audit.includingProposals[axis].scoredMinutes)} min</dd>
+<dt>Do hranice 60 % by potom zbývalo</dt><dd>{number(audit.includingProposals[axis].missingMinutes)} min</dd></dl>
+<details><summary>Rozpis podle pořadů</summary><div class="tablebox"><table><thead><tr><th>Pořad</th><th>Různí hosté</th><th>Vysílání s externí účastí</th><th>Odhad minut</th></tr></thead><tbody>
+{Object.entries(audit.shows).map(([show,row])=><tr><th>{show}</th><td>{row.guests}</td><td>{row.airings}</td><td>{number(row.minutes)}</td></tr>)}
+</tbody></table></div></details></div> : <><Distribution axis={axis} m={summary.axes[axis].time} episodes={summary.axes[axis].episode}/>
 {[-2,-1,0,1,2,"unknown"].map(bin=>{
 const rows=selected.credits.filter(r=>bin==="unknown"?r.axes[axis].score===null:r.axes[axis].score===bin);
-return <details id={axis+"-bin-"+bin}><summary>{bin==="unknown"?"Bez skóre":"Skóre "+signed(Number(bin))} · {rows.length}</summary><Credits rows={rows}/></details>})}
+return <details id={axis+"-bin-"+bin}><summary>{bin==="unknown"?"Bez skóre":"Skóre "+signed(Number(bin))} · {rows.length}</summary><Credits rows={rows}/></details>})}</>}
 </details>)}</section>
 <script is:inline>
   function revealEvidence() {
@@ -94,6 +102,6 @@ return <details id={axis+"-bin-"+bin}><summary>{bin==="unknown"?"Bez skóre":"Sk
 </script>
 </Layout>
 <style>
-.index-heading{margin:0 0 1.7rem}.index-heading h1{font-size:clamp(2.65rem,6vw,4.8rem);line-height:1;margin:.35rem 0 .75rem}.index-heading p:last-child{color:var(--muted);max-width:none}.index-heading strong{white-space:nowrap;font-size:.9rem;font-weight:550}.instrument-grid,.directory-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}.instrument{border-radius:.45rem;background:#fffdf8;border:1px solid #ccd0c6;padding:1.1rem clamp(1.1rem,2.4vw,2rem) .95rem;box-shadow:0 2px 4px #192e2110}.instrument-title,.poles,.organizations li{display:flex;align-items:center;justify-content:space-between;gap:.75rem}.instrument-title h2,.breakdown h2,.evidence h2{font-size:clamp(1.6rem,3vw,2rem);margin:0}.instrument-title a,.sectionHeading>a{font-size:.84rem}.gauge-link{display:block;margin:1rem 0 .3rem}.reading{text-align:center;font:600 clamp(1.2rem,3vw,2rem) var(--serif);font-variant-numeric:tabular-nums}.poles{border-top:1px solid #e2e3da;padding-top:.7rem;margin-top:.7rem;font-size:.82rem;color:var(--muted)}.poles span:last-child{text-align:right}.organizations,.directory-grid ul,.source-list{padding:0;list-style:none}.organizations li,.source-list li{padding:1rem 0;border-bottom:1px solid var(--line)}.org-name small,.source-list small{display:block;margin-top:.15rem}.org-name a{font-weight:600}.breakdown>p{color:var(--muted);margin-top:.8rem}.directory-grid li{margin:.5rem 0}.evidence>details{padding:.45rem 0}.evidence>details>summary{font-weight:650}.breakdown h3{margin-top:1rem}
+.index-heading{margin:0 0 1.7rem}.index-heading h1{font-size:clamp(2.65rem,6vw,4.8rem);line-height:1;margin:.35rem 0 .75rem}.index-heading p:last-child{color:var(--muted);max-width:none}.index-heading strong{white-space:nowrap;font-size:.9rem;font-weight:550}.instrument-grid,.directory-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}.instrument{border-radius:.45rem;background:#fffdf8;border:1px solid #ccd0c6;padding:1.1rem clamp(1.1rem,2.4vw,2rem) .95rem;box-shadow:0 2px 4px #192e2110}.instrument-title,.poles,.organizations li{display:flex;align-items:center;justify-content:space-between;gap:.75rem}.instrument-title h2,.breakdown h2,.evidence h2{font-size:clamp(1.6rem,3vw,2rem);margin:0}.instrument-title a,.sectionHeading>a{font-size:.84rem}.gauge-link{display:block;margin:1rem 0 .3rem}.reading{text-align:center;font:600 clamp(1.2rem,3vw,2rem) var(--serif);font-variant-numeric:tabular-nums}.reading a{color:inherit;text-decoration:none}.reading a:hover{text-decoration:underline}.poles{border-top:1px solid #e2e3da;padding-top:.7rem;margin-top:.7rem;font-size:.82rem;color:var(--muted)}.poles span:last-child{text-align:right}.organizations,.directory-grid ul,.source-list{padding:0;list-style:none}.organizations li,.source-list li{padding:1rem 0;border-bottom:1px solid var(--line)}.org-name small,.source-list small{display:block;margin-top:.15rem}.org-name a{font-weight:600}.breakdown>p{color:var(--muted);margin-top:.8rem}.directory-grid li{margin:.5rem 0}.evidence>details{padding:.45rem 0}.evidence>details>summary{font-weight:650}.breakdown h3{margin-top:1rem}
 @media(max-width:42rem){.instrument-grid,.directory-grid{grid-template-columns:1fr;gap:.75rem}.organizations li{align-items:flex-start;flex-direction:column}.gauge-link{margin:.65rem auto 0;width:min(100%,15rem)}.index-heading strong{display:block;margin-top:.3rem}}
 </style>
