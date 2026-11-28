@@ -12,13 +12,13 @@ Both projects use the connected obozek/slantindex repository, root directory, de
 Observed build command on Pages:
 
 ```sh
-python3 -m slantindex.release --mode observed --latest-archived && cd site && npm install --no-audit --no-fund && npm run build
+python3 -m slantindex.release --mode observed --latest-archived && cd site && npm ci --no-audit --no-fund && npm run build
 ```
 
 Demo build command:
 
 ```sh
-python3 -m slantindex.release --mode demo && cd site && npm install --no-audit --no-fund && SLANTINDEX_MODE=demo npm run build
+python3 -m slantindex.release --mode demo && cd site && npm ci --no-audit --no-fund && SLANTINDEX_MODE=demo npm run build
 ```
 
 Set PUBLIC_CORRECTIONS_ENABLED=true in the observed project's production build environment and bind its private D1 database. Apply deploy/corrections.sql before activating intake. Inspect the build's commit and deployment state in the Pages project. Re-run the browser journeys on the canonical hostnames after publication:

@@ -1,5 +1,5 @@
 ---
-import {data, number, dateText, axes, axisName, ends, signed, name, entityUrl, viewUrl, filters, kinds} from "../lib/data";
+import {data, number, dateText, timeText, axes, axisName, ends, signed, name, entityUrl, viewUrl, filters, kinds} from "../lib/data";
 import {anchor, organizations as broadcastOrgs, shows as broadcastShows, slotCount} from "../lib/broadcasts";
 import {institutionRows} from "../lib/institutions";
 import Layout from "./Layout.astro";
@@ -22,6 +22,7 @@ const organizations = station ? institutionRows(selected.credits) : [];
 const hasCounts = organizations.some(row => row.count > 0);
 const shows = Object.entries(data.views).filter(([,v]) => v.kind === "show");
 const journalists = Object.entries(data.views).filter(([,v]) => v.kind === "journalist");
+const programmeAirtime = view.kind === "show" && filter === "externi" ? data.airtime.filter(r => r.show === view.title) : [];
 const directories = [{label: "Pořady", entries: shows}, {label: "Redaktoři", entries: journalists}]
   .filter(directory => directory.entries.length);
 const examples = data.institutions.map(profile => profile.example)
@@ -83,7 +84,12 @@ const examples = data.institutions.map(profile => profile.example)
 {summary.voices.length ? <ol class="rank">{summary.voices.map(([p,seconds])=><li><a href={entityUrl(p)}>{name(p)}</a>
 <meter aria-label="Podíl započteného času" value={seconds} max={summary.seconds||1}></meter><b>{number(seconds/60)} min</b></li>)}</ol> : <p>Pro toto období zatím chybí doložené příspěvky.</p>}
 </section>}
-{view.recordings?.length && <section><h2>Ověřené nahrávky pořadu</h2>
+{programmeAirtime.length > 0 && <section><h2>Vysílání s ověřenou minutáží</h2>
+<p>Soupis z posledního zpracovaného měsíce · {dateText(data.first)} – {dateText(data.last)}.</p>
+<div class="tablebox"><table><thead><tr><th>Vysílání</th><th>Odhad minut</th><th>Zdroj</th></tr></thead>
+<tbody>{programmeAirtime.map(r=><tr><th>{timeText(r.start)}</th><td>{number(r.minutes)}</td>
+<td><a href={r.recording}>Nahrávka ↗</a> · <a href={r.schedule}>Program ↗</a></td></tr>)}</tbody></table></div></section>}
+{Boolean(view.recordings?.length) && <section><h2>Ověřené nahrávky pořadu</h2>
 <p>Soupis obsahuje pouze termíny spárované s konkrétní nahrávkou v tomto 90denním okně.</p>
 <ul class="source-list">{view.recordings.map(ep=><li><a href={ep.source}>{ep.topic} ↗</a>
 <small>{ep.slots.length} termínů · <a href={ep.slots[0].source}>Program ČRo z {dateText(ep.slots[0].start)} ↗</a></small></li>)}</ul></section>}

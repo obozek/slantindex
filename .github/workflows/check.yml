@@ -33,16 +33,19 @@ jobs:
           else
             python -m slantindex.release --mode demo
           fi
-      - run: npm install --no-audit --no-fund && npm run build
+      - run: npm ci --no-audit --no-fund && npm run build
         working-directory: site
       - run: python scripts/check_links.py site/dist
       - run: pip install playwright==1.55.0 && python -m playwright install chromium
       - run: python scripts/browser_check.py site/dist
+      - name: Render the hand-calculated methodology example
+        if: matrix.mode == 'demo'
+        run: python -m scripts.check_methodology_site
       - name: Validate both Cloudflare targets with the observed site
         if: matrix.mode == 'observed'
         working-directory: deploy
         run: |
-          npm install --no-audit --no-fund
+          npm ci --no-audit --no-fund
           npx --no-install cf deploy ../site/dist --mode staging --dry-run
           npx --no-install cf deploy ../site/dist --mode production --dry-run
       - uses: actions/upload-artifact@v4
@@ -78,7 +81,7 @@ jobs:
           path: site/dist
       - name: Install deployment CLI
         working-directory: deploy
-        run: npm install --no-fund --no-audit
+        run: npm ci --no-fund --no-audit
       - name: Deploy verified files
         working-directory: deploy
         env:

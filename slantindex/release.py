@@ -155,21 +155,34 @@ def build(db, last, mode, monthly, *, approvals=None):
     rows = contributions(records,STATION)
     lower,upper = day_bounds(first)[0],day_bounds(last)[1]
     history_start = max(last-timedelta(days=730-1),min([first]+[date.fromisoformat(k) for k in archive if k <= str(last)]))
+    available = [archive[str(d)] for d in dates(first,last) if str(d) in archive]
+    month_days=[archive.get(str(d),dict(date=str(d),available=False,source=None)) for d in dates(first,last)]
+    active_airings = {r["airing"] for r in window_rows(rows,lower,upper,("guest","commentator","presenter","staff"))}
+    research_window = None
+    research_path = ROOT/"data"/"research"/"windows"/f"{last}.json"
+    if mode == "observed" and not collection and research_path.is_file():
+        checked = json.loads(research_path.read_text())
+        # A corrected archive must not silently inherit a previous audit's denominator.
+        if (checked["station"] == STATION and checked["first"] == str(first) and checked["last"] == str(last)
+                and checked["scheduleDays"] == len(available)
+                and checked["archiveCounts"] == [[day["date"], day["slots"], day["coveredSeconds"],
+                        day["repeatSlots"], day["unknownRepeatSlots"], day["missingShowId"]] for day in available]):
+            research_window = public_research_window(checked)
     scopes = [("prehled", "station", "Český rozhlas Plus", {})]
     scopes.extend(("porad/"+k, "show",v["name"],{"show":k}) for k,v in records["show"].items())
     broadcast_path = ROOT / "data/research/broadcasts"
     observed = observed_broadcasts(broadcast_path, first, last) if mode == "observed" else []
     reviewed_shows = {}
     if mode == "observed" and not collection:
+        by_title = {title: [] for title in (research_window or {}).get("shows", {})}
         for episode in observed_broadcasts(broadcast_path, last - timedelta(days=SHOW_WINDOW-1), last):
-            title = episode["show"]
+            by_title.setdefault(episode["show"], []).append(episode)
+        for title, episodes in sorted(by_title.items()):
             ascii_name = unicodedata.normalize("NFKD", title).encode("ascii","ignore").decode().lower()
             key = "porad/" + re.sub("[^a-z0-9]+", "-", ascii_name).strip("-")
-            if key not in reviewed_shows:
-                reviewed_shows[key] = []
-                scopes.append((key, "show", title, {}))
-            require(not reviewed_shows[key] or reviewed_shows[key][0]["show"] == title, "Ambiguous show slug")
-            reviewed_shows[key].append(episode)
+            require(key not in reviewed_shows, "Ambiguous show slug")
+            scopes.append((key, "show", title, {}))
+            reviewed_shows[key] = episodes
     empty_trends = {}
     hosts = {p for row in rows for p in row["journalists"]}
     for k,v in records["entity"].items():
@@ -223,19 +236,6 @@ def build(db, last, mode, monthly, *, approvals=None):
         public["assessment"][key] = entry
     public["episode"]={k:dict(v,appearances={p:{f:a.get(f) for f in ("roles","capacity","represents","source","passage")}
         for p,a in v["appearances"].items()}) for k,v in public["episode"].items()}
-    available = [archive[str(d)] for d in dates(first,last) if str(d) in archive]
-    month_days=[archive.get(str(d),dict(date=str(d),available=False,source=None)) for d in dates(first,last)]
-    active_airings = {r["airing"] for r in window_rows(rows,lower,upper,("guest","commentator","presenter","staff"))}
-    research_window = None
-    research_path = ROOT/"data"/"research"/"windows"/f"{last}.json"
-    if mode == "observed" and not collection and research_path.is_file():
-        checked = json.loads(research_path.read_text())
-        # A corrected archive must not silently inherit a previous audit's denominator.
-        if (checked["station"] == STATION and checked["first"] == str(first) and checked["last"] == str(last)
-                and checked["scheduleDays"] == len(available)
-                and checked["archiveCounts"] == [[day["date"], day["slots"], day["coveredSeconds"],
-                        day["repeatSlots"], day["unknownRepeatSlots"], day["missingShowId"]] for day in available]):
-            research_window = public_research_window(checked)
     # Display the organization's own source in the directory, independently of editorial decisions.
     position_sources = []
     if mode == "observed":

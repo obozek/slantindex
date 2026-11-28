@@ -20,7 +20,7 @@ Use Python 3.11+ with the IANA timezone database and Node.js 24. Run the checks 
 python3 -m unittest discover -s tests -v
 python3 -m slantindex.release --mode observed --latest-archived
 cd site
-npm install
+npm ci
 npm run build
 npm run preview
 ```

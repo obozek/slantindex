@@ -24,7 +24,7 @@ The profile test checks the structure of citations. A reviewer still needs to op
 Install frontend dependencies and the same Chromium driver as CI. Use an isolated Python environment for Playwright.
 
 ```sh
-(cd site && npm install --no-audit --no-fund)
+(cd site && npm ci --no-audit --no-fund)
 python3 -m venv build/browser-venv
 build/browser-venv/bin/python -m pip install playwright==1.55.0
 build/browser-venv/bin/python -m playwright install chromium
@@ -51,3 +51,5 @@ GitHub runs the build matrix, uploads each static site and its screenshots, and 
 The rendered link checker validates internal pages and fragments in both builds. Run `python scripts/check_links.py site/dist` after each build. The Pages verification procedure also exercises both canonical HTTPS deployments. [Pages runbook](docs/cloudflare-pages.md)
 
 The same rendered check compares every value in `/summary.json` to `/data.json`, checks the mode and dates in `/llms.txt`, and resolves its links in the built site.
+
+The demo CI job also runs `python -m scripts.check_methodology_site`. It renders the four-guest arithmetic fixture in an isolated Astro directory, verifies its private numerical result and opens the release in Chromium to check that the public gauge withholds the index.
