@@ -1,29 +1,47 @@
-name: Audit monthly station programmes
+name: Read linked Czech Radio episode feeds
 on:
   push:
     branches: [review/pr-2-screens-cbda54a]
 permissions:
   contents: read
 jobs:
-  archive:
+  feeds:
     runs-on: ubuntu-24.04
     steps:
-      - name: Read all Czech Radio station metadata
-        run: |
+      - run: |
           python - <<'PY'
-          import json,urllib.request as u,gzip,base64,time,datetime as dt
+          import json,urllib.request as u,gzip,base64,time,datetime as dt,re,xml.etree.ElementTree as ET,email.utils as eu,html
           from concurrent.futures import ThreadPoolExecutor
-          def pull(day):
-              url=f'https://api.rozhlas.cz/data/v2/schedule/day/{day:%Y/%m/%d}/plus.json'
-              for i in range(4):
+          def fetch(url):
+              for i in range(3):
                   try:
-                      with u.urlopen(url,timeout=25) as f:rows=json.load(f)['data']
-                      return str(day),rows
+                      with u.urlopen(url,timeout=22) as f:return f.geturl(),f.read()
                   except OSError:
-                      if i==3:raise
+                      if i==2:raise
                       time.sleep(i+1)
-          days=[dt.date(2026,10,29)+dt.timedelta(days=i) for i in range(30)]
-          with ThreadPoolExecutor(3) as pool: data=dict(pool.map(pull,days))
+          names={}
+          for offset in [0,2,3,4,8,9,11,16,20,24,28]:
+              day=dt.date(2026,10,29)+dt.timedelta(days=offset)
+              for r in json.loads(fetch(f'https://api.rozhlas.cz/data/v2/schedule/day/{day:%Y/%m/%d}/plus.json')[1])['data']:
+                  e=r.get('edition') or {}
+                  if e.get('archive'):names[r['title']]=e
+          names['Život k nezaplacení']={'id':8742595,'archive':'https://api.mujrozhlas.cz/show-redirect/8742595','profile':'https://plus.rozhlas.cz/zivot-k-nezaplaceni-8742595'}
+          def get(item):
+              name,e=item
+              try:
+                  url,body=fetch(e['archive']);body=body.decode()
+                  rss=re.search(r'https?[^"\s<>]*?/rss/podcast/[a-z0-9-]+\.rss',body,re.I)
+                  if not rss:
+                      url2,body2=fetch(e['profile']);rss=re.search(r'https?[^"\s<>]*?/rss/podcast/[a-z0-9-]+\.rss',body2.decode(),re.I)
+                  if not rss:raise ValueError(url+' '+body[:160])
+                  feed=rss.group().replace('&amp;','&'); root=ET.fromstring(fetch(feed)[1]);res=[]
+                  for v in root.findall('.//item'):
+                      ds=eu.parsedate_to_datetime(v.findtext('pubDate')).date().isoformat()
+                      if '2026-10-01'<=ds<='2026-11-27':
+                          res.append([ds,v.findtext('title'),v.findtext('link'),html.unescape((v.findtext('description') or '').split('<br><br>')[0]),v.findtext('{http://www.itunes.com/dtds/podcast-1.0.dtd}duration')])
+                  return name,[feed,res]
+              except Exception as err:return name,[None,str(err)]
+          with ThreadPoolExecutor(4) as pool:data=dict(pool.map(get,names.items()))
           val=base64.b64encode(gzip.compress(json.dumps(data,ensure_ascii=False).encode())).decode()
-          for i in range(0,len(val),900): print('FULL',i,val[i:i+900])
+          for i in range(0,len(val),900): print('FEEDS',i,val[i:i+900])
           PY
