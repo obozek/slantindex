@@ -27,3 +27,16 @@ GROUP BY a.organization ORDER BY airings DESC, a.organization;
 ```
 
 Read `organization_minutes` for attributed airtime. Joining a panel's whole duration to each organization would count it several times. The `axis` table uses SQL NULL for a withheld index. `research_coverage` keeps approved evidence and the hypothetical inclusion of pending proposals in separate rows. Rebuild with `python3 scripts/export_public_sqlite.py data.json slantindex.sqlite`.
+
+## Updating research independently
+
+A build can take a reviewed research directory from outside the checkout. Its layout matches `data/research/`. The archive of daily counts is a separate input. A monthly audit is attached only if its dates and daily counts match the archive used in that build.
+
+```sh
+python3 -m slantindex.release --mode observed --to 2026-11-27 \
+  --months "$ARCHIVE_DIR" --research-dir "$RESEARCH_DIR" --out site/src/generated/release.json
+(cd site && SLANTINDEX_MODE=observed npm run build)
+python3 scripts/check_links.py site/dist
+```
+
+Supply a complete, reviewed snapshot. Keep its immutable version or checksum with the published release. The repository directory is the default for CI. Fetching and approving the next dataset are separate operational steps.

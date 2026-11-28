@@ -19,6 +19,7 @@ from .editorial import AXES, FILTERS, catalog, import_pack, require
 from .schedule import PRAGUE, STATION, day_bounds, source_url
 
 ROOT = Path(__file__).resolve().parents[1]
+RESEARCH = ROOT / "data/research"
 WINDOW = 30
 SHOW_WINDOW = 90
 
@@ -77,21 +78,21 @@ def public_research_window(raw):
     return result
 
 
-def institutions():
+def institutions(research_dir):
     profiles = []
-    for item in json.loads((ROOT / "data/research/institutions.json").read_text()):
+    for item in json.loads((research_dir / "institutions.json").read_text()):
         profile = {field: item[field] for field in ("id", "name", "kind", "description", "about", "finding", "publication")}
         profile["example"] = {field: item["example"][field] for field in ("date", "show", "topic", "url")}
         profiles.append(profile)
     return profiles
 
 
-def public_airtime(audit):
+def public_airtime(audit, research_dir):
     if not audit:
         return []
     timings = []
     seen = set()
-    path = ROOT / "data/research/airtime" / (audit["last"] + ".csv")
+    path = research_dir / "airtime" / (audit["last"] + ".csv")
     with path.open() as file:
         for row in csv.DictReader(file):
             start = datetime.fromisoformat(row["start"])
@@ -124,7 +125,7 @@ def check_publication(db, approvals):
                 f"Missing publication approval for {key}")
 
 
-def build(db, last, mode, monthly, *, approvals=None):
+def build(db, last, mode, monthly, *, approvals=None, research_dir=RESEARCH):
     first = last-timedelta(days=WINDOW-1)
     with db:
         db.execute("BEGIN")
@@ -159,7 +160,7 @@ def build(db, last, mode, monthly, *, approvals=None):
     month_days=[archive.get(str(d),dict(date=str(d),available=False,source=None)) for d in dates(first,last)]
     active_airings = {r["airing"] for r in window_rows(rows,lower,upper,("guest","commentator","presenter","staff"))}
     research_window = None
-    research_path = ROOT/"data"/"research"/"windows"/f"{last}.json"
+    research_path = research_dir / "windows" / f"{last}.json"
     if mode == "observed" and not collection and research_path.is_file():
         checked = json.loads(research_path.read_text())
         # A corrected archive must not silently inherit a previous audit's denominator.
@@ -170,7 +171,7 @@ def build(db, last, mode, monthly, *, approvals=None):
             research_window = public_research_window(checked)
     scopes = [("prehled", "station", "Český rozhlas Plus", {})]
     scopes.extend(("porad/"+k, "show",v["name"],{"show":k}) for k,v in records["show"].items())
-    broadcast_path = ROOT / "data/research/broadcasts"
+    broadcast_path = research_dir / "broadcasts"
     observed = observed_broadcasts(broadcast_path, first, last) if mode == "observed" else []
     reviewed_shows = {}
     if mode == "observed" and not collection:
@@ -239,13 +240,13 @@ def build(db, last, mode, monthly, *, approvals=None):
     # Display the organization's own source in the directory, independently of editorial decisions.
     position_sources = []
     if mode == "observed":
-        for item in json.loads((ROOT/"data/research/organization-proposals.json").read_text()):
+        for item in json.loads((research_dir / "organization-proposals.json").read_text()):
             if item["since"] <= str(last) and (not item.get("until") or str(last) < item["until"]):
                 evidence = item["evidence"]
                 position_sources.append(dict(organization=item["organization"], axis=item["axis"],
                                              **{k: evidence[k] for k in ("date", "quote", "url", "locator")}))
     return dict(version=1,mode=mode,station=STATION,first=str(first),last=str(last),days=month_days,
-                positionSources=position_sources, airtime=public_airtime(research_window),
+                positionSources=position_sources, airtime=public_airtime(research_window, research_dir),
                 researchWindow=research_window, emptyTrends=empty_trends,
                 archive=list(sorted((d for d in archive.values() if d["date"]<=str(last)),key=lambda d:d["date"])),
                 recovered=len(available),slots=sum(d["slots"] for d in available) if available else None,
@@ -253,7 +254,7 @@ def build(db, last, mode, monthly, *, approvals=None):
                 coveredSeconds=sum(d["coveredSeconds"] for d in available) if available else None,
                 knownBroadcasts=len(active_airings),views=views,records=public,
                 broadcasts=observed,
-                institutions=institutions() if mode=="observed" else [],
+                institutions=institutions(research_dir) if mode=="observed" else [],
                 ledger={r["airing"]+"/"+r["person"]:dict(axes=r["axes"], roles=r["roles"],
                         seconds=sum((Fraction(b-a,n) for a,b,n,e in r["spans"]), Fraction()),
                         estimated=sum((Fraction(b-a,n) for a,b,n,e in r["spans"] if e), Fraction()))
@@ -276,6 +277,8 @@ def main():
     period.add_argument("--latest-archived", action="store_true",
                         help="End on the newest completed day in the versioned schedule archive")
     cli.add_argument("--months",type=Path,default=ROOT/"data/archive")
+    cli.add_argument("--research-dir", type=Path, default=RESEARCH,
+                     help="Directory containing the reviewed public research bundle")
     cli.add_argument("--out",type=Path,default=ROOT/"site/src/generated/release.json")
     args=cli.parse_args()
     today = datetime.now(PRAGUE).date()
@@ -298,7 +301,7 @@ def main():
         if args.mode=="demo" and not args.db:
             import_pack(db,demo_pack(args.to))
         approvals = json.loads(args.approvals.read_text()) if args.approvals else None
-        output=build(db,args.to,args.mode,args.months,approvals=approvals)
+        output=build(db,args.to,args.mode,args.months,approvals=approvals,research_dir=args.research_dir)
     args.out.parent.mkdir(parents=True,exist_ok=True)
     with tempfile.NamedTemporaryFile("w",dir=args.out.parent,delete=False) as file:
         json.dump(output,file,ensure_ascii=False,default=json_value,separators=(",",":"),allow_nan=False)

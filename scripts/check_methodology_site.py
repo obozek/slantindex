@@ -44,7 +44,9 @@ def example():
 
 def main():
     with TemporaryDirectory() as directory, closing(connect(":memory:")) as db:
-        work = Path(directory)
+        work = Path(directory) / "site"
+        work.mkdir()
+        (work.parent / "scripts").symlink_to(ROOT / "scripts", target_is_directory=True)
         import_pack(db, example())
         result = build(db, LAST, "demo", work)
         choice = result["views"]["prehled"]["filters"]["externi"]
