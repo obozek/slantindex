@@ -15,6 +15,9 @@ CREATE TABLE day(date TEXT PRIMARY KEY, available INTEGER NOT NULL, slots INTEGE
 CREATE TABLE recording(source TEXT PRIMARY KEY, show TEXT NOT NULL, published TEXT NOT NULL, topic TEXT NOT NULL, credit_source TEXT);
 CREATE TABLE airing(id INTEGER PRIMARY KEY, recording TEXT NOT NULL REFERENCES recording(source),
                     start TEXT NOT NULL, end TEXT NOT NULL, repeat INTEGER NOT NULL, schedule TEXT NOT NULL);
+CREATE TABLE clip(recording TEXT NOT NULL REFERENCES recording(source), source TEXT NOT NULL,
+                  topic TEXT NOT NULL, archive_seconds INTEGER NOT NULL CHECK(archive_seconds > 0),
+                  PRIMARY KEY(recording, source));
 CREATE TABLE affiliation(recording TEXT NOT NULL REFERENCES recording(source), organization TEXT NOT NULL,
                          PRIMARY KEY(recording, organization));
 CREATE TABLE airtime(recording TEXT NOT NULL, show TEXT NOT NULL, start TEXT NOT NULL, end TEXT NOT NULL,
@@ -46,6 +49,8 @@ def populate(db, data):
         db.execute("INSERT INTO recording VALUES(?,?,?,?,?)", (ep["source"], ep["show"], ep["date"], ep["topic"], ep.get("creditSource")))
         db.executemany("INSERT INTO airing VALUES(?,?,?,?,?,?)",
                        [(s["id"], ep["source"], s["start"], s["end"], s["repeat"], s["source"]) for s in ep["slots"]])
+        db.executemany("INSERT INTO clip VALUES(?,?,?,?)", [
+            (ep["source"], clip["source"], clip["topic"], clip["archiveSeconds"]) for clip in ep.get("clips", [])])
         db.executemany("INSERT INTO affiliation VALUES(?,?)", [(ep["source"], org) for org in ep["organizations"]])
     db.executemany("INSERT INTO airtime VALUES(?,?,?,?,?,?)",
                    [(r["recording"], r["show"], r["start"], r["end"], r["minutes"], r["schedule"]) for r in data["airtime"]])

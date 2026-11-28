@@ -18,7 +18,9 @@ const episodeId = (ep: typeof data.broadcasts[number]) => "dil-" + ep.slots[0].i
 {episodes.map(ep => <details id={episodeId(ep)}><summary><time>{dateText(ep.slots[0].start)}</time> · {ep.topic}</summary>
 <p><a href={ep.source}>Nahrávka ČRo ↗</a> · Archiv zveřejněn {dateText(ep.date)}. {ep.creditSource && <a href={ep.creditSource}>Hosté a jejich role podle ČRo ↗</a>}</p>
 {ep.organizations.length > 0 && <p>Doložené organizace: {ep.organizations.map((name, i) => <>{i > 0 && ", "}<a href={"#org-"+anchor(name)}>{name}</a></>)}.</p>}
-<ul>{ep.slots.map(slot => <li><a href={slot.source}>{timeText(slot.start)} · denní program ↗</a>{slot.repeat && " · označeno jako repríza"}</li>)}</ul>
+{ep.clips && ep.clips.length > 0 && <><p><strong>Samostatně dostupné komentáře</strong><br/>Čas označuje délku souboru v archivu. Od délky příspěvku v konkrétním vysílání se může lišit.</p>
+<ul>{ep.clips.map(clip => <li><a href={clip.source}>{clip.topic} ↗</a> · {Math.floor(clip.archiveSeconds / 60)}:{String(clip.archiveSeconds % 60).padStart(2, "0")}</li>)}</ul></>}
+<ul data-airings>{ep.slots.map(slot => <li><a href={slot.source}>{timeText(slot.start)} · denní program ↗</a>{slot.repeat && " · označeno jako repríza"}</li>)}</ul>
 </details>)}</section>)}
 {organizations.length > 0 && <section id="organizace"><h2>Organizace ve vybraných pořadech</h2>
 <p>Počítáme organizaci uvedenou u vystupujícího hosta jednou za vysílací termín. Samotná zmínka v debatě se nezapočítává. Počty popisují pouze zde uvedené pořady.</p>

@@ -41,6 +41,8 @@ def check(root):
             axis: row["index"] for axis, row in summary["axes"].items()}
         assert db.execute("SELECT count(*) FROM recording").fetchone()[0] == summary["matched"]["recordings"]
         assert db.execute("SELECT count(*) FROM airing").fetchone()[0] == summary["matched"]["airings"]
+        assert db.execute("SELECT count(*) FROM clip").fetchone()[0] == sum(
+            len(ep.get("clips", [])) for ep in release["broadcasts"])
         assert db.execute("SELECT count(*) FROM airtime").fetchone()[0] == len(release["airtime"])
         if audit:
             assert db.execute("SELECT * FROM sample").fetchone() == tuple(

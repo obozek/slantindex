@@ -113,7 +113,7 @@ def main():
                     panel.locator("summary").click()
                     expect(panel.get_by_role("link", name="Nahrávka ČRo ↗")).to_have_attribute(
                         "href", recording["source"])
-                    assert panel.locator("li").count() == len(recording["slots"])
+                    assert panel.locator("[data-airings] > li").count() == len(recording["slots"])
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
                 if mode == "observed":
                     if any(ep["organizations"] for ep in data["broadcasts"]):
