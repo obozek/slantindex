@@ -1,0 +1,17 @@
+name: Capture deterministic Node dependency locks
+on:
+  push:
+    branches: ['lock-check/**']
+jobs:
+  lock:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          for dir in site deploy; do
+            (cd "$dir" && npm install --package-lock-only --ignore-scripts --no-audit --no-fund)
+            echo "LOCK $dir $(gzip -nc "$dir/package-lock.json" | base64 -w0)"
+          done
