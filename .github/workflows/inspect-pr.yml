@@ -1,4 +1,4 @@
-name: Inspect the broadcast archive and its dated station recordings
+name: Index public episode feeds for all matched Plus programmes
 on:
   push:
     branches: [review/pr-2-screens-cbda54a]
@@ -8,23 +8,21 @@ jobs:
   inspect:
     runs-on: ubuntu-24.04
     steps:
-      - run: pip install playwright==1.55.0
       - run: |
           python - <<'PY'
-          from playwright.sync_api import sync_playwright
-          from urllib.parse import urlsplit
-          with sync_playwright() as p:
-              browser=p.chromium.launch(channel='chrome',args=['--autoplay-policy=no-user-gesture-required'])
-              page=browser.new_page()
-              def seen(request):
-                  url=request.url
-                  if any(w in url for w in ('/schedule','/stream','/archive','/zaznam','api.rozhlas','api.mujrozhlas','mp3','m3u8')): print('REQUEST',url[:500])
-              page.on('request',seen)
-              page.goto('https://program.rozhlas.cz/zaznamy#/plus/2026-11-25',wait_until='domcontentloaded')
-              page.wait_for_timeout(4500)
-              print('TEXT',page.locator('body').inner_text()[-4500:])
-              print('LINKS',page.locator('a[href*="plus"]').evaluate_all('(ls)=>ls.slice(-12).map(x=>[x.innerText,x.href])'))
-              print('BUTTONS',page.locator('button,[role="button"]').evaluate_all('(ls)=>ls.slice(-65).map(x=>[x.innerText,x.className,x.title])'))
-              print('MEDIA',page.locator('audio,source').evaluate_all('(ls)=>ls.map(x=>x.outerHTML)'))
-              browser.close()
+          import urllib.request as u, json, gzip, base64, xml.etree.ElementTree as ET,email.utils as eu,html
+          from concurrent.futures import ThreadPoolExecutor
+          def run(pair):
+              name,url=pair
+              try:
+                  tree=ET.parse(u.urlopen(url,timeout=30));res=[]
+                  for v in tree.findall('.//item'):
+                      d=eu.parsedate_to_datetime(v.findtext('pubDate')).date().isoformat()
+                      if '2026-09-01'<=d<='2026-11-27':
+                          res.append([d,v.findtext('title'),v.findtext('link'),html.unescape((v.findtext('description') or '').split('<br><br>')[0]),v.findtext('{http://www.itunes.com/dtds/podcast-1.0.dtd}duration'),v.find('enclosure').get('url') if v.find('enclosure') is not None else None])
+                  return name,[tree.findtext('channel/title'),res]
+              except Exception as e:return name,[None,str(e)]
+          with ThreadPoolExecutor(4) as pool: data=dict(pool.map(run,{"Dokument Plus":"https://api.mujrozhlas.cz/rss/podcast/b8c2564a-1dac-3230-8949-1aad7fd7688a.rss","Dvacet minut Radiožurnálu":"https://api.mujrozhlas.cz/rss/podcast/5734245c-946d-3b10-9bfb-d295580f3752.rss","Historie Plus":"https://api.mujrozhlas.cz/rss/podcast/6f1d6fd8-db19-3fc8-8cfc-4b8aed97ee53.rss","Epsteinův ostrov":"https://api.mujrozhlas.cz/rss/podcast/93a6d09d-f71d-3d49-aee4-26f421abf585.rss","Ex libris":"https://api.mujrozhlas.cz/rss/podcast/cfcec499-8ae5-3338-8ea8-216d32e24da8.rss","Chyba systému":"https://api.mujrozhlas.cz/rss/podcast/47833fff-1845-3b97-b263-54fe2c4026b7.rss","Bruselské chlebíčky":"https://api.mujrozhlas.cz/rss/podcast/63d91d32-e7cc-3e12-beb1-5378c4945ccb.rss","Archiv Plus":"https://api.mujrozhlas.cz/rss/podcast/69ba5aa0-c837-3db0-ba91-f1b2051d0bb3.rss","Hlasy paměti":"https://api.mujrozhlas.cz/rss/podcast/ccb2d6ca-197a-3e19-a8da-f3bb33c5616f.rss","Klub 40":"https://api.mujrozhlas.cz/rss/podcast/de4921cb-ffdc-304a-bd19-de9e3759175d.rss","Kniha dne":"https://api.mujrozhlas.cz/rss/podcast/243c005d-277f-365d-a8e6-4f0f9fb7b13e.rss","Jak to bylo doopravdy":"https://api.mujrozhlas.cz/rss/podcast/b742d96b-a56e-364b-9522-65dae3cf5352.rss","Hlavní zprávy - rozhovory a komentáře":"https://api.mujrozhlas.cz/rss/podcast/1a8454bd-0751-39ff-b5e6-4bd8cd89c672.rss","Jak to vidí...":"https://api.mujrozhlas.cz/rss/podcast/40320ba0-7431-3f00-ab27-d5e6480106a8.rss","Hovory":"https://api.mujrozhlas.cz/rss/podcast/49ed63aa-a811-3386-8b95-f9e5da4e42f5.rss","Interview Plus":"https://api.mujrozhlas.cz/rss/podcast/1235fcbc-baa9-3656-9488-857fca2eb987.rss","Laboratoř":"https://api.mujrozhlas.cz/rss/podcast/ba94266d-b2b7-3763-b53b-d9016dbc7d2f.rss","Kultura Plus":"https://api.mujrozhlas.cz/rss/podcast/5a56a2ae-399f-32d9-ac90-902f6d0b8d6a.rss","Kulatý stůl":"https://api.mujrozhlas.cz/rss/podcast/85b5e9ac-f611-34e7-9afa-57af6fa6bc27.rss","Na Východ!":"https://api.mujrozhlas.cz/rss/podcast/9f4944e0-8ba6-39bd-a841-53544da13a8a.rss","Mezi námi":"https://api.mujrozhlas.cz/rss/podcast/7b3b0d47-bc85-3b9d-8147-9707f2c86fc9.rss","Leonardo Plus":"https://api.mujrozhlas.cz/rss/podcast/0870e932-21d6-3b7e-b20f-4c282beabfdf.rss","Kosatík: Rekonstrukce Dálkového výslechu":"https://api.mujrozhlas.cz/rss/podcast/c0661c3b-07d5-379b-8ac8-efef5d0b2d7a.rss","Peníze a vliv":"https://api.mujrozhlas.cz/rss/podcast/bd869dcf-b97c-36ca-99b9-766714040cec.rss","Pro a proti":"https://api.mujrozhlas.cz/rss/podcast/0bc5da25-f081-33b6-94a3-3181435cc0a0.rss","Portréty":"https://api.mujrozhlas.cz/rss/podcast/08e46ce0-9dd9-3132-8609-a668e7bf97aa.rss","Osobnost Plus":"https://api.mujrozhlas.cz/rss/podcast/ad21758a-b517-328e-9bb0-2a2e2819f0b5.rss","Online Plus":"https://api.mujrozhlas.cz/rss/podcast/1e6ac29e-b39d-3d0d-8db2-ce1c74cf75b0.rss","Peníze a vliv Jany Klímové":"https://api.mujrozhlas.cz/rss/podcast/bd869dcf-b97c-36ca-99b9-766714040cec.rss","Názory a argumenty":"https://api.mujrozhlas.cz/rss/podcast/f4133d64-ccb2-30e7-a70f-23e9c54d8e76.rss","Svět ve 20 minutách":"https://api.mujrozhlas.cz/rss/podcast/a2f4ac01-eb95-3dc5-8c41-7b254a161bf3.rss","Přes Atlantik":"https://api.mujrozhlas.cz/rss/podcast/a389557d-0082-3b81-86fd-b7f66e141dbf.rss","Reparát":"https://api.mujrozhlas.cz/rss/podcast/36d1f907-7f85-353f-8ace-87209fee4503.rss","Speciál":"https://api.mujrozhlas.cz/rss/podcast/7d68aa2f-0df3-3000-918a-8e470609bcb3.rss","Příběhy 20. století":"https://api.mujrozhlas.cz/rss/podcast/d200d0b5-78d5-3cca-9052-834f13135225.rss","Reportáže zahraničních zpravodajů":"https://api.mujrozhlas.cz/rss/podcast/4eca4e4f-8aa7-3326-824e-05da13ace752.rss","Za obzorem":"https://api.mujrozhlas.cz/rss/podcast/04456eea-6ab4-3c86-b08f-03f35ff3186e.rss","Týden Plus":"https://api.mujrozhlas.cz/rss/podcast/9bc556c8-1aab-3d2f-8810-eec38be3fb37.rss","Věda Plus":"https://api.mujrozhlas.cz/rss/podcast/51821ebc-ee7a-32f3-adec-aa539dc3d2f5.rss","Zaostřeno":"https://api.mujrozhlas.cz/rss/podcast/800b7eeb-3312-3902-a1ac-7e8c17ea07d2.rss","Vertikála":"https://api.mujrozhlas.cz/rss/podcast/470b51cf-50a7-3692-8c0c-fdaf38266998.rss","Téma Plus":"https://api.mujrozhlas.cz/rss/podcast/7764b133-76d8-38d5-983e-4dd80f1dbd04.rss","Řečí peněz":"https://api.mujrozhlas.cz/rss/podcast/63761799-2285-3e98-87ad-b8195caee670.rss","Vinohradská 12":"https://api.mujrozhlas.cz/rss/podcast/ee6095c0-33ac-3526-b8bf-df233af38211.rss","Život k nezaplacení":"https://api.mujrozhlas.cz/rss/podcast/e9c2642e-2062-3cd1-92eb-9c178c714f6c.rss","Žárovky":"https://api.mujrozhlas.cz/rss/podcast/33bb78ff-f079-3bd7-b717-4d6ed480a5b8.rss"}.items()))
+          val=base64.b64encode(gzip.compress(json.dumps(data,ensure_ascii=False).encode())).decode()
+          for i in range(0,len(val),900): print('META',i,val[i:i+900])
           PY
