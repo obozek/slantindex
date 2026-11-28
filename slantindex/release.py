@@ -13,7 +13,7 @@ import re
 
 from .analysis import contributions, publication_reasons, public_measure, summarize, window_rows
 from .archive import connect, dates, snapshot
-from .broadcasts import observed_broadcasts
+from .broadcasts import RECORDING_HOSTS, observed_broadcasts
 from .demo import demo_pack
 from .editorial import AXES, FILTERS, catalog, import_pack, require
 from .schedule import PRAGUE, STATION, day_bounds, source_url
@@ -101,7 +101,7 @@ def public_airtime(audit, research_dir):
                     row["schedule_source"] == source_url(day), "Invalid broadcast day or source")
             url = urlsplit(row["episode_source"])
             minutes = float(row["external_minutes"])
-            require(url.scheme == "https" and url.netloc == "www.mujrozhlas.cz" and
+            require(url.scheme == "https" and url.netloc in RECORDING_HOSTS and
                     row["airing"] not in seen and minutes >= 0, "Invalid broadcast evidence")
             seen.add(row["airing"])
             timings.append(dict(show=row["show"], start=row["start"], end=row["end"], minutes=minutes,

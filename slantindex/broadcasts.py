@@ -7,6 +7,9 @@ from .editorial import require
 from .schedule import PRAGUE, source_url, timestamp
 
 
+RECORDING_HOSTS = {"www.mujrozhlas.cz", "plus.rozhlas.cz"}
+
+
 def observed_broadcasts(directory, first, last):
     episodes = {}
     seen_slots = set()
@@ -14,7 +17,7 @@ def observed_broadcasts(directory, first, last):
         for record in json.loads(path.read_text()):
             url = record["source"]
             parts = urlsplit(url)
-            require(parts.scheme == "https" and parts.netloc == "www.mujrozhlas.cz",
+            require(parts.scheme == "https" and parts.netloc in RECORDING_HOSTS,
                     "Invalid public recording source")
             date.fromisoformat(record["date"])
             meta = {key: record[key] for key in ("source", "show", "date", "topic", "organizations")}

@@ -111,7 +111,7 @@ def main():
                     recording = data["broadcasts"][0]
                     panel = page.locator(f"#dil-{recording['slots'][0]['id']}")
                     panel.locator("summary").click()
-                    expect(panel.get_by_role("link", name="Nahrávka na mujRozhlasu ↗")).to_have_attribute(
+                    expect(panel.get_by_role("link", name="Nahrávka ČRo ↗")).to_have_attribute(
                         "href", recording["source"])
                     assert panel.locator("li").count() == len(recording["slots"])
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")

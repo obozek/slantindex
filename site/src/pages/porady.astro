@@ -8,11 +8,11 @@ const episodeId = (ep: typeof data.broadcasts[number]) => "dil-" + ep.slots[0].i
 <Layout title="Pořady a zastoupené organizace"><a href="/">Přehled stanice</a>
 <h1>Pořady a zastoupené organizace</h1>
 <p class="lead">{dateText(data.first)} – {dateText(data.last)} · {data.broadcasts.length} různých dílů · {slotCount(data.broadcasts)} termínů v programu.</p>
-{data.broadcasts.length === 0 ? <p>Ve zvoleném období zatím nemáme spárované díly.</p> : <p>Každý díl má odkaz na nahrávku v mujRozhlasu a na denní program ČRo. Stejný rozhovor počítáme jako jeden díl i při opakovaném zařazení do programu. Časy jsou plánované.</p>}
+{data.broadcasts.length === 0 ? <p>Ve zvoleném období zatím nemáme spárované díly.</p> : <p>Každý díl má odkaz na nahrávku Českého rozhlasu a na denní program ČRo. Stejný rozhovor počítáme jako jeden díl i při opakovaném zařazení do programu. Časy jsou plánované.</p>}
 <nav aria-label="Pořady">{shows.map(([show, episodes]) => <a href={"#"+anchor(show)}>{show} ({episodes.length})</a>)}</nav>
 {shows.map(([show, episodes]) => <section id={anchor(show)}><h2>{show}</h2>
 {episodes.map(ep => <details id={episodeId(ep)}><summary><time>{dateText(ep.slots[0].start)}</time> · {ep.topic}</summary>
-<p><a href={ep.source}>Nahrávka na mujRozhlasu ↗</a> · Archiv zveřejněn {dateText(ep.date)}. {ep.creditSource && <a href={ep.creditSource}>Hosté a jejich role podle ČRo ↗</a>}</p>
+<p><a href={ep.source}>Nahrávka ČRo ↗</a> · Archiv zveřejněn {dateText(ep.date)}. {ep.creditSource && <a href={ep.creditSource}>Hosté a jejich role podle ČRo ↗</a>}</p>
 {ep.organizations.length > 0 && <p>Doložené organizace: {ep.organizations.map((name, i) => <>{i > 0 && ", "}<a href={"#org-"+anchor(name)}>{name}</a></>)}.</p>}
 <ul>{ep.slots.map(slot => <li><a href={slot.source}>{timeText(slot.start)} · denní program ↗</a>{slot.repeat && " · označeno jako repríza"}</li>)}</ul>
 </details>)}</section>)}
