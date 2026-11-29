@@ -13,7 +13,7 @@ import re
 
 from .analysis import contributions, publication_reasons, public_measure, summarize, window_rows
 from .archive import connect, dates, snapshot
-from .broadcasts import RECORDING_HOSTS, observed_broadcasts
+from .broadcasts import RECORDING_HOSTS, observed_broadcasts, observed_excerpts
 from .demo import demo_pack
 from .editorial import AXES, FILTERS, catalog, import_pack, require
 from .schedule import PRAGUE, STATION, day_bounds, source_url
@@ -276,6 +276,7 @@ def build(db, last, mode, monthly, *, approvals=None, research_dir=RESEARCH):
                 coveredSeconds=sum(d["coveredSeconds"] for d in available) if available else None,
                 knownBroadcasts=len(active_airings),views=views,records=public,
                 broadcasts=observed,
+                excerpts=observed_excerpts(research_dir / "excerpts", first, last) if mode == "observed" else [],
                 institutions=institutions(research_dir) if mode=="observed" else [],
                 ledger={r["airing"]+"/"+r["person"]:dict(axes=r["axes"], roles=r["roles"],
                         seconds=sum((Fraction(b-a,n) for a,b,n,e in r["spans"]), Fraction()),

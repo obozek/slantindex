@@ -6,10 +6,37 @@ from datetime import date
 from pathlib import Path
 
 from slantindex.archive import connect
+from slantindex.broadcasts import observed_excerpts
 from slantindex.release import ROOT, build
 
 
 class ResearchBundleTests(unittest.TestCase):
+    def test_partial_recordings_stay_separate_and_private_fields_are_excluded(self):
+        with tempfile.TemporaryDirectory() as folder:
+            directory = Path(folder)
+            day = date(2026, 11, 5)
+            clip = {"url": "https://portal.rozhlas.cz/clip.mp3", "sha256": "a" * 64}
+            air = {"kind": "full_clip", "audioMatch": {"intervals": [
+                {"referenceStart": 3, "referenceEnd": 40}, {"referenceStart": 39, "referenceEnd": 70}]}, "slotId": 47, "scheduledStart": "2026-11-05T08:10:00+01:00",
+                   "url": "https://croaod.cz/hour.mp3", "sha256": "b" * 64,
+                   "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/05/plus.json"}
+            segment = {"kind": "joint_interview", "introCue": [1, 6], "exitCue": [60, 67],
+                       "participants": ["Private fixture", "Another guest"], "matchedCoreSeconds": 54}
+            row = {"source": "https://plus.rozhlas.cz/fixture", "date": str(day), "archiveSeconds": 71,
+                   "recording": clip, "airchecks": [air, {"kind": "excerpt_match"}], "segments": [segment]}
+            path = directory / "early.json"
+            bundle = {"station": "ČRo Plus", "show": "Fixture show", "recordings": [row]}
+            path.write_text(json.dumps(bundle))
+            result, = observed_excerpts(directory, day, day)
+            self.assertEqual(result["segments"], [dict(kind="joint_interview", intro=[1, 6], exit=[60, 67], coreSeconds=54)])
+            self.assertEqual(result["aircheck"]["sha256"], "b" * 64)
+            self.assertNotIn("Private fixture", json.dumps(result))
+            self.assertFalse(observed_excerpts(directory, date(2026, 11, 6), date(2026, 11, 7)))
+            segment["matchedCoreSeconds"] += 1
+            path.write_text(json.dumps(bundle))
+            with self.assertRaisesRegex(ValueError, "verified excerpt duration"):
+                observed_excerpts(directory, day, day)
+
     def test_external_research_bundle_is_used_as_a_unit(self):
         with tempfile.TemporaryDirectory() as folder, closing(connect(":memory:")) as db:
             bundle = Path(folder)

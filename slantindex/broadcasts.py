@@ -12,21 +12,29 @@ from .schedule import PRAGUE, source_url, timestamp
 RECORDING_HOSTS = {"www.mujrozhlas.cz", "plus.rozhlas.cz"}
 
 
-def interview_cues(block, credit_source):
-    require(credit_source and block.get("creditSource") == credit_source, "Mismatched interview credit source")
-    audio = block["recording"]
+def checked_audio(audio):
     url = urlsplit(audio["url"])
     require(url.scheme == "https" and url.netloc in {"croaod.cz", "portal.rozhlas.cz"}
-            and re.fullmatch(r"[0-9a-f]{64}", audio["sha256"]), "Invalid interview recording")
+            and re.fullmatch(r"[0-9a-f]{64}", audio["sha256"]), "Invalid evidence recording")
+    return {"url": audio["url"], "sha256": audio["sha256"]}
+
+
+def check_cue_pair(intro, exit_cue):
+    for pair in (intro, exit_cue):
+        require(isinstance(pair, list) and len(pair) == 2 and all(type(s) is int for s in pair)
+                and 0 <= pair[0] < pair[1], "Invalid interview cue window")
+    require(intro[1] <= exit_cue[0], "Interview ends before its introduction")
+
+
+def interview_cues(block, credit_source):
+    require(credit_source and block.get("creditSource") == credit_source, "Mismatched interview credit source")
+    audio = checked_audio(block["recording"])
     pairs = set()
     for appearance in block["appearances"]:
         if appearance["appearance"] != "interview" or "exitCue" not in appearance:
             continue
         intro, exit_cue = appearance["introCue"], appearance["exitCue"]
-        for pair in (intro, exit_cue):
-            require(isinstance(pair, list) and len(pair) == 2 and all(type(s) is int for s in pair)
-                    and 0 <= pair[0] < pair[1], "Invalid interview cue window")
-        require(intro[1] <= exit_cue[0], "Interview ends before its introduction")
+        check_cue_pair(intro, exit_cue)
         pairs.add((*intro, *exit_cue))
     require(pairs, "Missing paired interview cues")
     windows = [{"intro": [a, b], "exit": [c, d]} for a, b, c, d in sorted(pairs)]
@@ -104,3 +112,52 @@ def observed_broadcasts(directory, first, last):
     for ep in result:
         ep["slots"].sort(key=lambda s: timestamp(s["start"]))
     return sorted(result, key=lambda ep: ep["slots"][-1]["start"], reverse=True)
+
+
+def observed_excerpts(directory, first, last):
+    """Publish listening windows for partial shows outside the matched recording catalog."""
+    excerpts = {}
+    for path in sorted(directory.glob("*.json")):
+        bundle = json.loads(path.read_text())
+        require(bundle["station"] == "ČRo Plus", "Unexpected excerpt station")
+        require(isinstance(bundle["show"], str) and bundle["show"].strip(), "Missing excerpt show")
+        for row in bundle["recordings"]:
+            day = date.fromisoformat(row["date"])
+            if not first <= day <= last:
+                continue
+            primary = [air for air in row["airchecks"] if air["kind"] == "full_clip"]
+            require(len(primary) == 1, "Expected one primary excerpt aircheck")
+            air = primary[0]
+            require(type(air["slotId"]) is int and air["slotId"] > 0
+                    and datetime.fromtimestamp(timestamp(air["scheduledStart"]), PRAGUE).date() == day
+                    and air["scheduleSource"] == source_url(day), "Invalid excerpt schedule")
+            source = urlsplit(row["source"])
+            require(source.scheme == "https" and source.netloc in RECORDING_HOSTS
+                    and row["source"] not in excerpts, "Duplicate or invalid excerpt source")
+            require(type(row["archiveSeconds"]) is int and row["archiveSeconds"] > 0, "Invalid excerpt duration")
+            intervals = sorted((i["referenceStart"], i["referenceEnd"]) for i in air["audioMatch"]["intervals"])
+            require(all(type(a) is int and type(b) is int and 0 <= a < b <= row["archiveSeconds"]
+                        for a, b in intervals), "Invalid reference interval")
+            segments = []
+            for segment in row["segments"]:
+                kind = segment["kind"]
+                require(kind in {"interview", "joint_interview", "sequential_interview", "correspondent_report"},
+                        "Unknown excerpt segment kind")
+                intro, exit_cue = segment["introCue"], segment["exitCue"]
+                check_cue_pair(intro, exit_cue)
+                end = intro[1]
+                seconds = 0
+                for a, b in intervals:
+                    right = min(b, exit_cue[0])
+                    seconds += max(0, right - max(a, end))
+                    end = max(end, right)
+                require(exit_cue[1] <= row["archiveSeconds"] and seconds > 0
+                        and type(segment["matchedCoreSeconds"]) is int and seconds == segment["matchedCoreSeconds"], "Invalid verified excerpt duration")
+                require(not segments or segments[-1]["exit"][0] <= intro[1], "Overlapping excerpt cores")
+                segments.append(dict(kind=kind, intro=intro, exit=exit_cue, coreSeconds=seconds))
+            require(segments, "Missing excerpt segments")
+            excerpts[row["source"]] = dict(show=bundle["show"], date=row["date"], source=row["source"],
+                                           slotId=air["slotId"], start=air["scheduledStart"], schedule=air["scheduleSource"],
+                                           audio=checked_audio(row["recording"]), aircheck=checked_audio(air),
+                                           segments=segments)
+    return sorted(excerpts.values(), key=lambda r: (r["start"], r["source"]), reverse=True)

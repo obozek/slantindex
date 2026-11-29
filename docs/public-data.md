@@ -44,3 +44,5 @@ python3 scripts/check_links.py site/dist
 ```
 
 Supply a complete, reviewed snapshot. Keep its immutable version or checksum with the published release. The repository directory is the default for CI. Fetching and approving the next dataset are separate operational steps.
+
+Short archive recordings matched inside a show use `excerpts[]` in the public JSON. The show directory links each introduction and farewell to the archived audio. For verification, each record includes the scheduled slot ID, official schedule, clip and aircheck URL and SHA-256. SQLite exposes those records in `excerpt` and their listening windows in `excerpt_segment`. In `/summary.json`, `excerpts.recordings` counts clips and `excerpts.segments` counts bounded contributions. A joint interview contributes one segment. The inner verified interval (`core_seconds`) can include questions. The matched-episode totals and credited minutes are calculated separately.

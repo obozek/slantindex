@@ -16,6 +16,13 @@ CREATE TABLE recording(source TEXT PRIMARY KEY, show TEXT NOT NULL, published TE
                        listed_guest_count INTEGER CHECK(listed_guest_count >= 0));
 CREATE TABLE airing(id INTEGER PRIMARY KEY, recording TEXT NOT NULL REFERENCES recording(source),
                     start TEXT NOT NULL, end TEXT NOT NULL, repeat INTEGER NOT NULL, schedule TEXT NOT NULL);
+CREATE TABLE excerpt(source TEXT PRIMARY KEY, show TEXT NOT NULL, date TEXT NOT NULL, slot_id INTEGER NOT NULL,
+                     start TEXT NOT NULL, schedule TEXT NOT NULL, audio TEXT NOT NULL, sha256 TEXT NOT NULL,
+                     aircheck TEXT NOT NULL, aircheck_sha256 TEXT NOT NULL);
+CREATE TABLE excerpt_segment(excerpt TEXT NOT NULL REFERENCES excerpt(source), ordinal INTEGER NOT NULL,
+                             kind TEXT NOT NULL, intro_start INTEGER NOT NULL, intro_end INTEGER NOT NULL,
+                             exit_start INTEGER NOT NULL, exit_end INTEGER NOT NULL, core_seconds INTEGER NOT NULL,
+                             PRIMARY KEY(excerpt, ordinal));
 CREATE TABLE interview_cue(airing INTEGER NOT NULL REFERENCES airing(id), ordinal INTEGER NOT NULL,
                            audio TEXT NOT NULL, audio_sha256 TEXT NOT NULL, intro_start INTEGER NOT NULL,
                            intro_end INTEGER NOT NULL, exit_start INTEGER NOT NULL, exit_end INTEGER NOT NULL,
@@ -64,6 +71,13 @@ def populate(db, data):
         db.executemany("INSERT INTO clip VALUES(?,?,?,?)", [
             (ep["source"], clip["source"], clip["topic"], clip["archiveSeconds"]) for clip in ep.get("clips", [])])
         db.executemany("INSERT INTO affiliation VALUES(?,?)", [(ep["source"], org) for org in ep["organizations"]])
+    for clip in data.get("excerpts", []):
+        db.execute("INSERT INTO excerpt VALUES(?,?,?,?,?,?,?,?,?,?)", (
+            clip["source"], clip["show"], clip["date"], clip["slotId"], clip["start"], clip["schedule"],
+            clip["audio"]["url"], clip["audio"]["sha256"], clip["aircheck"]["url"], clip["aircheck"]["sha256"]))
+        db.executemany("INSERT INTO excerpt_segment VALUES(?,?,?,?,?,?,?,?)", [
+            (clip["source"], i, s["kind"], *s["intro"], *s["exit"], s["coreSeconds"])
+            for i, s in enumerate(clip["segments"], 1)])
     db.executemany("INSERT INTO airtime VALUES(?,?,?,?,?,?)",
                    [(r["recording"], r["show"], r["start"], r["end"], r["minutes"], r["schedule"]) for r in data["airtime"]])
     for key, weights in data["views"]["prehled"]["filters"]["externi"]["summary"]["axes"].items():

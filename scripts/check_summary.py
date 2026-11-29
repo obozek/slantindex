@@ -43,6 +43,14 @@ def check(root):
         assert dict(db.execute("SELECT source, listed_guest_count FROM recording")) == {
             ep["source"]: ep.get("listedGuestCount") for ep in release["broadcasts"]}
         assert db.execute("SELECT count(*) FROM airing").fetchone()[0] == summary["matched"]["airings"]
+        excerpt_rows = [(e["source"], e["show"], e["date"], e["slotId"], e["start"], e["schedule"],
+                         e["audio"]["url"], e["audio"]["sha256"], e["aircheck"]["url"], e["aircheck"]["sha256"])
+                        for e in release["excerpts"]]
+        segments = [(e["source"], i, s["kind"], *s["intro"], *s["exit"], s["coreSeconds"])
+                    for e in release["excerpts"] for i, s in enumerate(e["segments"], 1)]
+        assert sorted(excerpt_rows) == db.execute("SELECT * FROM excerpt ORDER BY source").fetchall()
+        assert sorted(segments) == db.execute("SELECT * FROM excerpt_segment ORDER BY excerpt, ordinal").fetchall()
+        assert summary["excerpts"] == {"recordings": len(excerpt_rows), "segments": len(segments)}
         cues = [(slot["id"], i, slot["interviewCues"]["audio"], slot["interviewCues"]["sha256"],
                  *pair["intro"], *pair["exit"]) for ep in release["broadcasts"] for slot in ep["slots"]
                 for i, pair in enumerate(slot.get("interviewCues", {}).get("windows", []), 1)]
