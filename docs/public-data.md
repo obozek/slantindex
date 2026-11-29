@@ -67,3 +67,5 @@ To verify an observed build against a specific research checkout, run the follow
 ```sh
 python scripts/check_summary.py site/dist --research-dir ../slantindex/data/research
 ```
+
+Direct station-hour evidence is available under `stationCues` in the observed release. Each airing has its scheduled start, daily programme, original ČRo Plus hour, SHA-256 and paired windows in seconds from the start of that hour. The summary counts airings and contributions. SQLite exposes `station_hour` and `station_cue`. Named participants and role sources stay in the research bundle. These observation counts are independent of credited minutes.

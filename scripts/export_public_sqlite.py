@@ -16,6 +16,11 @@ CREATE TABLE recording(source TEXT PRIMARY KEY, show TEXT NOT NULL, published TE
                        listed_guest_count INTEGER CHECK(listed_guest_count >= 0));
 CREATE TABLE airing(id INTEGER PRIMARY KEY, recording TEXT NOT NULL REFERENCES recording(source),
                     start TEXT NOT NULL, end TEXT NOT NULL, repeat INTEGER NOT NULL, schedule TEXT NOT NULL);
+CREATE TABLE station_hour(slot_id INTEGER PRIMARY KEY, show TEXT NOT NULL, start TEXT NOT NULL, schedule TEXT NOT NULL,
+                          audio TEXT NOT NULL, audio_sha256 TEXT NOT NULL);
+CREATE TABLE station_cue(slot_id INTEGER NOT NULL REFERENCES station_hour(slot_id), ordinal INTEGER NOT NULL,
+                         kind TEXT NOT NULL, intro_start INTEGER NOT NULL, intro_end INTEGER NOT NULL,
+                         exit_start INTEGER NOT NULL, exit_end INTEGER NOT NULL, PRIMARY KEY(slot_id,ordinal));
 CREATE TABLE excerpt(source TEXT PRIMARY KEY, show TEXT NOT NULL, date TEXT NOT NULL, slot_id INTEGER NOT NULL,
                      start TEXT NOT NULL, schedule TEXT NOT NULL, audio TEXT NOT NULL, sha256 TEXT NOT NULL,
                      aircheck TEXT NOT NULL, aircheck_sha256 TEXT NOT NULL);
@@ -73,6 +78,13 @@ def populate(db, data):
                tuple(data[k] for k in ("version", "mode", "station", "first", "last")))
     db.executemany("INSERT INTO day VALUES(?,?,?,?)",
                    [(d["date"], d["available"], d.get("slots"), d["source"]) for d in data["days"]])
+    for hour in data.get("stationCues", []):
+        db.execute("INSERT INTO station_hour VALUES(?,?,?,?,?,?)", (
+            hour["slotId"], hour["show"], hour["start"], hour["schedule"],
+            hour["audio"]["url"], hour["audio"]["sha256"]))
+        db.executemany("INSERT INTO station_cue VALUES(?,?,?,?,?,?,?)", [
+            (hour["slotId"], ordinal, cue["kind"], *cue["intro"], *cue["exit"])
+            for ordinal, cue in enumerate(hour["segments"], 1)])
     for ep in data["broadcasts"]:
         db.execute("INSERT INTO recording VALUES(?,?,?,?,?,?)",
                    (ep["source"], ep["show"], ep["date"], ep["topic"], ep.get("creditSource"), ep.get("listedGuestCount")))

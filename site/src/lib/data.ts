@@ -39,7 +39,9 @@ type ResearchWindow = {organizationMinutes:Record<string,number>;first:string; l
   shows:Record<string,{minutes:number; guests:number; episodes:number; airings:number}>;
   approved:Record<Axis,Coverage>; includingProposals:Record<Axis,Coverage>};
 type PositionSource = {organization:string; axis:Axis; date:string; quote:string; url:string; locator:string};
-type Release = {station:string;excerpts:Excerpt[];emptyTrends:Record<string,Point[]>;airtime:{show:string; start:string; end:string; minutes:number; recording:string; schedule:string}[];positionSources:PositionSource[]; researchWindow:ResearchWindow|null; broadcasts:Broadcast[];institutions:InstitutionProfile[];mode:"demo"|"observed";first:string;last:string;days:Day[];archive:Day[];recovered:number;
+type StationHour = {slotId:number;show:string;start:string;schedule:string;audio:{url:string;sha256:string};
+  segments:{kind:string;intro:[number,number];exit:[number,number]}[]};
+type Release = {station:string;stationCues:StationHour[];excerpts:Excerpt[];emptyTrends:Record<string,Point[]>;airtime:{show:string; start:string; end:string; minutes:number; recording:string; schedule:string}[];positionSources:PositionSource[]; researchWindow:ResearchWindow|null; broadcasts:Broadcast[];institutions:InstitutionProfile[];mode:"demo"|"observed";first:string;last:string;days:Day[];archive:Day[];recovered:number;
   slots:number|null; repeats:number|null; coveredSeconds:number|null;knownBroadcasts:number;views:Record<string,View>;
   records:Records;ledger:Record<string,{axes:Record<Axis,Applied>;roles:string[];seconds:number;estimated:number}>};
 export const data = input as unknown as Release;

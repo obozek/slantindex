@@ -45,6 +45,13 @@ def check(root, research_dir=None, months=None):
         assert dict(db.execute("SELECT source, listed_guest_count FROM recording")) == {
             ep["source"]: ep.get("listedGuestCount") for ep in release["broadcasts"]}
         assert db.execute("SELECT count(*) FROM airing").fetchone()[0] == summary["matched"]["airings"]
+        hours = [(h["slotId"], h["show"], h["start"], h["schedule"], h["audio"]["url"], h["audio"]["sha256"])
+                 for h in release["stationCues"]]
+        station_segments = [(h["slotId"], i, c["kind"], *c["intro"], *c["exit"])
+                            for h in release["stationCues"] for i, c in enumerate(h["segments"], 1)]
+        assert sorted(hours) == db.execute("SELECT * FROM station_hour ORDER BY slot_id").fetchall()
+        assert sorted(station_segments) == db.execute("SELECT * FROM station_cue ORDER BY slot_id,ordinal").fetchall()
+        assert summary["stationCues"] == {"airings": len(hours), "segments": len(station_segments)}
         excerpt_rows = [(e["source"], e["show"], e["date"], e["slotId"], e["start"], e["schedule"],
                          e["audio"]["url"], e["audio"]["sha256"], e["aircheck"]["url"], e["aircheck"]["sha256"])
                         for e in release["excerpts"]]
@@ -107,10 +114,10 @@ def check(root, research_dir=None, months=None):
         with closing(connect(":memory:")) as db:
             rebuilt = build(db, date.fromisoformat(release["last"]), "observed",
                             months or ROOT / "data/archive", research_dir=research_dir)
-        for field in ("broadcasts", "excerpts", "researchWindow", "airtime", "institutions", "positionSources"):
+        for field in ("broadcasts", "excerpts", "stationCues", "researchWindow", "airtime", "institutions", "positionSources"):
             if rebuilt[field] != release[field]:
                 raise ValueError(f"Public {field} differs from research bundle {research_dir}")
-        print("Verified recordings, excerpts, audited sample, airtime, institutions and position sources against the research bundle.")
+        print("Verified recordings, excerpts, station-hour cues, audited sample, airtime, institutions and position sources against the research bundle.")
     print("Public summary, provenance and guide links match the full release.")
 
 

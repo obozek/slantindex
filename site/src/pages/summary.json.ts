@@ -28,6 +28,7 @@ export function GET() {
       kind, clipLists.flat().filter(clip => clip.creditCues?.some(cue => cue.kind === kind)).length
     ])),
     interviewMeasurements: {interviews: measured.length, verifiedCoreSeconds: measured.reduce((a,b) => a+b, 0)},
+    stationCues: {airings: data.stationCues.length, segments: data.stationCues.reduce((n, h) => n + h.segments.length, 0)},
     interviewCues: {airings: cueSets.length, interviews: cueSets.reduce((n, cues) => n + cues.windows.length, 0)},
     excerpts: {recordings: data.excerpts.length, segments: data.excerpts.reduce((n, r) => n + r.segments.length, 0)},
     auditedSample: audit ? {

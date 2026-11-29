@@ -14,6 +14,12 @@ function creditLinks(cues: CreditCue[]) {
 const cueTime = (s:number) => Math.floor(s / 60) + ":" + String(Math.floor(s) % 60).padStart(2, "0") + (Number.isInteger(s) ? "" : "," + Math.round((s % 1) * 10));
 const stationHour = new Intl.DateTimeFormat("cs-CZ", {hour:"2-digit", timeZone:"Europe/Prague"});
 const interviewRoles:Record<string,string> = {external_guest:"Externí host", station_reporter:"Reportér ČRo", station_analyst:"Analytik ČRo", station_commentator:"Komentátor ČRo", station_correspondent:"Zpravodaj ČRo", former_station_correspondent:"Bývalý zpravodaj ČRo", station_collaborator:"Spolupráce s ČRo", concert_presenter:"Moderátor koncertu"};
+const stationKinds:Record<string,string> = {
+  interview:"Rozhovor", external_interview:"Rozhovor s externím hostem", joint_interview:"Společný rozhovor",
+  excerpt:"Převzatý výrok", station_correspondent:"Vstup zpravodaje", station_reporter:"Vstup reportéra",
+  station_commentary:"Redakční komentář", station_book_review:"Knižní recenze", station_collaborator:"Spolupráce s ČRo",
+  station_analyst:"Vstup analytika ČRo", station_report:"Reportáž"
+};
 const segmentNames = {interview:"Rozhovor", sequential_interview:"Rozhovor", joint_interview:"Společný rozhovor", correspondent_report:"Vstup zpravodaje"};
 const profiles = new Map(data.institutions.map(profile => [profile.name, profile]));
 const subjects = new Map(Object.values(data.records.entity).filter(e => e.type !== "person").map(e => [e.name, e.id]));
@@ -26,6 +32,7 @@ const episodeId = (ep: typeof data.broadcasts[number]) => "dil-" + ep.slots[0].i
 {data.broadcasts.length === 0 ? <p>Ve zvoleném období zatím nemáme spárované díly.</p> : <p>Každý díl má odkaz na nahrávku Českého rozhlasu a na denní program ČRo. Stejný rozhovor počítáme jako jeden díl i při opakovaném zařazení do programu. Časy jsou plánované.</p>}
 {organizations.length > 0 && <p><a href="#organizace">Najít organizaci ve vysílání ↓</a></p>}
 {data.excerpts.length > 0 && <p><a href="#ukazky">Přejít na ověřené části vysílání ({data.excerpts.length} nahrávek)</a></p>}
+{data.stationCues.length > 0 && <p><a href="#hodinove-zaznamy">Přejít na příspěvky v hodinových záznamech</a></p>}
 <nav aria-label="Pořady">{shows.map(([show, episodes]) => <a href={"#"+anchor(show)}>{show} ({episodes.length})</a>)}</nav>
 {shows.map(([show, episodes]) => <section id={anchor(show)}><h2>{show}</h2>
 {episodes.map(ep => <details id={episodeId(ep)}><summary><time>{dateText(ep.slots[0].start)}</time> · {ep.topic}</summary>
@@ -47,6 +54,11 @@ const episodeId = (ep: typeof data.broadcasts[number]) => "dil-" + ep.slots[0].i
 {data.excerpts.map(clip => <details><summary>{clip.show} · plánovaný začátek {timeText(clip.start)}</summary>
 <p><a href={clip.source}>Archivní klip ČRo</a> · <a href={clip.schedule}>Denní program</a> · <a href={clip.aircheck.url}>Hodinový záznam</a></p>
 <ol>{clip.segments.map(s => <li>{segmentNames[s.kind]} · {cueTime(s.coreSeconds)} · <a href={clip.audio.url + "#t=" + s.intro.join(",")}>Představení {cueTime(s.intro[0])}</a> · <a href={clip.audio.url + "#t=" + s.exit.join(",")}>Rozloučení {cueTime(s.exit[0])}</a>{!!s.aircheckWindows?.length && <> · <a href={(s.aircheck ?? clip.aircheck).url + "#t=" + s.aircheckWindows[0][0]}>Hodina {stationHour.format(new Date(s.aircheck?.start ?? clip.start))} h · od {cueTime(s.aircheckWindows[0][0])}</a></>}</li>)}</ol>
+</details>)}</section>}
+{data.stationCues.length > 0 && <section id="hodinove-zaznamy"><h2>Příspěvky v hodinových záznamech</h2>
+<p>Začátek a závěr se přehrávají v hodinovém souboru ČRo Plus. Čas se počítá od začátku této hodiny.</p>
+{data.stationCues.map(h => <details><summary>{h.show} · {timeText(h.start)} · {h.segments.length} {h.segments.length === 1 ? "příspěvek" : h.segments.length < 5 ? "příspěvky" : "příspěvků"}</summary>
+<p><a href={h.schedule}>Denní program ČRo ↗</a></p><ol>{h.segments.map(c => <li>{stationKinds[c.kind]} · <a href={h.audio.url + "#t=" + c.intro.join(",")}>Začátek {cueTime(c.intro[0])}–{cueTime(c.intro[1])}</a> · <a href={h.audio.url + "#t=" + c.exit.join(",")}>Závěr {cueTime(c.exit[0])}–{cueTime(c.exit[1])}</a></li>)}</ol>
 </details>)}</section>}
 {organizations.length > 0 && <section id="organizace"><h2>Organizace ve vybraných pořadech</h2>
 <p>Počítáme organizaci uvedenou u vystupujícího hosta jednou za vysílací termín. Samotná zmínka v debatě se nezapočítává. Počty popisují pouze zde uvedené pořady.</p>

@@ -6,11 +6,37 @@ from datetime import date
 from pathlib import Path
 
 from slantindex.archive import connect
-from slantindex.broadcasts import clip_credits, interview_cues, observed_excerpts
+from slantindex.broadcasts import clip_credits, interview_cues, observed_excerpts, observed_station_cues
 from slantindex.release import ROOT, build
 
 
 class ResearchBundleTests(unittest.TestCase):
+    def test_station_hour_keeps_shared_interview_and_skips_archive_clock(self):
+        day = date(2026, 11, 8)
+        audio = dict(url="https://croaod.cz/download/audiolog/plus/2026/11/08/15.mp3", sha256="a" * 64)
+        block = dict(show="Odpolední Plus", slotId=120, scheduledStart="2026-11-08T15:07:00+01:00",
+                     aircheck=audio, appearanceTimebase="station_hour", appearances=[
+                         dict(name="host A", appearance="interview", introCue=[430, 432], exitCue=[500, 503]),
+                         dict(name="host B", appearance="interview", introCue=[434, 439], exitCue=[500, 503])],
+                     jointInterviews=[dict(participants=["host A", "host B"], introCue=[430, 440], exitCue=[500, 503])])
+        bundle = dict(scheduleSource="https://api.rozhlas.cz/data/v2/schedule/day/2026/11/08/plus.json",
+                      blocks=[block])
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "hours.json"
+            def read():
+                path.write_text(json.dumps(bundle))
+                return observed_station_cues(path.parent, day, day)
+            hour, = read()
+            self.assertEqual(hour["segments"], [dict(kind="joint_interview", intro=[430, 440], exit=[500, 503])])
+            self.assertNotIn("host A", json.dumps(hour))
+            del block["appearanceTimebase"]
+            self.assertEqual(read(), [])
+            block["hourAppearances"] = [dict(appearance="station_reporter", introCue=[600, 603], exitCue=[660, 665])]
+            self.assertEqual(read()[0]["segments"][0]["kind"], "station_reporter")
+            block["scheduledStart"] = "2026-11-08T16:07:00+01:00"
+            with self.assertRaisesRegex(ValueError, "scheduled hour"):
+                read()
+
     def test_shared_interview_counts_verified_core_once_and_keeps_distinct_roles(self):
         audio = {"url": "https://croaod.cz/episode.mp3", "sha256": "a" * 64}
         guest = dict(appearance="interview", editorialRole="external_guest", introCue=[10, 15], exitCue=[58, 67])

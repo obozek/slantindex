@@ -243,6 +243,69 @@ def excerpt_aircheck_windows(matches, start, end):
     return merged
 
 
+STATION_KINDS = {"external_interview", "interview", "excerpt", "station_correspondent", "station_reporter",
+                 "station_commentary", "station_book_review", "station_collaborator", "station_analyst", "station_report"}
+
+
+def station_segments(appearances, joint_interviews):
+    """Select paired cues in the hour and count an explicitly documented joint interview once."""
+    windows = set()
+    for item in appearances:
+        if "introCue" not in item or "exitCue" not in item:
+            continue
+        kind, intro, end = item["appearance"], item["introCue"], item["exitCue"]
+        require(kind in STATION_KINDS, "Unknown station contribution kind")
+        check_cue_pair(intro, end)
+        windows.add((kind, *intro, *end))
+    for joint in joint_interviews:
+        intro, end = joint["introCue"], joint["exitCue"]
+        check_cue_pair(intro, end)
+        found = set()
+        for item in appearances:
+            if item.get("name") in joint["participants"] and item.get("appearance") == "interview" and item.get("exitCue") == end:
+                a, b = item["introCue"]
+                require(intro[0] <= a < b <= intro[1], "Joint introduction misses a participant")
+                windows.discard(("interview", a, b, *end))
+                found.add(item["name"])
+        require(len(found) >= 2 and found == set(joint["participants"]), "Mismatched joint participants")
+        windows.add(("joint_interview", *intro, *end))
+    return [dict(kind=kind, intro=[a, b], exit=[c, d])
+            for kind, a, b, c, d in sorted(windows, key=lambda w: (w[1:], w[0]))]
+
+
+def observed_station_cues(directory, first, last):
+    hours = {}
+    for path in sorted(directory.glob("*.json")):
+        document = json.loads(path.read_text())
+        for block in document.get("blocks", []):
+            direct = block.get("appearanceTimebase") == "station_hour"
+            appearances = block.get("appearances" if direct else "hourAppearances", [])
+            if not appearances:
+                continue
+            start = block["scheduledStart"]
+            local = datetime.fromtimestamp(timestamp(start), PRAGUE)
+            day = local.date()
+            if not first <= day <= last:
+                continue
+            audio = checked_audio(block["aircheck"])
+            require(audio["url"] == f"https://croaod.cz/download/audiolog/plus/{local:%Y/%m/%d/%H}.mp3",
+                    "Station cue hour differs from the scheduled hour")
+            schedule = block.get("scheduleSource") or document.get("scheduleSource")
+            require(schedule == source_url(day), "Invalid station cue schedule")
+            slot = block["slotId"]
+            show = block.get("show") or document.get("show")
+            require(type(slot) is int and slot > 0 and isinstance(show, str) and show.strip(), "Invalid station cue airing")
+            segments = station_segments(appearances, block.get("jointInterviews", []) if direct else [])
+            if segments:
+                meta = dict(slotId=slot, show=show, start=start, schedule=schedule, audio=audio)
+                entry = hours.setdefault(slot, dict(**meta, segments=[]))
+                require(all(entry[k] == v for k, v in meta.items()), "Conflicting station cue sources")
+                entry["segments"].extend(s for s in segments if s not in entry["segments"])
+    for hour in hours.values():
+        hour["segments"].sort(key=lambda s: (s["intro"], s["exit"], s["kind"]))
+    return sorted(hours.values(), key=lambda h: (timestamp(h["start"]), h["slotId"]), reverse=True)
+
+
 def observed_excerpts(directory, first, last):
     """Publish listening windows for partial shows outside the matched recording catalog."""
     excerpts = {}
