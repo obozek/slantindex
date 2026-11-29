@@ -172,7 +172,7 @@ Před Jitkou Uhrovou vystoupil 16. listopadu redaktor domácího zpravodajství 
 
 V hodinovém záznamu z 18. listopadu navazuje přehled balkánského tisku spolupracovnice ČRo Tey Veselákové. Před rozhovorem s Petrem Smejkalem 19. listopadu se ozval z pražského magistrátu reportér Petr Kastner. Dne 27. listopadu před Alešem Kudou odpovídal ze Španělska zvláštní zpravodaj Pavel Novák. Identitu programu dokládají hlášení stanice a času v hodinových souborech a shoda témat v denním programu. U vstupů po ranních zprávách 16. a 18. listopadu pořad začal podle hlášení již osm minut po celé. Plán udává deset minut po celé. [Jména, role, termíny a poslechová okna](../data/research/airtime/ranni-plus-rozhovory-2026-11.json)
 
-Klip o ODS z 23. listopadu obsahuje střih. V čase 12:48 klipu přeskočí shoda v hodinovém záznamu z 21:04,6 na 33:48,3. U diskusí s více hlasy je třeba ještě doložit rozdělení mezi účastníky. Časy jsou relativní k začátku zvukového souboru. U čtyř dalších, stříhaných nebo vícehlasých klipů pokračuje ověřování hranic jednotlivých vstupů. Měsíční součty zatím tyto podklady nezahrnují.
+Klip o ODS z 23. listopadu obsahuje střih. V čase 12:48 klipu přeskočí shoda v hodinovém záznamu z 21:04,6 na 33:48,3. U diskusí s více hlasy je třeba ještě doložit rozdělení mezi účastníky. Časy jsou relativní k začátku zvukového souboru. Hranice čtyř stříhaných nebo vícehlasých klipů jsou doložené níže. Měsíční součty zatím tyto podklady nezahrnují.
 
 [Podklady pro všech devět klipů, zdroje, SHA-256 souborů a ověřené intervaly](../data/research/airtime/ranni-plus-audio-2026-11.json). Pro zopakování kontroly posledního rozhovoru stáhněte soubory z polí `clip` a `aircheck` a porovnejte je tímto příkazem. Výsledných 55 sond má posun +740,7 sekundy.
 
@@ -195,3 +195,27 @@ Dne 29. října odpovídaly postupně Jana Murová (ANO) a Lucie Bartošová (OD
 Dne 9. listopadu nejprve informovala z Antalye zpravodajka Jana Karasová. Následoval rozhovor s ministrem životního prostředí Igorem Červeným. V další hodině moderátor uvedl výňatek z předchozího rozhovoru, v němž se potvrdilo 32 sekund zvuku. Dne 11. listopadu byly před vystoupením ekonoma Tomáše Maiera zařazeny ukázky z předchozích samostatných rozhovorů s Martinem Pýchou (Zemědělský svaz ČR, 48 sekund shody) a Jaroslavem Šebkem (Asociace soukromého zemědělství ČR, 32 sekund). V sedmé hodině mají oba původní rozhovory vlastní představení a rozloučení.
 
 V přehledu pořadů jsou klipy pod „Ověřené části vysílání“. V sestavení s PR #2 je obsahuje pole `excerpts` obou JSON exportů a tabulky `excerpt` a `excerpt_segment` v SQLite. Počet celých vydání a schválený měsíční čas se počítají zvlášť. Pro reprodukci stáhněte soubory z `recording.url` a vybraného `airchecks[].url`. Výstup příkazu `python3 scripts/compare_audio.py clip.mp3 hodina.mp3 --scan --summary-json 0.45` obsahuje oba kontrolní součty i všechny intervaly shody. [Prameny, role a časová okna všech jedenácti klipů](../data/research/excerpts/ranni-plus-2026-10-29_11-13.json)
+
+## Osm rozhovorů ze čtyř dalších ranních klipů
+
+Ve čtyřech klipech z 20.–25. listopadu se podařilo oddělit sedm postupných rozhovorů a jednu společnou debatu. S hodinovým vysíláním se mezi koncem představení a začátkem rozloučení shoduje dohromady **54 min 2 s** včetně otázek.
+
+| Datum | Hosté v pořadí vysílání | Potvrzený vnitřní čas |
+| --- | --- | --- |
+| 20. 11. | Jakub Landovský za Ministerstvo obrany, potom Jan Jireš jako odborník CEVRO Univerzity | 6:02 a 5:12 |
+| 23. 11. | Předseda ODS Martin Kupka, člen regionální rady ODS Radim Ivan, potom politoložka Petra Vodová | 5:47, 5:28 a 5:59 |
+| 24. 11. | Filip Medelský za Ministerstvo dopravy, v další hodině Lukáš Týfa z ČVUT | 7:09 a 5:59 |
+| 25. 11. | Náměstek ministryně financí Petr Mach a ekonom Aleš Bělohradský z Centra veřejných financí společně | 12:26 za debatu |
+
+Archivní zvuk z 24. listopadu spojuje dvě různé hodiny. Prvních 488 sekund odpovídá sedmé hodině. Zbývajících 420 sekund se shoduje s osmou hodinou při posunu +1 480,3 s. Oba rozhovory proto vedou z přehledu pořadů do různých zvukových souborů. V kontrolách všech pěti dvojic proti jinému dni ve stejnou hodinu neprošla žádná z 574 sond při prahu 0,45. Počet zahrnuje dvě měření téhož klipu z 24. listopadu.
+
+V deváté hodině se podařilo potvrdit dalších 24 sekund převzatého zvuku z 20. listopadu, 56 sekund z 23. listopadu a 80 sekund z 25. listopadu. Počítají se úseky dlouhé alespoň 24 sekund s neměnným posunem a podobností alespoň 0,55. V klipu z 23. listopadu se po střihu znovu ozve Radim Ivan. Porovnání s jeho předchozím rozhovorem dokládá 24 sekund společného zvuku. Tato rekapitulace předchází představení politoložky. U společné debaty z 25. listopadu zůstává rozdělení času mezi hosty otevřené.
+
+[Poslechová okna, role, termíny, SHA-256 a výsledky porovnání](../data/research/excerpts/ranni-plus-2026-11-20_25.json). Délku ověřeného jádra pro každý rozhovor lze ze sestavení PR #2 získat tímto dotazem. Jednotlivé úseky na časové ose hodinového záznamu obsahuje tabulka `excerpt_aircheck_interval`.
+
+```sql
+SELECT e.date, s.ordinal, s.kind, s.core_seconds
+FROM excerpt_segment AS s JOIN excerpt AS e ON e.source = s.excerpt
+WHERE e.show = 'Ranní Plus' AND e.date BETWEEN '2026-11-20' AND '2026-11-25'
+ORDER BY e.date, s.ordinal;
+```

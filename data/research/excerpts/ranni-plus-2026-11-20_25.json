@@ -1,0 +1,1122 @@
+{
+  "show": "Ranní Plus",
+  "station": "ČRo Plus",
+  "method": "Časy introCue a exitCue jsou poslechová okna v sekundách od začátku samostatného klipu. Jména a role vycházejí z uvedení a rozloučení v původním zvuku a z karty ČRo. Dvojí místní přepis pomohl vyhledat hranice. Porovnání: scripts/compare_audio.py clip.mp3 hodina.mp3 --scan --summary-json 0.45. audioMatch obsahuje souvislé shody alespoň 24 sekund s rozpětím posunů nejvýše 0,2 sekundy. rejectedIntervals uchovává ostatní zásahy nad prahem. Jádro rozhovoru tvoří sjednocení takto potvrzených úseků mezi koncem uvedení a začátkem rozloučení na časové ose klipu. Zahrnuje otázky. primary_part a additional_part propojují střih ze dvou hodin s jejich termíny. Časy vysílání jsou relativní k začátku každé hodiny. U other_hour je uložen úplný scan při prahu 0,55. confirmedSeconds vyžaduje alespoň 24 sekund souvislé shody při stejném posunu; shodné úseky těchto hodin se nepřičítají k primárním rozhovorům.",
+  "recordings": [
+    {
+      "date": "2026-11-20",
+      "source": "https://plus.rozhlas.cz/landovsky-o-podpore-ukrajiny-nejsme-otloukanek-vzadu-dlouhodobe-pomahame-jak-nam-9657760",
+      "recording": {
+        "url": "https://portal.rozhlas.cz/sites/default/files/audios/d069dffad9c5bbc01d143ed9ee1a4da6.mp3",
+        "sha256": "1f59d4163e832dce3f74971404b1d185947aba74d0e9e30f2923b853967e7032"
+      },
+      "archiveSeconds": 729,
+      "segments": [
+        {
+          "kind": "sequential_interview",
+          "participants": [
+            {
+              "name": "Jakub Landovský",
+              "capacity": "ředitel sekce obranné politiky a strategie Ministerstva obrany"
+            }
+          ],
+          "introCue": [
+            13,
+            21
+          ],
+          "exitCue": [
+            383,
+            392
+          ],
+          "matchedCoreSeconds": 362
+        },
+        {
+          "kind": "sequential_interview",
+          "participants": [
+            {
+              "name": "Jan Jireš",
+              "capacity": "odborník na obranu a bezpečnost v Centru transatlantických vztahů při CEVRO Univerzitě"
+            }
+          ],
+          "introCue": [
+            391,
+            405
+          ],
+          "exitCue": [
+            717,
+            729
+          ],
+          "matchedCoreSeconds": 312
+        }
+      ],
+      "airchecks": [
+        {
+          "kind": "full_clip",
+          "slotId": 21383194,
+          "scheduledStart": "2026-11-20T08:10:00+01:00",
+          "scheduledEnd": "2026-11-20T09:00:00+01:00",
+          "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/20/plus.json",
+          "url": "https://croaod.cz/download/audiolog/plus/2026/11/20/08.mp3",
+          "sha256": "d3c1fd94eadab1eeb97ebeca5c7b430820d082be7b1831aade8a70c05a74805e",
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.45,
+            "probes": 91,
+            "matchedProbes": 91,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 728,
+                "aircheckStart": 533.9,
+                "aircheckEnd": 1261.9,
+                "offsetSeconds": 533.9,
+                "probes": 91,
+                "minSimilarity": 0.977
+              }
+            ]
+          },
+          "rejectedIntervals": [],
+          "differentDayControl": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/18/08.mp3",
+            "sha256": "e844510b835a37fdb27caeb2e6433c4f099b31b6b09d5cdaf37005fab84c0486",
+            "audioMatch": {
+              "windowSeconds": 8,
+              "threshold": 0.45,
+              "probes": 91,
+              "matchedProbes": 0,
+              "intervals": []
+            }
+          }
+        },
+        {
+          "kind": "other_hour",
+          "slotId": 21383199,
+          "scheduledStart": "2026-11-20T09:10:00+01:00",
+          "scheduledEnd": "2026-11-20T09:30:00+01:00",
+          "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/20/plus.json",
+          "url": "https://croaod.cz/download/audiolog/plus/2026/11/20/09.mp3",
+          "sha256": "0924308817b038f7216c181cc32f0ca71f89654349bdc5a2c37135c9da32b44c",
+          "scan": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 91,
+            "matchedProbes": 5,
+            "intervals": [
+              {
+                "referenceStart": 144,
+                "referenceEnd": 152,
+                "aircheckStart": 1086.1,
+                "aircheckEnd": 1094.1,
+                "offsetSeconds": 942.1,
+                "probes": 1,
+                "minSimilarity": 0.976
+              },
+              {
+                "referenceStart": 280,
+                "referenceEnd": 288,
+                "aircheckStart": 1104.8,
+                "aircheckEnd": 1112.8,
+                "offsetSeconds": 824.8,
+                "probes": 1,
+                "minSimilarity": 0.587
+              },
+              {
+                "referenceStart": 568,
+                "referenceEnd": 592,
+                "aircheckStart": 1135.6,
+                "aircheckEnd": 1159.6,
+                "offsetSeconds": 567.6,
+                "probes": 3,
+                "minSimilarity": 0.861
+              }
+            ]
+          },
+          "confirmedSeconds": 24
+        }
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "source": "https://plus.rozhlas.cz/co-pomuze-ods-zamerit-se-na-nevolice-i-pravy-stred-a-znovu-se-spojit-v-opozici-9658294",
+      "recording": {
+        "url": "https://portal.rozhlas.cz/sites/default/files/audios/ccc0eb03a37e94427077ace1efd6d8b9.mp3",
+        "sha256": "d481d2502c92fc3539aa57f3355f1da0ac915d5ec3cb77f8dfcf38a9de369abe"
+      },
+      "archiveSeconds": 1211,
+      "segments": [
+        {
+          "kind": "sequential_interview",
+          "participants": [
+            {
+              "name": "Martin Kupka",
+              "capacity": "předseda ODS"
+            }
+          ],
+          "introCue": [
+            34,
+            40
+          ],
+          "exitCue": [
+            387,
+            393
+          ],
+          "matchedCoreSeconds": 347
+        },
+        {
+          "kind": "sequential_interview",
+          "participants": [
+            {
+              "name": "Radim Ivan",
+              "capacity": "člen regionální rady ODS"
+            }
+          ],
+          "introCue": [
+            393,
+            409
+          ],
+          "exitCue": [
+            761,
+            768
+          ],
+          "matchedCoreSeconds": 328
+        },
+        {
+          "kind": "sequential_interview",
+          "participants": [
+            {
+              "name": "Petra Vodová",
+              "capacity": "politoložka Filozofické fakulty Univerzity Hradec Králové"
+            }
+          ],
+          "introCue": [
+            834,
+            845
+          ],
+          "exitCue": [
+            1204,
+            1211
+          ],
+          "matchedCoreSeconds": 359
+        }
+      ],
+      "airchecks": [
+        {
+          "kind": "full_clip",
+          "slotId": 21383484,
+          "scheduledStart": "2026-11-23T07:10:00+01:00",
+          "scheduledEnd": "2026-11-23T08:00:00+01:00",
+          "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/23/plus.json",
+          "url": "https://croaod.cz/download/audiolog/plus/2026/11/23/07.mp3",
+          "sha256": "851117fc5e6e8e1c3e519b0d9912724e34214ba49852eba8763505a57ec34884",
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.45,
+            "probes": 152,
+            "matchedProbes": 148,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 512,
+                "aircheckStart": 496.6,
+                "aircheckEnd": 1008.6,
+                "offsetSeconds": 496.6,
+                "probes": 64,
+                "minSimilarity": 0.696
+              },
+              {
+                "referenceStart": 536,
+                "referenceEnd": 768,
+                "aircheckStart": 1032.6,
+                "aircheckEnd": 1264.6,
+                "offsetSeconds": 496.6,
+                "probes": 29,
+                "minSimilarity": 0.704
+              },
+              {
+                "referenceStart": 768,
+                "referenceEnd": 800,
+                "aircheckStart": 2028.3,
+                "aircheckEnd": 2060.3,
+                "offsetSeconds": 1260.3,
+                "probes": 4,
+                "minSimilarity": 0.648
+              },
+              {
+                "referenceStart": 808,
+                "referenceEnd": 1211,
+                "aircheckStart": 2068.3,
+                "aircheckEnd": 2471.3,
+                "offsetSeconds": 1260.3,
+                "probes": 51,
+                "minSimilarity": 0.547
+              }
+            ]
+          },
+          "rejectedIntervals": [
+            {
+              "referenceStart": 512,
+              "referenceEnd": 520,
+              "aircheckStart": 2055.8,
+              "aircheckEnd": 2063.8,
+              "offsetSeconds": 1543.8,
+              "probes": 1,
+              "minSimilarity": 0.992
+            },
+            {
+              "referenceStart": 520,
+              "referenceEnd": 528,
+              "aircheckStart": 1016.6,
+              "aircheckEnd": 1024.6,
+              "offsetSeconds": 496.6,
+              "probes": 1,
+              "minSimilarity": 0.787
+            },
+            {
+              "referenceStart": 528,
+              "referenceEnd": 536,
+              "aircheckStart": 2070.7,
+              "aircheckEnd": 2078.7,
+              "offsetSeconds": 1542.7,
+              "probes": 1,
+              "minSimilarity": 0.828
+            },
+            {
+              "referenceStart": 800,
+              "referenceEnd": 808,
+              "aircheckStart": 1013.2,
+              "aircheckEnd": 1021.2,
+              "offsetSeconds": 213.2,
+              "probes": 1,
+              "minSimilarity": 0.764
+            }
+          ],
+          "differentDayControl": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/16/07.mp3",
+            "sha256": "13253fb5697e5141c52647383d464d76c960248eb623f98ac66f34ba6fc55345",
+            "audioMatch": {
+              "windowSeconds": 8,
+              "threshold": 0.45,
+              "probes": 152,
+              "matchedProbes": 0,
+              "intervals": []
+            }
+          }
+        },
+        {
+          "kind": "other_hour",
+          "slotId": 21383494,
+          "scheduledStart": "2026-11-23T09:10:00+01:00",
+          "scheduledEnd": "2026-11-23T09:30:00+01:00",
+          "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/23/plus.json",
+          "url": "https://croaod.cz/download/audiolog/plus/2026/11/23/09.mp3",
+          "sha256": "d0b5c1daae3054f71cef614ac0dc1755138f8473ec7ca4f018c1419e29d81804",
+          "scan": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 152,
+            "matchedProbes": 14,
+            "intervals": [
+              {
+                "referenceStart": 48,
+                "referenceEnd": 56,
+                "aircheckStart": 1159.1,
+                "aircheckEnd": 1167.1,
+                "offsetSeconds": 1111.1,
+                "probes": 1,
+                "minSimilarity": 0.967
+              },
+              {
+                "referenceStart": 72,
+                "referenceEnd": 80,
+                "aircheckStart": 1176.1,
+                "aircheckEnd": 1184.1,
+                "offsetSeconds": 1104.1,
+                "probes": 1,
+                "minSimilarity": 0.714
+              },
+              {
+                "referenceStart": 512,
+                "referenceEnd": 520,
+                "aircheckStart": 1209.6,
+                "aircheckEnd": 1217.6,
+                "offsetSeconds": 697.6,
+                "probes": 1,
+                "minSimilarity": 0.561
+              },
+              {
+                "referenceStart": 528,
+                "referenceEnd": 536,
+                "aircheckStart": 1224.6,
+                "aircheckEnd": 1232.6,
+                "offsetSeconds": 696.6,
+                "probes": 1,
+                "minSimilarity": 0.782
+              },
+              {
+                "referenceStart": 792,
+                "referenceEnd": 824,
+                "aircheckStart": 1206.2,
+                "aircheckEnd": 1238.2,
+                "offsetSeconds": 414.2,
+                "probes": 4,
+                "minSimilarity": 0.926
+              },
+              {
+                "referenceStart": 920,
+                "referenceEnd": 928,
+                "aircheckStart": 1267.5,
+                "aircheckEnd": 1275.5,
+                "offsetSeconds": 347.5,
+                "probes": 1,
+                "minSimilarity": 0.584
+              },
+              {
+                "referenceStart": 1000,
+                "referenceEnd": 1008,
+                "aircheckStart": 1293.4,
+                "aircheckEnd": 1301.4,
+                "offsetSeconds": 293.4,
+                "probes": 1,
+                "minSimilarity": 0.906
+              },
+              {
+                "referenceStart": 1152,
+                "referenceEnd": 1176,
+                "aircheckStart": 1311.1,
+                "aircheckEnd": 1335.1,
+                "offsetSeconds": 159.1,
+                "probes": 3,
+                "minSimilarity": 0.945
+              },
+              {
+                "referenceStart": 1192,
+                "referenceEnd": 1200,
+                "aircheckStart": 1338.1,
+                "aircheckEnd": 1346.1,
+                "offsetSeconds": 146.1,
+                "probes": 1,
+                "minSimilarity": 0.829
+              }
+            ]
+          },
+          "confirmedSeconds": 56
+        }
+      ],
+      "reusedAudio": {
+        "speaker": "Radim Ivan",
+        "referenceRange": [
+          768,
+          835
+        ],
+        "targetRange": [
+          0,
+          768
+        ],
+        "comparison": {
+          "windowSeconds": 8,
+          "threshold": 0.55,
+          "probes": 9,
+          "matchedProbes": 3,
+          "intervals": [
+            {
+              "referenceStart": 32,
+              "referenceEnd": 40,
+              "aircheckStart": 516.5,
+              "aircheckEnd": 524.5,
+              "offsetSeconds": 484.5,
+              "probes": 1,
+              "minSimilarity": 0.624
+            },
+            {
+              "referenceStart": 40,
+              "referenceEnd": 56,
+              "aircheckStart": 525.6,
+              "aircheckEnd": 541.6,
+              "offsetSeconds": 485.6,
+              "probes": 2,
+              "minSimilarity": 0.911
+            }
+          ],
+          "referenceSha256": "aa83a4c3dd2d9d5bc078ba56d92b433be34650970126461755d4eec92e37acbd",
+          "aircheckSha256": "c6ff1a556fdb44e78267dbe8e2e72dbd0f7c5e711a146b0383fdcfa8ca5d0f0b"
+        },
+        "method": "Z archivního MP3 byly pomocí ffmpeg vytvořeny mono WAV 16 kHz. První soubor vznikl volbami -ss 768 -t 67, druhý -t 768. Scan porovnává pozdější shrnutí s počátečním úsekem. Mimo čas rozhovoru s politoložkou."
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "source": "https://plus.rozhlas.cz/ceska-vysokorychlostni-trat-expert-rok-2035-je-na-hrane-ale-realny-musime-mit-9658583",
+      "recording": {
+        "url": "https://portal.rozhlas.cz/sites/default/files/audios/fc69681a26397034e44b1249367ab9a1_0.mp3",
+        "sha256": "861fb8c84e513aacf23f0b683a8673d35e0520f0f36938fc94caf888968c65fb"
+      },
+      "archiveSeconds": 908,
+      "segments": [
+        {
+          "kind": "sequential_interview",
+          "participants": [
+            {
+              "name": "Filip Medelský",
+              "capacity": "vedoucí komunikace Ministerstva dopravy"
+            }
+          ],
+          "introCue": [
+            43,
+            53
+          ],
+          "exitCue": [
+            482,
+            489
+          ],
+          "matchedCoreSeconds": 429
+        },
+        {
+          "kind": "sequential_interview",
+          "participants": [
+            {
+              "name": "Lukáš Týfa",
+              "capacity": "Katedra dopravního inženýrství Fakulty dopravní ČVUT"
+            }
+          ],
+          "introCue": [
+            529,
+            539
+          ],
+          "exitCue": [
+            898,
+            908
+          ],
+          "aircheckSlotId": 21383602,
+          "matchedCoreSeconds": 359
+        }
+      ],
+      "airchecks": [
+        {
+          "kind": "primary_part",
+          "slotId": 21383597,
+          "scheduledStart": "2026-11-24T07:10:00+01:00",
+          "scheduledEnd": "2026-11-24T08:00:00+01:00",
+          "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/24/plus.json",
+          "url": "https://croaod.cz/download/audiolog/plus/2026/11/24/07.mp3",
+          "sha256": "ec687313298c749b8d5f6e87a49908cbfad8a41272d844eae7f09052c42d5f20",
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.45,
+            "probes": 114,
+            "matchedProbes": 61,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 8,
+                "aircheckStart": 700.5,
+                "aircheckEnd": 708.5,
+                "offsetSeconds": 700.5,
+                "probes": 1,
+                "minSimilarity": 0.561
+              },
+              {
+                "referenceStart": 8,
+                "referenceEnd": 16,
+                "aircheckStart": 708.4,
+                "aircheckEnd": 716.4,
+                "offsetSeconds": 700.4,
+                "probes": 1,
+                "minSimilarity": 0.591
+              },
+              {
+                "referenceStart": 16,
+                "referenceEnd": 56,
+                "aircheckStart": 716.5,
+                "aircheckEnd": 756.5,
+                "offsetSeconds": 700.5,
+                "probes": 5,
+                "minSimilarity": 0.52
+              },
+              {
+                "referenceStart": 56,
+                "referenceEnd": 64,
+                "aircheckStart": 756.4,
+                "aircheckEnd": 764.4,
+                "offsetSeconds": 700.4,
+                "probes": 1,
+                "minSimilarity": 0.521
+              },
+              {
+                "referenceStart": 64,
+                "referenceEnd": 72,
+                "aircheckStart": 764.5,
+                "aircheckEnd": 772.5,
+                "offsetSeconds": 700.5,
+                "probes": 1,
+                "minSimilarity": 0.629
+              },
+              {
+                "referenceStart": 72,
+                "referenceEnd": 80,
+                "aircheckStart": 772.4,
+                "aircheckEnd": 780.4,
+                "offsetSeconds": 700.4,
+                "probes": 1,
+                "minSimilarity": 0.576
+              },
+              {
+                "referenceStart": 80,
+                "referenceEnd": 88,
+                "aircheckStart": 780.5,
+                "aircheckEnd": 788.5,
+                "offsetSeconds": 700.5,
+                "probes": 1,
+                "minSimilarity": 0.586
+              },
+              {
+                "referenceStart": 88,
+                "referenceEnd": 96,
+                "aircheckStart": 788.4,
+                "aircheckEnd": 796.4,
+                "offsetSeconds": 700.4,
+                "probes": 1,
+                "minSimilarity": 0.536
+              },
+              {
+                "referenceStart": 96,
+                "referenceEnd": 112,
+                "aircheckStart": 796.5,
+                "aircheckEnd": 812.5,
+                "offsetSeconds": 700.5,
+                "probes": 2,
+                "minSimilarity": 0.573
+              },
+              {
+                "referenceStart": 112,
+                "referenceEnd": 120,
+                "aircheckStart": 812.4,
+                "aircheckEnd": 820.4,
+                "offsetSeconds": 700.4,
+                "probes": 1,
+                "minSimilarity": 0.531
+              },
+              {
+                "referenceStart": 120,
+                "referenceEnd": 160,
+                "aircheckStart": 820.5,
+                "aircheckEnd": 860.5,
+                "offsetSeconds": 700.5,
+                "probes": 5,
+                "minSimilarity": 0.512
+              },
+              {
+                "referenceStart": 160,
+                "referenceEnd": 168,
+                "aircheckStart": 860.4,
+                "aircheckEnd": 868.4,
+                "offsetSeconds": 700.4,
+                "probes": 1,
+                "minSimilarity": 0.545
+              },
+              {
+                "referenceStart": 168,
+                "referenceEnd": 192,
+                "aircheckStart": 868.5,
+                "aircheckEnd": 892.5,
+                "offsetSeconds": 700.5,
+                "probes": 3,
+                "minSimilarity": 0.566
+              },
+              {
+                "referenceStart": 192,
+                "referenceEnd": 200,
+                "aircheckStart": 892.4,
+                "aircheckEnd": 900.4,
+                "offsetSeconds": 700.4,
+                "probes": 1,
+                "minSimilarity": 0.559
+              },
+              {
+                "referenceStart": 200,
+                "referenceEnd": 312,
+                "aircheckStart": 900.5,
+                "aircheckEnd": 1012.5,
+                "offsetSeconds": 700.5,
+                "probes": 14,
+                "minSimilarity": 0.487
+              },
+              {
+                "referenceStart": 312,
+                "referenceEnd": 320,
+                "aircheckStart": 1012.4,
+                "aircheckEnd": 1020.4,
+                "offsetSeconds": 700.4,
+                "probes": 1,
+                "minSimilarity": 0.637
+              },
+              {
+                "referenceStart": 320,
+                "referenceEnd": 344,
+                "aircheckStart": 1020.5,
+                "aircheckEnd": 1044.5,
+                "offsetSeconds": 700.5,
+                "probes": 3,
+                "minSimilarity": 0.504
+              },
+              {
+                "referenceStart": 344,
+                "referenceEnd": 352,
+                "aircheckStart": 1044.4,
+                "aircheckEnd": 1052.4,
+                "offsetSeconds": 700.4,
+                "probes": 1,
+                "minSimilarity": 0.563
+              },
+              {
+                "referenceStart": 352,
+                "referenceEnd": 360,
+                "aircheckStart": 1052.5,
+                "aircheckEnd": 1060.5,
+                "offsetSeconds": 700.5,
+                "probes": 1,
+                "minSimilarity": 0.575
+              },
+              {
+                "referenceStart": 360,
+                "referenceEnd": 368,
+                "aircheckStart": 1060.4,
+                "aircheckEnd": 1068.4,
+                "offsetSeconds": 700.4,
+                "probes": 1,
+                "minSimilarity": 0.651
+              },
+              {
+                "referenceStart": 368,
+                "referenceEnd": 392,
+                "aircheckStart": 1068.5,
+                "aircheckEnd": 1092.5,
+                "offsetSeconds": 700.5,
+                "probes": 3,
+                "minSimilarity": 0.553
+              },
+              {
+                "referenceStart": 392,
+                "referenceEnd": 400,
+                "aircheckStart": 1092.4,
+                "aircheckEnd": 1100.4,
+                "offsetSeconds": 700.4,
+                "probes": 1,
+                "minSimilarity": 0.535
+              },
+              {
+                "referenceStart": 400,
+                "referenceEnd": 408,
+                "aircheckStart": 1100.5,
+                "aircheckEnd": 1108.5,
+                "offsetSeconds": 700.5,
+                "probes": 1,
+                "minSimilarity": 0.637
+              },
+              {
+                "referenceStart": 408,
+                "referenceEnd": 416,
+                "aircheckStart": 1108.4,
+                "aircheckEnd": 1116.4,
+                "offsetSeconds": 700.4,
+                "probes": 1,
+                "minSimilarity": 0.566
+              },
+              {
+                "referenceStart": 416,
+                "referenceEnd": 480,
+                "aircheckStart": 1116.5,
+                "aircheckEnd": 1180.5,
+                "offsetSeconds": 700.5,
+                "probes": 8,
+                "minSimilarity": 0.53
+              },
+              {
+                "referenceStart": 480,
+                "referenceEnd": 488,
+                "aircheckStart": 1180.4,
+                "aircheckEnd": 1188.4,
+                "offsetSeconds": 700.4,
+                "probes": 1,
+                "minSimilarity": 0.515
+              }
+            ]
+          },
+          "rejectedIntervals": [],
+          "differentDayControl": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/16/07.mp3",
+            "sha256": "13253fb5697e5141c52647383d464d76c960248eb623f98ac66f34ba6fc55345",
+            "audioMatch": {
+              "windowSeconds": 8,
+              "threshold": 0.45,
+              "probes": 114,
+              "matchedProbes": 0,
+              "intervals": []
+            }
+          }
+        },
+        {
+          "kind": "additional_part",
+          "slotId": 21383602,
+          "scheduledStart": "2026-11-24T08:10:00+01:00",
+          "scheduledEnd": "2026-11-24T09:00:00+01:00",
+          "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/24/plus.json",
+          "url": "https://croaod.cz/download/audiolog/plus/2026/11/24/08.mp3",
+          "sha256": "e78cc5738d6a356ec53ccebcc1a0736a1c153064d6ae314e2f65d023c013631f",
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.45,
+            "probes": 114,
+            "matchedProbes": 53,
+            "intervals": [
+              {
+                "referenceStart": 488,
+                "referenceEnd": 908,
+                "aircheckStart": 1968.3,
+                "aircheckEnd": 2388.3,
+                "offsetSeconds": 1480.3,
+                "probes": 53,
+                "minSimilarity": 0.976
+              }
+            ]
+          },
+          "rejectedIntervals": [],
+          "differentDayControl": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/18/08.mp3",
+            "sha256": "e844510b835a37fdb27caeb2e6433c4f099b31b6b09d5cdaf37005fab84c0486",
+            "audioMatch": {
+              "windowSeconds": 8,
+              "threshold": 0.45,
+              "probes": 114,
+              "matchedProbes": 0,
+              "intervals": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "source": "https://plus.rozhlas.cz/vule-vlady-snizovat-deficit-je-znat-ujistuje-namestek-mach-ekonom-jenze-9658840",
+      "recording": {
+        "url": "https://portal.rozhlas.cz/sites/default/files/audios/6be23441827a614f395128b244793364.mp3",
+        "sha256": "b32e0a6eb0c66f03e4289786dec6666a2e77e500b20cdb6184de004a4777939f"
+      },
+      "archiveSeconds": 818,
+      "segments": [
+        {
+          "kind": "joint_interview",
+          "participants": [
+            {
+              "name": "Petr Mach",
+              "capacity": "náměstek ministryně financí, SPD"
+            },
+            {
+              "name": "Aleš Bělohradský",
+              "capacity": "ekonom Centra veřejných financí Univerzity Karlovy"
+            }
+          ],
+          "introCue": [
+            37,
+            55
+          ],
+          "exitCue": [
+            801,
+            818
+          ],
+          "matchedCoreSeconds": 746
+        }
+      ],
+      "airchecks": [
+        {
+          "kind": "full_clip",
+          "slotId": 21383715,
+          "scheduledStart": "2026-11-25T08:10:00+01:00",
+          "scheduledEnd": "2026-11-25T09:00:00+01:00",
+          "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/25/plus.json",
+          "url": "https://croaod.cz/download/audiolog/plus/2026/11/25/08.mp3",
+          "sha256": "9f44635cd5ce7379205ae0ae88a5c02ad4d025b348eda4d21f3e29248d3efb7a",
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.45,
+            "probes": 103,
+            "matchedProbes": 103,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 8,
+                "aircheckStart": 513.2,
+                "aircheckEnd": 521.2,
+                "offsetSeconds": 513.2,
+                "probes": 1,
+                "minSimilarity": 0.486
+              },
+              {
+                "referenceStart": 8,
+                "referenceEnd": 16,
+                "aircheckStart": 521.1,
+                "aircheckEnd": 529.1,
+                "offsetSeconds": 513.1,
+                "probes": 1,
+                "minSimilarity": 0.496
+              },
+              {
+                "referenceStart": 16,
+                "referenceEnd": 72,
+                "aircheckStart": 529.2,
+                "aircheckEnd": 585.2,
+                "offsetSeconds": 513.2,
+                "probes": 7,
+                "minSimilarity": 0.497
+              },
+              {
+                "referenceStart": 72,
+                "referenceEnd": 80,
+                "aircheckStart": 585.1,
+                "aircheckEnd": 593.1,
+                "offsetSeconds": 513.1,
+                "probes": 1,
+                "minSimilarity": 0.605
+              },
+              {
+                "referenceStart": 80,
+                "referenceEnd": 144,
+                "aircheckStart": 593.2,
+                "aircheckEnd": 657.2,
+                "offsetSeconds": 513.2,
+                "probes": 8,
+                "minSimilarity": 0.482
+              },
+              {
+                "referenceStart": 144,
+                "referenceEnd": 152,
+                "aircheckStart": 657.1,
+                "aircheckEnd": 665.1,
+                "offsetSeconds": 513.1,
+                "probes": 1,
+                "minSimilarity": 0.489
+              },
+              {
+                "referenceStart": 152,
+                "referenceEnd": 192,
+                "aircheckStart": 665.2,
+                "aircheckEnd": 705.2,
+                "offsetSeconds": 513.2,
+                "probes": 5,
+                "minSimilarity": 0.535
+              },
+              {
+                "referenceStart": 192,
+                "referenceEnd": 200,
+                "aircheckStart": 705.1,
+                "aircheckEnd": 713.1,
+                "offsetSeconds": 513.1,
+                "probes": 1,
+                "minSimilarity": 0.488
+              },
+              {
+                "referenceStart": 200,
+                "referenceEnd": 320,
+                "aircheckStart": 713.2,
+                "aircheckEnd": 833.2,
+                "offsetSeconds": 513.2,
+                "probes": 15,
+                "minSimilarity": 0.551
+              },
+              {
+                "referenceStart": 320,
+                "referenceEnd": 336,
+                "aircheckStart": 833.1,
+                "aircheckEnd": 849.1,
+                "offsetSeconds": 513.1,
+                "probes": 2,
+                "minSimilarity": 0.496
+              },
+              {
+                "referenceStart": 336,
+                "referenceEnd": 352,
+                "aircheckStart": 849.2,
+                "aircheckEnd": 865.2,
+                "offsetSeconds": 513.2,
+                "probes": 2,
+                "minSimilarity": 0.542
+              },
+              {
+                "referenceStart": 352,
+                "referenceEnd": 360,
+                "aircheckStart": 865.1,
+                "aircheckEnd": 873.1,
+                "offsetSeconds": 513.1,
+                "probes": 1,
+                "minSimilarity": 0.57
+              },
+              {
+                "referenceStart": 360,
+                "referenceEnd": 384,
+                "aircheckStart": 873.2,
+                "aircheckEnd": 897.2,
+                "offsetSeconds": 513.2,
+                "probes": 3,
+                "minSimilarity": 0.56
+              },
+              {
+                "referenceStart": 384,
+                "referenceEnd": 392,
+                "aircheckStart": 897.1,
+                "aircheckEnd": 905.1,
+                "offsetSeconds": 513.1,
+                "probes": 1,
+                "minSimilarity": 0.565
+              },
+              {
+                "referenceStart": 392,
+                "referenceEnd": 560,
+                "aircheckStart": 905.2,
+                "aircheckEnd": 1073.2,
+                "offsetSeconds": 513.2,
+                "probes": 21,
+                "minSimilarity": 0.519
+              },
+              {
+                "referenceStart": 560,
+                "referenceEnd": 584,
+                "aircheckStart": 1073.1,
+                "aircheckEnd": 1097.1,
+                "offsetSeconds": 513.1,
+                "probes": 3,
+                "minSimilarity": 0.533
+              },
+              {
+                "referenceStart": 584,
+                "referenceEnd": 736,
+                "aircheckStart": 1097.2,
+                "aircheckEnd": 1249.2,
+                "offsetSeconds": 513.2,
+                "probes": 19,
+                "minSimilarity": 0.512
+              },
+              {
+                "referenceStart": 736,
+                "referenceEnd": 744,
+                "aircheckStart": 1249.1,
+                "aircheckEnd": 1257.1,
+                "offsetSeconds": 513.1,
+                "probes": 1,
+                "minSimilarity": 0.625
+              },
+              {
+                "referenceStart": 744,
+                "referenceEnd": 776,
+                "aircheckStart": 1257.2,
+                "aircheckEnd": 1289.2,
+                "offsetSeconds": 513.2,
+                "probes": 4,
+                "minSimilarity": 0.557
+              },
+              {
+                "referenceStart": 776,
+                "referenceEnd": 784,
+                "aircheckStart": 1289.1,
+                "aircheckEnd": 1297.1,
+                "offsetSeconds": 513.1,
+                "probes": 1,
+                "minSimilarity": 0.523
+              },
+              {
+                "referenceStart": 784,
+                "referenceEnd": 817,
+                "aircheckStart": 1297.2,
+                "aircheckEnd": 1330.2,
+                "offsetSeconds": 513.2,
+                "probes": 5,
+                "minSimilarity": 0.554
+              }
+            ]
+          },
+          "rejectedIntervals": [],
+          "differentDayControl": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/18/08.mp3",
+            "sha256": "e844510b835a37fdb27caeb2e6433c4f099b31b6b09d5cdaf37005fab84c0486",
+            "audioMatch": {
+              "windowSeconds": 8,
+              "threshold": 0.45,
+              "probes": 103,
+              "matchedProbes": 0,
+              "intervals": []
+            }
+          }
+        },
+        {
+          "kind": "other_hour",
+          "slotId": 21383710,
+          "scheduledStart": "2026-11-25T07:10:00+01:00",
+          "scheduledEnd": "2026-11-25T08:00:00+01:00",
+          "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/25/plus.json",
+          "url": "https://croaod.cz/download/audiolog/plus/2026/11/25/07.mp3",
+          "sha256": "1eddd032b87106cf7d6c3181de7d9074ff33f45881817534d2fcf69ef1fe38a6",
+          "scan": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 103,
+            "matchedProbes": 0,
+            "intervals": []
+          },
+          "confirmedSeconds": 0
+        },
+        {
+          "kind": "other_hour",
+          "slotId": 21383720,
+          "scheduledStart": "2026-11-25T09:10:00+01:00",
+          "scheduledEnd": "2026-11-25T09:30:00+01:00",
+          "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/25/plus.json",
+          "url": "https://croaod.cz/download/audiolog/plus/2026/11/25/09.mp3",
+          "sha256": "f32b5f67bb1f3c5be37b0da7c29278e8b97a2d2d78342417e5bbd1194f8cac4f",
+          "scan": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 103,
+            "matchedProbes": 11,
+            "intervals": [
+              {
+                "referenceStart": 384,
+                "referenceEnd": 416,
+                "aircheckStart": 736.8,
+                "aircheckEnd": 768.8,
+                "offsetSeconds": 352.8,
+                "probes": 4,
+                "minSimilarity": 0.704
+              },
+              {
+                "referenceStart": 624,
+                "referenceEnd": 648,
+                "aircheckStart": 805.2,
+                "aircheckEnd": 829.2,
+                "offsetSeconds": 181.2,
+                "probes": 3,
+                "minSimilarity": 0.564
+              },
+              {
+                "referenceStart": 672,
+                "referenceEnd": 680,
+                "aircheckStart": 838.6,
+                "aircheckEnd": 846.6,
+                "offsetSeconds": 166.6,
+                "probes": 1,
+                "minSimilarity": 0.874
+              },
+              {
+                "referenceStart": 704,
+                "referenceEnd": 728,
+                "aircheckStart": 864.3,
+                "aircheckEnd": 888.3,
+                "offsetSeconds": 160.3,
+                "probes": 3,
+                "minSimilarity": 0.812
+              }
+            ]
+          },
+          "confirmedSeconds": 80
+        }
+      ]
+    }
+  ]
+}
