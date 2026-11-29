@@ -12,3 +12,19 @@ Termín připadá na pražský den začátku vysílání. Datum u dílu v katalo
 | 23:33 | V sobotu byla v programu pátá část knihy *Na vlastní kůži*. Archiv ji zpřístupnil v neděli 29. listopadu v 00:01. Na stránce nahrávky lze zkontrolovat pořadí jednotlivých částí. [Pátý díl Radioknihy](https://www.mujrozhlas.cz/radiokniha/na-vlastni-kuzi-3704240) |
 
 Zdrojové odkazy u ostatních shod vedou na příslušnou nahrávku. Denní paket doplňuje rozpis za hranicí auditovaného období od 29. října do 27. listopadu. Z délky slotu se pro tuto sobotu neodvozuje minutáž hostů.
+
+## Polední publicistika a večerní souhrn týdne
+
+U Hlavních zpráv v čase 12:10 (ID `21384066`) obsahuje rozpis jen obecnou anotaci. Nahrávku lze přiřadit podle zvuku. V hodinovém záznamu Plusu začíná shodný úsek v čase 10:02 a končí v 29:58. Všech 150 osmivteřinových sond zachytilo stejný posun +602,0 s. Při prahu 0,55 měla nejslabší shoda hodnotu 0,725. Stejný postup nad polední hodinou z 27. listopadu našel 0 shod ze 150. [Archivní vydání](https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/klesajici-zajem-o-ceskou-municni-iniciativu-spotreba-plynu)
+
+Redakce uvádí moderátora Tomáše Pancíře a tři hosty. Pavla Havlíčka představila jako analytika Asociace pro mezinárodní otázky, Michala Kocůrka jako odborníka z EGÚ Brno a Lenku Horákovou jako prezidentku Společnosti horské medicíny. Hranice rozhovorů zbývá určit poslechem. [Obsazení vydání](https://radiozurnal.rozhlas.cz/klesajici-zajem-o-ceskou-municni-iniciativu-spotreba-plynu-zdravotni-rizika-pri-9659694)
+
+Pro zopakování porovnání použijte `python3 scripts/compare_audio.py vydani.mp3 hodina.mp3 --scan --summary-json 0.55`. Kontrolní součty SHA-256 označují soubory použité pro obě porovnání.
+
+| Soubor | SHA-256 |
+| --- | --- |
+| [Vydání](https://croaod.cz/download/8e3455b4-c1c6-4967-a9c1-71c1713e3d74.mp3) | `f25bcd986660a042c7659d3ef0f273bc3fa4aa24ea770e471733f728e0ae10b6` |
+| [Plus 28. listopadu od 12:00](https://croaod.cz/download/audiolog/plus/2026/11/28/12.mp3) | `5f11025793cb19900545de11f3268e81dc400b6c2f5e49a34113e7a7837ab59d` |
+| [Plus 27. listopadu od 12:00](https://croaod.cz/download/audiolog/plus/2026/11/27/12.mp3) | `21c16af4ffaf0f9833dfba08eaa27fb3687d420e0b481d8ff050ca30478aaad0` |
+
+U pořadu Týden Plus (ID `21384090`) se rozpis a archiv shodují na sobotě 28. listopadu v 18:10 a na autorce Lubici Bergmanové. Rozpis vyhrazuje pořadu 23 minut a archiv uvádí délku 23:08. [Nahrávka Týdne Plus](https://www.mujrozhlas.cz/tyden-plus/vyber-udalosti-poslednich-sedmi-dnu-pripravila-lubica-bergmanova-3705155)
