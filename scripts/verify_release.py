@@ -521,12 +521,34 @@ def read_url(url):
         return response.read()
 
 
+def validate_schedule_entry(row):
+    if type(row["id"]) is not int or row["id"] <= 0:
+        raise ValueError(f"Invalid schedule slot ID {row['id']!r}")
+    if not isinstance(row["title"], str) or not row["title"].strip():
+        raise ValueError(f"Missing schedule title for slot {row['id']}")
+    if row["repeat"] is not None and type(row["repeat"]) is not bool:
+        raise ValueError(f"Invalid repeat flag for slot {row['id']}")
+    if row["showId"] is not None and type(row["showId"]) is not int:
+        raise ValueError(f"Invalid show ID for slot {row['id']}")
+
+
 def source_entries(response):
     entries = {}
-    for row in response["data"]:
+    rows = response["data"]
+    if not isinstance(rows, list) or not rows:
+        raise ValueError("Missing or empty source schedule")
+    for row in rows:
         check(row["station"], "plus", "source station")
+        edition = row.get("edition")
+        if edition is None or edition == []:
+            show_id = None
+        elif isinstance(edition, dict):
+            show_id = edition.get("id")
+        else:
+            raise ValueError(f"Invalid edition for slot {row['id']}")
         entry = dict(id=row["id"], title=row["title"], start=row["since"], end=row["till"],
-                     repeat=row.get("repetition"), showId=(row.get("edition") or {}).get("id"))
+                     repeat=row.get("repetition"), showId=show_id)
+        validate_schedule_entry(entry)
         if entry["id"] in entries:
             check(entry, entries[entry["id"]], f"duplicate source slot {entry['id']}")
         entries[entry["id"]] = entry
@@ -545,11 +567,12 @@ def verify_day(data, day, entries):
     check(published["source"], url, f"{day} schedule source")
     slots = {}
     for row in entries:
+        validate_schedule_entry(row)
         start, end = instant(row["start"]), instant(row["end"])
         if end <= start or start >= upper or end <= lower:
             raise ValueError(f"Source slot outside {day}")
-        if row["id"] in slots or type(row["id"]) is not int or row["id"] <= 0:
-            raise ValueError(f"Duplicate or invalid schedule slot {row['id']}")
+        if row["id"] in slots:
+            raise ValueError(f"Duplicate schedule slot {row['id']}")
         slots[row["id"]] = (start, end, row["repeat"], row["showId"])
     starts = [row for row in slots.values() if lower <= row[0] < upper]
     check(published["slots"], len(starts), f"{day} slots")

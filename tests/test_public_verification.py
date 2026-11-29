@@ -151,6 +151,21 @@ class PublicVerificationTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "history length"):
                     verify(data)
 
+    def test_source_schedule_validates_types_before_deduplicating(self):
+        raw = json.loads(FIXTURE.read_bytes())["data"][0]
+        for field, value in (("id", True), ("repetition", 0), ("edition", False),
+                             ("edition", {"id": True}), ("title", " ")):
+            with self.subTest(field=field, value=value), self.assertRaises(ValueError):
+                source_entries({"data": [dict(raw, **{field: value}), raw]})
+        for absent in (None, [], {}, {"id": None}):
+            self.assertIsNone(source_entries({"data": [dict(raw, edition=absent)]})[0]["showId"])
+        unknown = {key: value for key, value in raw.items() if key not in ("edition", "repetition")}
+        entry, = source_entries({"data": [unknown, unknown]})
+        self.assertIsNone(entry["repeat"])
+        self.assertIsNone(entry["showId"])
+        with self.assertRaisesRegex(ValueError, "empty source schedule"):
+            source_entries({"data": []})
+
     def test_independent_source_comparison_catches_one_minute_shift_with_same_duration(self):
         day = date(2026, 11, 22)
         raw = json.loads(FIXTURE.read_bytes())
@@ -165,6 +180,9 @@ class PublicVerificationTests(unittest.TestCase):
         data["excerpts"] = [dict(slotId=11, start=entries[0]["start"], schedule=source_url(day),
                                 segments=[dict(aircheck=dict(slotId=13, start=entries[2]["start"]))])]
         self.assertEqual(verify_day(data, day, entries)["matched"], 1)
+        for field, value in (("repeat", 0), ("title", " "), ("showId", True)):
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                verify_day(data, day, [entries[0], dict(entries[1], **{field: value}), entries[2]])
         data["excerpts"][0]["segments"][0]["aircheck"]["slotId"] = 12
         with self.assertRaisesRegex(ValueError, "partial audio slot 12"):
             verify_day(data, day, entries)
