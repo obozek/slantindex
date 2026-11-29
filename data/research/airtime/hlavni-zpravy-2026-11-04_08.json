@@ -4,6 +4,348 @@
   "comparison": "scripts/compare_audio.py vydani.mp3 hodina.mp3 --scan --summary-json 0.55. Všechna měření včetně mezer jsou vztažena k uvedeným SHA-256. Záporná kontrola používá stejnou vysílací hodinu jiného dne. Do měřeného času se započítává průnik vnitřního úseku a sjednocení shodných intervalů v archivní nahrávce.",
   "blocks": [
     {
+      "date": "2026-11-04",
+      "slotId": 21381500,
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/volby-v-usa-demokrate-v-kongresu-rusko-hokej",
+      "creditSource": "https://radiozurnal.rozhlas.cz/volby-v-usa-demokrate-v-kongresu-rusko-a-hokej-9654293",
+      "recording": {
+        "url": "https://croaod.cz/download/7751e670-9f15-4ced-8f47-189716e5baf6.mp3",
+        "sha256": "57f6324aa50e93508263b7eda17dc9067daa8bd28491eebfd980f1164d1c54fa"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/04/12.mp3",
+        "sha256": "18dc84bd990a05aeba45b3b7212e52d55e6861cb6fb514a0663f0fc4d34cca14"
+      },
+      "audioMatch": {
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 150,
+        "matchedProbes": 150,
+        "intervals": [
+          {
+            "referenceStart": 0,
+            "referenceEnd": 1195,
+            "aircheckStart": 619.2,
+            "aircheckEnd": 1814.2,
+            "offsetSeconds": 619.2,
+            "probes": 150,
+            "minSimilarity": 0.658
+          }
+        ]
+      },
+      "differentDayControl": {
+        "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/17/12.mp3",
+        "sha256": "e44a6b790364fd01af7ce9ccb7edb68eec8e0a27a91570267bb6bd304cc4f5b1",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 150,
+        "matchedProbes": 0,
+        "intervals": []
+      },
+      "appearances": [
+        {
+          "name": "Pavel Novák",
+          "capacity": "bývalý zpravodaj ve Spojených státech",
+          "appearance": "interview",
+          "editorialRole": "former_station_correspondent",
+          "introCue": [
+            69,
+            77
+          ],
+          "exitCue": [
+            290,
+            302
+          ],
+          "listed": true,
+          "appearanceNote": "Po shrnutí Pavla Nováka zazní překládaný výrok Donalda Trumpa. Moderátor poté odlišuje výrok od předchozího shrnutí a děkuje Novákovi.",
+          "recordedInsertWindows": [
+            [
+              270,
+              290
+            ]
+          ]
+        },
+        {
+          "name": "Brady Clough",
+          "capacity": "americký mediální konzultant",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            301,
+            321
+          ],
+          "exitCue": [
+            1179,
+            1196
+          ],
+          "listed": false,
+          "appearanceNote": "Moderátor představuje oba účastníky společné debaty. V seznamu hostů na kartě vydání je z obou uveden Marek Koten.",
+          "additionalSource": "https://www.irozhlas.cz/zpravy-svet/demokrati-budou-muset-drit-rika-medialni-expert-republikani-zacnou-hledat-noveho_2611041733_jho"
+        },
+        {
+          "name": "Marek Koten",
+          "capacity": "místopředseda Republicans Overseas Czech Republic",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            301,
+            321
+          ],
+          "exitCue": [
+            1179,
+            1196
+          ],
+          "listed": true
+        }
+      ],
+      "continuations": [
+        {
+          "slotId": 21381500,
+          "creditSource": "https://radiozurnal.rozhlas.cz/volby-v-usa-demokrate-v-kongresu-rusko-a-hokej-9654293",
+          "recording": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/04/12.mp3",
+            "sha256": "18dc84bd990a05aeba45b3b7212e52d55e6861cb6fb514a0663f0fc4d34cca14"
+          },
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/radiozurnal/2026/11/04/12.mp3",
+            "sha256": "35629b34e93ffc33866f3fdc75effa1b9626b71a7c61874eba64af46799f3ade"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 40,
+            "matchedProbes": 38,
+            "intervals": [
+              {
+                "referenceStart": 1800,
+                "referenceEnd": 2104,
+                "aircheckStart": 1800.0,
+                "aircheckEnd": 2104.0,
+                "offsetSeconds": 0.0,
+                "probes": 38,
+                "minSimilarity": 0.784
+              }
+            ]
+          },
+          "differentDayControl": {
+            "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/17/12.mp3",
+            "sha256": "e44a6b790364fd01af7ce9ccb7edb68eec8e0a27a91570267bb6bd304cc4f5b1",
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 40,
+            "matchedProbes": 1,
+            "intervals": [
+              {
+                "referenceStart": 2112,
+                "referenceEnd": 2120,
+                "aircheckStart": 2054.3,
+                "aircheckEnd": 2062.3,
+                "offsetSeconds": -57.7,
+                "probes": 1,
+                "minSimilarity": 0.593
+              }
+            ]
+          },
+          "appearances": [
+            {
+              "name": "František Kuna",
+              "capacity": "hokejový reportér",
+              "appearance": "interview",
+              "editorialRole": "station_reporter",
+              "introCue": [
+                1855,
+                1862
+              ],
+              "exitCue": [
+                2096,
+                2106
+              ],
+              "listed": true,
+              "appearanceNote": "Po skončení archivního vydání veřejný hodinový záznam pokračuje uvedením hokejového tématu. Na konci se moderátor loučí s naším rozhlasovým hokejovým reportérem a uzavírá publicistiku."
+            }
+          ],
+          "method": "Časy jsou zde od 12:00 v hodinovém souboru Plusu. Samostatný pořad končí společným rozloučením před sportovní částí. Následující ohlášení, rozhovor a závěr publicistiky jsou v hodinovém souboru Plusu. Nezávislá kontrola porovnává stejný čas s hodinou Radiožurnálu. Parametry: --anchors 1800 1808 … 2112 --summary-json 0.55, krok 8 sekund včetně obou krajních začátků. Zápornou kontrolou je 12. hodina Plusu z 17. listopadu."
+        }
+      ]
+    },
+    {
+      "date": "2026-11-04",
+      "slotId": 21381534,
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "source": "https://www.mujrozhlas.cz/rapi/view/episode/1a3cb191-1705-3d5c-9987-35e89e704835",
+      "creditSource": "https://radiozurnal.rozhlas.cz/propad-republikanu-pritvrdi-trump-v-zahranici-navyseni-plateb-za-statni-9654379",
+      "recording": {
+        "url": "https://croaod.cz/download/e1993f94-4caa-4601-8b6a-f3781a70e3ae.mp3",
+        "sha256": "abd797d7d44390c6e97c7808df7243ef0fd6e5510fabccdc8ca86deb5438cbcc"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/04/18.mp3",
+        "sha256": "c2954953dff9a772904dc38c884aa49616ec150a51d1dc875350f3fcb17396ea"
+      },
+      "audioMatch": {
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 149,
+        "matchedProbes": 149,
+        "intervals": [
+          {
+            "referenceStart": 0,
+            "referenceEnd": 1191,
+            "aircheckStart": 605.4,
+            "aircheckEnd": 1796.4,
+            "offsetSeconds": 605.4,
+            "probes": 149,
+            "minSimilarity": 0.82
+          }
+        ]
+      },
+      "differentDayControl": {
+        "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/27/18.mp3",
+        "sha256": "ee073939bc9bcfead62eebb35f9c1c5a40ccdf902e4d7608221502ed3b395890",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 149,
+        "matchedProbes": 0,
+        "intervals": []
+      },
+      "appearances": [
+        {
+          "name": "Kateřina Weissová",
+          "capacity": "ředitelka Centra transatlantických vztahů při CEVRO univerzitě",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            167,
+            177
+          ],
+          "exitCue": [
+            539,
+            549
+          ],
+          "listed": true
+        },
+        {
+          "name": "Adéla Čabanová",
+          "capacity": "redaktorka časopisu Medical Tribune",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            577,
+            586
+          ],
+          "exitCue": [
+            860,
+            870
+          ],
+          "listed": true
+        },
+        {
+          "name": "Tomáš Flídr",
+          "capacity": "odborník na kyberbezpečnost",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            914,
+            921
+          ],
+          "exitCue": [
+            1162,
+            1180
+          ],
+          "listed": true
+        }
+      ]
+    },
+    {
+      "date": "2026-11-05",
+      "slotId": 21381612,
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/zmeny-ve-vypoctu-superdavky-deset-let-vezeni-pro-studentskeho",
+      "creditSource": "https://radiozurnal.rozhlas.cz/zmeny-ve-vypoctu-superdavky-deset-let-vezeni-pro-studentskeho-lidra-wonga-9654549",
+      "recording": {
+        "url": "https://croaod.cz/download/d13672bc-ce67-4ef6-8786-43ee7cbd35da.mp3",
+        "sha256": "784cb64b415ce327abd4f312a7fddf1a54124cac2051f53e7aef9a4bb97a5998"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/05/12.mp3",
+        "sha256": "b6f72bbe78ed9052135d6d9ef9eb3615633e099706472f7d4517581b9bc1a546"
+      },
+      "audioMatch": {
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 151,
+        "matchedProbes": 151,
+        "intervals": [
+          {
+            "referenceStart": 0,
+            "referenceEnd": 1207,
+            "aircheckStart": 590.6,
+            "aircheckEnd": 1797.6,
+            "offsetSeconds": 590.6,
+            "probes": 151,
+            "minSimilarity": 0.823
+          }
+        ]
+      },
+      "differentDayControl": {
+        "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/17/12.mp3",
+        "sha256": "e44a6b790364fd01af7ce9ccb7edb68eec8e0a27a91570267bb6bd304cc4f5b1",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 151,
+        "matchedProbes": 0,
+        "intervals": []
+      },
+      "appearances": [
+        {
+          "name": "Mikoláš Opletal",
+          "capacity": "Platforma pro sociální bydlení",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            59,
+            68
+          ],
+          "exitCue": [
+            497,
+            505
+          ],
+          "listed": true
+        },
+        {
+          "name": "Simona Fantová",
+          "capacity": "sinoložka z projektu Sinopsis",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            526,
+            533
+          ],
+          "exitCue": [
+            889,
+            898
+          ],
+          "listed": true
+        },
+        {
+          "name": "Libor Knot",
+          "capacity": "ředitel Asociace horských středisek",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            913,
+            921
+          ],
+          "exitCue": [
+            1191,
+            1197
+          ],
+          "listed": true
+        }
+      ]
+    },
+    {
       "date": "2026-11-05",
       "slotId": 21381646,
       "show": "Hlavní zprávy – rozhovory a komentáře",
@@ -174,6 +516,95 @@
           "exitCue": [
             1181,
             1194
+          ],
+          "listed": true
+        }
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "slotId": 21381759,
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/hrozby-bombovymi-utoky-v-letadlech-cena-kohoutkove-vody-volby-do",
+      "creditSource": "https://radiozurnal.rozhlas.cz/hrozby-bombovymi-utoky-v-letadlech-cena-kohoutkove-vody-volby-do-kongresu-a-9654936",
+      "recording": {
+        "url": "https://croaod.cz/download/cd424c7c-94e8-47bd-a2b0-93dbdde11528.mp3",
+        "sha256": "11d2b9579e33eb2df3e236095d8aa6a17866f34b42d018592eb888c818ff7f2f"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/06/18.mp3",
+        "sha256": "a009c2ab6c9b74fe0c16f0792e37fd64b29f9df81965dbe702281e7029d9bdb5"
+      },
+      "audioMatch": {
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 146,
+        "matchedProbes": 146,
+        "intervals": [
+          {
+            "referenceStart": 0,
+            "referenceEnd": 1161,
+            "aircheckStart": 636.1,
+            "aircheckEnd": 1797.1,
+            "offsetSeconds": 636.1,
+            "probes": 146,
+            "minSimilarity": 0.923
+          }
+        ]
+      },
+      "differentDayControl": {
+        "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/27/18.mp3",
+        "sha256": "ee073939bc9bcfead62eebb35f9c1c5a40ccdf902e4d7608221502ed3b395890",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 146,
+        "matchedProbes": 0,
+        "intervals": []
+      },
+      "appearances": [
+        {
+          "name": "Oldřich Bureš",
+          "capacity": "vedoucí Centra bezpečnostních studií Metropolitní univerzity v Praze",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            83,
+            92
+          ],
+          "exitCue": [
+            254,
+            264
+          ],
+          "listed": true,
+          "appearanceNote": "Během odpovědi se přerušilo telefonní spojení. Moderátor výpadek potvrzuje. Následující pokus o nové spojení do vnitřního intervalu nezahrnujeme."
+        },
+        {
+          "name": "Marek Síbrt",
+          "capacity": "manažer vnějších vztahů společnosti Severomoravské vodovody a kanalizace",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            331,
+            339
+          ],
+          "exitCue": [
+            746,
+            756
+          ],
+          "listed": true
+        },
+        {
+          "name": "Ondřej Jonáš",
+          "capacity": "česko-americký investiční bankéř",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            802,
+            809
+          ],
+          "exitCue": [
+            1144,
+            1159
           ],
           "listed": true
         }

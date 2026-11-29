@@ -85,19 +85,22 @@ V podvečerních Hlavních zprávách z 25.–27. listopadu odpovídalo deset ho
 
 [Poslechová okna, role podle vysílatele a ověření v hodinových nahrávkách](../data/research/airtime/hlavni-zpravy-podvecer-2026-11-25_27.json)
 
-Společné sestavení dat a PR #2 poskytuje obě poslechová okna pro **82 rozhovorů ve 26 ze 45 vydání** Hlavních zpráv. U každého vede stránka `/porady/` na představení a rozloučení v samostatném MP3. Shodu se skutečným vysíláním uchovávají soubory měření níže.
+Společné sestavení dat a PR #2 poskytuje obě poslechová okna pro **139 rozhovorů ve 45 ze 45 vydání** Hlavních zpráv. U každého vede stránka `/porady/` na představení a rozloučení v samostatném MP3. Shodu se skutečným vysíláním uchovávají soubory měření níže.
 
 ### Rozšíření zvukové kontroly
 
-K prvním 15 vydáním přibylo 11 vydání a 34 rozhovorů. Do jejich vnitřních úseků připadá **3 h 5 min 8 s** prokazatelně shodných s hodinou Plusu. Čas zahrnuje otázky moderátora. Mezery ve zvukové shodě a doložené vložené nahrávky se odečítají. Společný rozhovor se počítá jednou. Osobní řečnický čas by vyžadoval hranice jednotlivých replik.
+K prvním 15 vydáním přibylo 30 vydání a 91 rozhovorů. Do jejich vnitřních úseků připadá **8 h 7 min 51 s** prokazatelně shodných s hodinou Plusu. Čas zahrnuje otázky moderátora. Mezery ve zvukové shodě a doložené vložené nahrávky se odečítají. Společný rozhovor se počítá jednou. Osobní řečnický čas by vyžadoval hranice jednotlivých replik.
 
 | Zdroj poslechových oken | Vydání | Rozhovory | Ověřený čas (min:s) | Shodné sondy / všechny | Shody proti jiné hodině stejného času |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [2026-10-29 až 2026-11-01](../data/research/airtime/hlavni-zpravy-2026-10-29_11-02.json) | 6 | 19 | 100:20 | 908/908 | 0 |
-| [2026-11-05 až 2026-11-08](../data/research/airtime/hlavni-zpravy-2026-11-04_08.json) | 4 | 12 | 68:17 | 598/598 | 0 |
-| [2026-11-09 až 2026-11-09](../data/research/airtime/hlavni-zpravy-2026-11-09_15.json) | 1 | 3 | 16:31 | 149/149 | 0 |
+| [2026-10-29 až 2026-11-02](../data/research/airtime/hlavni-zpravy-2026-10-29_11-02.json) | 7 | 22 | 112:18 | 1008/1057 | 0 |
+| [2026-11-04 až 2026-11-08](../data/research/airtime/hlavni-zpravy-2026-11-04_08.json) | 8 | 24 | 136:58 | 1232/1234 | 1 |
+| [2026-11-09 až 2026-11-15](../data/research/airtime/hlavni-zpravy-2026-11-09_15.json) | 11 | 33 | 173:58 | 1595/1649 | 0 |
+| [2026-11-18 až 2026-11-24](../data/research/airtime/hlavni-zpravy-2026-11-18_24.json) | 4 | 12 | 64:37 | 590/591 | 0 |
 
-V poledním vydání z 27. listopadu jsou nyní uloženy i intervaly původních 149 shodných sond. Tři dříve vymezené rozhovory tak lze přepočítat stejným postupem. Souhrn `/summary.json` uvádí `interviewMeasurements.verifiedCoreSeconds` = 25832 pro 82 rozhovorů. Role a délky jsou v `/data.json` pod `broadcasts[].slots[].interviewCues.windows[]` a v SQLite v tabulkách `interview_role` a `interview_measurement`. Tento rozpis je oddělen od schvalované minutáže a skóre.
+V poledním vydání z 27. listopadu jsou nyní uloženy i intervaly původních 149 shodných sond. Tři dříve vymezené rozhovory tak lze přepočítat stejným postupem. Souhrn `/summary.json` uvádí `interviewMeasurements.verifiedCoreSeconds` = 43995 pro 139 rozhovorů. Role a délky jsou v `/data.json` pod `broadcasts[].slots[].interviewCues.windows[]` a v SQLite v tabulkách `interview_role` a `interview_measurement`. Tento rozpis je oddělen od schvalované minutáže a skóre.
+
+V poledním vydání 4. listopadu přidal zvuk ke jmenovaným na kartě také amerického mediálního konzultanta Bradyho Clougha. Moderátor jej představuje spolu s Markem Kotenem. Oba vystupují v jedné debatě. V předchozím vstupu Pavla Nováka rozpis vyčleňuje záznam výroku Donalda Trumpa. Archivní MP3 končí rozloučením s účastníky debaty. V hodině Plusu potom následuje rozhovor s hokejovým reportérem Františkem Kunou. Má vlastní odkazy v hodinovém souboru a nezávislou zvukovou kontrolu s hodinou Radiožurnálu. [Karta vydání](https://radiozurnal.rozhlas.cz/volby-v-usa-demokrate-v-kongresu-rusko-a-hokej-9654293) · [Samostatný článek k debatě](https://www.irozhlas.cz/zpravy-svet/demokrati-budou-muset-drit-rika-medialni-expert-republikani-zacnou-hledat-noveho_2611041733_jho)
 
 ```sql
 SELECT a.start, r.listed_guest_count, count(c.ordinal) AS rozhovoru_s_obema_okny
@@ -255,3 +258,9 @@ Ještě před společnou rozpočtovou debatou v osmé hodině odvysílal Ranní 
 | Oldřich Bureš, Centrum bezpečnostních studií Metropolitní univerzity Praha | 4:39 | [07:18:30](https://croaod.cz/download/audiolog/plus/2026/11/25/07.mp3#t=1110,1126) |
 
 V podvečerních Hlavních zprávách se moderátor v čase 10:07–10:23 archivní nahrávky na ranní výrok Věry Jourové odvolává v otázce Ondřeji Knotkovi. Rozhovor s Jourovou je doložen v ranní hodině. [Termín, role, poslechová okna a kontrolní součet](../data/research/airtime/plus-hoste-2026-11-25.json)
+
+### Odpolední Plus 8. listopadu a Ranní Plus 26. listopadu
+
+Nedělní rozhovor s Miroslavou Paškovou, předsedkyní spolku Vlčí máky, zveřejnil iROZHLAS v úterý 10. listopadu. V programu 8. listopadu je téma uvedeno v bloku od 15:07. Všech 66 sond z archivního MP3 se shoduje se zvukem nedělní 15. hodiny při posunu +364,7 s. Z pondělní kontroly vychází jediná shoda v úvodní znělce. Vnitřní úsek rozhovoru trvá 7:56 včetně otázek. Je dostupný v obou JSON exportech a v SQLite v tabulce `excerpt_segment`. [Článek s nahrávkou](https://www.irozhlas.cz/zpravy-domov/veterani-vzpominka-pomoc-spolek-vlci-mak_2611100820_elev) · [Termín, otisky obou nahrávek a měření](../data/research/excerpts/odpoledni-plus-2026-11-08.json)
+
+V první půlhodině Ranního Plusu z 26. listopadu mají vlastní představení a závěr bruselská zpravodajka Zdeňka Trachtová (rozpočet EU), Jarolím Antal z Centra evropských studií VŠE (americká cla) a Martin Zrzavecký z ČHMÚ (podzemní voda). Ohlášení dalšího rozhovoru s Petrem Zahradníkem následuje po vstupu Trachtové. Zahradník vystoupil až po půl osmé. [Představení Trachtové](https://croaod.cz/download/audiolog/plus/2026/11/26/07.mp3#t=527,535) · [Antal](https://croaod.cz/download/audiolog/plus/2026/11/26/07.mp3#t=895,907) · [Zrzavecký](https://croaod.cz/download/audiolog/plus/2026/11/26/07.mp3#t=1254,1266) · [Role, závěrečná okna a zdrojové hodiny](../data/research/airtime/ranni-plus-rozhovory-2026-11.json)

@@ -1,0 +1,85 @@
+{
+  "show": "Odpolední Plus",
+  "station": "ČRo Plus",
+  "method": "Stránka zveřejněná 10. listopadu obsahuje nahrávku Odpoledního Plusu. Moderátorka na začátku mluví o Neděli vzpomínek. Téma je v nedělním programu 8. listopadu. scripts/compare_audio.py klip.mp3 hodina.mp3 --scan --summary-json 0.55 našel shodu ve všech 66 sondách se stejným posunem v 15. hodině Plusu. V pondělní hodině se shoduje pouze osm sekund z úvodu před představením hostky. Poslechová okna v segments počítáme od začátku archivního MP3, délku úseku včetně otázek od konce představení do začátku rozloučení.",
+  "recordings": [
+    {
+      "date": "2026-11-08",
+      "articleDate": "2026-11-10",
+      "source": "https://www.irozhlas.cz/zpravy-domov/veterani-vzpominka-pomoc-spolek-vlci-mak_2611100820_elev",
+      "recording": {
+        "url": "https://www.irozhlas.cz/sites/default/files/audios/9b9cf0d6d3e09f0fcdb50a2f7965d222.mp3",
+        "sha256": "4f5f03b3d8c3aa9f881a15114143c46622518f59b38769be4451f28ddaefc9a1"
+      },
+      "archiveSeconds": 528,
+      "segments": [
+        {
+          "kind": "interview",
+          "participants": [
+            {
+              "name": "Miroslava Pašková",
+              "capacity": "předsedkyně spolku Vlčí máky",
+              "editorialRole": "external_guest"
+            }
+          ],
+          "introCue": [
+            38,
+            44
+          ],
+          "exitCue": [
+            520,
+            527
+          ],
+          "matchedCoreSeconds": 476
+        }
+      ],
+      "airchecks": [
+        {
+          "kind": "full_clip",
+          "slotId": 21381928,
+          "scheduledStart": "2026-11-08T15:07:00+01:00",
+          "scheduledEnd": "2026-11-08T15:30:00+01:00",
+          "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/08/plus.json",
+          "url": "https://croaod.cz/download/audiolog/plus/2026/11/08/15.mp3",
+          "sha256": "a7761735982550b774837068bc408eb8d3b65f6a6fa9fd42ddb3c7697d7694e8",
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 66,
+            "matchedProbes": 66,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 527,
+                "aircheckStart": 364.7,
+                "aircheckEnd": 891.7,
+                "offsetSeconds": 364.7,
+                "probes": 66,
+                "minSimilarity": 0.791
+              }
+            ]
+          }
+        }
+      ],
+      "differentDayControl": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/09/15.mp3",
+        "sha256": "910cf8638994b9cf84ff9ea1149e55d5f07c5f8c35a3414e44dab06655669611",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 66,
+        "matchedProbes": 1,
+        "intervals": [
+          {
+            "referenceStart": 0,
+            "referenceEnd": 8,
+            "aircheckStart": 484.1,
+            "aircheckEnd": 492.1,
+            "offsetSeconds": 484.1,
+            "probes": 1,
+            "minSimilarity": 0.653
+          }
+        ]
+      }
+    }
+  ]
+}

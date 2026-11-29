@@ -546,6 +546,391 @@
           "listed": true
         }
       ]
+    },
+    {
+      "date": "2026-11-02",
+      "slotId": 21381274,
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/armadni-koncepce-vlada-o-fondu-audiovize-cesky-hokej-k-rusku",
+      "creditSource": "https://radiozurnal.rozhlas.cz/armadni-koncepce-vlada-o-fondu-audiovize-cesky-hokej-k-rusku-9653931",
+      "recording": {
+        "url": "https://croaod.cz/download/df074f27-e311-431e-8a95-15d3448804ba.mp3",
+        "sha256": "458290e77ac2b596038dd976c4c0fda724a16c40a6e8e28a83d72b386a348d0e"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/02/12.mp3",
+        "sha256": "5235ba915210a209f8b8b3290c0d4761a85ca2185d7a4dbf1cdd6328f6b720cf"
+      },
+      "audioMatch": {
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 149,
+        "matchedProbes": 100,
+        "intervals": [
+          {
+            "referenceStart": 24,
+            "referenceEnd": 32,
+            "aircheckStart": 634.2,
+            "aircheckEnd": 642.2,
+            "offsetSeconds": 610.2,
+            "probes": 1,
+            "minSimilarity": 0.59
+          },
+          {
+            "referenceStart": 40,
+            "referenceEnd": 48,
+            "aircheckStart": 650.2,
+            "aircheckEnd": 658.2,
+            "offsetSeconds": 610.2,
+            "probes": 1,
+            "minSimilarity": 0.603
+          },
+          {
+            "referenceStart": 72,
+            "referenceEnd": 96,
+            "aircheckStart": 682.2,
+            "aircheckEnd": 706.2,
+            "offsetSeconds": 610.2,
+            "probes": 3,
+            "minSimilarity": 0.565
+          },
+          {
+            "referenceStart": 96,
+            "referenceEnd": 104,
+            "aircheckStart": 706.3,
+            "aircheckEnd": 714.3,
+            "offsetSeconds": 610.3,
+            "probes": 1,
+            "minSimilarity": 0.621
+          },
+          {
+            "referenceStart": 104,
+            "referenceEnd": 112,
+            "aircheckStart": 714.2,
+            "aircheckEnd": 722.2,
+            "offsetSeconds": 610.2,
+            "probes": 1,
+            "minSimilarity": 0.552
+          },
+          {
+            "referenceStart": 120,
+            "referenceEnd": 128,
+            "aircheckStart": 730.2,
+            "aircheckEnd": 738.2,
+            "offsetSeconds": 610.2,
+            "probes": 1,
+            "minSimilarity": 0.636
+          },
+          {
+            "referenceStart": 136,
+            "referenceEnd": 216,
+            "aircheckStart": 746.2,
+            "aircheckEnd": 826.2,
+            "offsetSeconds": 610.2,
+            "probes": 10,
+            "minSimilarity": 0.552
+          },
+          {
+            "referenceStart": 224,
+            "referenceEnd": 296,
+            "aircheckStart": 834.2,
+            "aircheckEnd": 906.2,
+            "offsetSeconds": 610.2,
+            "probes": 9,
+            "minSimilarity": 0.562
+          },
+          {
+            "referenceStart": 312,
+            "referenceEnd": 336,
+            "aircheckStart": 922.2,
+            "aircheckEnd": 946.2,
+            "offsetSeconds": 610.2,
+            "probes": 3,
+            "minSimilarity": 0.555
+          },
+          {
+            "referenceStart": 344,
+            "referenceEnd": 400,
+            "aircheckStart": 954.2,
+            "aircheckEnd": 1010.2,
+            "offsetSeconds": 610.2,
+            "probes": 7,
+            "minSimilarity": 0.557
+          },
+          {
+            "referenceStart": 408,
+            "referenceEnd": 424,
+            "aircheckStart": 1018.2,
+            "aircheckEnd": 1034.2,
+            "offsetSeconds": 610.2,
+            "probes": 2,
+            "minSimilarity": 0.614
+          },
+          {
+            "referenceStart": 440,
+            "referenceEnd": 464,
+            "aircheckStart": 1050.2,
+            "aircheckEnd": 1074.2,
+            "offsetSeconds": 610.2,
+            "probes": 3,
+            "minSimilarity": 0.643
+          },
+          {
+            "referenceStart": 464,
+            "referenceEnd": 472,
+            "aircheckStart": 1074.3,
+            "aircheckEnd": 1082.3,
+            "offsetSeconds": 610.3,
+            "probes": 1,
+            "minSimilarity": 0.632
+          },
+          {
+            "referenceStart": 480,
+            "referenceEnd": 560,
+            "aircheckStart": 1090.2,
+            "aircheckEnd": 1170.2,
+            "offsetSeconds": 610.2,
+            "probes": 10,
+            "minSimilarity": 0.563
+          },
+          {
+            "referenceStart": 568,
+            "referenceEnd": 576,
+            "aircheckStart": 1178.2,
+            "aircheckEnd": 1186.2,
+            "offsetSeconds": 610.2,
+            "probes": 1,
+            "minSimilarity": 0.579
+          },
+          {
+            "referenceStart": 584,
+            "referenceEnd": 592,
+            "aircheckStart": 1194.2,
+            "aircheckEnd": 1202.2,
+            "offsetSeconds": 610.2,
+            "probes": 1,
+            "minSimilarity": 0.601
+          },
+          {
+            "referenceStart": 616,
+            "referenceEnd": 624,
+            "aircheckStart": 1226.3,
+            "aircheckEnd": 1234.3,
+            "offsetSeconds": 610.3,
+            "probes": 1,
+            "minSimilarity": 0.581
+          },
+          {
+            "referenceStart": 632,
+            "referenceEnd": 648,
+            "aircheckStart": 1242.2,
+            "aircheckEnd": 1258.2,
+            "offsetSeconds": 610.2,
+            "probes": 2,
+            "minSimilarity": 0.603
+          },
+          {
+            "referenceStart": 672,
+            "referenceEnd": 680,
+            "aircheckStart": 1282.2,
+            "aircheckEnd": 1290.2,
+            "offsetSeconds": 610.2,
+            "probes": 1,
+            "minSimilarity": 0.574
+          },
+          {
+            "referenceStart": 696,
+            "referenceEnd": 728,
+            "aircheckStart": 1306.2,
+            "aircheckEnd": 1338.2,
+            "offsetSeconds": 610.2,
+            "probes": 4,
+            "minSimilarity": 0.552
+          },
+          {
+            "referenceStart": 760,
+            "referenceEnd": 768,
+            "aircheckStart": 1370.3,
+            "aircheckEnd": 1378.3,
+            "offsetSeconds": 610.3,
+            "probes": 1,
+            "minSimilarity": 0.555
+          },
+          {
+            "referenceStart": 776,
+            "referenceEnd": 784,
+            "aircheckStart": 1386.2,
+            "aircheckEnd": 1394.2,
+            "offsetSeconds": 610.2,
+            "probes": 1,
+            "minSimilarity": 0.562
+          },
+          {
+            "referenceStart": 792,
+            "referenceEnd": 800,
+            "aircheckStart": 1402.2,
+            "aircheckEnd": 1410.2,
+            "offsetSeconds": 610.2,
+            "probes": 1,
+            "minSimilarity": 0.571
+          },
+          {
+            "referenceStart": 824,
+            "referenceEnd": 840,
+            "aircheckStart": 1434.2,
+            "aircheckEnd": 1450.2,
+            "offsetSeconds": 610.2,
+            "probes": 2,
+            "minSimilarity": 0.575
+          },
+          {
+            "referenceStart": 848,
+            "referenceEnd": 856,
+            "aircheckStart": 1458.2,
+            "aircheckEnd": 1466.2,
+            "offsetSeconds": 610.2,
+            "probes": 1,
+            "minSimilarity": 0.569
+          },
+          {
+            "referenceStart": 872,
+            "referenceEnd": 880,
+            "aircheckStart": 1482.2,
+            "aircheckEnd": 1490.2,
+            "offsetSeconds": 610.2,
+            "probes": 1,
+            "minSimilarity": 0.55
+          },
+          {
+            "referenceStart": 896,
+            "referenceEnd": 904,
+            "aircheckStart": 1506.3,
+            "aircheckEnd": 1514.3,
+            "offsetSeconds": 610.3,
+            "probes": 1,
+            "minSimilarity": 0.633
+          },
+          {
+            "referenceStart": 904,
+            "referenceEnd": 912,
+            "aircheckStart": 1514.2,
+            "aircheckEnd": 1522.2,
+            "offsetSeconds": 610.2,
+            "probes": 1,
+            "minSimilarity": 0.563
+          },
+          {
+            "referenceStart": 920,
+            "referenceEnd": 944,
+            "aircheckStart": 1530.2,
+            "aircheckEnd": 1554.2,
+            "offsetSeconds": 610.2,
+            "probes": 3,
+            "minSimilarity": 0.569
+          },
+          {
+            "referenceStart": 944,
+            "referenceEnd": 952,
+            "aircheckStart": 1554.3,
+            "aircheckEnd": 1562.3,
+            "offsetSeconds": 610.3,
+            "probes": 1,
+            "minSimilarity": 0.559
+          },
+          {
+            "referenceStart": 952,
+            "referenceEnd": 984,
+            "aircheckStart": 1562.2,
+            "aircheckEnd": 1594.2,
+            "offsetSeconds": 610.2,
+            "probes": 4,
+            "minSimilarity": 0.594
+          },
+          {
+            "referenceStart": 992,
+            "referenceEnd": 1048,
+            "aircheckStart": 1602.2,
+            "aircheckEnd": 1658.2,
+            "offsetSeconds": 610.2,
+            "probes": 7,
+            "minSimilarity": 0.556
+          },
+          {
+            "referenceStart": 1064,
+            "referenceEnd": 1152,
+            "aircheckStart": 1674.2,
+            "aircheckEnd": 1762.2,
+            "offsetSeconds": 610.2,
+            "probes": 11,
+            "minSimilarity": 0.57
+          },
+          {
+            "referenceStart": 1160,
+            "referenceEnd": 1176,
+            "aircheckStart": 1770.2,
+            "aircheckEnd": 1786.2,
+            "offsetSeconds": 610.2,
+            "probes": 2,
+            "minSimilarity": 0.563
+          }
+        ]
+      },
+      "differentDayControl": {
+        "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/17/12.mp3",
+        "sha256": "e44a6b790364fd01af7ce9ccb7edb68eec8e0a27a91570267bb6bd304cc4f5b1",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 149,
+        "matchedProbes": 0,
+        "intervals": []
+      },
+      "appearances": [
+        {
+          "name": "Zdeněk Petráš",
+          "capacity": "Centrum bezpečnostních a vojensko-strategických studií UO",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            65,
+            76
+          ],
+          "exitCue": [
+            562,
+            570
+          ],
+          "listed": true
+        },
+        {
+          "name": "Vratislav Šlajer",
+          "capacity": "předseda Asociace producentů v audiovizi, jednatel společnosti Bionaut",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            602,
+            610
+          ],
+          "exitCue": [
+            895,
+            903
+          ],
+          "listed": true
+        },
+        {
+          "name": "Jan Černý",
+          "capacity": "generální sekretář Českého hokeje",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            927,
+            934
+          ],
+          "exitCue": [
+            1160,
+            1167
+          ],
+          "listed": true
+        }
+      ]
     }
   ]
 }

@@ -384,7 +384,52 @@
             450
           ]
         }
-      ]
+      ],
+      "hourAppearances": [
+        {
+          "name": "Zdeňka Trachtová",
+          "appearance": "station_correspondent",
+          "capacity": "zpravodajka Českého rozhlasu v Bruselu",
+          "introCue": [
+            527,
+            535
+          ],
+          "exitCue": [
+            838,
+            845
+          ],
+          "roleSource": "https://www.irozhlas.cz/zdenka-trachtova-5958910"
+        },
+        {
+          "name": "Jarolím Antal",
+          "appearance": "external_interview",
+          "capacity": "ředitel Centra evropských studií na Vysoké škole ekonomické v Praze",
+          "introCue": [
+            895,
+            907
+          ],
+          "exitCue": [
+            1169,
+            1180
+          ],
+          "roleSource": "https://ces.vse.cz/tym/"
+        },
+        {
+          "name": "Martin Zrzavecký",
+          "appearance": "external_interview",
+          "capacity": "hydrolog a vedoucí oddělení podzemních vod Českého hydrometeorologického ústavu",
+          "introCue": [
+            1254,
+            1266
+          ],
+          "exitCue": [
+            1559,
+            1569
+          ],
+          "roleSource": "https://www.chmi.cz/documents/d/chmi.cz/mesicni-zprava-2026-10-1?download=true"
+        }
+      ],
+      "hourNote": "Tři samostatné vstupy v první půlhodině. První dvě okna jsou ve zvuku před ohlášením 7:14, na které navazuje další téma. Po rozhovoru s Jarolímem Antalem zazní ohlášení 7:19 a půl. Dříve doložený rozhovor s Petrem Zahradníkem je až po půl osmé. Čas se měří od začátku hodinového souboru."
     },
     {
       "slotId": 21383945,
