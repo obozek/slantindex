@@ -1,0 +1,551 @@
+{
+  "station": "cro-plus",
+  "method": "Seznam účastníků na kartě vydání a jejich představení či rozloučení v české nahrávce. Krátká poslechová okna jsou v sekundách od začátku archivního MP3. Místa přechodů byla vyhledána místním automatickým přepisem. U společných rozhovorů je dvojice oken shodná pro oba účastníky. Vnitřní úsek zahrnuje otázky i odpovědi. Role odpovídá danému vysílání.",
+  "comparison": "scripts/compare_audio.py vydani.mp3 hodina.mp3 --scan --summary-json 0.55. Všechna měření včetně mezer jsou vztažena k uvedeným SHA-256. Záporná kontrola používá stejnou vysílací hodinu jiného dne. Do měřeného času se započítává průnik vnitřního úseku a sjednocení shodných intervalů v archivní nahrávce.",
+  "blocks": [
+    {
+      "date": "2026-10-29",
+      "slotId": 21322239,
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality",
+      "creditSource": "https://radiozurnal.rozhlas.cz/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality-vyuky-ve-skolach-9653205",
+      "recording": {
+        "url": "https://croaod.cz/download/9a83393d-f612-40a3-ba9a-b80673aeec99.mp3",
+        "sha256": "f70fe8be06e210e65817ada75c85056fc545c6abebb877a823841c0987dd39ca"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/10/29/12.mp3",
+        "sha256": "19518bcd5d0bd74cfe11bd8bdd2057af214d316d3d436fd4e33800175a5954b1"
+      },
+      "audioMatch": {
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 150,
+        "matchedProbes": 150,
+        "intervals": [
+          {
+            "referenceStart": 0,
+            "referenceEnd": 1195,
+            "aircheckStart": 601.1,
+            "aircheckEnd": 1796.1,
+            "offsetSeconds": 601.1,
+            "probes": 150,
+            "minSimilarity": 0.913
+          }
+        ]
+      },
+      "differentDayControl": {
+        "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/17/12.mp3",
+        "sha256": "e44a6b790364fd01af7ce9ccb7edb68eec8e0a27a91570267bb6bd304cc4f5b1",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 150,
+        "matchedProbes": 0,
+        "intervals": []
+      },
+      "appearances": [
+        {
+          "name": "Kateřina Ferenčíková",
+          "capacity": "spolupracovnice Českého rozhlasu ve Španělsku",
+          "appearance": "interview",
+          "editorialRole": "station_collaborator",
+          "introCue": [
+            99,
+            107
+          ],
+          "exitCue": [
+            356,
+            363
+          ],
+          "listed": true
+        },
+        {
+          "name": "Josef Hendrych",
+          "capacity": "předseda Spolku pro efektivní železnici",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            362,
+            377
+          ],
+          "exitCue": [
+            622,
+            635
+          ],
+          "listed": true
+        },
+        {
+          "name": "Tomáš Zatloukal",
+          "capacity": "ústřední školní inspektor",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            656,
+            665
+          ],
+          "exitCue": [
+            950,
+            959
+          ],
+          "listed": true
+        },
+        {
+          "name": "Petr Knap",
+          "capacity": "strategický poradce v sektoru automotive",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            1002,
+            1010
+          ],
+          "exitCue": [
+            1171,
+            1187
+          ],
+          "listed": true
+        }
+      ]
+    },
+    {
+      "date": "2026-10-29",
+      "slotId": 21322273,
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/treni-v-dukovanech-odchody-od-ano-v-liberci-vyznamenani-pro",
+      "creditSource": "https://radiozurnal.rozhlas.cz/treni-v-dukovanech-odchody-od-ano-v-liberci-vyznamenani-pro-helenu-illnerovou-9653277",
+      "recording": {
+        "url": "https://portal.rozhlas.cz/sites/default/files/audios/38403a314c533342de5cc681f4cc165e.mp3",
+        "sha256": "c2da006b34600e59a9a8288ace2458b21e451642d8da2919b81f4341a3d8a873"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/10/29/18.mp3",
+        "sha256": "e3b093701a518e636bf132b52c11f341e3ec0189b755708fde3eacdafdf08c1c"
+      },
+      "audioMatch": {
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 149,
+        "matchedProbes": 149,
+        "intervals": [
+          {
+            "referenceStart": 0,
+            "referenceEnd": 1186,
+            "aircheckStart": 611.2,
+            "aircheckEnd": 1797.2,
+            "offsetSeconds": 611.2,
+            "probes": 149,
+            "minSimilarity": 0.636
+          }
+        ]
+      },
+      "differentDayControl": {
+        "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/27/18.mp3",
+        "sha256": "ee073939bc9bcfead62eebb35f9c1c5a40ccdf902e4d7608221502ed3b395890",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 149,
+        "matchedProbes": 0,
+        "intervals": []
+      },
+      "appearances": [
+        {
+          "name": "Petr Jurek",
+          "capacity": "politolog, vedoucí Katedry politologie a mezinárodních vztahů Filozofické fakulty Západočeské univerzity v Plzni",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            70,
+            81
+          ],
+          "exitCue": [
+            426,
+            437
+          ],
+          "listed": true
+        },
+        {
+          "name": "Jana Klímová",
+          "capacity": "hlavní ekonomická analytička Českého rozhlasu",
+          "appearance": "interview",
+          "editorialRole": "station_analyst",
+          "introCue": [
+            490,
+            497
+          ],
+          "exitCue": [
+            801,
+            808
+          ],
+          "listed": true
+        },
+        {
+          "name": "Helena Illnerová",
+          "capacity": "laureátka Řádu bílého lva, bývalá předsedkyně Akademie věd ČR",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            858,
+            865
+          ],
+          "exitCue": [
+            1172,
+            1186
+          ],
+          "listed": true,
+          "appearanceNote": "Před rozhovorem zazní záznam z předávání vyznamenání. Úvodní okno začíná až oslovením hostky."
+        }
+      ]
+    },
+    {
+      "date": "2026-10-30",
+      "slotId": 21322352,
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli",
+      "creditSource": "https://radiozurnal.rozhlas.cz/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli-hackersky-utok-na-9653448",
+      "recording": {
+        "url": "https://croaod.cz/download/4e2530b8-e963-42c9-b6a2-b0cffea3f800.mp3",
+        "sha256": "f5c39345ff771883d1b58f55313b70020828900645c31e20fe6831553ce28a1d"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/10/30/12.mp3",
+        "sha256": "90854b10a80a8fdb8086282a90278e95a52ec038fb63e9bc243c1a2db303d645"
+      },
+      "audioMatch": {
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 150,
+        "matchedProbes": 150,
+        "intervals": [
+          {
+            "referenceStart": 0,
+            "referenceEnd": 1197,
+            "aircheckStart": 600.4,
+            "aircheckEnd": 1797.4,
+            "offsetSeconds": 600.4,
+            "probes": 150,
+            "minSimilarity": 0.724
+          }
+        ]
+      },
+      "differentDayControl": {
+        "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/17/12.mp3",
+        "sha256": "e44a6b790364fd01af7ce9ccb7edb68eec8e0a27a91570267bb6bd304cc4f5b1",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 150,
+        "matchedProbes": 0,
+        "intervals": []
+      },
+      "appearances": [
+        {
+          "name": "Ondřej Aust",
+          "capacity": "mediální expert, šéfredaktor webu Médiář",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            59,
+            68
+          ],
+          "exitCue": [
+            581,
+            590
+          ],
+          "listed": true
+        },
+        {
+          "name": "Eva Taterová",
+          "capacity": "Ústav pro soudobé dějiny Akademie věd",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            623,
+            634
+          ],
+          "exitCue": [
+            862,
+            874
+          ],
+          "listed": true
+        },
+        {
+          "name": "Matěj Vilém Žák",
+          "capacity": "ředitel společnosti Trezor",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            910,
+            921
+          ],
+          "exitCue": [
+            1184,
+            1192
+          ],
+          "listed": true
+        }
+      ]
+    },
+    {
+      "date": "2026-10-30",
+      "slotId": 21322386,
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek",
+      "creditSource": "https://radiozurnal.rozhlas.cz/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek-akvizice-site-9653521",
+      "recording": {
+        "url": "https://croaod.cz/download/620b68ad-2bad-4148-bfc0-a6d1d467e6f4.mp3",
+        "sha256": "a00ac02b7753ca17462af65725451b4b0f8ead4d0fbaa67cddcb90e27e0488ec"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/10/30/18.mp3",
+        "sha256": "8a40b7345c464e7738c7d7043057df3faf7029e51266e4c6adc40a80c9640259"
+      },
+      "audioMatch": {
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 148,
+        "matchedProbes": 148,
+        "intervals": [
+          {
+            "referenceStart": 0,
+            "referenceEnd": 1177,
+            "aircheckStart": 620.4,
+            "aircheckEnd": 1797.4,
+            "offsetSeconds": 620.4,
+            "probes": 148,
+            "minSimilarity": 0.875
+          }
+        ]
+      },
+      "differentDayControl": {
+        "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/27/18.mp3",
+        "sha256": "ee073939bc9bcfead62eebb35f9c1c5a40ccdf902e4d7608221502ed3b395890",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 148,
+        "matchedProbes": 0,
+        "intervals": []
+      },
+      "appearances": [
+        {
+          "name": "Boris Šťastný",
+          "capacity": "ministr pro sport, prevenci a zdraví, předseda poslaneckého klubu Motoristů sobě",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            50,
+            60
+          ],
+          "exitCue": [
+            466,
+            475
+          ],
+          "listed": true
+        },
+        {
+          "name": "Pavel Macko",
+          "capacity": "generálporučíkem v záloze, bývalý nejvyšší zástupce Slovenska ve strukturách NATO",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            510,
+            524
+          ],
+          "exitCue": [
+            864,
+            874
+          ],
+          "listed": true
+        },
+        {
+          "name": "Tomáš Maier",
+          "capacity": "z provozně ekonomické fakulty České zemědělské univerzity",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            902,
+            910
+          ],
+          "exitCue": [
+            1166,
+            1175
+          ],
+          "listed": true
+        }
+      ]
+    },
+    {
+      "date": "2026-10-31",
+      "slotId": 21322455,
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii",
+      "creditSource": "https://radiozurnal.rozhlas.cz/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii-rallye-dakar-9653602",
+      "recording": {
+        "url": "https://croaod.cz/download/29eddb3c-c953-4f50-86b9-cf1818ec9da2.mp3",
+        "sha256": "795dec1fd429eda45444914dc591a9206466fea56f00dd8c6020cb745b54d29e"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/10/31/12.mp3",
+        "sha256": "f8fce65de8e69ab7b1470dde554a6d77bed5c4150cb0e5ec26de77e92e8848ec"
+      },
+      "audioMatch": {
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 154,
+        "matchedProbes": 154,
+        "intervals": [
+          {
+            "referenceStart": 0,
+            "referenceEnd": 1228,
+            "aircheckStart": 570.2,
+            "aircheckEnd": 1798.2,
+            "offsetSeconds": 570.2,
+            "probes": 154,
+            "minSimilarity": 0.719
+          }
+        ]
+      },
+      "differentDayControl": {
+        "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/17/12.mp3",
+        "sha256": "e44a6b790364fd01af7ce9ccb7edb68eec8e0a27a91570267bb6bd304cc4f5b1",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 154,
+        "matchedProbes": 0,
+        "intervals": []
+      },
+      "appearances": [
+        {
+          "name": "Filip Harzer",
+          "capacity": "reportér zpravodajského serveru Seznam Zprávy",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            68,
+            76
+          ],
+          "exitCue": [
+            529,
+            535
+          ],
+          "listed": true
+        },
+        {
+          "name": "Lukáš Kaňok",
+          "capacity": "ředitel sekce Energie společnosti Kalkulátor.cz",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            574,
+            583
+          ],
+          "exitCue": [
+            854,
+            862
+          ],
+          "listed": true
+        },
+        {
+          "name": "Martin Macík",
+          "capacity": "dvojnásobný vítěz Dakaru v kategorii kamionů",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            885,
+            894
+          ],
+          "exitCue": [
+            1217,
+            1228
+          ],
+          "listed": true
+        }
+      ]
+    },
+    {
+      "date": "2026-11-01",
+      "slotId": 21381170,
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene",
+      "creditSource": "https://radiozurnal.rozhlas.cz/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene-dokumenty-z-9653702",
+      "recording": {
+        "url": "https://croaod.cz/download/a3e91be7-0d89-4c5a-b5b1-6c6bdb7ba70f.mp3",
+        "sha256": "d041add2a1cf5e423d222fca76c96fe43494086cf9d12a679a60de4e3dcd007f"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/01/12.mp3",
+        "sha256": "d9e51523efc4a5cbc160d9cfd1e9657b93e76cb1ec72e27ed8319d94d1f9c7c8"
+      },
+      "audioMatch": {
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 157,
+        "matchedProbes": 157,
+        "intervals": [
+          {
+            "referenceStart": 0,
+            "referenceEnd": 1249,
+            "aircheckStart": 548.2,
+            "aircheckEnd": 1797.2,
+            "offsetSeconds": 548.2,
+            "probes": 157,
+            "minSimilarity": 0.72
+          }
+        ]
+      },
+      "differentDayControl": {
+        "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/17/12.mp3",
+        "sha256": "e44a6b790364fd01af7ce9ccb7edb68eec8e0a27a91570267bb6bd304cc4f5b1",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 157,
+        "matchedProbes": 0,
+        "intervals": []
+      },
+      "appearances": [
+        {
+          "name": "Pavel Kirschner",
+          "capacity": "partner advokátní kanceláře Ciprýn, Kirschner",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            54,
+            65
+          ],
+          "exitCue": [
+            520,
+            535
+          ],
+          "listed": true
+        },
+        {
+          "name": "Robert Schuster",
+          "capacity": "editor deníku Právo",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            573,
+            582
+          ],
+          "exitCue": [
+            919,
+            931
+          ],
+          "listed": true
+        },
+        {
+          "name": "Marek Hovorka",
+          "capacity": "ředitel Mezinárodního festivalu dokumentárních filmů Ji.hlava",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            945,
+            954
+          ],
+          "exitCue": [
+            1233,
+            1243
+          ],
+          "listed": true
+        }
+      ]
+    }
+  ]
+}

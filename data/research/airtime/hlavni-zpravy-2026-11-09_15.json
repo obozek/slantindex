@@ -1,0 +1,95 @@
+{
+  "station": "cro-plus",
+  "method": "Seznam účastníků na kartě vydání a jejich představení či rozloučení v české nahrávce. Krátká poslechová okna jsou v sekundách od začátku archivního MP3. Místa přechodů byla vyhledána místním automatickým přepisem. U společných rozhovorů je dvojice oken shodná pro oba účastníky. Vnitřní úsek zahrnuje otázky i odpovědi. Role odpovídá danému vysílání.",
+  "comparison": "scripts/compare_audio.py vydani.mp3 hodina.mp3 --scan --summary-json 0.55. Všechna měření včetně mezer jsou vztažena k uvedeným SHA-256. Záporná kontrola používá stejnou vysílací hodinu jiného dne. Do měřeného času se započítává průnik vnitřního úseku a sjednocení shodných intervalů v archivní nahrávce.",
+  "blocks": [
+    {
+      "date": "2026-11-09",
+      "slotId": 21382020,
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/konference-osn-o-zmene-klimatu-jak-se-chovat-pri-strelbe-zensky",
+      "creditSource": "https://radiozurnal.rozhlas.cz/konference-osn-o-zmene-klimatu-jak-se-chovat-pri-strelbe-zensky-hokej-9655309",
+      "recording": {
+        "url": "https://croaod.cz/download/1fb2e723-6142-4c07-a5d0-63cb8a97532b.mp3",
+        "sha256": "63f362d4b8760acf9528781cda962cdc3e5861fd1956452f0982ba6070848421"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/09/12.mp3",
+        "sha256": "8d24af781619e178255f336acfa0f6617c2d9217e0df5dfc53c9ddd3a9bb819f"
+      },
+      "audioMatch": {
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 149,
+        "matchedProbes": 149,
+        "intervals": [
+          {
+            "referenceStart": 0,
+            "referenceEnd": 1190,
+            "aircheckStart": 606.6,
+            "aircheckEnd": 1796.6,
+            "offsetSeconds": 606.6,
+            "probes": 149,
+            "minSimilarity": 0.834
+          }
+        ]
+      },
+      "differentDayControl": {
+        "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/17/12.mp3",
+        "sha256": "e44a6b790364fd01af7ce9ccb7edb68eec8e0a27a91570267bb6bd304cc4f5b1",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 149,
+        "matchedProbes": 0,
+        "intervals": []
+      },
+      "appearances": [
+        {
+          "name": "Petr Hladík",
+          "capacity": "exministr životního prostředí, poslanec KDU-ČS",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            88,
+            96
+          ],
+          "exitCue": [
+            556,
+            564
+          ],
+          "listed": true
+        },
+        {
+          "name": "Stanislav Kazbunda",
+          "capacity": "bezpečnostní expert",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            585,
+            594
+          ],
+          "exitCue": [
+            845,
+            854
+          ],
+          "listed": true
+        },
+        {
+          "name": "Lucie Konečná",
+          "capacity": "amatérský ženský tým ledního hokeje Holkey Náchod",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            892,
+            901
+          ],
+          "exitCue": [
+            1181,
+            1189
+          ],
+          "listed": true
+        }
+      ]
+    }
+  ]
+}

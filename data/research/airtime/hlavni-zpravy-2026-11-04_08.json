@@ -1,0 +1,361 @@
+{
+  "station": "cro-plus",
+  "method": "Seznam účastníků na kartě vydání a jejich představení či rozloučení v české nahrávce. Krátká poslechová okna jsou v sekundách od začátku archivního MP3. Místa přechodů byla vyhledána místním automatickým přepisem. U společných rozhovorů je dvojice oken shodná pro oba účastníky. Vnitřní úsek zahrnuje otázky i odpovědi. Role odpovídá danému vysílání.",
+  "comparison": "scripts/compare_audio.py vydani.mp3 hodina.mp3 --scan --summary-json 0.55. Všechna měření včetně mezer jsou vztažena k uvedeným SHA-256. Záporná kontrola používá stejnou vysílací hodinu jiného dne. Do měřeného času se započítává průnik vnitřního úseku a sjednocení shodných intervalů v archivní nahrávce.",
+  "blocks": [
+    {
+      "date": "2026-11-05",
+      "slotId": 21381646,
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny",
+      "creditSource": "https://radiozurnal.rozhlas.cz/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny-a-epidemie-eboly-v-9654627",
+      "recording": {
+        "url": "https://croaod.cz/download/4915b30b-d913-4557-b222-b399f37658ba.mp3",
+        "sha256": "d8173d66abc8befb847bd1f65b40c3006dfdfe3e3403eab6b9cc8c86bb851e1d"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/05/18.mp3",
+        "sha256": "9fab2291ce967458b9cd407fea6071226798851028256cf3c859c5f8ce5849e4"
+      },
+      "audioMatch": {
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 146,
+        "matchedProbes": 146,
+        "intervals": [
+          {
+            "referenceStart": 0,
+            "referenceEnd": 1164,
+            "aircheckStart": 634.0,
+            "aircheckEnd": 1798.0,
+            "offsetSeconds": 634.0,
+            "probes": 146,
+            "minSimilarity": 0.91
+          }
+        ]
+      },
+      "differentDayControl": {
+        "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/27/18.mp3",
+        "sha256": "ee073939bc9bcfead62eebb35f9c1c5a40ccdf902e4d7608221502ed3b395890",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 146,
+        "matchedProbes": 0,
+        "intervals": []
+      },
+      "appearances": [
+        {
+          "name": "Petr Zahradník",
+          "capacity": "ekonom společnosti BeePartner, pracovník analytického centra Globsec",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            34,
+            44
+          ],
+          "exitCue": [
+            480,
+            492
+          ],
+          "listed": true
+        },
+        {
+          "name": "Jana Podolková",
+          "capacity": "školitelka a odborná poradkyně v oblasti ochrany civilního letectví",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            515,
+            524
+          ],
+          "exitCue": [
+            878,
+            891
+          ],
+          "listed": true
+        },
+        {
+          "name": "Stanislav Havlíček",
+          "capacity": "farmaceut, spolupracovník organizace Lékaři bez hranic",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            919,
+            931
+          ],
+          "exitCue": [
+            1156,
+            1165
+          ],
+          "listed": true
+        }
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "slotId": 21381725,
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/vypadek-elektriny-v-praze-zmena-pravidel-penzijniho-sporeni",
+      "creditSource": "https://radiozurnal.rozhlas.cz/vypadek-elektriny-v-praze-zmena-pravidel-penzijniho-sporeni-nedostatek-9654811",
+      "recording": {
+        "url": "https://croaod.cz/download/2ebe3012-da90-4f50-aa55-a28b7eff2e6c.mp3",
+        "sha256": "5a1cfbcbcd8c4c28853aaee3eaa3d2d445c71ac4e3191a700486144772d04b16"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/06/12.mp3",
+        "sha256": "b1ad0d3cf01d4407bc64638de8d4c807446ce769a4a2daef089167a090340b01"
+      },
+      "audioMatch": {
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 150,
+        "matchedProbes": 150,
+        "intervals": [
+          {
+            "referenceStart": 0,
+            "referenceEnd": 1193,
+            "aircheckStart": 603.6,
+            "aircheckEnd": 1796.6,
+            "offsetSeconds": 603.6,
+            "probes": 150,
+            "minSimilarity": 0.595
+          }
+        ]
+      },
+      "differentDayControl": {
+        "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/17/12.mp3",
+        "sha256": "e44a6b790364fd01af7ce9ccb7edb68eec8e0a27a91570267bb6bd304cc4f5b1",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 150,
+        "matchedProbes": 0,
+        "intervals": []
+      },
+      "appearances": [
+        {
+          "name": "Jiří Studnička",
+          "capacity": "vedoucí oddělení komunikace Hasičského záchranného sboru",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            47,
+            55
+          ],
+          "exitCue": [
+            347,
+            356
+          ],
+          "listed": true
+        },
+        {
+          "name": "Filip Pertold",
+          "capacity": "ekonom z Institutu pro demokracii a ekonomickou analýzu IDEA při CERGE-EI",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            383,
+            395
+          ],
+          "exitCue": [
+            816,
+            827
+          ],
+          "listed": true
+        },
+        {
+          "name": "Kateřina Javorská",
+          "capacity": "členka vedení Pracovní skupiny venkovského lékařství Společnosti všeobecného lékařství",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            849,
+            861
+          ],
+          "exitCue": [
+            1181,
+            1194
+          ],
+          "listed": true
+        }
+      ]
+    },
+    {
+      "date": "2026-11-07",
+      "slotId": 21381828,
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/stoceny-tachometr-u-ojetin-cesko-fond-solidarity-sef-kancelare",
+      "creditSource": "https://radiozurnal.rozhlas.cz/stoceny-tachometr-u-ojetin-cesko-a-fond-solidarity-sef-kancelare-bileho-domu-9655023",
+      "recording": {
+        "url": "https://croaod.cz/download/bda7e1bc-e4d7-4364-a319-2e8299738fd1.mp3",
+        "sha256": "0239d52cff470829e7625a0e49cf4cc797c3494eb526651682d1b9e283c25e08"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/07/12.mp3",
+        "sha256": "34978d038c2136bedd284ecbb0d8c18e496a2dbeead1fea5930eaf29232927c1"
+      },
+      "audioMatch": {
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 151,
+        "matchedProbes": 151,
+        "intervals": [
+          {
+            "referenceStart": 0,
+            "referenceEnd": 1201,
+            "aircheckStart": 597.6,
+            "aircheckEnd": 1798.6,
+            "offsetSeconds": 597.6,
+            "probes": 151,
+            "minSimilarity": 0.575
+          }
+        ]
+      },
+      "differentDayControl": {
+        "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/17/12.mp3",
+        "sha256": "e44a6b790364fd01af7ce9ccb7edb68eec8e0a27a91570267bb6bd304cc4f5b1",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 151,
+        "matchedProbes": 0,
+        "intervals": []
+      },
+      "appearances": [
+        {
+          "name": "Martin Pajer",
+          "capacity": "ředitel společnosti Cebia",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            47,
+            61
+          ],
+          "exitCue": [
+            493,
+            505
+          ],
+          "listed": true
+        },
+        {
+          "name": "Viktor Daněk",
+          "capacity": "analytik Českého rozhlasu zaměřující se na evropské záležitosti",
+          "appearance": "interview",
+          "editorialRole": "station_analyst",
+          "introCue": [
+            539,
+            548
+          ],
+          "exitCue": [
+            848,
+            857
+          ],
+          "listed": true
+        },
+        {
+          "name": "Milan Slezák",
+          "capacity": "mezinárodně-politický analytik",
+          "appearance": "interview",
+          "editorialRole": "station_collaborator",
+          "introCue": [
+            886,
+            894
+          ],
+          "exitCue": [
+            1187,
+            1196
+          ],
+          "listed": true,
+          "appearanceNote": "Při představení zazní obor analytika. Spolupráci s Českým rozhlasem výslovně uvádí karta Hlavních zpráv z 9. října.",
+          "roleSource": "https://radiozurnal.rozhlas.cz/mistni-referenda-v-cesku-poprava-americkeho-armadniho-psychiatra-cena-miru-pro-9648747"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-08",
+      "slotId": 21381916,
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/strelba-v-krakove-gremium-spd-rusky-tanker",
+      "creditSource": "https://radiozurnal.rozhlas.cz/strelba-v-krakove-gremium-spd-rusky-tanker-9655116",
+      "recording": {
+        "url": "https://croaod.cz/download/2f209a02-9cd0-41ec-a623-ab8fea9850a1.mp3",
+        "sha256": "ebbff2dd99511bf06928af3373d7e2082f2d5f4f825a2d0c63e63f6c878760ea"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/08/12.mp3",
+        "sha256": "c760eb1f25c43744c90f8111c7f143ce9b69a8191b87a7ad8f63f7817a4f2591"
+      },
+      "audioMatch": {
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 151,
+        "matchedProbes": 151,
+        "intervals": [
+          {
+            "referenceStart": 0,
+            "referenceEnd": 1208,
+            "aircheckStart": 589.4,
+            "aircheckEnd": 1797.4,
+            "offsetSeconds": 589.4,
+            "probes": 151,
+            "minSimilarity": 0.887
+          }
+        ]
+      },
+      "differentDayControl": {
+        "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/17/12.mp3",
+        "sha256": "e44a6b790364fd01af7ce9ccb7edb68eec8e0a27a91570267bb6bd304cc4f5b1",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 151,
+        "matchedProbes": 0,
+        "intervals": []
+      },
+      "appearances": [
+        {
+          "name": "Kateřina Havlíková",
+          "capacity": "zahraniční zpravodajka v Polsku",
+          "appearance": "interview",
+          "editorialRole": "station_correspondent",
+          "introCue": [
+            49,
+            57
+          ],
+          "exitCue": [
+            450,
+            458
+          ],
+          "listed": true
+        },
+        {
+          "name": "Aleš Michal",
+          "capacity": "Institut politologických studií FSV UK",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            498,
+            510
+          ],
+          "exitCue": [
+            848,
+            858
+          ],
+          "listed": true
+        },
+        {
+          "name": "Martin Jirušek",
+          "capacity": "politolog z Masarykovy univerzity",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            888,
+            896
+          ],
+          "exitCue": [
+            1189,
+            1199
+          ],
+          "listed": true
+        }
+      ]
+    }
+  ]
+}

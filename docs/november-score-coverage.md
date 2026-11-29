@@ -85,7 +85,19 @@ V podvečerních Hlavních zprávách z 25.–27. listopadu odpovídalo deset ho
 
 [Poslechová okna, role podle vysílatele a ověření v hodinových nahrávkách](../data/research/airtime/hlavni-zpravy-podvecer-2026-11-25_27.json)
 
-Společné sestavení dat a PR #2 poskytuje okna pro 48 rozhovorů ve dvanácti poledních a třech podvečerních vydáních. Na stránce `/porady/` vede odkaz přímo do nahrávky. V `/summary.json` jsou počty v objektu `interviewCues`. Podrobnosti pro daný termín jsou v `/data.json` pod `broadcasts[].slots[].interviewCues`. Písemné seznamy a zvuková kontrola tak zůstávají zvlášť. U dalších 30 z celkových 45 vydání zůstávají hranice rozhovorů otevřené.
+Společné sestavení dat a PR #2 poskytuje obě poslechová okna pro **82 rozhovorů ve 26 ze 45 vydání** Hlavních zpráv. U každého vede stránka `/porady/` na představení a rozloučení v samostatném MP3. Shodu se skutečným vysíláním uchovávají soubory měření níže.
+
+### Rozšíření zvukové kontroly
+
+K prvním 15 vydáním přibylo 11 vydání a 34 rozhovorů. Do jejich vnitřních úseků připadá **3 h 5 min 8 s** prokazatelně shodných s hodinou Plusu. Čas zahrnuje otázky moderátora. Mezery ve zvukové shodě a doložené vložené nahrávky se odečítají. Společný rozhovor se počítá jednou. Osobní řečnický čas by vyžadoval hranice jednotlivých replik.
+
+| Zdroj poslechových oken | Vydání | Rozhovory | Ověřený čas (min:s) | Shodné sondy / všechny | Shody proti jiné hodině stejného času |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [2026-10-29 až 2026-11-01](../data/research/airtime/hlavni-zpravy-2026-10-29_11-02.json) | 6 | 19 | 100:20 | 908/908 | 0 |
+| [2026-11-05 až 2026-11-08](../data/research/airtime/hlavni-zpravy-2026-11-04_08.json) | 4 | 12 | 68:17 | 598/598 | 0 |
+| [2026-11-09 až 2026-11-09](../data/research/airtime/hlavni-zpravy-2026-11-09_15.json) | 1 | 3 | 16:31 | 149/149 | 0 |
+
+V poledním vydání z 27. listopadu jsou nyní uloženy i intervaly původních 149 shodných sond. Tři dříve vymezené rozhovory tak lze přepočítat stejným postupem. Souhrn `/summary.json` uvádí `interviewMeasurements.verifiedCoreSeconds` = 25832 pro 82 rozhovorů. Role a délky jsou v `/data.json` pod `broadcasts[].slots[].interviewCues.windows[]` a v SQLite v tabulkách `interview_role` a `interview_measurement`. Tento rozpis je oddělen od schvalované minutáže a skóre.
 
 ```sql
 SELECT a.start, r.listed_guest_count, count(c.ordinal) AS rozhovoru_s_obema_okny

@@ -74,7 +74,21 @@
         "probes": 149,
         "offsetSeconds": 607.9,
         "minSimilarity": 0.915,
-        "lastAnchor": 1182
+        "lastAnchor": 1182,
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "matchedProbes": 149,
+        "intervals": [
+          {
+            "referenceStart": 0,
+            "referenceEnd": 1190,
+            "aircheckStart": 607.9,
+            "aircheckEnd": 1797.9,
+            "offsetSeconds": 607.9,
+            "probes": 149,
+            "minSimilarity": 0.915
+          }
+        ]
       },
       "appearances": [
         {
@@ -88,7 +102,8 @@
           "exitCue": [
             414,
             431
-          ]
+          ],
+          "editorialRole": "external_guest"
         },
         {
           "name": "Filip Křenek",
@@ -101,7 +116,8 @@
           "exitCue": [
             904,
             918
-          ]
+          ],
+          "editorialRole": "external_guest"
         },
         {
           "name": "Jan Šůra",
@@ -114,7 +130,8 @@
           "exitCue": [
             1163,
             1175
-          ]
+          ],
+          "editorialRole": "external_guest"
         }
       ]
     },
