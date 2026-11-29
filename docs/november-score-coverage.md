@@ -73,7 +73,19 @@ V pondělí 16. listopadu v rozhovorech odpovídali politolog Lubomír Kopeček,
 
 V obou vysíláních se s hodinovým zvukem shodlo všech 301 osmivteřinových sond při prahu 0,6. V kontrolní hodině z 18. listopadu neprošla žádná. Od konce okna představení do začátku okna rozloučení pokrývá sedm rozhovorů 32 min 15 s, z toho 19 min 49 s ve čtyřech rozhovorech s externími hosty a 12 min 26 s ve třech rozhovorech s redakcí. Tyto intervaly zahrnují otázky i vložené citace. [Poslechová okna, role, nahrávky a kontroly](../data/research/airtime/hlavni-zpravy-poledne-2026-11-16_17.json)
 
-Společné sestavení dat a PR #2 poskytuje okna pro 38 rozhovorů ve dvanácti poledních vydáních včetně předchozí kontroly 27. listopadu. Na stránce `/porady/` vede odkaz přímo do nahrávky. V `/summary.json` jsou počty v objektu `interviewCues`. Podrobnosti pro daný termín jsou v `/data.json` pod `broadcasts[].slots[].interviewCues`. Písemné seznamy a zvuková kontrola tak zůstávají zvlášť. U dalších 33 z celkových 45 vydání zůstávají hranice rozhovorů otevřené.
+### První tři ověřená podvečerní vydání
+
+V podvečerních Hlavních zprávách z 25.–27. listopadu odpovídalo deset hostů v samostatných rozhovorech. Všech 439 osmivteřinových sond z těchto tří archivních vydání našlo shodu s hodinou Plusu od 18:00 při prahu 0,55. V kontrolní 18. hodině z jiného dne neprošla žádná. Od konce představení do začátku rozloučení vychází dohromady **48 min 28 s** včetně otázek.
+
+| Datum | Hosté v pořadí vysílání | Součet vnitřních intervalů |
+| --- | --- | ---: |
+| 25. 11. | Aleš Juchelka, Ondřej Knotek, Tomáš Nahodil | 16:02 |
+| 26. 11. | Petra Sýkorová, Jan Rýdl, Filip Rožánek, Štěpán Filípek | 15:41 |
+| 27. 11. | Tomáš Holub, Jakub Janovský, Jan Růžička | 16:45 |
+
+[Poslechová okna, role podle vysílatele a ověření v hodinových nahrávkách](../data/research/airtime/hlavni-zpravy-podvecer-2026-11-25_27.json)
+
+Společné sestavení dat a PR #2 poskytuje okna pro 48 rozhovorů ve dvanácti poledních a třech podvečerních vydáních. Na stránce `/porady/` vede odkaz přímo do nahrávky. V `/summary.json` jsou počty v objektu `interviewCues`. Podrobnosti pro daný termín jsou v `/data.json` pod `broadcasts[].slots[].interviewCues`. Písemné seznamy a zvuková kontrola tak zůstávají zvlášť. U dalších 30 z celkových 45 vydání zůstávají hranice rozhovorů otevřené.
 
 ```sql
 SELECT a.start, r.listed_guest_count, count(c.ordinal) AS rozhovoru_s_obema_okny
@@ -198,18 +210,18 @@ V přehledu pořadů jsou klipy pod „Ověřené části vysílání“. V sest
 
 ## Osm rozhovorů ze čtyř dalších ranních klipů
 
-Ve čtyřech klipech z 20.–25. listopadu se podařilo oddělit sedm postupných rozhovorů a jednu společnou debatu. S hodinovým vysíláním se mezi koncem představení a začátkem rozloučení shoduje dohromady **54 min 2 s** včetně otázek.
+Ve čtyřech klipech z 20.–25. listopadu se podařilo oddělit sedm postupných rozhovorů a jednu společnou debatu. S hodinovým vysíláním se mezi koncem představení a začátkem rozloučení shoduje dohromady **54 min 26 s** včetně otázek.
 
 | Datum | Hosté v pořadí vysílání | Potvrzený vnitřní čas |
 | --- | --- | --- |
 | 20. 11. | Jakub Landovský za Ministerstvo obrany, potom Jan Jireš jako odborník CEVRO Univerzity | 6:02 a 5:12 |
-| 23. 11. | Předseda ODS Martin Kupka, člen regionální rady ODS Radim Ivan, potom politoložka Petra Vodová | 5:47, 5:28 a 5:59 |
+| 23. 11. | Předseda ODS Martin Kupka, člen regionální rady ODS Radim Ivan, potom politoložka Petra Vodová | 5:47, 5:52 a 5:59 |
 | 24. 11. | Filip Medelský za Ministerstvo dopravy, v další hodině Lukáš Týfa z ČVUT | 7:09 a 5:59 |
 | 25. 11. | Náměstek ministryně financí Petr Mach a ekonom Aleš Bělohradský z Centra veřejných financí společně | 12:26 za debatu |
 
 Archivní zvuk z 24. listopadu spojuje dvě různé hodiny. Prvních 488 sekund odpovídá sedmé hodině. Zbývajících 420 sekund se shoduje s osmou hodinou při posunu +1 480,3 s. Oba rozhovory proto vedou z přehledu pořadů do různých zvukových souborů. V kontrolách všech pěti dvojic proti jinému dni ve stejnou hodinu neprošla žádná z 574 sond při prahu 0,45. Počet zahrnuje dvě měření téhož klipu z 24. listopadu.
 
-V deváté hodině se podařilo potvrdit dalších 24 sekund převzatého zvuku z 20. listopadu, 56 sekund z 23. listopadu a 80 sekund z 25. listopadu. Počítají se úseky dlouhé alespoň 24 sekund s neměnným posunem a podobností alespoň 0,55. V klipu z 23. listopadu se po střihu znovu ozve Radim Ivan. Porovnání s jeho předchozím rozhovorem dokládá 24 sekund společného zvuku. Tato rekapitulace předchází představení politoložky. U společné debaty z 25. listopadu zůstává rozdělení času mezi hosty otevřené.
+V deváté hodině se podařilo potvrdit dalších 24 sekund převzatého zvuku z 20. listopadu, 56 sekund z 23. listopadu a 80 sekund z 25. listopadu. Počítají se úseky dlouhé alespoň 24 sekund s neměnným posunem a podobností alespoň 0,55. V klipu z 23. listopadu se po střihu znovu ozve Radim Ivan. Porovnání s jeho předchozím rozhovorem dokládá 24 sekund společného zvuku. Tato rekapitulace předchází představení politoložky. Protože se stejný zvuk ozývá dvakrát, některé sondy při prohledání celé hodiny našly bližší shodu při druhém odvysílání. Samostatná kontrola obou půlhodin potvrdila nepřerušený první výskyt i pokračování po střihu. U společné debaty z 25. listopadu zůstává rozdělení času mezi hosty otevřené.
 
 [Poslechová okna, role, termíny, SHA-256 a výsledky porovnání](../data/research/excerpts/ranni-plus-2026-11-20_25.json). Délku ověřeného jádra pro každý rozhovor lze ze sestavení PR #2 získat tímto dotazem. Jednotlivé úseky na časové ose hodinového záznamu obsahuje tabulka `excerpt_aircheck_interval`.
 
@@ -219,3 +231,15 @@ FROM excerpt_segment AS s JOIN excerpt AS e ON e.source = s.excerpt
 WHERE e.show = 'Ranní Plus' AND e.date BETWEEN '2026-11-20' AND '2026-11-25'
 ORDER BY e.date, s.ordinal;
 ```
+
+### Tři další hlasy v sedmé hodině 25. listopadu
+
+Ještě před společnou rozpočtovou debatou v osmé hodině odvysílal Ranní Plus tři samostatné vstupy. Redaktorka Lucie Špetová nejprve vysvětlovala přesuny v rozpočtu. Po ní odpovídala Věra Jourová k připravované rezoluci Evropského parlamentu a Oldřich Bureš k narušení polského vzdušného prostoru. Všechny tři hlasy lze v hodinovém souboru ověřit podle uvedení i rozloučení.
+
+| Hlas | Čas mezi poslechovými okny | Představení ve vysílání |
+| --- | ---: | --- |
+| Lucie Špetová, domácí redakce ČRo | 2:37 | [07:08:30](https://croaod.cz/download/audiolog/plus/2026/11/25/07.mp3#t=510,518) |
+| Věra Jourová, poradkyně prezidenta a bývalá místopředsedkyně Evropské komise | 5:24 | [07:12:05](https://croaod.cz/download/audiolog/plus/2026/11/25/07.mp3#t=725,738) |
+| Oldřich Bureš, Centrum bezpečnostních studií Metropolitní univerzity Praha | 4:39 | [07:18:30](https://croaod.cz/download/audiolog/plus/2026/11/25/07.mp3#t=1110,1126) |
+
+V podvečerních Hlavních zprávách se moderátor v čase 10:07–10:23 archivní nahrávky na ranní výrok Věry Jourové odvolává v otázce Ondřeji Knotkovi. Rozhovor s Jourovou je doložen v ranní hodině. [Termín, role, poslechová okna a kontrolní součet](../data/research/airtime/plus-hoste-2026-11-25.json)

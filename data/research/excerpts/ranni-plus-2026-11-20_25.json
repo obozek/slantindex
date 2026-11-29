@@ -178,7 +178,7 @@
             761,
             768
           ],
-          "matchedCoreSeconds": 328
+          "matchedCoreSeconds": 352
         },
         {
           "kind": "sequential_interview",
@@ -212,7 +212,44 @@
             "windowSeconds": 8,
             "threshold": 0.45,
             "probes": 152,
-            "matchedProbes": 148,
+            "matchedProbes": 152,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 768,
+                "aircheckStart": 496.6,
+                "aircheckEnd": 1264.6,
+                "offsetSeconds": 496.6,
+                "probes": 96,
+                "minSimilarity": 0.696
+              },
+              {
+                "referenceStart": 768,
+                "referenceEnd": 1211,
+                "aircheckStart": 2028.3,
+                "aircheckEnd": 2471.3,
+                "offsetSeconds": 1260.3,
+                "probes": 56,
+                "minSimilarity": 0.547
+              }
+            ]
+          },
+          "differentDayControl": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/16/07.mp3",
+            "sha256": "13253fb5697e5141c52647383d464d76c960248eb623f98ac66f34ba6fc55345",
+            "audioMatch": {
+              "windowSeconds": 8,
+              "threshold": 0.45,
+              "probes": 152,
+              "matchedProbes": 0,
+              "intervals": []
+            }
+          },
+          "wholeHourScan": {
+            "windowSeconds": 8,
+            "threshold": 0.45,
+            "probes": 152,
+            "matchedProbes": 152,
             "intervals": [
               {
                 "referenceStart": 0,
@@ -222,6 +259,33 @@
                 "offsetSeconds": 496.6,
                 "probes": 64,
                 "minSimilarity": 0.696
+              },
+              {
+                "referenceStart": 512,
+                "referenceEnd": 520,
+                "aircheckStart": 2055.8,
+                "aircheckEnd": 2063.8,
+                "offsetSeconds": 1543.8,
+                "probes": 1,
+                "minSimilarity": 0.992
+              },
+              {
+                "referenceStart": 520,
+                "referenceEnd": 528,
+                "aircheckStart": 1016.6,
+                "aircheckEnd": 1024.6,
+                "offsetSeconds": 496.6,
+                "probes": 1,
+                "minSimilarity": 0.787
+              },
+              {
+                "referenceStart": 528,
+                "referenceEnd": 536,
+                "aircheckStart": 2070.7,
+                "aircheckEnd": 2078.7,
+                "offsetSeconds": 1542.7,
+                "probes": 1,
+                "minSimilarity": 0.828
               },
               {
                 "referenceStart": 536,
@@ -242,6 +306,15 @@
                 "minSimilarity": 0.648
               },
               {
+                "referenceStart": 800,
+                "referenceEnd": 808,
+                "aircheckStart": 1013.2,
+                "aircheckEnd": 1021.2,
+                "offsetSeconds": 213.2,
+                "probes": 1,
+                "minSimilarity": 0.764
+              },
+              {
                 "referenceStart": 808,
                 "referenceEnd": 1211,
                 "aircheckStart": 2068.3,
@@ -250,57 +323,99 @@
                 "probes": 51,
                 "minSimilarity": 0.547
               }
-            ]
+            ],
+            "referenceSha256": "d481d2502c92fc3539aa57f3355f1da0ac915d5ec3cb77f8dfcf38a9de369abe",
+            "aircheckSha256": "851117fc5e6e8e1c3e519b0d9912724e34214ba49852eba8763505a57ec34884"
           },
-          "rejectedIntervals": [
+          "partitionScans": [
             {
-              "referenceStart": 512,
-              "referenceEnd": 520,
-              "aircheckStart": 2055.8,
-              "aircheckEnd": 2063.8,
-              "offsetSeconds": 1543.8,
-              "probes": 1,
-              "minSimilarity": 0.992
+              "hourRange": [
+                0,
+                1800
+              ],
+              "scan": {
+                "windowSeconds": 8,
+                "threshold": 0.45,
+                "probes": 152,
+                "matchedProbes": 100,
+                "intervals": [
+                  {
+                    "referenceStart": 0,
+                    "referenceEnd": 768,
+                    "aircheckStart": 496.6,
+                    "aircheckEnd": 1264.6,
+                    "offsetSeconds": 496.6,
+                    "probes": 96,
+                    "minSimilarity": 0.696
+                  },
+                  {
+                    "referenceStart": 792,
+                    "referenceEnd": 808,
+                    "aircheckStart": 1005.2,
+                    "aircheckEnd": 1021.2,
+                    "offsetSeconds": 213.2,
+                    "probes": 2,
+                    "minSimilarity": 0.574
+                  },
+                  {
+                    "referenceStart": 808,
+                    "referenceEnd": 824,
+                    "aircheckStart": 1022.2,
+                    "aircheckEnd": 1038.2,
+                    "offsetSeconds": 214.2,
+                    "probes": 2,
+                    "minSimilarity": 0.595
+                  }
+                ],
+                "referenceSha256": "d481d2502c92fc3539aa57f3355f1da0ac915d5ec3cb77f8dfcf38a9de369abe",
+                "aircheckSha256": "959d2fc1bd63e23b7dfedc3d4d9592367a0e9ac77ae722b55664e00d55e4aa1c"
+              }
             },
             {
-              "referenceStart": 520,
-              "referenceEnd": 528,
-              "aircheckStart": 1016.6,
-              "aircheckEnd": 1024.6,
-              "offsetSeconds": 496.6,
-              "probes": 1,
-              "minSimilarity": 0.787
-            },
-            {
-              "referenceStart": 528,
-              "referenceEnd": 536,
-              "aircheckStart": 2070.7,
-              "aircheckEnd": 2078.7,
-              "offsetSeconds": 1542.7,
-              "probes": 1,
-              "minSimilarity": 0.828
-            },
-            {
-              "referenceStart": 800,
-              "referenceEnd": 808,
-              "aircheckStart": 1013.2,
-              "aircheckEnd": 1021.2,
-              "offsetSeconds": 213.2,
-              "probes": 1,
-              "minSimilarity": 0.764
+              "hourRange": [
+                1800,
+                3600
+              ],
+              "scan": {
+                "windowSeconds": 8,
+                "threshold": 0.45,
+                "probes": 152,
+                "matchedProbes": 60,
+                "intervals": [
+                  {
+                    "referenceStart": 512,
+                    "referenceEnd": 528,
+                    "aircheckStart": 255.8,
+                    "aircheckEnd": 271.8,
+                    "offsetSeconds": -256.2,
+                    "probes": 2,
+                    "minSimilarity": 0.454
+                  },
+                  {
+                    "referenceStart": 528,
+                    "referenceEnd": 544,
+                    "aircheckStart": 270.7,
+                    "aircheckEnd": 286.7,
+                    "offsetSeconds": -257.3,
+                    "probes": 2,
+                    "minSimilarity": 0.517
+                  },
+                  {
+                    "referenceStart": 768,
+                    "referenceEnd": 1211,
+                    "aircheckStart": 228.3,
+                    "aircheckEnd": 671.3,
+                    "offsetSeconds": -539.7,
+                    "probes": 56,
+                    "minSimilarity": 0.547
+                  }
+                ],
+                "referenceSha256": "d481d2502c92fc3539aa57f3355f1da0ac915d5ec3cb77f8dfcf38a9de369abe",
+                "aircheckSha256": "d2dd953c4f4c3f8533ea7a1136454410e8141cb432fe9bea4737816c9d57801a"
+              }
             }
           ],
-          "differentDayControl": {
-            "url": "https://croaod.cz/download/audiolog/plus/2026/11/16/07.mp3",
-            "sha256": "13253fb5697e5141c52647383d464d76c960248eb623f98ac66f34ba6fc55345",
-            "audioMatch": {
-              "windowSeconds": 8,
-              "threshold": 0.45,
-              "probes": 152,
-              "matchedProbes": 0,
-              "intervals": []
-            }
-          }
+          "partitionMethod": "V celé hodině se některé pasáže opakují. Pořadí výskytů ověřují dvě samostatná vyhledání téhož archivního klipu v první a druhé půlhodině. Podle sousedních sond má souvislý první výskyt posun +496,6 s do sekundy 768 a pokračování +1 260,3 s od této sekundy. audioMatch převádí dvě souvislé shody zpět na časovou osu celé hodiny. Soubor půlhodiny vznikne příkazem ffmpeg -ss START -i hodina.mp3 -t 1800 -ac 1 -ar 16000 pulhodina.wav, kde START je 0 nebo 1800."
         },
         {
           "kind": "other_hour",

@@ -1,0 +1,287 @@
+{
+  "station": "cro-plus",
+  "method": "Podvečerní vydání z 25.–27. listopadu. Seznam na kartě vydání porovnán s představením i rozloučením v českém zvuku, vyhledanými místními přepisy celého pořadu a krátkých pasáží. Každé okno je v sekundách od začátku samostatného MP3. Čas uvnitř zahrnuje otázky moderátora. Role je vázaná na konkrétní představení.",
+  "comparison": "scripts/compare_audio.py vydani.mp3 hodina.mp3 --scan --summary-json 0.55. Kladná dvojice používá hodinu Plusu od 18:00. Záporná kontrola používá stejný referenční soubor proti 18. hodině 18. listopadu.",
+  "blocks": [
+    {
+      "date": "2026-11-25",
+      "slotId": 21383772,
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/upravy-podpory-v-nezamestnanosti-zmeny-financovani",
+      "creditSource": "https://radiozurnal.rozhlas.cz/upravy-podpory-v-nezamestnanosti-zmeny-financovani-verejnopravnich-medii-svoboda-9659034",
+      "recording": {
+        "url": "https://croaod.cz/download/0d273c16-9531-4cdf-8ca1-4522b4bfcf73.mp3",
+        "sha256": "d099b2707508536cad73a1282cecbeefb31993cacd7fc82fdb484513a290f0fb"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/25/18.mp3",
+        "sha256": "94e5df6aba5f9a42c1d61c9d6172ca22e783c6b0c5445de9cf4a8cfd1a82c2f4"
+      },
+      "audioMatch": {
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 148,
+        "matchedProbes": 148,
+        "intervals": [
+          {
+            "referenceStart": 0,
+            "referenceEnd": 1177,
+            "aircheckStart": 620.7,
+            "aircheckEnd": 1797.7,
+            "offsetSeconds": 620.7,
+            "probes": 148,
+            "minSimilarity": 0.615
+          }
+        ]
+      },
+      "differentDayControl": {
+        "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/18/18.mp3",
+        "sha256": "c87e462a229b98dfc8cc395bc970b13882a5647c03341cc7724453a71b6d7d50",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 148,
+        "matchedProbes": 0,
+        "intervals": []
+      },
+      "appearances": [
+        {
+          "name": "Aleš Juchelka",
+          "capacity": "(ANO), ministr práce a sociálních věcí",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            43,
+            52
+          ],
+          "exitCue": [
+            550,
+            557
+          ],
+          "listed": true
+        },
+        {
+          "name": "Ondřej Knotek",
+          "capacity": "(ANO), europoslanec",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            599,
+            607
+          ],
+          "exitCue": [
+            837,
+            850
+          ],
+          "listed": true,
+          "appearanceNote": "Moderátor v otázce odkazuje na vyjádření Věry Jourové z ranního vysílání. Odpovídá Ondřej Knotek."
+        },
+        {
+          "name": "Tomáš Nahodil",
+          "capacity": "advokát a publicista, odborník na ústavní a správní právo",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            917,
+            924
+          ],
+          "exitCue": [
+            1158,
+            1167
+          ],
+          "listed": true
+        }
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "slotId": 21383884,
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v",
+      "creditSource": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312",
+      "recording": {
+        "url": "https://croaod.cz/download/4fa8bd22-df66-44f2-820a-a48cf112f868.mp3",
+        "sha256": "db7566f182d97eb6eff40afb4026323faf2e7050ec15a56d39687845ec043074"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/26/18.mp3",
+        "sha256": "2626d42f8deb7afdd93be7223e3194e6f7057c3d273948d57722f5f77e237239"
+      },
+      "audioMatch": {
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 142,
+        "matchedProbes": 142,
+        "intervals": [
+          {
+            "referenceStart": 0,
+            "referenceEnd": 1133,
+            "aircheckStart": 663.3,
+            "aircheckEnd": 1796.3,
+            "offsetSeconds": 663.3,
+            "probes": 142,
+            "minSimilarity": 0.821
+          }
+        ]
+      },
+      "differentDayControl": {
+        "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/18/18.mp3",
+        "sha256": "c87e462a229b98dfc8cc395bc970b13882a5647c03341cc7724453a71b6d7d50",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 142,
+        "matchedProbes": 0,
+        "intervals": []
+      },
+      "appearances": [
+        {
+          "name": "Petra Sýkorová",
+          "capacity": "meteoroložka z Českého hydrometeorologického ústavu",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            57,
+            65
+          ],
+          "exitCue": [
+            153,
+            162
+          ],
+          "listed": true
+        },
+        {
+          "name": "Jan Rýdl",
+          "capacity": "mluvčí Ředitelství silnic a dálnic",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            161,
+            169
+          ],
+          "exitCue": [
+            403,
+            411
+          ],
+          "listed": true
+        },
+        {
+          "name": "Filip Rožánek",
+          "capacity": "mediální analytik",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            452,
+            462
+          ],
+          "exitCue": [
+            763,
+            770
+          ],
+          "listed": true
+        },
+        {
+          "name": "Štěpán Filípek",
+          "capacity": "hlavní reportér Deníku Sport",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            793,
+            801
+          ],
+          "exitCue": [
+            1119,
+            1127
+          ],
+          "listed": true
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "slotId": 21383997,
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai",
+      "creditSource": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620",
+      "recording": {
+        "url": "https://croaod.cz/download/b435e97f-04e7-4261-8268-d3c01c8c36df.mp3",
+        "sha256": "c84d20932e22e61d960532619391b4eb020c6188f65f96f6bd025bcb81bdedaf"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/18.mp3",
+        "sha256": "ee073939bc9bcfead62eebb35f9c1c5a40ccdf902e4d7608221502ed3b395890"
+      },
+      "audioMatch": {
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 149,
+        "matchedProbes": 149,
+        "intervals": [
+          {
+            "referenceStart": 0,
+            "referenceEnd": 1188,
+            "aircheckStart": 609.6,
+            "aircheckEnd": 1797.6,
+            "offsetSeconds": 609.6,
+            "probes": 149,
+            "minSimilarity": 0.586
+          }
+        ]
+      },
+      "differentDayControl": {
+        "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/18/18.mp3",
+        "sha256": "c87e462a229b98dfc8cc395bc970b13882a5647c03341cc7724453a71b6d7d50",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 149,
+        "matchedProbes": 0,
+        "intervals": []
+      },
+      "appearances": [
+        {
+          "name": "Tomáš Holub",
+          "capacity": "z Centra veřejných financí při Institutu ekonomických studií Fakulty sociálních věd Univerzity Karlovy",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            58,
+            68
+          ],
+          "exitCue": [
+            430,
+            444
+          ],
+          "listed": true
+        },
+        {
+          "name": "Jakub Janovský",
+          "capacity": "spolupracovník blogu Oryx, který mapuje situaci na ukrajinských bojištích",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            469,
+            479
+          ],
+          "exitCue": [
+            837,
+            849
+          ],
+          "listed": true
+        },
+        {
+          "name": "Jan Růžička",
+          "capacity": "autor projektu cosepece.cz",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            879,
+            893
+          ],
+          "exitCue": [
+            1178,
+            1187
+          ],
+          "listed": true
+        }
+      ]
+    }
+  ]
+}
