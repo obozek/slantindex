@@ -66,6 +66,12 @@ class ResearchBundleTests(unittest.TestCase):
             path.write_text(json.dumps(bundle))
             with self.assertRaisesRegex(ValueError, "Unknown excerpt segment aircheck"):
                 observed_excerpts(directory, day, day)
+            segment["aircheckSlotId"] = 48
+            second["scheduledStart"] = "2026-11-05T09:10:00"
+            path.write_text(json.dumps(bundle))
+            with self.assertRaisesRegex(ValueError, "UTC offset"):
+                observed_excerpts(directory, day, day)
+            second["scheduledStart"] += "+01:00"
             del segment["aircheckSlotId"]
             segment["matchedCoreSeconds"] += 1
             path.write_text(json.dumps(bundle))

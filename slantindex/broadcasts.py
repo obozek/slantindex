@@ -206,7 +206,7 @@ def observed_excerpts(directory, first, last):
             for part in [air] + [item for item in row["airchecks"] if item["kind"] == "additional_part"]:
                 slot = part["slotId"]
                 require(type(slot) is int and slot > 0 and slot not in stations
-                        and datetime.fromisoformat(part["scheduledStart"]).astimezone(PRAGUE).date() == day
+                        and datetime.fromtimestamp(timestamp(part["scheduledStart"]), PRAGUE).date() == day
                         and part["scheduleSource"] == source_url(day), "Invalid excerpt schedule")
                 stations[slot] = part
             source = urlsplit(row["source"])
