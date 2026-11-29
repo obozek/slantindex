@@ -84,6 +84,14 @@ class ResearchBundleTests(unittest.TestCase):
             self.assertEqual([c["kind"] for c in cues["clip"]["creditCues"]], ["capacity", "reader", "reader"])
             self.assertEqual(cues["clip"]["editionWindows"], [[100, 115], [117, 120]])
             self.assertNotIn("Private", json.dumps(cues))
+            self.assertNotIn("authorRole", cues["clip"])
+            role = {"role": "external_commentator", "source": "https://example.org/editorial-role"}
+            path.write_text(json.dumps({"show": "Fixture", "editions": [edition],
+                                        "authorRoles": {clip["author"]: role}}))
+            _, sourced = clip_credits(record, path.parent, {})
+            self.assertEqual(sourced["clip"]["authorRole"], role)
+            self.assertEqual(sourced["clip"]["creditCues"], cues["clip"]["creditCues"])
+            self.assertNotIn("Private", json.dumps(sourced))
             record["date"] = "2026-11-06"
             with self.assertRaisesRegex(ValueError, "Mismatched clip edition"):
                 clip_credits(record, path.parent, {})

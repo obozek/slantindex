@@ -45,6 +45,8 @@ CREATE TABLE interview_measurement(airing INTEGER NOT NULL, ordinal INTEGER NOT 
 CREATE TABLE clip(recording TEXT NOT NULL REFERENCES recording(source), source TEXT NOT NULL,
                   topic TEXT NOT NULL, archive_seconds INTEGER NOT NULL CHECK(archive_seconds > 0),
                   PRIMARY KEY(recording, source));
+CREATE TABLE clip_author_role(recording TEXT NOT NULL, source TEXT NOT NULL, role TEXT NOT NULL, evidence TEXT NOT NULL,
+                              PRIMARY KEY(recording, source), FOREIGN KEY(recording, source) REFERENCES clip(recording, source));
 CREATE TABLE clip_interval(recording TEXT NOT NULL, source TEXT NOT NULL, start_second REAL NOT NULL, end_second REAL NOT NULL,
                            PRIMARY KEY(recording, source, start_second),
                            FOREIGN KEY(recording, source) REFERENCES clip(recording,source));
@@ -108,6 +110,9 @@ def populate(db, data):
         db.executemany("INSERT INTO clip VALUES(?,?,?,?)", [
             (ep["source"], clip["source"], clip["topic"], clip["archiveSeconds"]) for clip in ep.get("clips", [])])
         for clip in ep.get("clips", []):
+            if "authorRole" in clip:
+                db.execute("INSERT INTO clip_author_role VALUES(?,?,?,?)",
+                           (ep["source"], clip["source"], clip["authorRole"]["role"], clip["authorRole"]["source"]))
             db.executemany("INSERT INTO clip_interval VALUES(?,?,?,?)", [
                 (ep["source"], clip["source"], *w) for w in clip.get("editionWindows", [])])
             db.executemany("INSERT INTO clip_credit VALUES(?,?,?,?,?,?,?,?)", [

@@ -105,8 +105,8 @@ def clip_credits(record, directory, bundles):
         bundle = json.loads((directory / name).read_text())
         editions = {e["source"]: e for e in bundle["editions"]}
         require(len(editions) == len(bundle["editions"]), "Duplicate edition in clip evidence")
-        bundles[name] = (bundle["show"], editions)
-    show, editions = bundles[name]
+        bundles[name] = (bundle["show"], editions, bundle.get("authorRoles", {}))
+    show, editions, author_roles = bundles[name]
     edition = editions.get(record["source"])
     require(show == record["show"] and edition and edition["date"] == record["date"], "Mismatched clip edition")
     audio = checked_audio(edition["audio"])
@@ -138,6 +138,13 @@ def clip_credits(record, directory, bundles):
                 windows.append([a, b])
         result[clip["source"]] = dict(creditCues=[{"kind": kind, "window": w} for kind, w in cues],
                                       editionWindows=windows)
+        author_role = author_roles.get(clip.get("author"))
+        if author_role is not None:
+            role, source = author_role["role"], author_role["source"]
+            target = urlsplit(source)
+            require(role in {"station_commentator", "external_commentator"} and target.scheme == "https"
+                    and target.hostname, "Invalid commentary author role evidence")
+            result[clip["source"]]["authorRole"] = dict(role=role, source=source)
     require(set(result) == {c["source"] for c in record["clips"]}, "Clip list differs from credit evidence")
     return audio, result
 
@@ -243,7 +250,7 @@ def excerpt_aircheck_windows(matches, start, end):
     return merged
 
 
-STATION_KINDS = {"external_interview", "interview", "excerpt", "station_correspondent", "station_reporter",
+STATION_KINDS = {"external_interview", "interview", "excerpt", "press_review", "station_correspondent", "station_reporter",
                  "station_commentary", "station_book_review", "station_collaborator", "station_analyst", "station_report"}
 
 

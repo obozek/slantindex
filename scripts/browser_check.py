@@ -1,6 +1,7 @@
 """Exercise the compiled site in Chromium at desktop and mobile sizes."""
 import argparse
 import json
+import re
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -127,6 +128,21 @@ def main():
                             "href", f"{recording['creditAudio']['url']}#t={start:g},{end:g}")
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
                 if mode == "observed":
+                    if data.get("stationCues"):
+                        hour = data["stationCues"][0]
+                        page.goto(base + "/porady/")
+                        page.get_by_role("link", name="Přejít na příspěvky v hodinových záznamech").click()
+                        section = page.locator("#hodinove-zaznamy")
+                        expect(section.locator("details")).to_have_count(len(data["stationCues"]))
+                        disclosure = section.locator("details").first
+                        disclosure.locator("summary").focus()
+                        page.keyboard.press("Enter")
+                        expect(disclosure).to_have_js_property("open", True)
+                        cue = hour["segments"][0]
+                        for key, label in (("intro", "Začátek"), ("exit", "Závěr")):
+                            start, end = cue[key]
+                            expect(disclosure.get_by_role("link", name=re.compile("^" + label)).first).to_have_attribute(
+                                "href", f"{hour['audio']['url']}#t={start},{end}")
                     if any(ep["organizations"] for ep in data["broadcasts"]):
                         page.goto(base + "/porady/#organizace")
                         query = page.get_by_role("searchbox", name="Hledat podle názvu organizace")

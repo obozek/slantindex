@@ -16,7 +16,7 @@ const stationHour = new Intl.DateTimeFormat("cs-CZ", {hour:"2-digit", timeZone:"
 const interviewRoles:Record<string,string> = {external_guest:"Externí host", station_reporter:"Reportér ČRo", station_analyst:"Analytik ČRo", station_commentator:"Komentátor ČRo", station_correspondent:"Zpravodaj ČRo", former_station_correspondent:"Bývalý zpravodaj ČRo", station_collaborator:"Spolupráce s ČRo", concert_presenter:"Moderátor koncertu"};
 const stationKinds:Record<string,string> = {
   interview:"Rozhovor", external_interview:"Rozhovor s externím hostem", joint_interview:"Společný rozhovor",
-  excerpt:"Převzatý výrok", station_correspondent:"Vstup zpravodaje", station_reporter:"Vstup reportéra",
+  excerpt:"Ukázka nebo převzatý výrok", press_review:"Přehled tisku", station_correspondent:"Vstup zpravodaje", station_reporter:"Vstup reportéra",
   station_commentary:"Redakční komentář", station_book_review:"Knižní recenze", station_collaborator:"Spolupráce s ČRo",
   station_analyst:"Vstup analytika ČRo", station_report:"Reportáž"
 };
@@ -40,6 +40,7 @@ const episodeId = (ep: typeof data.broadcasts[number]) => "dil-" + ep.slots[0].i
 {ep.organizations.length > 0 && <p>Doložené organizace: {ep.organizations.map((name, i) => <>{i > 0 && ", "}<a href={"#org-"+anchor(name)}>{name}</a></>)}.</p>}
 {ep.clips && ep.clips.length > 0 && <><p><strong>Samostatně dostupné komentáře</strong><br/>Čas označuje délku souboru v archivu. Od délky příspěvku v konkrétním vysílání se může lišit.</p>
 <ul>{ep.clips.map(clip => <li><a href={clip.source}>{clip.topic} ↗</a> · {Math.floor(clip.archiveSeconds / 60)}:{String(clip.archiveSeconds % 60).padStart(2, "0")}
+{clip.authorRole && <> · <a href={clip.authorRole.source}>{clip.authorRole.role === "station_commentator" ? "Autor z redakce ČRo" : "Externí autor komentáře"} · zdroj</a></>}
 {ep.creditAudio && creditLinks(clip.creditCues ?? []).map(c => <> · <a href={ep.creditAudio!.url + "#t=" + c.fragment}>{c.label} {cueTime(c.window[0])}–{cueTime(c.window[1])}</a></>)}
 {ep.creditAudio && !!clip.editionWindows?.length && <details><summary>Ověřené úseky komentáře v pořadu</summary>
 <ul>{clip.editionWindows.map(w => <li><a href={ep.creditAudio!.url + "#t=" + w.join(",")}>{cueTime(w[0])}–{cueTime(w[1])}</a></li>)}</ul></details>}</li>)}</ul></>}

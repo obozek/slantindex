@@ -69,3 +69,5 @@ python scripts/check_summary.py site/dist --research-dir ../slantindex/data/rese
 ```
 
 Direct station-hour evidence is available under `stationCues` in the observed release. Each airing has its scheduled start, daily programme, original ČRo Plus hour, SHA-256 and paired windows in seconds from the start of that hour. The summary counts airings and contributions. SQLite exposes `station_hour` and `station_cue`. Named participants and role sources stay in the research bundle. These observation counts are independent of credited minutes.
+
+A commentary link can carry an optional `authorRole` with the documented editorial relationship of its author and the supporting URL. The author can have a separate reader on air. For each edition–clip pair, `clipAuthorRoles` in the summary counts the author once, including an `undocumented` count. The SQLite table `clip_author_role` contains only sourced relationships. These fields do not allocate airtime or enter either score.
