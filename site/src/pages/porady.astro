@@ -16,7 +16,7 @@ const episodeId = (ep: typeof data.broadcasts[number]) => "dil-" + ep.slots[0].i
 <nav aria-label="Pořady">{shows.map(([show, episodes]) => <a href={"#"+anchor(show)}>{show} ({episodes.length})</a>)}</nav>
 {shows.map(([show, episodes]) => <section id={anchor(show)}><h2>{show}</h2>
 {episodes.map(ep => <details id={episodeId(ep)}><summary><time>{dateText(ep.slots[0].start)}</time> · {ep.topic}</summary>
-<p><a href={ep.source}>Nahrávka ČRo ↗</a> · Archiv zveřejněn {dateText(ep.date)}. {ep.creditSource && <a href={ep.creditSource}>Hosté a jejich role podle ČRo ↗</a>}</p>
+<p><a href={ep.source}>Nahrávka ČRo ↗</a> · Archiv zveřejněn {dateText(ep.date)}. {ep.listedGuestCount !== undefined && <>Počet hostů podle ČRo je {ep.listedGuestCount}. </>}{ep.creditSource && <a href={ep.creditSource}>Hosté a jejich role podle ČRo ↗</a>}</p>
 {ep.organizations.length > 0 && <p>Doložené organizace: {ep.organizations.map((name, i) => <>{i > 0 && ", "}<a href={"#org-"+anchor(name)}>{name}</a></>)}.</p>}
 {ep.clips && ep.clips.length > 0 && <><p><strong>Samostatně dostupné komentáře</strong><br/>Čas označuje délku souboru v archivu. Od délky příspěvku v konkrétním vysílání se může lišit.</p>
 <ul>{ep.clips.map(clip => <li><a href={clip.source}>{clip.topic} ↗</a> · {Math.floor(clip.archiveSeconds / 60)}:{String(clip.archiveSeconds % 60).padStart(2, "0")}</li>)}</ul></>}

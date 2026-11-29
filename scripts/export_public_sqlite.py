@@ -12,7 +12,8 @@ SCHEMA = """
 CREATE TABLE edition(version INTEGER NOT NULL, mode TEXT NOT NULL, station TEXT NOT NULL,
                      first TEXT NOT NULL, last TEXT NOT NULL);
 CREATE TABLE day(date TEXT PRIMARY KEY, available INTEGER NOT NULL, slots INTEGER, source TEXT);
-CREATE TABLE recording(source TEXT PRIMARY KEY, show TEXT NOT NULL, published TEXT NOT NULL, topic TEXT NOT NULL, credit_source TEXT);
+CREATE TABLE recording(source TEXT PRIMARY KEY, show TEXT NOT NULL, published TEXT NOT NULL, topic TEXT NOT NULL, credit_source TEXT,
+                       listed_guest_count INTEGER CHECK(listed_guest_count >= 0));
 CREATE TABLE airing(id INTEGER PRIMARY KEY, recording TEXT NOT NULL REFERENCES recording(source),
                     start TEXT NOT NULL, end TEXT NOT NULL, repeat INTEGER NOT NULL, schedule TEXT NOT NULL);
 CREATE TABLE clip(recording TEXT NOT NULL REFERENCES recording(source), source TEXT NOT NULL,
@@ -46,7 +47,8 @@ def populate(db, data):
     db.executemany("INSERT INTO day VALUES(?,?,?,?)",
                    [(d["date"], d["available"], d.get("slots"), d["source"]) for d in data["days"]])
     for ep in data["broadcasts"]:
-        db.execute("INSERT INTO recording VALUES(?,?,?,?,?)", (ep["source"], ep["show"], ep["date"], ep["topic"], ep.get("creditSource")))
+        db.execute("INSERT INTO recording VALUES(?,?,?,?,?,?)",
+                   (ep["source"], ep["show"], ep["date"], ep["topic"], ep.get("creditSource"), ep.get("listedGuestCount")))
         db.executemany("INSERT INTO airing VALUES(?,?,?,?,?,?)",
                        [(s["id"], ep["source"], s["start"], s["end"], s["repeat"], s["source"]) for s in ep["slots"]])
         db.executemany("INSERT INTO clip VALUES(?,?,?,?)", [

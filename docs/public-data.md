@@ -16,6 +16,8 @@ curl -fsS "$SITE/summary.json" | jq '{mode, period, axes, matched, auditedSample
 curl -fsS "$SITE/data.json" | jq '.broadcasts[] | select(.show == "Interview Plus") | {topic, recording: .source, airings: [.slots[] | {start, end, repeat, schedule: .source}]}'
 ```
 
+When a recording has a sourced guest list, `broadcasts[].listedGuestCount` and SQLite `recording.listed_guest_count` give the number listed for that recording, including station contributors. An omitted field (SQL NULL) means the list has not been recorded. Distinct people across recordings and credited airtime require separate evidence.
+
 An organization's appearance count measures appearances in a documented capacity. A policy citation alone supplies no airtime. Pending proposals never fill a missing index. See [methodology](../METHODOLOGY.md) for the threshold and [testing](../TESTING.md) for builds from local inputs.
 
 The same build publishes `/slantindex.sqlite`. The file contains broadcast and organization data from the public release. In a demo, `axis` contains the synthetic dashboard results and the observed recording catalogue is empty. In an observed release, this query gives one row per organization regardless of how many times an episode aired.

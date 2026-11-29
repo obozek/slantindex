@@ -40,6 +40,8 @@ def check(root):
         assert dict(db.execute("SELECT name, score FROM axis")) == {
             axis: row["index"] for axis, row in summary["axes"].items()}
         assert db.execute("SELECT count(*) FROM recording").fetchone()[0] == summary["matched"]["recordings"]
+        assert dict(db.execute("SELECT source, listed_guest_count FROM recording")) == {
+            ep["source"]: ep.get("listedGuestCount") for ep in release["broadcasts"]}
         assert db.execute("SELECT count(*) FROM airing").fetchone()[0] == summary["matched"]["airings"]
         assert db.execute("SELECT count(*) FROM clip").fetchone()[0] == sum(
             len(ep.get("clips", [])) for ep in release["broadcasts"])

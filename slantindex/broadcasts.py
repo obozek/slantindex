@@ -23,6 +23,16 @@ def observed_broadcasts(directory, first, last):
             meta = {key: record[key] for key in ("source", "show", "date", "topic", "organizations")}
             require(all(isinstance(meta[key], str) and meta[key].strip() for key in ("show", "topic")),
                     "Missing broadcast title")
+            if "guestCredits" in record:
+                credits = record["guestCredits"]
+                require(isinstance(credits, list), "Invalid guest list")
+                for credit in credits:
+                    require(isinstance(credit, dict) and all(
+                        isinstance(credit.get(key), str) and credit[key].strip() for key in ("name", "capacity")
+                    ), "Missing guest name or capacity")
+                names = {credit["name"].strip() for credit in credits}
+                require(len(names) == len(credits), "Duplicate guest credit")
+                meta["listedGuestCount"] = len(names)
             if "clips" in record:
                 clips = []
                 for clip in record["clips"]:

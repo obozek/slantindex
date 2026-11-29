@@ -18,6 +18,7 @@ class ResearchBundleTests(unittest.TestCase):
             (bundle / "broadcasts").mkdir()
             entry = {"source": "https://plus.rozhlas.cz/test-recording", "date": "2026-11-05",
                      "show": "Test", "topic": "Fixture", "organizations": [],
+                     "guestCredits": [{"name": "Fixture guest", "capacity": "Fixture capacity"}],
                      "clips": [{"topic": "Excerpt", "source": "https://plus.rozhlas.cz/test-clip",
                                 "archiveSeconds": 77, "internalNote": "private fixture"}],
                      "slots": [{"id": 1, "start": "2026-11-05T12:00:00+01:00",
@@ -27,6 +28,9 @@ class ResearchBundleTests(unittest.TestCase):
             self.assertEqual([ep["source"] for ep in release["broadcasts"]], [entry["source"]])
             self.assertEqual(release["broadcasts"][0]["clips"], [
                 {"topic": "Excerpt", "source": "https://plus.rozhlas.cz/test-clip", "archiveSeconds": 77}])
+            self.assertEqual(release["broadcasts"][0]["listedGuestCount"], 1)
+            self.assertNotIn("Fixture guest", json.dumps(release["broadcasts"]))
+            self.assertNotIn("Fixture capacity", json.dumps(release["broadcasts"]))
             self.assertEqual(release["institutions"], [])
             self.assertEqual(release["positionSources"], [])
             self.assertEqual(release["airtime"], [])
