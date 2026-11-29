@@ -56,8 +56,11 @@ def check(root):
                 for i, pair in enumerate(slot.get("interviewCues", {}).get("windows", []), 1)]
         assert sorted(cues) == db.execute("SELECT * FROM interview_cue ORDER BY airing, ordinal").fetchall()
         assert summary["interviewCues"] == {"airings": len({cue[0] for cue in cues}), "interviews": len(cues)}
-        assert db.execute("SELECT count(*) FROM clip").fetchone()[0] == sum(
-            len(ep.get("clips", [])) for ep in release["broadcasts"])
+        archive_clips = [(ep["source"], c["source"], c["topic"], c["archiveSeconds"])
+                         for ep in release["broadcasts"] for c in ep.get("clips", [])]
+        assert sorted(archive_clips) == db.execute("SELECT * FROM clip ORDER BY recording, source").fetchall()
+        assert summary["archiveClips"] == dict(editions=len({c[0] for c in archive_clips}), links=len(archive_clips),
+                                               recordings=len({c[1] for c in archive_clips}))
         assert db.execute("SELECT count(*) FROM airtime").fetchone()[0] == len(release["airtime"])
         if audit:
             assert db.execute("SELECT * FROM sample").fetchone() == tuple(

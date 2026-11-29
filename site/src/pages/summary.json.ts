@@ -8,6 +8,8 @@ export function GET() {
     return { index, coverage, reasons };
   }
   const audit = data.researchWindow;
+  const clipLists = data.broadcasts.map(episode => episode.clips ?? []).filter(clips => clips.length);
+  const clipSources = clipLists.flatMap(clips => clips.map(clip => clip.source));
   const cueSets = data.broadcasts.flatMap(ep => ep.slots.flatMap(slot => slot.interviewCues ? [slot.interviewCues] : []));
   return Response.json({
     version: 1,
@@ -20,6 +22,7 @@ export function GET() {
       recordings: data.broadcasts.length,
       airings: data.broadcasts.reduce((count, episode) => count + episode.slots.length, 0),
     },
+    archiveClips: {editions: clipLists.length, links: clipSources.length, recordings: new Set(clipSources).size},
     interviewCues: {airings: cueSets.length, interviews: cueSets.reduce((n, cues) => n + cues.windows.length, 0)},
     excerpts: {recordings: data.excerpts.length, segments: data.excerpts.reduce((n, r) => n + r.segments.length, 0)},
     auditedSample: audit ? {
