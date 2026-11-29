@@ -20,6 +20,10 @@
           "introCue": [
             539,
             549
+          ],
+          "exitCue": [
+            1218,
+            1237
           ]
         },
         {
@@ -29,7 +33,28 @@
           "introCue": [
             547,
             558
+          ],
+          "exitCue": [
+            1218,
+            1237
           ]
+        }
+      ],
+      "jointInterviews": [
+        {
+          "participants": [
+            "Radek Vondráček",
+            "Petr Sokol"
+          ],
+          "introCue": [
+            539,
+            558
+          ],
+          "exitCue": [
+            1218,
+            1237
+          ],
+          "note": "Po samostatném představení obou hostů následují střídavé otázky pro oba. Na konci jmenuje oba a společně se loučí. Délka tohoto úseku zahrnuje moderaci. Rozdělení konkrétních replik není změřeno."
         }
       ]
     },
@@ -204,7 +229,25 @@
             1097,
             1107
           ],
-          "roleSource": "https://www.irozhlas.cz/tomas-havlin-7551962"
+          "roleSource": "https://www.irozhlas.cz/tomas-havlin-7551962",
+          "exitCue": [
+            1373,
+            1381
+          ]
+        },
+        {
+          "name": "Tereza Chlubná",
+          "introducedAs": "redaktorka ekonomické redakce ČRo",
+          "appearance": "station_reporter",
+          "introCue": [
+            1441,
+            1446
+          ],
+          "exitCue": [
+            1642,
+            1649
+          ],
+          "roleSource": "https://www.irozhlas.cz/tereza-chlubna-5343735"
         }
       ]
     },
@@ -244,6 +287,35 @@
             1067
           ],
           "roleSource": "https://www.cevro.cz/kontakty-koho-u-nas-potkate/"
+        },
+        {
+          "name": "Martin Balucha",
+          "introducedAs": "redaktor zahraniční redakce ČRo",
+          "appearance": "station_reporter",
+          "introCue": [
+            1263,
+            1270
+          ],
+          "exitCue": [
+            1625,
+            1630
+          ],
+          "roleSource": "https://informace.rozhlas.cz/martin-balucha-5343516"
+        },
+        {
+          "name": "Jiří Kordík",
+          "introducedAs": "redaktor zahraniční redakce ČRo",
+          "appearance": "station_reporter",
+          "introCue": [
+            1653,
+            1660
+          ],
+          "exitCue": [
+            1872,
+            1879
+          ],
+          "roleSource": "https://radiozurnal.rozhlas.cz/jiri-kordik-5981993",
+          "appearanceNote": "Po rozloučení předává moderátorka slovo zprávám. Konec tohoto vstupu leží přibližně 79 sekund po plánovaném konci Odpoledního Plusu."
         }
       ]
     },
@@ -278,7 +350,75 @@
             1000,
             1014
           ],
-          "roleSource": "https://www.irozhlas.cz/jana-karasova-8143996"
+          "roleSource": "https://www.irozhlas.cz/jana-karasova-8143996",
+          "exitCue": [
+            1285,
+            1294
+          ]
+        },
+        {
+          "name": "Ivan Malý",
+          "introducedAs": "autor knižního tipu v rubrice Kniha dne",
+          "appearance": "station_book_review",
+          "introCue": [
+            1447,
+            1454
+          ],
+          "exitCue": [
+            1709,
+            1722
+          ],
+          "roleSource": "https://www.mujrozhlas.cz/kniha-dne/karel-osoha-ondrej-kavalir-na-dosah-labyrint",
+          "archiveMatch": {
+            "source": "https://www.mujrozhlas.cz/rapi/view/episode/45935c5e-fc62-3b03-b446-d4925bc12672",
+            "slotId": 21383988,
+            "scheduledStart": "2026-11-27T16:20:00+01:00",
+            "recording": {
+              "url": "https://croaod.cz/download/7173fd0e-b117-4179-bfda-616b219f1f24.mp3",
+              "sha256": "f942d4fe3b9ce78f1b9a11168ad17f78b97edbb0a027fd4457aebeeaab22a87c"
+            },
+            "audioMatch": {
+              "windowSeconds": 8,
+              "threshold": 0.6,
+              "probes": 39,
+              "matchedProbes": 39,
+              "intervals": [
+                {
+                  "referenceStart": 0,
+                  "referenceEnd": 308,
+                  "aircheckStart": 1412.7,
+                  "aircheckEnd": 1720.7,
+                  "offsetSeconds": 1412.7,
+                  "probes": 39,
+                  "minSimilarity": 0.836
+                }
+              ]
+            },
+            "differentHourControl": {
+              "aircheck": {
+                "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/15.mp3",
+                "sha256": "03ebe699fa87a1ea5d6c9e8824fbf860e9cc2e9d784ca4eb5f57df064c092fe8"
+              },
+              "audioMatch": {
+                "windowSeconds": 8,
+                "threshold": 0.6,
+                "probes": 39,
+                "matchedProbes": 1,
+                "intervals": [
+                  {
+                    "referenceStart": 0,
+                    "referenceEnd": 8,
+                    "aircheckStart": 1232.4,
+                    "aircheckEnd": 1240.4,
+                    "offsetSeconds": 1232.4,
+                    "probes": 1,
+                    "minSimilarity": 0.796
+                  }
+                ]
+              }
+            },
+            "method": "Samostatný soubor rubriky vůči hodině uvedené v tomto bloku a vůči kontrolní 15. hodině. scripts/compare_audio.py --scan --summary-json 0.6. Polootevřené intervaly jsou v sekundách od začátku zvukových souborů."
+          }
         },
         {
           "name": "Adéla Burešová",
@@ -302,7 +442,25 @@
             2271,
             2292
           ],
-          "roleSource": "https://plus.rozhlas.cz/belorusove-ukazali-ze-se-chteji-rezimu-zbavit-v-rusku-se-o-volby-ani-nepokusili-9623166"
+          "roleSource": "https://plus.rozhlas.cz/belorusove-ukazali-ze-se-chteji-rezimu-zbavit-v-rusku-se-o-volby-ani-nepokusili-9623166",
+          "exitCue": [
+            2736,
+            2755
+          ]
+        },
+        {
+          "name": "Bára Vránová",
+          "introducedAs": "zpravodajka ČRo na Slovensku",
+          "appearance": "station_correspondent",
+          "introCue": [
+            3070,
+            3076
+          ],
+          "exitCue": [
+            3277,
+            3284
+          ],
+          "roleSource": "https://www.irozhlas.cz/node/8973915"
         }
       ]
     }

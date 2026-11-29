@@ -84,9 +84,23 @@ GROUP BY a.id ORDER BY a.start;
 
 ### Hlasy v Odpoledním Plusu 27. listopadu
 
-Ve třech odpoledních hodinách jsme dohledali deset hlasů. Mezi hosty byli redaktor Hospodářských novin Ondřej Houska, bezpečnostní expert Jiří Šedivý a Kryscina Šyjanok z Kanceláře demokratických sil Běloruska v Česku. Pět dalších vystoupení patřilo komentátorům a zpravodajům ČRo. U každého je k dispozici čas představení v původním zvuku.
+Ve třech odpoledních hodinách jsme dohledali patnáct jmenovaných hlasů. Mezi hosty byli redaktor Hospodářských novin Ondřej Houska, bezpečnostní expert Jiří Šedivý a Kryscina Šyjanok z Kanceláře demokratických sil Běloruska v Česku. Deset vystoupení patřilo členům redakce a autorovi knižního tipu. U každého je k dispozici čas představení v původním zvuku.
 
-Radek Vondráček (ANO) a Petr Sokol (ODS) byli hosty Ranního Plusu. Ve 14. hodině odvysílala moderátorka vybrané části jejich ranních odpovědí před rozhovorem s Ondřejem Houskou. U každého politika bylo ověřeno pět vzájemně se nepřekrývajících osmivteřinových vzorků shodných s ranní hodinou. Prokazují tedy nejméně 40 sekund převzatého zvuku na osobu. Oba sestřihy mají více časových posunů. Jejich celé délky a zbývající hosté bloku vyžadují další kontrolu.
+Radek Vondráček (ANO) a Petr Sokol (ODS) byli hosty Ranního Plusu. Ve 14. hodině odvysílala moderátorka vybrané části jejich ranních odpovědí před rozhovorem s Ondřejem Houskou. U každého politika bylo ověřeno pět vzájemně se nepřekrývajících osmivteřinových vzorků shodných s ranní hodinou. Prokazují tedy nejméně 40 sekund převzatého zvuku na osobu. Oba sestřihy mají více časových posunů. V původní ranní hodině jsme dohledali společné rozloučení v čase 20:18–20:37. Od konce představení druhého hosta do začátku rozloučení trvá společná diskuse 11 minut včetně otázek. Rozdělení jednotlivých replik mezi hosty zůstává otevřené.
+
+V odpoledních hodinách jsou nově dohledaná obě poslechová okna u pěti redakčních vstupů. V časech od začátku jednotlivých hodin je lze přehrát přímo ze zdrojového zvuku.
+
+| Hodina | Kdo vystoupil | Představení | Rozloučení |
+| --- | --- | --- | --- |
+| 14 | Tereza Chlubná, ekonomická redakce | 24:01–24:06 | 27:22–27:29 |
+| 15 | Martin Balucha, zahraniční redakce | 21:03–21:10 | 27:05–27:10 |
+| 15 | Jiří Kordík, zahraniční redakce | 27:33–27:40 | 31:12–31:19 |
+| 16 | Ivan Malý, knižní tip | 24:07–24:14 | 28:29–28:42 |
+| 16 | Bára Vránová, zpravodajka na Slovensku | 51:10–51:16 | 54:37–54:44 |
+
+Zvuk také dokládá konce tří dříve identifikovaných vstupů. Tomáš Havlín se ve 14. hodině loučí v čase 22:53–23:01, Jana Karasová v 16. hodině v čase 21:25–21:34 a Kryscina Šyjanok v čase 45:36–45:55. Rozhovor s Jiřím Kordíkem končí v 15:31 podle hodinové nahrávky. Rozpis uváděl konec magazínu v 15:30.
+
+Rubrika Kniha dne má v programu vlastní termín v 16:20 uvnitř Odpoledního Plusu. V hodinovém zvuku se u všech 39 sond samostatného klipu shodl posun +1 412,7 s, což dokládá vysílání v 16:23:32,7–16:28:40,7. V kontrolní 15. hodině prošla jediná úvodní sonda. Těchto 5 min 8 s zahrnuje celý ověřený úsek rubriky. V měsíčním součtu externích minut se rubrika samostatně nepřičítá. [Samostatná rubrika ČRo](https://www.mujrozhlas.cz/kniha-dne/karel-osoha-ondrej-kavalir-na-dosah-labyrint)
 
 [Zdroje nahrávek, kontrolní součty, poslechová okna a shodné vzorky](../data/research/airtime/plus-hoste-2026-11-27.json). Představení a rozloučení byla vyhledána strojovým přepisem českého zvuku. Jména a role lze ověřit v uvedených úsecích. Pro zopakování porovnání Radka Vondráčka spusťte po stažení obou hodin `python3 scripts/compare_audio.py 14.mp3 08.mp3 --anchors 555 563 571 589 597`. Žádná z těchto časových kontrol sama nemění skóre ani dosud započtené externí minuty.
 
