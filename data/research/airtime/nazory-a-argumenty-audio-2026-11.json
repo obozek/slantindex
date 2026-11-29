@@ -1,7 +1,7 @@
 {
   "show": "Názory a argumenty",
   "station": "cro-plus",
-  "method": "Osmisekundové sondy po osmi sekundách včetně posledního použitelného celočíselného začátku. Každá sonda hledá nejlepší shodu zvlášť ve vydání a v hodinové nahrávce. Interval tvoří sousedící sondy s podobností alespoň 0,45 v obou souborech a s rozpětím posunů nejvýše 0,2 sekundy v každém souboru. Poslední začátek je nejméně 16 sekund po prvním. Polootevřené intervaly v sekundách od začátku souboru. Prázdné intervals znamená, že tento test nedoložil souvislý úsek. Author je kredit v názvu zvukového příspěvku. Pole authorRoles uvádí doložený vztah autora k redakci. Totožnost předčítajícího se samostatně neověřovala.",
+  "method": "Osmisekundové sondy po osmi sekundách včetně posledního použitelného celočíselného začátku. Každá sonda hledá nejlepší shodu zvlášť ve vydání a v hodinové nahrávce. Interval tvoří sousedící sondy s podobností alespoň 0,45 v obou souborech a s rozpětím posunů nejvýše 0,2 sekundy v každém souboru. Poslední začátek je nejméně 16 sekund po prvním. Polootevřené intervaly v sekundách od začátku souboru. Prázdné intervals znamená, že tento test nedoložil souvislý úsek. Author je kredit v názvu zvukového příspěvku. Pole authorRoles uvádí doložený vztah autora k redakci. Pole onAirCredit uvádí profesní označení z ohlášení v daném vydání. speaker a speakerCues dokládají, koho moderátor výslovně představil u mikrofonu, označil jako mluvčího nebo uvedl jako předčítajícího. Časy poslechových oken v onAirCredit a announcement jsou v sekundách od začátku archivního vydání. U ostatních příspěvků hlas zůstává neurčen.",
   "authorRoles": {
     "Luboš Palata": {
       "role": "external_commentator",
@@ -34,6 +34,14 @@
     "Viktor Daněk": {
       "role": "station_commentator",
       "source": "https://informace.rozhlas.cz/ke-zprave-o-stavu-evropske-unie-9648798"
+    },
+    "Kamila Pešeková": {
+      "role": "station_commentator",
+      "source": "https://croaod.cz/download/1ccc8d82-9b87-4a82-b656-f725678352cd.mp3#t=523,529"
+    },
+    "Ondřej Konrád": {
+      "role": "station_commentator",
+      "source": "https://croaod.cz/download/31d8e69d-1e8b-41c8-9f18-13ecf42f66db.mp3#t=786,792"
     }
   },
   "editions": [
@@ -138,7 +146,21 @@
               "probes": 3,
               "minSimilarity": 0.621
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "publicista",
+            "capacityCue": [
+              554,
+              561
+            ],
+            "speaker": "Petr Holub",
+            "speakerCues": [
+              [
+                784,
+                788
+              ]
+            ]
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/250d30f9-e67e-3b89-af3d-e418ea6bb964",
@@ -165,7 +187,14 @@
               "probes": 28,
               "minSimilarity": 0.602
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "Forum 24",
+            "capacityCue": [
+              812,
+              819
+            ]
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/68044e19-022c-3f39-8263-ef7bab9c497e",
@@ -192,7 +221,21 @@
               "probes": 29,
               "minSimilarity": 0.585
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "komentátor Českého rozhlasu",
+            "capacityCue": [
+              1074,
+              1084
+            ],
+            "speaker": "Jan Fingerland",
+            "speakerCues": [
+              [
+                1074,
+                1084
+              ]
+            ]
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/972aae6e-0d34-363a-9f5a-a88e3e42c30b",
@@ -219,7 +262,14 @@
               "probes": 27,
               "minSimilarity": 0.577
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "ekonomická komentátorka serveru Newstream",
+            "capacityCue": [
+              1326,
+              1336
+            ]
+          }
         }
       ],
       "slotId": 21382995,
@@ -263,7 +313,14 @@
               "probes": 33,
               "minSimilarity": 0.577
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "politolog",
+            "capacityCue": [
+              249,
+              260
+            ]
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/b13033f7-1301-3548-a90f-ab68f82c5369",
@@ -290,7 +347,14 @@
               "probes": 29,
               "minSimilarity": 0.565
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "komentátorka Deníku",
+            "capacityCue": [
+              556,
+              562
+            ]
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/291075be-3e58-34a9-9b01-a81f36f481b7",
@@ -317,7 +381,21 @@
               "probes": 28,
               "minSimilarity": 0.888
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "publicista a bývalý velvyslanec ve Francii",
+            "capacityCue": [
+              815,
+              822
+            ],
+            "speaker": "Petr Janyška",
+            "speakerCues": [
+              [
+                815,
+                822
+              ]
+            ]
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/8d01f28f-bb7e-3065-a537-657d293ba4aa",
@@ -344,7 +422,21 @@
               "probes": 33,
               "minSimilarity": 0.818
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "Metropolitní univerzita v Praze",
+            "capacityCue": [
+              1058,
+              1065
+            ],
+            "speaker": "Tereza Němečková",
+            "speakerCues": [
+              [
+                1323,
+                1327
+              ]
+            ]
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/e4b8344d-462b-3307-b805-6c2a98733dc4",
@@ -371,7 +463,14 @@
               "probes": 25,
               "minSimilarity": 0.581
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "publicista",
+            "capacityCue": [
+              1328,
+              1336
+            ]
+          }
         }
       ],
       "slotId": 21383107,
@@ -415,7 +514,14 @@
               "probes": 27,
               "minSimilarity": 0.586
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "komentátorka Rádia Svobodná Evropa a Českého rozhlasu",
+            "capacityCue": [
+              305,
+              317
+            ]
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/eaaf3121-9a00-3ce6-8835-b53880612e2c",
@@ -442,7 +548,14 @@
               "probes": 27,
               "minSimilarity": 0.571
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "komentátor",
+            "capacityCue": [
+              544,
+              549
+            ]
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/94069ca5-ac41-3021-9604-dfcd40eeca20",
@@ -469,7 +582,140 @@
               "probes": 36,
               "minSimilarity": 0.594
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "server Novinky.cz",
+            "capacityCue": [
+              1062,
+              1072
+            ],
+            "speaker": "Alexandr Mitrofanov",
+            "speakerCues": [
+              [
+                1062,
+                1072
+              ]
+            ]
+          }
+        },
+        {
+          "source": "https://plus.rozhlas.cz/ondrej-konrad-senat-sice-neuplny-ale-s-kompletnim-vedenim-9657887",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/3942d07c11f744cfd01d815dae881578.mp3",
+            "sha256": "aaef4da2d049f8f5252423806dfdf9d0be60991a8b2b31f0984e5861f498e1b1"
+          },
+          "author": "Ondřej Konrád",
+          "lastAnchor": 251,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                259
+              ],
+              "edition": [
+                790.2,
+                1049.2
+              ],
+              "hour": [
+                2800.1,
+                3059.1
+              ],
+              "probes": 33,
+              "minSimilarity": 0.698
+            }
+          ],
+          "announcement": {
+            "kind": "commentary",
+            "introCue": [
+              786,
+              791
+            ],
+            "exitCue": [
+              1049,
+              1054
+            ]
+          },
+          "differentDayControl": {
+            "aircheck": {
+              "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/12.mp3",
+              "sha256": "21c16af4ffaf0f9833dfba08eaa27fb3687d420e0b481d8ff050ca30478aaad0"
+            },
+            "probes": 33,
+            "matchedProbes": 0,
+            "threshold": 0.45
+          },
+          "onAirCredit": {
+            "capacity": "komentátor Českého rozhlasu",
+            "capacityCue": [
+              786,
+              792
+            ],
+            "speaker": "Ondřej Konrád",
+            "speakerCues": [
+              [
+                786,
+                792
+              ],
+              [
+                1049,
+                1054
+              ]
+            ]
+          }
+        },
+        {
+          "source": "https://plus.rozhlas.cz/eva-turnova-la-nina-9657732",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/6425457c24373ae8d1656db18eefaa16.mp3",
+            "sha256": "5ab3fa3a2d8cb91d350f064d136f8e4a7b6af852a599562d492fe72cbe63000a"
+          },
+          "author": "Eva Turnová",
+          "lastAnchor": 169,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                177
+              ],
+              "edition": [
+                1369.8,
+                1546.8
+              ],
+              "hour": [
+                3379.7,
+                3556.7
+              ],
+              "probes": 23,
+              "minSimilarity": 0.569
+            }
+          ],
+          "announcement": {
+            "kind": "gloss",
+            "introCue": [
+              1361,
+              1371
+            ],
+            "exitCue": [
+              1547,
+              1554
+            ]
+          },
+          "differentDayControl": {
+            "aircheck": {
+              "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/12.mp3",
+              "sha256": "21c16af4ffaf0f9833dfba08eaa27fb3687d420e0b481d8ff050ca30478aaad0"
+            },
+            "probes": 23,
+            "matchedProbes": 0,
+            "threshold": 0.45
+          },
+          "onAirCredit": {
+            "capacity": "hudebnice a publicistka",
+            "capacityCue": [
+              1361,
+              1371
+            ]
+          }
         }
       ],
       "slotId": 21383220,
@@ -513,7 +759,14 @@
               "probes": 3,
               "minSimilarity": 0.507
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "komentátor Českého rozhlasu",
+            "capacityCue": [
+              62,
+              73
+            ]
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/6d4cab22-40aa-3beb-b299-c93efb8c1008",
@@ -540,7 +793,14 @@
               "probes": 34,
               "minSimilarity": 0.801
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "komentátor Českého rozhlasu",
+            "capacityCue": [
+              581,
+              586
+            ]
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/7f5abf7b-c329-3966-8dc4-a318bf117aa8",
@@ -583,7 +843,14 @@
               "probes": 8,
               "minSimilarity": 0.513
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "politoložka působící ve Friedrich-Ebert-Stiftung",
+            "capacityCue": [
+              594,
+              605
+            ]
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/d44cb202-48b1-3407-9330-70aadeb43571",
@@ -610,7 +877,14 @@
               "probes": 30,
               "minSimilarity": 0.595
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "publicista",
+            "capacityCue": [
+              836,
+              852
+            ]
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/972aae6e-0d34-363a-9f5a-a88e3e42c30b",
@@ -653,7 +927,14 @@
               "probes": 5,
               "minSimilarity": 0.817
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "web Newstream.cz",
+            "capacityCue": [
+              1302,
+              1306
+            ]
+          }
         }
       ],
       "slotId": 21383322,
@@ -697,7 +978,14 @@
               "probes": 30,
               "minSimilarity": 0.578
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "publicista",
+            "capacityCue": [
+              38,
+              58
+            ]
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/59e36a1c-c801-3f7c-bc50-25b61b9a7aa7",
@@ -724,7 +1012,14 @@
               "probes": 36,
               "minSimilarity": 0.61
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "evropský analytik Českého rozhlasu",
+            "capacityCue": [
+              659,
+              666
+            ]
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/9d73ec2e-062f-3e7c-8368-6eb160c33ffb",
@@ -751,7 +1046,14 @@
               "probes": 27,
               "minSimilarity": 0.669
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "zástupce šéfredaktora serveru CzechCrunch",
+            "capacityCue": [
+              977,
+              985
+            ]
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/f83f4dfb-2688-3645-9293-31992cbfa132",
@@ -778,7 +1080,14 @@
               "probes": 36,
               "minSimilarity": 0.621
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "publicista",
+            "capacityCue": [
+              1200,
+              1209
+            ]
+          }
         }
       ],
       "slotId": 21383410,
@@ -822,7 +1131,14 @@
               "probes": 27,
               "minSimilarity": 0.623
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "šéfredaktor deníku Právo",
+            "capacityCue": [
+              279,
+              285
+            ]
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/9f6dad32-4907-34fe-bc60-2fb87a96bb7e",
@@ -849,7 +1165,21 @@
               "probes": 25,
               "minSimilarity": 0.658
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "specialista na země bývalého Sovětského svazu",
+            "capacityCue": [
+              855,
+              862
+            ],
+            "speaker": "Libor Dvořák",
+            "speakerCues": [
+              [
+                1053,
+                1057
+              ]
+            ]
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/6d14bb61-c89f-37a9-959d-d0f4d71f5cbf",
@@ -876,7 +1206,21 @@
               "probes": 29,
               "minSimilarity": 0.573
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "hispanistka a publicistka",
+            "capacityCue": [
+              1075,
+              1086
+            ],
+            "speaker": "Leona Šmelcová",
+            "speakerCues": [
+              [
+                1075,
+                1086
+              ]
+            ]
+          }
         }
       ],
       "slotId": 21383515,
@@ -920,7 +1264,21 @@
               "probes": 30,
               "minSimilarity": 0.511
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "politolog",
+            "capacityCue": [
+              256,
+              261
+            ],
+            "speaker": "Lukáš Jelínek",
+            "speakerCues": [
+              [
+                256,
+                261
+              ]
+            ]
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/99e2b031-acb7-3680-b055-d926f52f0021",
@@ -947,7 +1305,14 @@
               "probes": 29,
               "minSimilarity": 0.759
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "zahraničněpolitický analytik",
+            "capacityCue": [
+              1056,
+              1063
+            ]
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/e1238b6f-ec90-3982-816b-67a27a6aa484",
@@ -1038,7 +1403,14 @@
               "probes": 5,
               "minSimilarity": 0.488
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "komentátor Fora 24",
+            "capacityCue": [
+              1293,
+              1303
+            ]
+          }
         }
       ],
       "slotId": 21383628,
@@ -1082,7 +1454,14 @@
               "probes": 26,
               "minSimilarity": 0.522
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "publicista",
+            "capacityCue": [
+              563,
+              568
+            ]
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/1d547344-8def-3aae-8b77-0e56f540a9f6",
@@ -1125,7 +1504,21 @@
               "probes": 20,
               "minSimilarity": 0.586
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "vnitropolitický komentátor Českého rozhlasu",
+            "capacityCue": [
+              299,
+              306
+            ],
+            "speaker": "Petr Hartman",
+            "speakerCues": [
+              [
+                299,
+                306
+              ]
+            ]
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/d56071b4-cac3-39d9-8674-88cc1eebd70e",
@@ -1152,7 +1545,14 @@
               "probes": 33,
               "minSimilarity": 0.691
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "server Newstream",
+            "capacityCue": [
+              800,
+              808
+            ]
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/b355fe20-fdeb-38ec-8b61-3d2d453ae65b",
@@ -1179,7 +1579,21 @@
               "probes": 30,
               "minSimilarity": 0.676
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "redakční kolega moderátora pořadu",
+            "capacityCue": [
+              1108,
+              1114
+            ],
+            "speaker": "Jan Fingerland",
+            "speakerCues": [
+              [
+                1351,
+                1356
+              ]
+            ]
+          }
         }
       ],
       "slotId": 21383741,
@@ -1239,7 +1653,14 @@
               "probes": 9,
               "minSimilarity": 0.492
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "zahraničněpolitický analytik",
+            "capacityCue": [
+              320,
+              326
+            ]
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/a66bddfd-d808-3ee6-a50e-fc09db673e6a",
@@ -1282,7 +1703,21 @@
               "probes": 24,
               "minSimilarity": 0.621
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "politolog",
+            "capacityCue": [
+              558,
+              563
+            ],
+            "speaker": "Jiří Pehe",
+            "speakerCues": [
+              [
+                822,
+                826
+              ]
+            ]
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/9d60546c-96f3-3649-87ec-ba0e72c5ce05",
@@ -1309,7 +1744,16 @@
               "probes": 27,
               "minSimilarity": 0.749
             }
-          ]
+          ],
+          "onAirCredit": {
+            "speaker": "Libor Dvořák",
+            "speakerCues": [
+              [
+                848,
+                855
+              ]
+            ]
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/b0315303-1782-3e3c-8e0a-21aaedeb17ec",
@@ -1352,7 +1796,27 @@
               "probes": 10,
               "minSimilarity": 0.778
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "evropský editor listu Deník",
+            "capacityCue": [
+              1092,
+              1100
+            ],
+            "speaker": "Ladislav Dvořák",
+            "speakerCues": [
+              [
+                1092,
+                1100
+              ],
+              [
+                1292,
+                1299
+              ]
+            ],
+            "speakerRole": "reader",
+            "speakerSource": "https://plus.rozhlas.cz/ladislav-dvorak-5003295"
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/46f9a3eb-c0ac-3c89-907f-48fd9e382995",
@@ -1379,7 +1843,14 @@
               "probes": 29,
               "minSimilarity": 0.947
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "redaktorka a komentátorka Deníku",
+            "capacityCue": [
+              1308,
+              1319
+            ]
+          }
         }
       ],
       "slotId": 21383853,
@@ -1423,7 +1894,21 @@
               "probes": 27,
               "minSimilarity": 0.544
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "komentátorka Rádia Svobodná Evropa a Českého rozhlasu",
+            "capacityCue": [
+              283,
+              294
+            ],
+            "speaker": "Lída Rakušanová",
+            "speakerCues": [
+              [
+                283,
+                294
+              ]
+            ]
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/8a187691-1b24-3d34-b4f0-b8c6b75dfefc",
@@ -1450,7 +1935,21 @@
               "probes": 30,
               "minSimilarity": 0.653
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "editorka Českého rozhlasu",
+            "capacityCue": [
+              523,
+              529
+            ],
+            "speaker": "Kamila Pešeková",
+            "speakerCues": [
+              [
+                523,
+                529
+              ]
+            ]
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/fec0c90d-8db9-31cf-aa06-bc912887dec1",
@@ -1493,7 +1992,14 @@
               "probes": 11,
               "minSimilarity": 0.467
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "server Novinky.cz",
+            "capacityCue": [
+              781,
+              792
+            ]
+          }
         },
         {
           "source": "https://www.mujrozhlas.cz/rapi/view/episode/e909732b-d980-35d1-92b8-c6c9053ae727",
@@ -1520,7 +2026,91 @@
               "probes": 33,
               "minSimilarity": 0.677
             }
-          ]
+          ],
+          "onAirCredit": {
+            "capacity": "spisovatel a publicista",
+            "capacityCue": [
+              1337,
+              1343
+            ],
+            "speaker": "Karel Hvížďala",
+            "speakerCues": [
+              [
+                1337,
+                1343
+              ]
+            ]
+          }
+        },
+        {
+          "source": "https://plus.rozhlas.cz/eva-turnova-zpravy-z-oz-9659407",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/ca520ca6556987e14d137a2cccdf1d2a.mp3",
+            "sha256": "f16aa24c7d7d3e8dcb63e328dd8100d1afc5d12b7d6547d2e391c2f21323124c"
+          },
+          "author": "Eva Turnová",
+          "lastAnchor": 185,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                96
+              ],
+              "edition": [
+                1355.1,
+                1451.1
+              ],
+              "hour": [
+                3393.1,
+                3489.1
+              ],
+              "probes": 12,
+              "minSimilarity": 0.53
+            },
+            {
+              "clip": [
+                96,
+                193
+              ],
+              "edition": [
+                1450.8,
+                1547.8
+              ],
+              "hour": [
+                3488.7,
+                3585.7
+              ],
+              "probes": 13,
+              "minSimilarity": 0.606
+            }
+          ],
+          "announcement": {
+            "kind": "gloss",
+            "introCue": [
+              1344,
+              1356
+            ],
+            "exitCue": [
+              1547,
+              1554
+            ]
+          },
+          "differentDayControl": {
+            "aircheck": {
+              "url": "https://croaod.cz/download/audiolog/plus/2026/11/20/12.mp3",
+              "sha256": "db293914fa2f57aa0c4e9c8e9977393999863c8a3c2c64401a087409c5d7de09"
+            },
+            "probes": 25,
+            "matchedProbes": 0,
+            "threshold": 0.45
+          },
+          "onAirCredit": {
+            "capacity": "hudebnice a publicistka",
+            "capacityCue": [
+              1344,
+              1356
+            ]
+          }
         }
       ],
       "slotId": 21383966,
@@ -1633,6 +2223,43 @@
                   "minSimilarity": 0.862
                 }
               ]
+            },
+            {
+              "source": "https://plus.rozhlas.cz/eva-turnova-zpravy-z-oz-9659407",
+              "intervals": [
+                {
+                  "clip": [
+                    0,
+                    96
+                  ],
+                  "edition": [
+                    1355.1,
+                    1451.1
+                  ],
+                  "hour": [
+                    3381.6,
+                    3477.6
+                  ],
+                  "probes": 12,
+                  "minSimilarity": 0.486
+                },
+                {
+                  "clip": [
+                    96,
+                    193
+                  ],
+                  "edition": [
+                    1450.8,
+                    1547.8
+                  ],
+                  "hour": [
+                    3477.3,
+                    3574.3
+                  ],
+                  "probes": 13,
+                  "minSimilarity": 0.917
+                }
+              ]
             }
           ]
         },
@@ -1740,6 +2367,43 @@
                   ],
                   "probes": 33,
                   "minSimilarity": 0.845
+                }
+              ]
+            },
+            {
+              "source": "https://plus.rozhlas.cz/eva-turnova-zpravy-z-oz-9659407",
+              "intervals": [
+                {
+                  "clip": [
+                    0,
+                    96
+                  ],
+                  "edition": [
+                    1355.1,
+                    1451.1
+                  ],
+                  "hour": [
+                    1743.3,
+                    1839.3
+                  ],
+                  "probes": 12,
+                  "minSimilarity": 0.529
+                },
+                {
+                  "clip": [
+                    96,
+                    193
+                  ],
+                  "edition": [
+                    1450.8,
+                    1547.8
+                  ],
+                  "hour": [
+                    1839.0,
+                    1936.0
+                  ],
+                  "probes": 13,
+                  "minSimilarity": 0.9
                 }
               ]
             }
