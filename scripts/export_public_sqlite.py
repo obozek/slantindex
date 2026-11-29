@@ -30,6 +30,10 @@ CREATE TABLE interview_cue(airing INTEGER NOT NULL REFERENCES airing(id), ordina
                            audio TEXT NOT NULL, audio_sha256 TEXT NOT NULL, intro_start INTEGER NOT NULL,
                            intro_end INTEGER NOT NULL, exit_start INTEGER NOT NULL, exit_end INTEGER NOT NULL,
                            PRIMARY KEY(airing, ordinal));
+CREATE TABLE interview_role(airing INTEGER NOT NULL, ordinal INTEGER NOT NULL, role TEXT NOT NULL,
+                            PRIMARY KEY(airing,ordinal,role), FOREIGN KEY(airing,ordinal) REFERENCES interview_cue(airing,ordinal));
+CREATE TABLE interview_measurement(airing INTEGER NOT NULL, ordinal INTEGER NOT NULL, verified_core_seconds INTEGER NOT NULL,
+                            PRIMARY KEY(airing,ordinal), FOREIGN KEY(airing,ordinal) REFERENCES interview_cue(airing,ordinal));
 CREATE TABLE clip(recording TEXT NOT NULL REFERENCES recording(source), source TEXT NOT NULL,
                   topic TEXT NOT NULL, archive_seconds INTEGER NOT NULL CHECK(archive_seconds > 0),
                   PRIMARY KEY(recording, source));
@@ -77,6 +81,11 @@ def populate(db, data):
                 db.executemany("INSERT INTO interview_cue VALUES(?,?,?,?,?,?,?,?)", [
                     (slot["id"], i, cues["audio"], cues["sha256"], *pair["intro"], *pair["exit"])
                     for i, pair in enumerate(cues["windows"], 1)])
+                db.executemany("INSERT INTO interview_role VALUES(?,?,?)", [
+                    (slot["id"], i, role) for i, pair in enumerate(cues["windows"], 1) for role in pair.get("roles", [])])
+                db.executemany("INSERT INTO interview_measurement VALUES(?,?,?)", [
+                    (slot["id"], i, pair["verifiedCoreSeconds"]) for i, pair in enumerate(cues["windows"], 1)
+                    if "verifiedCoreSeconds" in pair])
         db.executemany("INSERT INTO clip VALUES(?,?,?,?)", [
             (ep["source"], clip["source"], clip["topic"], clip["archiveSeconds"]) for clip in ep.get("clips", [])])
         for clip in ep.get("clips", []):

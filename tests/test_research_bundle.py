@@ -6,11 +6,23 @@ from datetime import date
 from pathlib import Path
 
 from slantindex.archive import connect
-from slantindex.broadcasts import clip_credits, observed_excerpts
+from slantindex.broadcasts import clip_credits, interview_cues, observed_excerpts
 from slantindex.release import ROOT, build
 
 
 class ResearchBundleTests(unittest.TestCase):
+    def test_shared_interview_counts_verified_core_once_and_keeps_distinct_roles(self):
+        audio = {"url": "https://croaod.cz/episode.mp3", "sha256": "a" * 64}
+        guest = dict(appearance="interview", editorialRole="external_guest", introCue=[10, 15], exitCue=[58, 67])
+        block = dict(recording=audio, aircheck=dict(audio, url="https://croaod.cz/hour.mp3"), creditSource="credit", appearances=[
+            guest, guest, dict(guest, editorialRole="station_analyst"), dict(guest, appearance="report")],
+            audioMatch=dict(intervals=[dict(referenceStart=a, referenceEnd=b) for a, b in [(8, 24), (20, 28), (40, 64)]]))
+        window, = interview_cues(block, "credit")["windows"]
+        self.assertEqual(window["roles"], ["external_guest", "station_analyst"])
+        self.assertEqual(window["verifiedCoreSeconds"], 31)
+        del block["audioMatch"]
+        self.assertNotIn("verifiedCoreSeconds", interview_cues(block, "credit")["windows"][0])
+
     def test_clip_credit_uses_the_edition_and_preserves_distinct_readers(self):
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / "credits.json"

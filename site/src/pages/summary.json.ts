@@ -11,6 +11,7 @@ export function GET() {
   const clipLists = data.broadcasts.map(episode => episode.clips ?? []).filter(clips => clips.length);
   const clipSources = clipLists.flatMap(clips => clips.map(clip => clip.source));
   const cueSets = data.broadcasts.flatMap(ep => ep.slots.flatMap(slot => slot.interviewCues ? [slot.interviewCues] : []));
+  const measured = cueSets.flatMap(cues => cues.windows.flatMap(w => w.verifiedCoreSeconds === undefined ? [] : [w.verifiedCoreSeconds]));
   return Response.json({
     version: 1,
     mode: data.mode,
@@ -26,6 +27,7 @@ export function GET() {
     clipCredits: Object.fromEntries((["capacity", "author", "reader"] as const).map(kind => [
       kind, clipLists.flat().filter(clip => clip.creditCues?.some(cue => cue.kind === kind)).length
     ])),
+    interviewMeasurements: {interviews: measured.length, verifiedCoreSeconds: measured.reduce((a,b) => a+b, 0)},
     interviewCues: {airings: cueSets.length, interviews: cueSets.reduce((n, cues) => n + cues.windows.length, 0)},
     excerpts: {recordings: data.excerpts.length, segments: data.excerpts.reduce((n, r) => n + r.segments.length, 0)},
     auditedSample: audit ? {

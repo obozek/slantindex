@@ -27,18 +27,49 @@ def check_cue_pair(intro, exit_cue):
     require(intro[1] <= exit_cue[0], "Interview ends before its introduction")
 
 
+INTERVIEW_ROLES = {"external_guest", "station_reporter", "station_analyst", "station_commentator",
+                   "station_correspondent", "station_collaborator", "concert_presenter"}
+
+
+def confirmed_seconds(intervals, start, end):
+    """Length of the union of verified reference intervals inside the interview."""
+    seconds = 0
+    cursor = start
+    for a, b in intervals:
+        right = min(b, end)
+        seconds += max(0, right - max(cursor, a))
+        cursor = max(cursor, right)
+    return seconds
+
+
 def interview_cues(block, credit_source):
     require(credit_source and block.get("creditSource") == credit_source, "Mismatched interview credit source")
     audio = checked_audio(block["recording"])
-    pairs = set()
+    pairs = {}
     for appearance in block["appearances"]:
         if appearance["appearance"] != "interview" or "exitCue" not in appearance:
             continue
         intro, exit_cue = appearance["introCue"], appearance["exitCue"]
         check_cue_pair(intro, exit_cue)
-        pairs.add((*intro, *exit_cue))
+        roles = pairs.setdefault((*intro, *exit_cue), set())
+        role = appearance.get("editorialRole")
+        if role in INTERVIEW_ROLES:
+            roles.add(role)
     require(pairs, "Missing paired interview cues")
-    windows = [{"intro": [a, b], "exit": [c, d]} for a, b, c, d in sorted(pairs)]
+    matches = block.get("audioMatch", {}).get("intervals")
+    if matches is not None:
+        checked_audio(block["aircheck"])
+        intervals = sorted((i["referenceStart"], i["referenceEnd"]) for i in matches)
+        require(all(type(a) is int and type(b) is int and 0 <= a < b for a, b in intervals),
+                "Invalid interview match")
+    windows = []
+    for (a, b, c, d), roles in sorted(pairs.items()):
+        window = {"intro": [a, b], "exit": [c, d]}
+        if roles:
+            window["roles"] = sorted(roles)
+        if matches is not None:
+            window["verifiedCoreSeconds"] = confirmed_seconds(intervals, b, c)
+        windows.append(window)
     return {"audio": audio["url"], "sha256": audio["sha256"], "windows": windows}
 
 
@@ -227,12 +258,7 @@ def observed_excerpts(directory, first, last):
                         "Unknown excerpt segment kind")
                 intro, exit_cue = segment["introCue"], segment["exitCue"]
                 check_cue_pair(intro, exit_cue)
-                end = intro[1]
-                seconds = 0
-                for a, b in intervals:
-                    right = min(b, exit_cue[0])
-                    seconds += max(0, right - max(a, end))
-                    end = max(end, right)
+                seconds = confirmed_seconds(intervals, intro[1], exit_cue[0])
                 require(exit_cue[1] <= row["archiveSeconds"] and seconds > 0
                         and type(segment["matchedCoreSeconds"]) is int and seconds == segment["matchedCoreSeconds"], "Invalid verified excerpt duration")
                 require(not segments or segments[-1]["exit"][0] <= intro[1], "Overlapping excerpt cores")

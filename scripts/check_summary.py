@@ -62,6 +62,14 @@ def check(root):
                 for i, pair in enumerate(slot.get("interviewCues", {}).get("windows", []), 1)]
         assert sorted(cues) == db.execute("SELECT * FROM interview_cue ORDER BY airing, ordinal").fetchall()
         assert summary["interviewCues"] == {"airings": len({cue[0] for cue in cues}), "interviews": len(cues)}
+        windows = [(slot["id"], i, w) for ep in release["broadcasts"] for slot in ep["slots"]
+                   for i, w in enumerate(slot.get("interviewCues", {}).get("windows", []), 1)]
+        roles = sorted((slot, i, role) for slot, i, w in windows for role in w.get("roles", []))
+        measured = sorted((slot, i, w["verifiedCoreSeconds"]) for slot, i, w in windows if "verifiedCoreSeconds" in w)
+        assert roles == db.execute("SELECT * FROM interview_role ORDER BY airing,ordinal,role").fetchall()
+        assert measured == db.execute("SELECT * FROM interview_measurement ORDER BY airing,ordinal").fetchall()
+        assert summary["interviewMeasurements"] == {"interviews": len(measured),
+                                                   "verifiedCoreSeconds": sum(seconds for _, _, seconds in measured)}
         archive_clips = [(ep["source"], c["source"], c["topic"], c["archiveSeconds"])
                          for ep in release["broadcasts"] for c in ep.get("clips", [])]
         clip_intervals = [(ep["source"], c["source"], *w) for ep in release["broadcasts"]
