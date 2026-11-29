@@ -16,6 +16,10 @@ CREATE TABLE recording(source TEXT PRIMARY KEY, show TEXT NOT NULL, published TE
                        listed_guest_count INTEGER CHECK(listed_guest_count >= 0));
 CREATE TABLE airing(id INTEGER PRIMARY KEY, recording TEXT NOT NULL REFERENCES recording(source),
                     start TEXT NOT NULL, end TEXT NOT NULL, repeat INTEGER NOT NULL, schedule TEXT NOT NULL);
+CREATE TABLE interview_cue(airing INTEGER NOT NULL REFERENCES airing(id), ordinal INTEGER NOT NULL,
+                           audio TEXT NOT NULL, audio_sha256 TEXT NOT NULL, intro_start INTEGER NOT NULL,
+                           intro_end INTEGER NOT NULL, exit_start INTEGER NOT NULL, exit_end INTEGER NOT NULL,
+                           PRIMARY KEY(airing, ordinal));
 CREATE TABLE clip(recording TEXT NOT NULL REFERENCES recording(source), source TEXT NOT NULL,
                   topic TEXT NOT NULL, archive_seconds INTEGER NOT NULL CHECK(archive_seconds > 0),
                   PRIMARY KEY(recording, source));
@@ -51,6 +55,12 @@ def populate(db, data):
                    (ep["source"], ep["show"], ep["date"], ep["topic"], ep.get("creditSource"), ep.get("listedGuestCount")))
         db.executemany("INSERT INTO airing VALUES(?,?,?,?,?,?)",
                        [(s["id"], ep["source"], s["start"], s["end"], s["repeat"], s["source"]) for s in ep["slots"]])
+        for slot in ep["slots"]:
+            cues = slot.get("interviewCues")
+            if cues:
+                db.executemany("INSERT INTO interview_cue VALUES(?,?,?,?,?,?,?,?)", [
+                    (slot["id"], i, cues["audio"], cues["sha256"], *pair["intro"], *pair["exit"])
+                    for i, pair in enumerate(cues["windows"], 1)])
         db.executemany("INSERT INTO clip VALUES(?,?,?,?)", [
             (ep["source"], clip["source"], clip["topic"], clip["archiveSeconds"]) for clip in ep.get("clips", [])])
         db.executemany("INSERT INTO affiliation VALUES(?,?)", [(ep["source"], org) for org in ep["organizations"]])

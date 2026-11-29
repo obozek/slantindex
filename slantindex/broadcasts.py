@@ -1,6 +1,8 @@
 """Read reviewed episode matches and select the scheduled slots in a release window."""
 from datetime import date, datetime
 import json
+from pathlib import Path
+import re
 from urllib.parse import urlsplit
 
 from .editorial import require
@@ -10,9 +12,31 @@ from .schedule import PRAGUE, source_url, timestamp
 RECORDING_HOSTS = {"www.mujrozhlas.cz", "plus.rozhlas.cz"}
 
 
+def interview_cues(block, credit_source):
+    require(credit_source and block.get("creditSource") == credit_source, "Mismatched interview credit source")
+    audio = block["recording"]
+    url = urlsplit(audio["url"])
+    require(url.scheme == "https" and url.netloc in {"croaod.cz", "portal.rozhlas.cz"}
+            and re.fullmatch(r"[0-9a-f]{64}", audio["sha256"]), "Invalid interview recording")
+    pairs = set()
+    for appearance in block["appearances"]:
+        if appearance["appearance"] != "interview" or "exitCue" not in appearance:
+            continue
+        intro, exit_cue = appearance["introCue"], appearance["exitCue"]
+        for pair in (intro, exit_cue):
+            require(isinstance(pair, list) and len(pair) == 2 and all(type(s) is int for s in pair)
+                    and 0 <= pair[0] < pair[1], "Invalid interview cue window")
+        require(intro[1] <= exit_cue[0], "Interview ends before its introduction")
+        pairs.add((*intro, *exit_cue))
+    require(pairs, "Missing paired interview cues")
+    windows = [{"intro": [a, b], "exit": [c, d]} for a, b, c, d in sorted(pairs)]
+    return {"audio": audio["url"], "sha256": audio["sha256"], "windows": windows}
+
+
 def observed_broadcasts(directory, first, last):
     episodes = {}
     seen_slots = set()
+    cue_files = {}
     for path in sorted(directory.glob("*.json")):
         for record in json.loads(path.read_text()):
             url = record["source"]
@@ -63,8 +87,19 @@ def observed_broadcasts(directory, first, last):
                         and type(slot["repeat"]) is bool, "Invalid scheduled slot")
                 day = datetime.fromisoformat(slot["start"]).astimezone(PRAGUE).date()
                 if first <= day <= last:
-                    existing["slots"].append({k: slot[k] for k in ("id", "start", "end", "repeat")}
-                                             | {"source": source_url(day)})
+                    public = {k: slot[k] for k in ("id", "start", "end", "repeat")}
+                    public["source"] = source_url(day)
+                    if "interviewCueFile" in slot:
+                        name = slot["interviewCueFile"]
+                        require(isinstance(name, str) and Path(name).name == name and name.endswith(".json"),
+                                "Invalid interview cue filename")
+                        if name not in cue_files:
+                            blocks = json.loads((directory.parent / "airtime" / name).read_text())["blocks"]
+                            cue_files[name] = {block["slotId"]: block for block in blocks}
+                            require(len(cue_files[name]) == len(blocks), "Duplicate slot in interview cue file")
+                        require(key in cue_files[name], "No interview cues for this slot")
+                        public["interviewCues"] = interview_cues(cue_files[name][key], meta.get("creditSource"))
+                    existing["slots"].append(public)
     result = [ep for ep in episodes.values() if ep["slots"]]
     for ep in result:
         ep["slots"].sort(key=lambda s: timestamp(s["start"]))

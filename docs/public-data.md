@@ -18,6 +18,8 @@ curl -fsS "$SITE/data.json" | jq '.broadcasts[] | select(.show == "Interview Plu
 
 When a recording has a sourced guest list, `broadcasts[].listedGuestCount` and SQLite `recording.listed_guest_count` give the number listed for that recording, including station contributors. An omitted field (SQL NULL) means the list has not been recorded. Distinct people across recordings and credited airtime require separate evidence.
 
+Where an airing has audio evidence for both ends of an interview, `broadcasts[].slots[].interviewCues` gives the original audio URL, its SHA-256 and paired introduction and farewell windows in seconds from the start of that file. The show directory links directly to these windows. SQLite exposes the same values in `interview_cue`, keyed by airing ID and interview ordinal. The summary's `interviewCues.airings` and `interviewCues.interviews` count the documented pairs for this build. These listening cues can include the presenter's voice. The calculation of credited minutes is independent.
+
 An organization's appearance count measures appearances in a documented capacity. A policy citation alone supplies no airtime. Pending proposals never fill a missing index. See [methodology](../METHODOLOGY.md) for the threshold and [testing](../TESTING.md) for builds from local inputs.
 
 The same build publishes `/slantindex.sqlite`. The file contains broadcast and organization data from the public release. In a demo, `axis` contains the synthetic dashboard results and the observed recording catalogue is empty. In an observed release, this query gives one row per organization regardless of how many times an episode aired.

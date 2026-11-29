@@ -3,6 +3,7 @@ import InstitutionMarks from "../components/InstitutionMarks.astro";
 import Layout from "../components/Layout.astro";
 import {axisName, data, dateText, number, timeText} from "../lib/data";
 import {anchor, organizations, shows, slotCount} from "../lib/broadcasts";
+const cueTime = (s:number) => Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
 const profiles = new Map(data.institutions.map(profile => [profile.name, profile]));
 const subjects = new Map(Object.values(data.records.entity).filter(e => e.type !== "person").map(e => [e.name, e.id]));
 const sources = Map.groupBy(data.positionSources, item => item.organization);
@@ -20,7 +21,11 @@ const episodeId = (ep: typeof data.broadcasts[number]) => "dil-" + ep.slots[0].i
 {ep.organizations.length > 0 && <p>Doložené organizace: {ep.organizations.map((name, i) => <>{i > 0 && ", "}<a href={"#org-"+anchor(name)}>{name}</a></>)}.</p>}
 {ep.clips && ep.clips.length > 0 && <><p><strong>Samostatně dostupné komentáře</strong><br/>Čas označuje délku souboru v archivu. Od délky příspěvku v konkrétním vysílání se může lišit.</p>
 <ul>{ep.clips.map(clip => <li><a href={clip.source}>{clip.topic} ↗</a> · {Math.floor(clip.archiveSeconds / 60)}:{String(clip.archiveSeconds % 60).padStart(2, "0")}</li>)}</ul></>}
-<ul data-airings>{ep.slots.map(slot => <li><a href={slot.source}>{timeText(slot.start)} · denní program ↗</a>{slot.repeat && " · označeno jako repríza"}</li>)}</ul>
+<ul data-airings>{ep.slots.map(slot => <li><a href={slot.source}>{timeText(slot.start)} · denní program ↗</a>{slot.repeat && " · označeno jako repríza"}
+{slot.interviewCues && <><p>Rozhovory v archivní nahrávce</p><ol>{slot.interviewCues.windows.map(pair =>
+  <li>{(["intro", "exit"] as const).map((key, i) => <>{i > 0 && " · "}<a href={slot.interviewCues!.audio + "#t=" + pair[key].join(",")}>{key === "intro" ? "Představení" : "Rozloučení"} {cueTime(pair[key][0])}–{cueTime(pair[key][1])}</a></>)}</li>
+)}</ol></>}
+</li>)}</ul>
 </details>)}</section>)}
 {organizations.length > 0 && <section id="organizace"><h2>Organizace ve vybraných pořadech</h2>
 <p>Počítáme organizaci uvedenou u vystupujícího hosta jednou za vysílací termín. Samotná zmínka v debatě se nezapočítává. Počty popisují pouze zde uvedené pořady.</p>

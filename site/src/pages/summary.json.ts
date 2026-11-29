@@ -8,6 +8,7 @@ export function GET() {
     return { index, coverage, reasons };
   }
   const audit = data.researchWindow;
+  const cueSets = data.broadcasts.flatMap(ep => ep.slots.flatMap(slot => slot.interviewCues ? [slot.interviewCues] : []));
   return Response.json({
     version: 1,
     mode: data.mode,
@@ -19,6 +20,7 @@ export function GET() {
       recordings: data.broadcasts.length,
       airings: data.broadcasts.reduce((count, episode) => count + episode.slots.length, 0),
     },
+    interviewCues: {airings: cueSets.length, interviews: cueSets.reduce((n, cues) => n + cues.windows.length, 0)},
     auditedSample: audit ? {
       guests: audit.guests, recordings: audit.episodes, airings: audit.airings, estimatedMinutes: audit.minutes,
     } : null,

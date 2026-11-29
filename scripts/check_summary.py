@@ -43,6 +43,11 @@ def check(root):
         assert dict(db.execute("SELECT source, listed_guest_count FROM recording")) == {
             ep["source"]: ep.get("listedGuestCount") for ep in release["broadcasts"]}
         assert db.execute("SELECT count(*) FROM airing").fetchone()[0] == summary["matched"]["airings"]
+        cues = [(slot["id"], i, slot["interviewCues"]["audio"], slot["interviewCues"]["sha256"],
+                 *pair["intro"], *pair["exit"]) for ep in release["broadcasts"] for slot in ep["slots"]
+                for i, pair in enumerate(slot.get("interviewCues", {}).get("windows", []), 1)]
+        assert sorted(cues) == db.execute("SELECT * FROM interview_cue ORDER BY airing, ordinal").fetchall()
+        assert summary["interviewCues"] == {"airings": len({cue[0] for cue in cues}), "interviews": len(cues)}
         assert db.execute("SELECT count(*) FROM clip").fetchone()[0] == sum(
             len(ep.get("clips", [])) for ep in release["broadcasts"])
         assert db.execute("SELECT count(*) FROM airtime").fetchone()[0] == len(release["airtime"])
