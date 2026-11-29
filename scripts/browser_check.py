@@ -110,10 +110,21 @@ def main():
                     expect(page.locator("h1")).to_have_text("Pořady a zastoupené organizace")
                     recording = data["broadcasts"][0]
                     panel = page.locator(f"#dil-{recording['slots'][0]['id']}")
-                    panel.locator("summary").click()
+                    panel.locator(":scope > summary").click()
                     expect(panel.get_by_role("link", name="Nahrávka ČRo ↗")).to_have_attribute(
                         "href", recording["source"])
                     assert panel.locator("[data-airings] > li").count() == len(recording["slots"])
+                    bounded = next((clip for clip in recording.get("clips", []) if clip.get("editionWindows")), None)
+                    if bounded:
+                        clip_row = panel.locator("li").filter(has=page.get_by_role("link", name=bounded["topic"] + " ↗", exact=True))
+                        disclosure = clip_row.locator("details")
+                        disclosure.locator(":scope > summary").focus()
+                        page.keyboard.press("Enter")
+                        expect(disclosure).to_have_js_property("open", True)
+                        page.keyboard.press("Tab")
+                        start, end = bounded["editionWindows"][0]
+                        expect(page.locator(":focus")).to_have_attribute(
+                            "href", f"{recording['creditAudio']['url']}#t={start:g},{end:g}")
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
                 if mode == "observed":
                     if any(ep["organizations"] for ep in data["broadcasts"]):
