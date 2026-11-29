@@ -66,7 +66,7 @@ class ResearchBundleTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             directory = Path(folder)
             day = date(2026, 11, 5)
-            clip = {"url": "https://portal.rozhlas.cz/clip.mp3", "sha256": "a" * 64}
+            clip = {"url": "https://www.irozhlas.cz/sites/default/files/audios/" + "1" * 32 + ".mp3", "sha256": "a" * 64}
             air = {"kind": "full_clip", "audioMatch": {"intervals": [
                 {"referenceStart": 3, "referenceEnd": 40, "aircheckStart": 501.2, "aircheckEnd": 538.2},
                 {"referenceStart": 39, "referenceEnd": 70, "aircheckStart": 799.3, "aircheckEnd": 830.3}]}, "slotId": 47, "scheduledStart": "2026-11-05T08:10:00+01:00",
@@ -74,7 +74,7 @@ class ResearchBundleTests(unittest.TestCase):
                    "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/05/plus.json"}
             segment = {"kind": "joint_interview", "introCue": [1, 6], "exitCue": [60, 67],
                        "participants": ["Private fixture", "Another guest"], "matchedCoreSeconds": 54}
-            row = {"source": "https://plus.rozhlas.cz/fixture", "date": str(day), "archiveSeconds": 71,
+            row = {"source": "https://www.irozhlas.cz/fixture", "date": str(day), "archiveSeconds": 71,
                    "recording": clip, "airchecks": [air, {"kind": "excerpt_match"}], "segments": [segment]}
             path = directory / "early.json"
             bundle = {"station": "ČRo Plus", "show": "Fixture show", "recordings": [row]}

@@ -15,7 +15,9 @@ RECORDING_HOSTS = {"www.mujrozhlas.cz", "plus.rozhlas.cz"}
 
 def checked_audio(audio):
     url = urlsplit(audio["url"])
-    require(url.scheme == "https" and url.netloc in {"croaod.cz", "portal.rozhlas.cz"}
+    broadcaster_media = url.netloc in {"croaod.cz", "portal.rozhlas.cz"} or (
+        url.netloc == "www.irozhlas.cz" and re.fullmatch(r"/sites/default/files/audios/[0-9a-f]{32}\.mp3", url.path))
+    require(url.scheme == "https" and broadcaster_media
             and re.fullmatch(r"[0-9a-f]{64}", audio["sha256"]), "Invalid evidence recording")
     return {"url": audio["url"], "sha256": audio["sha256"]}
 
@@ -263,7 +265,7 @@ def observed_excerpts(directory, first, last):
                         and part["scheduleSource"] == source_url(day), "Invalid excerpt schedule")
                 stations[slot] = part
             source = urlsplit(row["source"])
-            require(source.scheme == "https" and source.netloc in RECORDING_HOSTS
+            require(source.scheme == "https" and source.netloc in RECORDING_HOSTS | {"www.irozhlas.cz"}
                     and row["source"] not in excerpts, "Duplicate or invalid excerpt source")
             require(type(row["archiveSeconds"]) is int and row["archiveSeconds"] > 0, "Invalid excerpt duration")
             segments = []
