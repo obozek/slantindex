@@ -111,6 +111,7 @@ def clip_credits(record, directory, bundles):
     require(show == record["show"] and edition and edition["date"] == record["date"], "Mismatched clip edition")
     audio = checked_audio(edition["audio"])
     result = {}
+    catalog_topics = {item["source"]: item.get("topic") for item in record["clips"]}
     for clip in edition["clips"]:
         credit = clip.get("onAirCredit", {})
         cues = []
@@ -138,6 +139,18 @@ def clip_credits(record, directory, bundles):
                 windows.append([a, b])
         result[clip["source"]] = dict(creditCues=[{"kind": kind, "window": w} for kind, w in cues],
                                       editionWindows=windows)
+        conflict = clip.get("announcementConflict")
+        if conflict is not None:
+            announced = conflict["announcedTopic"]
+            require(isinstance(announced, str) and announced.strip() and announced != conflict["recordedTopic"]
+                    and conflict["recordedTopic"] == catalog_topics.get(clip["source"]), "Mismatched announced topic")
+            intro, end, content = (conflict[k] for k in ("introCue", "outroCue", "contentCue"))
+            check_cue_pair(intro, end)
+            check_cue_pair(content, end)
+            require(intro[0] <= content[0] and any(min(b, content[1]) - max(a, content[0]) >= 8
+                    for a, b in windows), "No matched audio for the topic discrepancy")
+            result[clip["source"]]["announcementConflict"] = dict(announcedTopic=announced, intro=intro,
+                                                                  exit=end, content=content)
         author_role = author_roles.get(clip.get("author"))
         if author_role is not None:
             role, source = author_role["role"], author_role["source"]

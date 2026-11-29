@@ -47,6 +47,10 @@ CREATE TABLE clip(recording TEXT NOT NULL REFERENCES recording(source), source T
                   PRIMARY KEY(recording, source));
 CREATE TABLE clip_author_role(recording TEXT NOT NULL, source TEXT NOT NULL, role TEXT NOT NULL, evidence TEXT NOT NULL,
                               PRIMARY KEY(recording, source), FOREIGN KEY(recording, source) REFERENCES clip(recording, source));
+CREATE TABLE clip_announcement_conflict(recording TEXT NOT NULL, source TEXT NOT NULL, announced_topic TEXT NOT NULL,
+    intro_start INTEGER NOT NULL, intro_end INTEGER NOT NULL, exit_start INTEGER NOT NULL, exit_end INTEGER NOT NULL,
+    content_start INTEGER NOT NULL, content_end INTEGER NOT NULL,
+    PRIMARY KEY(recording, source), FOREIGN KEY(recording, source) REFERENCES clip(recording, source));
 CREATE TABLE clip_interval(recording TEXT NOT NULL, source TEXT NOT NULL, start_second REAL NOT NULL, end_second REAL NOT NULL,
                            PRIMARY KEY(recording, source, start_second),
                            FOREIGN KEY(recording, source) REFERENCES clip(recording,source));
@@ -110,6 +114,10 @@ def populate(db, data):
         db.executemany("INSERT INTO clip VALUES(?,?,?,?)", [
             (ep["source"], clip["source"], clip["topic"], clip["archiveSeconds"]) for clip in ep.get("clips", [])])
         for clip in ep.get("clips", []):
+            if "announcementConflict" in clip:
+                c = clip["announcementConflict"]
+                db.execute("INSERT INTO clip_announcement_conflict VALUES(?,?,?,?,?,?,?,?,?)",
+                           (ep["source"], clip["source"], c["announcedTopic"], *c["intro"], *c["exit"], *c["content"]))
             if "authorRole" in clip:
                 db.execute("INSERT INTO clip_author_role VALUES(?,?,?,?)",
                            (ep["source"], clip["source"], clip["authorRole"]["role"], clip["authorRole"]["source"]))

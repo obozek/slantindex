@@ -41,6 +41,10 @@ const episodeId = (ep: typeof data.broadcasts[number]) => "dil-" + ep.slots[0].i
 {ep.clips && ep.clips.length > 0 && <><p><strong>Samostatně dostupné komentáře</strong><br/>Čas označuje délku souboru v archivu. Od délky příspěvku v konkrétním vysílání se může lišit.</p>
 <ul>{ep.clips.map(clip => <li><a href={clip.source}>{clip.topic} ↗</a> · {Math.floor(clip.archiveSeconds / 60)}:{String(clip.archiveSeconds % 60).padStart(2, "0")}
 {clip.authorRole && <> · <a href={clip.authorRole.source}>{clip.authorRole.role === "station_commentator" ? "Autor z redakce ČRo" : "Externí autor komentáře"} · zdroj</a></>}
+{ep.creditAudio && clip.announcementConflict && <p>Moderátor ohlásil téma „{clip.announcementConflict.announcedTopic}“.
+  <a href={ep.creditAudio.url + "#t=" + clip.announcementConflict.intro.join(",")}> Ohlášení</a> ·
+  <a href={ep.creditAudio.url + "#t=" + clip.announcementConflict.content.join(",")}> Odvysílaný komentář</a> ·
+  <a href={ep.creditAudio.url + "#t=" + clip.announcementConflict.exit.join(",")}> Závěrečné ohlášení</a></p>}
 {ep.creditAudio && creditLinks(clip.creditCues ?? []).map(c => <> · <a href={ep.creditAudio!.url + "#t=" + c.fragment}>{c.label} {cueTime(c.window[0])}–{cueTime(c.window[1])}</a></>)}
 {ep.creditAudio && !!clip.editionWindows?.length && <details><summary>Ověřené úseky komentáře v pořadu</summary>
 <ul>{clip.editionWindows.map(w => <li><a href={ep.creditAudio!.url + "#t=" + w.join(",")}>{cueTime(w[0])}–{cueTime(w[1])}</a></li>)}</ul></details>}</li>)}</ul></>}

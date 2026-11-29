@@ -93,6 +93,11 @@ def check(root, research_dir=None, months=None):
                        for i, cue in enumerate(c.get("creditCues", []), 1)]
         assert summary["clipCredits"] == {kind: len({row[:2] for row in credit_rows if row[3] == kind})
                                           for kind in ("capacity", "author", "reader")}
+        conflicts = [(ep["source"], clip["source"], c["announcedTopic"], *c["intro"], *c["exit"], *c["content"])
+                     for ep in release["broadcasts"] for clip in ep.get("clips", [])
+                     if (c := clip.get("announcementConflict"))]
+        assert sorted(conflicts) == db.execute("SELECT * FROM clip_announcement_conflict ORDER BY recording, source").fetchall()
+        assert summary["clipTopicConflicts"] == len(conflicts)
         author_roles = [(ep["source"], clip["source"], clip["authorRole"]["role"], clip["authorRole"]["source"])
                         for ep in release["broadcasts"] for clip in ep.get("clips", []) if "authorRole" in clip]
         assert sorted(author_roles) == db.execute("SELECT * FROM clip_author_role ORDER BY recording, source").fetchall()

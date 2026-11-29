@@ -24,6 +24,7 @@ export function GET() {
       airings: data.broadcasts.reduce((count, episode) => count + episode.slots.length, 0),
     },
     archiveClips: {editions: clipLists.length, links: clipSources.length, recordings: new Set(clipSources).size},
+    clipTopicConflicts: clipLists.flat().filter(clip => clip.announcementConflict).length,
     clipAuthorRoles: Object.fromEntries((["station_commentator", "external_commentator", "undocumented"] as const).map(role => [
       role, clipLists.flat().filter(clip => (clip.authorRole?.role ?? "undocumented") === role).length
     ])),

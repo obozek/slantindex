@@ -92,6 +92,18 @@ class ResearchBundleTests(unittest.TestCase):
             self.assertEqual(sourced["clip"]["authorRole"], role)
             self.assertEqual(sourced["clip"]["creditCues"], cues["clip"]["creditCues"])
             self.assertNotIn("Private", json.dumps(sourced))
+            clip["topic"] = "Recorded"
+            clip["announcementConflict"] = dict(announcedTopic="Announced", recordedTopic="Recorded",
+                                                introCue=[90, 100], contentCue=[102, 112], outroCue=[125, 130],
+                                                privateNote="Private")
+            path.write_text(json.dumps({"show": "Fixture", "editions": [edition]}))
+            _, sourced = clip_credits(record, path.parent, {})
+            self.assertEqual(sourced["clip"]["announcementConflict"], dict(announcedTopic="Announced", intro=[90, 100],
+                                                                           exit=[125, 130], content=[102, 112]))
+            clip["announcementConflict"]["contentCue"] = [121, 124]
+            path.write_text(json.dumps({"show": "Fixture", "editions": [edition]}))
+            with self.assertRaisesRegex(ValueError, "No matched audio"):
+                clip_credits(record, path.parent, {})
             record["date"] = "2026-11-06"
             with self.assertRaisesRegex(ValueError, "Mismatched clip edition"):
                 clip_credits(record, path.parent, {})
