@@ -64,3 +64,11 @@ python3 scripts/compare_audio.py episode.mp3 aircheck.mp3 --anchors 45 150 360 5
 ```
 
 Each row locates an eight-second excerpt independently. Repeated similar offsets provide evidence that the recordings share content. Compare a different station or date as a control. Similarity from a single excerpt is insufficient for attributing airtime. An edited rebroadcast can have several offsets. Check both ends of a contribution before assigning its duration.
+
+For a machine-readable comparison, pass a minimum similarity to `--summary-json`. The example searches consecutive eight-second windows and includes the last usable whole-second start.
+
+```sh
+python3 scripts/compare_audio.py episode.mp3 aircheck.mp3 --scan --summary-json 0.60
+```
+
+The JSON includes SHA-256 hashes of both inputs and the counts of searched and matching probes. Each interval joins touching or overlapping matches with the same measured offset. Start and exclusive end are seconds from the beginning of each file. Gaps and changes of offset produce separate intervals. With `--anchors`, the summary searches each distinct start once. A matching interval can contain multiple speakers, announcements or music.

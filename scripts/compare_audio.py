@@ -1,14 +1,16 @@
 """Locate short excerpts of a recording in an aircheck (optional NumPy and FFmpeg)."""
 import argparse
 import csv
+import hashlib
+import json
 from pathlib import Path
 import subprocess
 import sys
 
-import numpy as np
-
 
 def features(path):
+    import numpy as np
+
     # Local paths only. The two source recordings can have different encodings.
     audio = subprocess.check_output(["ffmpeg", "-nostdin", "-loglevel", "error", "-i", str(path.resolve()),
                                      "-ac", "1", "-ar", "4000", "-f", "s16le", "-"])
@@ -31,6 +33,8 @@ def features(path):
 
 
 def compare(reference, aircheck, anchors):
+    import numpy as np
+
     if len(aircheck) < 80:
         raise ValueError("Aircheck needs at least eight seconds of usable frames")
     for second in anchors:
@@ -42,6 +46,32 @@ def compare(reference, aircheck, anchors):
         yield second, index / 10, round(index / 10 - second, 1), round(float(similarity[index]), 3)
 
 
+def summarize(results, threshold):
+    intervals = []
+    matched = 0
+    for start, target, offset, similarity in results:
+        if similarity < threshold:
+            continue
+        matched += 1
+        end = start + 8
+        if intervals and intervals[-1]["offsetSeconds"] == offset and start <= intervals[-1]["referenceEnd"]:
+            interval = intervals[-1]
+            interval["referenceEnd"] = end
+            interval["aircheckEnd"] = round(target + 8, 1)
+            interval["probes"] += 1
+            interval["minSimilarity"] = min(interval["minSimilarity"], similarity)
+        else:
+            intervals.append(dict(referenceStart=start, referenceEnd=end, aircheckStart=target,
+                                  aircheckEnd=round(target + 8, 1), offsetSeconds=offset,
+                                  probes=1, minSimilarity=similarity))
+    return dict(windowSeconds=8, threshold=threshold, probes=len(results), matchedProbes=matched, intervals=intervals)
+
+
+def file_sha256(path):
+    with path.open("rb") as source:
+        return hashlib.file_digest(source, "sha256").hexdigest()
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("recording", type=Path)
@@ -51,7 +81,11 @@ def main():
                           help="Excerpt starts in whole seconds in the source recording")
     sampling.add_argument("--scan", action="store_true",
                           help="Search consecutive eight-second excerpts, including the last usable whole-second start")
+    parser.add_argument("--summary-json", type=float, metavar="MIN_SIMILARITY",
+                        help="Write JSON with file hashes and matching intervals at the given similarity threshold (0–1)")
     args = parser.parse_args()
+    if args.summary_json is not None and not 0 <= args.summary_json <= 1:
+        parser.error("--summary-json requires a similarity threshold between zero and one")
     reference = features(args.recording)
     anchors = args.anchors
     if args.scan:
@@ -61,7 +95,14 @@ def main():
         anchors = list(range(0, last_start + 1, 8))
         if anchors[-1] != last_start:
             anchors.append(last_start)
+    if args.summary_json is not None:
+        anchors = sorted(set(anchors))
     results = list(compare(reference, features(args.aircheck), anchors))
+    if args.summary_json is not None:
+        report = summarize(results, args.summary_json)
+        report.update(referenceSha256=file_sha256(args.recording), aircheckSha256=file_sha256(args.aircheck))
+        print(json.dumps(report, indent=2))
+        return
     writer = csv.writer(sys.stdout, lineterminator="\n")
     writer.writerow(("episode_second", "aircheck_second", "offset_seconds", "similarity"))
     writer.writerows(results)
