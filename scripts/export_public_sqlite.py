@@ -82,7 +82,8 @@ def populate(db, data):
             cues = slot.get("interviewCues")
             if cues:
                 db.executemany("INSERT INTO interview_cue VALUES(?,?,?,?,?,?,?,?)", [
-                    (slot["id"], i, cues["audio"], cues["sha256"], *pair["intro"], *pair["exit"])
+                    (slot["id"], i, pair.get("recording", {}).get("url", cues["audio"]),
+                     pair.get("recording", {}).get("sha256", cues["sha256"]), *pair["intro"], *pair["exit"])
                     for i, pair in enumerate(cues["windows"], 1)])
                 db.executemany("INSERT INTO interview_role VALUES(?,?,?)", [
                     (slot["id"], i, role) for i, pair in enumerate(cues["windows"], 1) for role in pair.get("roles", [])])

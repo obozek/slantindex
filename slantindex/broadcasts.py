@@ -42,7 +42,7 @@ def confirmed_seconds(intervals, start, end):
     return seconds
 
 
-def interview_cues(block, credit_source):
+def recording_interview_cues(block, credit_source):
     require(credit_source and block.get("creditSource") == credit_source, "Mismatched interview credit source")
     audio = checked_audio(block["recording"])
     pairs = {}
@@ -82,6 +82,17 @@ def interview_cues(block, credit_source):
                 confirmed_seconds(intervals, start, end) for start, end in gaps)
         windows.append(window)
     return {"audio": audio["url"], "sha256": audio["sha256"], "windows": windows}
+
+
+def interview_cues(block, credit_source):
+    cues = recording_interview_cues(block, credit_source)
+    for part in block.get("continuations", []):
+        require(part["slotId"] == block["slotId"], "Mismatched continuation airing")
+        extra = recording_interview_cues(part, credit_source)
+        require(extra["sha256"] != cues["sha256"], "Continuation duplicates the main recording")
+        recording = {"url": extra["audio"], "sha256": extra["sha256"]}
+        cues["windows"].extend(dict(window, recording=recording) for window in extra["windows"])
+    return cues
 
 
 def clip_credits(record, directory, bundles):

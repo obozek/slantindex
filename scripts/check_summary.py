@@ -59,7 +59,8 @@ def check(root, research_dir=None, months=None):
         assert sorted(windows) == db.execute(
             "SELECT * FROM excerpt_aircheck_interval ORDER BY excerpt,segment,start_second").fetchall()
         assert summary["excerpts"] == {"recordings": len(excerpt_rows), "segments": len(segments)}
-        cues = [(slot["id"], i, slot["interviewCues"]["audio"], slot["interviewCues"]["sha256"],
+        cues = [(slot["id"], i, pair.get("recording", {}).get("url", slot["interviewCues"]["audio"]),
+                 pair.get("recording", {}).get("sha256", slot["interviewCues"]["sha256"]),
                  *pair["intro"], *pair["exit"]) for ep in release["broadcasts"] for slot in ep["slots"]
                 for i, pair in enumerate(slot.get("interviewCues", {}).get("windows", []), 1)]
         assert sorted(cues) == db.execute("SELECT * FROM interview_cue ORDER BY airing, ordinal").fetchall()

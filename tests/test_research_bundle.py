@@ -27,6 +27,21 @@ class ResearchBundleTests(unittest.TestCase):
         del block["audioMatch"]
         self.assertNotIn("verifiedCoreSeconds", interview_cues(block, "credit")["windows"][0])
 
+    def test_interview_continuation_uses_its_own_timestamps_and_recording(self):
+        main = {"url": "https://croaod.cz/edition.mp3", "sha256": "a" * 64}
+        hour = {"url": "https://croaod.cz/hour.mp3", "sha256": "b" * 64}
+        first = dict(appearance="interview", introCue=[50, 56], exitCue=[99, 103])
+        later = dict(appearance="interview", introCue=[601, 610], exitCue=[720, 729])
+        part = dict(recording=hour, creditSource="episode", slotId=12, appearances=[later])
+        block = dict(recording=main, creditSource="episode", slotId=12, appearances=[first], continuations=[part])
+        cues = interview_cues(block, "episode")
+        self.assertEqual(cues["audio"], main["url"])
+        self.assertNotIn("recording", cues["windows"][0])
+        self.assertEqual(cues["windows"][1], dict(intro=[601, 610], exit=[720, 729], recording=hour))
+        part["slotId"] = 13
+        with self.assertRaisesRegex(ValueError, "continuation airing"):
+            interview_cues(block, "episode")
+
     def test_clip_credit_uses_the_edition_and_preserves_distinct_readers(self):
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / "credits.json"
