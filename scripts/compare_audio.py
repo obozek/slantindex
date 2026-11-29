@@ -46,10 +46,22 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("recording", type=Path)
     parser.add_argument("aircheck", type=Path)
-    parser.add_argument("--anchors", type=int, nargs="+", default=[45, 150, 360, 540, 720, 900],
-                        help="Excerpt starts in whole seconds in the source recording")
+    sampling = parser.add_mutually_exclusive_group()
+    sampling.add_argument("--anchors", type=int, nargs="+", default=[45, 150, 360, 540, 720, 900],
+                          help="Excerpt starts in whole seconds in the source recording")
+    sampling.add_argument("--scan", action="store_true",
+                          help="Search consecutive eight-second excerpts, including the last usable whole-second start")
     args = parser.parse_args()
-    results = list(compare(features(args.recording), features(args.aircheck), args.anchors))
+    reference = features(args.recording)
+    anchors = args.anchors
+    if args.scan:
+        last_start = (len(reference) - 80) // 10
+        if last_start < 0:
+            parser.error("--scan requires eight seconds of usable reference frames")
+        anchors = list(range(0, last_start + 1, 8))
+        if anchors[-1] != last_start:
+            anchors.append(last_start)
+    results = list(compare(reference, features(args.aircheck), anchors))
     writer = csv.writer(sys.stdout, lineterminator="\n")
     writer.writerow(("episode_second", "aircheck_second", "offset_seconds", "similarity"))
     writer.writerows(results)
