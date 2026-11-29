@@ -17,7 +17,17 @@ Zdrojové odkazy u ostatních shod vedou na příslušnou nahrávku. Denní pake
 
 U Hlavních zpráv v čase 12:10 (ID `21384066`) obsahuje rozpis jen obecnou anotaci. Nahrávku lze přiřadit podle zvuku. V hodinovém záznamu Plusu začíná shodný úsek v čase 10:02 a končí v 29:58. Všech 150 osmivteřinových sond zachytilo stejný posun +602,0 s. Při prahu 0,55 měla nejslabší shoda hodnotu 0,725. Stejný postup nad polední hodinou z 27. listopadu našel 0 shod ze 150. [Archivní vydání](https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/klesajici-zajem-o-ceskou-municni-iniciativu-spotreba-plynu)
 
-Redakce uvádí moderátora Tomáše Pancíře a tři hosty. Pavla Havlíčka představila jako analytika Asociace pro mezinárodní otázky, Michala Kocůrka jako odborníka z EGÚ Brno a Lenku Horákovou jako prezidentku Společnosti horské medicíny. Hranice rozhovorů zbývá určit poslechem. [Obsazení vydání](https://radiozurnal.rozhlas.cz/klesajici-zajem-o-ceskou-municni-iniciativu-spotreba-plynu-zdravotni-rizika-pri-9659694)
+Redakce uvádí moderátora Tomáše Pancíře a tři hosty. Pavla Havlíčka představila jako analytika Asociace pro mezinárodní otázky, Michala Kocůrka jako odborníka z EGÚ Brno a Lenku Horákovou jako prezidentku Společnosti horské medicíny. [Obsazení vydání](https://radiozurnal.rozhlas.cz/klesajici-zajem-o-ceskou-municni-iniciativu-spotreba-plynu-zdravotni-rizika-pri-9659694)
+
+U jména moderátora zůstává rozpor k poslechové kontrole. Dva strojové přepisy závěrečného ohlášení zachytily jméno Tomáš Pavlíček. Karta vydání uvádí Tomáše Pancíře. Toto měření připisuje pouze rozhovory se třemi jmenovanými hosty. [Závěr nahrávky od 19:52](https://croaod.cz/download/8e3455b4-c1c6-4967-a9c1-71c1713e3d74.mp3#t=1192)
+
+Časy v tabulce jsou od začátku samostatné nahrávky. Hranice vycházejí ze strojového přepisu češtiny. Mezi koncem představení a začátkem rozloučení připadá na tři rozhovory celkem 17:08 včetně otázek moderátora. Veřejný přepočet ověřuje průnik těchto intervalů se shodným zvukem Plusu. [Časová okna a podklady pro přepočet](../data/research/airtime/hlavni-zpravy-poledne-2026-11-28.json)
+
+| Host | Představení | Rozloučení | Doložený čas rozhovoru |
+| --- | --- | --- | ---: |
+| Pavel Havlíček | 0:59–1:07 | 8:47–8:55 | 7:40 |
+| Michal Kocůrek | 9:21–9:31 | 15:49–15:58 | 6:18 |
+| Lenka Horáková | 16:24–16:32 | 19:42–19:54 | 3:10 |
 
 Pro zopakování porovnání použijte `python3 scripts/compare_audio.py vydani.mp3 hodina.mp3 --scan --summary-json 0.55`. Kontrolní součty SHA-256 označují soubory použité pro obě porovnání.
 
