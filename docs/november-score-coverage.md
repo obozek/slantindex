@@ -34,6 +34,35 @@ SELECT name, score FROM axis;
 
 Ke všem 45 publicistickým blokům Hlavních zpráv v programu Plusu je přiřazena nahrávka. U každé najdete také stránku Radiožurnálu, kde redakce uvádí hosty a jejich role. Rozhoduje datum a polední či podvečerní vydání. Vydání z 29. října má v podcastovém katalogu další obecnou položku pro tutéž hodinu; v programu ji počítáme jednou. Počet organizací se opírá o představení hostů. V položce s několika po sobě jdoucími rozhovory zůstává délka každého bez ověření hranic nepřidělená. [Všech 45 vazeb mezi termínem, nahrávkou a zdrojem obsazení](../data/research/broadcasts/2026-10-29_2026-11-27_zpravodajstvi.json)
 
+### Koho vysílatel uvedl mezi hosty
+
+V kartách všech 45 vydání uvádí ČRo celkem **140 účastí pod 123 různými jmény**. Ve 40 vydáních redakce vyjmenovala po třech hostech a v pěti po čtyřech. Jde o obsazení podle vysílatele, které zahrnuje také jeho vlastní redaktory. Každá položka `guestCredits` má jméno a kapacitu uvedenou u konkrétního vydání. [Katalog se zdroji obsazení](../data/research/broadcasts/2026-10-29_2026-11-27_zpravodajstvi.json)
+
+Pro sestavení s implementací z PR #2 se z těchto seznamů do `/data.json` přenáší počet `listedGuestCount`. V databázi `/slantindex.sqlite` jej lze ověřit následujícím dotazem. Prázdná hodnota znamená, že seznam pro danou nahrávku chybí.
+
+```sql
+SELECT listed_guest_count, count(*) AS vydani
+FROM recording
+WHERE show = 'Hlavní zprávy – rozhovory a komentáře'
+GROUP BY listed_guest_count;
+```
+
+V poledním vydání z 27. listopadu jsme dohledali představení i rozloučení u všech tří rozhovorů. Časy v tabulce jsou poslechová okna v samostatném souboru ČRo. Přesun do hodinové nahrávky Plusu má ve všech 149 osmivteřinových sondách stejný posun +607,9 sekundy. Nejnižší podobnost byla 0,915.
+
+| Host | Kde začít hledat představení | Kde začít hledat rozloučení |
+| --- | --- | --- |
+| Leo Steiner, dotační expert | 1:20–1:32 | 6:54–7:11 |
+| Filip Křenek, analytik EUROPEUM | 8:22–8:33 | 15:04–15:18 |
+| Jan Šůra, vedoucí právního oddělení dTestu | 15:36–15:47 | 19:23–19:35 |
+
+### Hlasy v Odpoledním Plusu 27. listopadu
+
+Ve třech odpoledních hodinách jsme dohledali deset hlasů. Mezi hosty byli redaktor Hospodářských novin Ondřej Houska, bezpečnostní expert Jiří Šedivý a Kryscina Šyjanok z Kanceláře demokratických sil Běloruska v Česku. Pět dalších vystoupení patřilo komentátorům a zpravodajům ČRo. U každého je k dispozici čas představení v původním zvuku.
+
+Radek Vondráček (ANO) a Petr Sokol (ODS) byli hosty Ranního Plusu. Ve 14. hodině odvysílala moderátorka vybrané části jejich ranních odpovědí před rozhovorem s Ondřejem Houskou. U každého politika bylo ověřeno pět vzájemně se nepřekrývajících osmivteřinových vzorků shodných s ranní hodinou. Prokazují tedy nejméně 40 sekund převzatého zvuku na osobu. Oba sestřihy mají více časových posunů. Jejich celé délky a zbývající hosté bloku vyžadují další kontrolu.
+
+[Zdroje nahrávek, kontrolní součty, poslechová okna a shodné vzorky](../data/research/airtime/plus-hoste-2026-11-27.json). Představení a rozloučení byla vyhledána strojovým přepisem českého zvuku. Jména a role lze ověřit v uvedených úsecích. Pro zopakování porovnání Radka Vondráčka spusťte po stažení obou hodin `python3 scripts/compare_audio.py 14.mp3 08.mp3 --anchors 555 563 571 589 597`. Žádná z těchto časových kontrol sama nemění skóre ani dosud započtené externí minuty.
+
 ## Komentáře a další dokumentované pořady
 
 U Názorů a argumentů se podařilo přiřadit nahrávku ke všem 133 termínům. Jde o 30 různých vydání. Do začátku okna spadají i dvě noční reprízy z 28. října. K vydání jsme připojili opakování se shodnou programovou anotací až do dalšího nového dílu. Kde se během víkendu opakuje stejné obecné znění, rozlišuje vydání datum nové relace, moderátor a pořadí repríz. U deseti vydání z 18.–27. listopadu je navíc 40 odkazů na 39 samostatných nahrávek komentářů. Jeden komentář zazněl v popisu dvou vydání. Zdrojem párování je výslovně uvedené téma ve skladbě vydání a odpovídající nahrávka v archivu. Archivní délky souborů jsou v sekundách v tabulce `clip`. Za samostatný díl nepočítáme každý úryvek, který má ČRo ve svém podcastovém kanálu. Bez ověřených délek jednotlivých komentářů ani redakčních rolí se celé vydání nepřipisuje jedné osobě.
