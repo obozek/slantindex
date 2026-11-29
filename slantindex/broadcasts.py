@@ -28,7 +28,7 @@ def check_cue_pair(intro, exit_cue):
 
 
 INTERVIEW_ROLES = {"external_guest", "station_reporter", "station_analyst", "station_commentator",
-                   "station_correspondent", "station_collaborator", "concert_presenter"}
+                   "station_correspondent", "station_collaborator", "former_station_correspondent", "concert_presenter"}
 
 
 def confirmed_seconds(intervals, start, end):
@@ -46,12 +46,18 @@ def interview_cues(block, credit_source):
     require(credit_source and block.get("creditSource") == credit_source, "Mismatched interview credit source")
     audio = checked_audio(block["recording"])
     pairs = {}
+    inserts = {}
     for appearance in block["appearances"]:
         if appearance["appearance"] != "interview" or "exitCue" not in appearance:
             continue
         intro, exit_cue = appearance["introCue"], appearance["exitCue"]
         check_cue_pair(intro, exit_cue)
-        roles = pairs.setdefault((*intro, *exit_cue), set())
+        key = (*intro, *exit_cue)
+        roles = pairs.setdefault(key, set())
+        for insert in appearance.get("recordedInsertWindows", []):
+            require(isinstance(insert, list) and len(insert) == 2 and all(type(t) is int for t in insert)
+                    and intro[1] <= insert[0] < insert[1] <= exit_cue[0], "Invalid recorded insert")
+            inserts.setdefault(key, set()).add(tuple(insert))
         role = appearance.get("editorialRole")
         if role in INTERVIEW_ROLES:
             roles.add(role)
@@ -67,8 +73,13 @@ def interview_cues(block, credit_source):
         window = {"intro": [a, b], "exit": [c, d]}
         if roles:
             window["roles"] = sorted(roles)
+        gaps = sorted(inserts.get((a, b, c, d), ()))
+        if gaps:
+            require(all(left[1] <= right[0] for left, right in zip(gaps, gaps[1:])), "Overlapping recorded inserts")
+            window["recordedInsertWindows"] = [list(gap) for gap in gaps]
         if matches is not None:
-            window["verifiedCoreSeconds"] = confirmed_seconds(intervals, b, c)
+            window["verifiedCoreSeconds"] = confirmed_seconds(intervals, b, c) - sum(
+                confirmed_seconds(intervals, start, end) for start, end in gaps)
         windows.append(window)
     return {"audio": audio["url"], "sha256": audio["sha256"], "windows": windows}
 

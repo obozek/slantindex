@@ -32,6 +32,9 @@ CREATE TABLE interview_cue(airing INTEGER NOT NULL REFERENCES airing(id), ordina
                            PRIMARY KEY(airing, ordinal));
 CREATE TABLE interview_role(airing INTEGER NOT NULL, ordinal INTEGER NOT NULL, role TEXT NOT NULL,
                             PRIMARY KEY(airing,ordinal,role), FOREIGN KEY(airing,ordinal) REFERENCES interview_cue(airing,ordinal));
+CREATE TABLE interview_insert(airing INTEGER NOT NULL, ordinal INTEGER NOT NULL, start_second INTEGER NOT NULL,
+                            end_second INTEGER NOT NULL, PRIMARY KEY(airing,ordinal,start_second),
+                            FOREIGN KEY(airing,ordinal) REFERENCES interview_cue(airing,ordinal));
 CREATE TABLE interview_measurement(airing INTEGER NOT NULL, ordinal INTEGER NOT NULL, verified_core_seconds INTEGER NOT NULL,
                             PRIMARY KEY(airing,ordinal), FOREIGN KEY(airing,ordinal) REFERENCES interview_cue(airing,ordinal));
 CREATE TABLE clip(recording TEXT NOT NULL REFERENCES recording(source), source TEXT NOT NULL,
@@ -83,6 +86,9 @@ def populate(db, data):
                     for i, pair in enumerate(cues["windows"], 1)])
                 db.executemany("INSERT INTO interview_role VALUES(?,?,?)", [
                     (slot["id"], i, role) for i, pair in enumerate(cues["windows"], 1) for role in pair.get("roles", [])])
+                db.executemany("INSERT INTO interview_insert VALUES(?,?,?,?)", [
+                    (slot["id"], i, a, b) for i, pair in enumerate(cues["windows"], 1)
+                    for a, b in pair.get("recordedInsertWindows", [])])
                 db.executemany("INSERT INTO interview_measurement VALUES(?,?,?)", [
                     (slot["id"], i, pair["verifiedCoreSeconds"]) for i, pair in enumerate(cues["windows"], 1)
                     if "verifiedCoreSeconds" in pair])

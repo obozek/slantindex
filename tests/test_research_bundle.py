@@ -20,6 +20,10 @@ class ResearchBundleTests(unittest.TestCase):
         window, = interview_cues(block, "credit")["windows"]
         self.assertEqual(window["roles"], ["external_guest", "station_analyst"])
         self.assertEqual(window["verifiedCoreSeconds"], 31)
+        guest["recordedInsertWindows"] = [[24, 43]]
+        window, = interview_cues(block, "credit")["windows"]
+        self.assertEqual(window["recordedInsertWindows"], [[24, 43]])
+        self.assertEqual(window["verifiedCoreSeconds"], 24)
         del block["audioMatch"]
         self.assertNotIn("verifiedCoreSeconds", interview_cues(block, "credit")["windows"][0])
 

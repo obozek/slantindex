@@ -1,5 +1,7 @@
 """Compare the small public snapshot with its rendered release in either mode."""
+import argparse
 from contextlib import closing
+from datetime import date
 import json
 import re
 import sqlite3
@@ -7,7 +9,7 @@ import sys
 from pathlib import Path
 
 
-def check(root):
+def check(root, research_dir=None, months=None):
     release = json.loads((root / "data.json").read_text())
     summary = json.loads((root / "summary.json").read_text())
     guide = (root / "llms.txt").read_text()
@@ -65,6 +67,8 @@ def check(root):
         windows = [(slot["id"], i, w) for ep in release["broadcasts"] for slot in ep["slots"]
                    for i, w in enumerate(slot.get("interviewCues", {}).get("windows", []), 1)]
         roles = sorted((slot, i, role) for slot, i, w in windows for role in w.get("roles", []))
+        inserts = sorted((slot, i, a, b) for slot, i, w in windows for a, b in w.get("recordedInsertWindows", []))
+        assert inserts == db.execute("SELECT * FROM interview_insert ORDER BY airing,ordinal,start_second").fetchall()
         measured = sorted((slot, i, w["verifiedCoreSeconds"]) for slot, i, w in windows if "verifiedCoreSeconds" in w)
         assert roles == db.execute("SELECT * FROM interview_role ORDER BY airing,ordinal,role").fetchall()
         assert measured == db.execute("SELECT * FROM interview_measurement ORDER BY airing,ordinal").fetchall()
@@ -93,8 +97,30 @@ def check(root):
                 name: row["guests"] for name, row in audit["shows"].items()}
             minutes = db.execute("SELECT coalesce(sum(minutes), 0) FROM airtime").fetchone()[0]
             assert abs(minutes - audit["minutes"]) < 1e-6
+    if research_dir is not None:
+        from slantindex.archive import connect
+        from slantindex.release import ROOT, build
+
+        if release["mode"] != "observed":
+            raise ValueError("--research-dir verifies an observed edition")
+        with closing(connect(":memory:")) as db:
+            rebuilt = build(db, date.fromisoformat(release["last"]), "observed",
+                            months or ROOT / "data/archive", research_dir=research_dir)
+        for field in ("broadcasts", "excerpts", "researchWindow", "airtime", "institutions", "positionSources"):
+            if rebuilt[field] != release[field]:
+                raise ValueError(f"Public {field} differs from research bundle {research_dir}")
+        print("Verified recordings, excerpts, audited sample, airtime, institutions and position sources against the research bundle.")
     print("Public summary, provenance and guide links match the full release.")
 
 
 if __name__ == "__main__":
-    check(Path(sys.argv[1]))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("site", type=Path)
+    parser.add_argument("--research-dir", type=Path, help="Reproduce the observed research fields in memory")
+    parser.add_argument("--months", type=Path, help="Monthly schedule archive used with --research-dir")
+    args = parser.parse_args()
+    if args.months and not args.research_dir:
+        parser.error("--months requires --research-dir")
+    if args.research_dir and not __package__:
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    check(args.site, args.research_dir, args.months)

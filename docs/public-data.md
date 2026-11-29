@@ -60,4 +60,10 @@ python3 scripts/check_commentary_repeats.py --research-dir "$RESEARCH" --sqlite 
 
 Each excerpt segment exposes the measured parts of its interview core on the station-hour recording in `aircheckWindows` and SQLite table `excerpt_aircheck_interval`. The show directory links to the first confirmed second. When the archive joins two scheduled hours, the segment can override the excerpt’s default with its own `aircheck` URL, SHA-256, slot ID and scheduled start. Each SQLite interval includes its source hour. `coreSeconds` counts the union on the archive time axis.
 
-Interview cue windows can include the documented editorial roles and `verifiedCoreSeconds`. This duration counts the union of matching reference audio between the end of the introduction and the start of the farewell, including questions. A shared interview contributes once. Missing interval evidence leaves the duration absent. The summary exposes the count and sum under `interviewMeasurements`. SQLite exposes `interview_role` and `interview_measurement`, keyed to the scheduled airing and interview ordinal.
+Interview cue windows can include the documented editorial roles and `verifiedCoreSeconds`. This duration counts the union of matching reference audio between the end of the introduction and the start of the farewell, including questions. Documented embedded recordings are subtracted from the matched seconds. Their archive windows are available in `recordedInsertWindows` and the SQLite table `interview_insert`. A shared interview contributes once. Missing interval evidence leaves the duration absent. The summary exposes the count and sum under `interviewMeasurements`. SQLite exposes `interview_role` and `interview_measurement`, keyed to the scheduled airing and interview ordinal.
+
+To verify an observed build against a specific research checkout, run the following from the implementation checkout. This also checks both JSON downloads and the SQLite file. The research comparison rebuilds the public research fields using an empty in-memory database. Pass `--months` if the edition used a different monthly schedule archive.
+
+```sh
+python scripts/check_summary.py site/dist --research-dir ../slantindex/data/research
+```
