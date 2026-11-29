@@ -1,6 +1,6 @@
 # Podklady za 29. října až 27. listopadu 2026
 
-Denní program ČRo Plus obsahuje 2 594 položek ve 30 pražských dnech. [Katalog nahrávek](../data/research/broadcasts/) spojuje 385 různých dílů s 960 termíny. U 192 dílů a 498 termínů evidujeme externího hosta či komentátora. Ve 19 pořadech jde celkem o 211 různých lidí a 12 667 odhadovaných minut. Čas v pořadu s nedoloženým složením panelu či délkou příspěvku zůstává nepřidělený.
+Denní program ČRo Plus obsahuje 2 594 položek ve 30 pražských dnech. [Katalog nahrávek](../data/research/broadcasts/) spojuje 430 různých dílů s 1 016 termíny. U 195 dílů a 502 termínů evidujeme externího hosta či komentátora. Ve 20 pořadech jde celkem o 216 různých lidí a 12 720,73 odhadovaných minut. Čas v pořadu s nedoloženým složením panelu či délkou příspěvku zůstává nepřidělený.
 
 | Ukazatel | Ekonomická osa | Kulturní osa |
 | --- | ---: | ---: |
@@ -8,27 +8,55 @@ Denní program ČRo Plus obsahuje 2 594 položek ve 30 pražských dnech. [Kat
 | Minuty s použitelným návrhem | 1 336,5 | 1 281,17 |
 | Různí hosté s návrhem | 30 | 27 |
 | Vystoupení s návrhem v ověřených premiérách | 34 | 31 |
-| Podíl minut s návrhem | 10,55 % | 10,11 % |
-| Do hranice 60 % při schválení návrhů zbývá minut | 6 263,7 | 6 319,03 |
+| Podíl minut s návrhem | 10,51 % | 10,07 % |
+| Do hranice 60 % při schválení návrhů zbývá minut | 6 295,94 | 6 351,27 |
 
-Publikační hranice je 7 600,2 minut na osu. Doložená příslušnost k organizaci připadá na 6 270,67 externích minut. I kdyby všechny uvedené instituce získaly skóre, chybělo by 1 329,53 minut. Výsledek nelze dopočítat přiřazením nuly dosud nezařazeným lidem. Nula vyžaduje doložený středový postoj.
+Publikační hranice je 7 632,44 minut na osu. Doložená příslušnost k organizaci připadá na 6 325,67 externích minut. I kdyby všechny uvedené instituce získaly skóre, chybělo by 1 306,77 minut. Výsledek nelze dopočítat přiřazením nuly dosud nezařazeným lidem. Nula vyžaduje doložený středový postoj.
+
+Z 502 termínů s externí účastí má 498 přidělenou kladnou minutáž. V premiéře pořadu *Peníze a vliv* 24. listopadu v 11:10 je doložen jeden host. Délka jeho příspěvku zůstala neurčená. Opravený soupis proto u názvu *Peníze a vliv Jany Klímové* uvádí sedm termínů s externí účastí. Osmý termín tohoto názvu je spárovaný s nahrávkou a do počtu externích vystoupení nevstoupil. [Denní program ČRo](https://api.rozhlas.cz/data/v2/schedule/day/2026/11/24/plus.json) · [Nahrávka](https://www.mujrozhlas.cz/rapi/view/episode/55164918-248b-3061-bad5-8bc1e424a71a)
 
 Kulatý stůl 9. listopadu měl tři účastníky. V padesátiminutovém termínu dostává každý 16 minut a 40 sekund. SPD a Motoristé pozvání odmítli a za tento díl mají nulu výskytů. [Seznam hostů přímo u vysílatele](https://radiozurnal.rozhlas.cz/jak-vypada-nova-koncepce-armady-a-kolik-penez-melo-jit-na-obranu-poslechnete-si-9655409)
 
 [Termíny, minuty a oba zdrojové odkazy](../data/research/airtime/2026-11-27.csv) · [Součty podle pořadu a organizace](../data/research/windows/2026-11-27.json) · [Zastoupení organizací](november-organization-research.md) · [Ověření pořadu PAQ v hodinových nahrávkách](paq-listopad.md) · [Metodika](../METHODOLOGY.md)
+
+## Doklady k rozhovorům a listopadovým reprízám
+
+Všech 70 dílů pořadů *Interview Plus*, *Osobnost Plus* a *Pro a proti* má vedle nahrávky také odkaz na datovanou stránku pořadu, kde ČRo představuje hosty. Dne 4. listopadu Osobnost Plus představila hosta jako ředitele Občanského institutu. Na tři odvysílání rozhovoru v okně připadá dohromady 80 již přidělených minut. [Katalog rozhovorů](../data/research/broadcasts/2026-10-29_2026-11-27.json) · [Představení za Občanský institut](https://plus.rozhlas.cz/trump-jako-chroma-kachna-bude-spis-hyperaktivni-v-zahranicni-politice-9654251)
+
+V repríze *Hovorů* 29. října ve 2:05 popisuje tvůrce projektu *Postapo Praha* vlastní fotografickou práci. ČRo uvádí také jeho zaměstnání v TV Prima. V rozhovoru vystupuje za svůj projekt. Všech 25 minut proto patří externímu hostu bez přiřazené organizace. [Rozhovor o vzniku projektu](https://plus.rozhlas.cz/cele-vzniklo-nahodou-chtel-jsem-si-vystrelit-z-kolegy-vzpomina-tvurce-projektu-9601678) · [Program k termínu 21322190](https://api.rozhlas.cz/data/v2/schedule/day/2026/10/29/plus.json)
+
+ČRo u speciálu *Hovorů* odvysílaného 4. listopadu uvádí moderátora a tři účastníky besedy v Kině Pilotů. Archivní nahrávka trvá 53 minut a 44 sekund, v programu měla prostor 55 minut. Jako odhad používáme délku nahrávky. Na každého účastníka vychází třetina z 3 224 sekund, přibližně 17 minut a 55 sekund včetně otázek. [Nahrávka a obsazení](https://plus.rozhlas.cz/divadlo-jary-cimrmana-zahajuje-60-sezonu-ja-se-tesim-na-kazdy-predstaveni-tvrdi-9652880) · [Termín 4. listopadu](https://api.rozhlas.cz/data/v2/schedule/day/2026/11/04/plus.json)
+
+V cyklu *Rekonstrukce Dálkového výslechu* jsou doložené dva rozhovory. Rozhovor s Karlem Hvížďalou má v archivu 46:51 a byl zařazen do dvou termínů dlouhých 55 a 46 minut. Rozhovor s Edou Kriseovou má 27:01 při 25 minutách v programu. U všech tří termínů evidujeme účast jednoho hosta. Přidělení minut čeká na ověření odvysílané verze. [Hvížďala](https://plus.rozhlas.cz/tri-sta-stran-na-podlaze-karel-hvizdala-o-vzniku-dalkoveho-vyslechu-9640843) · [Kriseová](https://www.mujrozhlas.cz/kosatik-rekonstrukce-dalkoveho-vyslechu/kniha-musi-vyjit-do-tri-dnu-eda-kriseova-o-napinavych-dnech)
+
+Katalog nově pokrývá všech 34 termínů *Vědy Plus*, 18 termínů *Portrétů*, osm termínů *Hlasů paměti*, osm termínů cyklu *Stopy, fakta, tajemství* a pět vysílání pořadu *Nic osobního, prostě byznys*. U dvou běžných termínů *Hovorů* z 18. a 19. listopadu obsahuje program jen obecný popis. Díl zveřejněný 18. listopadu zůstává pro oba termíny kandidátem. [Nové vazby na termíny a nahrávky](../data/research/broadcasts/2026-10-29_2026-11-27_doplneni.json) · [Soupis podle pořadů](../data/research/programy/2026-11-27.csv)
+
+K jednotlivým nahrávkám je připojeno také všech 30 termínů *Radioknihy*. Číslo kapitoly a kniha v popisu programu určují díl i tehdy, když archiv zveřejnil nahrávku až po půlnoci. U 29 večerních termínů připadá datum zveřejnění na následující den. Výjimkou je patnáctá část *Dvanácti dnů*, kterou Plus uvedl 4. listopadu v 00:10 jako reprízu. Četba knihy nepřidává minuty externích rozhovorů. [Všech 30 kapitol s nahrávkami a časy](../data/research/broadcasts/2026-10-29_2026-11-27_radiokniha.json) · [Program 4. listopadu](https://api.rozhlas.cz/data/v2/schedule/day/2026/11/04/plus.json)
 
 ## Ověření z veřejné SQLite databáze
 
 Po sestavení webu otevřete `site/dist/slantindex.sqlite`. Pro součet minut, 60% publikační práh a podíl s použitelnými návrhy stačí tyto dotazy.
 
 ```sql
-SELECT COUNT(*) AS terminy, SUM(minutes) AS minuty, 0.6 * SUM(minutes) AS prah FROM airtime;
+SELECT COUNT(*) AS terminy_s_hostem, SUM(minutes) AS minuty, 0.6 * SUM(minutes) AS prah
+FROM airtime WHERE external_guests > 0;
 SELECT axis, scenario, scored_minutes, scored_guests, first_appearances, coverage, missing_minutes
 FROM research_coverage ORDER BY axis, scenario;
 SELECT name, score FROM axis;
 ```
 
 Řádek `includingProposals` ukazuje dopad případného schválení návrhů platných ke vzniku dílů. Veřejný index čte pouze schválené posudky. Sestavení ze zdrojů popisuje [veřejný datový formát](../docs/public-data.md).
+
+Přiřazení organizací lze u opravených termínů ověřit přímo proti odkazu na představení hosta. U prvního termínu vychází jeden host, 25 minut a prázdná organizace. Zbývající tři řádky patří Občanskému institutu a jejich součet je 80 minut.
+
+```sql
+SELECT t.slot_id, t.external_guests, t.minutes, a.organization, r.credit_source
+FROM airtime AS t
+JOIN recording AS r ON r.source = t.recording
+LEFT JOIN affiliation AS a ON a.recording = r.source
+WHERE t.slot_id IN (21322190, 21381491, 21381532, 21381561)
+ORDER BY t.slot_id;
+```
 
 ## Hlavní zprávy
 

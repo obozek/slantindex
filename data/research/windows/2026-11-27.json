@@ -246,11 +246,11 @@
   ],
   "scheduleDays": 30,
   "scheduleSlots": 2594,
-  "guests": 211,
-  "episodes": 192,
-  "airings": 498,
-  "minutes": 12667.0,
-  "representedMinutes": 6270.666666666667,
+  "guests": 216,
+  "episodes": 195,
+  "airings": 502,
+  "minutes": 12720.733333333334,
+  "representedMinutes": 6325.666666666667,
   "organizationMinutes": {
     "ANO": 365.6666666666667,
     "Alarm": 69.0,
@@ -268,12 +268,12 @@
     "Echo24": 97.5,
     "Evropská federace novinářů": 50.0,
     "Evropští konzervativci a reformisté (ECR)": 39.0,
-    "FTV Prima": 25.0,
     "Filosofický ústav AV ČR": 17.666666666666668,
     "Harvardova univerzita": 76.0,
+    "Herzlovo centrum izraelských studií": 69.0,
     "Hospodářská komora ČR": 13.5,
     "IKEM": 25.0,
-    "Institut mezinárodních studií FSV UK": 78.0,
+    "Institut mezinárodních studií FSV UK": 147.0,
     "KDH": 77.0,
     "KDU-ČSL": 217.0,
     "Kolumbijská univerzita": 178.0,
@@ -286,6 +286,7 @@
     "Motoristé sobě": 100.5,
     "Městský soud v Praze": 39.0,
     "ODS": 172.16666666666666,
+    "Občanský institut": 80.0,
     "Ochránce práv dětí": 78.0,
     "Ostravská univerzita": 24.0,
     "Piráti": 64.5,
@@ -304,7 +305,7 @@
     "Svět motorů": 78.0,
     "TOP 09": 65.0,
     "Trikolora": 52.5,
-    "Univerzita Karlova": 532.0,
+    "Univerzita Karlova": 394.0,
     "Vysoká škola ekonomická v Praze": 78.0,
     "Západočeská univerzita v Plzni": 49.0,
     "Ústav výzkumu globální změny AV ČR": 50.0,
@@ -332,10 +333,10 @@
       "minutes": 974.0
     },
     "Hovory": {
-      "guests": 22,
-      "episodes": 21,
-      "airings": 44,
-      "minutes": 1079.0
+      "guests": 25,
+      "episodes": 22,
+      "airings": 45,
+      "minutes": 1132.7333333333333
     },
     "Interview Plus": {
       "guests": 22,
@@ -360,6 +361,12 @@
       "episodes": 3,
       "airings": 4,
       "minutes": 107.0
+    },
+    "Kosatík: Rekonstrukce Dálkového výslechu": {
+      "guests": 2,
+      "episodes": 2,
+      "airings": 3,
+      "minutes": 0.0
     },
     "Kulatý stůl": {
       "guests": 15,
@@ -440,14 +447,14 @@
       "scoredGuests": 0,
       "firstAppearances": 0,
       "coverage": 0.0,
-      "missingMinutes": 7600.2
+      "missingMinutes": 7632.44
     },
     "cultural": {
       "scoredMinutes": 0.0,
       "scoredGuests": 0,
       "firstAppearances": 0,
       "coverage": 0.0,
-      "missingMinutes": 7600.2
+      "missingMinutes": 7632.44
     }
   },
   "includingProposals": {
@@ -455,15 +462,15 @@
       "scoredMinutes": 1336.5,
       "scoredGuests": 30,
       "firstAppearances": 34,
-      "coverage": 0.10551038130575512,
-      "missingMinutes": 6263.7
+      "coverage": 0.10506469752792029,
+      "missingMinutes": 6295.94
     },
     "cultural": {
       "scoredMinutes": 1281.1666666666667,
       "scoredGuests": 27,
       "firstAppearances": 31,
-      "coverage": 0.10114207520854715,
-      "missingMinutes": 6319.033333333333
+      "coverage": 0.10071484348386624,
+      "missingMinutes": 6351.273333333333
     }
   }
 }
