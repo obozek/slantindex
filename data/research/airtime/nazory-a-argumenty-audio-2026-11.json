@@ -270,6 +270,49 @@
               1336
             ]
           }
+        },
+        {
+          "source": "https://plus.rozhlas.cz/petr-hartman-17-listopad-a-politici-na-narodni-tride-9657241",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/a66c6b902593305f2b1125fbe16a6166.mp3",
+            "sha256": "d659b41ebecf12d020958f4177259cfcc9828f7a1f1df32ac6ebbd819fa0d1be"
+          },
+          "author": "Petr Hartman",
+          "lastAnchor": 197,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                205
+              ],
+              "edition": [
+                329.0,
+                534.0
+              ],
+              "hour": [
+                2335.8,
+                2540.8
+              ],
+              "probes": 26,
+              "minSimilarity": 0.624
+            }
+          ],
+          "differentDayControl": {
+            "aircheck": {
+              "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/12.mp3",
+              "sha256": "21c16af4ffaf0f9833dfba08eaa27fb3687d420e0b481d8ff050ca30478aaad0"
+            },
+            "probes": 26,
+            "matchedProbes": 0,
+            "threshold": 0.45
+          },
+          "onAirCredit": {
+            "capacity": "redakční kolega moderátora",
+            "capacityCue": [
+              324,
+              331
+            ]
+          }
         }
       ],
       "slotId": 21382995,
@@ -935,6 +978,65 @@
               1306
             ]
           }
+        },
+        {
+          "source": "https://plus.rozhlas.cz/lukas-jelinek-sedmatricet-let-po-listopadu-vzpominejme-i-na-co-se-nepovedlo-9657001",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/20a20fdaf4f3e96d1dd5179a1049ad2e.mp3",
+            "sha256": "4e95f9d7e4d712e79990651e6d8fcac0eefe65830461bc47d56535474068efa7"
+          },
+          "author": "Lukáš Jelínek",
+          "lastAnchor": 229,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                104
+              ],
+              "edition": [
+                1323.7,
+                1427.7
+              ],
+              "hour": [
+                3362.8,
+                3466.8
+              ],
+              "probes": 13,
+              "minSimilarity": 0.563
+            },
+            {
+              "clip": [
+                128,
+                237
+              ],
+              "edition": [
+                1428.6,
+                1537.6
+              ],
+              "hour": [
+                3467.6,
+                3576.6
+              ],
+              "probes": 14,
+              "minSimilarity": 0.937
+            }
+          ],
+          "differentDayControl": {
+            "aircheck": {
+              "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/12.mp3",
+              "sha256": "21c16af4ffaf0f9833dfba08eaa27fb3687d420e0b481d8ff050ca30478aaad0"
+            },
+            "probes": 30,
+            "matchedProbes": 0,
+            "threshold": 0.45
+          },
+          "onAirCredit": {
+            "capacity": "politolog",
+            "capacityCue": [
+              1314,
+              1325
+            ]
+          }
         }
       ],
       "slotId": 21383322,
@@ -1088,6 +1190,49 @@
               1209
             ]
           }
+        },
+        {
+          "source": "https://plus.rozhlas.cz/petr-honzejk-da-se-volbam-v-cesku-jeste-verit-9658181",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/044d402c94f2457a2799c43a5c8505e7.mp3",
+            "sha256": "304a35abbcb3051f7d51782b60d12a3aaabf3d21188c5e00041cd111c1972c46"
+          },
+          "author": "Petr Honzejk",
+          "lastAnchor": 323,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                331
+              ],
+              "edition": [
+                309.6,
+                640.6
+              ],
+              "hour": [
+                2329.1,
+                2660.1
+              ],
+              "probes": 42,
+              "minSimilarity": 0.619
+            }
+          ],
+          "differentDayControl": {
+            "aircheck": {
+              "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/12.mp3",
+              "sha256": "21c16af4ffaf0f9833dfba08eaa27fb3687d420e0b481d8ff050ca30478aaad0"
+            },
+            "probes": 42,
+            "matchedProbes": 0,
+            "threshold": 0.45
+          },
+          "onAirCredit": {
+            "capacity": "komentátor Hospodářských novin",
+            "capacityCue": [
+              304,
+              311
+            ]
+          }
         }
       ],
       "slotId": 21383410,
@@ -1218,6 +1363,99 @@
               [
                 1075,
                 1086
+              ]
+            ]
+          }
+        },
+        {
+          "source": "https://plus.rozhlas.cz/ondrej-neff-zakaz-s-doporucenim-9658256",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/abb0586746d8d9b593ad8209419e1237.mp3",
+            "sha256": "9a2737c2e999c766dc7f244308255de35b5e4db8259b2fb6854cf41f200abb3c"
+          },
+          "author": "Ondřej Neff",
+          "lastAnchor": 198,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                206
+              ],
+              "edition": [
+                1334.2,
+                1540.2
+              ],
+              "hour": [
+                3342.2,
+                3548.2
+              ],
+              "probes": 26,
+              "minSimilarity": 0.704
+            }
+          ],
+          "differentDayControl": {
+            "aircheck": {
+              "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/12.mp3",
+              "sha256": "21c16af4ffaf0f9833dfba08eaa27fb3687d420e0b481d8ff050ca30478aaad0"
+            },
+            "probes": 26,
+            "matchedProbes": 0,
+            "threshold": 0.45
+          },
+          "onAirCredit": {
+            "capacity": "vydavatel Neviditelného psa a autor sci-fi",
+            "capacityCue": [
+              1316,
+              1336
+            ]
+          }
+        },
+        {
+          "source": "https://plus.rozhlas.cz/julie-hrstkova-superdavka-socialni-experiment-ktery-dal-zhorsuje-situaci-na-trhu-9658345",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/de1760ee40cea03c44a8902b3a5bca72.mp3",
+            "sha256": "775ebe602c901d9acaeb2b923312bd704aa69881ab5acb248d9294c7348c734e"
+          },
+          "author": "Julie Hrstková",
+          "lastAnchor": 266,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                274
+              ],
+              "edition": [
+                530.4,
+                804.4
+              ],
+              "hour": [
+                2538.4,
+                2812.4
+              ],
+              "probes": 35,
+              "minSimilarity": 0.657
+            }
+          ],
+          "differentDayControl": {
+            "aircheck": {
+              "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/12.mp3",
+              "sha256": "21c16af4ffaf0f9833dfba08eaa27fb3687d420e0b481d8ff050ca30478aaad0"
+            },
+            "probes": 35,
+            "matchedProbes": 0,
+            "threshold": 0.45
+          },
+          "onAirCredit": {
+            "capacity": "ekonomická komentátorka Hospodářských novin",
+            "capacityCue": [
+              524,
+              531
+            ],
+            "speaker": "Julie Hrstková",
+            "speakerCues": [
+              [
+                524,
+                531
               ]
             ]
           }
@@ -1411,6 +1649,103 @@
               1303
             ]
           }
+        },
+        {
+          "source": "https://plus.rozhlas.cz/jan-fingerland-co-znamena-ze-barma-podle-mezinarodniho-soudniho-dvora-spachala-9658617",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/a9a6f08ffc2a2ccaf9bd138292b3f6c5.mp3",
+            "sha256": "e0e524baafd9b3f83f572d39e0a1a063b278fe1d151785a583a872d033e355e3"
+          },
+          "author": "Jan Fingerland",
+          "lastAnchor": 266,
+          "intervals": [
+            {
+              "clip": [
+                24,
+                274
+              ],
+              "edition": [
+                781.9,
+                1031.9
+              ],
+              "hour": [
+                2792.7,
+                3042.7
+              ],
+              "probes": 32,
+              "minSimilarity": 0.507
+            }
+          ],
+          "differentDayControl": {
+            "aircheck": {
+              "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/12.mp3",
+              "sha256": "21c16af4ffaf0f9833dfba08eaa27fb3687d420e0b481d8ff050ca30478aaad0"
+            },
+            "probes": 35,
+            "matchedProbes": 0,
+            "threshold": 0.45
+          },
+          "onAirCredit": {
+            "capacity": "komentátor Českého rozhlasu",
+            "capacityCue": [
+              770,
+              779
+            ]
+          }
+        },
+        {
+          "source": "https://plus.rozhlas.cz/ondrej-konrad-opravny-pokus-o-socialni-demokracii-9658626",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/6aa328d03e848d755dcb6ca137532858.mp3",
+            "sha256": "91bccf42e7598d8aaad41298b608a7f3c1b1bab8383558a3030ba1e9daed5903"
+          },
+          "author": "Ondřej Konrád",
+          "lastAnchor": 204,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                212
+              ],
+              "edition": [
+                525.5,
+                737.5
+              ],
+              "hour": [
+                2536.3,
+                2748.3
+              ],
+              "probes": 27,
+              "minSimilarity": 0.623
+            }
+          ],
+          "differentDayControl": {
+            "aircheck": {
+              "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/12.mp3",
+              "sha256": "21c16af4ffaf0f9833dfba08eaa27fb3687d420e0b481d8ff050ca30478aaad0"
+            },
+            "probes": 27,
+            "matchedProbes": 0,
+            "threshold": 0.45
+          },
+          "onAirCredit": {
+            "capacity": "komentátor Českého rozhlasu",
+            "capacityCue": [
+              521,
+              529
+            ],
+            "speaker": "Ondřej Konrád",
+            "speakerCues": [
+              [
+                521,
+                529
+              ],
+              [
+                737,
+                741
+              ]
+            ]
+          }
         }
       ],
       "slotId": 21383628,
@@ -1592,6 +1927,49 @@
                 1351,
                 1356
               ]
+            ]
+          }
+        },
+        {
+          "source": "https://plus.rozhlas.cz/iva-pekarkova-je-blondyna-ma-blond-vlasy-9658843",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/fc684b25e865f608ce48724a790dffa6.mp3",
+            "sha256": "e5afcd572b7e1bf5bc62e6817767edab51bf28bc9b667cea2e5ba2a0da4712f9"
+          },
+          "author": "Iva Pekárková",
+          "lastAnchor": 175,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                183
+              ],
+              "edition": [
+                1365.6,
+                1548.6
+              ],
+              "hour": [
+                3403.3,
+                3586.3
+              ],
+              "probes": 23,
+              "minSimilarity": 0.615
+            }
+          ],
+          "differentDayControl": {
+            "aircheck": {
+              "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/12.mp3",
+              "sha256": "21c16af4ffaf0f9833dfba08eaa27fb3687d420e0b481d8ff050ca30478aaad0"
+            },
+            "probes": 23,
+            "matchedProbes": 0,
+            "threshold": 0.45
+          },
+          "onAirCredit": {
+            "capacity": "spisovatelka",
+            "capacityCue": [
+              1356,
+              1366
             ]
           }
         }
