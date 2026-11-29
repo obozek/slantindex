@@ -42,6 +42,29 @@ Stejný katalog zahrnuje také všechna čtyři týdenní vydání Týdne Plus a
 
 Profily PAQ Research, Centra veřejných financí a IDEA odkazují na společně vydanou daňovou reformu. Doložené účasti každé ze tří institucí se počítají zvlášť. Díl Hlavních zpráv z 27. listopadu představuje hosta konkrétně za Centrum veřejných financí při IES FSV UK. Případný postoj centra proto nepřevádíme na celou univerzitu. [Společná publikace](https://idea.cerge-ei.cz/zpravy/chytrejsi-dane-navrh-reformy-pro-odolne-a-prosperujici-cesko) · [Obsazení vysílání](https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620)
 
+## Zvukové hranice komentářů v Názorech a argumentech
+
+U všech 40 vazeb z 18.–27. listopadu jsme našli souvislý úsek samostatného komentáře zároveň v archivním vydání pořadu a v poledním hodinovém záznamu Plusu. Sjednocení ověřených intervalů uvnitř každé hodiny dává **2 h 28 min 21,5 s** za deset vysílání. Výsledek měří zvukovou shodu včetně případných znělek a úvodů. U komentáře Terezy Zavadilové o hodnotě technologické společnosti jsme 18. listopadu doložili 210 sekund a 21. listopadu 162 sekund. Rozdíl vyjadřuje rozsah potvrzené shody. Příčinu zbývající mezery měření samo neurčuje.
+
+| Doložená role autora | Příspěvky v deseti vysíláních | Ověřený úsek v hodinových nahrávkách |
+| --- | ---: | ---: |
+| Externí komentátor či komentátorka | 4 | 14 min 19 s |
+| Komentátor či analytik stanice | 9 | 31 min 10,7 s |
+| Vztah k redakci zůstává otevřený | 27 | 1 h 42 min 51,8 s |
+
+Nahrávky uvádějí celkem 26 různých autorů. U osmi je doložený vztah k redakci. U všech deseti vydání uvádí denní program také moderátora. Například Petr Hartman moderoval 24. listopadu a následující den přispěl vlastním komentářem do vydání Ondřeje Konráda. Uvedené časy se zatím nepřičítají do měsíčního součtu externích hostů. Autor textu a hlas, který jej předčítá, mohou být různí lidé.
+
+Dne 27. listopadu se všechny čtyři komentáře potvrdily i v obou dalších termínech, v hodinách od 18 a od 23 hodin. Tabulka výše zahrnuje pouze polední vydání. Jako kontrolu jsme stejné čtyři klipy hledali v polední hodině předchozího dne. Z celkem 124 sond nepřekročila žádná práh 0,45. Nejvyšší podobnost byla 0,247.
+
+[Intervaly, kredity, zdroje rolí a kontrolní součty 61 zvukových souborů](../data/research/airtime/nazory-a-argumenty-audio-2026-11.json). Pro propojení s veřejnou SQLite odpovídá dvojice `editions[].source` a `clips[].source` sloupcům `clip.recording` a `clip.source`. Časy v polích `clip`, `edition` a `hour` jsou sekundy od začátku příslušného souboru. Mezery mezi intervaly zůstávají otevřené.
+
+Pro zopakování konkrétního měření stáhněte soubor komentáře, archivní vydání a hodinový záznam z polí `audio.url` a `aircheck.url` a ověřte jejich SHA-256. S [verzí porovnávacího nástroje z PR #2](https://github.com/obozek/slantindex/blob/0a236282e77a17d32230aa55b8ccb76863a1423a/scripts/compare_audio.py) spusťte oba příkazy. Například prvních 211 sekund klipu Lídy Rakušanové z 27. listopadu odpovídá intervalu 293,7–504,7 sekundy v archivním vydání a 2331,6–2542,6 sekundy v poledním souboru.
+
+```sh
+python3 scripts/compare_audio.py komentar.mp3 vydani.mp3 --scan
+python3 scripts/compare_audio.py komentar.mp3 hodina.mp3 --scan
+```
+
 ## Rozhovory Ranního Plusu
 
 U devíti klipů z 16.–27. listopadu jsme ověřili účast 14 jmenovaných lidí podle doprovodných článků a popisků přehrávače ČRo. Zvuk každého klipu jsme porovnali s hodinovým záznamem Plusu. U pěti rozhovorů s jediným uvedeným hostem má každá osmivteřinová sonda od začátku až po poslední měřitelnou sekundu stejný posun. Dohromady jde o 43 minut a 40 sekund ověřeného rozhovoru včetně otázek.

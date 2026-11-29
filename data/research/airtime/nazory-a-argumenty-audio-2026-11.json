@@ -1,0 +1,1783 @@
+{
+  "show": "Názory a argumenty",
+  "station": "cro-plus",
+  "method": "Osmisekundové sondy po osmi sekundách včetně posledního použitelného celočíselného začátku. Každá sonda hledá nejlepší shodu zvlášť ve vydání a v hodinové nahrávce. Interval tvoří sousedící sondy s podobností alespoň 0,45 v obou souborech a s rozpětím posunů nejvýše 0,2 sekundy v každém souboru. Poslední začátek je nejméně 16 sekund po prvním. Polootevřené intervaly v sekundách od začátku souboru. Prázdné intervals znamená, že tento test nedoložil souvislý úsek. Author je kredit v názvu zvukového příspěvku. Pole authorRoles uvádí doložený vztah autora k redakci. Totožnost předčítajícího se samostatně neověřovala.",
+  "authorRoles": {
+    "Luboš Palata": {
+      "role": "external_commentator",
+      "source": "https://informace.rozhlas.cz/lubos-palata-5003319"
+    },
+    "Lída Rakušanová": {
+      "role": "external_commentator",
+      "source": "https://informace.rozhlas.cz/lida-rakusanova-5006046"
+    },
+    "Karel Hvížďala": {
+      "role": "external_commentator",
+      "source": "https://informace.rozhlas.cz/karel-hvizdala-5003322"
+    },
+    "Libor Dvořák": {
+      "role": "station_commentator",
+      "source": "https://informace.rozhlas.cz/libor-dvorak-5003286"
+    },
+    "Ondřej Soukup": {
+      "role": "station_commentator",
+      "source": "https://informace.rozhlas.cz/ondrej-soukup-5958178"
+    },
+    "Petr Hartman": {
+      "role": "station_commentator",
+      "source": "https://plus.rozhlas.cz/poslechnete-si-vsechny-uterni-komentare-s-petrem-hartmanem-9658514"
+    },
+    "Jan Fingerland": {
+      "role": "station_commentator",
+      "source": "https://denikn.cz/autor/fingerland/"
+    },
+    "Viktor Daněk": {
+      "role": "station_commentator",
+      "source": "https://informace.rozhlas.cz/ke-zprave-o-stavu-evropske-unie-9648798"
+    }
+  },
+  "editions": [
+    {
+      "date": "2026-11-18",
+      "source": "https://www.mujrozhlas.cz/rapi/view/episode/6b83f942-cc5e-327f-a6ec-8031881a2ee8",
+      "audio": {
+        "url": "https://croaod.cz/download/b10d994d-93fa-4b9e-a0cb-54d5b612c8c0.mp3",
+        "sha256": "773022de624efb2430710af01d2cdbbf4b0f59045afa315fad05fe55c45bb01b"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/18/12.mp3",
+        "sha256": "15004de947b4848976f92e8e6ece1d77f51527b89b1c25f72f614c13c1264fc9"
+      },
+      "clips": [
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/7b9bc601-20c4-3306-bf67-96406ced2ab2",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/29a8e104203d6006798ee72cb4a49285.mp3",
+            "sha256": "66c9f1a736cab2e879a575838de58329b2c646383fc0b4b741c753092a13ad8b"
+          },
+          "author": "Petr Holub",
+          "lastAnchor": 221,
+          "intervals": [
+            {
+              "clip": [
+                24,
+                48
+              ],
+              "edition": [
+                583.3,
+                607.3
+              ],
+              "hour": [
+                2590.2,
+                2614.1
+              ],
+              "probes": 3,
+              "minSimilarity": 0.528
+            },
+            {
+              "clip": [
+                48,
+                72
+              ],
+              "edition": [
+                606.9,
+                630.9
+              ],
+              "hour": [
+                2613.7,
+                2637.7
+              ],
+              "probes": 3,
+              "minSimilarity": 0.564
+            },
+            {
+              "clip": [
+                72,
+                104
+              ],
+              "edition": [
+                630.2,
+                662.2
+              ],
+              "hour": [
+                2637.0,
+                2669.0
+              ],
+              "probes": 4,
+              "minSimilarity": 0.535
+            },
+            {
+              "clip": [
+                120,
+                168
+              ],
+              "edition": [
+                677.5,
+                725.5
+              ],
+              "hour": [
+                2684.3,
+                2732.3
+              ],
+              "probes": 6,
+              "minSimilarity": 0.561
+            },
+            {
+              "clip": [
+                200,
+                224
+              ],
+              "edition": [
+                756.0,
+                779.8
+              ],
+              "hour": [
+                2762.8,
+                2786.7
+              ],
+              "probes": 3,
+              "minSimilarity": 0.621
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/250d30f9-e67e-3b89-af3d-e418ea6bb964",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/0b8c6d07b4d907644304b109778ebc59.mp3",
+            "sha256": "cdbbdd16b4436aa1233de9f30e28535848687f43a744d000b4961917b84fd652"
+          },
+          "author": "Martin Fendrych",
+          "lastAnchor": 229,
+          "intervals": [
+            {
+              "clip": [
+                16,
+                237
+              ],
+              "edition": [
+                819.5,
+                1040.5
+              ],
+              "hour": [
+                2826.4,
+                3047.4
+              ],
+              "probes": 28,
+              "minSimilarity": 0.602
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/68044e19-022c-3f39-8263-ef7bab9c497e",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/dd955be96293764268466bbd4d84e4ef.mp3",
+            "sha256": "22f5c9ed2eb9a47cab3911aee4713a22d7f227bfbb580eca6d97f507aca51e43"
+          },
+          "author": "Jan Fingerland",
+          "lastAnchor": 233,
+          "intervals": [
+            {
+              "clip": [
+                16,
+                241
+              ],
+              "edition": [
+                1082.4,
+                1307.4
+              ],
+              "hour": [
+                3089.2,
+                3314.2
+              ],
+              "probes": 29,
+              "minSimilarity": 0.585
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/972aae6e-0d34-363a-9f5a-a88e3e42c30b",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/692f54aa605c3af72b2bba6b30593084.mp3",
+            "sha256": "6e27e21e4b30cc39ead7a9f9ec78c3f9ae761e1b806e77380ccc62cbcebff0a6"
+          },
+          "author": "Tereza Zavadilová",
+          "lastAnchor": 202,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                210
+              ],
+              "edition": [
+                1335.5,
+                1545.5
+              ],
+              "hour": [
+                3342.4,
+                3552.4
+              ],
+              "probes": 27,
+              "minSimilarity": 0.577
+            }
+          ]
+        }
+      ],
+      "slotId": 21382995,
+      "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/18/plus.json",
+      "presenter": "Ondřej Konrád"
+    },
+    {
+      "date": "2026-11-19",
+      "source": "https://www.mujrozhlas.cz/rapi/view/episode/1169ce08-6020-3cd0-ac6e-228e1d177d69",
+      "audio": {
+        "url": "https://croaod.cz/download/9062891e-55bd-4100-8660-3101f0dd3eca.mp3",
+        "sha256": "398ce9d535f7d771172b6d5c3d5ca134a485874befd247fe650d2a3f8bb86f08"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/19/12.mp3",
+        "sha256": "a627d5e02b855752fc90ca8b57cee6e01dbdeb4a49c96f64dffb321c2f642018"
+      },
+      "clips": [
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/7aed0214-67b7-3070-91e6-1ccc73b505fa",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/37667fb356113eee62078e1ab8a7c0f1.mp3",
+            "sha256": "272fead6b6265048dfc8cc5f641d3518588619bbff1a6e6e10c211c41b2e9148"
+          },
+          "author": "Jiří Pehe",
+          "lastAnchor": 256,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                264
+              ],
+              "edition": [
+                259.1,
+                523.1
+              ],
+              "hour": [
+                2271.9,
+                2535.9
+              ],
+              "probes": 33,
+              "minSimilarity": 0.577
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/b13033f7-1301-3548-a90f-ab68f82c5369",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/23268b2b512dffb900df3569dc7b159d.mp3",
+            "sha256": "cd93c000672dd6a8d5c3ab89205013a60110f7adf645d2f5cfa09d94a52ffef1"
+          },
+          "author": "Kateřina Perknerová",
+          "lastAnchor": 222,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                230
+              ],
+              "edition": [
+                561.1,
+                791.1
+              ],
+              "hour": [
+                2573.9,
+                2803.9
+              ],
+              "probes": 29,
+              "minSimilarity": 0.565
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/291075be-3e58-34a9-9b01-a81f36f481b7",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/2684005365733b1bd44756cc752d3d76.mp3",
+            "sha256": "d2b1e4cd6d8895da320482b210a81b396565a496bc092c8f3f29fb3caa49376a"
+          },
+          "author": "Petr Janyška",
+          "lastAnchor": 211,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                219
+              ],
+              "edition": [
+                820.5,
+                1039.5
+              ],
+              "hour": [
+                2833.3,
+                3052.3
+              ],
+              "probes": 28,
+              "minSimilarity": 0.888
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/8d01f28f-bb7e-3065-a537-657d293ba4aa",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/3b8d8fb047f7bdf1bdfe8e55e5420316.mp3",
+            "sha256": "42a10818947de454b5b2bf991e9e62123db3fe7c7d70e1b7d700738760541fde"
+          },
+          "author": "Tereza Němečková",
+          "lastAnchor": 251,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                259
+              ],
+              "edition": [
+                1064.2,
+                1323.2
+              ],
+              "hour": [
+                3077.0,
+                3336.0
+              ],
+              "probes": 33,
+              "minSimilarity": 0.818
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/e4b8344d-462b-3307-b805-6c2a98733dc4",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/3f9d3d94a16d1815d14dd2e775d1a444.mp3",
+            "sha256": "d760ba883c7798752ac4bb905e3c359f55b12816d82378c7d50372482897e705"
+          },
+          "author": "Luboš Kreč",
+          "lastAnchor": 192,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                200
+              ],
+              "edition": [
+                1339.1,
+                1539.1
+              ],
+              "hour": [
+                3351.9,
+                3551.9
+              ],
+              "probes": 25,
+              "minSimilarity": 0.581
+            }
+          ]
+        }
+      ],
+      "slotId": 21383107,
+      "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/19/plus.json",
+      "presenter": "Petr Hartman"
+    },
+    {
+      "date": "2026-11-20",
+      "source": "https://www.mujrozhlas.cz/rapi/view/episode/0e09f7f2-2afc-39a2-9a61-080f97048484",
+      "audio": {
+        "url": "https://croaod.cz/download/31d8e69d-1e8b-41c8-9f18-13ecf42f66db.mp3",
+        "sha256": "57e256c22e9bd75d1514c4f4cf31cb1c38156fadbd070db54ac393841fe24fef"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/20/12.mp3",
+        "sha256": "db293914fa2f57aa0c4e9c8e9977393999863c8a3c2c64401a087409c5d7de09"
+      },
+      "clips": [
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/9dba0435-7834-3fc3-874a-1599f21094ab",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/9298c61f1e39001738b50365731c8f10.mp3",
+            "sha256": "57ab87ebfe3e413fdca6c2b67e5b95024fd136bf357374a25e3c1fd9fc3f39d7"
+          },
+          "author": "Lída Rakušanová",
+          "lastAnchor": 205,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                213
+              ],
+              "edition": [
+                315.4,
+                528.4
+              ],
+              "hour": [
+                2325.3,
+                2538.3
+              ],
+              "probes": 27,
+              "minSimilarity": 0.586
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/eaaf3121-9a00-3ce6-8835-b53880612e2c",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/848ec67f886c7330ff6df14e052f36ef.mp3",
+            "sha256": "751123dfcd985b30d3184b07b18b61421b2947dbfd368c210e2ab355cc5f7cf6"
+          },
+          "author": "Libor Dvořák",
+          "lastAnchor": 205,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                213
+              ],
+              "edition": [
+                547.1,
+                760.1
+              ],
+              "hour": [
+                2557.0,
+                2769.9
+              ],
+              "probes": 27,
+              "minSimilarity": 0.571
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/94069ca5-ac41-3021-9604-dfcd40eeca20",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/e7e71ad330091c9fdd7414e72f00c61d.mp3",
+            "sha256": "4de593fceb3d2de5f72cef9e48679f53080a181c304f8f22e6f3516082b423e2"
+          },
+          "author": "Alexandr Mitrofanov",
+          "lastAnchor": 274,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                282
+              ],
+              "edition": [
+                1071.0,
+                1353.0
+              ],
+              "hour": [
+                3080.9,
+                3362.9
+              ],
+              "probes": 36,
+              "minSimilarity": 0.594
+            }
+          ]
+        }
+      ],
+      "slotId": 21383220,
+      "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/20/plus.json",
+      "presenter": "Petr Schwarz"
+    },
+    {
+      "date": "2026-11-21",
+      "source": "https://www.mujrozhlas.cz/rapi/view/episode/955502b0-2b8f-3eb5-99cf-5f3c5956f17b",
+      "audio": {
+        "url": "https://croaod.cz/download/af35ebf3-d8f9-42b2-85b7-332b1c6b120f.mp3",
+        "sha256": "9c3bdb6c3d6198e4b0e2060f020de7244d655c335bebe6f0c361a0a7d34906e8"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/21/12.mp3",
+        "sha256": "c8ca7b82b6097068020762085d42b77d044b05594f3ae8aebe1af180964e79d5"
+      },
+      "clips": [
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/e88b3b96-d1d9-3792-bee7-1cb05d3e8d53",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/5ccbde890fd1649635cedb09fe1f1175.mp3",
+            "sha256": "93e8da9fce40f85cfceef7f6877b801b46e7a7a886662252383404cb058da3ac"
+          },
+          "author": "Ondřej Soukup",
+          "lastAnchor": 216,
+          "intervals": [
+            {
+              "clip": [
+                24,
+                48
+              ],
+              "edition": [
+                95.0,
+                118.9
+              ],
+              "hour": [
+                2134.1,
+                2157.9
+              ],
+              "probes": 3,
+              "minSimilarity": 0.507
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/6d4cab22-40aa-3beb-b299-c93efb8c1008",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/b9f5cb09ddb1eb4fc806dbccf54af104.mp3",
+            "sha256": "e8b563eb743e8d7f82ea36bb2bf45eb9a7bbc0071f31899130d4fe12ccdee4e4"
+          },
+          "author": "Jan Fingerland",
+          "lastAnchor": 277,
+          "intervals": [
+            {
+              "clip": [
+                16,
+                285
+              ],
+              "edition": [
+                313.0,
+                582.0
+              ],
+              "hour": [
+                2352.0,
+                2621.0
+              ],
+              "probes": 34,
+              "minSimilarity": 0.801
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/7f5abf7b-c329-3966-8dc4-a318bf117aa8",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/2b6b9935cc4f12b046ce1c4161ac870a.mp3",
+            "sha256": "b16a0a3ac52f384bb01ac1df76a5cf96939401811d945a7d9681034e057bc6c8"
+          },
+          "author": "Kateřina Smejkalová",
+          "lastAnchor": 219,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                152
+              ],
+              "edition": [
+                604.9,
+                756.9
+              ],
+              "hour": [
+                2643.9,
+                2795.9
+              ],
+              "probes": 19,
+              "minSimilarity": 0.674
+            },
+            {
+              "clip": [
+                168,
+                227
+              ],
+              "edition": [
+                760.7,
+                819.7
+              ],
+              "hour": [
+                2799.7,
+                2858.7
+              ],
+              "probes": 8,
+              "minSimilarity": 0.513
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/d44cb202-48b1-3407-9330-70aadeb43571",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/37e506b5e99eb610bfa855ad43302cfa.mp3",
+            "sha256": "c4f704b9c7631fb973e55c45721c9b6bf6edd3f6ba20338661c3e51f8f5017bb"
+          },
+          "author": "Ivan Štern",
+          "lastAnchor": 230,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                238
+              ],
+              "edition": [
+                850.7,
+                1088.7
+              ],
+              "hour": [
+                2889.7,
+                3127.7
+              ],
+              "probes": 30,
+              "minSimilarity": 0.595
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/972aae6e-0d34-363a-9f5a-a88e3e42c30b",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/692f54aa605c3af72b2bba6b30593084.mp3",
+            "sha256": "6e27e21e4b30cc39ead7a9f9ec78c3f9ae761e1b806e77380ccc62cbcebff0a6"
+          },
+          "author": "Tereza Zavadilová",
+          "lastAnchor": 202,
+          "intervals": [
+            {
+              "clip": [
+                24,
+                152
+              ],
+              "edition": [
+                1133.9,
+                1261.9
+              ],
+              "hour": [
+                3172.9,
+                3300.9
+              ],
+              "probes": 16,
+              "minSimilarity": 0.639
+            },
+            {
+              "clip": [
+                176,
+                210
+              ],
+              "edition": [
+                1267.7,
+                1301.7
+              ],
+              "hour": [
+                3306.7,
+                3340.7
+              ],
+              "probes": 5,
+              "minSimilarity": 0.817
+            }
+          ]
+        }
+      ],
+      "slotId": 21383322,
+      "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/21/plus.json",
+      "presenter": "Patricie Polanská"
+    },
+    {
+      "date": "2026-11-22",
+      "source": "https://www.mujrozhlas.cz/rapi/view/episode/a5707af1-9a8f-3a2a-9437-c29068b2d43d",
+      "audio": {
+        "url": "https://croaod.cz/download/8381ff6c-7b0c-4eb4-bc13-bf8c499e0f5f.mp3",
+        "sha256": "e8211abd3b6576e29165f498023bb1c9ca7cef3b59e40122a18cca468213ddfd"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/22/12.mp3",
+        "sha256": "7b9cc5ff5bf297fbcb6608dbb4a409f9f39e19db65f6206de5338c05757ec52b"
+      },
+      "clips": [
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/88467efe-2609-3520-9398-09351d61061f",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/f6c0a18c8e529256a915242c30294a70.mp3",
+            "sha256": "3a25a96509b0e1f4818ecae7a4529aee15848dd1c37a0d842b64b79fc1c0684d"
+          },
+          "author": "Jan Vávra",
+          "lastAnchor": 227,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                235
+              ],
+              "edition": [
+                56.9,
+                291.9
+              ],
+              "hour": [
+                2076.3,
+                2311.3
+              ],
+              "probes": 30,
+              "minSimilarity": 0.578
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/59e36a1c-c801-3f7c-bc50-25b61b9a7aa7",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/dcfe1638d14ac494e5ab0815bfa74b1f.mp3",
+            "sha256": "12c46f9830630f19d604df17d45e4eeb6b047a8fddf4532b5b1bef1dd3536be7"
+          },
+          "author": "Viktor Daněk",
+          "lastAnchor": 274,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                282
+              ],
+              "edition": [
+                664.9,
+                946.9
+              ],
+              "hour": [
+                2684.3,
+                2966.3
+              ],
+              "probes": 36,
+              "minSimilarity": 0.61
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/9d73ec2e-062f-3e7c-8368-6eb160c33ffb",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/ffe8f5e4f0a497a4b058102b3cca5c04.mp3",
+            "sha256": "94914aa388dc64bcf4f57d5996e87d532c1bbc6bc480fc0e9f4670ae2b5e9a8d"
+          },
+          "author": "Luboš Kreč",
+          "lastAnchor": 206,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                214
+              ],
+              "edition": [
+                984.1,
+                1198.1
+              ],
+              "hour": [
+                3003.5,
+                3217.5
+              ],
+              "probes": 27,
+              "minSimilarity": 0.669
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/f83f4dfb-2688-3645-9293-31992cbfa132",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/639561f89743777f89b216c55bab2fd9.mp3",
+            "sha256": "d59d05950694a7baff72b9188081014a7a7d96312068362a3f428e1f0e494ef8"
+          },
+          "author": "Jefim Fištejn",
+          "lastAnchor": 276,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                284
+              ],
+              "edition": [
+                1208.5,
+                1492.5
+              ],
+              "hour": [
+                3228.0,
+                3512.0
+              ],
+              "probes": 36,
+              "minSimilarity": 0.621
+            }
+          ]
+        }
+      ],
+      "slotId": 21383410,
+      "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/22/plus.json",
+      "presenter": "Patricie Polanská"
+    },
+    {
+      "date": "2026-11-23",
+      "source": "https://www.mujrozhlas.cz/rapi/view/episode/998097e5-abbf-34db-ba1e-3befc2fe6a70",
+      "audio": {
+        "url": "https://croaod.cz/download/9a882387-f012-449d-8db7-185a472e1383.mp3",
+        "sha256": "2292af59c4b9177cbe9fc71837f84f1f31146603c129ac6b4e2cfb549fbf22a2"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/23/12.mp3",
+        "sha256": "31e6b1b088ef49b146e6355c8da11cfc649faf458c975002601d22e8cfd71426"
+      },
+      "clips": [
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/320a7fb7-fab0-3c65-9640-f0fcad3ae864",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/b4733a71423bc961016b5a81b7254e5b.mp3",
+            "sha256": "28dd52a44c9a2c4eec7280699ee823db0f97f4d032144a4f84758e286be74542"
+          },
+          "author": "Petr Šabata",
+          "lastAnchor": 203,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                211
+              ],
+              "edition": [
+                284.4,
+                495.4
+              ],
+              "hour": [
+                2292.4,
+                2503.4
+              ],
+              "probes": 27,
+              "minSimilarity": 0.623
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/9f6dad32-4907-34fe-bc60-2fb87a96bb7e",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/9a5b226020d448f3270a46b071200ec3.mp3",
+            "sha256": "f35829f61d417a4d70eb669d88bcd5a5cf9346a8b38aeb5d2c5a54a3e8036da7"
+          },
+          "author": "Libor Dvořák",
+          "lastAnchor": 185,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                193
+              ],
+              "edition": [
+                861.0,
+                1054.0
+              ],
+              "hour": [
+                2869.0,
+                3062.0
+              ],
+              "probes": 25,
+              "minSimilarity": 0.658
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/6d14bb61-c89f-37a9-959d-d0f4d71f5cbf",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/3f62d0841bab10371ca46e2d51f7ff69.mp3",
+            "sha256": "d8d050e0ec27f9781016ab50b8cf129fb488a0f4c7b5a8597ff631dfc6a71d10"
+          },
+          "author": "Leona Šmelcová",
+          "lastAnchor": 217,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                225
+              ],
+              "edition": [
+                1084.9,
+                1309.9
+              ],
+              "hour": [
+                3092.9,
+                3317.9
+              ],
+              "probes": 29,
+              "minSimilarity": 0.573
+            }
+          ]
+        }
+      ],
+      "slotId": 21383515,
+      "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/23/plus.json",
+      "presenter": "Ondřej Konrád"
+    },
+    {
+      "date": "2026-11-24",
+      "source": "https://www.mujrozhlas.cz/rapi/view/episode/809f43e8-8186-3497-8b47-d074f523667f",
+      "audio": {
+        "url": "https://croaod.cz/download/16f49085-4504-4ecb-8d1c-344ec252e134.mp3",
+        "sha256": "4bdf2d193a160c59a1290da91a2acbfdd6f21d40322f6c880e688f98ee16424d"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/24/12.mp3",
+        "sha256": "b0a9ea4106b3dbe5d55e235514e8efe56b2c181cff8e7995cde81bef0ec18637"
+      },
+      "clips": [
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/a19efc9f-076b-3a9d-88e9-787dd1d3fd23",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/07593c2ab27e95a5bf2432a05ce2f5f1.mp3",
+            "sha256": "935a3f5d743d6e4777dc2733281d573ca45c97a75a0382b4f8a8ce8884bb9027"
+          },
+          "author": "Lukáš Jelínek",
+          "lastAnchor": 227,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                235
+              ],
+              "edition": [
+                260.1,
+                495.1
+              ],
+              "hour": [
+                2270.9,
+                2505.9
+              ],
+              "probes": 30,
+              "minSimilarity": 0.511
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/99e2b031-acb7-3680-b055-d926f52f0021",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/852f3b611ea4930389e728ebc06563fd.mp3",
+            "sha256": "d97ce72f6b60be1823d461edfebaae2bc65d5f28844af0571b4e8e8d50d379e3"
+          },
+          "author": "Filip Nerad",
+          "lastAnchor": 218,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                226
+              ],
+              "edition": [
+                1062.3,
+                1288.3
+              ],
+              "hour": [
+                3073.1,
+                3299.1
+              ],
+              "probes": 29,
+              "minSimilarity": 0.759
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/e1238b6f-ec90-3982-816b-67a27a6aa484",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/4a9a1ca535d74419abff0d87e9fac1de.mp3",
+            "sha256": "e4113af64bad0673e58b2475438fb9e12fdf4614c482e935578427d7e5a0ab1b"
+          },
+          "author": "Martin Fendrych",
+          "lastAnchor": 239,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                40
+              ],
+              "edition": [
+                1305.7,
+                1345.7
+              ],
+              "hour": [
+                3316.5,
+                3356.5
+              ],
+              "probes": 5,
+              "minSimilarity": 0.629
+            },
+            {
+              "clip": [
+                40,
+                80
+              ],
+              "edition": [
+                1345.4,
+                1385.4
+              ],
+              "hour": [
+                3356.2,
+                3396.2
+              ],
+              "probes": 5,
+              "minSimilarity": 0.646
+            },
+            {
+              "clip": [
+                96,
+                160
+              ],
+              "edition": [
+                1400.6,
+                1464.6
+              ],
+              "hour": [
+                3411.4,
+                3475.4
+              ],
+              "probes": 8,
+              "minSimilarity": 0.909
+            },
+            {
+              "clip": [
+                160,
+                192
+              ],
+              "edition": [
+                1464.1,
+                1496.1
+              ],
+              "hour": [
+                3474.8,
+                3506.8
+              ],
+              "probes": 4,
+              "minSimilarity": 0.538
+            },
+            {
+              "clip": [
+                200,
+                240
+              ],
+              "edition": [
+                1503.6,
+                1543.5
+              ],
+              "hour": [
+                3514.3,
+                3554.3
+              ],
+              "probes": 5,
+              "minSimilarity": 0.488
+            }
+          ]
+        }
+      ],
+      "slotId": 21383628,
+      "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/24/plus.json",
+      "presenter": "Petr Hartman"
+    },
+    {
+      "date": "2026-11-25",
+      "source": "https://www.mujrozhlas.cz/rapi/view/episode/1b7d8968-cf3e-3eda-834d-0383b452b68e",
+      "audio": {
+        "url": "https://croaod.cz/download/752cf071-c680-4b5a-b815-2e04f71c99b2.mp3",
+        "sha256": "047243b1d5169903a098e9d253f6988ebb567fbb8149e55805027fcffabd9e91"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/25/12.mp3",
+        "sha256": "440a12f9ac8f84bd3b38d33e5c0274a112e7d89e1baeb28625c83c741dc9435e"
+      },
+      "clips": [
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/15e9c59e-797c-3a9f-97f9-7bac5417a5a7",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/06a7fafdd0be14a14089234312c8b8de.mp3",
+            "sha256": "c103df2e8447ce0aa20c6e5aab6e1cb9026c1c5c3edbecc3798cd6622b385baa"
+          },
+          "author": "Petr Holub",
+          "lastAnchor": 200,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                208
+              ],
+              "edition": [
+                566.5,
+                774.5
+              ],
+              "hour": [
+                2604.2,
+                2812.2
+              ],
+              "probes": 26,
+              "minSimilarity": 0.522
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/1d547344-8def-3aae-8b77-0e56f540a9f6",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/e8a8a8570e1013621b3f0eac31bdff98.mp3",
+            "sha256": "aa449928d9bb8087932b84bf3ef28acc84d41b60077fac719faa4b0a9199cbfb"
+          },
+          "author": "Petr Hartman",
+          "lastAnchor": 220,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                64
+              ],
+              "edition": [
+                305.0,
+                369.0
+              ],
+              "hour": [
+                2342.8,
+                2406.8
+              ],
+              "probes": 8,
+              "minSimilarity": 0.772
+            },
+            {
+              "clip": [
+                72,
+                228
+              ],
+              "edition": [
+                375.4,
+                531.4
+              ],
+              "hour": [
+                2413.2,
+                2569.2
+              ],
+              "probes": 20,
+              "minSimilarity": 0.586
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/d56071b4-cac3-39d9-8674-88cc1eebd70e",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/d19fd706a6c17101394bc8c552a04495.mp3",
+            "sha256": "33a46ed9698d67bc2ead269f41eaa22a7e86dcff3c73e8d941716055bbfafa18"
+          },
+          "author": "Tereza Zavadilová",
+          "lastAnchor": 253,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                261
+              ],
+              "edition": [
+                807.4,
+                1068.4
+              ],
+              "hour": [
+                2845.2,
+                3106.2
+              ],
+              "probes": 33,
+              "minSimilarity": 0.691
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/b355fe20-fdeb-38ec-8b61-3d2d453ae65b",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/8d33ba1f0c0604197e753c656158a436.mp3",
+            "sha256": "68c34918728974d0c69dc8f8f4617f67aa1b2cc4909e0f33c82e3d77a5f91e79"
+          },
+          "author": "Jan Fingerland",
+          "lastAnchor": 251,
+          "intervals": [
+            {
+              "clip": [
+                24,
+                259
+              ],
+              "edition": [
+                1116.7,
+                1351.7
+              ],
+              "hour": [
+                3154.5,
+                3389.5
+              ],
+              "probes": 30,
+              "minSimilarity": 0.676
+            }
+          ]
+        }
+      ],
+      "slotId": 21383741,
+      "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/25/plus.json",
+      "presenter": "Ondřej Konrád"
+    },
+    {
+      "date": "2026-11-26",
+      "source": "https://www.mujrozhlas.cz/rapi/view/episode/5e800f56-73f0-33bd-9a4e-ecfb1a531389",
+      "audio": {
+        "url": "https://croaod.cz/download/d49ba1c5-c7d2-40d2-8ffd-b50d3ef8c21a.mp3",
+        "sha256": "14d706eb6c81097dcf0b9e1749f6dac697d2a8d760fb4ec012c2e59c8a74337a"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/26/12.mp3",
+        "sha256": "eb925ed1295944e1322c5137bf6c60c46854bdb205d2b0ca55f9850f44a16887"
+      },
+      "clips": [
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/341c9578-ade2-3143-b465-9bb4ff511464",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/f0efecce043964bfa119f045133b220b.mp3",
+            "sha256": "de27a00da57313da12f11dbda0c1e2bb4b797effdea69d768ac49b1021a8f3d6"
+          },
+          "author": "Filip Nerad",
+          "lastAnchor": 206,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                144
+              ],
+              "edition": [
+                324.9,
+                468.9
+              ],
+              "hour": [
+                2332.1,
+                2476.1
+              ],
+              "probes": 18,
+              "minSimilarity": 0.762
+            },
+            {
+              "clip": [
+                144,
+                214
+              ],
+              "edition": [
+                468.5,
+                538.5
+              ],
+              "hour": [
+                2475.7,
+                2545.7
+              ],
+              "probes": 9,
+              "minSimilarity": 0.492
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/a66bddfd-d808-3ee6-a50e-fc09db673e6a",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/c76f93985830f541f4dd6f79101b4128.mp3",
+            "sha256": "09c8195a6d79a7c07eef7a7bb4cb0108036b167fbe093945bcde25c7726f747c"
+          },
+          "author": "Jiří Pehe",
+          "lastAnchor": 254,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                72
+              ],
+              "edition": [
+                561.7,
+                633.7
+              ],
+              "hour": [
+                2568.9,
+                2640.9
+              ],
+              "probes": 9,
+              "minSimilarity": 0.465
+            },
+            {
+              "clip": [
+                72,
+                262
+              ],
+              "edition": [
+                633.1,
+                823.1
+              ],
+              "hour": [
+                2640.9,
+                2830.9
+              ],
+              "probes": 24,
+              "minSimilarity": 0.621
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/9d60546c-96f3-3649-87ec-ba0e72c5ce05",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/4da80358c8d7531e0fee5270695bba82.mp3",
+            "sha256": "297afa1dffcea2549813ede7574e3a823f6de09aa58b61960ef72b5a95ce9bf6"
+          },
+          "author": "Libor Dvořák",
+          "lastAnchor": 202,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                210
+              ],
+              "edition": [
+                854.4,
+                1064.4
+              ],
+              "hour": [
+                2862.2,
+                3072.2
+              ],
+              "probes": 27,
+              "minSimilarity": 0.749
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/b0315303-1782-3e3c-8e0a-21aaedeb17ec",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/45a02c377863c9ab7fee91800333b390.mp3",
+            "sha256": "ab4c02ad4220542d3e23784d24314ad1172fe0fe7d7cdec48d0b1dec3a432f3f"
+          },
+          "author": "Luboš Palata",
+          "lastAnchor": 187,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                96
+              ],
+              "edition": [
+                1098.8,
+                1194.8
+              ],
+              "hour": [
+                3106.6,
+                3202.6
+              ],
+              "probes": 12,
+              "minSimilarity": 0.776
+            },
+            {
+              "clip": [
+                104,
+                184
+              ],
+              "edition": [
+                1202.3,
+                1282.3
+              ],
+              "hour": [
+                3210.1,
+                3290.1
+              ],
+              "probes": 10,
+              "minSimilarity": 0.778
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/46f9a3eb-c0ac-3c89-907f-48fd9e382995",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/e18efb920ed68f5e96649c3a3338f844.mp3",
+            "sha256": "417623051db8024feaf56103b2be03d0f3d6f0e0beef3640f51710dc5f1ced19"
+          },
+          "author": "Kateřina Perknerová",
+          "lastAnchor": 221,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                229
+              ],
+              "edition": [
+                1317.8,
+                1546.8
+              ],
+              "hour": [
+                3325.6,
+                3554.6
+              ],
+              "probes": 29,
+              "minSimilarity": 0.947
+            }
+          ]
+        }
+      ],
+      "slotId": 21383853,
+      "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/26/plus.json",
+      "presenter": "Jan Fingerland"
+    },
+    {
+      "date": "2026-11-27",
+      "source": "https://www.mujrozhlas.cz/rapi/view/episode/d89b228c-4dd7-39f7-b17f-eaf4a203bea1",
+      "audio": {
+        "url": "https://croaod.cz/download/1ccc8d82-9b87-4a82-b656-f725678352cd.mp3",
+        "sha256": "6576a648bdbde5e0341cefa57ee4fabfbf862d866e731ba06ab369feacbd0a07"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/12.mp3",
+        "sha256": "21c16af4ffaf0f9833dfba08eaa27fb3687d420e0b481d8ff050ca30478aaad0"
+      },
+      "clips": [
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/68730e1a-076f-3feb-8ece-bc9f79b5e3fa",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/cb4fcc4ef8f238e2769b274f873aa0ce.mp3",
+            "sha256": "31fe9ae37d03163f8daa4523b10a34d6be9b7a6933b12792bc801ee6d663fa95"
+          },
+          "author": "Lída Rakušanová",
+          "lastAnchor": 203,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                211
+              ],
+              "edition": [
+                293.7,
+                504.7
+              ],
+              "hour": [
+                2331.6,
+                2542.6
+              ],
+              "probes": 27,
+              "minSimilarity": 0.544
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/8a187691-1b24-3d34-b4f0-b8c6b75dfefc",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/169d13295d0bfc13c88d587bb26c8543.mp3",
+            "sha256": "02d1eb3db1e480a7372d06963194db03b0c1d60c5d6c9098a886483b07bf45b3"
+          },
+          "author": "Kamila Pešeková",
+          "lastAnchor": 227,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                235
+              ],
+              "edition": [
+                527.7,
+                762.7
+              ],
+              "hour": [
+                2565.7,
+                2800.7
+              ],
+              "probes": 30,
+              "minSimilarity": 0.653
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/fec0c90d-8db9-31cf-aa06-bc912887dec1",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/dc9a75fd53b40137ef148b6d0b7b63a1.mp3",
+            "sha256": "79936d8d90c36586b1b58392cc564fffca05f76007bb9c8f0f0935b5cca8db3a"
+          },
+          "author": "Alexandr Mitrofanov",
+          "lastAnchor": 264,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                184
+              ],
+              "edition": [
+                790.8,
+                974.8
+              ],
+              "hour": [
+                2828.8,
+                3012.8
+              ],
+              "probes": 23,
+              "minSimilarity": 0.734
+            },
+            {
+              "clip": [
+                184,
+                272
+              ],
+              "edition": [
+                974.2,
+                1062.2
+              ],
+              "hour": [
+                3012.2,
+                3100.2
+              ],
+              "probes": 11,
+              "minSimilarity": 0.467
+            }
+          ]
+        },
+        {
+          "source": "https://www.mujrozhlas.cz/rapi/view/episode/e909732b-d980-35d1-92b8-c6c9053ae727",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/3d77001c4c58003998ceba4018e4913b.mp3",
+            "sha256": "b2a5291fcc181a6c968c224d1db6779df7487348b5b6ab69edde9ddaaffbd444"
+          },
+          "author": "Karel Hvížďala",
+          "lastAnchor": 251,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                259
+              ],
+              "edition": [
+                1079.3,
+                1338.3
+              ],
+              "hour": [
+                3117.2,
+                3376.2
+              ],
+              "probes": 33,
+              "minSimilarity": 0.677
+            }
+          ]
+        }
+      ],
+      "slotId": 21383966,
+      "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/27/plus.json",
+      "presenter": "Petr Schwarz",
+      "repeats": [
+        {
+          "slotId": 21383999,
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/18.mp3",
+            "sha256": "ee073939bc9bcfead62eebb35f9c1c5a40ccdf902e4d7608221502ed3b395890"
+          },
+          "clips": [
+            {
+              "source": "https://www.mujrozhlas.cz/rapi/view/episode/68730e1a-076f-3feb-8ece-bc9f79b5e3fa",
+              "intervals": [
+                {
+                  "clip": [
+                    0,
+                    211
+                  ],
+                  "edition": [
+                    293.7,
+                    504.7
+                  ],
+                  "hour": [
+                    2320.2,
+                    2531.2
+                  ],
+                  "probes": 27,
+                  "minSimilarity": 0.544
+                }
+              ]
+            },
+            {
+              "source": "https://www.mujrozhlas.cz/rapi/view/episode/8a187691-1b24-3d34-b4f0-b8c6b75dfefc",
+              "intervals": [
+                {
+                  "clip": [
+                    0,
+                    235
+                  ],
+                  "edition": [
+                    527.7,
+                    762.7
+                  ],
+                  "hour": [
+                    2554.2,
+                    2789.2
+                  ],
+                  "probes": 30,
+                  "minSimilarity": 0.87
+                }
+              ]
+            },
+            {
+              "source": "https://www.mujrozhlas.cz/rapi/view/episode/fec0c90d-8db9-31cf-aa06-bc912887dec1",
+              "intervals": [
+                {
+                  "clip": [
+                    0,
+                    184
+                  ],
+                  "edition": [
+                    790.8,
+                    974.8
+                  ],
+                  "hour": [
+                    2817.3,
+                    3001.3
+                  ],
+                  "probes": 23,
+                  "minSimilarity": 0.862
+                },
+                {
+                  "clip": [
+                    192,
+                    272
+                  ],
+                  "edition": [
+                    982.2,
+                    1062.2
+                  ],
+                  "hour": [
+                    3008.7,
+                    3088.7
+                  ],
+                  "probes": 10,
+                  "minSimilarity": 0.722
+                }
+              ]
+            },
+            {
+              "source": "https://www.mujrozhlas.cz/rapi/view/episode/e909732b-d980-35d1-92b8-c6c9053ae727",
+              "intervals": [
+                {
+                  "clip": [
+                    0,
+                    259
+                  ],
+                  "edition": [
+                    1079.3,
+                    1338.3
+                  ],
+                  "hour": [
+                    3105.8,
+                    3364.8
+                  ],
+                  "probes": 33,
+                  "minSimilarity": 0.862
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "slotId": 21384015,
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/23.mp3",
+            "sha256": "9b3419e1f96208e10a51bd00a3bba9a94519361e54f65128cc964ceed4208e24"
+          },
+          "clips": [
+            {
+              "source": "https://www.mujrozhlas.cz/rapi/view/episode/68730e1a-076f-3feb-8ece-bc9f79b5e3fa",
+              "intervals": [
+                {
+                  "clip": [
+                    0,
+                    211
+                  ],
+                  "edition": [
+                    293.7,
+                    504.7
+                  ],
+                  "hour": [
+                    681.8,
+                    892.8
+                  ],
+                  "probes": 27,
+                  "minSimilarity": 0.536
+                }
+              ]
+            },
+            {
+              "source": "https://www.mujrozhlas.cz/rapi/view/episode/8a187691-1b24-3d34-b4f0-b8c6b75dfefc",
+              "intervals": [
+                {
+                  "clip": [
+                    0,
+                    235
+                  ],
+                  "edition": [
+                    527.7,
+                    762.7
+                  ],
+                  "hour": [
+                    915.9,
+                    1150.9
+                  ],
+                  "probes": 30,
+                  "minSimilarity": 0.945
+                }
+              ]
+            },
+            {
+              "source": "https://www.mujrozhlas.cz/rapi/view/episode/fec0c90d-8db9-31cf-aa06-bc912887dec1",
+              "intervals": [
+                {
+                  "clip": [
+                    0,
+                    184
+                  ],
+                  "edition": [
+                    790.8,
+                    974.8
+                  ],
+                  "hour": [
+                    1179.0,
+                    1363.0
+                  ],
+                  "probes": 23,
+                  "minSimilarity": 0.928
+                },
+                {
+                  "clip": [
+                    184,
+                    272
+                  ],
+                  "edition": [
+                    974.2,
+                    1062.2
+                  ],
+                  "hour": [
+                    1362.4,
+                    1450.4
+                  ],
+                  "probes": 11,
+                  "minSimilarity": 0.467
+                }
+              ]
+            },
+            {
+              "source": "https://www.mujrozhlas.cz/rapi/view/episode/e909732b-d980-35d1-92b8-c6c9053ae727",
+              "intervals": [
+                {
+                  "clip": [
+                    0,
+                    259
+                  ],
+                  "edition": [
+                    1079.3,
+                    1338.3
+                  ],
+                  "hour": [
+                    1467.5,
+                    1726.5
+                  ],
+                  "probes": 33,
+                  "minSimilarity": 0.845
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "negativeControl": {
+    "aircheck": {
+      "url": "https://croaod.cz/download/audiolog/plus/2026/11/26/12.mp3",
+      "sha256": "eb925ed1295944e1322c5137bf6c60c46854bdb205d2b0ca55f9850f44a16887"
+    },
+    "clips": [
+      {
+        "source": "https://www.mujrozhlas.cz/rapi/view/episode/68730e1a-076f-3feb-8ece-bc9f79b5e3fa",
+        "probes": 27,
+        "maximumSimilarity": 0.238,
+        "overThreshold": 0
+      },
+      {
+        "source": "https://www.mujrozhlas.cz/rapi/view/episode/8a187691-1b24-3d34-b4f0-b8c6b75dfefc",
+        "probes": 30,
+        "maximumSimilarity": 0.206,
+        "overThreshold": 0
+      },
+      {
+        "source": "https://www.mujrozhlas.cz/rapi/view/episode/fec0c90d-8db9-31cf-aa06-bc912887dec1",
+        "probes": 34,
+        "maximumSimilarity": 0.245,
+        "overThreshold": 0
+      },
+      {
+        "source": "https://www.mujrozhlas.cz/rapi/view/episode/e909732b-d980-35d1-92b8-c6c9053ae727",
+        "probes": 33,
+        "maximumSimilarity": 0.247,
+        "overThreshold": 0
+      }
+    ]
+  }
+}
