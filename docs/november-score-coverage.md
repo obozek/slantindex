@@ -67,7 +67,13 @@ Vezmeme-li u každého rozhovoru čas od konce okna představení do začátku o
 
 Pro opakování porovnání stáhněte `recording.url` a `aircheck.url` konkrétního bloku a spusťte `python3 scripts/compare_audio.py vydani.mp3 hodina.mp3 --scan --summary-json 0.45` z PR #2. Pole `introCue` a `exitCue` určují, kde v samostatné nahrávce hledat začátek a konec příspěvku. Rozmezí zahrnují i hlas moderátora.
 
-Společné sestavení dat a PR #2 poskytuje okna pro deset poledních vydání včetně předchozí kontroly 27. listopadu. Na stránce `/porady/` vede odkaz přímo do nahrávky. V `/summary.json` jsou počty v objektu `interviewCues`. Podrobnosti pro daný termín jsou v `/data.json` pod `broadcasts[].slots[].interviewCues`. Písemné seznamy a zvuková kontrola tak zůstávají zvlášť. U dalších 35 z celkových 45 vydání zůstávají hranice rozhovorů otevřené.
+### Polední vysílání 16. a 17. listopadu
+
+V pondělí 16. listopadu v rozhovorech odpovídali politolog Lubomír Kopeček, odborník na Blízký východ Břetislav Tureček a předsedkyně potravinové banky Věra Doušová. V úterý 17. listopadu odpovídali reportérka Tereza Hübscherová z Národní třídy, komentátor Petr Hartman, zpravodaj Martin Dorazín a Ondřej Hrab z Centra dokumentárního divadla. Karta vysílatele Hübscherovou mezi hosty neuvádí. Uvádí naopak Kateřinu Havlíkovou, jejíž reportáž z Varšavy předchází rozhovoru s Hrabem. V archivu lze slyšet její uvedení v čase 14:57–15:04 a podpis v čase 16:45–16:50. [Vydání ze 16. listopadu](https://radiozurnal.rozhlas.cz/demonstrace-na-letne-babis-v-izraeli-potravinova-sbirka-9656857) · [Vydání ze 17. listopadu](https://radiozurnal.rozhlas.cz/vyroci-17-listopadu-poskozeni-krymskeho-mostu-predstaveni-researching-havel-9657083)
+
+V obou vysíláních se s hodinovým zvukem shodlo všech 301 osmivteřinových sond při prahu 0,6. V kontrolní hodině z 18. listopadu neprošla žádná. Od konce okna představení do začátku okna rozloučení pokrývá sedm rozhovorů 32 min 15 s, z toho 19 min 49 s ve čtyřech rozhovorech s externími hosty a 12 min 26 s ve třech rozhovorech s redakcí. Tyto intervaly zahrnují otázky i vložené citace. [Poslechová okna, role, nahrávky a kontroly](../data/research/airtime/hlavni-zpravy-poledne-2026-11-16_17.json)
+
+Společné sestavení dat a PR #2 poskytuje okna pro 38 rozhovorů ve dvanácti poledních vydáních včetně předchozí kontroly 27. listopadu. Na stránce `/porady/` vede odkaz přímo do nahrávky. V `/summary.json` jsou počty v objektu `interviewCues`. Podrobnosti pro daný termín jsou v `/data.json` pod `broadcasts[].slots[].interviewCues`. Písemné seznamy a zvuková kontrola tak zůstávají zvlášť. U dalších 33 z celkových 45 vydání zůstávají hranice rozhovorů otevřené.
 
 ```sql
 SELECT a.start, r.listed_guest_count, count(c.ordinal) AS rozhovoru_s_obema_okny
@@ -121,6 +127,18 @@ Pro zopakování konkrétního měření stáhněte soubor komentáře, archivn�
 ```sh
 python3 scripts/compare_audio.py komentar.mp3 vydani.mp3 --scan
 python3 scripts/compare_audio.py komentar.mp3 hodina.mp3 --scan
+```
+
+### Co zaznělo v reprízách
+
+Všech 35 plánovaných repríz devíti vydání z 18.–26. listopadu jsme porovnali se skutečným vysíláním Plusu. Ve 34 reprízách se potvrdil zvuk u všech dříve doložených komentářů daného vydání. V repríze 22. listopadu v 06:34 prošlo pět ze šesti. U komentáře Ondřeje Soukupa nebyl nalezen odpovídající souvislý úsek. Celkem se potvrdilo **178 ze 179** možných dvojic termín–komentář. Sjednocené průniky s hranicemi komentářů dávají za tyto reprízy **10 h 54 min 34,3 s** na časové ose vydání. Mohou zahrnovat úvod či moderaci. Měsíční součet přidělených externích minut se počítá samostatně.
+
+V devíti kontrolách se stejnou hodinou vysílání a jiným archivním vydáním překonalo práh 21 z 1 751 sond. Žádná kontrola nedosáhla 24 sekund souvislé shody při stabilním posunu. K potvrzení komentáře navíc požadujeme alespoň osm souvislých sekund uvnitř jeho doložených hranic. Výpočet kontroluje identifikátory a úplnost repríz i hranice komentářů proti veřejné SQLite. [Termíny, zdrojové nahrávky, kontrolní součty a výsledky sond](../data/research/airtime/nazory-a-argumenty-reprizy-2026-11.json)
+
+Při sestavení stejného měsíce z PR #2 použijte cestu k datovému adresáři v proměnné `RESEARCH`.
+
+```sh
+python3 scripts/check_commentary_repeats.py --research-dir "$RESEARCH" --sqlite site/dist/slantindex.sqlite "$RESEARCH/airtime/nazory-a-argumenty-reprizy-2026-11.json" --details
 ```
 
 ## Rozhovory Ranního Plusu
