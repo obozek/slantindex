@@ -55,6 +55,27 @@ V poledním vydání z 27. listopadu jsme dohledali představení i rozloučení
 | Filip Křenek, analytik EUROPEUM | 8:22–8:33 | 15:04–15:18 |
 | Jan Šůra, vedoucí právního oddělení dTestu | 15:36–15:47 | 19:23–19:35 |
 
+### Představení a rozloučení v devíti dalších poledních vydáních
+
+V nahrávkách z 18.–26. listopadu jsme dohledali představení a rozloučení ve 28 rozhovorech. Všechny tři hosty uvedené na kartě každého vydání jsme našli také ve zvuku. Dne 24. listopadu následuje po rozhovoru s Lubošem Krečem ještě Václav Kopta, kterého se moderátorka ptala na koncert k poctě Hany Zagorové. V pořadu vystupoval jako textař a moderátor koncertu. [Obsazení na kartě ČRo](https://radiozurnal.rozhlas.cz/obrana-vychodni-hranice-nato-satelit-s-jadernou-nalozi-navrat-jensena-huanga-9658616) · [Program koncertu](https://informace.rozhlas.cz/program-do-konce-roku-2026-vyrazne-osobnosti-audioserie-kulturni-udalosti-i-9622831)
+
+Rozhovory zahrnují také vstupy redakce. Petr Hartman vystupoval jako komentátor, Martin Dorazín jako zpravodaj a Jana Klímová a Viktor Daněk jako analytici ČRo. U Jakuba Dopierally se text karty a mluvené představení rozcházejí v názvu pracoviště na Univerzitě Karlově. Zdrojový soubor zachovává oba údaje.
+
+Při porovnání s poledními hodinami Plusu prošlo 1 334 z 1 338 osmivteřinových sond prahem podobnosti 0,45. Stejné nahrávky a sondy jsme porovnali také s následujícím dnem. Prahem prošly tři sondy, pokaždé jen prvních osm sekund pořadu. Přesný rozsah zvukové shody a mezery jsou uložené u každého vydání. Souvislost hlasu mezi sondami sama neurčuje totožnost hosta. [Zvukové soubory, SHA-256 a poslechová okna](../data/research/airtime/hlavni-zpravy-poledne-2026-11.json)
+
+Vezmeme-li u každého rozhovoru čas od konce okna představení do začátku okna rozloučení a ponecháme jen sekundy potvrzené shodou s hodinovým záznamem Plusu, vychází pro devět vydání **2 h 29 min 12 s**. Na 23 rozhovorů s externími hosty připadá 2 h 2 min 47 s, na čtyři rozhovory s analytiky, komentátorem a zpravodajem ČRo 23 min 25 s. Tři minuty patří rozhovoru s moderátorem koncertu. Do měsíčních externích minut tento samostatný výsledek zatím nevstupuje.
+
+Pro opakování porovnání stáhněte `recording.url` a `aircheck.url` konkrétního bloku a spusťte `python3 scripts/compare_audio.py vydani.mp3 hodina.mp3 --scan --summary-json 0.45` z PR #2. Pole `introCue` a `exitCue` určují, kde v samostatné nahrávce hledat začátek a konec příspěvku. Rozmezí zahrnují i hlas moderátora.
+
+Společné sestavení dat a PR #2 poskytuje okna pro deset poledních vydání včetně předchozí kontroly 27. listopadu. Na stránce `/porady/` vede odkaz přímo do nahrávky. V `/summary.json` jsou počty v objektu `interviewCues`. Podrobnosti pro daný termín jsou v `/data.json` pod `broadcasts[].slots[].interviewCues`. Písemné seznamy a zvuková kontrola tak zůstávají zvlášť. U dalších 35 z celkových 45 vydání zůstávají hranice rozhovorů otevřené.
+
+```sql
+SELECT a.start, r.listed_guest_count, count(c.ordinal) AS rozhovoru_s_obema_okny
+FROM interview_cue c JOIN airing a ON a.id = c.airing
+JOIN recording r ON r.source = a.recording
+GROUP BY a.id ORDER BY a.start;
+```
+
 ### Hlasy v Odpoledním Plusu 27. listopadu
 
 Ve třech odpoledních hodinách jsme dohledali deset hlasů. Mezi hosty byli redaktor Hospodářských novin Ondřej Houska, bezpečnostní expert Jiří Šedivý a Kryscina Šyjanok z Kanceláře demokratických sil Běloruska v Česku. Pět dalších vystoupení patřilo komentátorům a zpravodajům ČRo. U každého je k dispozici čas představení v původním zvuku.
@@ -96,17 +117,22 @@ python3 scripts/compare_audio.py komentar.mp3 hodina.mp3 --scan
 
 ## Rozhovory Ranního Plusu
 
-U devíti klipů z 16.–27. listopadu jsme ověřili účast 14 jmenovaných lidí podle doprovodných článků a popisků přehrávače ČRo. Zvuk každého klipu jsme porovnali s hodinovým záznamem Plusu. U pěti rozhovorů s jediným uvedeným hostem má každá osmivteřinová sonda od začátku až po poslední měřitelnou sekundu stejný posun. Dohromady jde o 43 minut a 40 sekund ověřeného rozhovoru včetně otázek.
+U devíti klipů z 16.–27. listopadu jsme ověřili účast 14 jmenovaných lidí podle doprovodných článků a popisků přehrávače ČRo. Zvuk každého klipu jsme porovnali s hodinovým záznamem Plusu. Pět klipů s jediným hostem uvedeným v původním soupisu se shoduje s hodinami Plusu po celých doložených 43 minut a 40 sekund. Podrobná kontrola odhalila v těchto klipech šest samostatných rozhovorů s externími hosty. Od konce představení do začátku rozloučení mají dohromady **33 minut a 37 sekund** včetně otázek.
 
-| Datum | Host | Souvislá shoda |
+| Datum | Externí host | Od konce okna představení do začátku okna rozloučení |
 | --- | --- | ---: |
-| 16. 11. | Jitka Uhrová | 8:38 |
-| 18. 11. | Radek Špicar | 11:24 |
-| 19. 11. | Petr Smejkal | 8:49 |
-| 26. 11. | Petr Zahradník | 7:29 |
-| 27. 11. | Aleš Kuda | 7:20 |
+| 16. 11. | Jitka Uhrová | 4:58 |
+| 18. 11. | Radek Špicar | 4:11 |
+| 18. 11. | Daniel Prokop (PAQ Research) | 3:44 |
+| 19. 11. | Petr Smejkal | 7:36 |
+| 26. 11. | Petr Zahradník | 6:39 |
+| 27. 11. | Aleš Kuda | 6:29 |
 
-Klip o ODS z 23. listopadu obsahuje střih. V čase 12:48 klipu přeskočí shoda v hodinovém záznamu z 21:04,6 na 33:48,3. U diskusí s více hlasy je třeba ještě doložit rozdělení mezi účastníky. Čas ve zvukovém souboru je relativní k jeho začátku. Před připsáním k programovému termínu je třeba ověřit jeho časovou polohu. Měsíční součty zatím tyto podklady nezahrnují.
+Před Jitkou Uhrovou vystoupil 16. listopadu redaktor domácího zpravodajství Jan Duchoslav. Dne 18. listopadu vstoupil po Radku Špicarovi do vysílání samostatně Daniel Prokop. Moderátorka ho představila v čase 7:19–7:27 klipu a rozloučila se s ním v čase 11:11–11:24. Hlavní ekonom České bankovní asociace Jaromír Šindel v tomto klipu zazněl v sestřihu. V předchozí hodině jsme dohledali i původní rozhovor s ním. Mezi oběma odvysíláními se shodlo jedenáct nepřekrývajících se osmivteřinových vzorků, celkem 88 sekund zvuku.
+
+V hodinovém záznamu z 18. listopadu navazuje přehled balkánského tisku spolupracovnice ČRo Tey Veselákové. Před rozhovorem s Petrem Smejkalem 19. listopadu se ozval z pražského magistrátu reportér Petr Kastner. Dne 27. listopadu před Alešem Kudou odpovídal ze Španělska zvláštní zpravodaj Pavel Novák. Identitu programu dokládají hlášení stanice a času v hodinových souborech a shoda témat v denním programu. U vstupů po ranních zprávách 16. a 18. listopadu pořad začal podle hlášení již osm minut po celé. Plán udává deset minut po celé. [Jména, role, termíny a poslechová okna](../data/research/airtime/ranni-plus-rozhovory-2026-11.json)
+
+Klip o ODS z 23. listopadu obsahuje střih. V čase 12:48 klipu přeskočí shoda v hodinovém záznamu z 21:04,6 na 33:48,3. U diskusí s více hlasy je třeba ještě doložit rozdělení mezi účastníky. Časy jsou relativní k začátku zvukového souboru. U čtyř dalších, stříhaných nebo vícehlasých klipů pokračuje ověřování hranic jednotlivých vstupů. Měsíční součty zatím tyto podklady nezahrnují.
 
 [Podklady pro všech devět klipů, zdroje, SHA-256 souborů a ověřené intervaly](../data/research/airtime/ranni-plus-audio-2026-11.json). Pro zopakování kontroly posledního rozhovoru stáhněte soubory z polí `clip` a `aircheck` a porovnejte je tímto příkazem. Výsledných 55 sond má posun +740,7 sekundy.
 

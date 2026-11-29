@@ -1,0 +1,461 @@
+{
+  "show": "Ranní Plus",
+  "station": "cro-plus",
+  "method": "Jméno, uvedení, rozloučení a téma jsme vyhledali v místním českém přepisu a porovnali s vysílaným programem a kartami ČRo. Okna v appearances jsou v sekundách od začátku archivního klipu. Okna clockCues a hourAppearances se měří od začátku příslušné hodiny stanice. Pole localTime má přesnost na minuty. Souvislé shody klipů a hodin jsou zaznamenány v ranni-plus-audio-2026-11.json. U převzatých úryvků se referenční čas vztahuje ke klipu a cílový čas k dřívější hodině. Jde o vybrané příspěvky. Úvodní zpravodajství, odkazy na další hosty a předtočené ukázky se samy nepřičítají k rozhovoru.",
+  "blocks": [
+    {
+      "slotId": 21382738,
+      "scheduledStart": "2026-11-16T07:10:00+01:00",
+      "scheduledEnd": "2026-11-16T08:00:00+01:00",
+      "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/16/plus.json",
+      "date": "2026-11-16",
+      "source": "https://plus.rozhlas.cz/letna-muze-mit-dopad-spis-do-budoucna-pro-vladu-je-ted-klicove-zrusit-poplatky-9656812",
+      "recording": {
+        "url": "https://portal.rozhlas.cz/sites/default/files/audios/9e385cae62882e8b6640023af4d65531.mp3",
+        "sha256": "59ea17fbcfe5ff3c665c4c99fb77c9a7bf48809fb348daaf288a442ed5660964"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/16/07.mp3",
+        "sha256": "13253fb5697e5141c52647383d464d76c960248eb623f98ac66f34ba6fc55345"
+      },
+      "clockCues": [
+        {
+          "localTime": "07:00",
+          "window": [
+            0,
+            12
+          ]
+        },
+        {
+          "localTime": "07:08",
+          "window": [
+            484,
+            493
+          ]
+        },
+        {
+          "localTime": "07:30",
+          "window": [
+            1803,
+            1809
+          ]
+        }
+      ],
+      "clipToAircheckSeconds": 495.2,
+      "appearances": [
+        {
+          "name": "Jan Duchoslav",
+          "appearance": "station_reporter",
+          "capacity": "redaktor domácího zpravodajství ČRo",
+          "introCue": [
+            19,
+            25
+          ],
+          "exitCue": [
+            188,
+            194
+          ],
+          "roleSource": "https://www.irozhlas.cz/node/9220690"
+        },
+        {
+          "name": "Jitka Uhrová",
+          "appearance": "external_interview",
+          "capacity": "analytička výzkumné společnosti STEM",
+          "introCue": [
+            202,
+            212
+          ],
+          "exitCue": [
+            510,
+            519
+          ]
+        }
+      ]
+    },
+    {
+      "slotId": 21382969,
+      "scheduledStart": "2026-11-18T08:10:00+01:00",
+      "scheduledEnd": "2026-11-18T09:00:00+01:00",
+      "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/18/plus.json",
+      "date": "2026-11-18",
+      "source": "https://plus.rozhlas.cz/ceske-firmy-brzdi-ceny-energii-i-situace-nemecka-expert-spicar-umensuji-az-9657218",
+      "recording": {
+        "url": "https://portal.rozhlas.cz/sites/default/files/audios/24347fb27d4111861715fa715c0759c5.mp3",
+        "sha256": "1e8b5729fe0f5b9a5dd46591a38c8e295bd6935a274d257852b5040844329742"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/18/08.mp3",
+        "sha256": "e844510b835a37fdb27caeb2e6433c4f099b31b6b09d5cdaf37005fab84c0486"
+      },
+      "clockCues": [
+        {
+          "localTime": "08:00",
+          "window": [
+            0,
+            12
+          ]
+        },
+        {
+          "localTime": "08:08",
+          "window": [
+            494,
+            501
+          ]
+        }
+      ],
+      "clipToAircheckSeconds": 500.3,
+      "appearances": [
+        {
+          "name": "Radek Špicar",
+          "appearance": "external_interview",
+          "capacity": "viceprezident Svazu průmyslu a dopravy ČR",
+          "introCue": [
+            105,
+            116
+          ],
+          "exitCue": [
+            367,
+            378
+          ]
+        },
+        {
+          "name": "Daniel Prokop",
+          "appearance": "external_interview",
+          "capacity": "sociolog z PAQ Research",
+          "introCue": [
+            439,
+            447
+          ],
+          "exitCue": [
+            671,
+            684
+          ]
+        }
+      ],
+      "reusedAudio": {
+        "name": "Jaromír Šindel",
+        "capacity": "hlavní ekonom České bankovní asociace",
+        "roleSource": "https://www.cbamonitor.cz/aktuality/makroekonomicka-prognoza-cba-4q-2026",
+        "introCues": [
+          [
+            4,
+            18
+          ],
+          [
+            381,
+            397
+          ]
+        ],
+        "sourceHour": {
+          "slotId": 21382964,
+          "scheduledStart": "2026-11-18T07:10:00+01:00",
+          "scheduledEnd": "2026-11-18T08:00:00+01:00",
+          "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/18/plus.json",
+          "url": "https://croaod.cz/download/audiolog/plus/2026/11/18/07.mp3",
+          "sha256": "ea78e361c3a86c6fb12f9a9fcc1a20c38c065de1cf6f3070b7b335c39d7509df",
+          "showCue": [
+            2013,
+            2021
+          ],
+          "introCue": [
+            2053,
+            2064
+          ],
+          "lastAnswerCue": [
+            2312,
+            2322
+          ],
+          "exitCue": [
+            2338,
+            2350
+          ],
+          "clockCue": {
+            "window": [
+              2349,
+              2358
+            ],
+            "localTime": "07:39"
+          },
+          "otherAppearances": [
+            {
+              "name": "Tea Veseláková",
+              "appearance": "station_contributor",
+              "capacity": "spolupracovnice ČRo v Chorvatsku, přehled regionálních médií",
+              "introCue": [
+                2380,
+                2391
+              ],
+              "exitCue": [
+                2624,
+                2635
+              ],
+              "roleSource": "https://radiozurnal.rozhlas.cz/rozsahly-pozar-v-chorvatsku-zruseni-zakazu-socialnich-siti-detem-ve-francii-9636664"
+            }
+          ]
+        },
+        "note": "Mezi poslední odpovědí a rozloučením jsou ohlášeny dva rozhovory příští hodiny. Do klipu po osmé se vrací i výňatek z dřívější části původního rozhovoru.",
+        "match": {
+          "windowSeconds": 8,
+          "threshold": 0.45,
+          "probes": 86,
+          "matchedProbes": 11,
+          "intervals": [
+            {
+              "referenceStart": 16,
+              "referenceEnd": 32,
+              "aircheckStart": 2077.8,
+              "aircheckEnd": 2093.8,
+              "offsetSeconds": 2061.8,
+              "probes": 2,
+              "minSimilarity": 0.756
+            },
+            {
+              "referenceStart": 40,
+              "referenceEnd": 56,
+              "aircheckStart": 2102.5,
+              "aircheckEnd": 2118.5,
+              "offsetSeconds": 2062.5,
+              "probes": 2,
+              "minSimilarity": 0.673
+            },
+            {
+              "referenceStart": 72,
+              "referenceEnd": 80,
+              "aircheckStart": 2285.1,
+              "aircheckEnd": 2293.1,
+              "offsetSeconds": 2213.1,
+              "probes": 1,
+              "minSimilarity": 0.719
+            },
+            {
+              "referenceStart": 80,
+              "referenceEnd": 96,
+              "aircheckStart": 2293.3,
+              "aircheckEnd": 2309.3,
+              "offsetSeconds": 2213.3,
+              "probes": 2,
+              "minSimilarity": 0.955
+            },
+            {
+              "referenceStart": 400,
+              "referenceEnd": 416,
+              "aircheckStart": 2147.3,
+              "aircheckEnd": 2163.3,
+              "offsetSeconds": 1747.3,
+              "probes": 2,
+              "minSimilarity": 0.761
+            },
+            {
+              "referenceStart": 416,
+              "referenceEnd": 424,
+              "aircheckStart": 2172.9,
+              "aircheckEnd": 2180.9,
+              "offsetSeconds": 1756.9,
+              "probes": 1,
+              "minSimilarity": 0.595
+            },
+            {
+              "referenceStart": 424,
+              "referenceEnd": 432,
+              "aircheckStart": 2181.2,
+              "aircheckEnd": 2189.2,
+              "offsetSeconds": 1757.2,
+              "probes": 1,
+              "minSimilarity": 0.901
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slotId": 21383086,
+      "scheduledStart": "2026-11-19T09:10:00+01:00",
+      "scheduledEnd": "2026-11-19T09:30:00+01:00",
+      "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/19/plus.json",
+      "date": "2026-11-19",
+      "source": "https://plus.rozhlas.cz/smejkal-antibiotika-jen-draha-nebo-zadna-i-tam-se-muzeme-dostat-musime-zmenit-9657507",
+      "recording": {
+        "url": "https://portal.rozhlas.cz/sites/default/files/audios/b27359cf8108ab95ddec456d56f7eb20.mp3",
+        "sha256": "62e178a2f55cd07f7bfe17c1608219b8e9af8052636ed341f4c5225f76cebe55"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/19/09.mp3",
+        "sha256": "6271c19252d3a200dede6f3db7a90759e994edb9c02de56412e874172d179441"
+      },
+      "clockCues": [
+        {
+          "localTime": "09:00",
+          "window": [
+            3,
+            13
+          ]
+        },
+        {
+          "localTime": "09:11",
+          "window": [
+            653,
+            661
+          ]
+        },
+        {
+          "localTime": "09:30",
+          "window": [
+            1827,
+            1835
+          ]
+        }
+      ],
+      "clipToAircheckSeconds": 659.5,
+      "appearances": [
+        {
+          "name": "Petr Smejkal",
+          "appearance": "external_interview",
+          "capacity": "infektolog a hlavní epidemiolog IKEM",
+          "introCue": [
+            47,
+            60
+          ],
+          "exitCue": [
+            516,
+            530
+          ]
+        }
+      ],
+      "hourAppearances": [
+        {
+          "name": "Petr Kastner",
+          "appearance": "station_reporter",
+          "capacity": "reportér ČRo na pražském magistrátu",
+          "introCue": [
+            508,
+            519
+          ],
+          "exitCue": [
+            644,
+            655
+          ],
+          "roleSource": "https://www.irozhlas.cz/petr-kastner-9416942"
+        }
+      ]
+    },
+    {
+      "slotId": 21383822,
+      "scheduledStart": "2026-11-26T07:10:00+01:00",
+      "scheduledEnd": "2026-11-26T08:00:00+01:00",
+      "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/26/plus.json",
+      "date": "2026-11-26",
+      "source": "https://plus.rozhlas.cz/ekonom-k-evropskemu-rozpoctu-uz-drive-se-rozhodovalo-na-posledni-chvili-ale-9659145",
+      "recording": {
+        "url": "https://portal.rozhlas.cz/sites/default/files/audios/1d7347d468abcde23bcc0c8cb21e057a.mp3",
+        "sha256": "27ffa82b28612aba35a478a2a1af68a22b93ae9dfcddf202557a6bf41e0a4796"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/26/07.mp3",
+        "sha256": "a0766fc2097266dc21026d098ea0b05ae7c88808ed0d7b8113839162aa82e36b"
+      },
+      "clockCues": [
+        {
+          "localTime": "07:00",
+          "window": [
+            0,
+            12
+          ]
+        },
+        {
+          "localTime": "07:30",
+          "window": [
+            1803,
+            1809
+          ]
+        }
+      ],
+      "clipToAircheckSeconds": 2031.6,
+      "appearances": [
+        {
+          "name": "Petr Zahradník",
+          "appearance": "external_interview",
+          "capacity": "ekonom BeePartner a výzkumný pracovník GLOBSEC",
+          "introCue": [
+            26,
+            40
+          ],
+          "exitCue": [
+            439,
+            450
+          ]
+        }
+      ]
+    },
+    {
+      "slotId": 21383945,
+      "scheduledStart": "2026-11-27T09:10:00+01:00",
+      "scheduledEnd": "2026-11-27T09:30:00+01:00",
+      "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/27/plus.json",
+      "date": "2026-11-27",
+      "source": "https://plus.rozhlas.cz/boj-o-zdroje-pudy-korist-adiktolog-popisuje-co-se-odehrava-v-mozku-pri-nakupech-9659480",
+      "recording": {
+        "url": "https://portal.rozhlas.cz/sites/default/files/audios/7eed88a69a5d6f5132c88816168bae88.mp3",
+        "sha256": "06246abe841589d2a2c4b690c8db1f39e6f56764c8da3d96d61519a0e22f4ff5"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/09.mp3",
+        "sha256": "b749f7d6392969f92b925ee66c4a8aadf11867c51454c6a1bbd0cb3a64f02442"
+      },
+      "clockCues": [
+        {
+          "localTime": "09:00",
+          "window": [
+            0,
+            14
+          ]
+        },
+        {
+          "localTime": "09:07",
+          "window": [
+            429,
+            442
+          ]
+        },
+        {
+          "localTime": "09:12",
+          "window": [
+            736,
+            744
+          ]
+        }
+      ],
+      "clipToAircheckSeconds": 740.7,
+      "appearances": [
+        {
+          "name": "Aleš Kuda",
+          "appearance": "external_interview",
+          "capacity": "psycholog a adiktolog Institutu Origanum",
+          "introCue": [
+            33,
+            43
+          ],
+          "exitCue": [
+            432,
+            441
+          ]
+        }
+      ],
+      "hourAppearances": [
+        {
+          "name": "Pavel Novák",
+          "appearance": "station_correspondent",
+          "capacity": "zvláštní zpravodaj ČRo v Madridu",
+          "introCue": [
+            461,
+            469
+          ],
+          "exitCue": [
+            729,
+            738
+          ],
+          "roleSource": "https://informace.rozhlas.cz/pavel-novak-5003460"
+        }
+      ]
+    }
+  ]
+}
