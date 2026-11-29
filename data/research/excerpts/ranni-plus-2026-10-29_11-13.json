@@ -1,0 +1,1246 @@
+{
+  "show": "Ranní Plus",
+  "station": "ČRo Plus",
+  "method": [
+    "Časy introCue a exitCue jsou poslechová okna v sekundách od začátku krátké archivní nahrávky. Jména a role vycházejí z ohlášení ve vysílání a z odkazovaných zdrojů. U společné debaty jsou všichni účastníci v jednom intervalu.",
+    "matchedCoreSeconds je délka průniku mezi koncem úvodního okna a začátkem závěrečného okna se sjednocením úspěšných sond hlavní hodiny. Zahrnuje otázky moderátorů. Další hodinové shody se k tomuto poli nepřičítají.",
+    "FFmpeg a NumPy, příkaz scripts/compare_audio.py clip.mp3 hour.mp3 --scan --summary-json 0.45. Každá sonda má osm sekund. Poslední se může překrývat s předchozí. Časy v audioMatch jsou relativní vůči souborům. Program ČRo udává plán termínu, ohlášení v hodinovém zvuku dokládá skutečné vysílání.",
+    "Výběr zveřejněných klipů je podklad. Potvrzené vnitřní intervaly se vedou mimo měsíční součty i mimo návrhy a schválená skóre. U klipů s opakovanými výňatky oddělujeme přítomnost ve zvuku od účasti v rozhovoru dané hodiny."
+  ],
+  "recordings": [
+    {
+      "date": "2026-10-29",
+      "source": "https://plus.rozhlas.cz/financovani-verejnopravnich-medii-cekaji-ve-druhem-cteni-mozna-zmeny-rika-ano-9653180",
+      "recording": {
+        "url": "https://portal.rozhlas.cz/sites/default/files/audios/717c0e4c50f890cc4f976f66f6f00905.mp3",
+        "sha256": "23a571e1910c62a5bb0fa6fffba8eb26661a92b59180ad30567dceb3c1a70aa6"
+      },
+      "archiveSeconds": 718,
+      "segments": [
+        {
+          "kind": "sequential_interview",
+          "participants": [
+            {
+              "name": "Jana Murová",
+              "capacity": "poslankyně a členka rozpočtového výboru",
+              "role": "politician",
+              "representedParty": "ANO"
+            }
+          ],
+          "introCue": [
+            24,
+            36
+          ],
+          "exitCue": [
+            363,
+            372
+          ],
+          "matchedCoreSeconds": 327
+        },
+        {
+          "kind": "sequential_interview",
+          "participants": [
+            {
+              "name": "Lucie Bartošová",
+              "capacity": "poslankyně a členka výboru pro média a kulturu",
+              "role": "politician",
+              "representedParty": "ODS"
+            }
+          ],
+          "introCue": [
+            371,
+            383
+          ],
+          "exitCue": [
+            710,
+            718
+          ],
+          "matchedCoreSeconds": 327
+        }
+      ],
+      "airchecks": [
+        {
+          "hour": "07",
+          "url": "https://croaod.cz/download/audiolog/plus/2026/10/29/07.mp3",
+          "sha256": "cf195388a5e01d9db9af57174fa61566f01afa20e95fc521abc3971e44cc009f",
+          "kind": "full_clip",
+          "slotId": 21322211,
+          "scheduledStart": "2026-10-29T07:10:00+01:00",
+          "scheduledEnd": "2026-10-29T08:00:00+01:00",
+          "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/29/plus.json",
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.45,
+            "probes": 90,
+            "matchedProbes": 90,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 160,
+                "aircheckStart": 493.9,
+                "aircheckEnd": 653.9,
+                "offsetSeconds": 493.9,
+                "probes": 20,
+                "minSimilarity": 0.538
+              },
+              {
+                "referenceStart": 160,
+                "referenceEnd": 168,
+                "aircheckStart": 653.8,
+                "aircheckEnd": 661.8,
+                "offsetSeconds": 493.8,
+                "probes": 1,
+                "minSimilarity": 0.626
+              },
+              {
+                "referenceStart": 168,
+                "referenceEnd": 552,
+                "aircheckStart": 661.9,
+                "aircheckEnd": 1045.9,
+                "offsetSeconds": 493.9,
+                "probes": 48,
+                "minSimilarity": 0.515
+              },
+              {
+                "referenceStart": 552,
+                "referenceEnd": 560,
+                "aircheckStart": 1045.8,
+                "aircheckEnd": 1053.8,
+                "offsetSeconds": 493.8,
+                "probes": 1,
+                "minSimilarity": 0.568
+              },
+              {
+                "referenceStart": 560,
+                "referenceEnd": 717,
+                "aircheckStart": 1053.9,
+                "aircheckEnd": 1210.9,
+                "offsetSeconds": 493.9,
+                "probes": 20,
+                "minSimilarity": 0.574
+              }
+            ]
+          },
+          "stationCue": {
+            "window": [
+              487,
+              494
+            ]
+          }
+        },
+        {
+          "hour": "09",
+          "url": "https://croaod.cz/download/audiolog/plus/2026/10/29/09.mp3",
+          "sha256": "f67fc5a19b6d0fa333c79244969c1e2d524093bc8c1d768ecf1d96b5ce84bdb7",
+          "kind": "excerpt_match",
+          "slotId": 21322221,
+          "scheduledStart": "2026-10-29T09:10:00+01:00",
+          "scheduledEnd": "2026-10-29T09:30:00+01:00",
+          "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/29/plus.json",
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.45,
+            "probes": 90,
+            "matchedProbes": 13,
+            "intervals": [
+              {
+                "referenceStart": 72,
+                "referenceEnd": 96,
+                "aircheckStart": 1043.3,
+                "aircheckEnd": 1067.3,
+                "offsetSeconds": 971.3,
+                "probes": 3,
+                "minSimilarity": 0.574
+              },
+              {
+                "referenceStart": 264,
+                "referenceEnd": 296,
+                "aircheckStart": 1105.5,
+                "aircheckEnd": 1137.5,
+                "offsetSeconds": 841.5,
+                "probes": 4,
+                "minSimilarity": 0.918
+              },
+              {
+                "referenceStart": 480,
+                "referenceEnd": 504,
+                "aircheckStart": 1151.1,
+                "aircheckEnd": 1175.1,
+                "offsetSeconds": 671.1,
+                "probes": 3,
+                "minSimilarity": 0.571
+              },
+              {
+                "referenceStart": 528,
+                "referenceEnd": 536,
+                "aircheckStart": 1197.7,
+                "aircheckEnd": 1205.7,
+                "offsetSeconds": 669.7,
+                "probes": 1,
+                "minSimilarity": 0.557
+              },
+              {
+                "referenceStart": 688,
+                "referenceEnd": 696,
+                "aircheckStart": 1213.7,
+                "aircheckEnd": 1221.7,
+                "offsetSeconds": 525.7,
+                "probes": 1,
+                "minSimilarity": 0.558
+              },
+              {
+                "referenceStart": 704,
+                "referenceEnd": 712,
+                "aircheckStart": 1227.7,
+                "aircheckEnd": 1235.7,
+                "offsetSeconds": 523.7,
+                "probes": 1,
+                "minSimilarity": 0.625
+              }
+            ]
+          },
+          "note": "Výňatky z dřívějších po sobě vedených rozhovorů. Šest intervalů odpovídá 104 sekundám včetně moderace: 56 sekund v prvním rozhovoru a 48 sekund ve druhém.",
+          "excerptIntroCues": [
+            {
+              "name": "Jana Murová",
+              "window": [
+                1029,
+                1037
+              ]
+            },
+            {
+              "name": "Lucie Bartošová",
+              "window": [
+                1142,
+                1150
+              ]
+            }
+          ]
+        }
+      ],
+      "differentDayControl": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/10/30/07.mp3",
+        "sha256": "94856c14553c9d3e2d6af3962fb06e7190d0a9242feec4540b2368cfe78aa2f1",
+        "audioMatch": {
+          "windowSeconds": 8,
+          "threshold": 0.45,
+          "probes": 90,
+          "matchedProbes": 0,
+          "intervals": []
+        }
+      }
+    },
+    {
+      "date": "2026-10-30",
+      "source": "https://plus.rozhlas.cz/uhradova-vyhlaska-je-napjata-ale-realisticka-fakultni-nemocnice-o-nic-neprijdou-9653402",
+      "recording": {
+        "url": "https://portal.rozhlas.cz/sites/default/files/audios/5490d70cd837c45b980cf8dc12ee7f19.mp3",
+        "sha256": "f9dc606053282ce1f0e83d4270c2fc68e4aaf9302c5873a9f463117ff49a83b7"
+      },
+      "archiveSeconds": 521,
+      "segments": [
+        {
+          "kind": "interview",
+          "participants": [
+            {
+              "name": "Miroslav Jankůj",
+              "capacity": "náměstek ředitele Všeobecné zdravotní pojišťovny pro zdravotní péči",
+              "role": "external_guest"
+            }
+          ],
+          "introCue": [
+            27,
+            42
+          ],
+          "exitCue": [
+            511,
+            521
+          ],
+          "matchedCoreSeconds": 469
+        }
+      ],
+      "airchecks": [
+        {
+          "hour": "07",
+          "url": "https://croaod.cz/download/audiolog/plus/2026/10/30/07.mp3",
+          "sha256": "94856c14553c9d3e2d6af3962fb06e7190d0a9242feec4540b2368cfe78aa2f1",
+          "kind": "full_clip",
+          "slotId": 21322324,
+          "scheduledStart": "2026-10-30T07:10:00+01:00",
+          "scheduledEnd": "2026-10-30T08:00:00+01:00",
+          "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/30/plus.json",
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.45,
+            "probes": 65,
+            "matchedProbes": 65,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 520,
+                "aircheckStart": 820.2,
+                "aircheckEnd": 1340.2,
+                "offsetSeconds": 820.2,
+                "probes": 65,
+                "minSimilarity": 0.859
+              }
+            ]
+          }
+        }
+      ],
+      "differentDayControl": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/04/07.mp3",
+        "sha256": "3327de88eb7a12755419aa2a5da71b79d3fc1f2bf0b5f742fe2e295b9cd9b97e",
+        "audioMatch": {
+          "windowSeconds": 8,
+          "threshold": 0.45,
+          "probes": 65,
+          "matchedProbes": 0,
+          "intervals": []
+        }
+      }
+    },
+    {
+      "date": "2026-11-02",
+      "source": "https://plus.rozhlas.cz/klempiruv-chaos-audiovizi-skodi-vadi-opozici-stabilita-je-dulezita-zachovejme-9653852",
+      "recording": {
+        "url": "https://portal.rozhlas.cz/sites/default/files/audios/481fb378b5f3c4ee150e46a3b419a87c.mp3",
+        "sha256": "c53399f94cb5f2803331115ba6c37a30b69ed42ac1a34819ee79c7c7d69ee1ae"
+      },
+      "archiveSeconds": 834,
+      "segments": [
+        {
+          "kind": "joint_interview",
+          "participants": [
+            {
+              "name": "Ondřej Babka",
+              "capacity": "poslanec a místopředseda výboru pro média a kulturu",
+              "role": "politician",
+              "representedParty": "ANO"
+            },
+            {
+              "name": "František Talíř",
+              "capacity": "poslanec a předseda výboru pro média a kulturu",
+              "role": "politician",
+              "representedParty": "KDU-ČSL"
+            }
+          ],
+          "introCue": [
+            58,
+            81
+          ],
+          "exitCue": [
+            812,
+            832
+          ],
+          "matchedCoreSeconds": 731
+        }
+      ],
+      "airchecks": [
+        {
+          "hour": "08",
+          "url": "https://croaod.cz/download/audiolog/plus/2026/11/02/08.mp3",
+          "sha256": "08ff972aed0805b4dea63554862c31067704badb9c035daa516cb5e49b53884a",
+          "kind": "full_clip",
+          "slotId": 21381251,
+          "scheduledStart": "2026-11-02T08:10:00+01:00",
+          "scheduledEnd": "2026-11-02T09:00:00+01:00",
+          "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/02/plus.json",
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.45,
+            "probes": 105,
+            "matchedProbes": 105,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 833,
+                "aircheckStart": 496.4,
+                "aircheckEnd": 1329.4,
+                "offsetSeconds": 496.4,
+                "probes": 105,
+                "minSimilarity": 0.849
+              }
+            ]
+          },
+          "stationCue": {
+            "window": [
+              488,
+              497
+            ],
+            "localTime": "08:08"
+          }
+        }
+      ],
+      "differentDayControl": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/04/08.mp3",
+        "sha256": "5e7cb0bbb9ca24a277f525f59f4739602f7b899132901e746d877c58da7bffd1",
+        "audioMatch": {
+          "windowSeconds": 8,
+          "threshold": 0.45,
+          "probes": 105,
+          "matchedProbes": 0,
+          "intervals": []
+        }
+      }
+    },
+    {
+      "date": "2026-11-04",
+      "source": "https://plus.rozhlas.cz/bylo-referendum-o-trumpovi-novymi-politickymi-hvezdami-jsou-stredovi-demokrate-9654246",
+      "recording": {
+        "url": "https://portal.rozhlas.cz/sites/default/files/audios/840f233e94956b5928b7cafa56051bf1.mp3",
+        "sha256": "19bf9ee3fdcfe98e9396df86a853dcf9d386c23ee71f7aac1618bfa4a21a13b7"
+      },
+      "archiveSeconds": 700,
+      "segments": [
+        {
+          "kind": "correspondent_report",
+          "participants": [
+            {
+              "name": "Jan Kaliba",
+              "capacity": "zvláštní volební zpravodaj ČRo v Texasu",
+              "role": "station_correspondent"
+            }
+          ],
+          "introCue": [
+            26,
+            35
+          ],
+          "exitCue": [
+            244,
+            253
+          ],
+          "matchedCoreSeconds": 209
+        },
+        {
+          "kind": "interview",
+          "participants": [
+            {
+              "name": "Tomáš Klvaňa",
+              "capacity": "New York University in Prague",
+              "role": "external_guest"
+            }
+          ],
+          "introCue": [
+            253,
+            265
+          ],
+          "exitCue": [
+            691,
+            700
+          ],
+          "matchedCoreSeconds": 426
+        }
+      ],
+      "airchecks": [
+        {
+          "hour": "07",
+          "url": "https://croaod.cz/download/audiolog/plus/2026/11/04/07.mp3",
+          "sha256": "3327de88eb7a12755419aa2a5da71b79d3fc1f2bf0b5f742fe2e295b9cd9b97e",
+          "kind": "full_clip",
+          "slotId": 21381472,
+          "scheduledStart": "2026-11-04T07:10:00+01:00",
+          "scheduledEnd": "2026-11-04T08:00:00+01:00",
+          "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/04/plus.json",
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.45,
+            "probes": 88,
+            "matchedProbes": 88,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 699,
+                "aircheckStart": 512.6,
+                "aircheckEnd": 1211.6,
+                "offsetSeconds": 512.6,
+                "probes": 88,
+                "minSimilarity": 0.583
+              }
+            ]
+          },
+          "stationCue": {
+            "window": [
+              502,
+              513
+            ],
+            "localTime": "07:08"
+          }
+        },
+        {
+          "hour": "08",
+          "url": "https://croaod.cz/download/audiolog/plus/2026/11/04/08.mp3",
+          "sha256": "5e7cb0bbb9ca24a277f525f59f4739602f7b899132901e746d877c58da7bffd1",
+          "kind": "no_match",
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.45,
+            "probes": 88,
+            "matchedProbes": 0,
+            "intervals": []
+          }
+        },
+        {
+          "hour": "09",
+          "url": "https://croaod.cz/download/audiolog/plus/2026/11/04/09.mp3",
+          "sha256": "92a0192d54604f4765bd6ed7551351f0bbb913c3e2fcd68e6ed6c3e94a4a4505",
+          "kind": "no_match",
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.45,
+            "probes": 88,
+            "matchedProbes": 0,
+            "intervals": []
+          }
+        }
+      ],
+      "differentDayControl": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/09/07.mp3",
+        "sha256": "6fb59e7af4266522296fa0fe03a7d741b32c29be01818ab7c983958299277010",
+        "audioMatch": {
+          "windowSeconds": 8,
+          "threshold": 0.45,
+          "probes": 88,
+          "matchedProbes": 0,
+          "intervals": []
+        }
+      }
+    },
+    {
+      "date": "2026-11-05",
+      "source": "https://plus.rozhlas.cz/expertka-hejlova-demokrate-vsadili-na-ze-americane-budou-volit-podle-penezenky-9654502",
+      "recording": {
+        "url": "https://portal.rozhlas.cz/sites/default/files/audios/0a8918076c625b81b568018af8f17fe8.mp3",
+        "sha256": "73ee10a57135e9a89cf903f07e37cff1295833834d498bff5a8fb4d6fa90deb5"
+      },
+      "archiveSeconds": 779,
+      "segments": [
+        {
+          "kind": "sequential_interview",
+          "participants": [
+            {
+              "name": "Michal Durčák",
+              "capacity": "publicista zaměřený na dění ve Spojených státech",
+              "role": "external_guest"
+            }
+          ],
+          "introCue": [
+            40,
+            51
+          ],
+          "exitCue": [
+            371,
+            381
+          ],
+          "matchedCoreSeconds": 320
+        },
+        {
+          "kind": "sequential_interview",
+          "participants": [
+            {
+              "name": "Denisa Hejlová",
+              "capacity": "expertka na strategickou komunikaci z Fakulty sociálních věd Univerzity Karlovy",
+              "role": "external_guest"
+            }
+          ],
+          "introCue": [
+            400,
+            413
+          ],
+          "exitCue": [
+            770,
+            779
+          ],
+          "matchedCoreSeconds": 357
+        }
+      ],
+      "airchecks": [
+        {
+          "hour": "08",
+          "url": "https://croaod.cz/download/audiolog/plus/2026/11/05/08.mp3",
+          "sha256": "57529e6ea407c7b1a555a88192b66cba882daa3630f72b86a898f95b9cd511e3",
+          "kind": "full_clip",
+          "slotId": 21381589,
+          "scheduledStart": "2026-11-05T08:10:00+01:00",
+          "scheduledEnd": "2026-11-05T09:00:00+01:00",
+          "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/05/plus.json",
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.45,
+            "probes": 98,
+            "matchedProbes": 98,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 779,
+                "aircheckStart": 501.3,
+                "aircheckEnd": 1280.3,
+                "offsetSeconds": 501.3,
+                "probes": 98,
+                "minSimilarity": 0.754
+              }
+            ]
+          },
+          "stationCue": {
+            "window": [
+              492,
+              501
+            ],
+            "localTime": "08:08"
+          }
+        }
+      ],
+      "differentDayControl": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/06/08.mp3",
+        "sha256": "45ed7637aefa324c371487ddea72a9924fa7861f9c84a5244569836d0015eb16",
+        "audioMatch": {
+          "windowSeconds": 8,
+          "threshold": 0.45,
+          "probes": 98,
+          "matchedProbes": 0,
+          "intervals": []
+        }
+      }
+    },
+    {
+      "date": "2026-11-06",
+      "source": "https://plus.rozhlas.cz/jestli-budou-rozumni-nechaji-zlate-vejce-fungovat-dal-rika-o-zmrazeni-platu-ve-9654762",
+      "recording": {
+        "url": "https://portal.rozhlas.cz/sites/default/files/audios/710f5c843958dd8d019d81cc41662fe4.mp3",
+        "sha256": "b246825431d8639437d0a8a3ea2d02f385b8b2a0d2fdac0aa436b30ecb8f4a6b"
+      },
+      "archiveSeconds": 787,
+      "segments": [
+        {
+          "kind": "sequential_interview",
+          "participants": [
+            {
+              "name": "Josef Středula",
+              "capacity": "předseda Českomoravské konfederace odborových svazů",
+              "role": "external_guest"
+            }
+          ],
+          "introCue": [
+            28,
+            41
+          ],
+          "exitCue": [
+            418,
+            426
+          ],
+          "matchedCoreSeconds": 377
+        },
+        {
+          "kind": "sequential_interview",
+          "participants": [
+            {
+              "name": "Miroslav Zámečník",
+              "capacity": "hlavní poradce České bankovní asociace",
+              "role": "external_guest"
+            }
+          ],
+          "introCue": [
+            425,
+            439
+          ],
+          "exitCue": [
+            773,
+            787
+          ],
+          "matchedCoreSeconds": 334
+        }
+      ],
+      "airchecks": [
+        {
+          "hour": "08",
+          "url": "https://croaod.cz/download/audiolog/plus/2026/11/06/08.mp3",
+          "sha256": "45ed7637aefa324c371487ddea72a9924fa7861f9c84a5244569836d0015eb16",
+          "kind": "full_clip",
+          "slotId": 21381702,
+          "scheduledStart": "2026-11-06T08:10:00+01:00",
+          "scheduledEnd": "2026-11-06T09:00:00+01:00",
+          "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/06/plus.json",
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.45,
+            "probes": 99,
+            "matchedProbes": 99,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 786,
+                "aircheckStart": 493.9,
+                "aircheckEnd": 1279.9,
+                "offsetSeconds": 493.9,
+                "probes": 99,
+                "minSimilarity": 0.976
+              }
+            ]
+          },
+          "stationCue": {
+            "window": [
+              487,
+              495
+            ],
+            "localTime": "08:08"
+          }
+        }
+      ],
+      "differentDayControl": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/09/08.mp3",
+        "sha256": "b1e83f71feab583b8ae281113afdec7b2b9ccffb42496795700a7f0d8a3ec4f1",
+        "audioMatch": {
+          "windowSeconds": 8,
+          "threshold": 0.45,
+          "probes": 99,
+          "matchedProbes": 0,
+          "intervals": []
+        }
+      }
+    },
+    {
+      "date": "2026-11-09",
+      "source": "https://plus.rozhlas.cz/zacina-klimaticky-summit-ministr-cerveny-cesko-patri-k-svetove-spicce-v-reseni-9655262",
+      "recording": {
+        "url": "https://portal.rozhlas.cz/sites/default/files/audios/5dfece58b03652825ec430c48d2e999f.mp3",
+        "sha256": "b5ea11341c9af70fab32f7844219538f72526d35ae82ec84050be1d424bbf159"
+      },
+      "archiveSeconds": 1085,
+      "segments": [
+        {
+          "kind": "correspondent_report",
+          "participants": [
+            {
+              "name": "Jana Karasová",
+              "capacity": "zpravodajka ČRo na konferenci v Antalyi",
+              "role": "station_correspondent",
+              "roleSource": "https://www.irozhlas.cz/jana-karasova-8143996"
+            }
+          ],
+          "introCue": [
+            30,
+            36
+          ],
+          "exitCue": [
+            322,
+            329
+          ],
+          "matchedCoreSeconds": 286
+        },
+        {
+          "kind": "interview",
+          "participants": [
+            {
+              "name": "Igor Červený",
+              "capacity": "ministr životního prostředí za Motoristy sobě",
+              "role": "politician",
+              "representedParty": "Motoristé sobě"
+            }
+          ],
+          "introCue": [
+            328,
+            337
+          ],
+          "exitCue": [
+            1073,
+            1085
+          ],
+          "matchedCoreSeconds": 736
+        }
+      ],
+      "airchecks": [
+        {
+          "hour": "07",
+          "url": "https://croaod.cz/download/audiolog/plus/2026/11/09/07.mp3",
+          "sha256": "6fb59e7af4266522296fa0fe03a7d741b32c29be01818ab7c983958299277010",
+          "kind": "full_clip",
+          "slotId": 21381992,
+          "scheduledStart": "2026-11-09T07:10:00+01:00",
+          "scheduledEnd": "2026-11-09T08:00:00+01:00",
+          "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/09/plus.json",
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.45,
+            "probes": 136,
+            "matchedProbes": 136,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 1084,
+                "aircheckStart": 495.4,
+                "aircheckEnd": 1579.4,
+                "offsetSeconds": 495.4,
+                "probes": 136,
+                "minSimilarity": 0.973
+              }
+            ]
+          }
+        },
+        {
+          "hour": "08",
+          "url": "https://croaod.cz/download/audiolog/plus/2026/11/09/08.mp3",
+          "sha256": "b1e83f71feab583b8ae281113afdec7b2b9ccffb42496795700a7f0d8a3ec4f1",
+          "kind": "excerpt_match",
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.45,
+            "probes": 136,
+            "matchedProbes": 4,
+            "intervals": [
+              {
+                "referenceStart": 384,
+                "referenceEnd": 416,
+                "aircheckStart": 479.3,
+                "aircheckEnd": 511.3,
+                "offsetSeconds": 95.3,
+                "probes": 4,
+                "minSimilarity": 0.771
+              }
+            ]
+          },
+          "slotId": 21381997,
+          "scheduledStart": "2026-11-09T08:10:00+01:00",
+          "scheduledEnd": "2026-11-09T09:00:00+01:00",
+          "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/09/plus.json",
+          "stationCue": {
+            "window": [
+              427,
+              435
+            ],
+            "localTime": "08:07"
+          },
+          "excerptIntroCue": [
+            466,
+            475
+          ],
+          "note": "Po hlášení Ranního Plusu moderátor připomněl ranní rozhovor s ministrem Igorem Červeným. V této hodině je znovu potvrzeno 32 sekund dřívější nahrávky."
+        }
+      ],
+      "differentDayControl": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/11/07.mp3",
+        "sha256": "421505273de8358a858cc2d44a153c8346195dffd45711967064f6cc3c3897ed",
+        "audioMatch": {
+          "windowSeconds": 8,
+          "threshold": 0.45,
+          "probes": 136,
+          "matchedProbes": 0,
+          "intervals": []
+        }
+      }
+    },
+    {
+      "date": "2026-11-10",
+      "source": "https://plus.rozhlas.cz/kopecny-nase-firmy-maji-o-ukrajinu-zajem-kvuli-ceske-vlade-s-nami-ale-ukrajinci-9655513",
+      "recording": {
+        "url": "https://portal.rozhlas.cz/sites/default/files/audios/c14478f0ff89ed4f4f171649c0e1f71e.mp3",
+        "sha256": "4d7387608fbd344c939566e0a7b507a4e1bdd8a995403ac958e2d66d7819ddbb"
+      },
+      "archiveSeconds": 358,
+      "segments": [
+        {
+          "kind": "interview",
+          "participants": [
+            {
+              "name": "Tomáš Kopečný",
+              "capacity": "zvláštní zmocněnec Hospodářské komory pro Ukrajinu",
+              "role": "external_guest"
+            }
+          ],
+          "introCue": [
+            25,
+            36
+          ],
+          "exitCue": [
+            346,
+            358
+          ],
+          "matchedCoreSeconds": 310
+        }
+      ],
+      "airchecks": [
+        {
+          "hour": "08",
+          "url": "https://croaod.cz/download/audiolog/plus/2026/11/10/08.mp3",
+          "sha256": "d7a14e9c165efb1fa81e6bc1eec50abe31d28da5d7df57205f8fea550127fa9e",
+          "kind": "full_clip",
+          "slotId": 21382110,
+          "scheduledStart": "2026-11-10T08:10:00+01:00",
+          "scheduledEnd": "2026-11-10T09:00:00+01:00",
+          "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/10/plus.json",
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.45,
+            "probes": 45,
+            "matchedProbes": 45,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 358,
+                "aircheckStart": 434.4,
+                "aircheckEnd": 792.4,
+                "offsetSeconds": 434.4,
+                "probes": 45,
+                "minSimilarity": 0.952
+              }
+            ]
+          },
+          "stationCue": {
+            "window": [
+              427,
+              435
+            ],
+            "localTime": "08:07"
+          }
+        }
+      ],
+      "differentDayControl": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/11/08.mp3",
+        "sha256": "11b6ae18ab2f2c1a5e4ebae5348e301ba2735468c1b166cfdf3d78ccd456fe60",
+        "audioMatch": {
+          "windowSeconds": 8,
+          "threshold": 0.45,
+          "probes": 45,
+          "matchedProbes": 0,
+          "intervals": []
+        }
+      }
+    },
+    {
+      "date": "2026-11-11",
+      "source": "https://plus.rozhlas.cz/krize-ceskych-zemedelcu-ekonom-kazdy-rok-po-vstupu-do-unie-jsou-v-zisku-urcite-9655792",
+      "recording": {
+        "url": "https://portal.rozhlas.cz/sites/default/files/audios/5cf7fad9f57f3c99b79cefe4fc42f5c4.mp3",
+        "sha256": "3f12f7b79abc09a29f24d72f4dc7a5774b02253b4fba6c82e7dea64a991681c2"
+      },
+      "archiveSeconds": 458,
+      "segments": [
+        {
+          "kind": "interview",
+          "participants": [
+            {
+              "name": "Tomáš Maier",
+              "capacity": "zemědělský ekonom Provozně ekonomické fakulty České zemědělské univerzity",
+              "role": "external_guest"
+            }
+          ],
+          "introCue": [
+            129,
+            138
+          ],
+          "exitCue": [
+            450,
+            458
+          ],
+          "matchedCoreSeconds": 312
+        }
+      ],
+      "airchecks": [
+        {
+          "hour": "07",
+          "url": "https://croaod.cz/download/audiolog/plus/2026/11/11/07.mp3",
+          "sha256": "421505273de8358a858cc2d44a153c8346195dffd45711967064f6cc3c3897ed",
+          "kind": "excerpt_match",
+          "slotId": 21382218,
+          "scheduledStart": "2026-11-11T07:10:00+01:00",
+          "scheduledEnd": "2026-11-11T08:00:00+01:00",
+          "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/11/plus.json",
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.45,
+            "probes": 58,
+            "matchedProbes": 10,
+            "intervals": [
+              {
+                "referenceStart": 32,
+                "referenceEnd": 72,
+                "aircheckStart": 1119.0,
+                "aircheckEnd": 1159.0,
+                "offsetSeconds": 1087.0,
+                "probes": 5,
+                "minSimilarity": 0.822
+              },
+              {
+                "referenceStart": 72,
+                "referenceEnd": 80,
+                "aircheckStart": 1159.9,
+                "aircheckEnd": 1167.9,
+                "offsetSeconds": 1087.9,
+                "probes": 1,
+                "minSimilarity": 0.803
+              },
+              {
+                "referenceStart": 96,
+                "referenceEnd": 104,
+                "aircheckStart": 1361.5,
+                "aircheckEnd": 1369.5,
+                "offsetSeconds": 1265.5,
+                "probes": 1,
+                "minSimilarity": 0.513
+              },
+              {
+                "referenceStart": 104,
+                "referenceEnd": 112,
+                "aircheckStart": 1370.4,
+                "aircheckEnd": 1378.4,
+                "offsetSeconds": 1266.4,
+                "probes": 1,
+                "minSimilarity": 0.808
+              },
+              {
+                "referenceStart": 112,
+                "referenceEnd": 128,
+                "aircheckStart": 1379.1,
+                "aircheckEnd": 1395.1,
+                "offsetSeconds": 1267.1,
+                "probes": 2,
+                "minSimilarity": 0.711
+              }
+            ]
+          },
+          "note": "Ve druhé hodině zaznělo nejméně 48 sekund z rozhovoru s Martinem Pýchou a 32 sekund z rozhovoru s Jaroslavem Šebkem. Rozhovor s Tomášem Maierem následoval až po jejich ukázkách.",
+          "sourceInterviews": [
+            {
+              "name": "Martin Pýcha",
+              "capacity": "předseda Zemědělského svazu ČR",
+              "clipIntroCue": [
+                15,
+                29
+              ],
+              "matchedReferenceIntervals": [
+                [
+                  32,
+                  80
+                ]
+              ],
+              "hourIntroCue": [
+                968,
+                977
+              ],
+              "hourExitCue": [
+                1258,
+                1267
+              ]
+            },
+            {
+              "name": "Jaroslav Šebek",
+              "capacity": "předseda Asociace soukromého zemědělství ČR",
+              "clipIntroCue": [
+                82,
+                97
+              ],
+              "matchedReferenceIntervals": [
+                [
+                  96,
+                  128
+                ]
+              ],
+              "hourIntroCue": [
+                1269,
+                1281
+              ],
+              "hourExitCue": [
+                1561,
+                1569
+              ]
+            }
+          ]
+        },
+        {
+          "hour": "08",
+          "url": "https://croaod.cz/download/audiolog/plus/2026/11/11/08.mp3",
+          "sha256": "11b6ae18ab2f2c1a5e4ebae5348e301ba2735468c1b166cfdf3d78ccd456fe60",
+          "kind": "full_clip",
+          "slotId": 21382223,
+          "scheduledStart": "2026-11-11T08:10:00+01:00",
+          "scheduledEnd": "2026-11-11T09:00:00+01:00",
+          "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/11/plus.json",
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.45,
+            "probes": 58,
+            "matchedProbes": 58,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 458,
+                "aircheckStart": 2047.3,
+                "aircheckEnd": 2505.3,
+                "offsetSeconds": 2047.3,
+                "probes": 58,
+                "minSimilarity": 0.691
+              }
+            ]
+          }
+        }
+      ],
+      "differentDayControl": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/13/08.mp3",
+        "sha256": "adf5dd74cda265ebd5b6bc5627889f41196ff64c94d6e6650f604443eedd94d2",
+        "audioMatch": {
+          "windowSeconds": 8,
+          "threshold": 0.45,
+          "probes": 58,
+          "matchedProbes": 0,
+          "intervals": []
+        }
+      }
+    },
+    {
+      "date": "2026-11-12",
+      "source": "https://plus.rozhlas.cz/sef-antimonopolniho-uradu-ma-obrovskou-moc-a-petr-mlsna-dela-podivne-kroky-zni-z-9656066",
+      "recording": {
+        "url": "https://portal.rozhlas.cz/sites/default/files/audios/c7bc3aacb5c22f6f97569aadd6f5c616.mp3",
+        "sha256": "68b9bb5091244412e9f1ef3d3f02c0b80c485dd9c6c0cff426f9bbab1e90bce2"
+      },
+      "archiveSeconds": 351,
+      "segments": [
+        {
+          "kind": "interview",
+          "participants": [
+            {
+              "name": "Jan Dupák",
+              "capacity": "právník Transparency International",
+              "role": "external_guest"
+            }
+          ],
+          "introCue": [
+            41,
+            53
+          ],
+          "exitCue": [
+            342,
+            351
+          ],
+          "matchedCoreSeconds": 289
+        }
+      ],
+      "airchecks": [
+        {
+          "hour": "07",
+          "url": "https://croaod.cz/download/audiolog/plus/2026/11/12/07.mp3",
+          "sha256": "6b873bddfb17b84e7b8c985717cee7bd4c34db20e10504f3e2a7595bbfa91a48",
+          "kind": "full_clip",
+          "slotId": 21382330,
+          "scheduledStart": "2026-11-12T07:10:00+01:00",
+          "scheduledEnd": "2026-11-12T08:00:00+01:00",
+          "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/12/plus.json",
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.45,
+            "probes": 44,
+            "matchedProbes": 44,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 351,
+                "aircheckStart": 1133.2,
+                "aircheckEnd": 1484.2,
+                "offsetSeconds": 1133.2,
+                "probes": 44,
+                "minSimilarity": 0.88
+              }
+            ]
+          }
+        }
+      ],
+      "differentDayControl": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/10/29/07.mp3",
+        "sha256": "cf195388a5e01d9db9af57174fa61566f01afa20e95fc521abc3971e44cc009f",
+        "audioMatch": {
+          "windowSeconds": 8,
+          "threshold": 0.45,
+          "probes": 44,
+          "matchedProbes": 0,
+          "intervals": []
+        }
+      }
+    },
+    {
+      "date": "2026-11-13",
+      "source": "https://plus.rozhlas.cz/zdaneni-rafinerii-skonci-u-ustavniho-soudu-predpoklada-expert-vlada-ma-dodrzovat-9656295",
+      "recording": {
+        "url": "https://portal.rozhlas.cz/sites/default/files/audios/7e1dbc85946bb7b35ef31a662efbe0bf.mp3",
+        "sha256": "a517ae43f24e084bee6590f1a063fa9effcf85ff406d2ca92081c72023733b81"
+      },
+      "archiveSeconds": 521,
+      "segments": [
+        {
+          "kind": "interview",
+          "participants": [
+            {
+              "name": "Michal Radvan",
+              "capacity": "proděkan Právnické fakulty Masarykovy univerzity",
+              "role": "external_guest"
+            }
+          ],
+          "introCue": [
+            45,
+            64
+          ],
+          "exitCue": [
+            509,
+            521
+          ],
+          "matchedCoreSeconds": 445
+        }
+      ],
+      "airchecks": [
+        {
+          "hour": "08",
+          "url": "https://croaod.cz/download/audiolog/plus/2026/11/13/08.mp3",
+          "sha256": "adf5dd74cda265ebd5b6bc5627889f41196ff64c94d6e6650f604443eedd94d2",
+          "kind": "full_clip",
+          "slotId": 21382448,
+          "scheduledStart": "2026-11-13T08:10:00+01:00",
+          "scheduledEnd": "2026-11-13T09:00:00+01:00",
+          "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/13/plus.json",
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.45,
+            "probes": 66,
+            "matchedProbes": 66,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 521,
+                "aircheckStart": 2014.9,
+                "aircheckEnd": 2535.9,
+                "offsetSeconds": 2014.9,
+                "probes": 66,
+                "minSimilarity": 0.848
+              }
+            ]
+          },
+          "stationCue": {
+            "window": [
+              2014,
+              2027
+            ],
+            "localTime": "08:33"
+          }
+        }
+      ],
+      "differentDayControl": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/02/08.mp3",
+        "sha256": "08ff972aed0805b4dea63554862c31067704badb9c035daa516cb5e49b53884a",
+        "audioMatch": {
+          "windowSeconds": 8,
+          "threshold": 0.45,
+          "probes": 66,
+          "matchedProbes": 1,
+          "intervals": [
+            {
+              "referenceStart": 0,
+              "referenceEnd": 8,
+              "aircheckStart": 2014.5,
+              "aircheckEnd": 2022.5,
+              "offsetSeconds": 2014.5,
+              "probes": 1,
+              "minSimilarity": 0.572
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

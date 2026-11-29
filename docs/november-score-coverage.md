@@ -139,3 +139,19 @@ Klip o ODS z 23. listopadu obsahuje střih. V čase 12:48 klipu přeskočí shod
 ```sh
 python3 scripts/compare_audio.py clip.mp3 aircheck.mp3 --anchors $(seq 0 8 432)
 ```
+
+## Jedenáct ranních klipů od 29. října do 13. listopadu
+
+Ve všech jedenácti klipech jsme ověřili představení a rozloučení. V odpovídajících hodinových nahrávkách Plusu se shodlo všech 894 osmivteřinových sond. Při porovnání s jinými dny ve stejnou hodinu prošla jediná sonda z 894, prvních osm sekund klipu z 13. listopadu s ohlášením pořadu. Vnitřní intervaly níže zahrnují otázky moderátorů.
+
+| Typ vstupu | Počet | Ověřený vnitřní čas |
+| --- | ---: | ---: |
+| Rozhovor s jedním externím hostem | 13 | 1:23:49 |
+| Společný rozhovor se dvěma poslanci | 1 | 12:11 |
+| Zpravodajské vstupy Jana Kaliby a Jany Karasové | 2 | 8:15 |
+
+Dne 29. října odpovídaly postupně Jana Murová (ANO) a Lucie Bartošová (ODS). Mezi představením a rozloučením má každý rozhovor 5:27. Po deváté hodině se vrátilo 56 sekund z prvního rozhovoru a 48 sekund z druhého. Dne 2. listopadu naopak hovořili ve společné debatě Ondřej Babka (ANO) a František Talíř (KDU-ČSL). Rozdělení jejích 12:11 mezi poslance zůstává otevřené.
+
+Dne 9. listopadu nejprve informovala z Antalye zpravodajka Jana Karasová. Následoval rozhovor s ministrem životního prostředí Igorem Červeným. V další hodině moderátor uvedl výňatek z předchozího rozhovoru, v němž se potvrdilo 32 sekund zvuku. Dne 11. listopadu byly před vystoupením ekonoma Tomáše Maiera zařazeny ukázky z předchozích samostatných rozhovorů s Martinem Pýchou (Zemědělský svaz ČR, 48 sekund shody) a Jaroslavem Šebkem (Asociace soukromého zemědělství ČR, 32 sekund). V sedmé hodině mají oba původní rozhovory vlastní představení a rozloučení.
+
+V přehledu pořadů jsou klipy pod „Ověřené části vysílání“. V sestavení s PR #2 je obsahuje pole `excerpts` obou JSON exportů a tabulky `excerpt` a `excerpt_segment` v SQLite. Počet celých vydání a schválený měsíční čas se počítají zvlášť. Pro reprodukci stáhněte soubory z `recording.url` a vybraného `airchecks[].url`. Výstup příkazu `python3 scripts/compare_audio.py clip.mp3 hodina.mp3 --scan --summary-json 0.45` obsahuje oba kontrolní součty i všechny intervaly shody. [Prameny, role a časová okna všech jedenácti klipů](../data/research/excerpts/ranni-plus-2026-10-29_11-13.json)
