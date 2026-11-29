@@ -37,6 +37,16 @@ def timestamp(value):
     return int(stamp.timestamp())
 
 
+def optional_field(row, group, field):
+    value = row.get(group)
+    # Czech Radio also uses [] for an absent edition, including some news bulletins.
+    if value is None or value == []:
+        return None
+    if not isinstance(value, dict):
+        raise ValueError(f"Invalid schedule {group} for broadcast {row['id']}")
+    return value.get(field)
+
+
 def parse_day(body: bytes, day: date) -> list[Slot]:
     rows = json.loads(body)["data"]
     if not isinstance(rows, list) or not rows:
@@ -53,9 +63,8 @@ def parse_day(body: bytes, day: date) -> list[Slot]:
         repeat = row.get("repetition")
         if repeat is not None and type(repeat) is not bool:
             raise ValueError("Invalid repeat flag")
-        # Czech Radio uses [] for an absent edition, including some news bulletins.
-        show_id = (row.get("edition") or {}).get("id")
-        genre = (row.get("type") or {}).get("code")
+        show_id = optional_field(row, "edition", "id")
+        genre = optional_field(row, "type", "code")
         if show_id is not None and type(show_id) is not int:
             raise ValueError("Invalid show ID")
         if genre is not None and not isinstance(genre, str):

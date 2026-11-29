@@ -1,0 +1,65 @@
+---
+import Layout from "../../components/Layout.astro";
+import { dateText, number, timeText } from "../../lib/data";
+import { dayPackets, pragueDay } from "../../lib/days";
+
+export function getStaticPaths() {
+  return dayPackets.map(packet => ({ params: { date: packet.date }, props: { packet } }));
+}
+const { packet } = Astro.props;
+const day = packet.schedule;
+const showRecordings = !packet.outsideWindow || packet.airings.length > 0;
+const matched = new Set(packet.airings.map(slot => slot.id));
+const evidence = [
+  ...packet.excerpts.flatMap(clip => Array.from(new Set(clip.segments.map(s => s.aircheck?.slotId ?? clip.slotId)), id =>
+    ({id, show: clip.show, label: "Ověřená část pořadu", href: "/porady/#ukazka-" + encodeURIComponent(clip.source)}))),
+  ...packet.stationCues.map(hour => ({id: hour.slotId, show: hour.show, label: "Příspěvky v hodinovém záznamu",
+    href: "/porady/#hodina-" + hour.slotId})),
+];
+const partials = Map.groupBy(evidence, item => item.id);
+const clock = new Intl.DateTimeFormat("cs-CZ", {timeZone: "Europe/Prague", hour: "2-digit", minute: "2-digit"});
+---
+<Layout title={"Vysílání " + dateText(day.date)} json={"/den/" + day.date + ".json"}>
+  <p class="crumb"><a href="/archiv/">Archiv vysílání</a> / Denní program</p>
+  <h1>Vysílání {dateText(day.date)}</h1>
+  <p class="lead">{packet.outsideWindow
+    ? `Program ČRo Plus obsahuje ${number(day.slots!)} položek, z toho ${number(day.repeatSlots!)} označených repríz. Pokrývají ${number(day.coveredSeconds! / 60)} minut. Počet termínů se spárovanou nahrávkou je ${number(packet.airings.length)}. Čas hostů se v tomto denním přehledu nevyhodnocuje.`
+    : day.available
+    ? `ČRo Plus mělo v programu ${number(day.slots!)} položek. K ${number(packet.airings.length)} termínům máme spárovanou nahrávku pořadu.`
+    : "Pro tento den chybí uložený denní program."}</p>
+  <p>{day.source && <><a href={day.source}>Původní denní program ČRo ↗</a> · </>}
+    <a href={"/den/" + day.date + ".json"}>Denní data v JSON</a></p>
+  {packet.entries && <details class="schedule" open={packet.outsideWindow}><summary>Celý denní rozpis · {packet.entries.length} záznamů</summary>
+    <div class="tablebox"><table><thead><tr><th>Začátek</th><th>Název podle programu</th>{showRecordings && <th>Nahrávka</th>}</tr></thead>
+      <tbody>{packet.entries.map(slot => <tr><th><time datetime={slot.start}>{pragueDay(slot.start) === day.date
+        ? clock.format(new Date(slot.start)) : timeText(slot.start)}</time></th>
+        <td>{slot.title}{slot.repeat && <small> · repríza</small>}</td>
+        {showRecordings && <td>{matched.has(slot.id) && <a href={"#termin-" + slot.id}>Nahrávka pořadu</a>}
+          {partials.has(slot.id) && <a href={"#cast-" + slot.id}> Dílčí zvukové podklady</a>}
+          {!matched.has(slot.id) && !partials.has(slot.id) && "Bez spárované nahrávky"}</td>}</tr>)}</tbody>
+    </table></div></details>}
+  {partials.size > 0 && <section>
+    <h2>Doložené části vysílání</h2>
+    <p>Tyto podklady dokládají jednotlivé příspěvky. Do počtu spárovaných nahrávek pořadů se samostatně nezapočítávají.</p>
+    <ul>{Array.from(partials, ([id, items]) => <li id={"cast-" + id}>
+      {items[0].show} · termín {id}<ul>{items.map(item => <li><a href={item.href}>{item.label}</a></li>)}</ul></li>)}</ul>
+  </section>}
+  {packet.airings.length > 0 && <section>
+    <h2>Doložené nahrávky</h2>
+    <p>Časy jsou plánované.{!packet.outsideWindow && " Odhad minut patří všem externím hostům v termínu dohromady."}</p>
+    <ol class="airings">{packet.airings.map(slot =>
+      <li id={"termin-" + slot.id}>
+        <time datetime={slot.start}>{clock.format(new Date(slot.start))}</time>
+        <div><strong>{slot.show}</strong>{slot.repeat && " · repríza"}
+          <p><a href={slot.recording}>{slot.topic} ↗</a></p>
+          <small>Konec podle programu {timeText(slot.end)} · ID {slot.id}</small>
+          {slot.externalGuests !== null && <p>Externí účastníci se započteným vystoupením: {slot.externalGuests}.
+            {" "}{slot.estimatedMinutes ? `Odhad ${number(slot.estimatedMinutes)} min.` : "Bez přidělených minut."}</p>}
+          {slot.creditSource && <a href={slot.creditSource}>Obsazení podle ČRo ↗</a>}
+        </div>
+      </li>)}</ol>
+  </section>}
+</Layout>
+<style>
+.schedule{margin-top:1.5rem}.airings{list-style:none;padding:0}.airings li{display:grid;grid-template-columns:4rem 1fr;gap:.7rem;border-top:1px solid var(--line);padding:.9rem 0}.airings time{font-variant-numeric:tabular-nums;color:var(--muted)}.airings p{margin:.1rem 0}.airings li:target{background:var(--wash)}
+</style>

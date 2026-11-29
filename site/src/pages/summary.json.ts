@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { data } from "../lib/data";
 import type { Axis } from "../lib/data";
 
@@ -14,6 +15,7 @@ export function GET() {
   const measured = cueSets.flatMap(cues => cues.windows.flatMap(w => w.verifiedCoreSeconds === undefined ? [] : [w.verifiedCoreSeconds]));
   return Response.json({
     version: 1,
+    dataSha256: createHash("sha256").update(JSON.stringify(data)).digest("hex"),
     mode: data.mode,
     station: data.station,
     period: { first: data.first, last: data.last, timeZone: "Europe/Prague" },

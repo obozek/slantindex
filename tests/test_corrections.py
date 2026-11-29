@@ -1,10 +1,11 @@
 from contextlib import closing
 from copy import deepcopy
 from datetime import date
+import json
 from pathlib import Path
 import unittest
 
-from slantindex.archive import connect, import_day
+from slantindex.archive import connect, import_day, snapshot
 from slantindex.corrections import decide
 from slantindex.demo import demo_pack
 from slantindex.editorial import catalog, import_pack
@@ -13,6 +14,22 @@ ITEM = dict(id="synthetic-ticket", target="/archiv/", release="2026-11-27")
 
 
 class CorrectionTests(unittest.TestCase):
+    def test_start_day_determines_correction_when_carryover_disagrees(self):
+        first, following = date(2026, 11, 22), date(2026, 11, 23)
+        body = Path("tests/fixtures/2026-11-22.json").read_bytes()
+        carryover = dict(json.loads(body)["data"][-1], repetition=False)
+        with closing(connect(":memory:")) as db:
+            import_day(db, first, body, "fixture:start")
+            import_day(db, following, json.dumps({"data": [carryover]}).encode(), "fixture:following")
+            change = dict(source_id=carryover["id"], repeat=False, previousRepeat=True, source="https://example.org/")
+            with self.assertRaisesRegex(ValueError, "Stale"):
+                decide(db, ITEM, "accepted", "Outdated", dict(change, previousRepeat=False))
+            decide(db, ITEM, "accepted", "Checked start of broadcast", change)
+            import_day(db, first, body, "fixture:start")
+            days = snapshot(db, first, following)["days"]
+            self.assertEqual([row["repeatSlots"] for row in days], [0, 0])
+            self.assertEqual([row["coveredSeconds"] for row in days], [2700, 300])
+
     def test_retry_and_stale_changes(self):
         with closing(connect(":memory:")) as db:
             day = date(2026, 11, 22)

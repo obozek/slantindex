@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "build": "astro build",
-    "postbuild": "python3 ../scripts/export_public_sqlite.py dist/data.json dist/slantindex.sqlite",
+    "postbuild": "python3 ../scripts/export_public_sqlite.py dist/data.json dist/slantindex.sqlite && python3 ../scripts/check_links.py dist",
     "preview": "astro preview"
   },
   "dependencies": {

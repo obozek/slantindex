@@ -52,6 +52,19 @@ class ScheduleTests(unittest.TestCase):
         self.assertFalse(missing["available"])
         self.assertIsNone(missing["source"])
 
+    def test_malformed_nested_fields_cannot_erase_a_valid_projection(self):
+        original = self.summary()
+        for key in ("edition", "type"):
+            for value in (False, 0, "", ["unexpected"]):
+                with self.subTest(field=key, value=value):
+                    changed = json.loads(FIXTURE)
+                    changed["data"][1][key] = value
+                    with self.assertRaisesRegex(ValueError, f"Invalid schedule {key}"):
+                        self.load(json.dumps(changed).encode())
+                    self.assertEqual(self.summary(), original)
+        self.load()
+        self.assertEqual(self.summary(), original)
+
     def test_midnight_carryover_adds_coverage_without_a_second_start(self):
         following = date(2026, 11, 23)
         carryover = json.loads(FIXTURE)["data"][-1]

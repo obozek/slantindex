@@ -39,6 +39,12 @@ const windowRows:Credit[]=windowPoint?.credits?.map(([airing,person,seconds,esti
 {ep && <><p class="lead"><a href={"/porad/"+ep.show+"/"}>{rec.show[ep.show].name}</a></p>
 {air?<><p>{timeText(air.start)} – {timeText(air.end)} · {airKinds[air.kind]}</p><p><a href={"/dil/"+ep.id+"/"}>Původní epizoda a všechna vysílání</a> · <a href={evidenceUrl(air.source)}>Zdroj odvysílání ↗</a></p></>:
 <><p>Datum vzniku {ep.made?dateText(ep.made):"neověřeno"} · <a href={evidenceUrl(ep.source)}>Zdroj epizody ↗</a></p><h2>Vysílání epizody</h2><ul>{Object.values(rec.airing).filter(a=>a.episode===ep.id).map(a=><li><a href={"/vysilani/"+a.id+"/"}>{timeText(a.start)} · {airKinds[a.kind]}</a></li>)}</ul></>}
+{air?.segments && <details><summary>Časové úseky použité pro výpočet</summary>
+<p>Začátek a konec jsou v sekundách od začátku tohoto vysílání. Úsek s neúplným obsazením zůstává nepřidělený.</p>
+<div class="tablebox"><table><thead><tr><th>Od–do (s)</th><th>Účastníci</th><th>Podklad</th></tr></thead>
+<tbody>{air.segments.map(segment => <tr><th>{segment.start}–{segment.end}</th>
+<td>{segment.people.map(name).join(", ")}</td><td>{!segment.complete ? "Neúplné obsazení" :
+ segment.estimated ? "Odhad hranic úseku" : "Doložené hranice úseku"}</td></tr>)}</tbody></table></div></details>}
 <h2>{air?"Započtené příspěvky ve vysílání":"Doložené obsazení"}</h2>
 {Object.entries(ep.appearances).filter(([p])=>!air||data.ledger[air.id+"/"+p]).map(([p,app])=>{
 const line=air?data.ledger[air.id+"/"+p]:null;

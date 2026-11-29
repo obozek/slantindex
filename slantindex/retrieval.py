@@ -6,7 +6,7 @@ from urllib.request import Request, urlopen
 from .archive import import_day
 from .schedule import STATION, source_url
 
-PARSER_VERSION = 1
+PARSER_VERSION = 2
 
 
 def refresh(db, day):
@@ -22,6 +22,8 @@ def refresh(db, day):
             headers["If-Modified-Since"] = previous["last_modified"]
     try:
         with urlopen(Request(url, headers=headers), timeout=20) as response:
+            if response.status != 200:
+                raise ValueError(f"Expected a complete schedule response, received HTTP {response.status}")
             body = response.read()
             metadata = (PARSER_VERSION, response.status, response.headers.get("ETag"),
                         response.headers.get("Last-Modified"))

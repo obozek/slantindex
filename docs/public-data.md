@@ -4,6 +4,7 @@ Start with `/summary.json`. All routes below are static files on the same host a
 
 | Field in summary version 1 | Meaning |
 | --- | --- |
+| `dataSha256` | SHA-256 of the published `/data.json` response body. Compare the exact bytes before reformatting the JSON. |
 | `axes.economic`, `axes.cultural` | Station overview for external voices, weighted by time. `index` is a number from −2 to +2 or null. `coverage` is a fraction from 0 to 1 or null when there is no denominator. `reasons` lists failed publication conditions. |
 | `schedule` | Days with a recovered schedule and the number of scheduled entries in the period. |
 | `matched` | Distinct public recording matches and their scheduled airings, including repeats. |
@@ -60,7 +61,7 @@ python3 scripts/check_commentary_repeats.py --research-dir "$RESEARCH" --sqlite 
 
 Each excerpt segment exposes the measured parts of its interview core on the station-hour recording in `aircheckWindows` and SQLite table `excerpt_aircheck_interval`. The show directory links to the first confirmed second. When the archive joins two scheduled hours, the segment can override the excerpt’s default with its own `aircheck` URL, SHA-256, slot ID and scheduled start. Each SQLite interval includes its source hour. `coreSeconds` counts the union on the archive time axis.
 
-Interview cue windows can include the documented editorial roles and `verifiedCoreSeconds`. This duration counts the union of matching reference audio between the end of the introduction and the start of the farewell, including questions. Documented embedded recordings are subtracted from the matched seconds. Their archive windows are available in `recordedInsertWindows` and the SQLite table `interview_insert`. A continuation beyond the main archive may use a separate recording. In that case `windows[].recording` provides its own URL and SHA-256, and both cue pairs refer to that file. SQLite stores the effective audio URL and hash on each `interview_cue` row. A shared interview contributes once. Missing interval evidence leaves the duration absent. The summary exposes the count and sum under `interviewMeasurements`. SQLite exposes `interview_role` and `interview_measurement`, keyed to the scheduled airing and interview ordinal.
+Interview cue windows can include the documented editorial roles and `verifiedCoreSeconds`. This duration counts the union of matching reference audio between the end of the introduction and the start of the farewell, including questions. Documented embedded recordings are subtracted from the matched seconds. Their archive windows are available in `recordedInsertWindows` and the SQLite table `interview_insert`. A continuation beyond the main archive may use a separate recording. In that case `windows[].recording` provides its own URL and SHA-256, and both cue pairs refer to that file. SQLite stores the effective audio URL and hash on each `interview_cue` row. For each measured interview, `matchedReferenceWindows` lists the matched half-open ranges clipped to its core, in seconds from the start of the relevant archive recording. Count their union and subtract its overlap with the recorded inserts. An empty list means zero matched seconds. `aircheck` identifies the station recording used for comparison by URL and SHA-256. SQLite exposes the same ranges and station recording in `interview_match` and `interview_aircheck`. A shared interview contributes once. Missing interval evidence leaves the duration absent. The summary exposes the count and sum under `interviewMeasurements`. SQLite exposes `interview_role` and `interview_measurement`, keyed to the scheduled airing and interview ordinal.
 
 To verify an observed build against a specific research checkout, run the following from the implementation checkout. This also checks both JSON downloads and the SQLite file. The research comparison rebuilds the public research fields using an empty in-memory database. Pass `--months` if the edition used a different monthly schedule archive.
 
@@ -73,3 +74,42 @@ Direct station-hour evidence is available under `stationCues` in the observed re
 A commentary link can carry an optional `authorRole` with the documented editorial relationship of its author and the supporting URL. The author can have a separate reader on air. For each edition–clip pair, `clipAuthorRoles` in the summary counts the author once, including an `undocumented` count. The SQLite table `clip_author_role` contains only sourced relationships. These fields do not allocate airtime or enter either score.
 
 When a verified clip materially differs from its introduction, `announcementConflict.announcedTopic` preserves the theme that was announced. The clip topic describes the recorded content. The `intro`, `content` and `exit` windows use the edition’s `creditAudio` clock. The summary counts these discrepancies under `clipTopicConflicts`. SQLite provides the same evidence in `clip_announcement_conflict`.
+
+## Verifying an edition without the private database
+
+The Czech guide at `/overeni/` links to a standalone Python 3.11+ verifier. Run it on the exact files you downloaded. It uses the standard library and the IANA timezone database. The JSON result includes the SHA-256 of the input bytes. `--summary` checks the digest, dates and headline values against that edition's summary. Keep the files and digest with a citation.
+
+```sh
+curl -fsS "$SITE/data.json" -o data.json
+curl -fsS "$SITE/summary.json" -o summary.json
+python3 scripts/verify_release.py data.json --summary summary.json
+```
+
+| Evidence | Independent check |
+| --- | --- |
+| Observed schedule | The dated November edition includes every source slot, projected to ID, offset timestamps, schedule title, edition ID and repeat flag. Recount Prague starts, union elapsed intervals in UTC and match individual catalogue entries by transmission ID. |
+| Observed external airtime | Group `airtime` rows with `externalGuests > 0` by show or recording. A confirmed appearance can have zero credited minutes. `slotId` links to a catalogue airing when matched. A guest count of zero means no external appearance entered the credit calculation for that term. |
+| Named editorial records | Recalculate both axes and weightings in the six station role selections from the published credits and the public assessment valid on the episode date. Segment boundaries of real people stay private. |
+| Fictional example | Independently allocate the published segments before filtering roles. The verifier then checks credits, minutes at each score, reviewed and scored coverage, original appearances, sensitivity bounds and the publication thresholds. |
+
+For the observed archive, `/den/YYYY-MM-DD.json` is the small evidence packet for one Prague date in the release. `entries` holds that daily schedule response's public projection when available. `airings` contains only the matches starting on that day, with recording and schedule source URLs. `null` timing fields mean there is no audit for that match. A zero-minute row has a reviewed ledger entry. In the November baseline, the airing of *Peníze a vliv* on 24 November at 11:10 has one external participant and zero credited minutes. The month has 498 airings with an external appearance and 497 with a positive duration.
+
+For a rolling edition, `scheduleEntries` includes each selected day for which a reviewed item list exists. A day can have archived counts and a missing item list. Overlapping daily and monthly projections must agree. An individual daily file can supply a previously missing schedule day. A change of dates requires a separate participant audit before an aggregate can be published.
+
+The archive also links reviewed daily schedules outside the monthly edition. These packets have `outsideWindow: true`. In `data.json`, the optional `additionalSchedules` object maps each date to its schedule counts, source entries and matched recordings. A single-day CSV in `data/research/schedules/daily/` uses the same columns as a reviewed monthly projection. The builder compares its counts with any existing monthly archive row for that date. Use the verifier's `--day` option to compare an additional day with the broadcaster.
+
+The monthly station figures use the edition dates. For other reviewed days in SQLite, query `additional_day`, `additional_schedule_entry` and `additional_recording_match`. Join the latter two on `(day, id)` to trace a recording to its schedule entry. Guest minutes require a separate airtime review.
+
+To compare with ČRo directly, request one date. To replay the source comparison offline, pass a saved original daily response, or a directory of `YYYY-MM-DD.json` responses for all recovered dates. A mismatch can reflect a subsequent broadcaster update or an accepted editorial correction. The verifier exits nonzero and reports the differing field.
+
+```sh
+python3 scripts/verify_release.py data.json --day 2026-11-24
+python3 scripts/verify_release.py data.json --day 2026-11-24 --schedule-file 2026-11-24.json
+python3 scripts/verify_release.py data.json --schedule-dir "$SAVED_DAYS"
+```
+
+The public station aggregate does not disclose the identities needed to deduplicate guests across interviews. Numerical agreement cannot establish that a guest represented an organization or that a policy citation supports its assigned score. Follow the recording, introduction and cited position for those checks. The verifier checks the current station window. In the demo it also reconstructs each filtered detail view and the daily station and programme trend values, including withheld points. In observed editions it checks the elapsed calendar windows. Historical named credits can lack the boundaries needed for full replay. Browser tests cover navigation and presentation.
+
+The optional `programmeInventory` groups by the broadcaster's original schedule title. Use `schedule_entry` and `programme_inventory` in SQLite for the same source rows and title counts. The curated recording catalogue may group several schedule titles under one programme. Older version-1 releases predate the additional audit evidence. When that evidence is absent, the verifier reports which input it needs.
+
+The daily JSON also selects the full-publication entries from `excerpts` and `stationCues` for that Prague date. A segment continued in another station hour uses its own `aircheck.slotId`. Daily HTML links those schedule rows to the specific listening windows, including hours without a matched full recording. Partial evidence does not increment the matched-recording count.

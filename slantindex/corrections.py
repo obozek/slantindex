@@ -11,7 +11,7 @@ from uuid import UUID
 
 from .archive import connect
 from .editorial import KINDS, require, source, write_pack
-from .schedule import STATION
+from .schedule import PRAGUE, STATION
 
 DATABASE_ID = "3035e44a-f8bd-4c79-bf0f-03cdba5f4594"
 
@@ -31,9 +31,13 @@ def apply_change(db, change, reason, allow_identifiable):
         return
     source(change["source"], False)
     require(type(change["repeat"]) is bool, "Invalid repeat flag")
-    slots = db.execute("SELECT DISTINCT repeat FROM reviewed_broadcast WHERE station=? AND source_id=?",
+    slots = db.execute("SELECT day,start_utc,repeat FROM reviewed_broadcast WHERE station=? AND source_id=?",
                        (STATION, change["source_id"])).fetchall()
-    require(len(slots) == 1 and slots[0][0] == change["previousRepeat"], "Stale or missing broadcast")
+    starts = [row for row in slots if datetime.fromtimestamp(row["start_utc"], PRAGUE).date().isoformat() == row["day"]]
+    # The start day supplies the counted repeat flag. A carryover in a later
+    # response may still have the flag from an older version of the schedule.
+    repeats = {row["repeat"] for row in (starts or slots)}
+    require(len(starts) <= 1 and repeats == {change["previousRepeat"]}, "Stale or missing broadcast")
     db.execute("""INSERT INTO repeat_correction VALUES (?,?,?,?,?)
                   ON CONFLICT(station,source_id) DO UPDATE SET repeat=excluded.repeat,
                   reason=excluded.reason,source_url=excluded.source_url""",

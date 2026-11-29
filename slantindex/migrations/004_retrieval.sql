@@ -1,4 +1,3 @@
-BEGIN IMMEDIATE;
 CREATE TABLE retrieval (
     station TEXT NOT NULL,
     day TEXT NOT NULL,
@@ -13,4 +12,3 @@ CREATE TABLE retrieval (
     FOREIGN KEY (station, day) REFERENCES schedule_day(station, day)
 );
 PRAGMA user_version=4;
-COMMIT;

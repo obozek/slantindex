@@ -1,9 +1,79 @@
 ---
 import Layout from "../components/Layout.astro";
-import {data, number, timeText} from "../lib/data";
+import { data, number, timeText } from "../lib/data";
+import { pragueDay } from "../lib/days";
+
+const programmes = [...new Set(data.airtime.map(row => row.show))].sort((a, b) => a.localeCompare(b, "cs"));
 ---
-<Layout title="Započtené minuty"><p class="crumb"><a href="/">Přehled stanice</a> / Minutáž</p><h1>Započtené minuty</h1>
-<p>Odhad prostoru externích hostů podle vysílacích termínů. U každého termínu můžete porovnat nahrávku s původním programem.</p>
-{data.airtime.length ? <div class="tablebox"><table><thead><tr><th>Vysílání</th><th>Pořad</th><th>Minuty</th><th>Podklad</th></tr></thead><tbody>
-{data.airtime.map(row => <tr><th>{timeText(row.start)}</th><td>{row.show}</td><td>{row.minutes > 0 ? number(row.minutes) : "Bez přiřazených minut"}</td><td><a href={row.recording}>Nahrávka ↗</a> · <a href={row.schedule}>Program ↗</a></td></tr>)}
-</tbody></table></div> : <p>Pro toto období chybí soupis ověřených minut z archivu ČRo.</p>}</Layout>
+<Layout title="Započtené minuty">
+  <p class="crumb"><a href="/">Přehled stanice</a> / Minutáž</p>
+  <h1>Započtené minuty</h1>
+  <p>Odhad prostoru externích hostů podle vysílacích termínů. Nulová minutáž může doprovázet doloženou účast,
+    pokud délka příspěvku zůstala neurčená.</p>
+  {data.airtime.length > 0 ? <>
+    <div id="timing-filters" hidden>
+      <div><label for="programme">Pořad</label><select id="programme"><option value="">Všechny pořady</option>
+        {programmes.map(show => <option value={show}>{show}</option>)}</select></div>
+      <div><label for="measure">Vysílací termíny</label><select id="measure">
+        <option value="">Všechny termíny</option><option value="ucast">S doloženou externí účastí</option>
+        <option value="minuty">S přidělenými minutami</option><option value="bez-minut">S externí účastí bez přidělených minut</option>
+      </select></div>
+      <p role="status" id="timing-count"></p>
+    </div>
+    <div class="tablebox"><table><thead><tr><th>Vysílání</th><th>Pořad</th><th>Externí účastníci se započteným vystoupením</th>
+      <th>Minuty</th><th>Podklad</th></tr></thead><tbody>
+      {data.airtime.map(row => <tr data-show={row.show} data-guests={row.externalGuests} data-minutes={row.minutes}>
+        <th>{row.slotId !== null ? <a href={"/den/" + pragueDay(row.start) + "/#termin-" + row.slotId}>{timeText(row.start)}</a>
+          : timeText(row.start)}</th>
+        <td>{row.show}</td><td>{number(row.externalGuests)}</td><td>{row.minutes > 0 ? number(row.minutes) : "Bez přiřazených minut"}</td>
+        <td><a href={row.recording}>Nahrávka ↗</a> · <a href={row.schedule}>Program ↗</a></td>
+      </tr>)}
+    </tbody></table></div>
+  </> : <p>Pro toto období chybí soupis ověřených minut z archivu ČRo.</p>}
+</Layout>
+
+<script>
+  const panel = document.querySelector<HTMLDivElement>("#timing-filters");
+  if (panel) {
+    const programme = document.querySelector<HTMLSelectElement>("#programme")!;
+    const measure = document.querySelector<HTMLSelectElement>("#measure")!;
+    const count = document.querySelector<HTMLElement>("#timing-count")!;
+    const rows = document.querySelectorAll<HTMLTableRowElement>("tr[data-minutes]");
+    const format = new Intl.NumberFormat("cs-CZ", { maximumFractionDigits: 2 });
+    const address = new URL(window.location.href);
+    function selectFromUrl(input: HTMLSelectElement, key: string) {
+      const value = address.searchParams.get(key);
+      if (value && Array.from(input.options).some(option => option.value === value)) input.value = value;
+    }
+    selectFromUrl(programme, "porad");
+    selectFromUrl(measure, "stav");
+    function apply() {
+      let visible = 0, total = 0;
+      for (const row of rows) {
+        const minutes = Number(row.dataset.minutes), guests = Number(row.dataset.guests);
+        const matches = (!programme.value || row.dataset.show === programme.value)
+          && (measure.value !== "ucast" || guests > 0)
+          && (measure.value !== "minuty" || minutes > 0)
+          && (measure.value !== "bez-minut" || (guests > 0 && minutes === 0));
+        row.hidden = !matches;
+        if (matches) { visible++; total += minutes; }
+      }
+      count.textContent = "Zobrazené termíny: " + format.format(visible) + " · Odhad minut: " + format.format(total);
+    }
+    panel.addEventListener("change", () => {
+      for (const [key, input] of [["porad", programme], ["stav", measure]] as const) {
+        if (input.value) address.searchParams.set(key, input.value);
+        else address.searchParams.delete(key);
+      }
+      history.replaceState(null, "", address);
+      apply();
+    });
+    apply();
+    panel.hidden = false;
+  }
+</script>
+<style>
+#timing-filters:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem 1rem;max-width:56rem}
+#timing-filters p{grid-column:1/-1;color:var(--muted);font-variant-numeric:tabular-nums}
+@media(max-width:40rem){#timing-filters:not([hidden]){grid-template-columns:1fr}}
+</style>

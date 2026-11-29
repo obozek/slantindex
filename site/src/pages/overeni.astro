@@ -1,0 +1,80 @@
+---
+import Layout from "../components/Layout.astro";
+import { axes, axisName, data, dateText, number, signed } from "../lib/data";
+import { pragueDay } from "../lib/days";
+const audit = data.researchWindow;
+const selected = data.views.prehled.filters.externi.summary;
+const observed = data.mode === "observed";
+const day = data.days.find(d => d.available)?.date;
+const untimed = data.airtime.find(row => row.externalGuests > 0 && row.minutes === 0 && row.slotId !== null);
+const audioExample = data.broadcasts.flatMap(ep => ep.slots.flatMap(slot =>
+  (slot.interviewCues?.windows ?? []).map(window => ({ep, slot, window})))).find(({window}) =>
+    window.verifiedCoreSeconds !== undefined && window.matchedReferenceWindows?.length && window.aircheck);
+const measured = data.airtime.filter(row => row.minutes > 0).length;
+---
+<Layout title="Ověření výsledků">
+  <p class="crumb"><a href="/">Přehled stanice</a> / Ověření výsledků</p>
+  <h1>Jak ověřit výsledky</h1>
+  <p class="lead">{observed ? "Pozorované vysílání" : "Modelová ukázka"} · ČRo Plus ·
+    {dateText(data.first)} – {dateText(data.last)}</p>
+  {audit && <section>
+    <h2>Od termínu k měsíčnímu součtu</h2>
+    <dl class="facts"><dt>Díly s doloženou externí účastí</dt><dd>{number(audit.episodes)}</dd>
+      <dt>Jejich termíny včetně repríz</dt><dd>{number(audit.airings)}</dd>
+      <dt>Termíny s přidělenou minutáží</dt><dd>{number(measured)}</dd>
+      <dt>Odhadovaný prostor externích hlasů</dt><dd>{number(audit.minutes)} min</dd></dl>
+    {untimed && <p>Například <a href={"/den/" + pragueDay(untimed.start) + "/#termin-" + untimed.slotId}>
+      {untimed.show} z {dateText(untimed.start)}</a> má doloženou účast. Délka příspěvku zůstala neurčená.
+      Tento termín zvyšuje počet vystoupení s externí účastí a do součtu minut přidává nulu.</p>}
+    <p>Stejné hodnoty můžete přepočítat v <a href="/slantindex.sqlite" download>databázi SQLite</a>.
+      Identitou nahrávky je její zdrojový odkaz.</p>
+    <pre><code>{`SELECT COUNT(DISTINCT recording) AS dily,
+       COUNT(*) AS terminy_s_ucasti,
+       SUM(CASE WHEN minutes > 0 THEN 1 ELSE 0 END) AS s_minutazi,
+       SUM(minutes) AS odhad_minut
+FROM airtime
+WHERE external_guests > 0;`}</code></pre>
+    <p><a href="/minuty/">Jednotlivá vysílání a jejich zdroje</a>{data.programmeInventory && <> · <a href="/archiv/#porady">Pokrytí podle názvu v programu</a></>}</p>
+  </section>}
+  <section>
+    <h2>Výpočet názorového indexu</h2>
+    <p>Na každé ose vynásobíme schválené skóre přiděleným časem. Součet těchto součinů vydělíme
+      celkovým časem se skóre. Pro zveřejnění kontrolujeme také úplnost programu, počet hostů, premiérových vystoupení a pokrytí.</p>
+    <div class="tablebox"><table><thead><tr><th>Osa</th><th>Minuty se skóre</th><th>Přidělené minuty</th><th>Veřejný index</th></tr></thead>
+      <tbody>{axes.map(axis => {
+        const m = selected.axes[axis].time;
+        return <tr><th>{axisName[axis]}</th><td>{number(Object.values(m.bins).reduce((a,b) => a + b, 0) / 60)}</td>
+          <td>{number(m.total / 60)}</td><td>{m.index === null ? "Neurčen" : signed(m.index)}</td></tr>;
+      })}</tbody></table></div>
+    <p class="note">Jmenovatelem pokrytí je součet přidělených minut. Čas s neznámou délkou příspěvku se do něj nezapočítá.</p>
+    <p><a href="/metodika/">Pravidla hodnocení</a> · <a href="/summary.json">Hodnoty hlavní stránky v JSON</a></p>
+  </section>
+  <section>
+    <h2>Nezávislý přepočet</h2>
+    {audioExample && <p>U pořadu <a href={audioExample.ep.source}>{audioExample.ep.show}</a> z {dateText(audioExample.slot.start)}
+      vychází ověřená část rozhovoru na {number(audioExample.window.verifiedCoreSeconds!)} sekund včetně otázek.
+      V exportu vyhledejte termín <code>{audioExample.slot.id}</code>. Pole <code>matchedReferenceWindows</code>
+      obsahuje shodné úseky v čase archivní nahrávky. Překryvy započítejte jednou a odečtěte části pokryté
+      vloženou nahrávkou z <code>recordedInsertWindows</code>. Ke kontrole je dostupný také
+      <a href={audioExample.window.aircheck!.url}> záznam vysílání stanice</a>.</p>}
+    <p>Stáhněte <a href="/data.json" download>data.json</a> a <a href="/verify_release.py" download>kontrolní skript</a> do stejné složky.
+      Spusťte jej v Pythonu 3.11 nebo novějším s časovým pásmem Europe/Prague.</p>
+    <pre><code>python3 verify_release.py data.json</code></pre>
+    <p>Skript vypíše výsledek v JSON. Chybu označí názvem pole a skončí s návratovým kódem 1.
+      V modelovém vydání obnoví časové podíly z úseků vysílání. U veřejných jednotlivých příspěvků vyhledá posudek platný při vzniku dílu
+      a ověří obě vážení ve všech šesti přehledech stanice podle role. V modelové ukázce prověří také profily a denní hodnoty obou trendů.</p>
+    {observed && day && <><p>Pro srovnání jednoho dne přímo s Českým rozhlasem přidejte datum.
+      Kontrola porovná denní součty, identifikátory spárovaných termínů, jejich časy a příznaky repríz.
+      Skript ohlásí také rozdíl způsobený pozdější změnou programu nebo redakční opravou.</p>
+      <pre><code>{"python3 verify_release.py data.json --day " + day}</code></pre>
+      <p><a href={"/den/" + day + "/"}>Otevřít tentýž den a jeho zdroj</a></p></>}
+    {audit && <p>U tohoto vydání lze z veřejných řádků přepočítat součty pořadů, termínů a minut.
+      Počet {number(audit.guests)} různých lidí vychází z redakční evidence. Veřejná data neobsahují identifikátory,
+      podle kterých by šlo stejného hosta rozpoznat napříč díly.</p>}
+    <p>Správné přiřazení hosta nebo věcnou správnost politického skóre posoudíte porovnáním s nahrávkou a citovaným stanoviskem.
+      K upozornění na chybu přiložte datum vydání, konkrétní vysílání a odkaz na doklad. <a href="/opravy/">Poslat opravu</a></p>
+  </section>
+</Layout>
+<style>
+section{max-width:52rem}pre{overflow:auto;max-width:100%;background:var(--wash);padding:1rem;font-size:.9rem}.facts{max-width:40rem}.facts dd{font-weight:650}
+</style>

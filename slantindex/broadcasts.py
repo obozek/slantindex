@@ -66,7 +66,7 @@ def recording_interview_cues(block, credit_source):
     require(pairs, "Missing paired interview cues")
     matches = block.get("audioMatch", {}).get("intervals")
     if matches is not None:
-        checked_audio(block["aircheck"])
+        aircheck = checked_audio(block["aircheck"])
         intervals = sorted((i["referenceStart"], i["referenceEnd"]) for i in matches)
         require(all(type(a) is int and type(b) is int and 0 <= a < b for a, b in intervals),
                 "Invalid interview match")
@@ -80,6 +80,10 @@ def recording_interview_cues(block, credit_source):
             require(all(left[1] <= right[0] for left, right in zip(gaps, gaps[1:])), "Overlapping recorded inserts")
             window["recordedInsertWindows"] = [list(gap) for gap in gaps]
         if matches is not None:
+            # Publish the inputs in archive time. Matches may overlap after an edit or repeat.
+            window["aircheck"] = aircheck
+            window["matchedReferenceWindows"] = [[max(b, left), min(c, right)] for left, right in intervals
+                                                  if max(b, left) < min(c, right)]
             window["verifiedCoreSeconds"] = confirmed_seconds(intervals, b, c) - sum(
                 confirmed_seconds(intervals, start, end) for start, end in gaps)
         windows.append(window)

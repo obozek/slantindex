@@ -1,9 +1,10 @@
 from copy import deepcopy
-from datetime import date
+from datetime import date, datetime, timedelta
 from fractions import Fraction
 from pathlib import Path
 import unittest
 
+from scripts.verify_release import station_credits, verify as verify_release
 from slantindex.analysis import applied_scores, contributions, measure, public_measure, window_rows
 from slantindex.archive import connect
 from slantindex.demo import demo_pack
@@ -98,6 +99,24 @@ class EditorialIntegration(unittest.TestCase):
         self.assertEqual(sum(r["seconds"] for r in rows), 1500 - 60)
         self.assertEqual(sum(r["original"] for r in rows), 4)
 
+    def test_overlap_with_another_episode_with_unknown_participants(self):
+        first = self.pack["airing"][0]
+        episode = dict(self.pack["episode"][0], id="other-episode", appearances={})
+        start = datetime.fromisoformat(first["start"])
+        other = dict(first, id="other-airing", episode=episode["id"], kind="unknown",
+                     start=(start + timedelta(minutes=10)).isoformat(),
+                     end=(start + timedelta(minutes=15)).isoformat(), segments=[])
+        import_pack(self.db, {"mode": "demo", "episode": [episode], "airing": [other]})
+        lower, upper = timestamp(first["start"]), timestamp(first["end"])
+        selected = window_rows(self.rows(), lower, upper, ("guest", "commentator"))
+        # Four guests share the 25-minute interview. A different programme claims
+        # minutes 10–15, leaving (25 - 5) / 4 = 5 minutes per guest.
+        self.assertEqual({r["person"]: r["seconds"] for r in selected}, dict.fromkeys("abcd", 300))
+        self.assertEqual(sum(r["original"] for r in selected), 4)
+        replay = station_credits({"station": "cro-plus", "records": catalog(self.db)}, lower, upper)
+        self.assertEqual({p: r["seconds"] for (_, p), r in replay.items() if "guest" in r["roles"]},
+                         dict.fromkeys("abcd", 300))
+
     def test_revision_and_actual_change_on_a_repeat(self):
         original=next(r for r in self.pack["assessment"] if r["id"]=="ustav-economic")
         import_pack(self.db,{"mode":"demo","assessment":[dict(original,revision=2,score=-2)]})
@@ -113,6 +132,50 @@ class EditorialIntegration(unittest.TestCase):
         import_pack(self.db,{"mode":"demo","episode":[after],"airing":[air]})
         self.assertEqual(next(r for r in self.rows() if r["episode"]=="later" and r["person"]=="b")
                          ["axes"]["economic"]["score"],2)
+
+    def test_fractional_audio_offsets_survive_import_window_and_export(self):
+        air = self.pack["airing"][0]
+        # The interval 0.1–1.3 seconds lasts 1.2 seconds. Its three guests get
+        # 0.4 seconds each, or 0.1 each when the window starts one second in.
+        segment = dict(start=0.1, end=1.3, people=["a","b","c"], complete=True, estimated=False)
+        import_pack(self.db, {"mode": "demo", "airing": [dict(air, revision=2, segments=[segment])]})
+        lower, upper = timestamp(air["start"]) + 1, timestamp(air["end"])
+        clipped = window_rows(self.rows(), lower, upper, ("guest",))
+        self.assertEqual({r["person"]: r["seconds"] for r in clipped}, dict.fromkeys("abc", Fraction(1, 10)))
+        public = build(self.db, LAST, "demo", Path("data/archive"))
+        for person in "abc":
+            self.assertEqual(public["ledger"][air["id"] + "/" + person]["seconds"], Fraction(2, 5))
+        replay = station_credits(public, lower, upper)
+        self.assertEqual({p: r["estimated"] for (_, p), r in replay.items()}, dict.fromkeys("abc", Fraction(1, 10)))
+
+    def test_earlier_airing_conflicts_with_later_station_premiere(self):
+        first = self.pack["airing"][0]
+        prior = dict(first, id="earlier-airing",
+                     start=(datetime.fromisoformat(first["start"]) - timedelta(days=1)).isoformat(),
+                     end=(datetime.fromisoformat(first["end"]) - timedelta(days=1)).isoformat())
+        import_pack(self.db, {"mode": "demo", "episode": [
+            dict(self.pack["episode"][0], revision=2, made=prior["start"][:10])]})
+        for kind in ("repeat", "unknown"):
+            with self.subTest(kind=kind), self.assertRaisesRegex(ValueError, "earlier airing"):
+                import_pack(self.db, {"mode": "demo", "airing": [dict(prior, kind=kind)]})
+            self.assertNotIn(prior["id"], catalog(self.db)["airing"])
+        # Legacy databases and already-exported releases need the same check.
+        legacy = catalog(self.db)
+        legacy["airing"][prior["id"]] = dict(prior, kind="repeat")
+        with self.assertRaisesRegex(ValueError, "earlier airing"):
+            contributions(legacy, "cro-plus")
+        snapshot = build(self.db, LAST, "demo", Path("data/archive"))
+        snapshot["records"]["airing"][prior["id"]] = dict(prior, kind="repeat")
+        with self.assertRaisesRegex(ValueError, "Conflicting first broadcast"):
+            verify_release(snapshot)
+        # Another station can have shown this episode earlier. Correcting both
+        # Plus records in the same revision batch then moves its premiere once.
+        import_pack(self.db, {"mode": "demo", "airing": [dict(prior, id="other-station", station="other")]})
+        import_pack(self.db, {"mode": "demo", "airing": [prior, dict(first, kind="repeat", revision=2)]})
+        guests = window_rows(self.rows(), timestamp(first["start"]), timestamp(first["end"]), ("guest",))
+        self.assertEqual(sum(r["original"] for r in guests), 0)
+        earlier_guests = window_rows(self.rows(), timestamp(prior["start"]), timestamp(prior["end"]), ("guest",))
+        self.assertEqual(sum(r["original"] for r in earlier_guests), 4)
 
     def test_independent_axes_and_nonpublic_personal_fallback(self):
         c=self.pack["assessment"][0]

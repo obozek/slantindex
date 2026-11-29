@@ -1,0 +1,222 @@
+from contextlib import closing
+from copy import deepcopy
+from datetime import date, timedelta
+import csv
+import json
+from pathlib import Path
+import sqlite3
+import tempfile
+import unittest
+
+from scripts.export_public_sqlite import populate
+from scripts.verify_release import verify, verify_day, verify_interview_seconds, source_entries
+from slantindex.archive import connect
+from slantindex.demo import demo_pack
+from slantindex.editorial import import_pack
+from slantindex.release import ROOT, build, json_value
+from slantindex.schedule import source_url
+from slantindex.schedule_evidence import write_evidence
+
+
+LAST = date(2026, 11, 27)
+FIXTURE = Path(__file__).with_name("fixtures") / "2026-11-22.json"
+
+
+def edition(mode, pack=None, end=LAST):
+    with closing(connect(":memory:")) as db:
+        if pack:
+            import_pack(db, pack)
+        result = build(db, end, mode, ROOT / "data/archive")
+        return json.loads(json.dumps(result, default=json_value))
+
+
+class PublicVerificationTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.observed = edition("observed")
+        cls.demo = edition("demo", demo_pack(LAST))
+
+    def test_observed_zero_minute_appearance_and_schedule_titles(self):
+        # Two transmissions of one recording, with one external guest each.
+        # The first has eight estimated minutes. The repeat has no measured time.
+        day = date(2026, 11, 22)
+        entries = source_entries(json.loads(FIXTURE.read_bytes()))
+        schedule = source_url(day)
+        source = "https://www.mujrozhlas.cz/fixture/interview"
+        show = "Weekend interview"
+        slots = [{k: row[k] for k in ("id", "start", "end", "repeat")} for row in entries[1:]]
+        counts = dict(guests=1, episodes=1, airings=2, minutes=8)
+        axis = dict(scoredMinutes=0, scoredGuests=0, firstAppearances=0, coverage=0, missingMinutes=4.8)
+        coverage = {key: axis for key in ("economic", "cultural")}
+        audit = dict(station="cro-plus", first=str(day - timedelta(days=29)), last=str(day),
+                     archiveCounts=[[str(day), 3, 2700, 1, 0, 1]], scheduleDays=1, scheduleSlots=3,
+                     **counts, shows={show: counts}, representedMinutes=0, organizationMinutes={},
+                     approved=coverage, includingProposals=coverage)
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for folder in ("airtime", "broadcasts", "schedules", "windows"):
+                (root / folder).mkdir()
+            (root / "institutions.json").write_text("[]")
+            (root / "organization-proposals.json").write_text("[]")
+            (root / "2026-11.json").write_text(json.dumps({str(day): dict(counts=[3, 1, 0, 1, 2700], source=schedule)}))
+            (root / "windows" / f"{day}.json").write_text(json.dumps(audit))
+            (root / "broadcasts" / "fixture.json").write_text(json.dumps([
+                dict(show=show, date=str(day), topic="Fixture", source=source, organizations=[], slots=slots)]))
+            write_evidence(FIXTURE.parent, day, day, root / "schedules" / f"{day}.csv")
+            with (root / "airtime" / f"{day}.csv").open("w", newline="") as f:
+                writer = csv.writer(f)
+                writer.writerow(("show", "airing", "start", "end", "external_guests", "external_minutes",
+                                 "episode_source", "schedule_source"))
+                for slot, minutes in zip(slots, (8, 0)):
+                    writer.writerow((show, slot["id"], slot["start"], slot["end"], 1, minutes, source, schedule))
+            with closing(connect(":memory:")) as db:
+                data = json.loads(json.dumps(build(db, day, "observed", root, research_dir=root), default=json_value))
+        result = verify(data)
+        self.assertEqual(result["archivedSchedule"], {"days": 1, "titles": 2, "matched": 2})
+        self.assertEqual((result["airingsWithExternalGuests"], result["airingsWithPositiveMinutes"],
+                          result["estimatedMinutes"]), (2, 1, 8))
+        with closing(sqlite3.connect(":memory:")) as db:
+            populate(db, data)
+            self.assertEqual(db.execute("""SELECT t.external_guests, t.minutes, s.title FROM airtime t
+                              JOIN schedule_entry s ON t.slot_id=s.id WHERE t.slot_id=13""").fetchone(), (1, 0, show))
+        corrupted = deepcopy(data)
+        corrupted["airtime"][1]["externalGuests"] = 0
+        with self.assertRaisesRegex(ValueError, "airings"):
+            verify(corrupted)
+        data["programmeInventory"][show]["withExternal"] -= 1
+        data["programmeInventory"]["Morning bulletin"]["withExternal"] += 1
+        with self.assertRaisesRegex(ValueError, "ČRo title"):
+            verify(data)
+
+    def test_interview_core_subtracts_only_matched_parts_of_an_insert(self):
+        # Union [10, 30) + [40, 45) is 25 s. The insert [27, 42) covers 3 + 2 of them.
+        window = dict(intro=[0, 10], exit=[50, 60], matchedReferenceWindows=[[10, 22], [17, 30], [40, 45]],
+                      recordedInsertWindows=[[27, 42]], verifiedCoreSeconds=20)
+        self.assertEqual(verify_interview_seconds(window), 20)
+        with self.assertRaisesRegex(ValueError, "verifiedCoreSeconds"):
+            verify_interview_seconds(dict(window, verifiedCoreSeconds=10))
+        with self.assertRaisesRegex(ValueError, "outside"):
+            verify_interview_seconds(dict(window, matchedReferenceWindows=[[10, 51]]))
+
+    def test_observed_withheld_index_cannot_be_replaced_with_zero(self):
+        sample = deepcopy(self.observed)
+        sample["views"]["prehled"]["filters"]["externi"]["summary"]["axes"]["economic"]["time"]["index"] = 0
+        with self.assertRaisesRegex(ValueError, "index"):
+            verify(sample)
+
+    def test_independent_checker_rejects_changes_to_editorial_weights_and_applied_scores(self):
+        self.assertIsNotNone(verify(self.demo)["axes"]["economic"])
+        for change, diagnostic in (("seconds", "seconds"), ("assessment", "axes"), ("index", "index"),
+                                   ("reasons", "reasons"), ("segments", "seconds|identities")):
+            with self.subTest(change=change):
+                release = deepcopy(self.demo)
+                station = release["views"]["prehled"]["filters"]["externi"]
+                row = next(r for r in station["credits"] if r["seconds"] > 0)
+                reading = station["summary"]["axes"]["economic"]["time"]
+                if change == "seconds":
+                    row["seconds"] += 10
+                elif change == "assessment":
+                    row["axes"]["economic"]["assessment"] = "other"
+                elif change == "index":
+                    reading["index"] = None
+                elif change == "reasons":
+                    reading["reasons"] = ["coverage"]
+                else:
+                    release["records"]["airing"][row["airing"]]["segments"][0]["end"] -= 60
+                with self.assertRaisesRegex(ValueError, diagnostic):
+                    verify(release)
+
+    def test_historical_value_and_filtered_show_credits_are_checked_separately_from_headline(self):
+        data = deepcopy(self.demo)
+        sel = data["views"]["porad/rozhovor"]["filters"]["hoste"]
+        point = next(p for p in sel["trend"][:-1] if p["economic"] is not None)
+        point["economic"] += 0.1
+        with self.assertRaisesRegex(ValueError, "porad/rozhovor/hoste"):
+            verify(data)
+        data = deepcopy(self.demo)
+        data["views"]["osoba/a"]["filters"]["externi"]["credits"].clear()
+        with self.assertRaisesRegex(ValueError, "osoba/a"):
+            verify(data)
+
+    def test_truncated_station_history_with_valid_latest_point(self):
+        for snapshot in (self.observed, self.demo):
+            data = deepcopy(snapshot)
+            selection = data["views"]["prehled"]["filters"]["externi"]
+            if "trendWindow" in selection:
+                points = data["emptyTrends"][str(selection["trendWindow"])]
+            else:
+                points = selection["trend"]
+            with self.subTest(mode=data["mode"]):
+                del points[:-1]
+                with self.assertRaisesRegex(ValueError, "history length"):
+                    verify(data)
+
+    def test_independent_source_comparison_catches_one_minute_shift_with_same_duration(self):
+        day = date(2026, 11, 22)
+        raw = json.loads(FIXTURE.read_bytes())
+        entries = source_entries(raw)
+        # A 10 min item overlaps a 23 min item by 3 min. The last 20 min item contributes
+        # only its first 15 min before midnight, giving 10 + 23 - 3 + 15 = 45 min.
+        data = {"mode": "observed", "days": [{"date": str(day), "available": True, "slots": 3, "repeatSlots": 1,
+                "unknownRepeatSlots": 0, "missingShowId": 1, "coveredSeconds": 2700, "secondsInDay": 86400,
+                "source": source_url(day)}],
+                "broadcasts": [{"slots": [dict(id=12, start=entries[1]["start"], end=entries[1]["end"],
+                                               repeat=False, source=source_url(day))]}]}
+        data["excerpts"] = [dict(slotId=11, start=entries[0]["start"], schedule=source_url(day),
+                                segments=[dict(aircheck=dict(slotId=13, start=entries[2]["start"]))])]
+        self.assertEqual(verify_day(data, day, entries)["matched"], 1)
+        data["excerpts"][0]["segments"][0]["aircheck"]["slotId"] = 12
+        with self.assertRaisesRegex(ValueError, "partial audio slot 12"):
+            verify_day(data, day, entries)
+        data["excerpts"] = []
+        data["broadcasts"][0]["slots"][0].update(start="2026-11-22T08:08:00+01:00", end="2026-11-22T08:31:00+01:00")
+        with self.assertRaisesRegex(ValueError, "ČRo slot 12"):
+            verify_day(data, day, entries)
+
+    def test_demo_schedule_prague_midnight_overlap_and_fall_back(self):
+        last = date(2026, 10, 25)
+        pack = demo_pack(last)
+        ep = pack["episode"][0]
+        ep["made"] = str(last - timedelta(days=1))
+        pack["episode"] = [ep]
+        air = pack["airing"][0]
+        # Prague 23:50 on Sat to 03:10 on Sun: 10 min on Sat, 250 min on the 25-hour Sunday.
+        air.update(start="2026-10-24T21:50:00+00:00", end="2026-10-25T02:10:00+00:00",
+                   segments=[dict(start=0, end=15600, people=["a"], complete=True, estimated=True)])
+        duplicate = dict(air, id="overlap", kind="unknown")
+        other_station = dict(air, id="other-station", station="elsewhere")
+        pack["airing"] = [air, duplicate, other_station]
+        result = edition("demo", pack, last)
+        saturday, sunday = result["days"][-2:]
+        self.assertEqual((saturday["coveredSeconds"], saturday["slots"]), (600, 2))
+        self.assertEqual((sunday["coveredSeconds"], sunday["slots"], sunday["secondsInDay"]), (15000, 0, 90000))
+        external = result["views"]["prehled"]["filters"]["externi"]["summary"]
+        self.assertEqual(external["seconds"], 15600)
+        self.assertIsNone(verify(result)["axes"]["economic"])
+
+
+class ScheduleEvidenceTests(unittest.TestCase):
+    def test_projection_is_repeatable_and_failed_refresh_preserves_previous_file(self):
+        day = date(2026, 11, 22)
+        with tempfile.TemporaryDirectory() as tmp:
+            directory = Path(tmp)
+            target = directory / "public.csv"
+            source = directory / f"{day}.json"
+            raw = json.loads(FIXTURE.read_bytes())
+            raw["data"][0]["description"] = "private-marker"
+            source.write_text(json.dumps(raw))
+            write_evidence(directory, day, day, target)
+            before = target.read_bytes()
+            with self.assertRaisesRegex(ValueError, "distinct"):
+                write_evidence(directory, day, day, source)
+            self.assertEqual(json.loads(source.read_bytes()), raw)
+            self.assertNotIn(b"private-marker", before)
+            write_evidence(directory, day, day, target)
+            self.assertEqual(before, target.read_bytes())
+            with self.assertRaises(FileNotFoundError):
+                write_evidence(directory, day, day + timedelta(days=1), target)
+            self.assertEqual(before, target.read_bytes())
+            source.write_text('{"data":[]}')
+            with self.assertRaises(ValueError):
+                write_evidence(directory, day, day, target)
+            self.assertEqual(before, target.read_bytes())

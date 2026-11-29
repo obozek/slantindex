@@ -14,13 +14,13 @@ export type Point = {end:string; start:string; days:number; length:number; econo
 export type Selection = {summary:Summary; credits:Credit[]; trendWindow?:number; trend?:Point[]};
 export type View = {recordings?:Broadcast[];first:string;kind:string; title:string; filters:Record<string,Selection>; commentary?:Credit[]};
 export type Day = {date:string; available:boolean; source:string|null; slots?:number; repeatSlots?:number;
-  secondsInDay?:number; coveredSeconds?:number};
+  secondsInDay?:number; coveredSeconds?:number; unknownRepeatSlots?:number; missingShowId?:number};
 type Appearance = {roles:string[]; capacity:string; represents:string|null; source:string; passage:string};
 type Records = {
   entity:Record<string,{id:string;name:string;type:string}>;
   show:Record<string,{id:string;name:string;genre:string}>;
   episode:Record<string,{id:string;title:string;source:string;show:string;made:string|null;appearances:Record<string,Appearance>}>;
-  airing:Record<string,{id:string;episode:string;start:string;end:string;kind:string;source:string;station:string}>;
+  airing:Record<string,{id:string;episode:string;start:string;end:string;kind:string;source:string;station:string;segments?:{start:number;end:number;people:string[];complete:boolean;estimated:boolean}[]}>;
   assessment:Record<string,{subject:string;axis:Axis;score:number|null;status:string;reason:string;
     evidence:{author:string;date:string;quote:string;url:string;locator?:string}|null;
     since:string;until:string|null;revision:number;reviewedAt:string}>;
@@ -29,7 +29,7 @@ type InstitutionProfile = {verification?:{first:string; last:string; text:string
   finding:string; publication:string; example:{date:string; show:string; topic:string; url:string}};
 export type Broadcast = {show:string; date:string; topic:string; source:string; creditSource?:string; listedGuestCount?:number; creditAudio?:{url:string;sha256:string}; clips?:{topic:string;source:string;archiveSeconds:number;announcementConflict?:{announcedTopic:string;intro:[number,number];exit:[number,number];content:[number,number]};authorRole?:{role:"station_commentator"|"external_commentator";source:string};editionWindows?:[number,number][];creditCues?:{kind:"author"|"reader"|"capacity";window:[number,number]}[]}[]; organizations:string[];
   slots:{id:number;start:string;end:string;repeat:boolean;source:string;
-    interviewCues?:{audio:string;sha256:string;windows:{intro:[number,number];exit:[number,number];recording?:{url:string;sha256:string};roles?:string[];recordedInsertWindows?:[number,number][];verifiedCoreSeconds?:number}[]}}[]};
+    interviewCues?:{audio:string;sha256:string;windows:{intro:[number,number];exit:[number,number];recording?:{url:string;sha256:string};roles?:string[];recordedInsertWindows?:[number,number][];matchedReferenceWindows?:[number,number][];aircheck?:{url:string;sha256:string};verifiedCoreSeconds?:number}[]}}[]};
 export type Excerpt = {show:string; date:string; source:string; slotId:number; start:string; schedule:string;
   audio:{url:string;sha256:string}; aircheck:{url:string;sha256:string}; segments:{
     kind:"interview"|"sequential_interview"|"joint_interview"|"correspondent_report";
@@ -41,7 +41,13 @@ type ResearchWindow = {organizationMinutes:Record<string,number>;first:string; l
 type PositionSource = {organization:string; axis:Axis; date:string; quote:string; url:string; locator:string};
 type StationHour = {slotId:number;show:string;start:string;schedule:string;audio:{url:string;sha256:string};
   segments:{kind:string;intro:[number,number];exit:[number,number]}[]};
-type Release = {station:string;stationCues:StationHour[];excerpts:Excerpt[];emptyTrends:Record<string,Point[]>;airtime:{show:string; start:string; end:string; minutes:number; recording:string; schedule:string}[];positionSources:PositionSource[]; researchWindow:ResearchWindow|null; broadcasts:Broadcast[];institutions:InstitutionProfile[];mode:"demo"|"observed";first:string;last:string;days:Day[];archive:Day[];recovered:number;
+type ScheduleEntry = {id:number; start:string; end:string; title:string; showId:number|null; repeat:boolean|null};
+type ProgrammeInventory = Record<string, {scheduled:number; matched:number; withExternal:number}>;
+type Timing = {slotId:number|null; externalGuests:number; show:string; start:string; end:string;
+  minutes:number; recording:string; schedule:string};
+type AdditionalAiring = {id:number; start:string; end:string; repeat:boolean; show:string; topic:string; recording:string; schedule:string;
+  creditSource:string|null; organizations:string[]; externalGuests:null; estimatedMinutes:null};
+type Release = {additionalSchedules?:Record<string,{schedule:Day;entries:ScheduleEntry[];airings:AdditionalAiring[]}>;station:string;stationCues:StationHour[];excerpts:Excerpt[];scheduleEntries:Record<string,ScheduleEntry[]>|null;programmeInventory:ProgrammeInventory|null;emptyTrends:Record<string,Point[]>;airtime:Timing[];positionSources:PositionSource[]; researchWindow:ResearchWindow|null; broadcasts:Broadcast[];institutions:InstitutionProfile[];mode:"demo"|"observed";first:string;last:string;days:Day[];archive:Day[];recovered:number;
   slots:number|null; repeats:number|null; coveredSeconds:number|null;knownBroadcasts:number;views:Record<string,View>;
   records:Records;ledger:Record<string,{axes:Record<Axis,Applied>;roles:string[];seconds:number;estimated:number}>};
 export const data = input as unknown as Release;

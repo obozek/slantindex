@@ -1,4 +1,3 @@
-BEGIN IMMEDIATE;
 CREATE TABLE schedule_day (
     station TEXT NOT NULL,
     day TEXT NOT NULL,
@@ -34,4 +33,3 @@ SELECT b.station, b.day, b.source_id, b.start_utc, b.end_utc, b.show_id, b.genre
        coalesce(c.repeat, b.repeat) AS repeat
 FROM broadcast AS b LEFT JOIN repeat_correction AS c USING (station, source_id);
 PRAGMA user_version = 1;
-COMMIT;

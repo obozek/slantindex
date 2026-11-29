@@ -76,6 +76,7 @@ class ReleaseBoundaries(unittest.TestCase):
         pack = demo_pack(LAST)
         scored, disputed = pack["assessment"][0], pack["assessment"][-1]
         scored["evidence"]["editorNotes"] = "private-marker"
+        pack["airing"][0]["segments"][0]["researchNotes"] = "private-marker"
         disputed.pop("evidence")
         disputed.pop("score")
         with closing(connect(":memory:")) as db:
@@ -118,6 +119,7 @@ class ReleaseBoundaries(unittest.TestCase):
                     for key, rows in months.items():
                         (self.root / (key+".json")).write_text(json.dumps(rows))
                 result = release.build(db, LAST, "observed", self.root, approvals=approvals)
+                self.assertTrue(all("segments" not in air for air in result["records"]["airing"].values()))
                 for slug in ("prehled","porad/rozhovor"):
                     view = result["views"][slug]
                     selected = view["filters"]["externi"]
@@ -146,8 +148,9 @@ class ReleaseBoundaries(unittest.TestCase):
 
     def test_deployment_rejects_stale_html_css_and_data(self):
         (self.root / "_astro").mkdir()
-        paths = {"/": "index.html", "/_astro/main.css": "_astro/main.css"}
-        for name in ("data.json", "summary.json", "schedule.json", "llms.txt", "slantindex.sqlite"):
+        (self.root / "overeni").mkdir()
+        paths = {"/": "index.html", "/overeni/": "overeni/index.html", "/_astro/main.css": "_astro/main.css"}
+        for name in ("data.json", "summary.json", "schedule.json", "llms.txt", "slantindex.sqlite", "verify_release.py"):
             paths["/" + name] = name
         for path in paths.values():
             (self.root/path).write_text(path)

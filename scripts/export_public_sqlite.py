@@ -12,6 +12,18 @@ SCHEMA = """
 CREATE TABLE edition(version INTEGER NOT NULL, mode TEXT NOT NULL, station TEXT NOT NULL,
                      first TEXT NOT NULL, last TEXT NOT NULL);
 CREATE TABLE day(date TEXT PRIMARY KEY, available INTEGER NOT NULL, slots INTEGER, source TEXT);
+CREATE TABLE schedule_entry(day TEXT NOT NULL REFERENCES day(date), id INTEGER NOT NULL,
+                            start TEXT NOT NULL, end TEXT NOT NULL, title TEXT NOT NULL,
+                            show_id INTEGER, repeat INTEGER, PRIMARY KEY(day, id));
+CREATE TABLE additional_day(date TEXT PRIMARY KEY, source TEXT NOT NULL, slots INTEGER NOT NULL,
+                            repeat_slots INTEGER NOT NULL, unknown_repeat_slots INTEGER NOT NULL,
+                            missing_show_id INTEGER NOT NULL, covered_seconds INTEGER NOT NULL, seconds_in_day INTEGER NOT NULL);
+CREATE TABLE additional_schedule_entry(day TEXT NOT NULL REFERENCES additional_day(date), id INTEGER NOT NULL,
+                            start TEXT NOT NULL, end TEXT NOT NULL, title TEXT NOT NULL,
+                            show_id INTEGER, repeat INTEGER, PRIMARY KEY(day, id));
+CREATE TABLE additional_recording_match(day TEXT NOT NULL, id INTEGER NOT NULL, recording TEXT NOT NULL,
+                            show TEXT NOT NULL, topic TEXT NOT NULL, credit_source TEXT, organizations_json TEXT NOT NULL,
+                            PRIMARY KEY(day, id), FOREIGN KEY(day,id) REFERENCES additional_schedule_entry(day,id));
 CREATE TABLE recording(source TEXT PRIMARY KEY, show TEXT NOT NULL, published TEXT NOT NULL, topic TEXT NOT NULL, credit_source TEXT,
                        listed_guest_count INTEGER CHECK(listed_guest_count >= 0));
 CREATE TABLE airing(id INTEGER PRIMARY KEY, recording TEXT NOT NULL REFERENCES recording(source),
@@ -42,6 +54,13 @@ CREATE TABLE interview_insert(airing INTEGER NOT NULL, ordinal INTEGER NOT NULL,
                             FOREIGN KEY(airing,ordinal) REFERENCES interview_cue(airing,ordinal));
 CREATE TABLE interview_measurement(airing INTEGER NOT NULL, ordinal INTEGER NOT NULL, verified_core_seconds INTEGER NOT NULL,
                             PRIMARY KEY(airing,ordinal), FOREIGN KEY(airing,ordinal) REFERENCES interview_cue(airing,ordinal));
+CREATE TABLE interview_match(airing INTEGER NOT NULL, ordinal INTEGER NOT NULL, part INTEGER NOT NULL,
+                            start_second INTEGER NOT NULL, end_second INTEGER NOT NULL,
+                            PRIMARY KEY(airing,ordinal,part),
+                            FOREIGN KEY(airing,ordinal) REFERENCES interview_cue(airing,ordinal));
+CREATE TABLE interview_aircheck(airing INTEGER NOT NULL, ordinal INTEGER NOT NULL, audio TEXT NOT NULL,
+                            sha256 TEXT NOT NULL, PRIMARY KEY(airing,ordinal),
+                            FOREIGN KEY(airing,ordinal) REFERENCES interview_cue(airing,ordinal));
 CREATE TABLE clip(recording TEXT NOT NULL REFERENCES recording(source), source TEXT NOT NULL,
                   topic TEXT NOT NULL, archive_seconds INTEGER NOT NULL CHECK(archive_seconds > 0),
                   PRIMARY KEY(recording, source));
@@ -60,7 +79,11 @@ CREATE TABLE clip_credit(recording TEXT NOT NULL, source TEXT NOT NULL, ordinal 
 CREATE TABLE affiliation(recording TEXT NOT NULL REFERENCES recording(source), organization TEXT NOT NULL,
                          PRIMARY KEY(recording, organization));
 CREATE TABLE airtime(recording TEXT NOT NULL, show TEXT NOT NULL, start TEXT NOT NULL, end TEXT NOT NULL,
-                     minutes REAL NOT NULL CHECK(minutes >= 0), schedule TEXT NOT NULL, PRIMARY KEY(start, recording));
+                     minutes REAL NOT NULL CHECK(minutes >= 0), schedule TEXT NOT NULL,
+                     slot_id INTEGER UNIQUE REFERENCES airing(id), external_guests INTEGER CHECK(external_guests >= 0),
+                     PRIMARY KEY(start, recording));
+CREATE TABLE programme_inventory(schedule_title TEXT PRIMARY KEY, scheduled INTEGER NOT NULL,
+                                matched INTEGER NOT NULL, with_external INTEGER NOT NULL);
 CREATE TABLE axis(name TEXT PRIMARY KEY, score REAL CHECK(score BETWEEN -2 AND 2),
                   coverage REAL CHECK(coverage BETWEEN 0 AND 1), reasons_json TEXT NOT NULL);
 CREATE TABLE sample(guests INTEGER NOT NULL, recordings INTEGER NOT NULL, airings INTEGER NOT NULL,
@@ -84,6 +107,17 @@ def populate(db, data):
                tuple(data[k] for k in ("version", "mode", "station", "first", "last")))
     db.executemany("INSERT INTO day VALUES(?,?,?,?)",
                    [(d["date"], d["available"], d.get("slots"), d["source"]) for d in data["days"]])
+    for day, packet in data.get("additionalSchedules", {}).items():
+        schedule = packet["schedule"]
+        db.execute("INSERT INTO additional_day VALUES(?,?,?,?,?,?,?,?)",
+                   (day, schedule["source"], schedule["slots"], schedule["repeatSlots"], schedule["unknownRepeatSlots"],
+                    schedule["missingShowId"], schedule["coveredSeconds"], schedule["secondsInDay"]))
+        db.executemany("INSERT INTO additional_schedule_entry VALUES(?,?,?,?,?,?,?)",
+                       [(day, s["id"], s["start"], s["end"], s["title"], s["showId"], s["repeat"])
+                        for s in packet["entries"]])
+        db.executemany("INSERT INTO additional_recording_match VALUES(?,?,?,?,?,?,?)",
+                       [(day, r["id"], r["recording"], r["show"], r["topic"], r["creditSource"],
+                         json.dumps(r["organizations"], ensure_ascii=False)) for r in packet["airings"]])
     for hour in data.get("stationCues", []):
         db.execute("INSERT INTO station_hour VALUES(?,?,?,?,?,?)", (
             hour["slotId"], hour["show"], hour["start"], hour["schedule"],
@@ -91,6 +125,9 @@ def populate(db, data):
         db.executemany("INSERT INTO station_cue VALUES(?,?,?,?,?,?,?)", [
             (hour["slotId"], ordinal, cue["kind"], *cue["intro"], *cue["exit"])
             for ordinal, cue in enumerate(hour["segments"], 1)])
+    db.executemany("INSERT INTO schedule_entry VALUES(?,?,?,?,?,?,?)", [
+        (day, row["id"], row["start"], row["end"], row["title"], row["showId"], row["repeat"])
+        for day, rows in (data.get("scheduleEntries") or {}).items() for row in rows])
     for ep in data["broadcasts"]:
         db.execute("INSERT INTO recording VALUES(?,?,?,?,?,?)",
                    (ep["source"], ep["show"], ep["date"], ep["topic"], ep.get("creditSource"), ep.get("listedGuestCount")))
@@ -108,6 +145,12 @@ def populate(db, data):
                 db.executemany("INSERT INTO interview_insert VALUES(?,?,?,?)", [
                     (slot["id"], i, a, b) for i, pair in enumerate(cues["windows"], 1)
                     for a, b in pair.get("recordedInsertWindows", [])])
+                db.executemany("INSERT INTO interview_match VALUES(?,?,?,?,?)", [
+                    (slot["id"], i, part, a, b) for i, pair in enumerate(cues["windows"], 1)
+                    for part, (a, b) in enumerate(pair.get("matchedReferenceWindows", []), 1)])
+                db.executemany("INSERT INTO interview_aircheck VALUES(?,?,?,?)", [
+                    (slot["id"], i, pair["aircheck"]["url"], pair["aircheck"]["sha256"])
+                    for i, pair in enumerate(cues["windows"], 1) if "aircheck" in pair])
                 db.executemany("INSERT INTO interview_measurement VALUES(?,?,?)", [
                     (slot["id"], i, pair["verifiedCoreSeconds"]) for i, pair in enumerate(cues["windows"], 1)
                     if "verifiedCoreSeconds" in pair])
@@ -138,8 +181,12 @@ def populate(db, data):
             (clip["source"], i, start, end, segment.get("aircheck", {}).get("slotId", clip["slotId"]),
              segment.get("aircheck", clip["aircheck"])["url"], segment.get("aircheck", clip["aircheck"])["sha256"])
             for i, segment in enumerate(clip["segments"], 1) for start, end in segment.get("aircheckWindows", [])])
-    db.executemany("INSERT INTO airtime VALUES(?,?,?,?,?,?)",
-                   [(r["recording"], r["show"], r["start"], r["end"], r["minutes"], r["schedule"]) for r in data["airtime"]])
+    db.executemany("INSERT INTO airtime VALUES(?,?,?,?,?,?,?,?)",
+                   [(r["recording"], r["show"], r["start"], r["end"], r["minutes"], r["schedule"],
+                     r.get("slotId"), r.get("externalGuests")) for r in data["airtime"]])
+    db.executemany("INSERT INTO programme_inventory VALUES(?,?,?,?)",
+                   [(title, row["scheduled"], row["matched"], row["withExternal"])
+                    for title, row in (data.get("programmeInventory") or {}).items()])
     for key, weights in data["views"]["prehled"]["filters"]["externi"]["summary"]["axes"].items():
         m = weights["time"]
         db.execute("INSERT INTO axis VALUES(?,?,?,?)", (key, m["index"], m["coverage"], json.dumps(m["reasons"])))

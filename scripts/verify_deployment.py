@@ -9,9 +9,10 @@ def verify(directory, origin, revision, fetch=urlopen):
     assets = sorted(path for path in (directory / "_astro").rglob("*") if path.is_file())
     if not assets:
         raise ValueError("The build contains no frontend assets")
-    public_files = ["index.html", "data.json", "summary.json", "schedule.json", "llms.txt", "slantindex.sqlite"]
+    public_files = ["index.html", "data.json", "summary.json", "schedule.json", "llms.txt", "slantindex.sqlite", "verify_release.py", "overeni/index.html"]
     for path in [directory / name for name in public_files] + assets:
-        route = "/" if path.name == "index.html" else "/" + path.relative_to(directory).as_posix()
+        route = "/" if path == directory / "index.html" else "/" + path.relative_to(directory).as_posix()
+        route = route.removesuffix("index.html") if route.endswith("/index.html") else route
         url = origin.rstrip("/") + quote(route) + "?revision=" + quote(revision, safe="")
         request = Request(url, headers={"Cache-Control": "no-cache", "Accept-Encoding": "identity"})
         with fetch(request, timeout=12) as response:

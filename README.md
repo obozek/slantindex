@@ -4,6 +4,17 @@ SlantIndex studies who gets airtime on Czech Radio Plus. The site pairs the stat
 
 [Architecture](ARCHITECTURE.md) · [Product design](DESIGN.md) · [Archive pilot](docs/archive-pilot.md) · [Methodology](METHODOLOGY.md) · [Testing](TESTING.md)
 
+## Verify a result
+
+Start at `/overeni/` on the built site or run the independent verifier on a downloaded release. With the repository checkout, the observed baseline can be checked offline in two commands.
+
+```sh
+python3 -m slantindex.release --mode observed --latest-archived --out build/observed.json
+python3 scripts/verify_release.py build/observed.json
+```
+
+Use `/summary.json` for the headline and snapshot digest. Each observed day has a smaller evidence file at `/den/YYYY-MM-DD.json`. The [public data contract](docs/public-data.md) covers units, nulls, direct comparison with ČRo, and which claims need editorial review.
+
 ## Dashboard preview
 
 The example shows both 30-day indices and their history using the fictional demo dataset.
@@ -24,6 +35,16 @@ npm ci
 npm run build
 npm run preview
 ```
+
+To build a particular research revision, pass its local checkout explicitly. From the application root, using a research checkout in the sibling directory `../research`:
+
+```sh
+python3 -m slantindex.release --mode observed --latest-archived --research-dir ../research/data/research
+SLANTINDEX_MODE=observed npm --prefix site run build
+python3 scripts/check_summary.py site/dist --research-dir ../research/data/research
+```
+
+Record the commit IDs of both checkouts along with the SHA-256 in the generated `summary.json`. The same end date can have multiple research revisions.
 
 The [broadcast baseline](docs/broadcast-baseline.md) describes the dated recording matches. The public site lists the checked shows and sources at `/porady/` and the credited minutes for each broadcast at `/minuty/`.
 

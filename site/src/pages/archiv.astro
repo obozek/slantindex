@@ -2,8 +2,16 @@
 import Layout from "../components/Layout.astro";
 import {data,dateText,number,evidenceUrl} from "../lib/data";
 const byMonth=Map.groupBy(data.archive,d=>d.date.slice(0,7));
+const additional = Object.values(data.additionalSchedules ?? {}).reverse();
 ---
 <Layout title="Archiv vysílání"><p class="kicker">Český rozhlas Plus</p><h1>Archiv vysílání</h1>
 <p class="lead">Podklady z denního programu. Délky se počítají ze skutečně pokrytých časových intervalů v časovém pásmu Prahy.</p>
-<h2>Posledních 30 úplných dní</h2><div class="tablebox"><table><thead><tr><th>Datum</th><th>Položky</th><th>Reprízy</th><th>Pokryté minuty</th><th>Zdroj</th></tr></thead><tbody>{data.days.slice().reverse().map(d=><tr id={"den-"+d.date}><th>{dateText(d.date)}</th><td>{d.available?d.slots:"—"}</td><td>{d.available?d.repeatSlots:"—"}</td><td>{d.available?number(d.coveredSeconds!/60):"Chybí den"}</td><td>{d.source?<a href={evidenceUrl(d.source)}>Program ↗</a>:"—"}</td></tr>)}</tbody></table></div>
+{additional.length > 0 && <section><h2>Denní programy mimo měsíční přehled</h2>
+<ul>{additional.map(({schedule}) => <li><a href={"/den/" + schedule.date + "/"}>{dateText(schedule.date)}</a> · {schedule.slots} položek</li>)}</ul></section>}
+<h2>{dateText(data.first)} – {dateText(data.last)}</h2><div class="tablebox"><table><thead><tr><th>Datum</th><th>Položky</th><th>Reprízy</th><th>Pokryté minuty</th><th>Zdroj</th></tr></thead><tbody>{data.days.slice().reverse().map(d=><tr id={"den-"+d.date}><th>{data.mode === "observed" ? <a href={"/den/" + d.date + "/"}>{dateText(d.date)}</a> : dateText(d.date)}</th><td>{d.available?d.slots:"—"}</td><td>{d.available?d.repeatSlots:"—"}</td><td>{d.available?number(d.coveredSeconds!/60):"Chybí den"}</td><td>{d.source?<a href={evidenceUrl(d.source)}>Program ↗</a>:"—"}</td></tr>)}</tbody></table></div>
+{data.programmeInventory && <section id="porady"><h2>Pokrytí podle názvu v programu</h2>
+<p>Všechny názvy z denního programu za zvolené období, včetně zpráv. ČRo může více vydání stejného pořadu označit různě.</p>
+<div class="tablebox"><table><thead><tr><th>Název v programu</th><th>Termíny</th><th>S nahrávkou</th><th>S doloženou externí účastí</th></tr></thead>
+<tbody>{Object.entries(data.programmeInventory).map(([title,row]) =>
+<tr><th>{title}</th><td>{number(row.scheduled)}</td><td>{number(row.matched)}</td><td>{number(row.withExternal)}</td></tr>)}</tbody></table></div></section>}
 <h2>Historie získaných programů</h2><div class="months">{Array.from(byMonth.entries()).reverse().map(([month,days])=><details><summary>{month} · {days.length} dní</summary><ul>{days.map(d=><li><a href={evidenceUrl(d.source!)}>{dateText(d.date)}</a> · {d.slots} položek</li>)}</ul></details>)}</div></Layout>

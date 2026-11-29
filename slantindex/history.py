@@ -2,19 +2,18 @@
 import argparse
 from contextlib import closing
 from datetime import date, datetime, timedelta
+import http.client
 import json
 from pathlib import Path
+import sqlite3
 import sys
 import tempfile
 from time import sleep
 from urllib.error import HTTPError
 
 from .retrieval import refresh
-from .archive import connect, dates, snapshot
+from .archive import COUNT_FIELDS, archive_day, connect, dates, snapshot
 from .schedule import PRAGUE, STATION, source_url
-
-COUNT_FIELDS = ("slots", "repeatSlots", "unknownRepeatSlots", "missingShowId", "coveredSeconds")
-
 
 def months(first, last):
     while last >= first:
@@ -24,6 +23,17 @@ def months(first, last):
 
 
 def write_month(db, start, end, directory):
+    if (start.year, start.month) != (end.year, end.month):
+        raise ValueError("Monthly archive range crosses a month boundary")
+    directory.mkdir(parents=True, exist_ok=True)
+    # Independent import databases can feed the same monthly output. Lock the
+    # destination across the snapshot, read/merge and atomic replacement.
+    with closing(sqlite3.connect(directory / ".archive-writer.sqlite")) as lock:
+        lock.execute("BEGIN IMMEDIATE")
+        return _write_month(db, start, end, directory)
+
+
+def _write_month(db, start, end, directory):
     result = {}
     for day in snapshot(db, start, end)["days"]:
         if not day["available"]:
@@ -33,16 +43,17 @@ def write_month(db, start, end, directory):
         result[day["date"]] = {"source": day["source"], "counts": [day[key] for key in COUNT_FIELDS]}
     if not result:
         return result
-    directory.mkdir(parents=True, exist_ok=True)
     path = directory / f"{start:%Y-%m}.json"
     existing = json.loads(path.read_text()) if path.exists() else {}
     existing.update(result)
-    if any(not isinstance(row, dict) for row in existing.values()):
-        raise ValueError(f"Refresh the full month to replace legacy rows in {path}")
-    with tempfile.NamedTemporaryFile("w", dir=directory, delete=False) as file:
-        json.dump(existing, file, sort_keys=True, indent=2)
-        file.write("\n")
-    Path(file.name).replace(path)
+    for key, row in existing.items():
+        archive_day(path.stem, key, row)
+    with tempfile.TemporaryDirectory(dir=directory) as work:
+        staged = Path(work) / path.name
+        with staged.open("w") as file:
+            json.dump(existing, file, sort_keys=True, indent=2)
+            file.write("\n")
+        staged.replace(path)
     return result
 
 
@@ -77,7 +88,7 @@ def main():
                         return 1
                     failed = True
                     print(f"Missing {day} (HTTP {exc.code})", file=sys.stderr)
-                except (ValueError, OSError, KeyError, TypeError) as exc:
+                except (ValueError, OSError, KeyError, TypeError, http.client.HTTPException) as exc:
                     failed = True
                     print(f"Unusable {day}: {exc}", file=sys.stderr)
                 sleep(0.25)

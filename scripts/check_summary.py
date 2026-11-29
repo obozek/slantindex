@@ -3,36 +3,63 @@ import argparse
 from contextlib import closing
 from datetime import date
 import json
+from hashlib import sha256
 import re
 import sqlite3
 import sys
 from pathlib import Path
 
+from verify_release import verify, verify_summary
+
 
 def check(root, research_dir=None, months=None):
-    release = json.loads((root / "data.json").read_text())
-    summary = json.loads((root / "summary.json").read_text())
-    guide = (root / "llms.txt").read_text()
-    assert summary["version"] == 1
-    assert summary["mode"] == release["mode"] and summary["station"] == release["station"]
-    assert summary["period"] == dict(first=release["first"], last=release["last"], timeZone="Europe/Prague")
-    assert summary["schedule"] == dict(availableDays=release["recovered"], slots=release["slots"])
-    assert summary["matched"] == dict(recordings=len(release["broadcasts"]),
-                                      airings=sum(len(ep["slots"]) for ep in release["broadcasts"]))
-    source = release["views"]["prehled"]["filters"]["externi"]["summary"]["axes"]
-    for axis in ("economic", "cultural"):
-        assert summary["axes"][axis] == {k: source[axis]["time"][k] for k in ("index", "coverage", "reasons")}
+    body = (root / "data.json").read_bytes()
+    release = json.loads(body)
+    summary = json.loads((root / "summary.json").read_bytes())
+    result = verify(release)
+    verify_summary(release, {**result, "dataSha256": sha256(body).hexdigest()}, summary)
+    assert (root / "verify_release.py").read_bytes() == Path(__file__).with_name("verify_release.py").read_bytes()
     audit = release["researchWindow"]
-    assert summary["auditedSample"] == (None if audit is None else dict(
-        guests=audit["guests"], recordings=audit["episodes"], airings=audit["airings"], estimatedMinutes=audit["minutes"]))
-    if audit:
-        for axis, approved in audit["approved"].items():
-            assert summary["axes"][axis]["coverage"] == approved["coverage"]
+    guide = (root / "llms.txt").read_text()
     assert release["first"] in guide and release["last"] in guide
     assert ("Modelová ukázka" in guide) == (release["mode"] == "demo")
     for url in re.findall(r"\]\((/[^)]+)\)", guide):
         path = root / url.lstrip("/")
         assert (path / "index.html" if url.endswith("/") else path).is_file(), url
+    expected_slots = {s["id"]: (s, ep) for ep in release["broadcasts"] for s in ep["slots"]}
+    timings = {r["slotId"]: r for r in release["airtime"] if r["slotId"] is not None}
+    seen = set()
+    for day in release["days"]:
+        day_file = root / "den" / (day["date"] + ".json")
+        if release["mode"] == "demo":
+            assert not day_file.exists(), day_file
+            continue
+        packet = json.loads(day_file.read_bytes())
+        assert packet["entries"] == (release.get("scheduleEntries") or {}).get(day["date"])
+        assert packet["excerpts"] == [item for item in release["excerpts"] if item["date"] == day["date"]]
+        assert packet["stationCues"] == [hour for hour in release["stationCues"]
+                                         if hour["schedule"] == day["source"]]
+        assert packet["schedule"] == day and packet["date"] == day["date"]
+        assert packet["mode"] == release["mode"] and packet["station"] == release["station"]
+        assert packet["timeZone"] == "Europe/Prague"
+        for row in packet["airings"]:
+            key = row["id"]
+            slot, ep = expected_slots[key]
+            assert key not in seen
+            seen.add(key)
+            assert all(row[k] == slot[k] for k in ("start", "end", "repeat"))
+            assert all(row[k] == ep[k] for k in ("show", "topic", "organizations"))
+            assert row["creditSource"] == ep.get("creditSource")
+            assert (row["recording"], row["schedule"]) == (ep["source"], slot["source"])
+            assert (row["estimatedMinutes"], row["externalGuests"]) == (
+                timings.get(key, {}).get("minutes"), timings.get(key, {}).get("externalGuests"))
+            assert slot["source"].endswith("/" + day["date"].replace("-", "/") + "/plus.json")
+    assert seen == expected_slots.keys(), "Daily packets differ from the full catalogue"
+    for key, extra in release.get("additionalSchedules", {}).items():
+        packet = json.loads((root / "den" / (key + ".json")).read_bytes())
+        assert (root / "den" / key / "index.html").is_file()
+        assert packet["outsideWindow"] and packet["date"] == key and packet["mode"] == "observed"
+        assert all(packet[field] == extra[field] for field in ("schedule", "entries", "airings"))
     path = (root / "slantindex.sqlite").resolve()
     with closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True)) as db:
         assert db.execute("PRAGMA integrity_check").fetchone() == ("ok",)
@@ -45,6 +72,17 @@ def check(root, research_dir=None, months=None):
         assert dict(db.execute("SELECT source, listed_guest_count FROM recording")) == {
             ep["source"]: ep.get("listedGuestCount") for ep in release["broadcasts"]}
         assert db.execute("SELECT count(*) FROM airing").fetchone()[0] == summary["matched"]["airings"]
+        extra = release.get("additionalSchedules", {})
+        assert db.execute("SELECT * FROM additional_day ORDER BY date").fetchall() == sorted(
+            (day, s["source"], s["slots"], s["repeatSlots"], s["unknownRepeatSlots"], s["missingShowId"],
+             s["coveredSeconds"], s["secondsInDay"]) for day, packet in extra.items() for s in [packet["schedule"]])
+        assert db.execute("SELECT * FROM additional_schedule_entry ORDER BY day,id").fetchall() == sorted(
+            (day, r["id"], r["start"], r["end"], r["title"], r["showId"], r["repeat"])
+            for day, packet in extra.items() for r in packet["entries"])
+        matches = db.execute("SELECT * FROM additional_recording_match ORDER BY day,id").fetchall()
+        assert [(*row[:-1], json.loads(row[-1])) for row in matches] == sorted(
+            (day, r["id"], r["recording"], r["show"], r["topic"], r["creditSource"], r["organizations"])
+            for day, packet in extra.items() for r in packet["airings"])
         hours = [(h["slotId"], h["show"], h["start"], h["schedule"], h["audio"]["url"], h["audio"]["sha256"])
                  for h in release["stationCues"]]
         station_segments = [(h["slotId"], i, c["kind"], *c["intro"], *c["exit"])
@@ -77,6 +115,11 @@ def check(root, research_dir=None, months=None):
         roles = sorted((slot, i, role) for slot, i, w in windows for role in w.get("roles", []))
         inserts = sorted((slot, i, a, b) for slot, i, w in windows for a, b in w.get("recordedInsertWindows", []))
         assert inserts == db.execute("SELECT * FROM interview_insert ORDER BY airing,ordinal,start_second").fetchall()
+        matches = [(slot, i, part, a, b) for slot, i, w in windows
+                   for part, (a, b) in enumerate(w.get("matchedReferenceWindows", []), 1)]
+        assert sorted(matches) == db.execute("SELECT * FROM interview_match ORDER BY airing,ordinal,part").fetchall()
+        sources = [(slot, i, w["aircheck"]["url"], w["aircheck"]["sha256"]) for slot, i, w in windows if "aircheck" in w]
+        assert sorted(sources) == db.execute("SELECT * FROM interview_aircheck ORDER BY airing,ordinal").fetchall()
         measured = sorted((slot, i, w["verifiedCoreSeconds"]) for slot, i, w in windows if "verifiedCoreSeconds" in w)
         assert roles == db.execute("SELECT * FROM interview_role ORDER BY airing,ordinal,role").fetchall()
         assert measured == db.execute("SELECT * FROM interview_measurement ORDER BY airing,ordinal").fetchall()
@@ -110,7 +153,12 @@ def check(root, research_dir=None, months=None):
         assert summary["archiveClips"] == dict(editions=len({c[0] for c in archive_clips}), links=len(archive_clips),
                                                recordings=len({c[1] for c in archive_clips}))
         assert db.execute("SELECT count(*) FROM airtime").fetchone()[0] == len(release["airtime"])
+        assert db.execute("SELECT count(*) FROM schedule_entry").fetchone()[0] == sum(
+            len(rows) for rows in (release.get("scheduleEntries") or {}).values())
         if audit:
+            assert db.execute("SELECT count(*) FROM airtime WHERE external_guests > 0").fetchone()[0] == audit["airings"]
+            assert dict(db.execute("SELECT schedule_title, with_external FROM programme_inventory")) == {
+                k: v["withExternal"] for k, v in (release["programmeInventory"] or {}).items()}
             assert db.execute("SELECT * FROM sample").fetchone() == tuple(
                 audit[k] for k in ("guests", "episodes", "airings", "minutes"))
             assert dict(db.execute("SELECT show, guests FROM show_sample")) == {
@@ -126,8 +174,9 @@ def check(root, research_dir=None, months=None):
         with closing(connect(":memory:")) as db:
             rebuilt = build(db, date.fromisoformat(release["last"]), "observed",
                             months or ROOT / "data/archive", research_dir=research_dir)
-        for field in ("broadcasts", "excerpts", "stationCues", "researchWindow", "airtime", "institutions", "positionSources"):
-            if rebuilt[field] != release[field]:
+        for field in ("broadcasts", "excerpts", "stationCues", "researchWindow", "airtime", "institutions", "positionSources",
+                      "scheduleEntries", "programmeInventory", "additionalSchedules"):
+            if rebuilt.get(field) != release.get(field):
                 raise ValueError(f"Public {field} differs from research bundle {research_dir}")
         print("Verified recordings, excerpts, station-hour cues, audited sample, airtime, institutions and position sources against the research bundle.")
     print("Public summary, provenance and guide links match the full release.")

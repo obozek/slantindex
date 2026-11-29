@@ -15,3 +15,5 @@ SlantIndex measures airtime on ČRo Plus. Read [DESIGN.md](DESIGN.md) for the re
 Use [TESTING.md](TESTING.md) for the observed and synthetic builds. For a calculation change, include a small example with the expected result worked out independently. For a data import change, check repeat runs and failed refreshes against the same database. Use disposable databases for CLI tests.
 
 The compact public contract and an example tracing a number to its sources are in [docs/public-data.md](docs/public-data.md). Keep the homepage, `/summary.json` and `/llms.txt` consistent in both build modes.
+
+The independent verifier in `scripts/verify_release.py` reads public files only. Keep its reference calculation independent of the production implementation. The documented offline commands in TESTING.md exercise both release modes without installing Node. Observed daily JSON packets and their HTML pages share `site/src/lib/days.ts`. The optional reviewed schedule projections under `data/research/schedules/` contain the whitelisted public fields for a complete audit period.

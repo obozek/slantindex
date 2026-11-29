@@ -37,6 +37,23 @@ def catalog(db):
     return result
 
 
+def verify_premieres(airings):
+    premieres = {}
+    earliest_end = {}
+    for air in airings:
+        key = (air["station"], air["episode"])
+        end = timestamp(air["end"])
+        earliest_end[key] = min(earliest_end.get(key, end), end)
+        if air["kind"] == "first":
+            require(key not in premieres, "Two first broadcasts on one station")
+            premieres[key] = timestamp(air["start"])
+    for (station, episode), start in premieres.items():
+        # Overlapping copies may describe one transmission. A completed earlier
+        # airing proves that the later transmission was not the station premiere.
+        require(start < earliest_end[station, episode],
+                f"Station premiere for {episode} conflicts with an earlier airing on {station}")
+
+
 def verify(records, demo):
     entities, shows, episodes, airings, assessments = (records[k] for k in KINDS)
     for row in entities.values():
@@ -60,21 +77,17 @@ def verify(records, demo):
                         entities.get(org, {}).get("type") == required, "Invalid representation")
             source(app["source"], demo)
             require(app["passage"].strip(), "Missing on-air evidence")
-    premieres = set()
     for air in airings.values():
         ep = episodes[air["episode"]]
         require(air["station"] and air["kind"] in ("first", "repeat", "unknown"), "Invalid broadcast")
         start, end = timestamp(air["start"]), timestamp(air["end"])
         require(end > start, "Invalid broadcast length")
         source(air["source"], demo)
-        if air["kind"] == "first":
-            key = (air["station"], ep["id"])
-            require(key not in premieres, "Two first broadcasts on one station")
-            premieres.add(key)
         for seg in air["segments"]:
             require(0 <= seg["start"] < seg["end"] <= end-start, "Segment outside broadcast")
             require(set(seg["people"]) <= ep["appearances"].keys(), "Unknown segment participant")
             require(type(seg["estimated"]) is bool and type(seg["complete"]) is bool, "Unknown timing status")
+    verify_premieres(airings.values())
     intervals = {}
     for review in assessments.values():
         person = review["subject"]

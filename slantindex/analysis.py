@@ -1,8 +1,8 @@
 """Allocate actual broadcast intervals before applying any display filters."""
-from collections import defaultdict
+from collections import Counter, defaultdict
 from fractions import Fraction
 
-from .editorial import AXES
+from .editorial import AXES, verify_premieres
 from .schedule import timestamp
 
 MIN_GUESTS = 3
@@ -43,6 +43,9 @@ def allocate(air, ep):
     start = timestamp(air["start"])
     segments = air["segments"]
     points = sorted({p for s in segments for p in (s["start"], s["end"])})
+    # Adding a float offset to a Unix timestamp loses subsecond precision before
+    # the interval is clipped or shared. Preserve the decimal audio coordinates.
+    instants = {p: start + (Fraction(str(p)) if isinstance(p, float) else p) for p in points}
     for left, right in zip(points, points[1:]):
         active = [s for s in segments if s["start"] <= left < s["end"]]
         if not active or any(not s["complete"] for s in active):
@@ -52,20 +55,25 @@ def allocate(air, ep):
         for p in sorted(people):
             share = len(speakers) if p in speakers else 1
             estimated = share > 1 or any(s["estimated"] for s in active if p in s["people"])
-            yield p, start+left, start+right, share, estimated
+            yield p, instants[left], instants[right], share, estimated
 
 
 def contributions(records, station):
+    # Also validate existing databases that predate the chronology check.
+    verify_premieres(a for a in records["airing"].values() if a["station"] == station)
     reviews = defaultdict(list)
     for r in records["assessment"].values():
         if r["decision"] == "approved" and r["publishable"]:
             reviews[r["subject"], r["axis"]].append(r)
     rows = {}
     events = defaultdict(lambda: [[], []])
+    episode_changes = defaultdict(Counter)
     for air in records["airing"].values():
         if air["station"] != station:
             continue
         ep = records["episode"][air["episode"]]
+        episode_changes[timestamp(air["start"])][ep["id"]] += 1
+        episode_changes[timestamp(air["end"])][ep["id"]] -= 1
         allocations = list(allocate(air, ep))
         people = set(ep["appearances"]) if air["kind"] == "first" else {a[0] for a in allocations}
         for p in people:
@@ -86,24 +94,27 @@ def contributions(records, station):
     # A station has one timeline. When two candidate airings disagree about the
     # episode or the active people, leave the overlap unassigned for everybody.
     active = {}
+    active_episodes = Counter()
     previous = None
-    for point, (ends, starts) in sorted(events.items()):
+    for point in sorted(events.keys() | episode_changes.keys()):
         by_airing = defaultdict(dict)
         for (airing, person), timing in active.items():
             by_airing[airing][person] = timing
-        if by_airing:
-            identity = {(records["airing"][airing]["episode"],
-                         frozenset((p, timing[0]) for p, timing in people.items()))
-                        for airing, people in by_airing.items()}
+        if by_airing and len(active_episodes) == 1:
+            identity = {frozenset((p, timing[0]) for p, timing in people.items())
+                        for people in by_airing.values()}
             if len(identity) == 1:
                 canonical = min(by_airing, key=lambda a: (records["airing"][a]["kind"] != "first", a))
                 for person, (share, _) in by_airing[canonical].items():
                     estimated = any(people[person][1] for people in by_airing.values())
                     rows[canonical, person]["spans"].append((previous, point, share, estimated))
+        ends, starts = events.get(point, ((), ()))
         for key in ends:
             del active[key]
         for key, share, estimated in starts:
             active[key] = (share, estimated)
+        if point in episode_changes:
+            active_episodes += episode_changes[point]
         previous = point
     return sorted(rows.values(), key=lambda r: (r["airing"], r["person"]))
 

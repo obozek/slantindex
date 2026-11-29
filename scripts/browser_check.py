@@ -70,6 +70,12 @@ def main():
                 page.get_by_role("link", name="Detail · Ekonomická osa").click()
                 expect(page.locator("#detail-economic")).to_have_js_property("open", True)
                 if mode == "demo":
+                    disputed = next((applied["assessment"] for row in selection["credits"]
+                                     for applied in row["axes"].values()
+                                     if applied["status"] == "disputed" and applied["assessment"]), None)
+                    if disputed:
+                        evidence = page.locator(f'.credits a[href="/posudek/{disputed}/"]').first
+                        expect(evidence).to_contain_text("rozporné podklady")
                     org = page.locator(".organizations li").filter(has_text="Modelový ústav")
                     expected = {row["airing"] for row in selection["credits"] if row["represents"] == "ustav"}
                     expect(org.locator(".org-name small")).to_have_text(f"{len(expected)} doložených vysílání")
@@ -94,9 +100,14 @@ def main():
                     assert page.url.endswith("/metodika/#doklad-model")
                 if mode == "observed" and data.get("researchWindow"):
                     audit = data["researchWindow"]
-                    page.get_by_role("link", name="Vysílání a podklady pro minutáž ↗").click()
+                    page.locator('.coverage-overview a[href="/minuty/"]').click()
                     expect(page.locator("tbody tr")).to_have_count(len(data["airtime"]))
                     expect(page.get_by_role("link", name="Nahrávka ↗").first).to_have_attribute("href", data["airtime"][0]["recording"])
+                    page.get_by_label("Vysílací termíny", exact=True).select_option("bez-minut")
+                    untimed = [r for r in data["airtime"] if r["externalGuests"] and r["minutes"] == 0]
+                    expect(page.locator("tr[data-minutes]:visible")).to_have_count(len(untimed))
+                    page.reload()
+                    expect(page.get_by_label("Vysílací termíny", exact=True)).to_have_value("bez-minut")
                     page.get_by_role("link", name="Přehled stanice").click()
                     page.get_by_role("link", name="Podklady k hodnotě · Kulturní osa").click()
                     detail = page.locator("#detail-cultural")
@@ -105,13 +116,39 @@ def main():
                     expect(detail.locator("tbody tr")).to_have_count(len(audit["shows"]))
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
                     detail.screenshot(path=str(args.screenshots/f"research-{mode}-{size}.png"))
+                    if audit["shows"]:
+                        show, totals = next(iter(audit["shows"].items()))
+                        detail.get_by_role("link", name=show, exact=True).click()
+                        sample = page.locator("#minutaz")
+                        expect(page.locator("h1")).to_have_text(show)
+                        expect(sample.locator("time").first).to_have_attribute("datetime", audit["first"])
+                        expect(sample.locator("time").last).to_have_attribute("datetime", audit["last"])
+                        displayed = [float("".join(text.split()).replace(",", "."))
+                                     for text in sample.locator("dd").all_text_contents()]
+                        assert displayed == [totals[k] for k in ("guests", "episodes", "airings", "minutes")]
+                        expected = [r for r in data["airtime"] if r["show"] == show]
+                        if expected:
+                            sample.locator("summary").click()
+                            expect(sample.locator("tbody tr")).to_have_count(len(expected))
+                            expect(sample.get_by_role("link", name="Nahrávka ↗").first).to_have_attribute("href", expected[0]["recording"])
+                        page.get_by_role("link", name="Detail · Ekonomická osa").click()
+                        expect(page.locator("#detail-economic").get_by_role("link", name="Počty hostů a minuty ve zpracovaném vzorku")).to_have_attribute("href", "#minutaz")
+                        roles = page.locator("details").filter(has=page.get_by_role("navigation", name="Role ve vysílání", include_hidden=True))
+                        roles.locator("summary").click()
+                        roles.get_by_role("link", name="Moderování", exact=True).click()
+                        expect(page.locator("#minutaz")).to_have_count(0)
                 if mode == "observed" and data["broadcasts"]:
                     page.goto(base + "/")
                     page.get_by_role("link", name="Díly a nahrávky ↗").click()
                     expect(page.locator("h1")).to_have_text("Pořady a zastoupené organizace")
                     recording = data["broadcasts"][0]
                     panel = page.locator(f"#dil-{recording['slots'][0]['id']}")
-                    panel.locator(":scope > summary").click()
+                    query = page.get_by_role("searchbox", name="Hledat pořad, téma nebo organizaci")
+                    query.fill("nenalezeny-dil-999")
+                    expect(page.locator("#recording-count")).to_have_text("Nalezené díly: 0")
+                    page.evaluate("(id) => { location.hash = id; }", panel.get_attribute("id"))
+                    expect(panel).to_have_js_property("open", True)
+                    expect(query).to_have_value("")
                     expect(panel.get_by_role("link", name="Nahrávka ČRo ↗")).to_have_attribute(
                         "href", recording["source"])
                     assert panel.locator("[data-airings] > li").count() == len(recording["slots"])
@@ -155,7 +192,8 @@ def main():
                         expect(first.locator("svg[data-axis]")).to_have_count(2)
                         expect(query).to_have_value("")
                         first.screenshot(path=str(args.screenshots / f"organization-{mode}-{size}.png"))
-                    page.get_by_role("link", name="Instituce", exact=True).click()
+                    if data["institutions"]:
+                        page.get_by_role("link", name="Instituce", exact=True).click()
                     for profile in data["institutions"]:
                         card = page.locator("article#" + profile["id"])
                         expect(card.get_by_role("heading")).to_have_text(profile["name"])
@@ -166,7 +204,25 @@ def main():
                             card.screenshot(path=str(args.screenshots / f"institution-{profile['id']}-{size}.png"))
                         expect(card.get_by_role("link", name=profile["example"]["topic"], exact=False)).to_have_attribute("href", profile["example"]["url"])
                 page.get_by_role("link",name="Archiv",exact=True).click()
-                assert page.locator("tbody tr").count()==30
+                expect(page.locator("tr[id^='den-']")).to_have_count(len(data["days"]))
+                if data.get("programmeInventory"):
+                    expect(page.locator("#porady tbody tr")).to_have_count(len(data["programmeInventory"]))
+                if mode == "observed":
+                    day = data["days"][-1]["date"]
+                    page.locator("#den-" + day + " th a").click()
+                    expect(page.get_by_role("link", name="Denní data v JSON")).to_have_attribute("href", f"/den/{day}.json")
+                    entries = (data.get("scheduleEntries") or {}).get(day)
+                    if entries:
+                        page.locator(".schedule summary").click()
+                        expect(page.locator(".schedule tbody tr")).to_have_count(len(entries))
+                        if page.locator(".schedule a").count():
+                            page.locator(".schedule a").first.click()
+                            expect(page.locator("li:target")).to_be_visible()
+                    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+                page.get_by_role("link", name="Ověření", exact=True).click()
+                expect(page.locator("h1")).to_have_text("Jak ověřit výsledky")
+                expect(page.get_by_role("link", name="kontrolní skript")).to_have_attribute("href", "/verify_release.py")
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
                 assert not errors,errors
                 page.close()
             browser.close()

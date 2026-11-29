@@ -1,4 +1,3 @@
-BEGIN IMMEDIATE;
 CREATE TABLE collection (
     singleton INTEGER PRIMARY KEY CHECK (singleton=1),
     mode TEXT NOT NULL CHECK (mode IN ('demo','observed'))
@@ -19,4 +18,3 @@ CREATE TABLE correction_decision (
     reason TEXT NOT NULL, decided_at TEXT NOT NULL
 );
 PRAGMA user_version=2;
-COMMIT;

@@ -8,7 +8,7 @@ export function institutionAssessment(id: string, axis: Axis) {
   );
 }
 
-export function institutionRows(credits: Credit[]) {
+export function institutionRows(credits: Credit[], catalogueCounts?: Map<string, number>) {
   const airings = new Map<string, Set<string>>();
   for (const credit of credits) {
     const org = data.records.episode[credit.episode].appearances[credit.person].represents;
@@ -20,9 +20,11 @@ export function institutionRows(credits: Credit[]) {
   const profiles = new Map(data.institutions.map(profile => [profile.id, profile]));
   const ids = new Set([...profiles.keys(), ...airings.keys(), ...Object.keys(data.records.entity)
     .filter(id => data.records.entity[id].type !== "person")]);
-  return Array.from(ids, id => ({
-    id, name: data.records.entity[id]?.name ?? profiles.get(id)!.name,
-    href: data.records.entity[id] ? entityUrl(id) : "/instituce/#"+id,
-    count: airings.get(id)?.size ?? 0,
-  })).sort((a,b) => b.count-a.count || a.name.localeCompare(b.name,"cs"));
+  return Array.from(ids, id => {
+    const name = data.records.entity[id]?.name ?? profiles.get(id)!.name;
+    return {
+      id, name, href: data.records.entity[id] ? entityUrl(id) : "/instituce/#" + id,
+      count: catalogueCounts ? (catalogueCounts.get(name) ?? 0) : (airings.get(id)?.size ?? 0),
+    };
+  }).sort((a,b) => b.count-a.count || a.name.localeCompare(b.name,"cs"));
 }

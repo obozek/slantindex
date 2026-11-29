@@ -1,6 +1,7 @@
 ---
 import {data, number, dateText, timeText, axes, axisName, ends, signed, name, entityUrl, viewUrl, filters, kinds} from "../lib/data";
-import {anchor, organizations as broadcastOrgs, shows as broadcastShows, slotCount} from "../lib/broadcasts";
+import {anchor, organizations as broadcastOrgs, slotCount} from "../lib/broadcasts";
+import {pragueDay} from "../lib/days";
 import {institutionRows} from "../lib/institutions";
 import Layout from "./Layout.astro";
 import Dial from "./Dial.astro";
@@ -13,17 +14,23 @@ const {slug = "prehled", filter = "externi"} = Astro.props;
 const view = data.views[slug];
 const selected = view.filters[filter];
 const {summary} = selected;
+const catalogue = slug === "prehled" && filter === "externi" && data.broadcasts.length > 0;
 const trend = selected.trend ?? data.emptyTrends[selected.trendWindow ?? 0];
 const station = view.kind === "station";
 const audit = station && filter === "externi" ? data.researchWindow : null;
 const rankedOrganizations = Object.entries(audit?.organizationMinutes ?? {}).sort((a,b) => b[1] - a[1]).slice(0,5);
 const title = station ? "Názorový index ČRo Plus" : view.title;
-const organizations = station ? institutionRows(selected.credits) : [];
+const catalogueCounts = catalogue && !selected.credits.length
+  ? new Map(broadcastOrgs.map(org => [org.name, org.slots] as const)) : undefined;
+const organizations = station ? institutionRows(selected.credits, catalogueCounts) : [];
 const hasCounts = organizations.some(row => row.count > 0);
 const shows = Object.entries(data.views).filter(([,v]) => v.kind === "show");
+const showPaths = new Map(shows.map(([key, show]) => [show.title, viewUrl(key)]));
 const journalists = Object.entries(data.views).filter(([,v]) => v.kind === "journalist");
+const catalogueShow = view.recordings !== undefined;
+const showSample = view.kind === "show" && filter === "externi" ? data.researchWindow?.shows[view.title] : null;
 const programmeAirtime = view.kind === "show" && filter === "externi" ? data.airtime.filter(r => r.show === view.title) : [];
-const directories = [{label: "Pořady", entries: shows}, {label: "Redaktoři", entries: journalists}]
+const directories = [{label: "Pořady", entries: catalogue ? [] : shows}, {label: "Redaktoři", entries: journalists}]
   .filter(directory => directory.entries.length);
 const examples = data.institutions.map(profile => profile.example)
   .filter(example => example.date >= view.first && example.date <= data.last)
@@ -33,12 +40,16 @@ const examples = data.institutions.map(profile => profile.example)
 <header class="index-heading">
   {station ? <p class="kicker">Český rozhlas Plus</p> : <p class="crumb"><a href="/">Přehled stanice</a> / {kinds[view.kind]}</p>}
   <h1>{station ? "Názorový index" : title}</h1>
-  <p>{station ? "Hodnoty vycházejí z programu ČRo Plus za posledních 30 dní sledovaného období." :
+  <p>{station ? "Index popisuje výběr hostů a komentátorů podle jejich doložených veřejných postojů." :
     view.kind === "journalist" ? "Postoje hostů v moderovaných pořadech." : "Postoje zastoupené v doložených vysíláních."}
-    <strong>{dateText(view.first)} – {dateText(data.last)}</strong></p>
-  {station && <p>Index popisuje výběr hlasů ve vysílání. Skóre patří doloženému postoji hosta nebo organizace, kterou zastupoval.</p>}
-  {station && <p><a href="/archiv/">Získaný program</a> · {data.recovered} z {data.days.length} dní · {number(data.slots)} položek.
-    {audit && <> V ověřeném vzorku vystoupilo {number(audit.guests)} externích hostů, kterým připadá odhadem {number(audit.minutes)} minut.</>}</p>}
+    <strong><time datetime={view.first}>{dateText(view.first)}</time> – <time datetime={data.last}>{dateText(data.last)}</time></strong></p>
+  {audit ? <><dl class="coverage-overview">
+    <div><dt>Termíny v programu</dt><dd><a href="/archiv/">{number(data.slots)}</a></dd></div>
+    <div><dt>Termíny s nahrávkou</dt><dd><a href="/porady/">{number(slotCount(data.broadcasts))}</a></dd></div>
+    <div><dt>Různí externí účastníci</dt><dd><a href="/overeni/">{number(audit.guests)}</a></dd></div>
+    <div><dt>Odhad přidělených minut</dt><dd><a href="/minuty/">{number(audit.minutes)}</a></dd></div>
+  </dl><p><a href="/overeni/">Jak ověřit výsledky ↗</a> · Získaný program za {data.recovered} z {data.days.length} dní.</p></>
+  : station && <p><a href="/archiv/">Získaný program</a> · {data.recovered} z {data.days.length} dní · {number(data.slots)} položek.</p>}
   {filter !== "externi" && <p>{filters[filter]} · <a href={viewUrl(slug)}>Základní pohled</a></p>}
 </header>
 <div class="instrument-grid">{axes.map(axis => {
@@ -50,28 +61,46 @@ const examples = data.institutions.map(profile => profile.example)
       <Dial axis={axis} value={value} id={"face-"+axis}/>
     </a>
     <div class="reading"><a href={"#detail-"+axis} aria-label={"Podklady k hodnotě · "+axisName[axis]}>{value === null ? "Skóre neurčeno" : signed(value)}</a></div>
+    {audit && <p class="gauge-coverage">Schválené skóre pokrývá {number(audit.approved[axis].scoredMinutes)} z {number(audit.minutes)} min.</p>}
     <div class="poles"><span>{ends[axis][0]}</span><span>{ends[axis][1]}</span></div>
   </article>;
 })}</div>
-{audit && rankedOrganizations.length > 0 && <section class="breakdown"><h2>Koho zastupovali hosté s největší minutáží</h2>
+{(showSample || programmeAirtime.length > 0) && <section class="breakdown" id="minutaz">
+  <h2>Externí účast ve zpracovaném vzorku</h2>
+  <p>Vzorek zahrnuje vysílání od <time datetime={data.first}>{dateText(data.first)}</time> do <time datetime={data.last}>{dateText(data.last)}</time>.
+    Reprízy se započítávají do počtu termínů a přidělených minut.</p>
+  {showSample && <dl class="coverage-overview">
+    <div><dt>Různí externí účastníci</dt><dd>{number(showSample.guests)}</dd></div>
+    <div><dt>Díly s externí účastí</dt><dd>{number(showSample.episodes)}</dd></div>
+    <div><dt>Termíny s externí účastí</dt><dd>{number(showSample.airings)}</dd></div>
+    <div><dt>Odhad přidělených minut</dt><dd>{number(showSample.minutes)}</dd></div>
+  </dl>}
+  {programmeAirtime.length > 0 && <details><summary>Vysílací termíny a zdroje</summary>
+    <div class="tablebox"><table><thead><tr><th>Vysílání</th><th>Externí účastníci se započteným vystoupením</th><th>Přidělené minuty (odhad)</th><th>Zdroj</th></tr></thead>
+    <tbody>{programmeAirtime.map(r => <tr><th>{r.slotId !== null ? <a href={"/den/" + pragueDay(r.start) + "/#termin-" + r.slotId}>{timeText(r.start)}</a> : timeText(r.start)}</th>
+      <td>{number(r.externalGuests)}</td><td>{number(r.minutes)}</td>
+      <td><a href={r.recording}>Nahrávka ↗</a> · <a href={r.schedule}>Program ↗</a></td></tr>)}</tbody></table></div>
+  </details>}
+</section>}
+{audit && rankedOrganizations.length > 0 && <section class="breakdown"><h2>Které organizace získaly nejvíc prostoru</h2>
 <p>Součet odhadnutých minut hostů podle doložené organizace v {Object.keys(audit.shows).length} zpracovaných pořadech.</p>
 <ol class="rank">{rankedOrganizations.map(([org,m]) => <li>{broadcastOrgs.some(entry => entry.name === org) ? <a href={"/porady/#org-"+anchor(org)}>{org}</a> : <span>{org}</span>}<meter aria-label="Minuty v ověřeném vzorku" max={rankedOrganizations[0][1]} value={m}></meter><b>{number(m)} min</b></li>)}</ol>
 <a href="/minuty/">Vysílání a podklady pro minutáž ↗</a></section>}
 {trend && <Trend points={trend} scope={slug} filter={filter}/>}
-{station && data.broadcasts.length > 0 && filter === "externi" && <section class="breakdown">
+{catalogue && <section class="breakdown">
 <div class="sectionHeading"><h2>Pořady ve sledovaném období</h2><a href="/porady/">Díly a nahrávky ↗</a></div>
 <p>{data.broadcasts.length} různých dílů ve {slotCount(data.broadcasts)} vysílacích termínech podle programu ČRo.</p>
-<ul class="source-list">{broadcastShows.map(([show, entries]) => <li><a href={"/porady/#"+anchor(show)}>{show}</a><small>Různé díly: {entries.length} · Termíny v programu: {slotCount(entries)}</small></li>)}</ul>
-<h3>Nejčastěji doložené organizace v těchto pořadech</h3>
+{data.programmeInventory && <p><a href="/archiv/#porady">Pokrytí všech názvů v programu včetně nespárovaných termínů ↗</a></p>}
+{broadcastOrgs.length > 0 && <><h3>Nejčastěji doložené organizace v těchto pořadech</h3>
 <table><thead><tr><th>Organizace hosta</th><th>Různé díly</th><th>Termíny v programu</th></tr></thead><tbody>{broadcastOrgs.slice(0,5).map(org => <tr><th><a href={"/porady/#org-"+anchor(org.name)}>{org.name}</a></th><td>{org.episodes.length}</td><td>{org.slots}</td></tr>)}</tbody></table>
-<a href="/porady/#organizace">Všechny doložené organizace ↗</a></section>}
+<a href="/porady/#organizace">Všechny doložené organizace ↗</a></>}</section>}
 {station && <>
 <section class="breakdown"><div class="sectionHeading"><h2>Instituce a think-tanky</h2>
 {data.institutions.length>0 && <a href="/instituce/">Profily institucí ↗</a>}</div>
-<p>{hasCounts ? "Počet doložených vysílání se zástupcem organizace v tomto období. Více zástupců ve stejném vysílání počítáme jednou. Ukazatele zachycují hodnocení instituce ke konci období." :
+<p>{catalogueCounts ? "U každé instituce uvádíme počet spárovaných termínů, ve kterých host vystoupil jako její zástupce. Reprízy se započítávají." : hasCounts ? "Počet doložených vysílání se zástupcem organizace v tomto období. Více zástupců ve stejném vysílání počítáme jednou. Ukazatele zachycují hodnocení instituce ke konci období." :
 "Výběr výzkumných a profesních organizací s odkazy na jejich práci a vystoupení v archivu ČRo."}</p>
 <ul class="organizations">{organizations.map(row => <li><div class="org-name"><a href={row.href}>{row.name}</a>
-{hasCounts && <small>{number(row.count)} doložených vysílání</small>}</div><InstitutionMarks id={row.id}/></li>)}</ul>
+{(hasCounts || catalogueCounts) && <small>{number(row.count)} {catalogueCounts ? "spárovaných termínů" : "doložených vysílání"}</small>}</div><InstitutionMarks id={row.id}/></li>)}</ul>
 </section>
 {(directories.length > 0 || !data.broadcasts.length) && <section class="breakdown"><h2>Pořady a redaktoři</h2>
 {directories.length ? <div class="directory-grid">
@@ -80,23 +109,18 @@ const examples = data.institutions.map(profile => profile.example)
 <><p>Ověřené odkazy na pořady ve sledovaném období. Profily redaktorů se zobrazí po ověření moderovaných vysílání.</p>
 <ul class="source-list">{examples.map(example=><li><a href={example.url}>{example.show} · {example.topic} ↗</a><small>{dateText(example.date)}</small></li>)}</ul></>}
 </section>}</>}
-{(!station || summary.voices.length > 0) && <section><h2>{view.kind==="journalist"?"Hosté v pořadech":"Doložené hlasy"}</h2>
+{((!station && !catalogueShow) || summary.voices.length > 0) && <section><h2>{view.kind==="journalist"?"Hosté v pořadech":"Doložené hlasy"}</h2>
 {summary.voices.length ? <ol class="rank">{summary.voices.map(([p,seconds])=><li><a href={entityUrl(p)}>{name(p)}</a>
 <meter aria-label="Podíl započteného času" value={seconds} max={summary.seconds||1}></meter><b>{number(seconds/60)} min</b></li>)}</ol> : <p>Pro toto období zatím chybí doložené příspěvky.</p>}
 </section>}
-{programmeAirtime.length > 0 && <section><h2>Vysílání s ověřenou minutáží</h2>
-<p>Soupis z posledního zpracovaného měsíce · {dateText(data.first)} – {dateText(data.last)}.</p>
-<div class="tablebox"><table><thead><tr><th>Vysílání</th><th>Odhad minut</th><th>Zdroj</th></tr></thead>
-<tbody>{programmeAirtime.map(r=><tr><th>{timeText(r.start)}</th><td>{number(r.minutes)}</td>
-<td><a href={r.recording}>Nahrávka ↗</a> · <a href={r.schedule}>Program ↗</a></td></tr>)}</tbody></table></div></section>}
 {Boolean(view.recordings?.length) && <section><h2>Ověřené nahrávky pořadu</h2>
-<p>Soupis obsahuje pouze termíny spárované s konkrétní nahrávkou v tomto 90denním okně.</p>
+<p>Termíny pořadu spárované s konkrétní nahrávkou v tomto 90denním okně. Soupis zahrnuje všechny role.</p>
 <ul class="source-list">{view.recordings.map(ep=><li><a href={ep.source}>{ep.topic} ↗</a>
 <small>{ep.slots.length} termínů · <a href={ep.slots[0].source}>Program ČRo z {dateText(ep.slots[0].start)} ↗</a></small></li>)}</ul></section>}
 {view.commentary && <section><h2>Vlastní redakční komentáře</h2><Credits rows={view.commentary}/></section>}
 <details><summary>Filtrovat podle role · {filters[filter]}</summary><nav aria-label="Role ve vysílání" class="filters">
 {Object.entries(filters).map(([key,label]) => <a href={viewUrl(slug,key)} aria-current={filter===key?"page":undefined}>{label}</a>)}</nav></details>
-{!selected.credits.length && !audit && <p>Pro tento výběr chybějí zveřejněné údaje o jednotlivých vystoupeních.</p>}
+{!selected.credits.length && !audit && !catalogueShow && <p>Pro tento výběr chybějí zveřejněné údaje o jednotlivých vystoupeních.</p>}
 <section class="evidence"><div class="sectionHeading"><h2>Podklady k indexu</h2><a href="/metodika/">Metodika ↗</a></div>
 {axes.map(axis => <details id={"detail-"+axis}><summary>{axisName[axis]} · rozložení minut a zdroje</summary>
 {audit ? <div>
@@ -107,8 +131,11 @@ const examples = data.institutions.map(profile => profile.example)
 <dt>Minuty po případném schválení všech současných návrhů</dt><dd>{number(audit.includingProposals[axis].scoredMinutes)} min</dd>
 <dt>Do hranice 60 % by potom zbývalo</dt><dd>{number(audit.includingProposals[axis].missingMinutes)} min</dd></dl>
 <details><summary>Rozpis podle pořadů</summary><div class="tablebox"><table><thead><tr><th>Pořad</th><th>Různí hosté</th><th>Vysílání s externí účastí</th><th>Odhad minut</th></tr></thead><tbody>
-{Object.entries(audit.shows).map(([show,row])=><tr><th>{show}</th><td>{row.guests}</td><td>{row.airings}</td><td>{number(row.minutes)}</td></tr>)}
-</tbody></table></div></details></div> : <><Distribution axis={axis} m={summary.axes[axis].time} episodes={summary.axes[axis].episode}/>
+{Object.entries(audit.shows).map(([show,row])=><tr><th><a href={showPaths.get(show) + "#minutaz"}>{show}</a></th><td>{row.guests}</td><td>{row.airings}</td><td>{number(row.minutes)}</td></tr>)}
+</tbody></table></div></details></div> : catalogueShow && !selected.credits.length ? <p>
+  Pro 90denní index pořadu ve výběru „{filters[filter]}“ chybí veřejný rozpis přidělených minut podle hodnocení na této ose.
+  {showSample && <a href="#minutaz">Počty hostů a minuty ve zpracovaném vzorku</a>}
+</p> : <><Distribution axis={axis} m={summary.axes[axis].time} episodes={summary.axes[axis].episode}/>
 {[-2,-1,0,1,2,"unknown"].map(bin=>{
 const rows=selected.credits.filter(r=>bin==="unknown"?r.axes[axis].score===null:r.axes[axis].score===bin);
 return <details id={axis+"-bin-"+bin}><summary>{bin==="unknown"?"Bez skóre":"Skóre "+signed(Number(bin))} · {rows.length}</summary><Credits rows={rows}/></details>})}</>}
@@ -126,6 +153,7 @@ return <details id={axis+"-bin-"+bin}><summary>{bin==="unknown"?"Bez skóre":"Sk
 </script>
 </Layout>
 <style>
-.index-heading{margin:0 0 1.7rem}.index-heading h1{font-size:clamp(2.65rem,6vw,4.8rem);line-height:1;margin:.35rem 0 .75rem}.index-heading p:last-child{color:var(--muted);max-width:none}.index-heading strong{white-space:nowrap;font-size:.9rem;font-weight:550}.instrument-grid,.directory-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}.instrument{border-radius:.45rem;background:#fffdf8;border:1px solid #ccd0c6;padding:1.1rem clamp(1.1rem,2.4vw,2rem) .95rem;box-shadow:0 2px 4px #192e2110}.instrument-title,.poles,.organizations li{display:flex;align-items:center;justify-content:space-between;gap:.75rem}.instrument-title h2,.breakdown h2,.evidence h2{font-size:clamp(1.6rem,3vw,2rem);margin:0}.instrument-title a,.sectionHeading>a{font-size:.84rem}.gauge-link{display:block;margin:1rem 0 .3rem}.reading{text-align:center;font:600 clamp(1.2rem,3vw,2rem) var(--serif);font-variant-numeric:tabular-nums}.reading a{color:inherit;text-decoration:none}.reading a:hover{text-decoration:underline}.poles{border-top:1px solid #e2e3da;padding-top:.7rem;margin-top:.7rem;font-size:.82rem;color:var(--muted)}.poles span:last-child{text-align:right}.organizations,.directory-grid ul,.source-list{padding:0;list-style:none}.organizations li,.source-list li{padding:1rem 0;border-bottom:1px solid var(--line)}.org-name small,.source-list small{display:block;margin-top:.15rem}.org-name a{font-weight:600}.breakdown>p{color:var(--muted);margin-top:.8rem}.directory-grid li{margin:.5rem 0}.evidence>details{padding:.45rem 0}.evidence>details>summary{font-weight:650}.breakdown h3{margin-top:1rem}
+.coverage-overview{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin:1.4rem 0;padding:1rem 0;border-block:1px solid var(--line)}.coverage-overview dt{color:var(--muted);font-size:.89rem}.coverage-overview dd{margin:.25rem 0 0;font:500 clamp(1.65rem,3.1vw,2.7rem)/1.15 var(--serif);font-variant-numeric:tabular-nums}.coverage-overview a{text-decoration-thickness:1px;text-decoration-color:var(--line)}@media(max-width:42rem){.coverage-overview{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.gauge-coverage{text-align:center;color:var(--muted);font-size:.9rem;margin:.35rem auto}.index-heading{margin:0 0 1.7rem}.index-heading h1{font-size:clamp(2.65rem,6vw,4.8rem);line-height:1;margin:.35rem 0 .75rem}.index-heading p:last-child{color:var(--muted);max-width:none}.index-heading strong{white-space:nowrap;font-size:.9rem;font-weight:550}.instrument-grid,.directory-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}.instrument{border-radius:.45rem;background:#fffdf8;border:1px solid #ccd0c6;padding:1.1rem clamp(1.1rem,2.4vw,2rem) .95rem;box-shadow:0 2px 4px #192e2110}.instrument-title,.poles,.organizations li{display:flex;align-items:center;justify-content:space-between;gap:.75rem}.instrument-title h2,.breakdown h2,.evidence h2{font-size:clamp(1.6rem,3vw,2rem);margin:0}.instrument-title a,.sectionHeading>a{font-size:.84rem}.gauge-link{display:block;margin:1rem 0 .3rem}.reading{text-align:center;font:600 clamp(1.2rem,3vw,2rem) var(--serif);font-variant-numeric:tabular-nums}.reading a{color:inherit;text-decoration:none}.reading a:hover{text-decoration:underline}.poles{border-top:1px solid #e2e3da;padding-top:.7rem;margin-top:.7rem;font-size:.82rem;color:var(--muted)}.poles span:last-child{text-align:right}.organizations,.directory-grid ul,.source-list{padding:0;list-style:none}.organizations li,.source-list li{padding:1rem 0;border-bottom:1px solid var(--line)}.org-name small,.source-list small{display:block;margin-top:.15rem}.org-name a{font-weight:600}.breakdown>p{color:var(--muted);margin-top:.8rem}.directory-grid li{margin:.5rem 0}.evidence>details{padding:.45rem 0}.evidence>details>summary{font-weight:650}.breakdown h3{margin-top:1rem}
 @media(max-width:42rem){.instrument-grid,.directory-grid{grid-template-columns:1fr;gap:.75rem}.organizations li{align-items:flex-start;flex-direction:column}.gauge-link{margin:.65rem auto 0;width:min(100%,15rem)}.index-heading strong{display:block;margin-top:.3rem}}
 </style>

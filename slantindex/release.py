@@ -1,6 +1,5 @@
 """Build a single public read model from an immutable SQLite read transaction."""
 import argparse
-import csv
 from contextlib import closing
 from datetime import date, datetime, timedelta
 from fractions import Fraction
@@ -12,11 +11,13 @@ import unicodedata
 import re
 
 from .analysis import contributions, publication_reasons, public_measure, summarize, window_rows
-from .archive import connect, dates, snapshot
-from .broadcasts import RECORDING_HOSTS, observed_broadcasts, observed_excerpts, observed_station_cues
+from .archive import archive_day, connect, dates, snapshot
+from .broadcasts import observed_broadcasts, observed_excerpts, observed_station_cues
+from .research_window import public_airtime, programme_inventory
 from .demo import demo_pack
 from .editorial import AXES, FILTERS, catalog, import_pack, require
-from .schedule import PRAGUE, STATION, day_bounds, source_url
+from .schedule_evidence import additional_schedules, reviewed_schedules
+from .schedule import PRAGUE, STATION, covered_seconds, day_bounds, source_url, timestamp
 
 ROOT = Path(__file__).resolve().parents[1]
 RESEARCH = ROOT / "data/research"
@@ -28,18 +29,7 @@ def observed_days(directory):
     result = {}
     for path in sorted(directory.glob("????-??.json")):
         for key, row in json.loads(path.read_text()).items():
-            day = date.fromisoformat(key)
-            require(isinstance(row, dict) and row.get("source") == source_url(day),
-                    f"Unverified archive source for {key}; refresh this month from ČRo")
-            values = row.get("counts", [])
-            require(key[:7] == path.stem and len(values)==5 and all(type(n) is int and n>=0 for n in values),
-                    "Invalid monthly archive")
-            slots, repeats, unknown, missing, seconds = values
-            start,end = day_bounds(day)
-            require(seconds <= end-start and repeats+unknown<=slots and missing<=slots,"Invalid archive counts")
-            result[key] = dict(date=key, available=True, source=row["source"],
-                               secondsInDay=end-start, slots=slots, repeatSlots=repeats,
-                               unknownRepeatSlots=unknown, missingShowId=missing, coveredSeconds=seconds)
+            result[key] = archive_day(path.stem, key, row)
     return result
 
 
@@ -93,30 +83,6 @@ def institutions(research_dir):
     return profiles
 
 
-def public_airtime(audit, research_dir):
-    if not audit:
-        return []
-    timings = []
-    seen = set()
-    path = research_dir / "airtime" / (audit["last"] + ".csv")
-    with path.open() as file:
-        for row in csv.DictReader(file):
-            start = datetime.fromisoformat(row["start"])
-            day = start.astimezone(PRAGUE).date()
-            require(start.utcoffset() is not None and audit["first"] <= str(day) <= audit["last"] and
-                    row["schedule_source"] == source_url(day), "Invalid broadcast day or source")
-            url = urlsplit(row["episode_source"])
-            minutes = float(row["external_minutes"])
-            require(url.scheme == "https" and url.netloc in RECORDING_HOSTS and
-                    row["airing"] not in seen and minutes >= 0, "Invalid broadcast evidence")
-            seen.add(row["airing"])
-            timings.append(dict(show=row["show"], start=row["start"], end=row["end"], minutes=minutes,
-                                recording=row["episode_source"], schedule=row["schedule_source"]))
-    require(abs(sum(row["minutes"] for row in timings) - audit["minutes"]) < 0.01,
-            "Broadcast minutes disagree with the research window")
-    return timings
-
-
 def check_publication(db, approvals):
     """An editor must approve every current revision for both rendered pages and bulk JSON."""
     for row in db.execute("""SELECT kind,id,digest FROM current_record
@@ -143,6 +109,7 @@ def build(db, last, mode, monthly, *, approvals=None, research_dir=RESEARCH):
         records = catalog(db)
         dates_db = db.execute("SELECT min(day),max(day) FROM schedule_day").fetchone()
         archive = observed_days(monthly) if mode=="observed" else {}
+        monthly_archive = dict(archive)
         if dates_db[0]:
             for day in snapshot(db,date.fromisoformat(dates_db[0]),date.fromisoformat(dates_db[1]))["days"]:
                 if day["available"]:
@@ -151,14 +118,25 @@ def build(db, last, mode, monthly, *, approvals=None, research_dir=RESEARCH):
                     archive[day["date"]] = day
         if mode=="demo":
             # Each day in this controlled fixture is known. The schedule contains only fixture broadcasts.
-            for day in dates(last-timedelta(days=119),last):
-                key = str(day)
-                items=[a for a in records["airing"].values() if a["start"][:10]==key]
-                start,end=day_bounds(day)
-                archive[key]=dict(date=key,available=True,source="#doklad-model",slots=len(items),
-                                  repeatSlots=sum(a["kind"]=="repeat" for a in items),
-                                  unknownRepeatSlots=0,missingShowId=0,secondsInDay=end-start,
-                                  coveredSeconds=sum(int((datetime.fromisoformat(a["end"])-datetime.fromisoformat(a["start"])).total_seconds()) for a in items))
+            slots = [(timestamp(a["start"]), timestamp(a["end"]), a["kind"])
+                     for a in records["airing"].values() if a["station"] == STATION]
+            for day in dates(last - timedelta(days=119), last):
+                lower, upper = day_bounds(day)
+                starts = [kind for start, _, kind in slots if lower <= start < upper]
+                archive[str(day)] = dict(
+                    date=str(day), available=True, source="#doklad-model", slots=len(starts),
+                    repeatSlots=starts.count("repeat"), unknownRepeatSlots=starts.count("unknown"),
+                    missingShowId=0, secondsInDay=upper - lower,
+                    coveredSeconds=covered_seconds([(a, b) for a, b, _ in slots], lower, upper),
+                )
+    projections = {}
+    if mode == "observed" and not collection:
+        projections = reviewed_schedules(research_dir, first, last, monthly_archive,
+                                         include_outside=str(last) == max(archive, default=None))
+        # A newer import or an accepted correction takes precedence over a published projection.
+        projections = {key: item for key, item in projections.items()
+                       if key not in archive or archive[key] == item["schedule"]}
+        archive.update({key: item["schedule"] for key, item in projections.items() if str(first) <= key <= str(last)})
     rows = contributions(records,STATION)
     lower,upper = day_bounds(first)[0],day_bounds(last)[1]
     history_start = max(last-timedelta(days=730-1),min([first]+[date.fromisoformat(k) for k in archive if k <= str(last)]))
@@ -259,6 +237,11 @@ def build(db, last, mode, monthly, *, approvals=None, research_dir=RESEARCH):
         public["assessment"][key] = entry
     public["episode"]={k:dict(v,appearances={p:{f:a.get(f) for f in ("roles","capacity","represents","source","passage")}
         for p,a in v["appearances"].items()}) for k,v in public["episode"].items()}
+    # Existing approvals cover credited totals. Only the fictional example exposes individual segment boundaries.
+    if mode == "demo":
+        for key, air in public["airing"].items():
+            air["segments"] = [{field: segment[field] for field in ("start", "end", "people", "complete", "estimated")}
+                               for segment in records["airing"][key]["segments"]]
     # Display the organization's own source in the directory, independently of editorial decisions.
     position_sources = []
     if mode == "observed":
@@ -267,8 +250,15 @@ def build(db, last, mode, monthly, *, approvals=None, research_dir=RESEARCH):
                 evidence = item["evidence"]
                 position_sources.append(dict(organization=item["organization"], axis=item["axis"],
                                              **{k: evidence[k] for k in ("date", "quote", "url", "locator")}))
+    airtime = public_airtime(research_window, research_dir, observed)
+    schedule_entries = {key: item["entries"] for key, item in projections.items() if str(first) <= key <= str(last)} or None
+    extra_days = additional_schedules(research_dir, projections, first, last)
+    full_evidence = schedule_entries if schedule_entries and len(schedule_entries) == len(available) else None
     return dict(version=1,mode=mode,station=STATION,first=str(first),last=str(last),days=month_days,
-                positionSources=position_sources, airtime=public_airtime(research_window, research_dir),
+                positionSources=position_sources, airtime=airtime,
+                scheduleEntries=schedule_entries,
+                **({"additionalSchedules": extra_days} if extra_days else {}),
+                programmeInventory=programme_inventory(research_window, research_dir, observed, airtime, full_evidence),
                 researchWindow=research_window, emptyTrends=empty_trends,
                 archive=list(sorted((d for d in archive.values() if d["date"]<=str(last)),key=lambda d:d["date"])),
                 recovered=len(available),slots=sum(d["slots"] for d in available) if available else None,
