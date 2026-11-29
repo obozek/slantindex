@@ -23,6 +23,9 @@ export function GET() {
       airings: data.broadcasts.reduce((count, episode) => count + episode.slots.length, 0),
     },
     archiveClips: {editions: clipLists.length, links: clipSources.length, recordings: new Set(clipSources).size},
+    clipCredits: Object.fromEntries((["capacity", "author", "reader"] as const).map(kind => [
+      kind, clipLists.flat().filter(clip => clip.creditCues?.some(cue => cue.kind === kind)).length
+    ])),
     interviewCues: {airings: cueSets.length, interviews: cueSets.reduce((n, cues) => n + cues.windows.length, 0)},
     excerpts: {recordings: data.excerpts.length, segments: data.excerpts.reduce((n, r) => n + r.segments.length, 0)},
     auditedSample: audit ? {

@@ -41,10 +41,44 @@ def interview_cues(block, credit_source):
     return {"audio": audio["url"], "sha256": audio["sha256"], "windows": windows}
 
 
+def clip_credits(record, directory, bundles):
+    """Join the on-air announcement to its specific edition and standalone clip."""
+    name = record["clipCreditFile"]
+    require(isinstance(name, str) and Path(name).name == name and name.endswith(".json"), "Invalid clip credit file")
+    if name not in bundles:
+        bundle = json.loads((directory / name).read_text())
+        editions = {e["source"]: e for e in bundle["editions"]}
+        require(len(editions) == len(bundle["editions"]), "Duplicate edition in clip evidence")
+        bundles[name] = (bundle["show"], editions)
+    show, editions = bundles[name]
+    edition = editions.get(record["source"])
+    require(show == record["show"] and edition and edition["date"] == record["date"], "Mismatched clip edition")
+    audio = checked_audio(edition["audio"])
+    result = {}
+    for clip in edition["clips"]:
+        credit = clip.get("onAirCredit", {})
+        cues = []
+        if "capacityCue" in credit:
+            cues.append(("capacity", credit["capacityCue"]))
+        if "speaker" in credit:
+            require(isinstance(credit["speaker"], str) and credit["speaker"].strip()
+                    and credit["speakerCues"], "Missing speaker evidence")
+            kind = "author" if credit["speaker"] == clip["author"] else "reader"
+            cues.extend((kind, window) for window in credit["speakerCues"])
+        for _, window in cues:
+            require(isinstance(window, list) and len(window) == 2 and all(type(t) is int for t in window)
+                    and 0 <= window[0] < window[1], "Invalid clip credit window")
+        require(clip["source"] not in result, "Duplicate clip credit")
+        result[clip["source"]] = [{"kind": kind, "window": window} for kind, window in cues]
+    require(set(result) == {c["source"] for c in record["clips"]}, "Clip list differs from credit evidence")
+    return audio, result
+
+
 def observed_broadcasts(directory, first, last):
     episodes = {}
     seen_slots = set()
     cue_files = {}
+    credit_files = {}
     for path in sorted(directory.glob("*.json")):
         for record in json.loads(path.read_text()):
             url = record["source"]
@@ -75,6 +109,11 @@ def observed_broadcasts(directory, first, last):
                             "Invalid archived clip")
                     clips.append({k: clip[k] for k in ("topic", "source", "archiveSeconds")})
                 require(len({c["source"] for c in clips}) == len(clips), "Duplicate archived clip")
+                if "clipCreditFile" in record:
+                    audio, evidence = clip_credits(record, directory.parent / "airtime", credit_files)
+                    meta["creditAudio"] = audio
+                    for clip in clips:
+                        clip["creditCues"] = evidence[clip["source"]]
                 meta["clips"] = clips
             if "creditSource" in record:
                 credit_url = urlsplit(record["creditSource"])

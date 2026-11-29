@@ -3,6 +3,14 @@ import InstitutionMarks from "../components/InstitutionMarks.astro";
 import Layout from "../components/Layout.astro";
 import {axisName, data, dateText, number, timeText} from "../lib/data";
 import {anchor, organizations, shows, slotCount} from "../lib/broadcasts";
+const creditLabels = {author:"Autor u mikrofonu", reader:"Předčítající", capacity:"Představení role"};
+type CreditCue = {kind:keyof typeof creditLabels; window:[number,number]};
+function creditLinks(cues: CreditCue[]) {
+  const byTime = Map.groupBy(cues, cue => cue.window.join(","));
+  return Array.from(byTime, ([fragment, group]) => ({
+    fragment, label: group.map(c => creditLabels[c.kind]).join(" · "), window: group[0].window
+  })).sort((a, b) => a.window[0] - b.window[0]);
+}
 const cueTime = (s:number) => Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
 const segmentNames = {interview:"Rozhovor", sequential_interview:"Rozhovor", joint_interview:"Společný rozhovor", correspondent_report:"Vstup zpravodaje"};
 const profiles = new Map(data.institutions.map(profile => [profile.name, profile]));
@@ -22,7 +30,8 @@ const episodeId = (ep: typeof data.broadcasts[number]) => "dil-" + ep.slots[0].i
 <p><a href={ep.source}>Nahrávka ČRo ↗</a> · Archiv zveřejněn {dateText(ep.date)}. {ep.listedGuestCount !== undefined && <>Počet hostů podle ČRo je {ep.listedGuestCount}. </>}{ep.creditSource && <a href={ep.creditSource}>Hosté a jejich role podle ČRo ↗</a>}</p>
 {ep.organizations.length > 0 && <p>Doložené organizace: {ep.organizations.map((name, i) => <>{i > 0 && ", "}<a href={"#org-"+anchor(name)}>{name}</a></>)}.</p>}
 {ep.clips && ep.clips.length > 0 && <><p><strong>Samostatně dostupné komentáře</strong><br/>Čas označuje délku souboru v archivu. Od délky příspěvku v konkrétním vysílání se může lišit.</p>
-<ul>{ep.clips.map(clip => <li><a href={clip.source}>{clip.topic} ↗</a> · {Math.floor(clip.archiveSeconds / 60)}:{String(clip.archiveSeconds % 60).padStart(2, "0")}</li>)}</ul></>}
+<ul>{ep.clips.map(clip => <li><a href={clip.source}>{clip.topic} ↗</a> · {Math.floor(clip.archiveSeconds / 60)}:{String(clip.archiveSeconds % 60).padStart(2, "0")}
+{ep.creditAudio && creditLinks(clip.creditCues ?? []).map(c => <> · <a href={ep.creditAudio!.url + "#t=" + c.fragment}>{c.label} {cueTime(c.window[0])}–{cueTime(c.window[1])}</a></>)}</li>)}</ul></>}
 <ul data-airings>{ep.slots.map(slot => <li><a href={slot.source}>{timeText(slot.start)} · denní program ↗</a>{slot.repeat && " · označeno jako repríza"}
 {slot.interviewCues && <><p>Rozhovory v archivní nahrávce</p><ol>{slot.interviewCues.windows.map(pair =>
   <li>{(["intro", "exit"] as const).map((key, i) => <>{i > 0 && " · "}<a href={slot.interviewCues!.audio + "#t=" + pair[key].join(",")}>{key === "intro" ? "Představení" : "Rozloučení"} {cueTime(pair[key][0])}–{cueTime(pair[key][1])}</a></>)}</li>

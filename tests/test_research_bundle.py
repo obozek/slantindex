@@ -6,11 +6,28 @@ from datetime import date
 from pathlib import Path
 
 from slantindex.archive import connect
-from slantindex.broadcasts import observed_excerpts
+from slantindex.broadcasts import clip_credits, observed_excerpts
 from slantindex.release import ROOT, build
 
 
 class ResearchBundleTests(unittest.TestCase):
+    def test_clip_credit_uses_the_edition_and_preserves_distinct_readers(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "credits.json"
+            audio = {"url": "https://croaod.cz/test.mp3", "sha256": "a" * 64}
+            clip = {"source": "clip", "author": "Private author", "onAirCredit": {
+                "speaker": "Private reader", "speakerCues": [[3, 8], [81, 87]], "capacityCue": [3, 8]}}
+            edition = {"date": "2026-11-05", "source": "edition", "audio": audio, "clips": [clip]}
+            path.write_text(json.dumps({"show": "Fixture", "editions": [edition]}))
+            record = dict(edition, show="Fixture", clipCreditFile=path.name)
+            public_audio, cues = clip_credits(record, path.parent, {})
+            self.assertEqual(public_audio, audio)
+            self.assertEqual([c["kind"] for c in cues["clip"]], ["capacity", "reader", "reader"])
+            self.assertNotIn("Private", json.dumps(cues))
+            record["date"] = "2026-11-06"
+            with self.assertRaisesRegex(ValueError, "Mismatched clip edition"):
+                clip_credits(record, path.parent, {})
+
     def test_partial_recordings_stay_separate_and_private_fields_are_excluded(self):
         with tempfile.TemporaryDirectory() as folder:
             directory = Path(folder)
