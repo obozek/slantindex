@@ -27,7 +27,7 @@ type Records = {
 };
 type InstitutionProfile = {verification?:{first:string; last:string; text:string; source:string}; id:string; name:string; kind:string; description:string; about:string;
   finding:string; publication:string; example:{date:string; show:string; topic:string; url:string}};
-export type Broadcast = {show:string; date:string; topic:string; source:string; creditSource?:string; listedGuestCount?:number; creditAudio?:{url:string;sha256:string}; clips?:{topic:string;source:string;archiveSeconds:number;creditCues?:{kind:"author"|"reader"|"capacity";window:[number,number]}[]}[]; organizations:string[];
+export type Broadcast = {show:string; date:string; topic:string; source:string; creditSource?:string; listedGuestCount?:number; creditAudio?:{url:string;sha256:string}; clips?:{topic:string;source:string;archiveSeconds:number;editionWindows?:[number,number][];creditCues?:{kind:"author"|"reader"|"capacity";window:[number,number]}[]}[]; organizations:string[];
   slots:{id:number;start:string;end:string;repeat:boolean;source:string;
     interviewCues?:{audio:string;sha256:string;windows:{intro:[number,number];exit:[number,number]}[]}}[]};
 export type Excerpt = {show:string; date:string; source:string; slotId:number; start:string; schedule:string;

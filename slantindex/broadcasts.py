@@ -1,6 +1,7 @@
 """Read reviewed episode matches and select the scheduled slots in a release window."""
 from datetime import date, datetime
 import json
+import math
 from pathlib import Path
 import re
 from urllib.parse import urlsplit
@@ -69,7 +70,19 @@ def clip_credits(record, directory, bundles):
             require(isinstance(window, list) and len(window) == 2 and all(type(t) is int for t in window)
                     and 0 <= window[0] < window[1], "Invalid clip credit window")
         require(clip["source"] not in result, "Duplicate clip credit")
-        result[clip["source"]] = [{"kind": kind, "window": window} for kind, window in cues]
+        bounds = [i["edition"] for i in clip.get("intervals", [])]
+        for window in bounds:
+            require(isinstance(window, list) and len(window) == 2
+                    and all(type(t) in (int, float) and math.isfinite(t) for t in window)
+                    and 0 <= window[0] < window[1], "Invalid matched edition window")
+        windows = []
+        for a, b in sorted(bounds):
+            if windows and a <= windows[-1][1]:
+                windows[-1][1] = max(windows[-1][1], b)
+            else:
+                windows.append([a, b])
+        result[clip["source"]] = dict(creditCues=[{"kind": kind, "window": w} for kind, w in cues],
+                                      editionWindows=windows)
     require(set(result) == {c["source"] for c in record["clips"]}, "Clip list differs from credit evidence")
     return audio, result
 
@@ -113,7 +126,7 @@ def observed_broadcasts(directory, first, last):
                     audio, evidence = clip_credits(record, directory.parent / "airtime", credit_files)
                     meta["creditAudio"] = audio
                     for clip in clips:
-                        clip["creditCues"] = evidence[clip["source"]]
+                        clip.update(evidence[clip["source"]])
                 meta["clips"] = clips
             if "creditSource" in record:
                 credit_url = urlsplit(record["creditSource"])

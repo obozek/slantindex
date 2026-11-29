@@ -49,3 +49,11 @@ Supply a complete, reviewed snapshot. Keep its immutable version or checksum wit
 Short archive recordings matched inside a show use `excerpts[]` in the public JSON. The show directory links each introduction and farewell to the archived audio. For verification, each record includes the scheduled slot ID, official schedule, clip and aircheck URL and SHA-256. SQLite exposes those records in `excerpt` and their listening windows in `excerpt_segment`. In `/summary.json`, `excerpts.recordings` counts clips and `excerpts.segments` counts bounded contributions. A joint interview contributes one segment. The inner verified interval (`core_seconds`) can include questions. The matched-episode totals and credited minutes are calculated separately.
 
 For separately archived commentaries, `broadcasts[].creditAudio` identifies the complete edition. Each clip’s `creditCues` points to announcements in that edition. A `capacity` window introduces the author’s professional role. An `author` or `reader` window identifies the author speaking or another person reading the text. `summary.json` counts edition–clip pairs once per role under `clipCredits`. SQLite provides the individual windows and recording hashes in `clip_credit`.
+
+`editionWindows` gives disjoint confirmed audio intervals in seconds from the start of `creditAudio`. SQLite exposes the same intervals in `clip_interval`. Each window links to the original edition from the show directory. Gaps remain unmeasured.
+
+To reproduce the measured commentary coverage of repeated broadcasts, run the following command with the published research bundle and its matching public SQLite. The JSON result contains confirmed seconds on the archive edition’s time axis for each airing. Add `--details` for the individual clips. Add `--aircheck-dir PATH` to check the hashes of local hour recordings saved as `<slotId>.mp3`.
+
+```sh
+python3 scripts/check_commentary_repeats.py --research-dir "$RESEARCH" --sqlite site/dist/slantindex.sqlite "$RESEARCH/airtime/nazory-a-argumenty-reprizy-2026-11.json"
+```

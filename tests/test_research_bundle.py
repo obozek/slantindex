@@ -15,14 +15,17 @@ class ResearchBundleTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / "credits.json"
             audio = {"url": "https://croaod.cz/test.mp3", "sha256": "a" * 64}
-            clip = {"source": "clip", "author": "Private author", "onAirCredit": {
+            clip = {"source": "clip", "author": "Private author",
+                    "intervals": [{"edition": [113.4, 115]}, {"edition": [100, 114]}, {"edition": [117, 120]}],
+                    "onAirCredit": {
                 "speaker": "Private reader", "speakerCues": [[3, 8], [81, 87]], "capacityCue": [3, 8]}}
             edition = {"date": "2026-11-05", "source": "edition", "audio": audio, "clips": [clip]}
             path.write_text(json.dumps({"show": "Fixture", "editions": [edition]}))
             record = dict(edition, show="Fixture", clipCreditFile=path.name)
             public_audio, cues = clip_credits(record, path.parent, {})
             self.assertEqual(public_audio, audio)
-            self.assertEqual([c["kind"] for c in cues["clip"]], ["capacity", "reader", "reader"])
+            self.assertEqual([c["kind"] for c in cues["clip"]["creditCues"]], ["capacity", "reader", "reader"])
+            self.assertEqual(cues["clip"]["editionWindows"], [[100, 115], [117, 120]])
             self.assertNotIn("Private", json.dumps(cues))
             record["date"] = "2026-11-06"
             with self.assertRaisesRegex(ValueError, "Mismatched clip edition"):

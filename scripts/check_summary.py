@@ -58,6 +58,10 @@ def check(root):
         assert summary["interviewCues"] == {"airings": len({cue[0] for cue in cues}), "interviews": len(cues)}
         archive_clips = [(ep["source"], c["source"], c["topic"], c["archiveSeconds"])
                          for ep in release["broadcasts"] for c in ep.get("clips", [])]
+        clip_intervals = [(ep["source"], c["source"], *w) for ep in release["broadcasts"]
+                          for c in ep.get("clips", []) for w in c.get("editionWindows", [])]
+        assert sorted(clip_intervals) == db.execute(
+            "SELECT * FROM clip_interval ORDER BY recording,source,start_second").fetchall()
         credit_rows = [(ep["source"], c["source"], i, cue["kind"], *cue["window"], ep["creditAudio"]["url"],
                         ep["creditAudio"]["sha256"]) for ep in release["broadcasts"] for c in ep.get("clips", [])
                        for i, cue in enumerate(c.get("creditCues", []), 1)]
