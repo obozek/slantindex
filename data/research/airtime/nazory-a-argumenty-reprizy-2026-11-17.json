@@ -1,0 +1,152 @@
+{
+  "commentaryFile": "nazory-a-argumenty-audio-2026-11-17.json",
+  "show": "Názory a argumenty",
+  "method": "Archivní vydání z 17. listopadu proti hodinovému vysílání v každé ze čtyř plánovaných repríz. Výstupy scripts/compare_audio.py vydani.mp3 hodina.mp3 --scan --summary-json 0.55 s otisky zdrojů. Pro reprodukci použijte scripts/check_commentary_repeats.py z PR #2. Výpočet ponechá shody v trvání aspoň 24 s se stabilním posunem; pro jednotlivý komentář vyžaduje překryv nejméně osmi sekund s jeho již ověřenými hranicemi ve vydání. Záporná kontrola samostatných komentářů proti hodině jiného dne je v odkazovaném commentaryFile.",
+  "editions": [
+    {
+      "source": "https://www.mujrozhlas.cz/nazory-argumenty/poslechnete-si-vsechny-uterni-komentare-s-petrem-schwarzem-3685262",
+      "recording": {
+        "url": "https://croaod.cz/download/25951461-e90e-48f0-a66f-f31928ab65ff.mp3",
+        "sha256": "593696ae277ba44bb456b630ac6d392f0f409e54d0763be4ac02e108d87d09d9"
+      },
+      "airings": [
+        {
+          "slotId": 21382915,
+          "scheduledStart": "2026-11-17T18:33:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/17/18.mp3",
+            "sha256": "716ec16393217abca8aaf25ebaf90aa72a5d582fea4ec0d64743f05d6e31162a"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 191,
+            "matchedProbes": 191,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 1523,
+                "aircheckStart": 2044.1,
+                "aircheckEnd": 3567.1,
+                "offsetSeconds": 2044.1,
+                "probes": 191,
+                "minSimilarity": 0.788
+              }
+            ]
+          }
+        },
+        {
+          "slotId": 21382931,
+          "scheduledStart": "2026-11-17T23:04:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/17/23.mp3",
+            "sha256": "43457172b2c4c3de560094ed693c33defd0a02afd9db7677f7c899b16367ba10"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 191,
+            "matchedProbes": 191,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 24,
+                "aircheckStart": 329.0,
+                "aircheckEnd": 353.0,
+                "offsetSeconds": 329.0,
+                "probes": 3,
+                "minSimilarity": 0.572
+              },
+              {
+                "referenceStart": 24,
+                "referenceEnd": 32,
+                "aircheckStart": 1851.7,
+                "aircheckEnd": 1859.7,
+                "offsetSeconds": 1827.7,
+                "probes": 1,
+                "minSimilarity": 0.696
+              },
+              {
+                "referenceStart": 32,
+                "referenceEnd": 1523,
+                "aircheckStart": 361.0,
+                "aircheckEnd": 1852.0,
+                "offsetSeconds": 329.0,
+                "probes": 187,
+                "minSimilarity": 0.561
+              }
+            ]
+          }
+        },
+        {
+          "slotId": 21382946,
+          "scheduledStart": "2026-11-18T02:33:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/18/02.mp3",
+            "sha256": "89b0561852b285ef2d56d996ecbbd41ca996e8f298acb78aa10b5eb10d2a9689"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 191,
+            "matchedProbes": 191,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 1523,
+                "aircheckStart": 2017.7,
+                "aircheckEnd": 3540.7,
+                "offsetSeconds": 2017.7,
+                "probes": 191,
+                "minSimilarity": 0.884
+              }
+            ]
+          }
+        },
+        {
+          "slotId": 21382955,
+          "scheduledStart": "2026-11-18T05:30:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/18/05.mp3",
+            "sha256": "a342a3ec4a9b5aa0a8e8aad19d8ea6fef4758a4384a9834e1abf4bcdacc66516"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 191,
+            "matchedProbes": 190,
+            "intervals": [
+              {
+                "referenceStart": 8,
+                "referenceEnd": 24,
+                "aircheckStart": 1902.6,
+                "aircheckEnd": 1918.6,
+                "offsetSeconds": 1894.6,
+                "probes": 2,
+                "minSimilarity": 0.58
+              },
+              {
+                "referenceStart": 24,
+                "referenceEnd": 32,
+                "aircheckStart": 1882.7,
+                "aircheckEnd": 1890.7,
+                "offsetSeconds": 1858.7,
+                "probes": 1,
+                "minSimilarity": 0.827
+              },
+              {
+                "referenceStart": 32,
+                "referenceEnd": 1523,
+                "aircheckStart": 1926.6,
+                "aircheckEnd": 3417.6,
+                "offsetSeconds": 1894.6,
+                "probes": 187,
+                "minSimilarity": 0.582
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

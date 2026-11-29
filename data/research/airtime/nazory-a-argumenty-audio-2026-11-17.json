@@ -1,0 +1,348 @@
+{
+  "show": "Názory a argumenty",
+  "station": "cro-plus",
+  "method": "Každý samostatný klip byl pomocí scripts/compare_audio.py klip.mp3 cil.mp3 --scan porovnán zvlášť s vydáním, se 12. hodinou ČRo Plus a s kontrolní 12. hodinou 27. listopadu. Z osmivteřinových sond uchováváme společné sekvence s podobností alespoň 0,45 v obou měřeních, rozpětím posunů nejvýše 0,2 s a vzdáleností první a poslední sondy nejméně 16 s. Časy edition a hour jsou relativní k příslušným souborům. Kapacitu a mluvčího určujeme podle ohlášení. U nesouladu témat uvádíme obě znění a poslechové okno samotného obsahu.",
+  "authorRoles": {
+    "Luboš Palata": {
+      "role": "external_commentator",
+      "source": "https://informace.rozhlas.cz/lubos-palata-5003319"
+    },
+    "Karel Hvížďala": {
+      "role": "external_commentator",
+      "source": "https://informace.rozhlas.cz/karel-hvizdala-5003322"
+    },
+    "Ondřej Konrád": {
+      "role": "station_commentator",
+      "source": "https://croaod.cz/download/25951461-e90e-48f0-a66f-f31928ab65ff.mp3#t=1094,1099"
+    }
+  },
+  "editions": [
+    {
+      "date": "2026-11-17",
+      "source": "https://www.mujrozhlas.cz/nazory-argumenty/poslechnete-si-vsechny-uterni-komentare-s-petrem-schwarzem-3685262",
+      "editionPage": "https://plus.rozhlas.cz/poslechnete-si-vsechny-uterni-komentare-s-petrem-schwarzem-9657009",
+      "audio": {
+        "url": "https://croaod.cz/download/25951461-e90e-48f0-a66f-f31928ab65ff.mp3",
+        "sha256": "593696ae277ba44bb456b630ac6d392f0f409e54d0763be4ac02e108d87d09d9"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/17/12.mp3",
+        "sha256": "e44a6b790364fd01af7ce9ccb7edb68eec8e0a27a91570267bb6bd304cc4f5b1"
+      },
+      "clips": [
+        {
+          "source": "https://plus.rozhlas.cz/lukas-jelinek-sedmatricet-let-po-listopadu-vzpominejme-i-na-co-se-nepovedlo-9657001",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/20a20fdaf4f3e96d1dd5179a1049ad2e.mp3",
+            "sha256": "4e95f9d7e4d712e79990651e6d8fcac0eefe65830461bc47d56535474068efa7"
+          },
+          "author": "Lukáš Jelínek",
+          "lastAnchor": 229,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                237
+              ],
+              "edition": [
+                72.1,
+                309.1
+              ],
+              "hour": [
+                2097.9,
+                2334.9
+              ],
+              "probes": 30,
+              "minSimilarity": 0.64
+            }
+          ],
+          "onAirCredit": {
+            "capacity": "politolog",
+            "capacityCue": [
+              68,
+              73
+            ]
+          },
+          "differentDayControl": {
+            "aircheck": {
+              "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/12.mp3",
+              "sha256": "21c16af4ffaf0f9833dfba08eaa27fb3687d420e0b481d8ff050ca30478aaad0"
+            },
+            "probes": 30,
+            "matchedProbes": 0,
+            "threshold": 0.45
+          }
+        },
+        {
+          "source": "https://plus.rozhlas.cz/jiri-leschtina-vladni-koalice-znovu-spleta-bic-na-neziskovky-9657039",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/d29dd0a266e485b89baf2e669d47a632.mp3",
+            "sha256": "ef10b0071da61afba9e85e446c5df6f4b5d3f0d29a95ba2ba8ff825a1ac7a3e9"
+          },
+          "author": "Jiří Leschtina",
+          "lastAnchor": 216,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                224
+              ],
+              "edition": [
+                332.4,
+                556.4
+              ],
+              "hour": [
+                2358.1,
+                2582.1
+              ],
+              "probes": 28,
+              "minSimilarity": 0.662
+            }
+          ],
+          "onAirCredit": {
+            "capacity": "publicista",
+            "capacityCue": [
+              329,
+              333
+            ],
+            "speaker": "Jiří Leschtina",
+            "speakerCues": [
+              [
+                329,
+                333
+              ]
+            ]
+          },
+          "differentDayControl": {
+            "aircheck": {
+              "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/12.mp3",
+              "sha256": "21c16af4ffaf0f9833dfba08eaa27fb3687d420e0b481d8ff050ca30478aaad0"
+            },
+            "probes": 28,
+            "matchedProbes": 0,
+            "threshold": 0.45
+          }
+        },
+        {
+          "source": "https://plus.rozhlas.cz/lubos-palata-v-cesko-nemeckem-diskusnim-foru-mel-zaznit-i-hlas-afd-a-ceske-spd-9657041",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/ec87faf50d48c53008be8475608f55f2.mp3",
+            "sha256": "9393e4636e6fdcf93d7ba3e5ac203268b5d41fc672f2d681eb21834620eeb638"
+          },
+          "author": "Luboš Palata",
+          "lastAnchor": 208,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                152
+              ],
+              "edition": [
+                574.6,
+                726.6
+              ],
+              "hour": [
+                2600.4,
+                2752.4
+              ],
+              "probes": 19,
+              "minSimilarity": 0.703
+            },
+            {
+              "clip": [
+                160,
+                216
+              ],
+              "edition": [
+                726.6,
+                782.5
+              ],
+              "hour": [
+                2752.3,
+                2808.3
+              ],
+              "probes": 7,
+              "minSimilarity": 0.567
+            }
+          ],
+          "onAirCredit": {
+            "capacity": "evropský editor Deníku",
+            "capacityCue": [
+              569,
+              574
+            ]
+          },
+          "differentDayControl": {
+            "aircheck": {
+              "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/12.mp3",
+              "sha256": "21c16af4ffaf0f9833dfba08eaa27fb3687d420e0b481d8ff050ca30478aaad0"
+            },
+            "probes": 27,
+            "matchedProbes": 0,
+            "threshold": 0.45
+          }
+        },
+        {
+          "source": "https://plus.rozhlas.cz/karel-hvizdala-rozptylene-casti-jana-zabrany-9657046",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/d91ab40206fd10c79a9cf80a318ea702.mp3",
+            "sha256": "17f38021ae621d6a40c18a4cad5dcd8b86561ec5a0f0c15e483bf56d0911fa69"
+          },
+          "author": "Karel Hvížďala",
+          "lastAnchor": 260,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                268
+              ],
+              "edition": [
+                812.2,
+                1080.2
+              ],
+              "hour": [
+                2838.0,
+                3106.0
+              ],
+              "probes": 34,
+              "minSimilarity": 0.786
+            }
+          ],
+          "onAirCredit": {
+            "capacity": "spisovatel a publicista",
+            "capacityCue": [
+              806,
+              813
+            ]
+          },
+          "differentDayControl": {
+            "aircheck": {
+              "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/12.mp3",
+              "sha256": "21c16af4ffaf0f9833dfba08eaa27fb3687d420e0b481d8ff050ca30478aaad0"
+            },
+            "probes": 34,
+            "matchedProbes": 0,
+            "threshold": 0.45
+          },
+          "announcementConflict": {
+            "announcedTopic": "Humor ve veřejnoprávní televizi",
+            "introCue": [
+              800,
+              813
+            ],
+            "outroCue": [
+              1080,
+              1085
+            ],
+            "recordedTopic": "Rozptýlené části Jana Zábrany",
+            "contentCue": [
+              812,
+              849
+            ],
+            "note": "Moderátor téma humoru uvádí před příspěvkem i po něm. Přehraný komentář začíná vzpomínkou na věznění rodičů Jana Zábrany a zabývá se jeho zápisky. Zvuk souhlasí s MP3 na kanonické stránce o Zábranovi. Autor textu je uveden shodně, hlas předčítajícího samostatně neurčujeme."
+          }
+        },
+        {
+          "source": "https://plus.rozhlas.cz/ondrej-konrad-stary-dobry-novy-bond-9657011",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/6047b792f40bf3b4861b9fb7af2572b6.mp3",
+            "sha256": "686dc38f975f51a1571c5179533fef378a81c69a3440c8815b2abf26c38184fb"
+          },
+          "author": "Ondřej Konrád",
+          "lastAnchor": 189,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                197
+              ],
+              "edition": [
+                1098.2,
+                1295.2
+              ],
+              "hour": [
+                3124.0,
+                3321.0
+              ],
+              "probes": 25,
+              "minSimilarity": 0.54
+            }
+          ],
+          "onAirCredit": {
+            "capacity": "komentátor Českého rozhlasu",
+            "capacityCue": [
+              1094,
+              1099
+            ],
+            "speaker": "Ondřej Konrád",
+            "speakerCues": [
+              [
+                1094,
+                1099
+              ]
+            ]
+          },
+          "differentDayControl": {
+            "aircheck": {
+              "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/12.mp3",
+              "sha256": "21c16af4ffaf0f9833dfba08eaa27fb3687d420e0b481d8ff050ca30478aaad0"
+            },
+            "probes": 25,
+            "matchedProbes": 0,
+            "threshold": 0.45
+          }
+        },
+        {
+          "source": "https://plus.rozhlas.cz/iva-pekarkova-jeste-ze-na-nas-nepada-kolektivni-vina-9657055",
+          "audio": {
+            "url": "https://portal.rozhlas.cz/sites/default/files/audios/2d3bebd159cff4e2fea6d6395081f47c.mp3",
+            "sha256": "c4c3919deaa56243f769322a95088d5b229d8252e64c0e518fd1f5f7045b89ae"
+          },
+          "author": "Iva Pekárková",
+          "lastAnchor": 187,
+          "intervals": [
+            {
+              "clip": [
+                0,
+                195
+              ],
+              "edition": [
+                1313.3,
+                1508.3
+              ],
+              "hour": [
+                3339.1,
+                3534.0
+              ],
+              "probes": 25,
+              "minSimilarity": 0.571
+            }
+          ],
+          "onAirCredit": {
+            "capacity": "spisovatelka a publicistka žijící v Londýně",
+            "capacityCue": [
+              1308,
+              1314
+            ]
+          },
+          "differentDayControl": {
+            "aircheck": {
+              "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/12.mp3",
+              "sha256": "21c16af4ffaf0f9833dfba08eaa27fb3687d420e0b481d8ff050ca30478aaad0"
+            },
+            "probes": 25,
+            "matchedProbes": 0,
+            "threshold": 0.45
+          }
+        }
+      ],
+      "slotId": 21382882,
+      "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/17/plus.json",
+      "presenter": "Petr Schwarz",
+      "presenterCue": [
+        18,
+        23
+      ]
+    }
+  ]
+}

@@ -182,6 +182,15 @@ Při sestavení stejného měsíce z PR #2 použijte cestu k datovému adresář
 python3 scripts/check_commentary_repeats.py --research-dir "$RESEARCH" --sqlite site/dist/slantindex.sqlite "$RESEARCH/airtime/nazory-a-argumenty-reprizy-2026-11.json" --details
 ```
 
+### Sváteční vydání 17. listopadu
+
+V poledním vydání moderovaném Petrem Schwarzem jsme ověřili šest samostatných komentářů. U všech zároveň souhlasí zvuk klipu, vydání a hodinové nahrávky Plusu. Z 169 sond prošlo 168. Při hledání ve stejné hodině z 27. listopadu neprošla žádná. Společné úseky měří **22 min 8,9 s**. Jelínkův příspěvek se objevuje také ve vydání z 21. listopadu. Spolu s deseti vydáními popsanými výše tak veřejný katalog obsahuje **57 vazeb na 55 různých klipů v 11 vydáních**. [Vydání Českého rozhlasu](https://plus.rozhlas.cz/poslechnete-si-vsechny-uterni-komentare-s-petrem-schwarzem-9657009) · [Intervaly, profesní role, kontroly a odkazy na zvuk](../data/research/airtime/nazory-a-argumenty-audio-2026-11-17.json)
+
+U komentáře Karla Hvížďaly se rozcházejí ohlášení a odvysílaný obsah. Moderátor v čase 13:20–13:33 ohlásí humor ve veřejnoprávní televizi a na konci se k tématu vrátí. Od 13:32 však zaznívá text o věznění rodičů Jana Zábrany a o jeho zápiscích. Všech 34 sond odpovídá archivnímu klipu *Rozptýlené části Jana Zábrany*. V katalogu je veden tento klip. Jiřího Leschtinu moderátor uvádí u mikrofonu, Ondřeje Konráda jako komentátora Českého rozhlasu. [Ohlášení a začátek Hvížďalova příspěvku](https://croaod.cz/download/25951461-e90e-48f0-a66f-f31928ab65ff.mp3#t=800,849) · [Samostatná nahrávka](https://plus.rozhlas.cz/karel-hvizdala-rozptylene-casti-jana-zabrany-9657046)
+
+Všech šest komentářů prošlo i ve všech čtyřech plánovaných reprízách, celkem 24 ověřených dvojic termín–příspěvek. Sjednocená shoda uvnitř doložených hranic činí za samotné reprízy **1 h 28 min 35,6 s**. Pro zopakování výpočtu použijte s veřejnou SQLite skript `scripts/check_commentary_repeats.py` a soubor níže. [Čtyři vysílací termíny a měření](../data/research/airtime/nazory-a-argumenty-reprizy-2026-11-17.json)
+
+
 ## Rozhovory Ranního Plusu
 
 U devíti klipů z 16.–27. listopadu jsme ověřili účast 14 jmenovaných lidí podle doprovodných článků a popisků přehrávače ČRo. Zvuk každého klipu jsme porovnali s hodinovým záznamem Plusu. Pět klipů s jediným hostem uvedeným v původním soupisu se shoduje s hodinami Plusu po celých doložených 43 minut a 40 sekund. Podrobná kontrola odhalila v těchto klipech šest samostatných rozhovorů s externími hosty. Od konce představení do začátku rozloučení mají dohromady **33 minut a 37 sekund** včetně otázek.
