@@ -1,7 +1,7 @@
 {
   "show": "Odpolední Plus",
   "station": "ČRo Plus",
-  "method": "Stránka zveřejněná 10. listopadu obsahuje nahrávku Odpoledního Plusu. Moderátorka na začátku mluví o Neděli vzpomínek. Téma je v nedělním programu 8. listopadu. scripts/compare_audio.py klip.mp3 hodina.mp3 --scan --summary-json 0.55 našel shodu ve všech 66 sondách se stejným posunem v 15. hodině Plusu. V pondělní hodině se shoduje pouze osm sekund z úvodu před představením hostky. Poslechová okna v segments počítáme od začátku archivního MP3, délku úseku včetně otázek od konce představení do začátku rozloučení.",
+  "method": "Příspěvky z nedělního Odpoledního Plusu vyhledané v archivu iROZHLAS. U Miroslavy Paškové vyšel článek o dva dny později, téma je v nedělním programu a v nahrávce zazní Neděle vzpomínek. U Ondřeje Klípy článek vyšel téhož dne ve 20:27. Pro oba klipy porovnal scripts/compare_audio.py klip.mp3 hodina.mp3 --scan --summary-json 0.55 všechny osmivteřinové sondy s nedělní a pondělní hodinou. Okna segments jsou v čase archivního klipu. Měřený úsek zahrnuje otázky od konce představení k začátku rozloučení.",
   "recordings": [
     {
       "date": "2026-11-08",
@@ -79,6 +79,74 @@
             "minSimilarity": 0.653
           }
         ]
+      }
+    },
+    {
+      "date": "2026-11-08",
+      "articleDate": "2026-11-08",
+      "source": "https://www.irozhlas.cz/zpravy-svet/utok-v-krakove-se-podoba-strelbe-na-filozoficke-fakulte-spis-nez-breivikovi_2611082027_bod",
+      "recording": {
+        "url": "https://www.irozhlas.cz/sites/default/files/audios/db024ce77304541a2f2021476b4c5741.mp3",
+        "sha256": "3ab2138831e2b4cbf66d95b89738bfc56bec58ceb7e84adea0aeaa0f653491ac"
+      },
+      "archiveSeconds": 307,
+      "segments": [
+        {
+          "kind": "interview",
+          "participants": [
+            {
+              "name": "Ondřej Klípa",
+              "capacity": "Institut mezinárodních studií FSV UK",
+              "editorialRole": "external_guest"
+            }
+          ],
+          "introCue": [
+            19,
+            27
+          ],
+          "exitCue": [
+            297,
+            307
+          ],
+          "matchedCoreSeconds": 270
+        }
+      ],
+      "airchecks": [
+        {
+          "kind": "full_clip",
+          "slotId": 21381940,
+          "scheduledStart": "2026-11-08T18:10:00+01:00",
+          "scheduledEnd": "2026-11-08T18:30:00+01:00",
+          "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/08/plus.json",
+          "url": "https://croaod.cz/download/audiolog/plus/2026/11/08/18.mp3",
+          "sha256": "6ba792e6acdf607b3548aa4f461d9b7adc5ac729c1ec714c7c593b1a0b7df351",
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 39,
+            "matchedProbes": 39,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 307,
+                "aircheckStart": 1387.5,
+                "aircheckEnd": 1694.5,
+                "offsetSeconds": 1387.5,
+                "probes": 39,
+                "minSimilarity": 0.724
+              }
+            ]
+          }
+        }
+      ],
+      "differentDayControl": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/09/18.mp3",
+        "sha256": "9f4fbd5c3169cbb8da1ba9d7d4d280d0b42f7783982e76be8e8e466680b7f53a",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 39,
+        "matchedProbes": 0,
+        "intervals": []
       }
     }
   ]

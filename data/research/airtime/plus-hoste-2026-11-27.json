@@ -56,7 +56,8 @@
           ],
           "note": "Po samostatném představení obou hostů následují střídavé otázky pro oba. Na konci jmenuje oba a společně se loučí. Délka tohoto úseku zahrnuje moderaci. Rozdělení konkrétních replik není změřeno."
         }
-      ]
+      ],
+      "appearanceTimebase": "station_hour"
     },
     {
       "show": "Hlavní zprávy – rozhovory a komentáře",
@@ -266,7 +267,8 @@
           ],
           "roleSource": "https://www.irozhlas.cz/tereza-chlubna-5343735"
         }
-      ]
+      ],
+      "appearanceTimebase": "station_hour"
     },
     {
       "show": "Odpolední Plus",
@@ -334,7 +336,8 @@
           "roleSource": "https://radiozurnal.rozhlas.cz/jiri-kordik-5981993",
           "appearanceNote": "Po rozloučení předává moderátorka slovo zprávám. Konec tohoto vstupu leží přibližně 79 sekund po plánovaném konci Odpoledního Plusu."
         }
-      ]
+      ],
+      "appearanceTimebase": "station_hour"
     },
     {
       "show": "Odpolední Plus",
@@ -479,7 +482,8 @@
           ],
           "roleSource": "https://www.irozhlas.cz/node/8973915"
         }
-      ]
+      ],
+      "appearanceTimebase": "station_hour"
     }
   ]
 }

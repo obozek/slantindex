@@ -75,7 +75,8 @@
           "coreSeconds": 279,
           "roleSource": "https://www.c4ss.cz/lide/interni-vyzkumni-pracovnici/oldrich-bures/"
         }
-      ]
+      ],
+      "appearanceTimebase": "station_hour"
     }
   ]
 }
