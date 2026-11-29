@@ -57,3 +57,5 @@ To reproduce the measured commentary coverage of repeated broadcasts, run the fo
 ```sh
 python3 scripts/check_commentary_repeats.py --research-dir "$RESEARCH" --sqlite site/dist/slantindex.sqlite "$RESEARCH/airtime/nazory-a-argumenty-reprizy-2026-11.json"
 ```
+
+Each excerpt segment exposes the measured parts of its interview core on the station-hour recording in `aircheckWindows` and SQLite table `excerpt_aircheck_interval`. The show directory links to the first confirmed second. When the archive joins two scheduled hours, the segment can override the excerpt’s default with its own `aircheck` URL, SHA-256, slot ID and scheduled start. Each SQLite interval includes its source hour. `coreSeconds` counts the union on the archive time axis.

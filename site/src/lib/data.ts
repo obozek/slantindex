@@ -33,7 +33,7 @@ export type Broadcast = {show:string; date:string; topic:string; source:string; 
 export type Excerpt = {show:string; date:string; source:string; slotId:number; start:string; schedule:string;
   audio:{url:string;sha256:string}; aircheck:{url:string;sha256:string}; segments:{
     kind:"interview"|"sequential_interview"|"joint_interview"|"correspondent_report";
-    intro:[number,number];exit:[number,number];coreSeconds:number}[]};
+    intro:[number,number];exit:[number,number];coreSeconds:number;aircheckWindows?:[number,number][];aircheck?:{url:string;sha256:string;slotId:number;start:string}}[]};
 type Coverage = {scoredMinutes:number; scoredGuests:number; firstAppearances:number; coverage:number|null; missingMinutes:number};
 type ResearchWindow = {organizationMinutes:Record<string,number>;first:string; last:string; minutes:number; guests:number; airings:number; episodes:number;
   shows:Record<string,{minutes:number; guests:number; episodes:number; airings:number}>;

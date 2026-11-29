@@ -37,7 +37,8 @@ class ResearchBundleTests(unittest.TestCase):
             day = date(2026, 11, 5)
             clip = {"url": "https://portal.rozhlas.cz/clip.mp3", "sha256": "a" * 64}
             air = {"kind": "full_clip", "audioMatch": {"intervals": [
-                {"referenceStart": 3, "referenceEnd": 40}, {"referenceStart": 39, "referenceEnd": 70}]}, "slotId": 47, "scheduledStart": "2026-11-05T08:10:00+01:00",
+                {"referenceStart": 3, "referenceEnd": 40, "aircheckStart": 501.2, "aircheckEnd": 538.2},
+                {"referenceStart": 39, "referenceEnd": 70, "aircheckStart": 799.3, "aircheckEnd": 830.3}]}, "slotId": 47, "scheduledStart": "2026-11-05T08:10:00+01:00",
                    "url": "https://croaod.cz/hour.mp3", "sha256": "b" * 64,
                    "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/05/plus.json"}
             segment = {"kind": "joint_interview", "introCue": [1, 6], "exitCue": [60, 67],
@@ -48,10 +49,24 @@ class ResearchBundleTests(unittest.TestCase):
             bundle = {"station": "ČRo Plus", "show": "Fixture show", "recordings": [row]}
             path.write_text(json.dumps(bundle))
             result, = observed_excerpts(directory, day, day)
-            self.assertEqual(result["segments"], [dict(kind="joint_interview", intro=[1, 6], exit=[60, 67], coreSeconds=54)])
+            self.assertEqual(result["segments"], [dict(kind="joint_interview", intro=[1, 6], exit=[60, 67], coreSeconds=54,
+                                                       aircheckWindows=[[504.2, 538.2], [799.3, 820.3]])])
             self.assertEqual(result["aircheck"]["sha256"], "b" * 64)
             self.assertNotIn("Private fixture", json.dumps(result))
             self.assertFalse(observed_excerpts(directory, date(2026, 11, 6), date(2026, 11, 7)))
+            second = dict(air, kind="additional_part", slotId=48, scheduledStart="2026-11-05T09:10:00+01:00",
+                          url="https://croaod.cz/next-hour.mp3", sha256="c" * 64)
+            row["airchecks"].append(second)
+            segment["aircheckSlotId"] = 48
+            path.write_text(json.dumps(bundle))
+            result, = observed_excerpts(directory, day, day)
+            self.assertEqual(result["segments"][0]["aircheck"]["slotId"], 48)
+            self.assertEqual(result["segments"][0]["aircheck"]["sha256"], "c" * 64)
+            segment["aircheckSlotId"] = 49
+            path.write_text(json.dumps(bundle))
+            with self.assertRaisesRegex(ValueError, "Unknown excerpt segment aircheck"):
+                observed_excerpts(directory, day, day)
+            del segment["aircheckSlotId"]
             segment["matchedCoreSeconds"] += 1
             path.write_text(json.dumps(bundle))
             with self.assertRaisesRegex(ValueError, "verified excerpt duration"):

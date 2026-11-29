@@ -12,6 +12,7 @@ function creditLinks(cues: CreditCue[]) {
   })).sort((a, b) => a.window[0] - b.window[0]);
 }
 const cueTime = (s:number) => Math.floor(s / 60) + ":" + String(Math.floor(s) % 60).padStart(2, "0") + (Number.isInteger(s) ? "" : "," + Math.round((s % 1) * 10));
+const stationHour = new Intl.DateTimeFormat("cs-CZ", {hour:"2-digit", timeZone:"Europe/Prague"});
 const segmentNames = {interview:"Rozhovor", sequential_interview:"Rozhovor", joint_interview:"Společný rozhovor", correspondent_report:"Vstup zpravodaje"};
 const profiles = new Map(data.institutions.map(profile => [profile.name, profile]));
 const subjects = new Map(Object.values(data.records.entity).filter(e => e.type !== "person").map(e => [e.name, e.id]));
@@ -44,7 +45,7 @@ const episodeId = (ep: typeof data.broadcasts[number]) => "dil-" + ep.slots[0].i
 <p>Každou ukázku jsme porovnali s hodinovým záznamem stanice. Minutáž zachycuje ověřený úsek mezi představením a rozloučením včetně otázek moderátora. Tyto ukázky vedeme mimo součet celých pořadů.</p>
 {data.excerpts.map(clip => <details><summary>{clip.show} · plánovaný začátek {timeText(clip.start)}</summary>
 <p><a href={clip.source}>Archivní klip ČRo</a> · <a href={clip.schedule}>Denní program</a> · <a href={clip.aircheck.url}>Hodinový záznam</a></p>
-<ol>{clip.segments.map(s => <li>{segmentNames[s.kind]} · {cueTime(s.coreSeconds)} · <a href={clip.audio.url + "#t=" + s.intro.join(",")}>Představení {cueTime(s.intro[0])}</a> · <a href={clip.audio.url + "#t=" + s.exit.join(",")}>Rozloučení {cueTime(s.exit[0])}</a></li>)}</ol>
+<ol>{clip.segments.map(s => <li>{segmentNames[s.kind]} · {cueTime(s.coreSeconds)} · <a href={clip.audio.url + "#t=" + s.intro.join(",")}>Představení {cueTime(s.intro[0])}</a> · <a href={clip.audio.url + "#t=" + s.exit.join(",")}>Rozloučení {cueTime(s.exit[0])}</a>{!!s.aircheckWindows?.length && <> · <a href={(s.aircheck ?? clip.aircheck).url + "#t=" + s.aircheckWindows[0][0]}>Hodina {stationHour.format(new Date(s.aircheck?.start ?? clip.start))} h · od {cueTime(s.aircheckWindows[0][0])}</a></>}</li>)}</ol>
 </details>)}</section>}
 {organizations.length > 0 && <section id="organizace"><h2>Organizace ve vybraných pořadech</h2>
 <p>Počítáme organizaci uvedenou u vystupujícího hosta jednou za vysílací termín. Samotná zmínka v debatě se nezapočítává. Počty popisují pouze zde uvedené pořady.</p>

@@ -50,6 +50,12 @@ def check(root):
                     for e in release["excerpts"] for i, s in enumerate(e["segments"], 1)]
         assert sorted(excerpt_rows) == db.execute("SELECT * FROM excerpt ORDER BY source").fetchall()
         assert sorted(segments) == db.execute("SELECT * FROM excerpt_segment ORDER BY excerpt, ordinal").fetchall()
+        windows = [(e["source"], i, a, b, s.get("aircheck", {}).get("slotId", e["slotId"]),
+                    s.get("aircheck", e["aircheck"])["url"], s.get("aircheck", e["aircheck"])["sha256"])
+                   for e in release["excerpts"]
+                   for i, s in enumerate(e["segments"], 1) for a, b in s.get("aircheckWindows", [])]
+        assert sorted(windows) == db.execute(
+            "SELECT * FROM excerpt_aircheck_interval ORDER BY excerpt,segment,start_second").fetchall()
         assert summary["excerpts"] == {"recordings": len(excerpt_rows), "segments": len(segments)}
         cues = [(slot["id"], i, slot["interviewCues"]["audio"], slot["interviewCues"]["sha256"],
                  *pair["intro"], *pair["exit"]) for ep in release["broadcasts"] for slot in ep["slots"]

@@ -166,6 +166,28 @@ def observed_broadcasts(directory, first, last):
     return sorted(result, key=lambda ep: ep["slots"][-1]["start"], reverse=True)
 
 
+def excerpt_aircheck_windows(matches, start, end):
+    """Project only measured parts of the archive core onto the station recording."""
+    windows = []
+    for match in matches:
+        if "aircheckStart" not in match:
+            continue
+        a, b = match["referenceStart"], match["referenceEnd"]
+        target, finish = match["aircheckStart"], match["aircheckEnd"]
+        require(all(type(t) in (int, float) and math.isfinite(t) and t >= 0 for t in (target, finish))
+                and abs((finish - target) - (b - a)) < 1e-6, "Invalid aircheck interval")
+        left, right = max(a, start), min(b, end)
+        if left < right:
+            windows.append([round(target + left - a, 1), round(target + right - a, 1)])
+    merged = []
+    for left, right in sorted(windows):
+        if merged and left <= merged[-1][1]:
+            merged[-1][1] = max(right, merged[-1][1])
+        else:
+            merged.append([left, right])
+    return merged
+
+
 def observed_excerpts(directory, first, last):
     """Publish listening windows for partial shows outside the matched recording catalog."""
     excerpts = {}
@@ -177,21 +199,29 @@ def observed_excerpts(directory, first, last):
             day = date.fromisoformat(row["date"])
             if not first <= day <= last:
                 continue
-            primary = [air for air in row["airchecks"] if air["kind"] == "full_clip"]
+            primary = [air for air in row["airchecks"] if air["kind"] in {"full_clip", "primary_part"}]
             require(len(primary) == 1, "Expected one primary excerpt aircheck")
             air = primary[0]
-            require(type(air["slotId"]) is int and air["slotId"] > 0
-                    and datetime.fromtimestamp(timestamp(air["scheduledStart"]), PRAGUE).date() == day
-                    and air["scheduleSource"] == source_url(day), "Invalid excerpt schedule")
+            stations = {}
+            for part in [air] + [item for item in row["airchecks"] if item["kind"] == "additional_part"]:
+                slot = part["slotId"]
+                require(type(slot) is int and slot > 0 and slot not in stations
+                        and datetime.fromisoformat(part["scheduledStart"]).astimezone(PRAGUE).date() == day
+                        and part["scheduleSource"] == source_url(day), "Invalid excerpt schedule")
+                stations[slot] = part
             source = urlsplit(row["source"])
             require(source.scheme == "https" and source.netloc in RECORDING_HOSTS
                     and row["source"] not in excerpts, "Duplicate or invalid excerpt source")
             require(type(row["archiveSeconds"]) is int and row["archiveSeconds"] > 0, "Invalid excerpt duration")
-            intervals = sorted((i["referenceStart"], i["referenceEnd"]) for i in air["audioMatch"]["intervals"])
-            require(all(type(a) is int and type(b) is int and 0 <= a < b <= row["archiveSeconds"]
-                        for a, b in intervals), "Invalid reference interval")
             segments = []
             for segment in row["segments"]:
+                slot = segment.get("aircheckSlotId", air["slotId"])
+                require(slot in stations, "Unknown excerpt segment aircheck")
+                part = stations[slot]
+                matches = part["audioMatch"]["intervals"]
+                intervals = sorted((i["referenceStart"], i["referenceEnd"]) for i in matches)
+                require(all(type(a) is int and type(b) is int and 0 <= a < b <= row["archiveSeconds"]
+                            for a, b in intervals), "Invalid reference interval")
                 kind = segment["kind"]
                 require(kind in {"interview", "joint_interview", "sequential_interview", "correspondent_report"},
                         "Unknown excerpt segment kind")
@@ -206,7 +236,11 @@ def observed_excerpts(directory, first, last):
                 require(exit_cue[1] <= row["archiveSeconds"] and seconds > 0
                         and type(segment["matchedCoreSeconds"]) is int and seconds == segment["matchedCoreSeconds"], "Invalid verified excerpt duration")
                 require(not segments or segments[-1]["exit"][0] <= intro[1], "Overlapping excerpt cores")
-                segments.append(dict(kind=kind, intro=intro, exit=exit_cue, coreSeconds=seconds))
+                windows = excerpt_aircheck_windows(matches, intro[1], exit_cue[0])
+                segments.append(dict(kind=kind, intro=intro, exit=exit_cue, coreSeconds=seconds,
+                                     aircheckWindows=windows))
+                if part is not air:
+                    segments[-1]["aircheck"] = dict(**checked_audio(part), slotId=slot, start=part["scheduledStart"])
             require(segments, "Missing excerpt segments")
             excerpts[row["source"]] = dict(show=bundle["show"], date=row["date"], source=row["source"],
                                            slotId=air["slotId"], start=air["scheduledStart"], schedule=air["scheduleSource"],
