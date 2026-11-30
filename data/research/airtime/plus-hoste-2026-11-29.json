@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-29",
+  "station": "cro-plus",
+  "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/29/plus.json",
+  "method": "V každém hodinovém záznamu vymezují introCue a exitCue okna představení a rozloučení v sekundách od začátku souboru. Hranice v celých sekundách vycházejí ze strojového přepisu. Mezi okny mohou zaznít otázky moderátorky i vložené citace dalších osob.",
+  "blocks": [
+    {
+      "show": "Odpolední Plus",
+      "slotId": 21384166,
+      "scheduledStart": "2026-11-29T15:07:00+01:00",
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/29/15.mp3",
+        "sha256": "4df1da8b2a5507121598e53dd789e00ceb63cc93c90f3acc5d6daa8b69e0cb93"
+      },
+      "appearanceTimebase": "station_hour",
+      "appearances": [
+        {
+          "name": "Michal Uhl",
+          "introducedAs": "ředitel Domu zahraniční spolupráce",
+          "appearance": "external_interview",
+          "introCue": [
+            438,
+            445
+          ],
+          "exitCue": [
+            771,
+            780
+          ],
+          "roleSource": "https://www.dzs.cz/kontakt/vedeni-dzs"
+        }
+      ]
+    },
+    {
+      "show": "Odpolední Plus",
+      "slotId": 21384170,
+      "scheduledStart": "2026-11-29T16:07:00+01:00",
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/29/16.mp3",
+        "sha256": "87fc6411888f1bd9e4dd397e5c40a453559055858747e2db15cf4790d979b998"
+      },
+      "appearanceTimebase": "station_hour",
+      "appearances": [
+        {
+          "name": "Jana Karasová",
+          "introducedAs": "blízkovýchodní zpravodajka Českého rozhlasu v Ammánu",
+          "appearance": "station_correspondent",
+          "introCue": [
+            435,
+            445
+          ],
+          "exitCue": [
+            732,
+            743
+          ],
+          "roleSource": "https://www.irozhlas.cz/jana-karasova-8143996"
+        }
+      ]
+    },
+    {
+      "show": "Odpolední Plus",
+      "slotId": 21384174,
+      "scheduledStart": "2026-11-29T17:05:00+01:00",
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/29/17.mp3",
+        "sha256": "dfcd3296d342baf30d39cfa91fdce3956a13a6f05238ce779cdd5d4288ac29df"
+      },
+      "appearanceTimebase": "station_hour",
+      "appearances": [
+        {
+          "name": "Adéla Burešová",
+          "introducedAs": "reportérka domácí redakce Českého rozhlasu",
+          "appearance": "station_reporter",
+          "introCue": [
+            417,
+            425
+          ],
+          "exitCue": [
+            616,
+            625
+          ],
+          "roleSource": "https://www.irozhlas.cz/adela-buresova-8174071"
+        }
+      ]
+    },
+    {
+      "show": "Odpolední Plus",
+      "slotId": 21384178,
+      "scheduledStart": "2026-11-29T18:10:00+01:00",
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/29/18.mp3",
+        "sha256": "ccccb42547d2c17dcbc0c66965d1c2908acc60543bc5a86425c5c6f56e782281"
+      },
+      "appearanceTimebase": "station_hour",
+      "appearances": [
+        {
+          "name": "Pavel Novák",
+          "introducedAs": "zvláštní zpravodaj Českého rozhlasu v Madridu",
+          "appearance": "station_correspondent",
+          "introCue": [
+            681,
+            688
+          ],
+          "exitCue": [
+            942,
+            950
+          ],
+          "roleSource": "https://informace.rozhlas.cz/pavel-novak-5003460"
+        }
+      ]
+    }
+  ]
+}

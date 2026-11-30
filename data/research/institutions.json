@@ -655,5 +655,26 @@
       "text": "Moderátorka Odpoledního Plusu představila Michala Uhla jako ředitele Domu zahraniční spolupráce a ptala se ho na podporu z programu Erasmus+ v roce 2027. Představení začíná přibližně v čase 07:18 od začátku hodinového záznamu.",
       "source": "https://croaod.cz/download/audiolog/plus/2026/11/29/15.mp3#t=435"
     }
+  },
+  {
+    "id": "gulag-cz",
+    "name": "Gulag.cz",
+    "kind": "Spolek pro výzkum a dokumentaci sovětských represí",
+    "description": "Gulag.cz dokumentuje pozůstatky sovětských pracovních táborů a příběhy lidí, kteří jimi prošli. Výsledky expedic zpřístupňuje veřejnosti.",
+    "about": "https://gulag.cz/cs/o-nas",
+    "finding": "Ve virtuálním muzeu lze projít rekonstrukci tábora a porovnat ji s mapami, dochovanými předměty a svědectvími vězňů.",
+    "publication": "https://gulag.cz/cs/projekty/gulag-online",
+    "example": {
+      "date": "2026-02-27",
+      "show": "Na Východ!",
+      "topic": "Štěpán Černoušek o stopách sovětských represí ve střední Asii",
+      "url": "https://plus.rozhlas.cz/stredni-asie-jak-se-sovetsky-orient-vyporadava-s-temnou-minulosti-politickych-9598005"
+    },
+    "verification": {
+      "first": "2026-11-29",
+      "last": "2026-11-29",
+      "text": "V Odpoledním Plusu moderátorka představila Štěpána Černouška jako předsedu a zakladatele Gulag.cz. Po zprávě o odstraňování připomínek represí v Rusku se ho ptala na fungování sovětských táborů.",
+      "source": "https://croaod.cz/download/audiolog/plus/2026/11/29/16.mp3#t=790"
+    }
   }
 ]
