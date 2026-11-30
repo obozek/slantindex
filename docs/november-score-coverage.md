@@ -1,6 +1,6 @@
 # Podklady za 29. října až 27. listopadu 2026
 
-Denní program ČRo Plus obsahuje 2 594 položek ve 30 pražských dnech. [Katalog nahrávek](../data/research/broadcasts/) spojuje 430 různých dílů s 1 016 termíny. U 195 dílů a 502 termínů evidujeme externího hosta či komentátora. Ve 20 pořadech jde celkem o 216 různých lidí a 12 720,73 odhadovaných minut. Čas v pořadu s nedoloženým složením panelu či délkou příspěvku zůstává nepřidělený.
+Denní program ČRo Plus obsahuje 2 594 položek ve 30 pražských dnech. [Katalog nahrávek](../data/research/broadcasts/) spojuje 432 různých dílů s 1 018 termíny. U 195 dílů a 502 termínů evidujeme externího hosta či komentátora. Ve 20 pořadech jde celkem o 216 různých lidí a 12 720,73 odhadovaných minut. Čas v pořadu s nedoloženým složením panelu či délkou příspěvku zůstává nepřidělený.
 
 | Ukazatel | Ekonomická osa | Kulturní osa |
 | --- | ---: | ---: |
@@ -320,3 +320,14 @@ FROM station_hour AS h JOIN station_cue AS c USING (slot_id)
 WHERE substr(h.start, 1, 10) IN ('2026-11-02', '2026-11-08')
 ORDER BY h.start, c.ordinal;
 ```
+
+## Hlavní zprávy 27. listopadu ve 12:00 a 18:00
+
+Oba desetiminutové termíny mají v [programu ČRo Plus](https://api.rozhlas.cz/data/v2/schedule/day/2026/11/27/plus.json) vlastní ID. Pro každé archivní vydání jsme porovnali osmivteřinové sondy s hodinou na Plusu a se stejnou hodinou následujícího dne. Časy souvislých shod v tabulce vedou přímo do vysílání.
+
+| Archivní vydání a ID termínu | Shodné sondy na Plusu | Nejdelší souvislá shoda | Kontrola následující den | Zdrojový soubor a SHA-256 |
+| --- | ---: | ---: | ---: | --- |
+| [12:00](https://www.mujrozhlas.cz/hlavni-zpravy/zpravodajsky-souhrn-3703610) · 21383962 | [60 / 69](https://croaod.cz/download/audiolog/plus/2026/11/27/12.mp3) | [256 s](https://croaod.cz/download/audiolog/plus/2026/11/27/12.mp3#t=276.6,532.6) | [1 / 69](https://croaod.cz/download/audiolog/plus/2026/11/28/12.mp3) | [MP3](https://croaod.cz/download/9d95b725-cb00-44cf-8afe-8d11077e4de2.mp3) · `3cca6074206366eefc1c45860c140ae432f70d52f7f27d7d01139a0b27113f8f` |
+| [18:00](https://www.mujrozhlas.cz/hlavni-zpravy/zpravodajsky-souhrn-nejdulezitejsich-udalosti-dne-3704009) · 21383996 | [65 / 70](https://croaod.cz/download/audiolog/plus/2026/11/27/18.mp3) | [248 s](https://croaod.cz/download/audiolog/plus/2026/11/27/18.mp3#t=285.7,533.7) | [0 / 70](https://croaod.cz/download/audiolog/plus/2026/11/28/18.mp3) | [MP3](https://croaod.cz/download/c6bf045c-0d79-4e05-b498-5c64dc3ec9a5.mp3) · `d3d76bef07dbf3d7d47886c48965097713a5d5f6734fd8350631c6a1f10b27ce` |
+
+Porovnání zopakuje `python3 scripts/compare_audio.py vydani.mp3 hodina.mp3 --scan --summary-json 0.55`. Výsledek dokládá společnou zpravodajskou část. Archivní popisy uvádějí i sport a dopravní servis a shoda nepokrývá celý soubor. Externí účast i délky jednotlivých vstupů zůstávají otevřené. Nuly u těchto dvou řádků měsíčního soupisu označují počet dosud započtených hostů a přidělených minut.
