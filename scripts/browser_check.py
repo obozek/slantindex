@@ -257,6 +257,14 @@ def main():
                     expect(page.get_by_text("Bez schváleného skóre", exact=True)).to_have_count(2)
                     terms = page.get_by_role("list", name="Termíny v programu ČRo")
                     expect(terms.locator("li").filter(has_text=" · repríza").get_by_role("link", name="21:33", exact=False)).to_be_visible()
+                if not data["records"]["entity"] and any(slot["id"] == 21384078 for slot in saturday.get("airings", [])):
+                    page.goto(base + "/den/2026-11-28/#termin-21384078")
+                    row = page.locator("#termin-21384078")
+                    expect(row.locator('a[href^="/hoste/"]')).to_have_text(["Anna Abramchuk", "Anna Datiashvili", "Maja Penčić"])
+                    row.get_by_role("link", name="Anna Abramchuk", exact=True).click()
+                    page.get_by_role("link", name="Asociace MOST UA-CZ", exact=True).click()
+                    expect(page.get_by_role("heading", level=1)).to_have_text("Asociace MOST UA-CZ")
+                    expect(page.get_by_role("link", name="Anna Abramchuk", exact=True)).to_be_visible()
                 sunday = data.get("additionalSchedules", {}).get("2026-11-29", {})
                 sunday_slots = {airing["id"] for airing in sunday.get("airings", [])}
                 if not data["records"]["entity"] and {21384139, 21384141}.issubset(sunday_slots):
