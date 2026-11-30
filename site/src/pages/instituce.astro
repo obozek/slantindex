@@ -1,21 +1,9 @@
 ---
+import ProfileDirectorySearch from "../components/ProfileDirectorySearch.astro";
 import Layout from "../components/Layout.astro";
 import {institutions} from "../lib/profiles";
 ---
 <Layout title="Instituce"><div class="profile-directory"><h1>Instituce</h1><p class="lead">Organizace ve vysílání ČRo Plus. Na profilu najdete doložená vystoupení a podklady k hodnocení.</p>
-{institutions.length > 0 && <><div id="lookup" hidden><label for="institution-query">Vyhledat instituci</label><input type="search" id="institution-query" autocomplete="off"/><span id="matches" role="status"></span></div>
-<ul class="profile-list institution-list">{institutions.map(item=><li id={item.id}><a href={"/instituce/"+item.id+"/"}>{item.name}</a></li>)}</ul></>}
+{institutions.length > 0 && <><ProfileDirectorySearch id="institution-query" label="Vyhledat instituci" countLabel="Nalezené instituce" list="institution-list"/>
+<ul id="institution-list" class="profile-list institution-list">{institutions.map(item=><li id={item.id}><a href={"/instituce/"+item.id+"/"}>{item.name}</a></li>)}</ul></>}
 {!institutions.length && <p>Pro toto období nejsou v katalogu profily organizací.</p>}</div></Layout>
-<script>
-const query=document.querySelector<HTMLInputElement>("#institution-query");
-if(query){
-  document.getElementById("lookup")!.hidden=false;
-  const rows=Array.from(document.querySelectorAll<HTMLElement>(".institution-list li"));
-  const normalize=(s:string)=>s.normalize("NFD").replace(/\p{M}/gu,"").toLocaleLowerCase("cs");
-  query.addEventListener("input",()=>{
-    const term=normalize(query.value.trim());
-    rows.forEach(row=>{row.hidden=!normalize(row.textContent??"").includes(term)});
-    document.getElementById("matches")!.textContent="Nalezené instituce: "+rows.filter(row=>!row.hidden).length;
-  });
-}
-</script>

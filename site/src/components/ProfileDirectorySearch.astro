@@ -1,0 +1,32 @@
+---
+interface Props {id: string; label: string; countLabel: string; list: string}
+const {id, label, countLabel, list} = Astro.props;
+---
+<div id="lookup" data-directory-search data-list={list} data-count-label={countLabel} hidden>
+  <label for={id}>{label}</label>
+  <input type="search" id={id} autocomplete="off" aria-controls={list}/>
+  <span id="matches" role="status"></span>
+</div>
+<script>
+const normalize = (text: string) => text.normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase("cs").trim();
+for (const form of document.querySelectorAll<HTMLElement>("[data-directory-search]")) {
+  const input = form.querySelector("input")!;
+  const status = form.querySelector('[role="status"]')!;
+  const list = document.getElementById(form.dataset.list!)!;
+  const rows = Array.from(list.children, row => ({
+    row: row as HTMLElement, text: normalize([row.textContent, row.getAttribute("data-keywords")].join(" "))
+  }));
+  function filter() {
+    const term = normalize(input.value);
+    let count = 0;
+    for (const {row, text} of rows) {
+      row.hidden = !text.includes(term);
+      if (!row.hidden) count++;
+    }
+    status.textContent = term ? form.dataset.countLabel + ": " + count : "";
+  }
+  form.hidden = false;
+  filter();
+  input.addEventListener("input", filter);
+}
+</script>

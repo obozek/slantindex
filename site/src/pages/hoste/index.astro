@@ -1,13 +1,17 @@
 ---
+import ProfileDirectorySearch from "../../components/ProfileDirectorySearch.astro";
 import Layout from "../../components/Layout.astro";
 import {data, entityUrl} from "../../lib/data";
-import {guests, photos} from "../../lib/profiles";
+import {guests, institutions, photos} from "../../lib/profiles";
 const people = Object.values(data.records.entity).filter(person => person.type === "person" &&
   Object.values(data.records.episode).some(ep => ep.appearances[person.id]?.roles.includes("guest")));
 ---
 <Layout title="Hosté"><div class="profile-directory"><h1>Hosté</h1>
 <p class="lead">Kdo vystoupil na ČRo Plus, v jaké roli a ve kterém pořadu.</p>
-<ul class="profile-list">{guests.map(person => <li><a href={"/hoste/"+person.id+"/"}>
+{(guests.length > 0 || people.length > 0) && <ProfileDirectorySearch id="guest-query" label="Vyhledat hosta" countLabel="Nalezení hosté" list="guest-list"/>}
+<ul id="guest-list" class="profile-list">{guests.map(person => <li data-keywords={person.appearances.map(a =>
+  [a.show, a.workplace, institutions.find(i => i.id === a.institution)?.name].filter(Boolean).join(" ")
+).join(" ")}><a href={"/hoste/"+person.id+"/"}>
 {photos[person.id] && <img src={"/profily/"+person.id+".webp"} alt="" width="52" height="60"/>}
 <span><b>{person.name}</b><small>{person.appearances[0].show}</small></span></a></li>)}
 {people.map(person => <li><a href={entityUrl(person.id)}>{person.name}</a></li>)}</ul>
