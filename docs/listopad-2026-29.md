@@ -34,7 +34,18 @@ U Žárovek uvádí rozpis v 10:33 i 21:33 částicového fyzika Pavla Váňu a 
 
 ## Svět ve 20 minutách
 
-V sobotu 28. listopadu je k termínu ve 13:05 (ID `21384070`) přiřazen díl o příjmech influencerů v manosféře. ČRo uvádí dvě pravidelné nedělní reprízy, ve 2:05 a v 19:05. Rozpis na 29. listopadu označuje jako reprízy termíny 2:05–2:30 (ID `21384117`) a 19:07–19:30 (ID `21384182`). Číslo `6504146` označuje pořad a je společné i jiným vydáním. Obě nedělní přiřazení zůstávají otevřená pro zvukové porovnání se sobotním dílem. [Sobotní vydání](https://plus.rozhlas.cz/jak-manosfera-vydelava-na-nejistote-muzu-influenceri-propaguji-kosmetiku-modu-i-9659429) · [Vysílací časy pořadu](https://plus.rozhlas.cz/svet-ve-20-minutach-6504146/o-poradu) · [Záznam od 2:00](https://croaod.cz/download/audiolog/plus/2026/11/29/02.mp3) · [Záznam od 19:00](https://croaod.cz/download/audiolog/plus/2026/11/29/19.mp3)
+V termínech 02:05 (ID `21384117`) a 19:07 (ID `21384182`) se s hodinovými záznamy shoduje 22:24 ze [sobotního vydání o manosféře](https://plus.rozhlas.cz/jak-manosfera-vydelava-na-nejistote-muzu-influenceri-propaguji-kosmetiku-modu-i-9659429). Večerní záznam obsahuje začátek vydání už v 19:06:25,7, přibližně 34 sekund před časem v programu. Katalog uchovává plánovaný začátek z rozpisu.
+
+| Termín a záznam | Souvislá shoda od začátku hodiny | Sobotní vydání | Předchozí vydání | SHA-256 hodinového souboru |
+| --- | ---: | ---: | ---: | --- |
+| [02:05](https://croaod.cz/download/audiolog/plus/2026/11/29/02.mp3) | 352,0–1696,0 s | 168 / 168 | 3 / 179 | `f52df850742309b0bb3b561b03ea37d621399d5dda1dd5f426ff19d08ae6bebc` |
+| [19:07](https://croaod.cz/download/audiolog/plus/2026/11/29/19.mp3) | 385,7–1729,7 s | 168 / 168 | 3 / 179 | `8562ad3bfeb273d4c024b2ba00a4422736be4e2ad154059212d9a1ee07a58bf4` |
+
+Porovnání lze zopakovat příkazem `python3 scripts/compare_audio.py vydani.mp3 hodina.mp3 --scan --summary-json 0.55`. [Sobotní nahrávka](https://croaod.cz/download/dba66cef-e30c-4e01-949e-12ee2319c5d1.mp3) má SHA-256 `a5099a0532b3064ca4a3f6471e48d5894cbca0cec86a4616ac68996e6a0c8b70`. U [kontrolního vydání o maďarské policii](https://croaod.cz/download/f809749a-b46c-4c2c-831f-b39375ae41e3.mp3), SHA-256 `896bab7a80516519d4c71b210772969582b19d265d46e010dff6c00e4b8f584a`, trvá nejdelší souvislá shoda v každé hodině jen 16 sekund.
+
+## Radiokniha
+
+U termínu 23:33 (ID `21384197`) uvádí [denní program ČRo](https://api.rozhlas.cz/data/v2/schedule/day/2026/11/29/plus.json) knihu Hedy Margoliové-Kovályové *Na vlastní kůži* a šestou část z osmi. [Archivní karta](https://www.mujrozhlas.cz/radiokniha/na-vlastni-kuzi-3705317) uvádí stejný titul a číslo části. Nahrávka o délce 27:01 je v archivu vedena k 30. listopadu v 00:01. Vysílání počítáme do neděle 29. listopadu podle jeho začátku.
 
 ## Názory a argumenty
 
