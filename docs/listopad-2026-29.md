@@ -96,15 +96,16 @@ Obě porovnání pořadů lze zopakovat příkazem `python3 scripts/compare_audi
 
 ## Rozhovory v Odpoledním Plusu
 
-V každém ze čtyř nedělních bloků jsme v hodinové nahrávce dohledali představení i rozloučení s jedním účastníkem. Časy v tabulce jsou od začátku odkazovaného souboru. Délka mezi oběma okny zahrnuje otázky moderátorky. Příspěvek Adély Burešové obsahuje také vložené výroky politiků.
+Ve čtyřech nedělních blocích jsme v hodinových nahrávkách dohledali představení i rozloučení celkem u pěti účastníků. Časy v tabulce jsou od začátku odkazovaného souboru. Délka mezi oběma okny zahrnuje otázky moderátorky. Příspěvek Adély Burešové obsahuje také vložené výroky politiků.
 
 | Plánovaný začátek | Účastník a téma | Představení | Rozloučení | Mezi okny |
 | --- | --- | ---: | ---: | ---: |
 | 15:07 | Michal Uhl, ředitel Domu zahraniční spolupráce. Granty programu Erasmus+. | [07:18–07:25](https://croaod.cz/download/audiolog/plus/2026/11/29/15.mp3#t=438,445) | [12:51–13:00](https://croaod.cz/download/audiolog/plus/2026/11/29/15.mp3#t=771,780) | 05:26 |
+| 15:07 | Milan Slezák, mezinárodněpolitický analytik a [spolupracovník ČRo](https://radiozurnal.rozhlas.cz/mistni-referenda-v-cesku-poprava-americkeho-armadniho-psychiatra-cena-miru-pro-9648747). Povolební vyjednávání na Novém Zélandu. | [13:31–13:39](https://croaod.cz/download/audiolog/plus/2026/11/29/15.mp3#t=811,819) | [18:06–18:21](https://croaod.cz/download/audiolog/plus/2026/11/29/15.mp3#t=1086,1101) | 04:27 |
 | 16:07 | Jana Karasová, blízkovýchodní zpravodajka Českého rozhlasu v Ammánu. Situace na palestinských územích. | [07:15–07:25](https://croaod.cz/download/audiolog/plus/2026/11/29/16.mp3#t=435,445) | [12:12–12:23](https://croaod.cz/download/audiolog/plus/2026/11/29/16.mp3#t=732,743) | 04:47 |
 | 17:05 | Adéla Burešová, reportérka domácí redakce Českého rozhlasu. Hodnocení ministra obrany prezidentem Pavlem. | [06:57–07:05](https://croaod.cz/download/audiolog/plus/2026/11/29/17.mp3#t=417,425) | [10:16–10:25](https://croaod.cz/download/audiolog/plus/2026/11/29/17.mp3#t=616,625) | 03:11 |
 | 18:10 | Pavel Novák, zvláštní zpravodaj Českého rozhlasu v Madridu. Předčasné parlamentní volby ve Španělsku. | [11:21–11:28](https://croaod.cz/download/audiolog/plus/2026/11/29/18.mp3#t=681,688) | [15:42–15:50](https://croaod.cz/download/audiolog/plus/2026/11/29/18.mp3#t=942,950) | 04:14 |
 
-U dalších čtyř rozhovorů je doložené představení. V [15. hodině od 13:31](https://croaod.cz/download/audiolog/plus/2026/11/29/15.mp3#t=811) začíná rozhovor s analytikem Milanem Slezákem o volbách na Novém Zélandu. V [16. hodině od 13:12](https://croaod.cz/download/audiolog/plus/2026/11/29/16.mp3#t=792) moderátorka představuje předsedu Gulag.cz Štěpána Černouška. V [17. hodině od 10:33](https://croaod.cz/download/audiolog/plus/2026/11/29/17.mp3#t=633) následuje zpravodajka Kateřina Havlíková v Lotyšsku. V [18. hodině od 15:49](https://croaod.cz/download/audiolog/plus/2026/11/29/18.mp3#t=949) přebírá slovo spolupracovnice ČRo ve Španělsku Kateřina Ferenčíková. U těchto příspěvků zbývá ověřit konec.
+U dalších tří rozhovorů je doložené představení. V [16. hodině od 13:12](https://croaod.cz/download/audiolog/plus/2026/11/29/16.mp3#t=792) moderátorka představuje předsedu Gulag.cz Štěpána Černouška. V [17. hodině od 10:33](https://croaod.cz/download/audiolog/plus/2026/11/29/17.mp3#t=633) následuje zpravodajka Kateřina Havlíková v Lotyšsku. V [18. hodině od 15:49](https://croaod.cz/download/audiolog/plus/2026/11/29/18.mp3#t=949) přebírá slovo spolupracovnice ČRo ve Španělsku Kateřina Ferenčíková. U těchto příspěvků zbývá ověřit konec.
 
 [Časová okna, role a kontrolní součty čtyř hodinových souborů](../data/research/airtime/plus-hoste-2026-11-29.json)

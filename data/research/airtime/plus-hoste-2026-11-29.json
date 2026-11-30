@@ -27,6 +27,20 @@
             780
           ],
           "roleSource": "https://www.dzs.cz/kontakt/vedeni-dzs"
+        },
+        {
+          "name": "Milan Slezák",
+          "introducedAs": "mezinárodněpolitický analytik",
+          "appearance": "station_collaborator",
+          "introCue": [
+            811,
+            819
+          ],
+          "exitCue": [
+            1086,
+            1101
+          ],
+          "roleSource": "https://radiozurnal.rozhlas.cz/mistni-referenda-v-cesku-poprava-americkeho-armadniho-psychiatra-cena-miru-pro-9648747"
         }
       ]
     },
