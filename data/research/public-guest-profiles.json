@@ -55,6 +55,28 @@
     ]
   },
   {
+    "id": "lenka-horakova",
+    "name": "Lenka Horáková",
+    "description": "Prezidentka Společnosti horské medicíny. V poledních Hlavních zprávách ji ČRo uvedl u vydání věnovaného také rizikům silných mrazů.",
+    "appearances": [
+      {
+        "institution": "spolecnost-horske-mediciny",
+        "workplace": "Společnost horské medicíny",
+        "date": "2026-11-28",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Muniční iniciativa, zásoby plynu a zdravotní rizika mrazu",
+        "url": "https://radiozurnal.rozhlas.cz/klesajici-zajem-o-ceskou-municni-iniciativu-spotreba-plynu-zdravotni-rizika-pri-9659694",
+        "economic": "Zdravotní rizika chladu jsou odborné téma. V anotaci chybí osobní stanovisko Horákové k daním či přerozdělování.",
+        "cultural": "Anotace neobsahuje její stanovisko k právům jednotlivce ani návrh společenských pravidel."
+      }
+    ],
+    "portraitNote": {
+      "text": "Licence k převzetí portrétu zatím není ověřena.",
+      "url": "https://www.horska-medicina.cz/spolecnost/kontakt/",
+      "label": "Profesní profil u organizace"
+    }
+  },
+  {
     "id": "martin-kupec",
     "name": "Martin Kupec",
     "description": "Poslanec za ANO. V debatě obhajoval postup komise při výběru předsedy antimonopolního úřadu.",
@@ -108,6 +130,28 @@
     ]
   },
   {
+    "id": "michal-kocurek",
+    "name": "Michal Kocůrek",
+    "description": "Odborník na plynárenství v EGÚ Brno. ČRo ho uvedl v poledním vydání o úbytku zásob plynu a vysokém odběru.",
+    "appearances": [
+      {
+        "institution": "egu-brno",
+        "workplace": "EGÚ Brno",
+        "date": "2026-11-28",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Muniční iniciativa, zásoby plynu a zdravotní rizika mrazu",
+        "url": "https://radiozurnal.rozhlas.cz/klesajici-zajem-o-ceskou-municni-iniciativu-spotreba-plynu-zdravotni-rizika-pri-9659694",
+        "economic": "Z otázky na stav zásob plynu nelze vyvodit, zda Kocůrek podporuje změnu daní nebo veřejných výdajů.",
+        "cultural": "ČRo v anotaci nedokládá Kocůrkův vlastní postoj ke kulturním právům nebo osobní volbě."
+      }
+    ],
+    "portraitNote": {
+      "text": "Licence k převzetí portrétu zatím není ověřena.",
+      "url": "https://www.egu.cz/kontakt/",
+      "label": "Profesní profil u organizace"
+    }
+  },
+  {
     "id": "milan-slezak",
     "name": "Milan Slezák",
     "description": "Zahraničněpolitický analytik. Radiožurnál ho v poledním vydání jmenuje mezi hosty Tomáše Pavlíčka.",
@@ -127,6 +171,50 @@
       "text": "Autorem portrétu na webu Radiožurnálu je Karel Šanda. Oprávnění k převzetí snímku pro tento profil není doloženo.",
       "url": "https://radiozurnal.rozhlas.cz/milan-slezak-5003403",
       "label": "Profil Radiožurnálu"
+    }
+  },
+  {
+    "id": "pavel-havlicek",
+    "name": "Pavel Havlíček",
+    "description": "Analytik AMO se zaměřením na východní Evropu. ČRo ho uvedl v poledním vydání věnovaném mimo jiné české muniční iniciativě.",
+    "appearances": [
+      {
+        "institution": "amo",
+        "workplace": "Asociace pro mezinárodní otázky (AMO)",
+        "date": "2026-11-28",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Muniční iniciativa, zásoby plynu a zdravotní rizika mrazu",
+        "url": "https://radiozurnal.rozhlas.cz/klesajici-zajem-o-ceskou-municni-iniciativu-spotreba-plynu-zdravotni-rizika-pri-9659694",
+        "economic": "Účast v debatě o mezinárodní spolupráci nedokládá, jakou míru daní nebo přerozdělování Havlíček podporuje.",
+        "cultural": "Anotace neuvádí Havlíčkův vlastní návrh k rovným právům ani osobním svobodám."
+      }
+    ],
+    "portraitNote": {
+      "text": "Licence k převzetí portrétu zatím není ověřena.",
+      "url": "https://amo.cz/lide/pavel-havlicek",
+      "label": "Profesní profil u organizace"
+    }
+  },
+  {
+    "id": "petr-bohacek",
+    "name": "Petr Boháček",
+    "description": "Analytik výzkumného centra AMO. V rozhovoru se Světlanou Witowskou hodnotil podporu Ukrajiny a její význam pro bezpečnost Evropy.",
+    "appearances": [
+      {
+        "institution": "amo",
+        "workplace": "Výzkumné centrum Asociace pro mezinárodní otázky",
+        "date": "2026-11-27",
+        "show": "Osobnost Plus",
+        "topic": "Podpora Ukrajiny a bezpečnost Evropy",
+        "url": "https://plus.rozhlas.cz/osud-evropy-je-spojeny-s-ukrajinou-kdyz-nezastavime-rusko-neobstojime-ani-jinak-9659485",
+        "economic": "Boháček argumentoval ve prospěch podpory Ukrajiny. Z toho neplyne, jak by pomoc financoval nebo jaké celkové zdanění prosazuje.",
+        "cultural": "Rozhovor se týká bezpečnosti Evropy a spolupráce spojenců. Citované výroky nedokládají osobní postoj k rodinnému právu ani k omezení osobních svobod."
+      }
+    ],
+    "portraitNote": {
+      "text": "Oprávnění k převzetí portrétu zatím není ověřeno.",
+      "url": "https://amo.cz/lide/petr-bohacek",
+      "label": "Profil analytika AMO"
     }
   },
   {

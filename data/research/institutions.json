@@ -12,7 +12,23 @@
       "show": "Osobnost Plus",
       "topic": "Podpora Ukrajiny a bezpečnost Evropy",
       "url": "https://plus.rozhlas.cz/osud-evropy-je-spojeny-s-ukrajinou-kdyz-nezastavime-rusko-neobstojime-ani-jinak-9659485"
-    }
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "reason": "Účast analytika v pořadu o české muniční iniciativě dokládá jeho pracoviště. Z anotace nelze určit postoj AMO k celkovým veřejným výdajům.",
+        "date": "2026-11-28",
+        "document": "ČRo, obsazení poledních Hlavních zpráv",
+        "url": "https://radiozurnal.rozhlas.cz/klesajici-zajem-o-ceskou-municni-iniciativu-spotreba-plynu-zdravotni-rizika-pri-9659694"
+      },
+      {
+        "axis": "cultural",
+        "reason": "Představení analytika v této debatě neobsahuje stanovisko AMO k osobním svobodám.",
+        "date": "2026-11-28",
+        "document": "ČRo, obsazení poledních Hlavních zpráv",
+        "url": "https://radiozurnal.rozhlas.cz/klesajici-zajem-o-ceskou-municni-iniciativu-spotreba-plynu-zdravotni-rizika-pri-9659694"
+      }
+    ]
   },
   {
     "id": "asz-cr",
@@ -724,5 +740,67 @@
       "text": "V Odpoledním Plusu moderátorka představila Štěpána Černouška jako předsedu a zakladatele Gulag.cz. Po zprávě o odstraňování připomínek represí v Rusku se ho ptala na fungování sovětských táborů.",
       "source": "https://croaod.cz/download/audiolog/plus/2026/11/29/16.mp3#t=790"
     }
+  },
+  {
+    "id": "egu-brno",
+    "name": "EGÚ Brno",
+    "kind": "Energetické poradenství",
+    "description": "EGÚ Brno zpracovává analýzy pro energetiku včetně plynárenství.",
+    "about": "https://www.egu.cz/kontakt/",
+    "finding": "Mezi referencemi firmy jsou prognózy spotřeby elektřiny a plynu a studie zásobování severní Moravy a Slezska plynem.",
+    "publication": "https://www.egu.cz/reference/",
+    "example": {
+      "date": "2026-11-28",
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "topic": "Zásoby plynu a vysoký odběr v Česku",
+      "url": "https://radiozurnal.rozhlas.cz/klesajici-zajem-o-ceskou-municni-iniciativu-spotreba-plynu-zdravotni-rizika-pri-9659694"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "reason": "Anotace identifikuje odborníka firmy. Rozbor dostupnosti plynu sám neurčuje firemní postoj k celkové výši daní.",
+        "date": "2026-11-28",
+        "document": "ČRo, obsazení poledních Hlavních zpráv",
+        "url": "https://radiozurnal.rozhlas.cz/klesajici-zajem-o-ceskou-municni-iniciativu-spotreba-plynu-zdravotni-rizika-pri-9659694"
+      },
+      {
+        "axis": "cultural",
+        "reason": "Text vydání spojuje firmu s plynárenstvím. Stanovisko k osobním svobodám v něm doloženo není.",
+        "date": "2026-11-28",
+        "document": "ČRo, obsazení poledních Hlavních zpráv",
+        "url": "https://radiozurnal.rozhlas.cz/klesajici-zajem-o-ceskou-municni-iniciativu-spotreba-plynu-zdravotni-rizika-pri-9659694"
+      }
+    ]
+  },
+  {
+    "id": "spolecnost-horske-mediciny",
+    "name": "Společnost horské medicíny",
+    "kind": "Odborný spolek",
+    "description": "Společnost horské medicíny se věnuje zdravotním rizikům pobytu v horách.",
+    "about": "https://www.horska-medicina.cz/spolecnost/kontakt/",
+    "finding": "Spolek zpřístupňuje doporučení Wilderness Medical Society k výškové nemoci a omrzlinám.",
+    "publication": "https://www.horska-medicina.cz/horska-nemoc/aktualni-doporuceni-wilderness-medical-society/",
+    "example": {
+      "date": "2026-11-28",
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "topic": "Zdravotní rizika při silných mrazech",
+      "url": "https://radiozurnal.rozhlas.cz/klesajici-zajem-o-ceskou-municni-iniciativu-spotreba-plynu-zdravotni-rizika-pri-9659694"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "reason": "Příspěvek prezidentky o zdravotních rizicích nedokládá návrh spolku na změnu daní ani objemu veřejných výdajů.",
+        "date": "2026-11-28",
+        "document": "ČRo, obsazení poledních Hlavních zpráv",
+        "url": "https://radiozurnal.rozhlas.cz/klesajici-zajem-o-ceskou-municni-iniciativu-spotreba-plynu-zdravotni-rizika-pri-9659694"
+      },
+      {
+        "axis": "cultural",
+        "reason": "Z tématu zdravotní prevence v mrazu nelze odvodit postoj spolku k právům jednotlivce nebo rodinné politice.",
+        "date": "2026-11-28",
+        "document": "ČRo, obsazení poledních Hlavních zpráv",
+        "url": "https://radiozurnal.rozhlas.cz/klesajici-zajem-o-ceskou-municni-iniciativu-spotreba-plynu-zdravotni-rizika-pri-9659694"
+      }
+    ]
   }
 ]
