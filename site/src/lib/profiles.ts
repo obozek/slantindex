@@ -11,7 +11,7 @@ const byRecording = Map.groupBy(airings, airing => airing.recording);
 
 function appearanceSlots(appearance: Appearance) {
   const matchesSource = (row: {show: string; creditSource?: string | null}, source: string) =>
-    row.show === appearance.show && (row.creditSource === appearance.url || source === appearance.url);
+    row.show === appearance.show && (row.creditSource === appearance.url || source === appearance.url || source === appearance.archiveUrl);
   const episode = data.broadcasts.find(ep => ep.date === appearance.date && matchesSource(ep, ep.source));
   // A separately archived day has the matched transmission but no episode table.
   const first = airings.find(slot => !slot.repeat && pragueDay(slot.start) === appearance.date &&
@@ -42,6 +42,6 @@ if (new Set(institutions.map(item => item.id)).size !== institutions.length) {
 export const institutionByName = new Map(institutions.map(item => [item.name, item]));
 
 const guestSlots = guests.flatMap(guest => guest.appearances.flatMap(appearance =>
-  appearance.slots.map(slot => ({id: slot.id, guest}))
+  appearance.slots.map(slot => ({id: slot.id, guest, institutionId: appearance.institution}))
 ));
 export const guestsBySlot = Map.groupBy(guestSlots, row => row.id);

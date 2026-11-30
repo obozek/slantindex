@@ -244,6 +244,16 @@ def main():
                             expect(page.locator("li:target")).to_be_visible()
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
                 sunday = data.get("additionalSchedules", {}).get("2026-11-29", {})
+                sunday_slots = {airing["id"] for airing in sunday.get("airings", [])}
+                if not data["records"]["entity"] and {21384139, 21384141}.issubset(sunday_slots):
+                    assert page.goto(base + "/den/2026-11-29/").ok
+                    # The article links both halves of Vertikála. The guests belong to different slots.
+                    news = page.locator("#termin-21384139")
+                    debate = page.locator("#termin-21384141")
+                    expect(news.locator('a[href^="/hoste/"]')).to_have_text(["Daniel Mrázek"])
+                    expect(debate.locator('a[href^="/hoste/"]')).to_have_text(["Benedikt Mohelník", "Petr Kratochvíl"])
+                    expect(debate.get_by_role("link", name="Eva Hůlková")).to_be_visible()
+                    expect(debate).not_to_contain_text("Podpis článku")
                 if not data["records"]["entity"] and any(a["id"] == 21384154 for a in sunday.get("airings", [])):
                     assert page.goto(base + "/den/2026-11-29/#termin-21384154").ok
                     slot = page.locator("#termin-21384154")

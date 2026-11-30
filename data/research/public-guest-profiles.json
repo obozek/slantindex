@@ -1,5 +1,65 @@
 [
   {
+    "id": "benedikt-mohelnik",
+    "name": "Benedikt Mohelník",
+    "description": "Dominikán, který ve Vertikále debatoval o významu adventu v konzumní společnosti.",
+    "appearances": [
+      {
+        "institution": null,
+        "roleNote": "ČRo jej v debatě představil jako dominikána. Zda mluvil jménem řádu, anotace neuvádí.",
+        "date": "2026-11-29",
+        "show": "Vertikála",
+        "topic": "Význam adventu v konzumní společnosti",
+        "url": "https://www.mujrozhlas.cz/vertikala/teolog-kratochvil-dominikan-mohelnik-o-adventu",
+        "economic": "Téma spotřeby v adventu nedokládá Mohelníkův návrh ohledně daní, veřejných výdajů ani přerozdělování.",
+        "cultural": "Příslušnost k řádu ani debata o slavení adventu neurčují osobní postoj k rodinnému právu či svobodám jednotlivce."
+      }
+    ]
+  },
+  {
+    "id": "daniel-mrazek",
+    "name": "Daniel Mrázek",
+    "description": "Teolog. Ve Vertikále komentoval, jaký význam mělo setkání metropolity Rastislava a patriarchy Kirilla v Moskvě.",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "show": "Vertikála",
+        "topic": "Návštěva metropolity Rastislava v Moskvě",
+        "url": "https://plus.rozhlas.cz/patriarcha-kirill-jako-vzor-neni-jen-zdvorilost-rika-teolog-o-vztahu-ceske-9659612",
+        "archiveUrl": "https://www.mujrozhlas.cz/vertikala/novinky-s-nadezdou-havovou-3705485",
+        "institution": null,
+        "roleNote": "ČRo představuje Mrázka jako teologa. V článku není uvedeno, že by zde zastupoval některou z komentovaných církví.",
+        "economic": "Rozhovor se týká vztahů mezi představiteli pravoslavných církví. Mrázek se v něm nevyjadřuje k daním ani přerozdělování.",
+        "cultural": "Mrázek rozebírá význam veřejného projevu církevního představitele. Z tohoto rozboru nelze určit jeho vlastní postoj k právům jednotlivce."
+      }
+    ],
+    "portraitNote": {
+      "text": "K portrétu se zatím nepodařilo doložit oprávnění k převzetí."
+    }
+  },
+  {
+    "id": "david-vala",
+    "name": "David Vala",
+    "description": "Ošetřovatel v Zoo Praha. V rozhovoru se Světlanou Witowskou popsal každodenní práci s vombaty a luskouny.",
+    "appearances": [
+      {
+        "institution": "zoo-praha",
+        "workplace": "Zoo Praha",
+        "date": "2026-11-28",
+        "show": "Osobnost Plus",
+        "topic": "Péče o vombaty a luskouny v pražské zoo",
+        "url": "https://plus.rozhlas.cz/kazde-zvire-ma-osobnost-vombat-trucuje-i-dva-mesice-a-luskoun-je-nachylny-na-9659351",
+        "economic": "Vala vysvětloval, jak se stará o zvířata. Rozhovor nedokládá jeho postoj k celkové výši daní nebo přerozdělování.",
+        "cultural": "Valovo líčení vztahů mezi ošetřovateli a zvířaty nedokládá jeho postoj k osobním svobodám nebo rodinnému právu."
+      }
+    ],
+    "portraitNote": {
+      "text": "Portrét pro Český rozhlas pořídila Elena Horálková. Oprávnění k převzetí snímku na tento profil není ověřeno.",
+      "url": "https://www.mujrozhlas.cz/osobnost-plus/kazde-zvire-ma-osobnost-vombat-trucuje-i-dva-mesice-luskoun-je-nachylny-na-rymy-rika",
+      "label": "Portrét a autorský kredit ČRo"
+    }
+  },
+  {
     "id": "ivan-bartos",
     "name": "Ivan Bartoš",
     "description": "Poslanec za Piráty. V debatě o vedení antimonopolního úřadu žádal dřívější vypsání výběrového řízení a zveřejnění hodnoticích kritérií.",
@@ -240,6 +300,26 @@
     ],
     "portraitNote": {
       "text": "Pro portrét se zatím nepodařilo ověřit licenci."
+    }
+  },
+  {
+    "id": "petr-kratochvil",
+    "name": "Petr Kratochvíl",
+    "description": "Teolog, který v adventní debatě Vertikály vystoupil s Benediktem Mohelníkem.",
+    "appearances": [
+      {
+        "institution": null,
+        "roleNote": "V tomto vydání jej ČRo uvádí jako teologa. Organizaci, za kterou by vystupoval, nejmenuje.",
+        "date": "2026-11-29",
+        "show": "Vertikála",
+        "topic": "Význam adventu v konzumní společnosti",
+        "url": "https://www.mujrozhlas.cz/vertikala/teolog-kratochvil-dominikan-mohelnik-o-adventu",
+        "economic": "Anotace klade otázku po významu adventu v konzumní společnosti. Kratochvílovi nepřipisuje žádný návrh změny zdanění nebo přerozdělování.",
+        "cultural": "Označení teolog popisuje odbornost. V textu vydání chybí osobní stanovisko k právům či společenským pravidlům."
+      }
+    ],
+    "portraitNote": {
+      "text": "Pro portrét nebyla ověřena fotografie s oprávněním k převzetí."
     }
   },
   {

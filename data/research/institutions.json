@@ -802,5 +802,36 @@
         "url": "https://radiozurnal.rozhlas.cz/klesajici-zajem-o-ceskou-municni-iniciativu-spotreba-plynu-zdravotni-rizika-pri-9659694"
       }
     ]
+  },
+  {
+    "id": "zoo-praha",
+    "name": "Zoo Praha",
+    "kind": "Zoologická zahrada",
+    "description": "Pražská zoologická zahrada chová mimo jiné vombaty a luskouny krátkoocasé. Zveřejňuje zprávy o odchovu mláďat.",
+    "about": "https://www.zoopraha.cz/",
+    "finding": "Ve zprávě o narození samičky luskouna krátkoocasého zoo popsala péči o mládě a představila Davida Valu jako chovatele.",
+    "publication": "https://www.zoopraha.cz/vse-o-zoo/press/tiskove-zpravy/13959-mlade-luskouna-narozene-v-zoo-praha-je-samicka",
+    "example": {
+      "date": "2026-11-28",
+      "show": "Osobnost Plus",
+      "topic": "Péče o vombaty a luskouny v pražské zoo",
+      "url": "https://plus.rozhlas.cz/kazde-zvire-ma-osobnost-vombat-trucuje-i-dva-mesice-a-luskoun-je-nachylny-na-9659351"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-11-28",
+        "document": "Osobnost Plus, rozhovor o péči o zvířata",
+        "url": "https://plus.rozhlas.cz/kazde-zvire-ma-osobnost-vombat-trucuje-i-dva-mesice-a-luskoun-je-nachylny-na-9659351",
+        "reason": "Popis práce ošetřovatele nedokládá stanovisko zahrady k daním, veřejným výdajům ani přerozdělování."
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-11-28",
+        "document": "Osobnost Plus, rozhovor o péči o zvířata",
+        "url": "https://plus.rozhlas.cz/kazde-zvire-ma-osobnost-vombat-trucuje-i-dva-mesice-a-luskoun-je-nachylny-na-9659351",
+        "reason": "Rozhovor vysvětluje chování zvířat a jejich péči. Neobsahuje stanovisko zahrady k právům lidí nebo osobním svobodám."
+      }
+    ]
   }
 ]

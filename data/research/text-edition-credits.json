@@ -30,5 +30,26 @@
       "Světlana Witowská",
       "aha"
     ]
+  },
+  "https://plus.rozhlas.cz/kazde-zvire-ma-osobnost-vombat-trucuje-i-dva-mesice-a-luskoun-je-nachylny-na-9659351": {
+    "presenter": "Světlana Witowská",
+    "byline": [
+      "Světlana Witowská",
+      "esta"
+    ]
+  },
+  "https://www.mujrozhlas.cz/vertikala/teolog-kratochvil-dominikan-mohelnik-o-adventu": {
+    "presenter": "Eva Hůlková",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/29/plus.json"
+  },
+  "https://www.mujrozhlas.cz/vertikala/novinky-s-nadezdou-havovou-3705485": {
+    "presenter": "Naděžda Hávová",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/29/plus.json",
+    "byline": [
+      "Naděžda Hávová",
+      "Eva Hůlková",
+      "kac"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/patriarcha-kirill-jako-vzor-neni-jen-zdvorilost-rika-teolog-o-vztahu-ceske-9659612"
   }
 }
