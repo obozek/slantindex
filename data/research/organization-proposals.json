@@ -18,6 +18,42 @@
     ]
   },
   {
+    "organization": "Centrum veřejných financí",
+    "axis": "economic",
+    "proposedScore": 1,
+    "decision": "pending",
+    "since": "2025-09-11",
+    "evidence": {
+      "author": "PAQ Research, Centrum veřejných financí a IDEA při CERGE-EI",
+      "date": "2025-09-11",
+      "locator": "Chytřejší daně, s. 50, oddíl 1.5.4",
+      "quote": "o 73 mld. Kč navíc vůči roku 2024",
+      "url": "https://chytrejsidane.cz/Studie_Chytrejsi_dane.pdf#page=51"
+    },
+    "reason": "Instituce návrh spolu s dalšími dvěma organizacemi podepsala a společně publikovala. Návrh snižuje odvody z nízkých mezd a zvyšuje celkový výběr o přibližně jedno procento HDP proti roku 2024. Ekonomické +1 se vztahuje k tomuto návrhu. Podíl na studii nedokládá postoj celé univerzity ani jednotlivého hosta.",
+    "additionalSources": [
+      "https://idea.cerge-ei.cz/zpravy/chytrejsi-dane-navrh-reformy-pro-odolne-a-prosperujici-cesko"
+    ]
+  },
+  {
+    "organization": "Institut pro demokracii a ekonomickou analýzu (IDEA)",
+    "axis": "economic",
+    "proposedScore": 1,
+    "decision": "pending",
+    "since": "2025-09-11",
+    "evidence": {
+      "author": "PAQ Research, Centrum veřejných financí a IDEA při CERGE-EI",
+      "date": "2025-09-11",
+      "locator": "Chytřejší daně, s. 50, oddíl 1.5.4",
+      "quote": "o 73 mld. Kč navíc vůči roku 2024",
+      "url": "https://chytrejsidane.cz/Studie_Chytrejsi_dane.pdf#page=51"
+    },
+    "reason": "Instituce návrh spolu s dalšími dvěma organizacemi podepsala a společně publikovala. Návrh snižuje odvody z nízkých mezd a zvyšuje celkový výběr o přibližně jedno procento HDP proti roku 2024. Ekonomické +1 se vztahuje k tomuto návrhu. Podíl na studii nedokládá postoj celé univerzity ani jednotlivého hosta.",
+    "additionalSources": [
+      "https://idea.cerge-ei.cz/zpravy/chytrejsi-dane-navrh-reformy-pro-odolne-a-prosperujici-cesko"
+    ]
+  },
+  {
     "organization": "KDH",
     "axis": "cultural",
     "proposedScore": -1,
@@ -33,6 +69,24 @@
     "reason": "KDH žádá zamítání žádostí o zápis stejnopohlavních manželství. Další návrhy v kulturně-etické oblasti vyžadují samostatné posouzení.",
     "additionalSources": [
       "https://kdh.sk/kdh-bude-iniciovat-zmeny-ustavy-sr-tak-aby-chranilo-zvrchovanost-sr-v-kulturno-etickych-otazkach/"
+    ]
+  },
+  {
+    "organization": "KDH",
+    "axis": "economic",
+    "proposedScore": -1,
+    "decision": "pending",
+    "since": "2026-10-02",
+    "evidence": {
+      "author": "Kresťanskodemokratické hnutie, Rastislav Krátky",
+      "date": "2026-10-02",
+      "locator": "Závěr stanoviska a návrhy k ozdravení rozpočtu",
+      "quote": "zrušiť transakčnú daň, vykročiť smerom k rovnej dani",
+      "url": "https://kdh.sk/znizenie-tarify-je-krok-spravnym-smerom-naklady-na-elektrinu-vsak-treba-znizovat-systemovo/"
+    },
+    "reason": "Slovenské hnutí požaduje zrušení transakční daně, nižší odvody a větší podíl výdajových úspor na konsolidaci. Lepší výběr DPH má část výpadku vyrovnat. Celkový rozpočtový efekt hnutí neuvádí. Jde o slovenskou, nikoli českou politiku.",
+    "additionalSources": [
+      "https://kdh.sk/rozpocet-sa-stal-sluzkou-hospodarskeho-diletantizmu/"
     ]
   },
   {
@@ -123,9 +177,27 @@
     ]
   },
   {
+    "organization": "PAQ Research",
+    "axis": "economic",
+    "proposedScore": 1,
+    "decision": "pending",
+    "since": "2025-09-11",
+    "evidence": {
+      "author": "PAQ Research, Centrum veřejných financí a IDEA při CERGE-EI",
+      "date": "2025-09-11",
+      "locator": "Chytřejší daně, s. 50, oddíl 1.5.4",
+      "quote": "o 73 mld. Kč navíc vůči roku 2024",
+      "url": "https://chytrejsidane.cz/Studie_Chytrejsi_dane.pdf#page=51"
+    },
+    "reason": "Společný návrh snižuje zdanění práce a zvyšuje výběr z majetku a spotřeby. V cenách roku 2024 autoři očekávají čistý přírůstek zhruba 1 % HDP a menší zatížení nízkopříjmových. Číslo popisuje navrženou reformu. Samotné vydání studie nedokládá účast žádného spoluautora ve vysílání.",
+    "additionalSources": [
+      "https://idea.cerge-ei.cz/zpravy/chytrejsi-dane-navrh-reformy-pro-odolne-a-prosperujici-cesko"
+    ]
+  },
+  {
     "organization": "Piráti",
     "axis": "cultural",
-    "proposedScore": 1,
+    "proposedScore": 2,
     "decision": "pending",
     "since": "2026-08-07",
     "evidence": {
@@ -135,8 +207,10 @@
       "quote": "Piráti chtějí v Poslanecké sněmovně znovu otevřít manželství pro všechny.",
       "url": "https://www.pirati.cz/jak-pirati-pracuji/stejna-laska-stejna-prava-pirati-chteji-ve-snemovne-znovu-otevrit-manzelstvi-pro-vsechny-davaji-dohromady-podporu-napric-stranami/"
     },
-    "reason": "Zákonodárná iniciativa má zpřístupnit manželství stejnopohlavním párům. Debata pracovní skupiny o konci života sama nedokládá širší závazek celé strany.",
-    "additionalSources": []
+    "reason": "Piráti spojili návrh rovného manželství se změnou trestního práva, která má dospělým umožnit pěstování konopí pro vlastní potřebu a regulovaný nákup. Dvě doložené zákonodárné iniciativy rozšiřují možnosti osobní volby v odlišných oblastech. Návrh +2 je vztažen k datu srpnového společného dokladu pro rodinné právo.",
+    "additionalSources": [
+      "https://www.pirati.cz/jak-pirati-pracuji/pirati-predlozili-zakon-na-legalizaci-a-zdaneni-konopi-to-by-prineslo-kazdy-rok-az-3-miliardy-do-zdravotnictvi/"
+    ]
   },
   {
     "organization": "SPD",
@@ -237,6 +311,78 @@
     },
     "reason": "Strana prosadila projednání rovného manželství včetně možnosti adopce a společného jmění. Jde o jednu oblast rodinného práva.",
     "additionalSources": []
+  },
+  {
+    "organization": "TOP 09",
+    "axis": "economic",
+    "proposedScore": -1,
+    "decision": "pending",
+    "since": "2026-03-03",
+    "evidence": {
+      "author": "TOP 09",
+      "date": "2026-03-03",
+      "locator": "Druhé čtení rozpočtu, dotace a jízdné",
+      "quote": "cílené úspory ve výši 64 miliard korun",
+      "url": "https://www.top09.cz/co-delame/tiskove-zpravy/top-09-predklada-konkretni-plan-jak-setrit-tam-kde-stat-plytva-a-soucasne-posilit-obranu-statu-vedu-a-zdravotnictvi-32901.html"
+    },
+    "reason": "Březnový balík chce snížit výdaje na dotace a plošné slevy na jízdném, současně zvýšit jiné výdaje. Listopadový balík přesouvá až 96 miliard do rezervy. Konečná úspora závisí na jejím čerpání. Oba dokládají omezení konkrétních transferů, nikoli všeobecné snížení daní.",
+    "additionalSources": [
+      "https://www.top09.cz/co-delame/tiskove-zpravy/top-96-navrhujeme-usetrit-96-miliard-korun-vlada-muze-snizit-skutecny-schodek-na-290-miliard-33261.html"
+    ]
+  },
+  {
+    "organization": "Trikolora",
+    "axis": "cultural",
+    "proposedScore": -1,
+    "decision": "pending",
+    "since": "2022-02-14",
+    "evidence": {
+      "author": "Trikolora",
+      "date": "2022-02-14",
+      "locator": "Program, oddíl Bráníme normální svět",
+      "quote": "Do Ústavy zavedeme definici manželství jako svazku muže a ženy.",
+      "url": "https://volimtrikoloru.cz/wp-content/uploads/2022/02/program-trikolora-2022.pdf"
+    },
+    "reason": "Jde o konkrétní ústavní požadavek v oblasti rodinného práva. Obecná kritika školní výuky není dalším dokladem právního omezení osobní volby. Datum označuje vytvoření verze PDF.",
+    "additionalSources": [
+      "https://volimtrikoloru.cz/program/"
+    ]
+  },
+  {
+    "organization": "Trikolora",
+    "axis": "economic",
+    "proposedScore": -2,
+    "decision": "pending",
+    "since": "2022-02-14",
+    "evidence": {
+      "author": "Trikolora",
+      "date": "2022-02-14",
+      "locator": "Program, oddíl Normální je pracovat, ne čerpat",
+      "quote": "Budeme dlouhodobě a radikálně snižovat výdaje státu.",
+      "url": "https://volimtrikoloru.cz/wp-content/uploads/2022/02/program-trikolora-2022.pdf"
+    },
+    "reason": "Vlastní program propojuje zrušení několika daní, snížení zdanění práce, méně dávek a konec vybraných dotací. Důchody zůstávají výdajovou prioritou. Výše čisté úspory není vyčíslena. Datum odpovídá vytvoření verze PDF a stejné závazky obsahuje i současný program.",
+    "additionalSources": [
+      "https://volimtrikoloru.cz/program/"
+    ]
+  },
+  {
+    "organization": "ČMKOS",
+    "axis": "economic",
+    "proposedScore": 2,
+    "decision": "pending",
+    "since": "2026-09-17",
+    "evidence": {
+      "author": "Českomoravská konfederace odborových svazů",
+      "date": "2026-09-17",
+      "locator": "První a druhá etapa daňových opatření",
+      "quote": "znovu zavést daň z převodu nemovitostí, dědickou a darovací daň se spodním limitem",
+      "url": "https://www.cmkos.cz/24871/cmkos-snizit-schodek-rozpoctu-lze-o-150-miliard-i-bez-poskozovani-zamestnancu/"
+    },
+    "reason": "Konfederace navrhuje obnovit několik majetkových daní, zvýšit firemní sazbu o čtyři procentní body a rozšířit sociální pojištění na kapitálové příjmy. První etapě přisuzuje dodatečných 142 až 154 miliard Kč. Část této sumy má pocházet z vymáhání stávajících pravidel. Jde o odhad předkladatele.",
+    "additionalSources": [
+      "https://www.cmkos.cz/24807/cmkos-penize-na-platy-v-rozpoctu-chybi-vyhled-financovani-socialnich-sluzeb-snizeni-o-92-rozpocet-systematicky-neresi-prijmovou-stranku-mohou-to-odnest-ti-nejzranitelnejsi/"
+    ]
   },
   {
     "organization": "ČSOB",

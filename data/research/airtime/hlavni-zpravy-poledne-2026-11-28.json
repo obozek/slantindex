@@ -1,0 +1,95 @@
+{
+  "station": "cro-plus",
+  "method": "Časová okna představení a rozloučení v sekundách od začátku archivní nahrávky byla určena podle českého strojového přepisu. Jména a role dokládá karta vydání. Měřený úsek začíná na konci úvodního okna a končí na začátku závěrečného okna. Zahrnuje otázky moderátora.",
+  "comparison": "scripts/compare_audio.py vydani.mp3 hodina.mp3 --scan --summary-json 0.55",
+  "blocks": [
+    {
+      "date": "2026-11-28",
+      "slotId": 21384066,
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/klesajici-zajem-o-ceskou-municni-iniciativu-spotreba-plynu",
+      "creditSource": "https://radiozurnal.rozhlas.cz/klesajici-zajem-o-ceskou-municni-iniciativu-spotreba-plynu-zdravotni-rizika-pri-9659694",
+      "recording": {
+        "url": "https://croaod.cz/download/8e3455b4-c1c6-4967-a9c1-71c1713e3d74.mp3",
+        "sha256": "f25bcd986660a042c7659d3ef0f273bc3fa4aa24ea770e471733f728e0ae10b6"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/28/12.mp3",
+        "sha256": "5f11025793cb19900545de11f3268e81dc400b6c2f5e49a34113e7a7837ab59d"
+      },
+      "audioMatch": {
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 150,
+        "matchedProbes": 150,
+        "intervals": [
+          {
+            "referenceStart": 0,
+            "referenceEnd": 1196,
+            "aircheckStart": 602.0,
+            "aircheckEnd": 1798.0,
+            "offsetSeconds": 602.0,
+            "probes": 150,
+            "minSimilarity": 0.725
+          }
+        ]
+      },
+      "differentDayControl": {
+        "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/27/12.mp3",
+        "sha256": "21c16af4ffaf0f9833dfba08eaa27fb3687d420e0b481d8ff050ca30478aaad0",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 150,
+        "matchedProbes": 0,
+        "intervals": []
+      },
+      "appearances": [
+        {
+          "name": "Pavel Havlíček",
+          "capacity": "analytik Asociace pro mezinárodní otázky",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "listed": true,
+          "introCue": [
+            59,
+            67
+          ],
+          "exitCue": [
+            527,
+            535
+          ]
+        },
+        {
+          "name": "Michal Kocůrek",
+          "capacity": "odborník na plynárenství v EGÚ Brno",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "listed": true,
+          "introCue": [
+            561,
+            571
+          ],
+          "exitCue": [
+            949,
+            958
+          ]
+        },
+        {
+          "name": "Lenka Horáková",
+          "capacity": "prezidentka Společnosti horské medicíny",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "listed": true,
+          "introCue": [
+            984,
+            992
+          ],
+          "exitCue": [
+            1182,
+            1194
+          ]
+        }
+      ]
+    }
+  ]
+}

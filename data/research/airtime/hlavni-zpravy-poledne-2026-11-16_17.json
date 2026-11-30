@@ -1,0 +1,216 @@
+{
+  "station": "cro-plus",
+  "method": "Dvě polední vydání. Jména a role na kartě ČRo porovnány s českým zvukem. Místní strojový přepis celého vydání a samostatná kontrola krátkých úseků určují poslechová okna v sekundách od začátku archivního souboru. Uvedení a rozloučení rámují rozhovor včetně otázek moderátora a případných citací. U nahrané reportáže označuje exitCue podpis redaktorky.",
+  "comparison": "scripts/compare_audio.py vydani.mp3 hodina.mp3 --scan --summary-json 0.6. Kladný výsledek používá skutečnou polední hodinu ČRo Plus pro příslušné datum, kontrola u obou vydání polední hodinu z 18. listopadu. Intervaly jsou polootevřené, v sekundách.",
+  "blocks": [
+    {
+      "date": "2026-11-16",
+      "slotId": 21382766,
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/demonstrace-na-letne-babis-v-izraeli-potravinova-sbirka",
+      "creditSource": "https://radiozurnal.rozhlas.cz/demonstrace-na-letne-babis-v-izraeli-potravinova-sbirka-9656857",
+      "recording": {
+        "url": "https://croaod.cz/download/3f2a4245-998a-44f1-9e31-13995b745ad8.mp3",
+        "sha256": "9ab45bca33c1f0b5a405cf47fb66d2037211ae272d6112e8f33136baa1a78bba"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/16/12.mp3",
+        "sha256": "3113f64d619d2128729cf46edf24886e87e4949523b2bc86081aa9372dbb55bb"
+      },
+      "audioMatch": {
+        "windowSeconds": 8,
+        "threshold": 0.6,
+        "probes": 149,
+        "matchedProbes": 149,
+        "intervals": [
+          {
+            "referenceStart": 0,
+            "referenceEnd": 1187,
+            "aircheckStart": 610.3,
+            "aircheckEnd": 1797.3,
+            "offsetSeconds": 610.3,
+            "probes": 149,
+            "minSimilarity": 0.811
+          }
+        ]
+      },
+      "differentDayControl": {
+        "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/18/12.mp3",
+        "sha256": "15004de947b4848976f92e8e6ece1d77f51527b89b1c25f72f614c13c1264fc9",
+        "windowSeconds": 8,
+        "threshold": 0.6,
+        "probes": 149,
+        "matchedProbes": 0,
+        "intervals": []
+      },
+      "appearances": [
+        {
+          "name": "Lubomír Kopeček",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            63,
+            75
+          ],
+          "exitCue": [
+            520,
+            530
+          ],
+          "listed": true,
+          "capacity": "Katedra politologie Fakulty sociálních studií MUNI"
+        },
+        {
+          "name": "Břetislav Tureček",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            563,
+            572
+          ],
+          "exitCue": [
+            924,
+            931
+          ],
+          "listed": true,
+          "capacity": "vedoucí Centra pro studium Blízkého východu Metropolitní univerzity Praha"
+        },
+        {
+          "name": "Věra Doušová",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            945,
+            954
+          ],
+          "exitCue": [
+            1181,
+            1187
+          ],
+          "listed": true,
+          "capacity": "předsedkyně Potravinové banky pro Prahu a Středočeský kraj"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "slotId": 21382879,
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/vyroci-17-listopadu-poskozeni-krymskeho-mostu-predstaveni",
+      "creditSource": "https://radiozurnal.rozhlas.cz/vyroci-17-listopadu-poskozeni-krymskeho-mostu-predstaveni-researching-havel-9657083",
+      "recording": {
+        "url": "https://portal.rozhlas.cz/sites/default/files/audios/2b216c4d2687dbac6595467304e393a1.mp3",
+        "sha256": "c350c78c2cdea023989f9716dabab836728539e4ff0defe0430cf302d67dc0dd"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/17/12.mp3",
+        "sha256": "e44a6b790364fd01af7ce9ccb7edb68eec8e0a27a91570267bb6bd304cc4f5b1"
+      },
+      "audioMatch": {
+        "windowSeconds": 8,
+        "threshold": 0.6,
+        "probes": 152,
+        "matchedProbes": 152,
+        "intervals": [
+          {
+            "referenceStart": 0,
+            "referenceEnd": 1210,
+            "aircheckStart": 587.9,
+            "aircheckEnd": 1797.9,
+            "offsetSeconds": 587.9,
+            "probes": 152,
+            "minSimilarity": 0.891
+          }
+        ]
+      },
+      "differentDayControl": {
+        "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/18/12.mp3",
+        "sha256": "15004de947b4848976f92e8e6ece1d77f51527b89b1c25f72f614c13c1264fc9",
+        "windowSeconds": 8,
+        "threshold": 0.6,
+        "probes": 152,
+        "matchedProbes": 0,
+        "intervals": []
+      },
+      "appearances": [
+        {
+          "name": "Tereza Hübscherová",
+          "appearance": "interview",
+          "editorialRole": "station_reporter",
+          "introCue": [
+            41,
+            51
+          ],
+          "exitCue": [
+            167,
+            178
+          ],
+          "listed": false,
+          "capacity": "reportérka na Národní třídě",
+          "nameSource": "https://radiozurnal.rozhlas.cz/tereza-hubscherova-9347397",
+          "appearanceNote": "Odpovídá na otázky moderátora z místa. Součástí vstupu jsou i krátké nahrané citace."
+        },
+        {
+          "name": "Petr Hartman",
+          "appearance": "interview",
+          "editorialRole": "station_commentator",
+          "introCue": [
+            178,
+            185
+          ],
+          "exitCue": [
+            483,
+            489
+          ],
+          "listed": true,
+          "capacity": "politický komentátor Českého rozhlasu"
+        },
+        {
+          "name": "Martin Dorazín",
+          "appearance": "interview",
+          "editorialRole": "station_correspondent",
+          "introCue": [
+            513,
+            523
+          ],
+          "exitCue": [
+            855,
+            874
+          ],
+          "listed": true,
+          "capacity": "ukrajinský zpravodaj Českého rozhlasu"
+        },
+        {
+          "name": "Kateřina Havlíková",
+          "appearance": "report",
+          "editorialRole": "station_correspondent",
+          "introCue": [
+            897,
+            904
+          ],
+          "exitCue": [
+            1005,
+            1010
+          ],
+          "listed": true,
+          "appearanceNote": "Moderátor ohlašuje nahranou reportáž z divadla. Před následujícím rozhovorem zazní podpis z Varšavy.",
+          "capacity": "reportérka Českého rozhlasu"
+        },
+        {
+          "name": "Ondřej Hrab",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            1019,
+            1033
+          ],
+          "exitCue": [
+            1198,
+            1210
+          ],
+          "listed": true,
+          "capacity": "z Centra dokumentárního divadla"
+        }
+      ]
+    }
+  ]
+}

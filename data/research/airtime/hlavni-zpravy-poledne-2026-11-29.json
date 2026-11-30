@@ -1,0 +1,97 @@
+{
+  "station": "cro-plus",
+  "method": "Časová okna představení a rozloučení jsou v sekundách od začátku archivní nahrávky. Hranice vycházejí z českého strojového přepisu celého vydání a druhého přepisu krátkých úseků. Do času rozhovoru patří otázky moderátora mezi koncem představení a začátkem rozloučení.",
+  "comparison": "scripts/compare_audio.py vydani.mp3 hodina.mp3 --scan --summary-json 0.55",
+  "blocks": [
+    {
+      "date": "2026-11-29",
+      "slotId": 21384154,
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/emisni-norma-euro-7-predcasne-volby-ve-spanelsku-ukrajinske",
+      "creditSource": "https://radiozurnal.rozhlas.cz/emisni-norma-euro-7-predcasne-volby-ve-spanelsku-ukrajinske-dronove-utoky-u-9659785",
+      "recording": {
+        "url": "https://croaod.cz/download/9428e68d-f477-4984-b8f2-8f425e7bf8bc.mp3",
+        "sha256": "e3319f17bb00d77e44bde5ad72cfd4adc42b32b0d965e5cce14408a8128c8f13"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/29/12.mp3",
+        "sha256": "a6796382e08ea91c9201e124770b5c19db7e5f505dffa3301ae0c1889a030cc8"
+      },
+      "audioMatch": {
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 150,
+        "matchedProbes": 150,
+        "intervals": [
+          {
+            "referenceStart": 0,
+            "referenceEnd": 1194,
+            "aircheckStart": 605.0,
+            "aircheckEnd": 1799.0,
+            "offsetSeconds": 605.0,
+            "probes": 150,
+            "minSimilarity": 0.637
+          }
+        ]
+      },
+      "differentDayControl": {
+        "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/28/12.mp3",
+        "sha256": "5f11025793cb19900545de11f3268e81dc400b6c2f5e49a34113e7a7837ab59d",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 150,
+        "matchedProbes": 0,
+        "intervals": []
+      },
+      "appearances": [
+        {
+          "name": "Petr Knap",
+          "capacity": "strategický poradce v automobilovém průmyslu",
+          "appearance": "interview",
+          "listed": true,
+          "introCue": [
+            43,
+            52
+          ],
+          "exitCue": [
+            402,
+            410
+          ],
+          "editorialRole": "external_guest"
+        },
+        {
+          "name": "Milan Slezák",
+          "capacity": "zahraničněpolitický analytik",
+          "appearance": "interview",
+          "listed": true,
+          "introCue": [
+            442,
+            450
+          ],
+          "exitCue": [
+            754,
+            765
+          ],
+          "editorialRole": "station_collaborator",
+          "roleSource": "https://radiozurnal.rozhlas.cz/mistni-referenda-v-cesku-poprava-americkeho-armadniho-psychiatra-cena-miru-pro-9648747",
+          "appearanceNote": "V nedělním vysílání je představen jako zahraničněpolitický analytik. Karta Hlavních zpráv z 9. října dokládá spolupráci s Českým rozhlasem."
+        },
+        {
+          "name": "Michael Romancov",
+          "capacity": "politický geograf z Fakulty sociálních věd Univerzity Karlovy",
+          "appearance": "interview",
+          "listed": true,
+          "introCue": [
+            789,
+            799
+          ],
+          "exitCue": [
+            1166,
+            1179
+          ],
+          "editorialRole": "external_guest"
+        }
+      ]
+    }
+  ]
+}

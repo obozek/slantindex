@@ -7,7 +7,12 @@
     "about": "https://amo.cz/temata",
     "finding": "V říjnu 2026 vydala rozbor toho, jak českou zahraniční politiku utvářejí vláda, prezident, opozice, státní správa a soukromý sektor. Sleduje mimo jiné vztah k Ukrajině, EU a NATO.",
     "publication": "https://amo.cz/publikace/reading-the-map-actors-motives-and-trajectories-in-czech-foreign-policy",
-    "example": {"date": "2026-11-27", "show": "Osobnost Plus", "topic": "Podpora Ukrajiny a bezpečnost Evropy", "url": "https://plus.rozhlas.cz/osud-evropy-je-spojeny-s-ukrajinou-kdyz-nezastavime-rusko-neobstojime-ani-jinak-9659485"}
+    "example": {
+      "date": "2026-11-27",
+      "show": "Osobnost Plus",
+      "topic": "Podpora Ukrajiny a bezpečnost Evropy",
+      "url": "https://plus.rozhlas.cz/osud-evropy-je-spojeny-s-ukrajinou-kdyz-nezastavime-rusko-neobstojime-ani-jinak-9659485"
+    }
   },
   {
     "id": "asz-cr",
@@ -15,9 +20,14 @@
     "kind": "Profesní sdružení",
     "description": "Asociace hájí zájmy soukromých zemědělců. Za základ zemědělství a života na venkově považuje rodinné farmy.",
     "about": "https://www.asz.cz/o-asz/",
-    "finding": "K návrhu povinně oznamovat prodej půdy asociace zveřejnila rozhovor se svým předsedou. Upozornil, že samotná informace o prodeji menší farmě nepomůže přeplatit větší podnik.",
-    "publication": "https://www.asz.cz/clanek/16901/sebestyan-chce-zavest-hlaseni-prodeje-pudy-vetsi-podniky-nas-stejne-preplati-rika-sef-asociace-farmaru/",
-    "example": {"date": "2026-11-02", "show": "Interview Plus", "topic": "Předkupní právo a oznamování prodeje zemědělské půdy", "url": "https://plus.rozhlas.cz/zemedelec-stefl-predkupni-pravo-najemcu-pudy-bylo-protiustavni-oznamovaci-9653872"}
+    "finding": "Asociace navrhla 15 opatření pro připravovaný zákon o rodinných farmách. Chce například usnadnit převod majetku, podpor a závazků v rodině, když hospodaření přebírá další generace.",
+    "publication": "https://www.asz.cz/clanek/10003/co-konkretne-by-melo-byt-obsahem-zakona-o-rodinnych-farmach/",
+    "example": {
+      "date": "2026-11-02",
+      "show": "Interview Plus",
+      "topic": "Předkupní právo a oznamování prodeje zemědělské půdy",
+      "url": "https://plus.rozhlas.cz/zemedelec-stefl-predkupni-pravo-najemcu-pudy-bylo-protiustavni-oznamovaci-9653872"
+    }
   },
   {
     "id": "idea",
@@ -27,7 +37,12 @@
     "about": "https://idea.cerge-ei.cz/o-nas/",
     "finding": "Studie z listopadu 2024 vyčísluje dopad nedostatku míst v mateřských školách na veřejné rozpočty. Porovnává náklady na další místa s příjmy spojenými s návratem rodičů do práce.",
     "publication": "https://idea.cerge-ei.cz/studies/verejna-podpora-mist-ve-skolkach-se-stale-vyplati-analyza-vynosu-a-nakladu",
-    "example": {"date": "2026-04-09", "show": "Řečí peněz", "topic": "Kapacity středních škol a úloha rodiny při přijímacích zkouškách", "url": "https://plus.rozhlas.cz/zkousky-na-stredni-skoly-jsou-nastaveny-pro-deti-ktere-se-narodily-do-dobre-9608326"}
+    "example": {
+      "date": "2026-04-09",
+      "show": "Řečí peněz",
+      "topic": "Kapacity středních škol a úloha rodiny při přijímacích zkouškách",
+      "url": "https://plus.rozhlas.cz/zkousky-na-stredni-skoly-jsou-nastaveny-pro-deti-ktere-se-narodily-do-dobre-9608326"
+    }
   },
   {
     "id": "paq-research",
@@ -35,9 +50,20 @@
     "kind": "Výzkumná organizace",
     "description": "PAQ Research zkoumá sociální a regionální rozdíly v Česku. Zveřejňuje také analýzy daní a financování obcí.",
     "about": "https://www.paqresearch.cz/",
-    "finding": "Ve studii o zdanění nemovitostí modeluje přesun části daňové zátěže z práce na držení nemovitostí. Výši daně navrhuje těsněji svázat s hodnotou nemovitosti.",
-    "publication": "https://www.paqresearch.cz/content/files/2025/04/PAQ_Nemovitosti_Studie.pdf",
-    "example": {"date": "2020-02-17", "show": "Interview Plus", "topic": "Chudoba, exekuce a přístup ke vzdělání v regionech", "url": "https://plus.rozhlas.cz/chude-regiony-se-vylidnuji-lide-pracuji-na-cerno-noveho-kantora-tam-nedostanete-8149468"}
+    "finding": "Společně s Centrem veřejných financí a IDEA navrhuje snížit zdanění práce a zvýšit výběr z majetku a spotřeby. Vůči roku 2024 vyčíslili autoři čistý přírůstek na 73 miliard Kč.",
+    "publication": "https://chytrejsidane.cz/Studie_Chytrejsi_dane.pdf#page=51",
+    "example": {
+      "date": "2026-11-18",
+      "show": "Ranní Plus",
+      "topic": "Dopady ekonomické prognózy na domácnosti. Rozhovor s Danielem Prokopem od 7:19 v přehrávači.",
+      "url": "https://plus.rozhlas.cz/ceske-firmy-brzdi-ceny-energii-i-situace-nemecka-expert-spicar-umensuji-az-9657218"
+    },
+    "verification": {
+      "first": "2026-10-29",
+      "last": "2026-11-27",
+      "text": "V pořadu Život k nezaplacení jsme porovnali čtyři listopadové rozhovory s hodinovými záznamy obou stanic. Všechny čtyři zazněly ve středu po 11. hodině na Radiožurnálu. Ve stejných čtyřech hodinách na Plusu jsme je nenašli. Jiné časy tato kontrola nepokrývá.",
+      "source": "https://github.com/obozek/slantindex/blob/6e9bd42105189a2f6fd3bd0f3c8eb9199b2a9a2b/docs/paq-listopad.md"
+    }
   },
   {
     "id": "stem",
@@ -47,6 +73,608 @@
     "about": "https://www.stem.cz/?metodologie=standardni-model-stem-od-roku-2026",
     "finding": "V září 2026 se ústav ptal na fungování demokracie a výsledky srovnal s dřívějšími šetřeními. Zjištěné postoje patří dotazovaným lidem.",
     "publication": "https://www.stem.cz/pohled-ceske-verejnosti-na-fungovani-demokracie-se-rok-po-volbach-do-ps-mirne-zhorsil/",
-    "example": {"date": "2024-02-29", "show": "Interview Plus", "topic": "Jak Češi vnímají Evropu a členství v EU", "url": "https://plus.rozhlas.cz/evropska-unie-je-jedno-z-mala-temat-na-ktere-cesi-nejsou-experty-glosuje-9184990"}
+    "example": {
+      "date": "2024-02-29",
+      "show": "Interview Plus",
+      "topic": "Jak Češi vnímají Evropu a členství v EU",
+      "url": "https://plus.rozhlas.cz/evropska-unie-je-jedno-z-mala-temat-na-ktere-cesi-nejsou-experty-glosuje-9184990"
+    }
+  },
+  {
+    "id": "centrum-verejnych-financi",
+    "name": "Centrum veřejných financí",
+    "kind": "Ekonomické výzkumné centrum",
+    "description": "Centrum působí při Institutu ekonomických studií FSV UK. Zkoumá příjmy a výdaje veřejných rozpočtů i pravidla jejich sestavování.",
+    "about": "https://centrumverejnychfinanci.cz/o-nas/",
+    "finding": "Společně s PAQ Research a IDEA vydalo návrh, který přesouvá část zdanění z práce na majetek a spotřebu. Součástí modelu je také odhad celkové změny příjmů veřejných rozpočtů.",
+    "publication": "https://idea.cerge-ei.cz/zpravy/chytrejsi-dane-navrh-reformy-pro-odolne-a-prosperujici-cesko",
+    "example": {
+      "date": "2026-11-27",
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "topic": "Dopad navržené daně z rafinerií na rozpočet",
+      "url": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620"
+    }
+  },
+  {
+    "id": "europeum",
+    "name": "Institut pro evropskou politiku EUROPEUM",
+    "kind": "Výzkumný institut",
+    "description": "EUROPEUM se zabývá evropskou integrací a jejími důsledky pro Česko. Publikuje podklady k rozhodování o evropských politikách.",
+    "about": "https://www.europeum.org/",
+    "finding": "Filip Křenek z institutu spolu s Josefem Bičem zpracoval doporučení z kulatého stolu Národního konventu o EU z března 2025. Dokument rozebírá české priority pro rozpočet Unie na roky 2028–2034, včetně zemědělství, obrany a podpory Ukrajiny.",
+    "publication": "https://www.europeum.org/wp-content/uploads/Doporuceni_28.3.2025.pdf",
+    "example": {
+      "date": "2026-11-27",
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "topic": "Spory o víceletý rozpočet Evropské unie",
+      "url": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531"
+    }
+  },
+  {
+    "id": "dtest",
+    "name": "dTest",
+    "kind": "Spotřebitelská organizace",
+    "description": "dTest se věnuje ochraně spotřebitelů. Poskytuje poradenství a připravuje vzdělávací materiály také pro obchodníky.",
+    "about": "https://www.dtest.cz/",
+    "finding": "V kurzu pro podnikatele vysvětluje, jak rozpoznat nekalé obchodní praktiky včetně zavádějících slev.",
+    "publication": "https://podnikatel.dtest.cz/vzdelavaci_kurzy/jak-se-vyhnout-nekalym-obchodnim-praktikam/",
+    "example": {
+      "date": "2026-11-27",
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "topic": "Zavádějící slevy v internetových obchodech",
+      "url": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531"
+    }
+  },
+  {
+    "id": "platforma-pro-socialni-bydleni",
+    "name": "Platforma pro sociální bydlení",
+    "kind": "Odborná a advokační platforma",
+    "description": "Platforma se zabývá bytovou nouzí, dostupností bydlení a nastavením veřejné podpory domácnostem.",
+    "about": "https://socialnibydleni.org/",
+    "finding": "Ve společném vyjádření z 5. listopadu 2026 popsala, jak výpočet uznatelných nákladů na bydlení ovlivňuje nájemníky v dražších městech a nízkopříjmové vlastníky.",
+    "publication": "https://socialnibydleni.org/aktuality/vladni-uprava-normativu-problemy-superdavky-nevyresila-rodinam-hrozi-ze-prijdou-o-bydleni-socialni-sluzby-kritizuji-rozbeh-davkove-reformy",
+    "example": {
+      "date": "2026-11-05",
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "topic": "Výpočet nákladů na bydlení v nové sociální dávce",
+      "url": "https://radiozurnal.rozhlas.cz/zmeny-ve-vypoctu-superdavky-deset-let-vezeni-pro-studentskeho-lidra-wonga-9654549"
+    }
+  },
+  {
+    "id": "ano",
+    "name": "ANO",
+    "kind": "Politické hnutí",
+    "description": "Hnutí ANO 2011 zveřejňuje program pro sněmovní volby. Část věnovaná veřejným financím obsahuje konkrétní návrhy změn daní.",
+    "about": "https://www.anobudelip.cz/",
+    "finding": "V programu pro volby v roce 2025 hnutí navrhlo snížit daň z příjmů firem z 21 na 19 procent a obnovit daňovou slevu pro pracující studenty.",
+    "publication": "https://www.anobudelip.cz/file/edee/ke-stazeni/volebni-program-2025.pdf",
+    "example": {
+      "date": "2026-11-18",
+      "show": "Pro a proti",
+      "topic": "Vztahy mezi koalicí a opozicí v Poslanecké sněmovně",
+      "url": "https://plus.rozhlas.cz/odpovednost-za-atmosferu-ve-snemovne-ma-koalice-tvrdi-sebelova-mala-zlepsit-muze-9657229"
+    }
+  },
+  {
+    "id": "besip",
+    "name": "BESIP",
+    "kind": "Oddělení ministerstva dopravy",
+    "description": "BESIP koordinuje prevenci dopravních nehod. Připravuje kampaně pro řidiče i dopravní výchovu pro školy.",
+    "about": "https://besip.gov.cz/O-Besip/BESIP-o-nas",
+    "finding": "Strategie pro roky 2021 až 2030 stanoví cíl snížit počet lidí usmrcených a těžce zraněných při silničních nehodách na polovinu.",
+    "publication": "https://besip.gov.cz/getattachment/Pro-odborniky/Narodni-strategie-BESIP/Aktualni-strategie/Strategie-BESIP-2021-2030_ceska-verze-final_pro-WEB.pdf?lang=cs-CZ",
+    "example": {
+      "date": "2026-11-27",
+      "show": "Pro a proti",
+      "topic": "Dokazování a trestní postih agresivní jízdy",
+      "url": "https://plus.rozhlas.cz/agresivni-jizda-se-tezko-dokazuje-rika-soudce-besip-dnes-je-vice-podkladu-treba-9659382"
+    }
+  },
+  {
+    "id": "ceska-skolni-inspekce",
+    "name": "Česká školní inspekce",
+    "kind": "Správní úřad",
+    "description": "Inspekce hodnotí výuku a školské služby v mateřských, základních i středních školách. Její působnost zahrnuje veřejné, soukromé i církevní školy.",
+    "about": "https://csicr.cz/cz/Zakladni-informace/O-nas",
+    "finding": "Pro školní rok 2026/2027 zveřejnila kritéria, podle kterých inspektoři posuzují podmínky ve škole, průběh výuky a výsledky žáků. Stejný rámec umožňuje sledovat vývoj jednotlivých škol.",
+    "publication": "https://www.csicr.cz/cz/Dokumenty/Kriteria-hodnoceni/Kriteria-hodnoceni-podminek%2C-prubehu-a-vysled-%2811%29",
+    "example": {
+      "date": "2026-10-29",
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "topic": "Kolik času mohou ředitelé škol věnovat kvalitě výuky",
+      "url": "https://radiozurnal.rozhlas.cz/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality-vyuky-ve-skolach-9653205"
+    }
+  },
+  {
+    "id": "cmkos",
+    "name": "ČMKOS",
+    "kind": "Odborová centrála",
+    "description": "Českomoravská konfederace odborových svazů zastupuje zaměstnance. Vyjednává o pracovních podmínkách a připomínkuje pracovněprávní předpisy.",
+    "about": "https://www.cmkos.cz/kdo-jsme/",
+    "finding": "V kampani Nechci IČO vyzvala zaměstnance a veřejnost, aby se obrátili na poslance kvůli návrhu změnit definici závislé práce. Konfederace požadovala zachovat dosavadní znění.",
+    "publication": "https://www.cmkos.cz/25453/vlada-couvla-svarcsystem-zatim-pozastaven-jistota-prijde-az-po-tretim-cteni/",
+    "example": {
+      "date": "2026-09-30",
+      "show": "Pro a proti",
+      "topic": "Kdy jde o práci na živnost a kdy o zaměstnání",
+      "url": "https://plus.rozhlas.cz/osvc-nebo-zamestnanec-podnikatele-vitaji-upresneni-je-legalizace-svarcystemu-9646425"
+    }
+  },
+  {
+    "id": "globsec",
+    "name": "GLOBSEC",
+    "kind": "Výzkumná organizace",
+    "description": "GLOBSEC se zabývá bezpečností Evropy a jejími vztahy se spojenci. Pořádá odborná setkání a zveřejňuje výsledky výzkumu.",
+    "about": "https://www.globsec.org/sites/default/files/2024-06/GLOBSEC%20Transparency%20Report%202023.pdf",
+    "finding": "Zpráva GLOBSEC Trends 2026 porovnává názory respondentů ve 14 zemích. Otázky se týkaly mimo jiné role NATO, vlastní obrany evropských zemí a války na Ukrajině.",
+    "publication": "https://www.globsec.org/sites/default/files/2026-11/GLOBSEC%20Trends%202026.pdf",
+    "example": {
+      "date": "2026-11-05",
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "topic": "Dopady rozhodnutí ČNB o úrokových sazbách na hypotéky",
+      "url": "https://radiozurnal.rozhlas.cz/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny-a-epidemie-eboly-v-9654627"
+    }
+  },
+  {
+    "id": "hospodarska-komora-cr",
+    "name": "Hospodářská komora ČR",
+    "kind": "Podnikatelská samospráva",
+    "description": "Hospodářská komora České republiky zastupuje podnikatele a vyjadřuje se k pravidlům, která se týkají jejich činnosti.",
+    "about": "https://www.komora.cz/app/uploads/2026/06/statut-hk-cr_260501-1.pdf",
+    "finding": "V listopadu 2026 komora podpořila návrh upřesnit definici závislé práce. Podle jejího stanoviska by změna usnadnila rozlišení podnikání od zaměstnání při kontrolách.",
+    "publication": "https://www.komora.cz/blog/tiskova-zprava/hospodarska-komora-cr-vita-prisnejsi-boj-s-nelegalnim-zamestnavanim-odmita-manipulace-o-zpresneni-definice-zavisle-prace/",
+    "example": {
+      "date": "2026-09-30",
+      "show": "Pro a proti",
+      "topic": "Rozlišení samostatné výdělečné činnosti a závislé práce",
+      "url": "https://plus.rozhlas.cz/osvc-nebo-zamestnanec-podnikatele-vitaji-upresneni-je-legalizace-svarcystemu-9646425"
+    }
+  },
+  {
+    "id": "kdu-csl",
+    "name": "KDU-ČSL",
+    "kind": "Politická strana",
+    "description": "Lidovci se hlásí ke křesťanskodemokratické tradici. Jejich poslanci se v doložené debatě věnovali financování krajů.",
+    "about": "https://www.kdu.cz/getattachment/O-nas/Dokumenty/Stanovy/Stanovy-KDU-CSL_2026.pdf.aspx",
+    "finding": "V říjnu 2026 poslanci strany kritizovali návrh převést krajský podíl z poplatků za odběr podzemní vody na stát. Upozornili, že kraje tyto peníze mohou použít na vodohospodářské stavby.",
+    "publication": "https://www.kdu.cz/aktualne/tiskove-zpravy-snemovna-pcr/hladik-a-vyborny-ano-chce-zvysit-poplatek-za-podze",
+    "example": {
+      "date": "2026-11-11",
+      "show": "Pro a proti",
+      "topic": "Kdo má dostávat výnos z poplatků za odběr podzemní vody",
+      "url": "https://plus.rozhlas.cz/nestrasme-kraje-ze-prijdou-o-penize-za-odber-vody-zni-z-ano-lidovci-babis-utoci-9655768"
+    }
+  },
+  {
+    "id": "lekari-bez-hranic",
+    "name": "Lékaři bez hranic",
+    "kind": "Humanitární zdravotnická organizace",
+    "description": "Lékaři bez hranic poskytují zdravotní péči v oblastech zasažených konfliktem nebo epidemií. Zveřejňují zprávy z míst, kde jejich týmy pracují.",
+    "about": "https://www.lekari-bez-hranic.cz/",
+    "finding": "V říjnu 2026 popsali situaci v léčebném centru pro pacienty s ebolou v konžském Butembu a vyzvali k rozšíření péče v provincii Severní Kivu.",
+    "publication": "https://www.lekari-bez-hranic.cz/aktuality/na-vychode-konga-se-ebola-siri-jako-pozar-lecebne-kapacity-na-epidemii-stale-nestaci",
+    "example": {
+      "date": "2026-11-05",
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "topic": "Možnosti očkování při epidemii eboly v Kongu",
+      "url": "https://radiozurnal.rozhlas.cz/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny-a-epidemie-eboly-v-9654627"
+    }
+  },
+  {
+    "id": "masarykova-univerzita",
+    "name": "Masarykova univerzita",
+    "kind": "Veřejná vysoká škola",
+    "description": "Na brněnské univerzitě se politickými stranami a volbami zabývají výzkumníci Fakulty sociálních studií.",
+    "about": "https://www.muni.cz/o-univerzite",
+    "finding": "Kniha čtyř autorů z roku 2018 zkoumá, jak osobní zdroje zakladatelů a budování členské základny ovlivnily vývoj Věcí veřejných, ANO, Úsvitu a SPD.",
+    "publication": "https://www.muni.cz/vyzkum/publikace/1469267",
+    "example": {
+      "date": "2026-11-24",
+      "show": "Osobnost Plus",
+      "topic": "Proměny českých politických stran od devadesátých let",
+      "url": "https://plus.rozhlas.cz/politolog-kopecek-zijeme-v-dobe-andreje-babise-jeho-vlada-dnes-priskrcuje-9658649"
+    }
+  },
+  {
+    "id": "milion-chvilek",
+    "name": "Milion chvilek pro demokracii",
+    "kind": "Občanský spolek",
+    "description": "Spolek pořádá veřejná shromáždění a organizuje občanské výzvy. Místní skupiny a dobrovolníci se zapojují do jeho akcí po celém Česku.",
+    "about": "https://milionchvilek.cz/o-nas",
+    "finding": "Ve výzvě z Letné z 15. listopadu 2026 spolek pozval vládu k veřejnému jednání. Mezi tématy uvedl návrh zákona o veřejnoprávních médiích a obsazení vedení Sněmovny.",
+    "publication": "https://milionchvilek.cz/clanek/dialog-4-36",
+    "example": {
+      "date": "2026-11-23",
+      "show": "Pro a proti",
+      "topic": "Požadavky demonstrace na Letné a komunikace vlády",
+      "url": "https://plus.rozhlas.cz/co-zmeni-letna-vlada-komunikuje-permanentne-rika-vondracek-milion-chvilek-dialog-9658278"
+    }
+  },
+  {
+    "id": "motoriste-sobe",
+    "name": "Motoristé sobě",
+    "kind": "Politická strana",
+    "description": "Motoristé sobě ve svém sněmovním programu zveřejňují návrhy mimo jiné pro dopravu a školství.",
+    "about": "https://motoristesobe.cz/",
+    "finding": "V programu pro volby v roce 2025 požadovali ukončit tehdejší podobu společného vzdělávání a zřídit pro část dětí speciální školy nebo třídy.",
+    "publication": "https://motoristesobe.cz/program2025",
+    "example": {
+      "date": "2026-11-02",
+      "show": "Pro a proti",
+      "topic": "Změny financování inkluze a spádovost školských poraden",
+      "url": "https://plus.rozhlas.cz/mene-inkluze-jiny-pristup-deti-ve-studiu-nepoznamena-slibuji-motoriste-9653884"
+    }
+  },
+  {
+    "id": "ods",
+    "name": "ODS",
+    "kind": "Politická strana",
+    "description": "Občanská demokratická strana ve svém přehledu zásad uvádí ochranu soukromého vlastnictví, nízké daně a omezení byrokracie.",
+    "about": "https://www.ods.cz/o-nas",
+    "finding": "V návrhu daňové reformy ODS popsala daňovou brzdu, která má stanovit horní hranici daňového zatížení. Navrhla také snížit odvody u zkrácených úvazků.",
+    "publication": "https://www.ods.cz/5-priorit/dane",
+    "example": {
+      "date": "2026-11-12",
+      "show": "Pro a proti",
+      "topic": "Návrh ústavního zákona o obecném referendu",
+      "url": "https://plus.rozhlas.cz/nevybavuji-si-kdy-cesko-potrebovalo-referendum-zni-z-ods-obohacuje-demokracii-9656069"
+    }
+  },
+  {
+    "id": "sinopsis",
+    "name": "Sinopsis",
+    "kind": "Sinologický projekt",
+    "description": "Sinopsis je projekt organizace AcaMedia. Na jeho rozborech Číny se podílejí také sinologové z Filozofické fakulty Univerzity Karlovy.",
+    "about": "https://sinopsis.cz/vztah-projektu-sinopsis-a-ff-uk-praha/",
+    "finding": "V listopadovém přehledu Sinopsis rozebírá rozsudek nad hongkongským aktivistou Joshuou Wongem a popisuje, jak část hongkongského prodemokratického hnutí působí v exilu.",
+    "publication": "https://sinopsis.cz/cina-a-svet-tento-tyden-spion-bez-trestu/",
+    "example": {
+      "date": "2026-11-05",
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "topic": "Rozsudek nad Joshuou Wongem po protestech v Hongkongu",
+      "url": "https://radiozurnal.rozhlas.cz/zmeny-ve-vypoctu-superdavky-deset-let-vezeni-pro-studentskeho-lidra-wonga-9654549"
+    }
+  },
+  {
+    "id": "society-for-all",
+    "name": "Society for All",
+    "kind": "Vzdělávací spolek",
+    "description": "Society for All připravuje metodické materiály a školení pro učitele, kteří pracují s dětmi s různými vzdělávacími potřebami.",
+    "about": "https://societyforall.cz/",
+    "finding": "Autorky spolku přizpůsobily pro české školy příručku pro hodnocení náročného chování. Učitelům nabízí postup, jak rozpoznat spouštěče chování žáka a sestavit pro něj plán podpory.",
+    "publication": "https://societyforall.cz/funkcni-hodnoceni-chovani-a-plan-podpory-chovani-pro-zaka",
+    "example": {
+      "date": "2026-10-30",
+      "show": "Pro a proti",
+      "topic": "Jak mohou školy reagovat na agresivitu žáků",
+      "url": "https://plus.rozhlas.cz/vyloucit-agresivniho-zaka-ze-skoly-problemy-neresi-uznava-ministerstvo-s-detmi-9653368"
+    }
+  },
+  {
+    "id": "stan",
+    "name": "STAN",
+    "kind": "Politické hnutí",
+    "description": "Starostové a nezávislí se ve svém programu zabývají financováním obcí a jejich pravomocemi.",
+    "about": "https://www.starostove.cz/files/stanovy-2024-schvalene-snemem.pdf",
+    "finding": "V Dobrém programu hnutí navrhuje zvýšit z 1,5 až na 10 procent část výnosu daně ze závislé činnosti, kterou si obce rozdělí podle počtu zaměstnanců na svém území.",
+    "publication": "https://www.starostove.cz/dobry-program-detailne",
+    "example": {
+      "date": "2026-11-18",
+      "show": "Pro a proti",
+      "topic": "Spolupráce poslaneckých klubů a průběh jednání Sněmovny",
+      "url": "https://plus.rozhlas.cz/odpovednost-za-atmosferu-ve-snemovne-ma-koalice-tvrdi-sebelova-mala-zlepsit-muze-9657229"
+    }
+  },
+  {
+    "id": "aperio",
+    "name": "Aperio",
+    "kind": "Organizace pro podporu rodičů",
+    "description": "Aperio se zabývá právními a psychologickými otázkami rodičovství, možnostmi sladit práci s péčí a životem rodičů, kteří pečují o děti sami.",
+    "about": "https://www.aperio.cz/tema/pro-odborniky",
+    "finding": "V projektu Objev svůj hlas – objev svou sílu spojilo lidi, kteří ve svých obcích připravovali služby pro sólo rodiče. Mezi jejich návrhy patřila komunitní centra i sdílené pracovní prostory.",
+    "publication": "https://www.aperio.cz/projekt-objev-svuj-hlas-objev-svou-silu",
+    "example": {
+      "date": "2026-11-19",
+      "show": "Hovory",
+      "topic": "Každodenní potřeby rodičů, kteří vychovávají děti sami",
+      "url": "https://plus.rozhlas.cz/solo-rodice-chteji-detem-doprat-normalni-detstvi-zapominaji-ale-na-svoje-potreby-9657443"
+    }
+  },
+  {
+    "id": "cesky-hydrometeorologicky-ustav",
+    "name": "Český hydrometeorologický ústav",
+    "kind": "Odborný ústav",
+    "description": "ČHMÚ sleduje počasí, stav vod a kvalitu ovzduší. Z měření sestavuje předpovědi a pravidelně hodnotí sucho.",
+    "about": "https://www.chmi.cz/",
+    "finding": "V týdenní zprávě z 24. listopadu 2026 porovnal průtoky řek s dlouhodobými listopadovými průměry. Popsal i očekávaný vliv srážek na vlhkost půdy.",
+    "publication": "https://en.chmi.cz/documents/42501/2852249/Tyden4726.pdf/1dacdc9f-514f-fe37-5bdf-b5e3f727973b?t=1795533844725",
+    "example": {
+      "date": "2026-11-26",
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "topic": "Sněžení a podmínky na českých silnicích",
+      "url": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312"
+    }
+  },
+  {
+    "id": "clovek-v-tisni",
+    "name": "Člověk v tísni",
+    "kind": "Humanitární organizace",
+    "description": "Člověk v tísni se s místními partnery podílí na humanitární pomoci. Na Ukrajině pomáhá domácnostem zasaženým válkou.",
+    "about": "https://www.clovekvtisni.cz/",
+    "finding": "V říjnu 2026 organizace popsala přípravy na zimu na Ukrajině. Dodávala palivo, pomáhala s jeho nákupem a zajišťovala opravy poškozených domů a vytápění.",
+    "publication": "https://www.clovekvtisni.cz/ukrajinu-ceka-dalsi-valecna-zima-pomahame-rodinam-zajistit-teplo-opravujeme-domy-i-vytapeni-13804gp",
+    "example": {
+      "date": "2026-11-05",
+      "show": "Hovory",
+      "topic": "Humanitární pomoc na Ukrajině před zimou",
+      "url": "https://plus.rozhlas.cz/regionalni-sef-cloveka-v-tisni-ukrajina-je-stale-odhodlana-branit-co-ma-9654522"
+    }
+  },
+  {
+    "id": "cvut",
+    "name": "České vysoké učení technické v Praze",
+    "kind": "Veřejná technická vysoká škola",
+    "description": "Na Fakultě elektrotechnické ČVUT se skupina multirobotických systémů zabývá tím, jak spolu mohou létající roboti spolupracovat.",
+    "about": "https://fel.cvut.cz/cs/fakulta",
+    "finding": "Výzkumníci v roce 2021 vyzkoušeli v poušti ve Spojených arabských emirátech společný let několika autonomních dronů. Projekt se zaměřil na vyhledávání lidí, kteří potřebují pomoc.",
+    "publication": "https://fel.cvut.cz/cs/aktualne/novinky/27841-drony-inspirovane-prirodou-nasi-robotici-napodobuji-let-hejna-ptaku",
+    "example": {
+      "date": "2026-11-05",
+      "show": "Osobnost Plus",
+      "topic": "Vývoj dronů a bezpečnost jejich provozu",
+      "url": "https://plus.rozhlas.cz/drony-nepotrebujeme-plnit-sklady-ale-mit-v-cesku-know-how-jak-drony-vyvijet-i-9654545"
+    }
+  },
+  {
+    "id": "metropolitni-univerzita-praha",
+    "name": "Metropolitní univerzita Praha",
+    "kind": "Soukromá vysoká škola",
+    "description": "Univerzita nabízí doktorské studium mezinárodních vztahů a evropských studií. Jeho součástí je výzkum evropské integrace a mezinárodní bezpečnosti.",
+    "about": "https://www.mup.cz/studijni-programy/doktorske-studium/mezinarodni-vztahy-a-evropska-studia/",
+    "finding": "Její nakladatelství v roce 2018 spoluvydalo knihu o bezpečnostní politice Visegrádské skupiny. Autoři porovnali, které hrozby čtyři země považují za podstatné a na čem se dokážou shodnout.",
+    "publication": "https://www.mup.cz/cabada-ladislav-waisova-sarka-a-kol-bezpecnostni-zahranicni-a-evropska-politika-visegradske-skupiny/",
+    "example": {
+      "date": "2026-11-19",
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "topic": "Další pomoc evropských spojenců Ukrajině",
+      "url": "https://radiozurnal.rozhlas.cz/koalice-ochotnych-a-pomoc-ukrajine-nove-vedeni-prahy-lecba-rakoviny-slinivky-9657638"
+    }
+  },
+  {
+    "id": "obcansky-institut",
+    "name": "Občanský institut",
+    "kind": "Vzdělávací a publikační spolek",
+    "description": "Občanský institut vydával bulletin a samostatné studie o politice, hospodářství a vztahu náboženství a státu. Archiv Scriptum uchovává digitalizované výtisky.",
+    "about": "https://scriptum.cz/cs/periodika/obcansky-institut",
+    "finding": "V září 2003 institut vydal přednášku Michaely Freiové o náboženství ve veřejném životě. Výtisk uvádí i okolnosti vzniku textu při návštěvě papeže na Slovensku.",
+    "publication": "https://files.scriptum.cz/scriptum/obcansky-institut/bulletin-oi_2003_145_ocr.pdf",
+    "example": {
+      "date": "2026-11-04",
+      "show": "Osobnost Plus",
+      "topic": "Výsledek amerických voleb a další možnosti prezidenta",
+      "url": "https://plus.rozhlas.cz/trump-jako-chroma-kachna-bude-spis-hyperaktivni-v-zahranicni-politice-9654251"
+    }
+  },
+  {
+    "id": "pirati",
+    "name": "Piráti",
+    "kind": "Politická strana",
+    "description": "Česká pirátská strana předkládá návrhy mimo jiné v oblasti hospodářské soutěže a pravomocí státních úřadů.",
+    "about": "https://www.pirati.cz/",
+    "finding": "V březnu 2026 Piráti představili změny, které by podle nich pomohly antimonopolnímu úřadu odhalovat kartely na trhu s potravinami.",
+    "publication": "https://www.pirati.cz/jak-pirati-pracuji/pirati-jednali-s-potravinovym-ombudsmanem-o-ferovych-cenach-potravin-navrhuji-silnejsi-pravomoci-antimonopolniho-uradu/",
+    "example": {
+      "date": "2026-11-25",
+      "show": "Pro a proti",
+      "topic": "Průběh výběrového řízení na předsedu ÚOHS",
+      "url": "https://plus.rozhlas.cz/vyberove-rizeni-na-sefa-uohs-bylo-vyhlaseno-pozde-vadi-piratum-vse-probiha-9658835"
+    }
+  },
+  {
+    "id": "spd",
+    "name": "SPD",
+    "kind": "Politické hnutí",
+    "description": "Svoboda a přímá demokracie zveřejňuje své ekonomické návrhy v programu pro sněmovní volby.",
+    "about": "https://spd.cz/wp-content/uploads/2025/12/Stanovy-politickeho-hnuti-SPD-v-PDF.pdf",
+    "finding": "V programu pro volby v roce 2025 hnutí požadovalo audit státních výdajů s cílem odstranit duplicitní činnosti. Navrhlo také vyrovnaný nebo přebytkový rozpočet v letech hospodářského růstu.",
+    "publication": "https://spd.cz/wp-content/uploads/2025/09/Program-SPD-pro-volby-do-Poslanecke-snemovny-2025.pdf",
+    "example": {
+      "date": "2026-11-20",
+      "show": "Pro a proti",
+      "topic": "Mimořádné zdanění rafinerií a jeho dopady na obce",
+      "url": "https://plus.rozhlas.cz/mimoradne-zdaneni-rafinerii-ochudi-obce-varuje-jakob-hrncir-budou-nizsi-stovky-9657730"
+    }
+  },
+  {
+    "id": "svobodni",
+    "name": "Svobodní",
+    "kind": "Politická strana",
+    "description": "Svobodní vedle hospodářských návrhů ve svém programu popisují, jak by se podle nich měli občané podílet na rozhodování mezi volbami.",
+    "about": "https://svobodni.cz/",
+    "finding": "V oddílu o přímé demokracii navrhují lidové veto. Po rozhodnutí parlamentu by občané mohli vyvolat hlasování, v němž by toto rozhodnutí potvrdili nebo zamítli.",
+    "publication": "https://svobodni.cz/politicky-program/",
+    "example": {
+      "date": "2026-11-12",
+      "show": "Pro a proti",
+      "topic": "Ústavní úprava celostátního referenda",
+      "url": "https://plus.rozhlas.cz/nevybavuji-si-kdy-cesko-potrebovalo-referendum-zni-z-ods-obohacuje-demokracii-9656069"
+    }
+  },
+  {
+    "id": "top-09",
+    "name": "TOP 09",
+    "kind": "Politická strana",
+    "description": "TOP 09 ve svých stanovách uvádí podporu tržní ekonomiky a členství Česka v Evropské unii.",
+    "about": "https://www.top09.cz/o-nas/stanovy/",
+    "finding": "V únoru 2026 strana zveřejnila výhrady k návrhu státního rozpočtu. S odkazem na stanovisko Národní rozpočtové rady uváděla, že vláda překročila povolený rámec o 64 miliard korun.",
+    "publication": "https://www.top09.cz/co-delame/tiskove-zpravy/rozpocet-na-exekuci-vlada-porusuje-zakon-a-zene-cesko-do-dluhove-pasti-32860.html",
+    "example": {
+      "date": "2026-11-20",
+      "show": "Pro a proti",
+      "topic": "Mimořádná daň pro rafinerie a její dopad na veřejné rozpočty",
+      "url": "https://plus.rozhlas.cz/mimoradne-zdaneni-rafinerii-ochudi-obce-varuje-jakob-hrncir-budou-nizsi-stovky-9657730"
+    }
+  },
+  {
+    "id": "univerzita-karlova",
+    "name": "Univerzita Karlova",
+    "kind": "Veřejná vysoká škola",
+    "description": "Na Univerzitě Karlově působí přírodovědné, lékařské, společenskovědní i humanitní fakulty. Výzkumu ledovců se věnuje její Přírodovědecká fakulta.",
+    "about": "https://cuni.cz/fakulty-a-soucasti",
+    "finding": "Tým vedený výzkumníky z Přírodovědecké fakulty zkoumal původ metanu unikajícího zpod grónského ledovce. Ve studii ho spojil s rozkladem organické hmoty nahromaděné během dřívějšího teplého období.",
+    "publication": "https://natur.cuni.cz/aktuality/11063-metan-unikajici-zpod-ledu-jako-dukaz-citlivosti-gronskeho-ledovce-na-klimaticke-zmeny",
+    "example": {
+      "date": "2026-11-01",
+      "show": "Leonardo Plus",
+      "topic": "Ústup tropických ledovců a podmínky jejich vzniku",
+      "url": "https://plus.rozhlas.cz/uz-jsme-ztratili-polovinu-ledovcu-v-alpach-rika-polarni-ekolozka-sabacka-vede-i-9652719"
+    }
+  },
+  {
+    "id": "ceska-televize",
+    "name": "Česká televize",
+    "kind": "Televize veřejné služby",
+    "description": "Česká televize zajišťuje domácí a zahraniční zpravodajství. Vedle hlavní relace Události provozuje zpravodajský program ČT24.",
+    "about": "https://ct24.ceskatelevize.cz/",
+    "finding": "V Událostech z 1. listopadu 2026 věnovala samostatný příspěvek sobotním protestům ve Francii a Německu. V archivu lze otevřít přímo tuto část relace.",
+    "publication": "https://www.ceskatelevize.cz/porady/1097181328-udalosti/226411000101101/cast/1217292/",
+    "example": {
+      "date": "2026-11-09",
+      "show": "Interview Plus",
+      "topic": "Příčiny protestů ve Francii a reakce tamní vlády",
+      "url": "https://plus.rozhlas.cz/vytrznici-ve-francii-si-prisvojuji-protesty-bez-nepokoju-ale-vlada-asi-9655269"
+    }
+  },
+  {
+    "id": "csob",
+    "name": "ČSOB",
+    "kind": "Banka",
+    "description": "Československá obchodní banka poskytuje úvěry a vydává vlastní přehledy vývoje českého trhu s bydlením.",
+    "about": "https://www.csob.cz/documents/10710/444804/vz-csob-2025.pdf/a628f6ce-bc69-ee5a-5d7b-07b2252b9ac4?t=1776932328283&version=1.0",
+    "finding": "V indexu za třetí čtvrtletí roku 2026 banka rozlišila vývoj cen podle druhu nemovitosti. Zatímco mezičtvrtletní růst cen bytů zpomalil, u rodinných domů a pozemků zrychlil.",
+    "publication": "https://www.csob.cz/csob/servis-pro-media/tiskove-zpravy?id=TZ261109",
+    "example": {
+      "date": "2026-11-12",
+      "show": "Řečí peněz",
+      "topic": "Dostupnost bydlení a růst životních nákladů v Evropě",
+      "url": "https://plus.rozhlas.cz/evropane-protestuji-proti-drahote-a-bydleni-ekonom-rostou-nerovnosti-nejen-v-9656044"
+    }
+  },
+  {
+    "id": "denik-n",
+    "name": "Deník N",
+    "kind": "Zpravodajské médium",
+    "description": "Deník N je český digitální deník financovaný především předplatiteli. Vedle denních zpráv vydává také delší rozbory včetně textů o vědě a technologiích.",
+    "about": "https://denikn.cz/o-nas/",
+    "finding": "Dne 13. listopadu 2026 redakce zveřejnila rozbor obchodního modelu Nvidie. Text vysvětluje, jak firma propojuje čipy, síťová zařízení a software do systémů pro datová centra.",
+    "publication": "https://denikn.cz/2256576/nepostradatelna-nvidia-v-cem-spociva-vyjimecnost-firmy-kterou-musel-opustit-jensen-huang/",
+    "example": {
+      "date": "2026-11-27",
+      "show": "Online Plus",
+      "topic": "Změny ve vedení Nvidie a výpadky digitální infrastruktury",
+      "url": "https://plus.rozhlas.cz/huang-se-vraci-do-vedeni-firmy-nvidia-stacilo-zavolat-z-washingtonu-zrejme-novy-9659379"
+    }
+  },
+  {
+    "id": "echo24",
+    "name": "Echo24",
+    "kind": "Zpravodajské a názorové médium",
+    "description": "Internetový deník Echo24 vydává zpravodajství, komentáře a diskusní pořady redakce.",
+    "about": "https://www.echo24.cz/",
+    "finding": "V debatě Echo Porada z 15. listopadu 2026 redaktoři rozebírali pokles podpory ODS, posilování hnutí STAN a roli předsedy občanských demokratů.",
+    "publication": "https://m.echo24.cz/a/HvhTV/podcast-porada-echa-kupka-je-fiala-bez-hanackeho-akcentu-skonci-ods-jako-socialni-demokracie",
+    "example": {
+      "date": "2026-11-19",
+      "show": "Pro a proti",
+      "topic": "Příčiny poklesu podpory ODS a výběr jejího vedení",
+      "url": "https://plus.rozhlas.cz/v-ods-nezraje-silny-lidr-vsima-si-jelinek-balsinek-strana-si-musi-ujasnit-pro-9657496"
+    }
+  },
+  {
+    "id": "kolumbijska-univerzita",
+    "name": "Kolumbijská univerzita",
+    "kind": "Americká univerzita",
+    "description": "Na univerzitě v New Yorku působí centrum pro výzkum světové ekonomiky. Jeho výzkumníci studují, jak vládní politika ovlivňuje podniky a trhy.",
+    "about": "https://www.energypolicy.columbia.edu/dr-jan-svejnar/",
+    "finding": "Výzkumný přehled Columbia Business School zkoumal americká dovozní cla a odvetná cla obchodních partnerů v letech 2017 a 2018. Vedle dopadů na zahraniční obchod ukazuje rozdíly mezi regiony USA.",
+    "publication": "https://business.columbia.edu/sites/default/files-efs/imce-uploads/Chazen/chazen-research-brief-Real-Cost-of-Trump-Trade-War-030719_v3.pdf",
+    "example": {
+      "date": "2026-11-25",
+      "show": "Osobnost Plus",
+      "topic": "Vliv amerického prezidenta na firmy a hospodářskou politiku",
+      "url": "https://plus.rozhlas.cz/svejnar-trump-firmam-bud-pomuze-nebo-je-zaslape-takovy-zasah-do-soukromeho-9658849"
+    }
+  },
+  {
+    "id": "respekt",
+    "name": "Respekt",
+    "kind": "Zpravodajský týdeník",
+    "description": "Respekt publikuje reportáže, analýzy a komentáře. Kulturní rubrika se věnuje také podmínkám, za nichž v Česku vznikají umělecká díla.",
+    "about": "https://www.respekt.cz/",
+    "finding": "V úvodníku zimní přílohy Sezona 2026 redakce komentovala změny v hodnocení žádostí o podporu kultury. Ptala se, kdo bude rozhodovat o přidělení dotací.",
+    "publication": "https://www.respekt.cz/tydenik/2026/48/editorial",
+    "example": {
+      "date": "2026-11-17",
+      "show": "Pro a proti",
+      "topic": "Pravidla pro přidělování kulturních dotací",
+      "url": "https://plus.rozhlas.cz/klempir-jde-proti-ochrane-kultury-varuje-novinar-spisovatelka-umelec-nema-tvorit-9656949"
+    }
+  },
+  {
+    "id": "seznam-zpravy",
+    "name": "Seznam Zprávy",
+    "kind": "Zpravodajské médium",
+    "description": "Redakce Seznam Zpráv vydává textové zpravodajství a původní podcasty. Pořad Vlevo dole sleduje českou politiku a vyjednávání uvnitř stran.",
+    "about": "https://www.seznamzpravy.cz/sekce/audio-podcast-vlevo-dole-267",
+    "finding": "V dílu z 18. listopadu 2026 autoři Vlevo dole rozebrali čtyři požadavky demonstrace na Letné a veřejné reakce koaličních politiků.",
+    "publication": "https://www.seznamzpravy.cz/clanek/audio-podcast-vlevo-dole-jeden-pozadavek-z-letne-vlada-mozna-splni-ale-ne-hned-a-ne-kvuli-lidem-320862",
+    "example": {
+      "date": "2026-11-02",
+      "show": "Osobnost Plus",
+      "topic": "Chystané demonstrace a spor o financování médií veřejné služby",
+      "url": "https://plus.rozhlas.cz/stuchlikova-chystane-demonstrace-si-vlada-vyrobila-sama-klempir-je-pro-babise-9653864"
+    }
+  },
+  {
+    "id": "dum-zahranicni-spoluprace",
+    "name": "Dům zahraniční spolupráce",
+    "kind": "Národní agentura pro mezinárodní vzdělávání a výzkum",
+    "description": "Dům zahraniční spolupráce je příspěvková organizace Ministerstva školství, mládeže a tělovýchovy. V Česku spravuje mimo jiné programy Erasmus+ a Evropský sbor solidarity.",
+    "about": "https://www.dzs.cz/o-dzs",
+    "finding": "Ve výzvě pro rok 2027 uvádí pro české projekty programu Erasmus+ téměř 109 milionů eur. Zveřejňuje také termíny a podmínky pro žadatele.",
+    "publication": "https://www.dzs.cz/clanek/vyzva-erasmus-pro-rok-2027-ziskejte-podporu-pro-vase-projekty",
+    "example": {
+      "date": "2026-07-11",
+      "show": "Názory a argumenty",
+      "topic": "Komentář Michala Uhla o českých vysokých školách v mezinárodním žebříčku QS",
+      "url": "https://plus.rozhlas.cz/michal-uhl-vysel-novy-zebricek-vysokych-skol-jak-si-stoji-cesko-9629579"
+    },
+    "verification": {
+      "first": "2026-11-29",
+      "last": "2026-11-29",
+      "text": "Moderátorka Odpoledního Plusu představila Michala Uhla jako ředitele Domu zahraniční spolupráce a ptala se ho na podporu z programu Erasmus+ v roce 2027. Představení začíná přibližně v čase 07:18 od začátku hodinového záznamu.",
+      "source": "https://croaod.cz/download/audiolog/plus/2026/11/29/15.mp3#t=435"
+    }
+  },
+  {
+    "id": "gulag-cz",
+    "name": "Gulag.cz",
+    "kind": "Spolek pro výzkum a dokumentaci sovětských represí",
+    "description": "Gulag.cz dokumentuje pozůstatky sovětských pracovních táborů a příběhy lidí, kteří jimi prošli. Výsledky expedic zpřístupňuje veřejnosti.",
+    "about": "https://gulag.cz/cs/o-nas",
+    "finding": "Ve virtuálním muzeu lze projít rekonstrukci tábora a porovnat ji s mapami, dochovanými předměty a svědectvími vězňů.",
+    "publication": "https://gulag.cz/cs/projekty/gulag-online",
+    "example": {
+      "date": "2026-02-27",
+      "show": "Na Východ!",
+      "topic": "Štěpán Černoušek o stopách sovětských represí ve střední Asii",
+      "url": "https://plus.rozhlas.cz/stredni-asie-jak-se-sovetsky-orient-vyporadava-s-temnou-minulosti-politickych-9598005"
+    },
+    "verification": {
+      "first": "2026-11-29",
+      "last": "2026-11-29",
+      "text": "V Odpoledním Plusu moderátorka představila Štěpána Černouška jako předsedu a zakladatele Gulag.cz. Po zprávě o odstraňování připomínek represí v Rusku se ho ptala na fungování sovětských táborů.",
+      "source": "https://croaod.cz/download/audiolog/plus/2026/11/29/16.mp3#t=790"
+    }
   }
 ]

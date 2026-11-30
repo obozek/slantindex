@@ -1,6 +1,6 @@
 # ČRo Plus broadcast baseline
 
-The public baseline covers 29 October through 27 November 2026, inclusive, in Europe/Prague. We selected three regular interview formats before counting organizations. The selection covers their entire scheduled output during the window. News, magazine programmes and other formats are outside this sample.
+The original three-show benchmark covers 29 October through 27 November 2026, inclusive, in Europe/Prague. We selected three regular interview formats before counting organizations. The selection covers their entire scheduled output during the window. News, magazine programmes and other formats are outside this original sample. The expanded November catalogue also includes other interviews, debates and magazines. The [schedule inventory](../data/research/programy/2026-11-27.csv) shows the number of matched recordings and external guest broadcasts for each of the 71 schedule titles. The [monthly audit](november-score-coverage.md) gives the current totals.
 
 | Show | Distinct interviews | Scheduled slots |
 | --- | ---: | ---: |

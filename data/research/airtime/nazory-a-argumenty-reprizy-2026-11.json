@@ -1,0 +1,2583 @@
+{
+  "commentaryFile": "nazory-a-argumenty-audio-2026-11.json",
+  "show": "Názory a argumenty",
+  "method": "Archivní vydání proti hodinovému vysílání ve všech plánovaných reprízách vydání z 18.–26. listopadu. AudioMatch obsahuje výstup porovnání osmivteřinových sond po osmi sekundách s prahem 0,55. Poslední sonda může předchozí překrývat. Kontrolní dvojice používá tutéž hodinu vysílání a jiné archivní vydání. Skript check_commentary_repeats.py ponechá souvislé úseky v délce alespoň 24 sekund s rozpětím posunů nejvýše 0,2 sekundy. U každého komentáře počítá pouze společné intervaly dlouhé alespoň osm sekund uvnitř již potvrzených hranic z commentaryFile. Časy vyjadřují shodu zvuku na časové ose archivního vydání. Mohou zahrnovat moderaci.",
+  "editions": [
+    {
+      "source": "https://www.mujrozhlas.cz/rapi/view/episode/6b83f942-cc5e-327f-a6ec-8031881a2ee8",
+      "recording": {
+        "url": "https://croaod.cz/download/b10d994d-93fa-4b9e-a0cb-54d5b612c8c0.mp3",
+        "sha256": "773022de624efb2430710af01d2cdbbf4b0f59045afa315fad05fe55c45bb01b"
+      },
+      "airings": [
+        {
+          "slotId": 21383028,
+          "scheduledStart": "2026-11-18T18:33:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/18/18.mp3",
+            "sha256": "c87e462a229b98dfc8cc395bc970b13882a5647c03341cc7724453a71b6d7d50"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 196,
+            "matchedProbes": 196,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 1561,
+                "aircheckStart": 2023.5,
+                "aircheckEnd": 3584.5,
+                "offsetSeconds": 2023.5,
+                "probes": 196,
+                "minSimilarity": 0.681
+              }
+            ]
+          },
+          "differentEditionControl": {
+            "source": "https://www.mujrozhlas.cz/rapi/view/episode/1169ce08-6020-3cd0-ac6e-228e1d177d69",
+            "recording": {
+              "url": "https://croaod.cz/download/9062891e-55bd-4100-8660-3101f0dd3eca.mp3",
+              "sha256": "398ce9d535f7d771172b6d5c3d5ca134a485874befd247fe650d2a3f8bb86f08"
+            },
+            "audioMatch": {
+              "windowSeconds": 8,
+              "threshold": 0.55,
+              "probes": 195,
+              "matchedProbes": 3,
+              "intervals": [
+                {
+                  "referenceStart": 24,
+                  "referenceEnd": 32,
+                  "aircheckStart": 2057.7,
+                  "aircheckEnd": 2065.7,
+                  "offsetSeconds": 2033.7,
+                  "probes": 1,
+                  "minSimilarity": 0.564
+                },
+                {
+                  "referenceStart": 792,
+                  "referenceEnd": 808,
+                  "aircheckStart": 3065.4,
+                  "aircheckEnd": 3081.4,
+                  "offsetSeconds": 2273.4,
+                  "probes": 2,
+                  "minSimilarity": 0.723
+                }
+              ]
+            }
+          }
+        },
+        {
+          "slotId": 21383043,
+          "scheduledStart": "2026-11-18T23:04:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/18/23.mp3",
+            "sha256": "e9077cb4915fcd46efd31eecbeb7a4937f2f8eb1e898b66f9be5e1028ddd24d5"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 196,
+            "matchedProbes": 196,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 1561,
+                "aircheckStart": 381.2,
+                "aircheckEnd": 1942.2,
+                "offsetSeconds": 381.2,
+                "probes": 196,
+                "minSimilarity": 0.683
+              }
+            ]
+          }
+        },
+        {
+          "slotId": 21383057,
+          "scheduledStart": "2026-11-19T02:33:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/19/02.mp3",
+            "sha256": "1f84a5586a8cb810cb6644cb2fa91dbc0abae57fac371aa52def8851c3217cab"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 196,
+            "matchedProbes": 196,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 1561,
+                "aircheckStart": 2042.0,
+                "aircheckEnd": 3603.0,
+                "offsetSeconds": 2042.0,
+                "probes": 196,
+                "minSimilarity": 0.675
+              }
+            ]
+          }
+        },
+        {
+          "slotId": 21383066,
+          "scheduledStart": "2026-11-19T05:30:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/19/05.mp3",
+            "sha256": "460337e7783aa44ccd3cae3673e6f6a51d0f2bb52ea0a6a2334a119b80f22068"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 196,
+            "matchedProbes": 196,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 32,
+                "aircheckStart": 1895.6,
+                "aircheckEnd": 1927.6,
+                "offsetSeconds": 1895.6,
+                "probes": 4,
+                "minSimilarity": 0.675
+              },
+              {
+                "referenceStart": 32,
+                "referenceEnd": 40,
+                "aircheckStart": 363.2,
+                "aircheckEnd": 371.2,
+                "offsetSeconds": 331.2,
+                "probes": 1,
+                "minSimilarity": 0.86
+              },
+              {
+                "referenceStart": 40,
+                "referenceEnd": 1561,
+                "aircheckStart": 1935.6,
+                "aircheckEnd": 3456.6,
+                "offsetSeconds": 1895.6,
+                "probes": 191,
+                "minSimilarity": 0.673
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "https://www.mujrozhlas.cz/rapi/view/episode/1169ce08-6020-3cd0-ac6e-228e1d177d69",
+      "recording": {
+        "url": "https://croaod.cz/download/9062891e-55bd-4100-8660-3101f0dd3eca.mp3",
+        "sha256": "398ce9d535f7d771172b6d5c3d5ca134a485874befd247fe650d2a3f8bb86f08"
+      },
+      "airings": [
+        {
+          "slotId": 21383140,
+          "scheduledStart": "2026-11-19T18:33:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/19/18.mp3",
+            "sha256": "ab7a633797e2d64ef7d21a86dbcdb251d216b721e7ac9e7ffab0d80f0103115a"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 195,
+            "matchedProbes": 195,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 1558,
+                "aircheckStart": 2042.5,
+                "aircheckEnd": 3600.5,
+                "offsetSeconds": 2042.5,
+                "probes": 195,
+                "minSimilarity": 0.785
+              }
+            ]
+          },
+          "differentEditionControl": {
+            "source": "https://www.mujrozhlas.cz/rapi/view/episode/0e09f7f2-2afc-39a2-9a61-080f97048484",
+            "recording": {
+              "url": "https://croaod.cz/download/31d8e69d-1e8b-41c8-9f18-13ecf42f66db.mp3",
+              "sha256": "57e256c22e9bd75d1514c4f4cf31cb1c38156fadbd070db54ac393841fe24fef"
+            },
+            "audioMatch": {
+              "windowSeconds": 8,
+              "threshold": 0.55,
+              "probes": 195,
+              "matchedProbes": 2,
+              "intervals": [
+                {
+                  "referenceStart": 24,
+                  "referenceEnd": 32,
+                  "aircheckStart": 2066.7,
+                  "aircheckEnd": 2074.7,
+                  "offsetSeconds": 2042.7,
+                  "probes": 1,
+                  "minSimilarity": 0.852
+                },
+                {
+                  "referenceStart": 768,
+                  "referenceEnd": 776,
+                  "aircheckStart": 2840.8,
+                  "aircheckEnd": 2848.8,
+                  "offsetSeconds": 2072.8,
+                  "probes": 1,
+                  "minSimilarity": 0.566
+                }
+              ]
+            }
+          }
+        },
+        {
+          "slotId": 21383156,
+          "scheduledStart": "2026-11-19T23:04:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/19/23.mp3",
+            "sha256": "3cab1a99f57499fbf7ac96d5c2f2d53c0494c76705eee5dff2fac56bc5df2b46"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 195,
+            "matchedProbes": 195,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 1558,
+                "aircheckStart": 397.9,
+                "aircheckEnd": 1955.9,
+                "offsetSeconds": 397.9,
+                "probes": 195,
+                "minSimilarity": 0.858
+              }
+            ]
+          }
+        },
+        {
+          "slotId": 21383170,
+          "scheduledStart": "2026-11-20T02:33:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/20/02.mp3",
+            "sha256": "be1badb91570379b0e47b278f141bb649265037ed7e1ef1b667addc4be3a710c"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 195,
+            "matchedProbes": 195,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 24,
+                "aircheckStart": 2041.3,
+                "aircheckEnd": 2065.3,
+                "offsetSeconds": 2041.3,
+                "probes": 3,
+                "minSimilarity": 0.681
+              },
+              {
+                "referenceStart": 24,
+                "referenceEnd": 32,
+                "aircheckStart": 406.0,
+                "aircheckEnd": 414.0,
+                "offsetSeconds": 382.0,
+                "probes": 1,
+                "minSimilarity": 0.754
+              },
+              {
+                "referenceStart": 32,
+                "referenceEnd": 1558,
+                "aircheckStart": 2073.3,
+                "aircheckEnd": 3599.3,
+                "offsetSeconds": 2041.3,
+                "probes": 191,
+                "minSimilarity": 0.666
+              }
+            ]
+          }
+        },
+        {
+          "slotId": 21383179,
+          "scheduledStart": "2026-11-20T05:30:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/20/05.mp3",
+            "sha256": "2ddfb4c2b3937c83d9bb714567b92ebe112d585edf6ed7e8017d06ac47461626"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 195,
+            "matchedProbes": 179,
+            "intervals": [
+              {
+                "referenceStart": 8,
+                "referenceEnd": 24,
+                "aircheckStart": 1953.1,
+                "aircheckEnd": 1969.1,
+                "offsetSeconds": 1945.1,
+                "probes": 2,
+                "minSimilarity": 0.554
+              },
+              {
+                "referenceStart": 24,
+                "referenceEnd": 32,
+                "aircheckStart": 407.8,
+                "aircheckEnd": 415.8,
+                "offsetSeconds": 383.8,
+                "probes": 1,
+                "minSimilarity": 0.835
+              },
+              {
+                "referenceStart": 40,
+                "referenceEnd": 64,
+                "aircheckStart": 1985.1,
+                "aircheckEnd": 2009.1,
+                "offsetSeconds": 1945.1,
+                "probes": 3,
+                "minSimilarity": 0.562
+              },
+              {
+                "referenceStart": 72,
+                "referenceEnd": 144,
+                "aircheckStart": 2017.1,
+                "aircheckEnd": 2089.1,
+                "offsetSeconds": 1945.1,
+                "probes": 9,
+                "minSimilarity": 0.556
+              },
+              {
+                "referenceStart": 152,
+                "referenceEnd": 192,
+                "aircheckStart": 2097.1,
+                "aircheckEnd": 2137.1,
+                "offsetSeconds": 1945.1,
+                "probes": 5,
+                "minSimilarity": 0.593
+              },
+              {
+                "referenceStart": 200,
+                "referenceEnd": 216,
+                "aircheckStart": 2145.1,
+                "aircheckEnd": 2161.1,
+                "offsetSeconds": 1945.1,
+                "probes": 2,
+                "minSimilarity": 0.598
+              },
+              {
+                "referenceStart": 224,
+                "referenceEnd": 232,
+                "aircheckStart": 2169.1,
+                "aircheckEnd": 2177.1,
+                "offsetSeconds": 1945.1,
+                "probes": 1,
+                "minSimilarity": 0.657
+              },
+              {
+                "referenceStart": 240,
+                "referenceEnd": 248,
+                "aircheckStart": 2185.1,
+                "aircheckEnd": 2193.1,
+                "offsetSeconds": 1945.1,
+                "probes": 1,
+                "minSimilarity": 0.575
+              },
+              {
+                "referenceStart": 256,
+                "referenceEnd": 344,
+                "aircheckStart": 2201.1,
+                "aircheckEnd": 2289.1,
+                "offsetSeconds": 1945.1,
+                "probes": 11,
+                "minSimilarity": 0.551
+              },
+              {
+                "referenceStart": 352,
+                "referenceEnd": 392,
+                "aircheckStart": 2297.1,
+                "aircheckEnd": 2337.1,
+                "offsetSeconds": 1945.1,
+                "probes": 5,
+                "minSimilarity": 0.551
+              },
+              {
+                "referenceStart": 400,
+                "referenceEnd": 440,
+                "aircheckStart": 2345.1,
+                "aircheckEnd": 2385.1,
+                "offsetSeconds": 1945.1,
+                "probes": 5,
+                "minSimilarity": 0.558
+              },
+              {
+                "referenceStart": 448,
+                "referenceEnd": 472,
+                "aircheckStart": 2393.1,
+                "aircheckEnd": 2417.1,
+                "offsetSeconds": 1945.1,
+                "probes": 3,
+                "minSimilarity": 0.56
+              },
+              {
+                "referenceStart": 480,
+                "referenceEnd": 504,
+                "aircheckStart": 2425.1,
+                "aircheckEnd": 2449.1,
+                "offsetSeconds": 1945.1,
+                "probes": 3,
+                "minSimilarity": 0.593
+              },
+              {
+                "referenceStart": 512,
+                "referenceEnd": 528,
+                "aircheckStart": 2457.1,
+                "aircheckEnd": 2473.1,
+                "offsetSeconds": 1945.1,
+                "probes": 2,
+                "minSimilarity": 0.65
+              },
+              {
+                "referenceStart": 536,
+                "referenceEnd": 880,
+                "aircheckStart": 2481.1,
+                "aircheckEnd": 2825.1,
+                "offsetSeconds": 1945.1,
+                "probes": 43,
+                "minSimilarity": 0.55
+              },
+              {
+                "referenceStart": 880,
+                "referenceEnd": 888,
+                "aircheckStart": 2825.0,
+                "aircheckEnd": 2833.0,
+                "offsetSeconds": 1945.0,
+                "probes": 1,
+                "minSimilarity": 0.627
+              },
+              {
+                "referenceStart": 888,
+                "referenceEnd": 1016,
+                "aircheckStart": 2833.1,
+                "aircheckEnd": 2961.1,
+                "offsetSeconds": 1945.1,
+                "probes": 16,
+                "minSimilarity": 0.586
+              },
+              {
+                "referenceStart": 1016,
+                "referenceEnd": 1024,
+                "aircheckStart": 2961.0,
+                "aircheckEnd": 2969.0,
+                "offsetSeconds": 1945.0,
+                "probes": 1,
+                "minSimilarity": 0.594
+              },
+              {
+                "referenceStart": 1024,
+                "referenceEnd": 1104,
+                "aircheckStart": 2969.1,
+                "aircheckEnd": 3049.1,
+                "offsetSeconds": 1945.1,
+                "probes": 10,
+                "minSimilarity": 0.571
+              },
+              {
+                "referenceStart": 1112,
+                "referenceEnd": 1128,
+                "aircheckStart": 3057.1,
+                "aircheckEnd": 3073.1,
+                "offsetSeconds": 1945.1,
+                "probes": 2,
+                "minSimilarity": 0.596
+              },
+              {
+                "referenceStart": 1128,
+                "referenceEnd": 1136,
+                "aircheckStart": 3073.0,
+                "aircheckEnd": 3081.0,
+                "offsetSeconds": 1945.0,
+                "probes": 1,
+                "minSimilarity": 0.592
+              },
+              {
+                "referenceStart": 1136,
+                "referenceEnd": 1192,
+                "aircheckStart": 3081.1,
+                "aircheckEnd": 3137.1,
+                "offsetSeconds": 1945.1,
+                "probes": 7,
+                "minSimilarity": 0.567
+              },
+              {
+                "referenceStart": 1200,
+                "referenceEnd": 1264,
+                "aircheckStart": 3145.1,
+                "aircheckEnd": 3209.1,
+                "offsetSeconds": 1945.1,
+                "probes": 8,
+                "minSimilarity": 0.57
+              },
+              {
+                "referenceStart": 1264,
+                "referenceEnd": 1272,
+                "aircheckStart": 3209.0,
+                "aircheckEnd": 3217.0,
+                "offsetSeconds": 1945.0,
+                "probes": 1,
+                "minSimilarity": 0.555
+              },
+              {
+                "referenceStart": 1272,
+                "referenceEnd": 1558,
+                "aircheckStart": 3217.1,
+                "aircheckEnd": 3503.1,
+                "offsetSeconds": 1945.1,
+                "probes": 36,
+                "minSimilarity": 0.565
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "https://www.mujrozhlas.cz/rapi/view/episode/0e09f7f2-2afc-39a2-9a61-080f97048484",
+      "recording": {
+        "url": "https://croaod.cz/download/31d8e69d-1e8b-41c8-9f18-13ecf42f66db.mp3",
+        "sha256": "57e256c22e9bd75d1514c4f4cf31cb1c38156fadbd070db54ac393841fe24fef"
+      },
+      "airings": [
+        {
+          "slotId": 21383253,
+          "scheduledStart": "2026-11-20T18:33:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/20/18.mp3",
+            "sha256": "38fd8586a207b0ebf694f7de40f01483b4b053892a72bcbc2cfbfd1c8c1aef10"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 195,
+            "matchedProbes": 194,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 200,
+                "aircheckStart": 2005.0,
+                "aircheckEnd": 2205.0,
+                "offsetSeconds": 2005.0,
+                "probes": 25,
+                "minSimilarity": 0.56
+              },
+              {
+                "referenceStart": 208,
+                "referenceEnd": 1559,
+                "aircheckStart": 2213.0,
+                "aircheckEnd": 3564.0,
+                "offsetSeconds": 2005.0,
+                "probes": 169,
+                "minSimilarity": 0.564
+              }
+            ]
+          },
+          "differentEditionControl": {
+            "source": "https://www.mujrozhlas.cz/rapi/view/episode/955502b0-2b8f-3eb5-99cf-5f3c5956f17b",
+            "recording": {
+              "url": "https://croaod.cz/download/af35ebf3-d8f9-42b2-85b7-332b1c6b120f.mp3",
+              "sha256": "9c3bdb6c3d6198e4b0e2060f020de7244d655c335bebe6f0c361a0a7d34906e8"
+            },
+            "audioMatch": {
+              "windowSeconds": 8,
+              "threshold": 0.55,
+              "probes": 194,
+              "matchedProbes": 2,
+              "intervals": [
+                {
+                  "referenceStart": 24,
+                  "referenceEnd": 32,
+                  "aircheckStart": 2025.1,
+                  "aircheckEnd": 2033.1,
+                  "offsetSeconds": 2001.1,
+                  "probes": 1,
+                  "minSimilarity": 0.913
+                },
+                {
+                  "referenceStart": 824,
+                  "referenceEnd": 832,
+                  "aircheckStart": 2770.2,
+                  "aircheckEnd": 2778.2,
+                  "offsetSeconds": 1946.2,
+                  "probes": 1,
+                  "minSimilarity": 0.735
+                }
+              ]
+            }
+          }
+        },
+        {
+          "slotId": 21383269,
+          "scheduledStart": "2026-11-20T23:04:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/20/23.mp3",
+            "sha256": "012d6440de459cafe87961a57fdbdf52acc84d77c46f23482ac80b48e29016df"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 195,
+            "matchedProbes": 195,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 1559,
+                "aircheckStart": 349.3,
+                "aircheckEnd": 1908.3,
+                "offsetSeconds": 349.3,
+                "probes": 195,
+                "minSimilarity": 0.916
+              }
+            ]
+          }
+        },
+        {
+          "slotId": 21383283,
+          "scheduledStart": "2026-11-21T02:33:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/21/02.mp3",
+            "sha256": "58a2f4b91842f86935da020fcefd5b8f0bfc80e92d01673d916caf6a2a24d5bc"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 195,
+            "matchedProbes": 195,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 1559,
+                "aircheckStart": 2026.7,
+                "aircheckEnd": 3585.7,
+                "offsetSeconds": 2026.7,
+                "probes": 195,
+                "minSimilarity": 0.829
+              }
+            ]
+          }
+        },
+        {
+          "slotId": 21383298,
+          "scheduledStart": "2026-11-21T06:33:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/21/06.mp3",
+            "sha256": "021b2a3a701a63105368d93abd4dcb4470d60c3fa330cf02b5340cec98e6334f"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 195,
+            "matchedProbes": 158,
+            "intervals": [
+              {
+                "referenceStart": 24,
+                "referenceEnd": 32,
+                "aircheckStart": 1813.4,
+                "aircheckEnd": 1821.4,
+                "offsetSeconds": 1789.4,
+                "probes": 1,
+                "minSimilarity": 0.582
+              },
+              {
+                "referenceStart": 32,
+                "referenceEnd": 48,
+                "aircheckStart": 2028.9,
+                "aircheckEnd": 2044.9,
+                "offsetSeconds": 1996.9,
+                "probes": 2,
+                "minSimilarity": 0.558
+              },
+              {
+                "referenceStart": 72,
+                "referenceEnd": 96,
+                "aircheckStart": 2068.9,
+                "aircheckEnd": 2092.9,
+                "offsetSeconds": 1996.9,
+                "probes": 3,
+                "minSimilarity": 0.554
+              },
+              {
+                "referenceStart": 112,
+                "referenceEnd": 120,
+                "aircheckStart": 2108.8,
+                "aircheckEnd": 2116.8,
+                "offsetSeconds": 1996.8,
+                "probes": 1,
+                "minSimilarity": 0.563
+              },
+              {
+                "referenceStart": 120,
+                "referenceEnd": 128,
+                "aircheckStart": 2116.9,
+                "aircheckEnd": 2124.9,
+                "offsetSeconds": 1996.9,
+                "probes": 1,
+                "minSimilarity": 0.556
+              },
+              {
+                "referenceStart": 168,
+                "referenceEnd": 192,
+                "aircheckStart": 2164.9,
+                "aircheckEnd": 2188.9,
+                "offsetSeconds": 1996.9,
+                "probes": 3,
+                "minSimilarity": 0.59
+              },
+              {
+                "referenceStart": 200,
+                "referenceEnd": 224,
+                "aircheckStart": 2196.9,
+                "aircheckEnd": 2220.9,
+                "offsetSeconds": 1996.9,
+                "probes": 3,
+                "minSimilarity": 0.587
+              },
+              {
+                "referenceStart": 240,
+                "referenceEnd": 248,
+                "aircheckStart": 2236.9,
+                "aircheckEnd": 2244.9,
+                "offsetSeconds": 1996.9,
+                "probes": 1,
+                "minSimilarity": 0.565
+              },
+              {
+                "referenceStart": 256,
+                "referenceEnd": 264,
+                "aircheckStart": 2252.9,
+                "aircheckEnd": 2260.9,
+                "offsetSeconds": 1996.9,
+                "probes": 1,
+                "minSimilarity": 0.554
+              },
+              {
+                "referenceStart": 296,
+                "referenceEnd": 312,
+                "aircheckStart": 2292.9,
+                "aircheckEnd": 2308.9,
+                "offsetSeconds": 1996.9,
+                "probes": 2,
+                "minSimilarity": 0.576
+              },
+              {
+                "referenceStart": 320,
+                "referenceEnd": 336,
+                "aircheckStart": 2316.9,
+                "aircheckEnd": 2332.9,
+                "offsetSeconds": 1996.9,
+                "probes": 2,
+                "minSimilarity": 0.558
+              },
+              {
+                "referenceStart": 344,
+                "referenceEnd": 464,
+                "aircheckStart": 2340.9,
+                "aircheckEnd": 2460.9,
+                "offsetSeconds": 1996.9,
+                "probes": 15,
+                "minSimilarity": 0.573
+              },
+              {
+                "referenceStart": 464,
+                "referenceEnd": 472,
+                "aircheckStart": 2460.8,
+                "aircheckEnd": 2468.8,
+                "offsetSeconds": 1996.8,
+                "probes": 1,
+                "minSimilarity": 0.593
+              },
+              {
+                "referenceStart": 472,
+                "referenceEnd": 528,
+                "aircheckStart": 2468.9,
+                "aircheckEnd": 2524.9,
+                "offsetSeconds": 1996.9,
+                "probes": 7,
+                "minSimilarity": 0.569
+              },
+              {
+                "referenceStart": 536,
+                "referenceEnd": 760,
+                "aircheckStart": 2532.9,
+                "aircheckEnd": 2756.9,
+                "offsetSeconds": 1996.9,
+                "probes": 28,
+                "minSimilarity": 0.552
+              },
+              {
+                "referenceStart": 784,
+                "referenceEnd": 840,
+                "aircheckStart": 2780.9,
+                "aircheckEnd": 2836.9,
+                "offsetSeconds": 1996.9,
+                "probes": 7,
+                "minSimilarity": 0.553
+              },
+              {
+                "referenceStart": 856,
+                "referenceEnd": 880,
+                "aircheckStart": 2852.9,
+                "aircheckEnd": 2876.9,
+                "offsetSeconds": 1996.9,
+                "probes": 3,
+                "minSimilarity": 0.569
+              },
+              {
+                "referenceStart": 888,
+                "referenceEnd": 896,
+                "aircheckStart": 2884.9,
+                "aircheckEnd": 2892.9,
+                "offsetSeconds": 1996.9,
+                "probes": 1,
+                "minSimilarity": 0.576
+              },
+              {
+                "referenceStart": 904,
+                "referenceEnd": 944,
+                "aircheckStart": 2900.9,
+                "aircheckEnd": 2940.9,
+                "offsetSeconds": 1996.9,
+                "probes": 5,
+                "minSimilarity": 0.556
+              },
+              {
+                "referenceStart": 952,
+                "referenceEnd": 992,
+                "aircheckStart": 2948.9,
+                "aircheckEnd": 2988.9,
+                "offsetSeconds": 1996.9,
+                "probes": 5,
+                "minSimilarity": 0.555
+              },
+              {
+                "referenceStart": 1000,
+                "referenceEnd": 1040,
+                "aircheckStart": 2996.9,
+                "aircheckEnd": 3036.9,
+                "offsetSeconds": 1996.9,
+                "probes": 5,
+                "minSimilarity": 0.578
+              },
+              {
+                "referenceStart": 1040,
+                "referenceEnd": 1048,
+                "aircheckStart": 3036.8,
+                "aircheckEnd": 3044.8,
+                "offsetSeconds": 1996.8,
+                "probes": 1,
+                "minSimilarity": 0.555
+              },
+              {
+                "referenceStart": 1064,
+                "referenceEnd": 1224,
+                "aircheckStart": 3060.9,
+                "aircheckEnd": 3220.9,
+                "offsetSeconds": 1996.9,
+                "probes": 20,
+                "minSimilarity": 0.584
+              },
+              {
+                "referenceStart": 1224,
+                "referenceEnd": 1232,
+                "aircheckStart": 3220.8,
+                "aircheckEnd": 3228.8,
+                "offsetSeconds": 1996.8,
+                "probes": 1,
+                "minSimilarity": 0.605
+              },
+              {
+                "referenceStart": 1232,
+                "referenceEnd": 1416,
+                "aircheckStart": 3228.9,
+                "aircheckEnd": 3412.9,
+                "offsetSeconds": 1996.9,
+                "probes": 23,
+                "minSimilarity": 0.569
+              },
+              {
+                "referenceStart": 1416,
+                "referenceEnd": 1424,
+                "aircheckStart": 3412.8,
+                "aircheckEnd": 3420.8,
+                "offsetSeconds": 1996.8,
+                "probes": 1,
+                "minSimilarity": 0.584
+              },
+              {
+                "referenceStart": 1424,
+                "referenceEnd": 1488,
+                "aircheckStart": 3420.9,
+                "aircheckEnd": 3484.9,
+                "offsetSeconds": 1996.9,
+                "probes": 8,
+                "minSimilarity": 0.56
+              },
+              {
+                "referenceStart": 1496,
+                "referenceEnd": 1552,
+                "aircheckStart": 3492.9,
+                "aircheckEnd": 3548.9,
+                "offsetSeconds": 1996.9,
+                "probes": 7,
+                "minSimilarity": 0.586
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "https://www.mujrozhlas.cz/rapi/view/episode/955502b0-2b8f-3eb5-99cf-5f3c5956f17b",
+      "recording": {
+        "url": "https://croaod.cz/download/af35ebf3-d8f9-42b2-85b7-332b1c6b120f.mp3",
+        "sha256": "9c3bdb6c3d6198e4b0e2060f020de7244d655c335bebe6f0c361a0a7d34906e8"
+      },
+      "airings": [
+        {
+          "slotId": 21383345,
+          "scheduledStart": "2026-11-21T18:33:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/21/18.mp3",
+            "sha256": "f7165aa5954cc8a2c95570265fee9ec60675be5dacb5484dc68622da88fcc1cf"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 194,
+            "matchedProbes": 194,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 1550,
+                "aircheckStart": 2047.4,
+                "aircheckEnd": 3597.4,
+                "offsetSeconds": 2047.4,
+                "probes": 194,
+                "minSimilarity": 0.83
+              }
+            ]
+          },
+          "differentEditionControl": {
+            "source": "https://www.mujrozhlas.cz/rapi/view/episode/a5707af1-9a8f-3a2a-9437-c29068b2d43d",
+            "recording": {
+              "url": "https://croaod.cz/download/8381ff6c-7b0c-4eb4-bc13-bf8c499e0f5f.mp3",
+              "sha256": "e8211abd3b6576e29165f498023bb1c9ca7cef3b59e40122a18cca468213ddfd"
+            },
+            "audioMatch": {
+              "windowSeconds": 8,
+              "threshold": 0.55,
+              "probes": 188,
+              "matchedProbes": 2,
+              "intervals": [
+                {
+                  "referenceStart": 32,
+                  "referenceEnd": 40,
+                  "aircheckStart": 629.8,
+                  "aircheckEnd": 637.8,
+                  "offsetSeconds": 597.8,
+                  "probes": 1,
+                  "minSimilarity": 0.84
+                },
+                {
+                  "referenceStart": 952,
+                  "referenceEnd": 960,
+                  "aircheckStart": 2874.9,
+                  "aircheckEnd": 2882.9,
+                  "offsetSeconds": 1922.9,
+                  "probes": 1,
+                  "minSimilarity": 0.85
+                }
+              ]
+            }
+          }
+        },
+        {
+          "slotId": 21383360,
+          "scheduledStart": "2026-11-21T23:04:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/21/23.mp3",
+            "sha256": "14267864098aa3c2f5f6bf4dbe7fae3f9ce803d07a5d2502ebe28d2951b98d51"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 194,
+            "matchedProbes": 194,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 1550,
+                "aircheckStart": 359.2,
+                "aircheckEnd": 1909.2,
+                "offsetSeconds": 359.2,
+                "probes": 194,
+                "minSimilarity": 0.86
+              }
+            ]
+          }
+        },
+        {
+          "slotId": 21383373,
+          "scheduledStart": "2026-11-22T02:33:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/22/02.mp3",
+            "sha256": "83b838cad22d73f66836138fd1cb372ee4347b8f0abbecbd58673fb4af43308a"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 194,
+            "matchedProbes": 194,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 1550,
+                "aircheckStart": 2018.5,
+                "aircheckEnd": 3568.5,
+                "offsetSeconds": 2018.5,
+                "probes": 194,
+                "minSimilarity": 0.905
+              }
+            ]
+          }
+        },
+        {
+          "slotId": 21383387,
+          "scheduledStart": "2026-11-22T06:34:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/22/06.mp3",
+            "sha256": "c91751ba055b4a552103e8a71941011cc902b2ef1c0b32a0faa1651a3d9fe719"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 194,
+            "matchedProbes": 160,
+            "intervals": [
+              {
+                "referenceStart": 8,
+                "referenceEnd": 24,
+                "aircheckStart": 2041.2,
+                "aircheckEnd": 2057.2,
+                "offsetSeconds": 2033.2,
+                "probes": 2,
+                "minSimilarity": 0.564
+              },
+              {
+                "referenceStart": 24,
+                "referenceEnd": 32,
+                "aircheckStart": 388.5,
+                "aircheckEnd": 396.5,
+                "offsetSeconds": 364.5,
+                "probes": 1,
+                "minSimilarity": 0.681
+              },
+              {
+                "referenceStart": 32,
+                "referenceEnd": 56,
+                "aircheckStart": 2065.2,
+                "aircheckEnd": 2089.2,
+                "offsetSeconds": 2033.2,
+                "probes": 3,
+                "minSimilarity": 0.587
+              },
+              {
+                "referenceStart": 64,
+                "referenceEnd": 72,
+                "aircheckStart": 2097.2,
+                "aircheckEnd": 2105.2,
+                "offsetSeconds": 2033.2,
+                "probes": 1,
+                "minSimilarity": 0.551
+              },
+              {
+                "referenceStart": 88,
+                "referenceEnd": 104,
+                "aircheckStart": 2121.2,
+                "aircheckEnd": 2137.2,
+                "offsetSeconds": 2033.2,
+                "probes": 2,
+                "minSimilarity": 0.559
+              },
+              {
+                "referenceStart": 112,
+                "referenceEnd": 144,
+                "aircheckStart": 2145.2,
+                "aircheckEnd": 2177.2,
+                "offsetSeconds": 2033.2,
+                "probes": 4,
+                "minSimilarity": 0.56
+              },
+              {
+                "referenceStart": 152,
+                "referenceEnd": 160,
+                "aircheckStart": 2185.2,
+                "aircheckEnd": 2193.2,
+                "offsetSeconds": 2033.2,
+                "probes": 1,
+                "minSimilarity": 0.587
+              },
+              {
+                "referenceStart": 168,
+                "referenceEnd": 216,
+                "aircheckStart": 2201.2,
+                "aircheckEnd": 2249.2,
+                "offsetSeconds": 2033.2,
+                "probes": 6,
+                "minSimilarity": 0.571
+              },
+              {
+                "referenceStart": 224,
+                "referenceEnd": 272,
+                "aircheckStart": 2257.2,
+                "aircheckEnd": 2305.2,
+                "offsetSeconds": 2033.2,
+                "probes": 6,
+                "minSimilarity": 0.561
+              },
+              {
+                "referenceStart": 280,
+                "referenceEnd": 376,
+                "aircheckStart": 2313.2,
+                "aircheckEnd": 2409.2,
+                "offsetSeconds": 2033.2,
+                "probes": 12,
+                "minSimilarity": 0.55
+              },
+              {
+                "referenceStart": 376,
+                "referenceEnd": 384,
+                "aircheckStart": 2409.3,
+                "aircheckEnd": 2417.3,
+                "offsetSeconds": 2033.3,
+                "probes": 1,
+                "minSimilarity": 0.613
+              },
+              {
+                "referenceStart": 384,
+                "referenceEnd": 408,
+                "aircheckStart": 2417.2,
+                "aircheckEnd": 2441.2,
+                "offsetSeconds": 2033.2,
+                "probes": 3,
+                "minSimilarity": 0.581
+              },
+              {
+                "referenceStart": 432,
+                "referenceEnd": 480,
+                "aircheckStart": 2465.2,
+                "aircheckEnd": 2513.2,
+                "offsetSeconds": 2033.2,
+                "probes": 6,
+                "minSimilarity": 0.574
+              },
+              {
+                "referenceStart": 512,
+                "referenceEnd": 520,
+                "aircheckStart": 2545.2,
+                "aircheckEnd": 2553.2,
+                "offsetSeconds": 2033.2,
+                "probes": 1,
+                "minSimilarity": 0.588
+              },
+              {
+                "referenceStart": 528,
+                "referenceEnd": 592,
+                "aircheckStart": 2561.2,
+                "aircheckEnd": 2625.2,
+                "offsetSeconds": 2033.2,
+                "probes": 8,
+                "minSimilarity": 0.562
+              },
+              {
+                "referenceStart": 600,
+                "referenceEnd": 624,
+                "aircheckStart": 2633.2,
+                "aircheckEnd": 2657.2,
+                "offsetSeconds": 2033.2,
+                "probes": 3,
+                "minSimilarity": 0.587
+              },
+              {
+                "referenceStart": 624,
+                "referenceEnd": 632,
+                "aircheckStart": 2657.3,
+                "aircheckEnd": 2665.3,
+                "offsetSeconds": 2033.3,
+                "probes": 1,
+                "minSimilarity": 0.591
+              },
+              {
+                "referenceStart": 632,
+                "referenceEnd": 672,
+                "aircheckStart": 2665.2,
+                "aircheckEnd": 2705.2,
+                "offsetSeconds": 2033.2,
+                "probes": 5,
+                "minSimilarity": 0.578
+              },
+              {
+                "referenceStart": 680,
+                "referenceEnd": 696,
+                "aircheckStart": 2713.2,
+                "aircheckEnd": 2729.2,
+                "offsetSeconds": 2033.2,
+                "probes": 2,
+                "minSimilarity": 0.571
+              },
+              {
+                "referenceStart": 696,
+                "referenceEnd": 704,
+                "aircheckStart": 2729.3,
+                "aircheckEnd": 2737.3,
+                "offsetSeconds": 2033.3,
+                "probes": 1,
+                "minSimilarity": 0.555
+              },
+              {
+                "referenceStart": 704,
+                "referenceEnd": 752,
+                "aircheckStart": 2737.2,
+                "aircheckEnd": 2785.2,
+                "offsetSeconds": 2033.2,
+                "probes": 6,
+                "minSimilarity": 0.552
+              },
+              {
+                "referenceStart": 760,
+                "referenceEnd": 808,
+                "aircheckStart": 2793.2,
+                "aircheckEnd": 2841.2,
+                "offsetSeconds": 2033.2,
+                "probes": 6,
+                "minSimilarity": 0.563
+              },
+              {
+                "referenceStart": 816,
+                "referenceEnd": 824,
+                "aircheckStart": 2849.2,
+                "aircheckEnd": 2857.2,
+                "offsetSeconds": 2033.2,
+                "probes": 1,
+                "minSimilarity": 0.61
+              },
+              {
+                "referenceStart": 832,
+                "referenceEnd": 864,
+                "aircheckStart": 2865.2,
+                "aircheckEnd": 2897.2,
+                "offsetSeconds": 2033.2,
+                "probes": 4,
+                "minSimilarity": 0.565
+              },
+              {
+                "referenceStart": 864,
+                "referenceEnd": 872,
+                "aircheckStart": 2897.3,
+                "aircheckEnd": 2905.3,
+                "offsetSeconds": 2033.3,
+                "probes": 1,
+                "minSimilarity": 0.619
+              },
+              {
+                "referenceStart": 872,
+                "referenceEnd": 1088,
+                "aircheckStart": 2905.2,
+                "aircheckEnd": 3121.2,
+                "offsetSeconds": 2033.2,
+                "probes": 27,
+                "minSimilarity": 0.585
+              },
+              {
+                "referenceStart": 1088,
+                "referenceEnd": 1096,
+                "aircheckStart": 3121.3,
+                "aircheckEnd": 3129.3,
+                "offsetSeconds": 2033.3,
+                "probes": 1,
+                "minSimilarity": 0.626
+              },
+              {
+                "referenceStart": 1096,
+                "referenceEnd": 1184,
+                "aircheckStart": 3129.2,
+                "aircheckEnd": 3217.2,
+                "offsetSeconds": 2033.2,
+                "probes": 11,
+                "minSimilarity": 0.558
+              },
+              {
+                "referenceStart": 1216,
+                "referenceEnd": 1224,
+                "aircheckStart": 3249.2,
+                "aircheckEnd": 3257.2,
+                "offsetSeconds": 2033.2,
+                "probes": 1,
+                "minSimilarity": 0.616
+              },
+              {
+                "referenceStart": 1240,
+                "referenceEnd": 1256,
+                "aircheckStart": 3273.2,
+                "aircheckEnd": 3289.2,
+                "offsetSeconds": 2033.2,
+                "probes": 2,
+                "minSimilarity": 0.558
+              },
+              {
+                "referenceStart": 1272,
+                "referenceEnd": 1304,
+                "aircheckStart": 3305.2,
+                "aircheckEnd": 3337.2,
+                "offsetSeconds": 2033.2,
+                "probes": 4,
+                "minSimilarity": 0.576
+              },
+              {
+                "referenceStart": 1304,
+                "referenceEnd": 1312,
+                "aircheckStart": 3337.3,
+                "aircheckEnd": 3345.3,
+                "offsetSeconds": 2033.3,
+                "probes": 1,
+                "minSimilarity": 0.625
+              },
+              {
+                "referenceStart": 1312,
+                "referenceEnd": 1328,
+                "aircheckStart": 3345.2,
+                "aircheckEnd": 3361.2,
+                "offsetSeconds": 2033.2,
+                "probes": 2,
+                "minSimilarity": 0.571
+              },
+              {
+                "referenceStart": 1336,
+                "referenceEnd": 1344,
+                "aircheckStart": 3369.2,
+                "aircheckEnd": 3377.2,
+                "offsetSeconds": 2033.2,
+                "probes": 1,
+                "minSimilarity": 0.585
+              },
+              {
+                "referenceStart": 1352,
+                "referenceEnd": 1480,
+                "aircheckStart": 3385.2,
+                "aircheckEnd": 3513.2,
+                "offsetSeconds": 2033.2,
+                "probes": 16,
+                "minSimilarity": 0.573
+              },
+              {
+                "referenceStart": 1488,
+                "referenceEnd": 1544,
+                "aircheckStart": 3521.2,
+                "aircheckEnd": 3577.2,
+                "offsetSeconds": 2033.2,
+                "probes": 7,
+                "minSimilarity": 0.553
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "https://www.mujrozhlas.cz/rapi/view/episode/a5707af1-9a8f-3a2a-9437-c29068b2d43d",
+      "recording": {
+        "url": "https://croaod.cz/download/8381ff6c-7b0c-4eb4-bc13-bf8c499e0f5f.mp3",
+        "sha256": "e8211abd3b6576e29165f498023bb1c9ca7cef3b59e40122a18cca468213ddfd"
+      },
+      "airings": [
+        {
+          "slotId": 21383434,
+          "scheduledStart": "2026-11-22T18:33:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/22/18.mp3",
+            "sha256": "a0108d9dfd1f0991e6f71f2445ba71b4001ab2d5c6da42b440f37f6af68c5dc9"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 188,
+            "matchedProbes": 185,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 32,
+                "aircheckStart": 2045.7,
+                "aircheckEnd": 2077.7,
+                "offsetSeconds": 2045.7,
+                "probes": 4,
+                "minSimilarity": 0.621
+              },
+              {
+                "referenceStart": 32,
+                "referenceEnd": 40,
+                "aircheckStart": 670.6,
+                "aircheckEnd": 678.6,
+                "offsetSeconds": 638.6,
+                "probes": 1,
+                "minSimilarity": 0.588
+              },
+              {
+                "referenceStart": 40,
+                "referenceEnd": 816,
+                "aircheckStart": 2085.7,
+                "aircheckEnd": 2861.7,
+                "offsetSeconds": 2045.7,
+                "probes": 97,
+                "minSimilarity": 0.574
+              },
+              {
+                "referenceStart": 824,
+                "referenceEnd": 880,
+                "aircheckStart": 2869.7,
+                "aircheckEnd": 2925.7,
+                "offsetSeconds": 2045.7,
+                "probes": 7,
+                "minSimilarity": 0.571
+              },
+              {
+                "referenceStart": 888,
+                "referenceEnd": 968,
+                "aircheckStart": 2933.7,
+                "aircheckEnd": 3013.7,
+                "offsetSeconds": 2045.7,
+                "probes": 10,
+                "minSimilarity": 0.566
+              },
+              {
+                "referenceStart": 976,
+                "referenceEnd": 1501,
+                "aircheckStart": 3021.7,
+                "aircheckEnd": 3546.7,
+                "offsetSeconds": 2045.7,
+                "probes": 66,
+                "minSimilarity": 0.578
+              }
+            ]
+          },
+          "differentEditionControl": {
+            "source": "https://www.mujrozhlas.cz/rapi/view/episode/998097e5-abbf-34db-ba1e-3befc2fe6a70",
+            "recording": {
+              "url": "https://croaod.cz/download/9a882387-f012-449d-8db7-185a472e1383.mp3",
+              "sha256": "2292af59c4b9177cbe9fc71837f84f1f31146603c129ac6b4e2cfb549fbf22a2"
+            },
+            "audioMatch": {
+              "windowSeconds": 8,
+              "threshold": 0.55,
+              "probes": 195,
+              "matchedProbes": 3,
+              "intervals": [
+                {
+                  "referenceStart": 32,
+                  "referenceEnd": 40,
+                  "aircheckStart": 2074.8,
+                  "aircheckEnd": 2082.8,
+                  "offsetSeconds": 2042.8,
+                  "probes": 1,
+                  "minSimilarity": 0.85
+                },
+                {
+                  "referenceStart": 808,
+                  "referenceEnd": 824,
+                  "aircheckStart": 2992.7,
+                  "aircheckEnd": 3008.7,
+                  "offsetSeconds": 2184.7,
+                  "probes": 2,
+                  "minSimilarity": 0.731
+                }
+              ]
+            }
+          }
+        },
+        {
+          "slotId": 21383450,
+          "scheduledStart": "2026-11-22T23:04:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/22/23.mp3",
+            "sha256": "d4bddc8ab4fa3f9db5cf0819c73f681f3f764040168dd8c6725bfba95239185b"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 188,
+            "matchedProbes": 188,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 1501,
+                "aircheckStart": 362.4,
+                "aircheckEnd": 1863.4,
+                "offsetSeconds": 362.4,
+                "probes": 188,
+                "minSimilarity": 0.738
+              }
+            ]
+          }
+        },
+        {
+          "slotId": 21383463,
+          "scheduledStart": "2026-11-23T02:33:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/23/02.mp3",
+            "sha256": "34f9471a8af2943153e0140295f501ae83b1e79637e1b1ff0ca026ef82b2c26b"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 188,
+            "matchedProbes": 188,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 1501,
+                "aircheckStart": 2033.2,
+                "aircheckEnd": 3534.2,
+                "offsetSeconds": 2033.2,
+                "probes": 188,
+                "minSimilarity": 0.919
+              }
+            ]
+          }
+        },
+        {
+          "slotId": 21383474,
+          "scheduledStart": "2026-11-23T05:30:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/23/05.mp3",
+            "sha256": "7881b491b4ccfaddb523ac1a306dfea972927687f6c6d4731fc294165c5c4581"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 188,
+            "matchedProbes": 188,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 32,
+                "aircheckStart": 1971.7,
+                "aircheckEnd": 2003.7,
+                "offsetSeconds": 1971.7,
+                "probes": 4,
+                "minSimilarity": 0.668
+              },
+              {
+                "referenceStart": 32,
+                "referenceEnd": 40,
+                "aircheckStart": 1960.0,
+                "aircheckEnd": 1968.0,
+                "offsetSeconds": 1928.0,
+                "probes": 1,
+                "minSimilarity": 0.91
+              },
+              {
+                "referenceStart": 40,
+                "referenceEnd": 1501,
+                "aircheckStart": 2011.7,
+                "aircheckEnd": 3472.7,
+                "offsetSeconds": 1971.7,
+                "probes": 183,
+                "minSimilarity": 0.575
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "https://www.mujrozhlas.cz/rapi/view/episode/998097e5-abbf-34db-ba1e-3befc2fe6a70",
+      "recording": {
+        "url": "https://croaod.cz/download/9a882387-f012-449d-8db7-185a472e1383.mp3",
+        "sha256": "2292af59c4b9177cbe9fc71837f84f1f31146603c129ac6b4e2cfb549fbf22a2"
+      },
+      "airings": [
+        {
+          "slotId": 21383564,
+          "scheduledStart": "2026-11-23T23:04:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/23/23.mp3",
+            "sha256": "7a5144b097098342b8dc927e6282b8201d91b9cdd44ddc88aa870dfa7c7a8791"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 195,
+            "matchedProbes": 195,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 1556,
+                "aircheckStart": 391.0,
+                "aircheckEnd": 1947.0,
+                "offsetSeconds": 391.0,
+                "probes": 195,
+                "minSimilarity": 0.73
+              }
+            ]
+          },
+          "differentEditionControl": {
+            "source": "https://www.mujrozhlas.cz/rapi/view/episode/809f43e8-8186-3497-8b47-d074f523667f",
+            "recording": {
+              "url": "https://croaod.cz/download/16f49085-4504-4ecb-8d1c-344ec252e134.mp3",
+              "sha256": "4bdf2d193a160c59a1290da91a2acbfdd6f21d40322f6c880e688f98ee16424d"
+            },
+            "audioMatch": {
+              "windowSeconds": 8,
+              "threshold": 0.55,
+              "probes": 196,
+              "matchedProbes": 1,
+              "intervals": [
+                {
+                  "referenceStart": 24,
+                  "referenceEnd": 32,
+                  "aircheckStart": 426.7,
+                  "aircheckEnd": 434.7,
+                  "offsetSeconds": 402.7,
+                  "probes": 1,
+                  "minSimilarity": 0.667
+                }
+              ]
+            }
+          }
+        },
+        {
+          "slotId": 21383578,
+          "scheduledStart": "2026-11-24T02:33:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/24/02.mp3",
+            "sha256": "e2624a8d65e4ada7a62de16ea25914bd56576700e48bea72c06425258498c4c6"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 195,
+            "matchedProbes": 195,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 1556,
+                "aircheckStart": 2043.6,
+                "aircheckEnd": 3599.6,
+                "offsetSeconds": 2043.6,
+                "probes": 195,
+                "minSimilarity": 0.657
+              }
+            ]
+          }
+        },
+        {
+          "slotId": 21383587,
+          "scheduledStart": "2026-11-24T05:30:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/24/05.mp3",
+            "sha256": "4d71e785eab730a5b76f559840468d6d78682eacdee3bb44e8ce06b123590b22"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 195,
+            "matchedProbes": 195,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 32,
+                "aircheckStart": 1935.1,
+                "aircheckEnd": 1967.1,
+                "offsetSeconds": 1935.1,
+                "probes": 4,
+                "minSimilarity": 0.6
+              },
+              {
+                "referenceStart": 32,
+                "referenceEnd": 40,
+                "aircheckStart": 360.7,
+                "aircheckEnd": 368.7,
+                "offsetSeconds": 328.7,
+                "probes": 1,
+                "minSimilarity": 0.725
+              },
+              {
+                "referenceStart": 40,
+                "referenceEnd": 1556,
+                "aircheckStart": 1975.1,
+                "aircheckEnd": 3491.1,
+                "offsetSeconds": 1935.1,
+                "probes": 190,
+                "minSimilarity": 0.55
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "https://www.mujrozhlas.cz/rapi/view/episode/809f43e8-8186-3497-8b47-d074f523667f",
+      "recording": {
+        "url": "https://croaod.cz/download/16f49085-4504-4ecb-8d1c-344ec252e134.mp3",
+        "sha256": "4bdf2d193a160c59a1290da91a2acbfdd6f21d40322f6c880e688f98ee16424d"
+      },
+      "airings": [
+        {
+          "slotId": 21383661,
+          "scheduledStart": "2026-11-24T18:33:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/24/18.mp3",
+            "sha256": "7fce8a8082cfc5738ee7d9cd75cdf63f0eee6b382d2f64a95b8134ae64ef8b7f"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 196,
+            "matchedProbes": 196,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 1561,
+                "aircheckStart": 2016.0,
+                "aircheckEnd": 3577.0,
+                "offsetSeconds": 2016.0,
+                "probes": 196,
+                "minSimilarity": 0.776
+              }
+            ]
+          },
+          "differentEditionControl": {
+            "source": "https://www.mujrozhlas.cz/rapi/view/episode/1b7d8968-cf3e-3eda-834d-0383b452b68e",
+            "recording": {
+              "url": "https://croaod.cz/download/752cf071-c680-4b5a-b815-2e04f71c99b2.mp3",
+              "sha256": "047243b1d5169903a098e9d253f6988ebb567fbb8149e55805027fcffabd9e91"
+            },
+            "audioMatch": {
+              "windowSeconds": 8,
+              "threshold": 0.55,
+              "probes": 196,
+              "matchedProbes": 2,
+              "intervals": [
+                {
+                  "referenceStart": 1072,
+                  "referenceEnd": 1088,
+                  "aircheckStart": 2757.1,
+                  "aircheckEnd": 2773.1,
+                  "offsetSeconds": 1685.1,
+                  "probes": 2,
+                  "minSimilarity": 0.767
+                }
+              ]
+            }
+          }
+        },
+        {
+          "slotId": 21383677,
+          "scheduledStart": "2026-11-24T23:04:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/24/23.mp3",
+            "sha256": "ea1be5dc06db589ba9e33a8b2e41362eeec474581a789edb3abfef580848617a"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 196,
+            "matchedProbes": 196,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 1561,
+                "aircheckStart": 361.9,
+                "aircheckEnd": 1922.9,
+                "offsetSeconds": 361.9,
+                "probes": 196,
+                "minSimilarity": 0.907
+              }
+            ]
+          }
+        },
+        {
+          "slotId": 21383692,
+          "scheduledStart": "2026-11-25T02:33:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/25/02.mp3",
+            "sha256": "53715ac12c1fcd2024ef900966905f572807b2505eebb359cb2925a18e9b8dd9"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 196,
+            "matchedProbes": 196,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 24,
+                "aircheckStart": 2032.2,
+                "aircheckEnd": 2056.2,
+                "offsetSeconds": 2032.2,
+                "probes": 3,
+                "minSimilarity": 0.696
+              },
+              {
+                "referenceStart": 24,
+                "referenceEnd": 32,
+                "aircheckStart": 365.7,
+                "aircheckEnd": 373.7,
+                "offsetSeconds": 341.7,
+                "probes": 1,
+                "minSimilarity": 0.902
+              },
+              {
+                "referenceStart": 32,
+                "referenceEnd": 1561,
+                "aircheckStart": 2064.2,
+                "aircheckEnd": 3593.2,
+                "offsetSeconds": 2032.2,
+                "probes": 192,
+                "minSimilarity": 0.636
+              }
+            ]
+          }
+        },
+        {
+          "slotId": 21383701,
+          "scheduledStart": "2026-11-25T05:30:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/25/05.mp3",
+            "sha256": "1d409b5bb21e6fd149247f709437c1fa0c78eab89292aa861e798562cec0da93"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 196,
+            "matchedProbes": 196,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 1561,
+                "aircheckStart": 1935.2,
+                "aircheckEnd": 3496.2,
+                "offsetSeconds": 1935.2,
+                "probes": 196,
+                "minSimilarity": 0.851
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "https://www.mujrozhlas.cz/rapi/view/episode/1b7d8968-cf3e-3eda-834d-0383b452b68e",
+      "recording": {
+        "url": "https://croaod.cz/download/752cf071-c680-4b5a-b815-2e04f71c99b2.mp3",
+        "sha256": "047243b1d5169903a098e9d253f6988ebb567fbb8149e55805027fcffabd9e91"
+      },
+      "airings": [
+        {
+          "slotId": 21383774,
+          "scheduledStart": "2026-11-25T18:33:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/25/18.mp3",
+            "sha256": "94e5df6aba5f9a42c1d61c9d6172ca22e783c6b0c5445de9cf4a8cfd1a82c2f4"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 196,
+            "matchedProbes": 196,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 1561,
+                "aircheckStart": 2027.2,
+                "aircheckEnd": 3588.2,
+                "offsetSeconds": 2027.2,
+                "probes": 196,
+                "minSimilarity": 0.885
+              }
+            ]
+          },
+          "differentEditionControl": {
+            "source": "https://www.mujrozhlas.cz/rapi/view/episode/5e800f56-73f0-33bd-9a4e-ecfb1a531389",
+            "recording": {
+              "url": "https://croaod.cz/download/d49ba1c5-c7d2-40d2-8ffd-b50d3ef8c21a.mp3",
+              "sha256": "14d706eb6c81097dcf0b9e1749f6dac697d2a8d760fb4ec012c2e59c8a74337a"
+            },
+            "audioMatch": {
+              "windowSeconds": 8,
+              "threshold": 0.55,
+              "probes": 196,
+              "matchedProbes": 3,
+              "intervals": [
+                {
+                  "referenceStart": 24,
+                  "referenceEnd": 32,
+                  "aircheckStart": 2062.8,
+                  "aircheckEnd": 2070.8,
+                  "offsetSeconds": 2038.8,
+                  "probes": 1,
+                  "minSimilarity": 0.587
+                },
+                {
+                  "referenceStart": 1064,
+                  "referenceEnd": 1080,
+                  "aircheckStart": 3095.7,
+                  "aircheckEnd": 3111.7,
+                  "offsetSeconds": 2031.7,
+                  "probes": 2,
+                  "minSimilarity": 0.579
+                }
+              ]
+            }
+          }
+        },
+        {
+          "slotId": 21383789,
+          "scheduledStart": "2026-11-25T23:04:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/25/23.mp3",
+            "sha256": "b0033a99dbd6e86bdbce6b75f5ba11eff48d4cbdc8486e6eb8217a234ebe838b"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 196,
+            "matchedProbes": 194,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 1552,
+                "aircheckStart": 346.6,
+                "aircheckEnd": 1898.6,
+                "offsetSeconds": 346.6,
+                "probes": 194,
+                "minSimilarity": 0.601
+              }
+            ]
+          }
+        },
+        {
+          "slotId": 21383803,
+          "scheduledStart": "2026-11-26T02:33:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/26/02.mp3",
+            "sha256": "5ae28362f922d1effbc3ade8299885282d72f92434afd1d6b1bc5d8b1df364f9"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 196,
+            "matchedProbes": 196,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 1561,
+                "aircheckStart": 2024.7,
+                "aircheckEnd": 3585.7,
+                "offsetSeconds": 2024.7,
+                "probes": 196,
+                "minSimilarity": 0.903
+              }
+            ]
+          }
+        },
+        {
+          "slotId": 21383812,
+          "scheduledStart": "2026-11-26T05:30:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/26/05.mp3",
+            "sha256": "0ce88d179fa02a061b310a32d8f178f3c393743d42b3086622fbf154b12219b3"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 196,
+            "matchedProbes": 196,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 1561,
+                "aircheckStart": 1893.0,
+                "aircheckEnd": 3454.0,
+                "offsetSeconds": 1893.0,
+                "probes": 196,
+                "minSimilarity": 0.634
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "https://www.mujrozhlas.cz/rapi/view/episode/5e800f56-73f0-33bd-9a4e-ecfb1a531389",
+      "recording": {
+        "url": "https://croaod.cz/download/d49ba1c5-c7d2-40d2-8ffd-b50d3ef8c21a.mp3",
+        "sha256": "14d706eb6c81097dcf0b9e1749f6dac697d2a8d760fb4ec012c2e59c8a74337a"
+      },
+      "airings": [
+        {
+          "slotId": 21383886,
+          "scheduledStart": "2026-11-26T18:33:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/26/18.mp3",
+            "sha256": "2626d42f8deb7afdd93be7223e3194e6f7057c3d273948d57722f5f77e237239"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 196,
+            "matchedProbes": 196,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 632,
+                "aircheckStart": 2037.1,
+                "aircheckEnd": 2669.1,
+                "offsetSeconds": 2037.1,
+                "probes": 79,
+                "minSimilarity": 0.723
+              },
+              {
+                "referenceStart": 632,
+                "referenceEnd": 1561,
+                "aircheckStart": 2669.7,
+                "aircheckEnd": 3598.7,
+                "offsetSeconds": 2037.7,
+                "probes": 117,
+                "minSimilarity": 0.822
+              }
+            ]
+          },
+          "differentEditionControl": {
+            "source": "https://www.mujrozhlas.cz/rapi/view/episode/d89b228c-4dd7-39f7-b17f-eaf4a203bea1",
+            "recording": {
+              "url": "https://croaod.cz/download/1ccc8d82-9b87-4a82-b656-f725678352cd.mp3",
+              "sha256": "6576a648bdbde5e0341cefa57ee4fabfbf862d866e731ba06ab369feacbd0a07"
+            },
+            "audioMatch": {
+              "windowSeconds": 8,
+              "threshold": 0.55,
+              "probes": 196,
+              "matchedProbes": 3,
+              "intervals": [
+                {
+                  "referenceStart": 24,
+                  "referenceEnd": 32,
+                  "aircheckStart": 2063.2,
+                  "aircheckEnd": 2071.2,
+                  "offsetSeconds": 2039.2,
+                  "probes": 1,
+                  "minSimilarity": 0.648
+                },
+                {
+                  "referenceStart": 768,
+                  "referenceEnd": 784,
+                  "aircheckStart": 3106.5,
+                  "aircheckEnd": 3122.5,
+                  "offsetSeconds": 2338.5,
+                  "probes": 2,
+                  "minSimilarity": 0.638
+                }
+              ]
+            }
+          }
+        },
+        {
+          "slotId": 21383902,
+          "scheduledStart": "2026-11-26T23:04:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/26/23.mp3",
+            "sha256": "49d272fa16cf2b67e44c0053172d0218fd9bff81d4352d16df830d9c915522d8"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 196,
+            "matchedProbes": 165,
+            "intervals": [
+              {
+                "referenceStart": 8,
+                "referenceEnd": 24,
+                "aircheckStart": 390.8,
+                "aircheckEnd": 406.8,
+                "offsetSeconds": 382.8,
+                "probes": 2,
+                "minSimilarity": 0.568
+              },
+              {
+                "referenceStart": 24,
+                "referenceEnd": 32,
+                "aircheckStart": 373.7,
+                "aircheckEnd": 381.7,
+                "offsetSeconds": 349.7,
+                "probes": 1,
+                "minSimilarity": 0.723
+              },
+              {
+                "referenceStart": 32,
+                "referenceEnd": 40,
+                "aircheckStart": 414.8,
+                "aircheckEnd": 422.8,
+                "offsetSeconds": 382.8,
+                "probes": 1,
+                "minSimilarity": 0.654
+              },
+              {
+                "referenceStart": 56,
+                "referenceEnd": 72,
+                "aircheckStart": 438.8,
+                "aircheckEnd": 454.8,
+                "offsetSeconds": 382.8,
+                "probes": 2,
+                "minSimilarity": 0.555
+              },
+              {
+                "referenceStart": 80,
+                "referenceEnd": 88,
+                "aircheckStart": 462.8,
+                "aircheckEnd": 470.8,
+                "offsetSeconds": 382.8,
+                "probes": 1,
+                "minSimilarity": 0.574
+              },
+              {
+                "referenceStart": 96,
+                "referenceEnd": 112,
+                "aircheckStart": 478.8,
+                "aircheckEnd": 494.8,
+                "offsetSeconds": 382.8,
+                "probes": 2,
+                "minSimilarity": 0.56
+              },
+              {
+                "referenceStart": 128,
+                "referenceEnd": 160,
+                "aircheckStart": 510.8,
+                "aircheckEnd": 542.8,
+                "offsetSeconds": 382.8,
+                "probes": 4,
+                "minSimilarity": 0.562
+              },
+              {
+                "referenceStart": 168,
+                "referenceEnd": 176,
+                "aircheckStart": 550.7,
+                "aircheckEnd": 558.7,
+                "offsetSeconds": 382.7,
+                "probes": 1,
+                "minSimilarity": 0.604
+              },
+              {
+                "referenceStart": 192,
+                "referenceEnd": 208,
+                "aircheckStart": 574.8,
+                "aircheckEnd": 590.8,
+                "offsetSeconds": 382.8,
+                "probes": 2,
+                "minSimilarity": 0.553
+              },
+              {
+                "referenceStart": 224,
+                "referenceEnd": 232,
+                "aircheckStart": 606.8,
+                "aircheckEnd": 614.8,
+                "offsetSeconds": 382.8,
+                "probes": 1,
+                "minSimilarity": 0.571
+              },
+              {
+                "referenceStart": 240,
+                "referenceEnd": 248,
+                "aircheckStart": 622.7,
+                "aircheckEnd": 630.7,
+                "offsetSeconds": 382.7,
+                "probes": 1,
+                "minSimilarity": 0.583
+              },
+              {
+                "referenceStart": 248,
+                "referenceEnd": 256,
+                "aircheckStart": 630.8,
+                "aircheckEnd": 638.8,
+                "offsetSeconds": 382.8,
+                "probes": 1,
+                "minSimilarity": 0.55
+              },
+              {
+                "referenceStart": 280,
+                "referenceEnd": 344,
+                "aircheckStart": 662.8,
+                "aircheckEnd": 726.8,
+                "offsetSeconds": 382.8,
+                "probes": 8,
+                "minSimilarity": 0.553
+              },
+              {
+                "referenceStart": 352,
+                "referenceEnd": 456,
+                "aircheckStart": 734.8,
+                "aircheckEnd": 838.8,
+                "offsetSeconds": 382.8,
+                "probes": 13,
+                "minSimilarity": 0.556
+              },
+              {
+                "referenceStart": 456,
+                "referenceEnd": 464,
+                "aircheckStart": 838.7,
+                "aircheckEnd": 846.7,
+                "offsetSeconds": 382.7,
+                "probes": 1,
+                "minSimilarity": 0.556
+              },
+              {
+                "referenceStart": 488,
+                "referenceEnd": 568,
+                "aircheckStart": 870.8,
+                "aircheckEnd": 950.8,
+                "offsetSeconds": 382.8,
+                "probes": 10,
+                "minSimilarity": 0.554
+              },
+              {
+                "referenceStart": 584,
+                "referenceEnd": 592,
+                "aircheckStart": 966.8,
+                "aircheckEnd": 974.8,
+                "offsetSeconds": 382.8,
+                "probes": 1,
+                "minSimilarity": 0.614
+              },
+              {
+                "referenceStart": 600,
+                "referenceEnd": 624,
+                "aircheckStart": 982.8,
+                "aircheckEnd": 1006.8,
+                "offsetSeconds": 382.8,
+                "probes": 3,
+                "minSimilarity": 0.571
+              },
+              {
+                "referenceStart": 632,
+                "referenceEnd": 640,
+                "aircheckStart": 1015.4,
+                "aircheckEnd": 1023.4,
+                "offsetSeconds": 383.4,
+                "probes": 1,
+                "minSimilarity": 0.556
+              },
+              {
+                "referenceStart": 640,
+                "referenceEnd": 704,
+                "aircheckStart": 1023.3,
+                "aircheckEnd": 1087.3,
+                "offsetSeconds": 383.3,
+                "probes": 8,
+                "minSimilarity": 0.555
+              },
+              {
+                "referenceStart": 712,
+                "referenceEnd": 760,
+                "aircheckStart": 1095.3,
+                "aircheckEnd": 1143.3,
+                "offsetSeconds": 383.3,
+                "probes": 6,
+                "minSimilarity": 0.551
+              },
+              {
+                "referenceStart": 768,
+                "referenceEnd": 792,
+                "aircheckStart": 1151.3,
+                "aircheckEnd": 1175.3,
+                "offsetSeconds": 383.3,
+                "probes": 3,
+                "minSimilarity": 0.55
+              },
+              {
+                "referenceStart": 800,
+                "referenceEnd": 816,
+                "aircheckStart": 1183.3,
+                "aircheckEnd": 1199.3,
+                "offsetSeconds": 383.3,
+                "probes": 2,
+                "minSimilarity": 0.552
+              },
+              {
+                "referenceStart": 824,
+                "referenceEnd": 832,
+                "aircheckStart": 1207.3,
+                "aircheckEnd": 1215.3,
+                "offsetSeconds": 383.3,
+                "probes": 1,
+                "minSimilarity": 0.641
+              },
+              {
+                "referenceStart": 832,
+                "referenceEnd": 840,
+                "aircheckStart": 1215.4,
+                "aircheckEnd": 1223.4,
+                "offsetSeconds": 383.4,
+                "probes": 1,
+                "minSimilarity": 0.568
+              },
+              {
+                "referenceStart": 840,
+                "referenceEnd": 880,
+                "aircheckStart": 1223.3,
+                "aircheckEnd": 1263.3,
+                "offsetSeconds": 383.3,
+                "probes": 5,
+                "minSimilarity": 0.569
+              },
+              {
+                "referenceStart": 880,
+                "referenceEnd": 888,
+                "aircheckStart": 1263.4,
+                "aircheckEnd": 1271.4,
+                "offsetSeconds": 383.4,
+                "probes": 1,
+                "minSimilarity": 0.582
+              },
+              {
+                "referenceStart": 888,
+                "referenceEnd": 912,
+                "aircheckStart": 1271.3,
+                "aircheckEnd": 1295.3,
+                "offsetSeconds": 383.3,
+                "probes": 3,
+                "minSimilarity": 0.625
+              },
+              {
+                "referenceStart": 912,
+                "referenceEnd": 920,
+                "aircheckStart": 1295.4,
+                "aircheckEnd": 1303.4,
+                "offsetSeconds": 383.4,
+                "probes": 1,
+                "minSimilarity": 0.656
+              },
+              {
+                "referenceStart": 920,
+                "referenceEnd": 936,
+                "aircheckStart": 1303.3,
+                "aircheckEnd": 1319.3,
+                "offsetSeconds": 383.3,
+                "probes": 2,
+                "minSimilarity": 0.645
+              },
+              {
+                "referenceStart": 936,
+                "referenceEnd": 944,
+                "aircheckStart": 1319.4,
+                "aircheckEnd": 1327.4,
+                "offsetSeconds": 383.4,
+                "probes": 1,
+                "minSimilarity": 0.601
+              },
+              {
+                "referenceStart": 944,
+                "referenceEnd": 1080,
+                "aircheckStart": 1327.3,
+                "aircheckEnd": 1463.3,
+                "offsetSeconds": 383.3,
+                "probes": 17,
+                "minSimilarity": 0.564
+              },
+              {
+                "referenceStart": 1088,
+                "referenceEnd": 1152,
+                "aircheckStart": 1471.3,
+                "aircheckEnd": 1535.3,
+                "offsetSeconds": 383.3,
+                "probes": 8,
+                "minSimilarity": 0.552
+              },
+              {
+                "referenceStart": 1160,
+                "referenceEnd": 1200,
+                "aircheckStart": 1543.3,
+                "aircheckEnd": 1583.3,
+                "offsetSeconds": 383.3,
+                "probes": 5,
+                "minSimilarity": 0.562
+              },
+              {
+                "referenceStart": 1208,
+                "referenceEnd": 1304,
+                "aircheckStart": 1591.3,
+                "aircheckEnd": 1687.3,
+                "offsetSeconds": 383.3,
+                "probes": 12,
+                "minSimilarity": 0.565
+              },
+              {
+                "referenceStart": 1304,
+                "referenceEnd": 1312,
+                "aircheckStart": 1687.4,
+                "aircheckEnd": 1695.4,
+                "offsetSeconds": 383.4,
+                "probes": 1,
+                "minSimilarity": 0.572
+              },
+              {
+                "referenceStart": 1312,
+                "referenceEnd": 1464,
+                "aircheckStart": 1695.3,
+                "aircheckEnd": 1847.3,
+                "offsetSeconds": 383.3,
+                "probes": 19,
+                "minSimilarity": 0.565
+              },
+              {
+                "referenceStart": 1464,
+                "referenceEnd": 1472,
+                "aircheckStart": 1847.4,
+                "aircheckEnd": 1855.4,
+                "offsetSeconds": 383.4,
+                "probes": 1,
+                "minSimilarity": 0.56
+              },
+              {
+                "referenceStart": 1472,
+                "referenceEnd": 1512,
+                "aircheckStart": 1855.3,
+                "aircheckEnd": 1895.3,
+                "offsetSeconds": 383.3,
+                "probes": 5,
+                "minSimilarity": 0.565
+              },
+              {
+                "referenceStart": 1512,
+                "referenceEnd": 1520,
+                "aircheckStart": 1895.4,
+                "aircheckEnd": 1903.4,
+                "offsetSeconds": 383.4,
+                "probes": 1,
+                "minSimilarity": 0.643
+              },
+              {
+                "referenceStart": 1520,
+                "referenceEnd": 1536,
+                "aircheckStart": 1903.3,
+                "aircheckEnd": 1919.3,
+                "offsetSeconds": 383.3,
+                "probes": 2,
+                "minSimilarity": 0.571
+              },
+              {
+                "referenceStart": 1536,
+                "referenceEnd": 1544,
+                "aircheckStart": 1919.4,
+                "aircheckEnd": 1927.4,
+                "offsetSeconds": 383.4,
+                "probes": 1,
+                "minSimilarity": 0.622
+              },
+              {
+                "referenceStart": 1544,
+                "referenceEnd": 1561,
+                "aircheckStart": 1927.3,
+                "aircheckEnd": 1944.3,
+                "offsetSeconds": 383.3,
+                "probes": 3,
+                "minSimilarity": 0.569
+              }
+            ]
+          }
+        },
+        {
+          "slotId": 21383916,
+          "scheduledStart": "2026-11-27T02:33:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/02.mp3",
+            "sha256": "d9d4b28ffb0e77700d0601d685b3f4de20edf8484dc86b80b3caa92d295691fd"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 196,
+            "matchedProbes": 196,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 632,
+                "aircheckStart": 2037.7,
+                "aircheckEnd": 2669.7,
+                "offsetSeconds": 2037.7,
+                "probes": 79,
+                "minSimilarity": 0.737
+              },
+              {
+                "referenceStart": 632,
+                "referenceEnd": 1561,
+                "aircheckStart": 2670.3,
+                "aircheckEnd": 3599.3,
+                "offsetSeconds": 2038.3,
+                "probes": 117,
+                "minSimilarity": 0.858
+              }
+            ]
+          }
+        },
+        {
+          "slotId": 21383925,
+          "scheduledStart": "2026-11-27T05:30:00+01:00",
+          "aircheck": {
+            "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/05.mp3",
+            "sha256": "a8e90bc818dfa696d9667ce1ea7cc40e5226294e7b53ee31ac0c031dc90ce39d"
+          },
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 196,
+            "matchedProbes": 196,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 24,
+                "aircheckStart": 1948.2,
+                "aircheckEnd": 1972.2,
+                "offsetSeconds": 1948.2,
+                "probes": 3,
+                "minSimilarity": 0.664
+              },
+              {
+                "referenceStart": 24,
+                "referenceEnd": 32,
+                "aircheckStart": 1936.4,
+                "aircheckEnd": 1944.4,
+                "offsetSeconds": 1912.4,
+                "probes": 1,
+                "minSimilarity": 0.885
+              },
+              {
+                "referenceStart": 32,
+                "referenceEnd": 632,
+                "aircheckStart": 1980.2,
+                "aircheckEnd": 2580.2,
+                "offsetSeconds": 1948.2,
+                "probes": 75,
+                "minSimilarity": 0.56
+              },
+              {
+                "referenceStart": 632,
+                "referenceEnd": 1561,
+                "aircheckStart": 2580.8,
+                "aircheckEnd": 3509.8,
+                "offsetSeconds": 1948.8,
+                "probes": 117,
+                "minSimilarity": 0.741
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
