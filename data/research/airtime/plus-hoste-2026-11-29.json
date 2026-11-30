@@ -2,7 +2,7 @@
   "date": "2026-11-29",
   "station": "cro-plus",
   "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/29/plus.json",
-  "method": "V každém hodinovém záznamu vymezují introCue a exitCue okna představení a rozloučení nebo závěrečného podpisu reportáže v sekundách od začátku souboru. Hranice v celých sekundách vycházejí ze strojového přepisu. Mezi okny mohou zaznít otázky moderátorky i vložené citace dalších osob.",
+  "method": "V každém hodinovém záznamu vymezují introCue a exitCue okna představení a rozloučení nebo závěrečného podpisu reportáže či předání slova dalšímu účastníkovi v sekundách od začátku souboru. Hranice v celých sekundách vycházejí ze strojového přepisu. Mezi okny mohou zaznít otázky moderátorky i vložené citace dalších osob.",
   "blocks": [
     {
       "show": "Odpolední Plus",
@@ -41,6 +41,66 @@
             1101
           ],
           "roleSource": "https://radiozurnal.rozhlas.cz/mistni-referenda-v-cesku-poprava-americkeho-armadniho-psychiatra-cena-miru-pro-9648747"
+        },
+        {
+          "name": "Lucie Špetová",
+          "introducedAs": "redaktorka domácí redakce Českého rozhlasu",
+          "appearance": "station_reporter",
+          "introCue": [
+            1133,
+            1140
+          ],
+          "exitCue": [
+            1344,
+            1351
+          ],
+          "roleSource": "https://www.irozhlas.cz/lucie-spetova-8986701",
+          "appearanceNote": "Koncepce ochrany obyvatelstva. Uvnitř vstupu jsou předtočené výroky dalších osob."
+        },
+        {
+          "name": "Silvie Mikulcová",
+          "introducedAs": "reportérka Českého rozhlasu v Ostravě",
+          "appearance": "station_reporter",
+          "introCue": [
+            1363,
+            1369
+          ],
+          "exitCue": [
+            1452,
+            1461
+          ],
+          "roleSource": "https://www.irozhlas.cz/silvie-mikulcova-5002914",
+          "appearanceNote": "Spotřeba elektřiny na ostravských vánočních trzích. Konec samostatného vstupu vymezuje předání slova do Liberce."
+        },
+        {
+          "name": "Adéla Jindrová",
+          "introducedAs": "reportérka Českého rozhlasu v Liberci",
+          "appearance": "station_reporter",
+          "introCue": [
+            1452,
+            1461
+          ],
+          "exitCue": [
+            1508,
+            1515
+          ],
+          "roleSource": "https://liberec.rozhlas.cz/adela-jindrova-9651135",
+          "appearanceNote": "Spotřeba vánočního osvětlení na Liberecku. Na konci se moderátorka loučí s oběma regionálními reportérkami."
+        },
+        {
+          "name": "Matěj Kratochvíl",
+          "introducedAs": "etnomuzikolog z Etnologického ústavu AV ČR",
+          "appearance": "external_interview",
+          "introCue": [
+            1551,
+            1563
+          ],
+          "exitCue": [
+            1803,
+            1813
+          ],
+          "roleSource": "https://www.eu.avcr.cz/cs/pracovnici/matej-kratochvil/",
+          "appearanceNote": "Adventní písně a koledy. Závěrečné jmenování hosta a přání klidného adventu předcházejí zprávám v půl."
         }
       ]
     },

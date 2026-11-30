@@ -140,3 +140,16 @@ Lucii Ruterlovou uvádí moderátorka jako zakladatelku projektu Školka v pohyb
 Mezi reportáží z Madridu a rozhovorem s Lucií Ruterlovou zazní ukázka práce psovoda Václava Cipra s fenou Brigitou. Reportérka Kristýna Barchini se podepisuje na konci. [Článek ČRo z 26. listopadu](https://www.irozhlas.cz/zpravy-domov/ovcak-briketa-raketa-je-na-horach-nenahraditelna-v-lete-najde-ztracene-houbare-v_2611260817_tez) · [Nedělní hodinový záznam od začátku shody](https://croaod.cz/download/audiolog/plus/2026/11/29/16.mp3#t=1295.6)
 
 Z 19 osmivteřinových sond [archivní nahrávky](https://www.irozhlas.cz/sites/default/files/audios/a8cf7e8a41edff979109c8c7868272c6.mp3) se v nedělní hodině shodovalo 18 při posunu +1295,6 s. Shoda zahrnuje v klipu časy 0–104 s a 112–150 s. V sobotní 16. hodině vyšlo při stejném prahu 0,55 celkem 0 shod z 19. Mezi představením a podpisem jsou po odečtení osmivteřinové mezery potvrzené **2:07**. V tomto společném čase zazní také otázky a komentář reportérky. [Okna, výsledky obou porovnání a kontrolní součty](../data/research/excerpts/odpoledni-plus-2026-11-29.json)
+
+### Druhá polovina bloku od 15:07
+
+| Účastník | Téma | Uvedení | Konec vstupu | Mezi okny |
+| --- | --- | ---: | ---: | ---: |
+| [Lucie Špetová](https://www.irozhlas.cz/lucie-spetova-8986701) | Koncepce ochrany obyvatelstva | [18:53–19:00](https://croaod.cz/download/audiolog/plus/2026/11/29/15.mp3#t=1133,1140) | [22:24–22:31](https://croaod.cz/download/audiolog/plus/2026/11/29/15.mp3#t=1344,1351) | 03:24 |
+| [Silvie Mikulcová](https://www.irozhlas.cz/silvie-mikulcova-5002914) | Spotřeba elektřiny na ostravských vánočních trzích | [22:43–22:49](https://croaod.cz/download/audiolog/plus/2026/11/29/15.mp3#t=1363,1369) | [24:12–24:21](https://croaod.cz/download/audiolog/plus/2026/11/29/15.mp3#t=1452,1461) | 01:23 |
+| [Adéla Jindrová](https://liberec.rozhlas.cz/adela-jindrova-9651135) | Spotřeba vánočního osvětlení na Liberecku | [24:12–24:21](https://croaod.cz/download/audiolog/plus/2026/11/29/15.mp3#t=1452,1461) | [25:08–25:15](https://croaod.cz/download/audiolog/plus/2026/11/29/15.mp3#t=1508,1515) | 00:47 |
+| [Matěj Kratochvíl](https://www.eu.avcr.cz/cs/pracovnici/matej-kratochvil/) | Adventní písně a koledy | [25:51–26:03](https://croaod.cz/download/audiolog/plus/2026/11/29/15.mp3#t=1551,1563) | [30:03–30:13](https://croaod.cz/download/audiolog/plus/2026/11/29/15.mp3#t=1803,1813) | 04:00 |
+
+Ostravský a liberecký vstup jsou měřené odděleně podle předání slova. Společné rozloučení po liberecké části nepřidává ostravské reportérce další čas. V příspěvku Lucie Špetové jsou zahrnuty také vložené výroky, v rozhovoru s Matějem Kratochvílem otázky moderátorky.
+
+K ověření zbývá [příspěvek o hodnocení ministra obrany po rozhovoru o Španělsku v 18. hodině](https://croaod.cz/download/audiolog/plus/2026/11/29/18.mp3#t=1230). Kontrolní porovnání výřezu 07:05–10:16 ze 17. hodiny s celou 18. hodinou při prahu 0,60 našlo 0 shod z 24 osmivteřinových sond. Pro nový vstup je třeba zvlášť určit účastníky a časové hranice.
