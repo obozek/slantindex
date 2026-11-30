@@ -1,0 +1,5 @@
+date,slot_id,scheduled_start,speaker,archive_start_s,archive_end_s,aircheck_start_s,aircheck_end_s,answer_seconds,archive_audio,aircheck_audio
+2026-11-28,21384057,2026-11-28T10:05:00+01:00,Miroslav Kolařík,104,141,395.4,432.4,37,https://croaod.cz/download/b112fba4-4c04-4550-afc9-b462fc3fe690.mp3,https://croaod.cz/download/audiolog/plus/2026/11/28/10.mp3
+2026-11-28,21384057,2026-11-28T10:05:00+01:00,Jan Borovička,159,195,450.4,486.4,36,https://croaod.cz/download/b112fba4-4c04-4550-afc9-b462fc3fe690.mp3,https://croaod.cz/download/audiolog/plus/2026/11/28/10.mp3
+2026-11-28,21384101,2026-11-28T21:33:00+01:00,Miroslav Kolařík,104,141,2117.1,2154.1,37,https://croaod.cz/download/b112fba4-4c04-4550-afc9-b462fc3fe690.mp3,https://croaod.cz/download/audiolog/plus/2026/11/28/21.mp3
+2026-11-28,21384101,2026-11-28T21:33:00+01:00,Jan Borovička,159,195,2172.1,2208.1,36,https://croaod.cz/download/b112fba4-4c04-4550-afc9-b462fc3fe690.mp3,https://croaod.cz/download/audiolog/plus/2026/11/28/21.mp3
