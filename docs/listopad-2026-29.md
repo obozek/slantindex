@@ -119,4 +119,12 @@ Po rozhovoru z Lotyšska uvádí moderátorka Janu Ciglerovou jako americkou zpr
 
 Redaktorku Michaelu Bacílkovou [uvádí moderátorka v čase 19:43–19:47](https://croaod.cz/download/audiolog/plus/2026/11/29/17.mp3#t=1183,1187). Příspěvek ke století prvního školního vysílání uzavírá [podpis redaktorky v čase 21:57–22:00](https://croaod.cz/download/audiolog/plus/2026/11/29/17.mp3#t=1317,1320). V **2:10** mezi okny zazní také archivní hlasy. Vlastní řeč redaktorky není změřená samostatně.
 
+Jako kontrolu opakování jsme ze 17. hodiny vyřízli 130 sekund od času 19:47 (PCM, mono, 16 kHz). Skript `scripts/compare_audio.py` s parametry `--scan --summary-json 0.60` našel ve zdrojové hodině všech 17 osmivteřinových sond při stejném posunu +1187,0 s. V souborech od 15, 16 a 18 hodin našel pokaždé 0 ze 17. Pro tyto tři hodiny tedy nepřibývá doložená repríza. Kontrolní součty všech čtyř hodin jsou v časových podkladech výše.
+
 V rozhovoru o kolísání světelného toku odpovídá Leoš Kukačka z Technické univerzity v Liberci. Mezi [přivítáním v čase 22:41–22:49](https://croaod.cz/download/audiolog/plus/2026/11/29/17.mp3#t=1361,1369) a [rozloučením v čase 28:48–29:06](https://croaod.cz/download/audiolog/plus/2026/11/29/17.mp3#t=1728,1746) je **5:59** včetně otázek. Úvodní výklad moderátorky před spojením s hostem je mimo tento interval. [Profil výzkumníka a seznam publikací](https://www.fm.tul.cz/personal/leos.kukacka)
+
+### Čechomor před zprávami v půl
+
+Po rozloučení s Leošem Kukačkou moderátorka [uvádí výročí alba Proměny a koncert Čechomoru v čase 29:05–29:24](https://croaod.cz/download/audiolog/plus/2026/11/29/17.mp3#t=1745,1764). Mezi uvedením a [podpisem Kryštofa Šimka v čase 30:35–30:41](https://croaod.cz/download/audiolog/plus/2026/11/29/17.mp3#t=1835,1841) je **1:11** včetně hudebních ukázek. Podpis bezprostředně předchází ohlášení zpráv v půl. Rozpis uvádí začátek zpráv v 17:30. Čas 30:41 označuje pozici v hodinovém souboru a samotný rozdíl nedokládá přesný čas přechodu na studiových hodinách. [Profil redaktora ČRo](https://informace.rozhlas.cz/krystof-simek-8861274)
+
+K dalšímu ověření zbývá madridská reportáž Pavla Nováka v [16. hodině od času 19:15](https://croaod.cz/download/audiolog/plus/2026/11/29/16.mp3#t=1155). Moderátorka mu zde předává slovo. Je třeba dohledat podpis a případnou zvukovou shodu s dalšími nedělními vstupy ze Španělska.

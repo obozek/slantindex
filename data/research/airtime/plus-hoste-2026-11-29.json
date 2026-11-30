@@ -167,6 +167,21 @@
           ],
           "roleSource": "https://www.fm.tul.cz/personal/leos.kukacka",
           "appearanceNote": "Čas mezi přivítáním hosta a rozloučením zahrnuje otázky moderátorky. Téma je kolísání světelného toku a jeho měření."
+        },
+        {
+          "name": "Kryštof Šimek",
+          "capacity": "redaktor Českého rozhlasu",
+          "appearance": "station_report",
+          "introCue": [
+            1745,
+            1764
+          ],
+          "exitCue": [
+            1835,
+            1841
+          ],
+          "roleSource": "https://informace.rozhlas.cz/krystof-simek-8861274",
+          "appearanceNote": "Moderátorka uvádí výročí alba Proměny a koncert. Po hudebních ukázkách uzavírá reportáž podpis Kryštofa Šimka. Následuje ohlášení půlhodinových zpráv. Okna udávají pozici v souboru."
         }
       ]
     },

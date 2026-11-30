@@ -676,5 +676,26 @@
       "text": "V Odpoledním Plusu moderátorka představila Štěpána Černouška jako předsedu a zakladatele Gulag.cz. Po zprávě o odstraňování připomínek represí v Rusku se ho ptala na fungování sovětských táborů.",
       "source": "https://croaod.cz/download/audiolog/plus/2026/11/29/16.mp3#t=790"
     }
+  },
+  {
+    "id": "technicka-univerzita-v-liberci",
+    "name": "Technická univerzita v Liberci",
+    "kind": "Veřejná vysoká škola",
+    "description": "Na fakultě mechatroniky se výzkumníci zabývají mimo jiné vlastnostmi světelných zdrojů a měřením kolísání světelného toku.",
+    "about": "https://www.fm.tul.cz/personal/leos.kukacka",
+    "finding": "Leoš Kukačka zkoumal, jak napájení stejnosměrným proudem ovlivňuje kolísání světla zářivek a LED zdrojů.",
+    "publication": "https://tuni.tul.cz/rubriky/veda-a-vyzkum/id:93172/-pomrkavajici-zarovky-lidem-skodi-reseni-hledal-nas-student",
+    "example": {
+      "date": "2026-01-18",
+      "show": "Vertikála",
+      "topic": "Religionista David Václavík o veřejných modlitbách ve Spojených státech",
+      "url": "https://plus.rozhlas.cz/modlitba-za-goodovou-protipol-modlitby-za-kirka-a-protest-proti-radikalismu-9589370"
+    },
+    "verification": {
+      "first": "2026-11-29",
+      "last": "2026-11-29",
+      "text": "V Odpoledním Plusu moderátorka na konci rozhovoru o blikání světel jmenuje Leoše Kukačku a jeho pracoviště na Technické univerzitě v Liberci.",
+      "source": "https://croaod.cz/download/audiolog/plus/2026/11/29/17.mp3#t=1728,1746"
+    }
   }
 ]
