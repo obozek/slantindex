@@ -59,6 +59,15 @@ V pěti termínech se opakuje stejná anotace se jménem Kamily Pešekové. Kaž
 | [18:33](https://croaod.cz/download/audiolog/plus/2026/11/29/18.mp3) | nedělní | 3 / 195 | 196 / 196 | 1561 s |
 | [23:04](https://croaod.cz/download/audiolog/plus/2026/11/29/23.mp3) | nedělní | 4 / 195 | 196 / 196 | 1561 s |
 
+## Zpravodajské souhrny ve 12:00 a 18:00
+
+V programu jde o dvě desetiminutové relace před následující publicistikou. Obě archivní vydání jsme porovnali s oběma hodinovými záznamy Plusu příkazem uvedeným níže při prahu 0,55. Počty shodných sond dokládají totožnost vydání. Délka jednotlivých vstupů zůstává neurčená.
+
+| Termín a archivní karta | Shodné sondy v hodině | Nejdelší souvislá shoda | Shody v druhé hodině | Archivní nahrávka a SHA-256 |
+| --- | ---: | ---: | ---: | --- |
+| [12:00](https://www.mujrozhlas.cz/hlavni-zpravy/zpravodajsky-souhrn-3705662) | [62 / 69](https://croaod.cz/download/audiolog/plus/2026/11/29/12.mp3) | 240 s | 0 / 69 | [MP3](https://croaod.cz/download/2865e379-2bfb-438c-89d2-c088a6e8e183.mp3) · `3a290c31e158a46ef4b914c56e28d503305e74222e780c264cd97d58c29d8dd4` |
+| [18:00](https://www.mujrozhlas.cz/hlavni-zpravy/zpravodajsky-souhrn-nejdulezitejsich-udalosti-dne-3705899) | [67 / 76](https://croaod.cz/download/audiolog/plus/2026/11/29/18.mp3) | 256 s | 0 / 76 | [MP3](https://croaod.cz/download/7e3748bd-e07c-4d65-bd16-5b9074984911.mp3) · `c280f8e1d32d6ba6d51f5a88b1ee8741c729aab94cbcae6865c4a9d0f0f27ef6` |
+
 ## Polední Hlavní zprávy
 
 Nahrávku témat Euro 7, voleb ve Španělsku a útoků u Libye potvrdilo v polední hodině 150 z 150 sond. Kontrola proti poledni předchozího dne našla 0 z 150. Redakční soupis uvádí Petra Knapa, Milana Slezáka a Michaela Romancova. [Archivní vydání](https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/emisni-norma-euro-7-predcasne-volby-ve-spanelsku-ukrajinske) · [Obsazení](https://radiozurnal.rozhlas.cz/emisni-norma-euro-7-predcasne-volby-ve-spanelsku-ukrajinske-dronove-utoky-u-9659785)
