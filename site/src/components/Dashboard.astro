@@ -99,7 +99,7 @@ const examples = data.institutions.map(profile => profile.example)
 {data.institutions.length>0 && <a href="/instituce/">Profily institucí ↗</a>}</div>
 <p>{catalogueCounts ? "U každé instituce uvádíme počet spárovaných termínů, ve kterých host vystoupil jako její zástupce. Reprízy se započítávají." : hasCounts ? "Počet doložených vysílání se zástupcem organizace v tomto období. Více zástupců ve stejném vysílání počítáme jednou. Ukazatele zachycují hodnocení instituce ke konci období." :
 "Výběr výzkumných a profesních organizací s odkazy na jejich práci a vystoupení v archivu ČRo."}</p>
-<ul class="organizations">{organizations.map(row => <li><div class="org-name"><a href={row.href}>{row.name}</a>
+<ul class="organizations">{(catalogue ? organizations.slice(0,5) : organizations).map(row => <li><div class="org-name"><a href={row.href}>{row.name}</a>
 {(hasCounts || catalogueCounts) && <small>{number(row.count)} {catalogueCounts ? "spárovaných termínů" : "doložených vysílání"}</small>}</div><InstitutionMarks id={row.id}/></li>)}</ul>
 </section>
 {(directories.length > 0 || !data.broadcasts.length) && <section class="breakdown"><h2>Pořady a redaktoři</h2>

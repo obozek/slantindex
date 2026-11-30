@@ -67,7 +67,7 @@ The [observed site](https://slantindex-plus.pages.dev) and the [synthetic demo](
 
 ## Optional custom-domain deployment
 
-If the repository variable SLANTINDEX_CUSTOM_DOMAINS is enabled, GitHub Actions deploys the optional Workers targets below. CI verifies the observed and demo builds, exercises both in Chromium and validates both Cloudflare configurations. Each deployment downloads the verified observed artifact from its own workflow run.
+The staging Pages project tracks the default branch. A stable release can deploy the production Worker when the repository variable SLANTINDEX_CUSTOM_DOMAINS is enabled. GitHub Actions checks both builds in Chromium and uses its verified observed artifact for the production deployment.
 
 | Event | Destination |
 | --- | --- |
@@ -75,4 +75,4 @@ If the repository variable SLANTINDEX_CUSTOM_DOMAINS is enabled, GitHub Actions 
 | Published stable GitHub Release | https://slantindex.tap2.dev |
 | Pull request, draft release or prerelease | No deployment |
 
-The first deploy attaches the matching Workers Custom Domain. Configure the GitHub Actions secret `CLOUDFLARE_API_TOKEN` at repository level or in the `staging` and `production` environments. Grant Workers Scripts Edit for the configured account and Workers Routes Edit for the `tap2.dev` zone. The workflow checks the homepage, public JSON and frontend assets against the verified artifact over HTTPS. [Cloudflare CI authentication](https://developers.cloudflare.com/workers/ci-cd/external-cicd/github-actions/) · [Workers Custom Domains](https://developers.cloudflare.com/workers/configuration/routing/custom-domains/)
+The first production deployment attaches the production Workers Custom Domain. Configure the GitHub Actions secret `CLOUDFLARE_API_TOKEN` at repository level or in the `production` environment. Grant Workers Scripts Edit for the configured account and Workers Routes Edit for the `tap2.dev` zone. The workflow checks the homepage, public JSON and frontend assets against the verified artifact over HTTPS. [Cloudflare CI authentication](https://developers.cloudflare.com/workers/ci-cd/external-cicd/github-actions/) · [Workers Custom Domains](https://developers.cloudflare.com/workers/configuration/routing/custom-domains/)

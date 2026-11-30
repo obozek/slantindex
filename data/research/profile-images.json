@@ -1,0 +1,42 @@
+{
+  "ano": {
+    "source": "https://commons.wikimedia.org/wiki/File:ANO_Logo.svg",
+    "credit": "ANO",
+    "license": "Public domain"
+  },
+  "jan-hrncir": {
+    "source": "https://commons.wikimedia.org/wiki/File:Jan_Hrn%C4%8D%C3%AD%C5%99_2019.jpg",
+    "credit": "David Sedlecký",
+    "license": "CC BY-SA 4.0"
+  },
+  "jan-jakob": {
+    "source": "https://commons.wikimedia.org/wiki/File:Jan_Jakob.jpg",
+    "credit": "TOP 09",
+    "license": "CC BY-SA 4.0"
+  },
+  "michaela-sebelova": {
+    "source": "https://commons.wikimedia.org/wiki/File:Michaela_%C5%A0ebelov%C3%A1.jpg",
+    "credit": "Ondřej Chalupa",
+    "license": "CC BY-SA 4.0"
+  },
+  "spd": {
+    "source": "https://commons.wikimedia.org/wiki/File:SPD_Czechia_logo_%282026%29.svg",
+    "credit": "Autor neuveden",
+    "license": "Public domain"
+  },
+  "stan": {
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_STAROSTOV%C3%89.svg",
+    "credit": "Bruex",
+    "license": "CC0"
+  },
+  "tatana-mala": {
+    "source": "https://commons.wikimedia.org/wiki/File:Mala_tatana.jpg",
+    "credit": "OISV",
+    "license": "CC BY-SA 4.0"
+  },
+  "top-09": {
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_of_the_TOP_09_%282021%29.svg",
+    "credit": "TOP 09",
+    "license": "Public domain"
+  }
+}

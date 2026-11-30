@@ -195,14 +195,27 @@ def main():
                     if data["institutions"]:
                         page.get_by_role("link", name="Instituce", exact=True).click()
                     for profile in data["institutions"]:
-                        card = page.locator("article#" + profile["id"])
-                        expect(card.get_by_role("heading")).to_have_text(profile["name"])
+                        assert page.goto(base + "/instituce/").ok
+                        page.locator("li#" + profile["id"]).get_by_role("link").click()
+                        card = page.locator("main")
+                        expect(card.locator("h1")).to_have_text(profile["name"])
+                        expect(card.locator("svg[data-axis]")).to_have_count(2)
                         expect(card.get_by_role("link", name="Původní podklad ↗")).to_have_attribute("href", profile["publication"])
                         if profile.get("verification"):
                             expect(card.get_by_role("link", name="Porovnání a zdrojové nahrávky ↗")).to_have_attribute(
                                 "href", profile["verification"]["source"])
                             card.screenshot(path=str(args.screenshots / f"institution-{profile['id']}-{size}.png"))
                         expect(card.get_by_role("link", name=profile["example"]["topic"], exact=False)).to_have_attribute("href", profile["example"]["url"])
+                assert page.goto(base + "/hoste/").ok
+                if page.locator(".profile-list img").count():
+                    page.locator(".profile-list a").first.click()
+                    expect(page.locator(".profile-heading img")).to_be_visible()
+                    assert page.locator(".profile-heading img").evaluate("image => image.naturalWidth > 0")
+                    expect(page.locator("svg[data-axis]")).to_have_count(2)
+                    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+                    page.screenshot(path=str(args.screenshots / f"guest-{mode}-{size}.png"))
+                    page.locator('main a[href^="/instituce/"]').last.click()
+                    expect(page.locator("main h1")).to_be_visible()
                 page.get_by_role("link",name="Archiv",exact=True).click()
                 expect(page.locator("tr[id^='den-']")).to_have_count(len(data["days"]))
                 if data.get("programmeInventory"):

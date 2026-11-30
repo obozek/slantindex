@@ -61,17 +61,17 @@ jobs:
           path: build/screenshots/
   deploy:
     needs: build
-    if: vars.SLANTINDEX_CUSTOM_DOMAINS == 'true' && ((github.event_name == 'push' && github.ref == 'refs/heads/main') || (github.event_name == 'release' && !github.event.release.prerelease))
+    if: vars.SLANTINDEX_CUSTOM_DOMAINS == 'true' && github.event_name == 'release' && !github.event.release.prerelease
     runs-on: ubuntu-24.04
     environment:
-      name: ${{ github.event_name == 'release' && 'production' || 'staging' }}
-      url: ${{ github.event_name == 'release' && 'https://slantindex.tap2.dev' || 'https://staging.slantindex.tap2.dev' }}
+      name: production
+      url: https://slantindex.tap2.dev
     concurrency:
       group: slantindex-deploy-${{ github.event_name }}
       cancel-in-progress: false
     env:
-      TARGET: ${{ github.event_name == 'release' && 'production' || 'staging' }}
-      SITE_URL: ${{ github.event_name == 'release' && 'https://slantindex.tap2.dev' || 'https://staging.slantindex.tap2.dev' }}
+      TARGET: production
+      SITE_URL: https://slantindex.tap2.dev
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "jan-hrncir",
+    "name": "Jan Hrnčíř",
+    "description": "Poslanec za SPD. V debatě vysvětloval, jak má fungovat mimořádné zdanění rafinerií.",
+    "appearances": [
+      {
+        "institution": "spd",
+        "date": "2026-11-20",
+        "show": "Pro a proti",
+        "topic": "Mimořádné zdanění rafinerií a jeho dopady na obce",
+        "url": "https://plus.rozhlas.cz/mimoradne-zdaneni-rafinerii-ochudi-obce-varuje-jakob-hrncir-budou-nizsi-stovky-9657730",
+        "economic": "Hrnčíř v debatě popsal preferenci regulace cen při mimořádných výkyvech. Samotný tento výrok neurčuje jeho postoj k celkové výši daní.",
+        "cultural": "V tomto vydání není doložen postoj k osobním svobodám nebo společenským pravidlům ve smyslu kulturní osy."
+      }
+    ]
+  },
+  {
+    "id": "jan-jakob",
+    "name": "Jan Jakob",
+    "description": "Poslanec za TOP 09. V debatě upozornil na dopad navrhované daně na rozpočty měst a obcí.",
+    "appearances": [
+      {
+        "institution": "top-09",
+        "date": "2026-11-20",
+        "show": "Pro a proti",
+        "topic": "Mimořádná daň pro rafinerie a její dopad na veřejné rozpočty",
+        "url": "https://plus.rozhlas.cz/mimoradne-zdaneni-rafinerii-ochudi-obce-varuje-jakob-hrncir-budou-nizsi-stovky-9657730",
+        "economic": "Jakob odmítl konkrétní podobu mimořádné daně. Z jeho výhrad k retroaktivitě a dopadu na obce nelze určit postoj k celkové míře přerozdělování.",
+        "cultural": "V tomto vydání není doložen postoj k osobním svobodám nebo společenským pravidlům ve smyslu kulturní osy."
+      }
+    ]
+  },
+  {
+    "id": "michaela-sebelova",
+    "name": "Michaela Šebelová",
+    "description": "Poslankyně za STAN. V pořadu mluvila o vedení sněmovních debat a odpovědnosti koalice.",
+    "appearances": [
+      {
+        "institution": "stan",
+        "date": "2026-11-18",
+        "show": "Pro a proti",
+        "topic": "Spolupráce poslaneckých klubů a průběh jednání Sněmovny",
+        "url": "https://plus.rozhlas.cz/odpovednost-za-atmosferu-ve-snemovne-ma-koalice-tvrdi-sebelova-mala-zlepsit-muze-9657229",
+        "economic": "Debata o pravidlech jednání Sněmovny nedokládá postoj k daním ani přerozdělování.",
+        "cultural": "V tomto vydání není doložen postoj k osobním svobodám nebo společenským pravidlům ve smyslu kulturní osy."
+      }
+    ]
+  },
+  {
+    "id": "tatana-mala",
+    "name": "Taťána Malá",
+    "description": "Poslankyně za ANO. V pořadu mluvila o vztazích mezi koalicí a opozicí ve Sněmovně.",
+    "appearances": [
+      {
+        "institution": "ano",
+        "date": "2026-11-18",
+        "show": "Pro a proti",
+        "topic": "Vztahy mezi koalicí a opozicí v Poslanecké sněmovně",
+        "url": "https://plus.rozhlas.cz/odpovednost-za-atmosferu-ve-snemovne-ma-koalice-tvrdi-sebelova-mala-zlepsit-muze-9657229",
+        "economic": "Debata o pravidlech jednání Sněmovny nedokládá postoj k daním ani přerozdělování.",
+        "cultural": "V tomto vydání není doložen postoj k osobním svobodám nebo společenským pravidlům ve smyslu kulturní osy."
+      }
+    ]
+  }
+]

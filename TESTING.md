@@ -47,7 +47,7 @@ The browser script starts its own local server and checks desktop (1280 px) and 
 
 ## What a green PR verifies
 
-GitHub runs the build matrix, uploads each static site and its screenshots, and dry-runs both Cloudflare targets against the observed site. See [.github/workflows/check.yml](.github/workflows/check.yml). These checks do not call the live schedule API, validate real deployment credentials, issue a certificate, or reach a deployed hostname. The post-deployment HTTPS check compares the homepage, data download and fingerprinted frontend assets. It runs on staging after a push to `main` and on production after publication of a stable release.
+GitHub runs the build matrix, uploads each static site and its screenshots, and dry-runs both Cloudflare targets against the observed site. See [.github/workflows/check.yml](.github/workflows/check.yml). These checks do not call the live schedule API, validate real deployment credentials, issue a certificate, or reach a deployed hostname. The post-deployment HTTPS check compares the homepage, data download and fingerprinted frontend assets. It runs on the production Worker after a stable release. To check the separate staging Pages project after its build succeeds, run `python scripts/verify_deployment.py site/dist https://staging.slantindex.tap2.dev <commit>` against the observed artifact.
 
 The rendered link checker validates internal pages and fragments in both builds. It runs during `npm run build`. To repeat it against existing output, run `python scripts/check_links.py site/dist`. The Pages verification procedure also exercises both canonical HTTPS deployments. [Pages runbook](docs/cloudflare-pages.md)
 
@@ -93,3 +93,5 @@ To reproduce the public schedule evidence CSV from saved broadcaster responses, 
 python3 -m slantindex.schedule_evidence "$SAVED_DAYS" --from 2026-10-29 --to 2026-11-27 --out /tmp/schedule-evidence.csv
 cmp /tmp/schedule-evidence.csv data/research/schedules/2026-11-27.csv
 ```
+
+The browser journeys open each curated institution from the directory, check both axes and follow the primary evidence. When public guest cards are present, they check the guest portrait, both axes, the linked institution and viewport width.

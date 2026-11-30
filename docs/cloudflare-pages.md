@@ -2,7 +2,7 @@
 
 ## Custom domains
 
-GitHub Actions deploys the observed build to `staging.slantindex.tap2.dev` after a push to `main`. Publishing a stable GitHub Release deploys the observed build from the release tag to `slantindex.tap2.dev`. Both paths require passing observed and demo checks, the repository variable `SLANTINDEX_CUSTOM_DOMAINS=true`, and the Actions secret `CLOUDFLARE_API_TOKEN`. The [workflow](../.github/workflows/check.yml) downloads the tested artifact and checks the public files over HTTPS. See the [repository deployment settings](../README.md#optional-custom-domain-deployment) for credentials and target configuration.
+The dedicated Pages project `slantindex-staging` builds `main` in observed mode after a merge. Open [staging](https://staging.slantindex.tap2.dev) or its [Pages address](https://slantindex-staging.pages.dev). Preview branches are disabled. A stable GitHub release uses the separate optional production Worker at `slantindex.tap2.dev`. Its Actions job requires `SLANTINDEX_CUSTOM_DOMAINS=true` and `CLOUDFLARE_API_TOKEN`.
 
 ## Separate Pages sites
 

@@ -47,6 +47,7 @@ def main():
         work = Path(directory) / "site"
         work.mkdir()
         (work.parent / "scripts").symlink_to(ROOT / "scripts", target_is_directory=True)
+        (work.parent / "data").symlink_to(ROOT / "data", target_is_directory=True)
         import_pack(db, example())
         result = build(db, LAST, "demo", work)
         choice = result["views"]["prehled"]["filters"]["externi"]
