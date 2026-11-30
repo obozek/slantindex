@@ -1,5 +1,28 @@
 [
   {
+    "id": "ivan-bartos",
+    "name": "Ivan Bartoš",
+    "description": "Poslanec za Piráty. V debatě o vedení antimonopolního úřadu žádal dřívější vypsání výběrového řízení a zveřejnění hodnoticích kritérií.",
+    "appearances": [
+      {
+        "institution": "pirati",
+        "date": "2026-11-25",
+        "show": "Pro a proti",
+        "topic": "Výběr předsedy Úřadu pro ochranu hospodářské soutěže",
+        "url": "https://plus.rozhlas.cz/vyberove-rizeni-na-sefa-uohs-bylo-vyhlaseno-pozde-vadi-piratum-vse-probiha-9658835",
+        "economic": "Bartoš navrhl změnit rozhodování o veřejných zakázkách. Z návrhu nelze odvodit, zda chce zvýšit nebo snížit celkové zdanění či přerozdělování.",
+        "cultural": "Při projednávání trestního zákoníku Bartoš kritizoval limit pro držení sklizeného konopí pro vlastní potřebu. Jde o jeho doložený postoj k jedné otázce osobní volby.",
+        "culturalEvidence": {
+          "author": "Ivan Bartoš",
+          "date": "2024-12-19",
+          "locator": "Poslanecká sněmovna, 125. schůze, část 20",
+          "url": "https://public.psp.cz/eknih/2021ps/stenprot/125schuz/s125020.htm",
+          "quote": "musí dojít k zásadní změně právě zde v průběhu projednávání návrhu toho zákona a úpravě právě toho sklizeného množství"
+        }
+      }
+    ]
+  },
+  {
     "id": "jan-hrncir",
     "name": "Jan Hrnčíř",
     "description": "Poslanec za SPD. V debatě vysvětloval, jak má fungovat mimořádné zdanění rafinerií.",
@@ -30,6 +53,26 @@
         "cultural": "V tomto vydání není doložen postoj k osobním svobodám nebo společenským pravidlům ve smyslu kulturní osy."
       }
     ]
+  },
+  {
+    "id": "martin-kupec",
+    "name": "Martin Kupec",
+    "description": "Poslanec za ANO. V debatě obhajoval postup komise při výběru předsedy antimonopolního úřadu.",
+    "appearances": [
+      {
+        "institution": "ano",
+        "date": "2026-11-25",
+        "show": "Pro a proti",
+        "topic": "Výběr předsedy Úřadu pro ochranu hospodářské soutěže",
+        "url": "https://plus.rozhlas.cz/vyberove-rizeni-na-sefa-uohs-bylo-vyhlaseno-pozde-vadi-piratum-vse-probiha-9658835",
+        "economic": "Kupec hájil pravomoci předsedy úřadu. V tomto rozhovoru nevyjádřil stanovisko k celkové výši daní, výdajů ani přerozdělování.",
+        "cultural": "Kupec mluvil o podmínkách bezpečnostní prověrky pro vedení úřadu. Ty se týkají konkrétní funkce a nedokládají postoj k osobním svobodám v kulturní ose."
+      }
+    ],
+    "portraitNote": {
+      "text": "K portrétu na webu Sněmovny chybí potvrzení, že jej lze převzít pro tento profil.",
+      "url": "https://www.psp.cz/sqw/hp.sqw?k=1506"
+    }
   },
   {
     "id": "michaela-sebelova",

@@ -1,4 +1,5 @@
 ---
+import GuestLinks from "../../components/GuestLinks.astro";
 import Layout from "../../components/Layout.astro";
 import { dateText, number, timeText } from "../../lib/data";
 import { dayPackets, pragueDay } from "../../lib/days";
@@ -55,6 +56,7 @@ const clock = new Intl.DateTimeFormat("cs-CZ", {timeZone: "Europe/Prague", hour:
           <small>Konec podle programu {timeText(slot.end)} · ID {slot.id}</small>
           {slot.externalGuests !== null && <p>Externí účastníci se započteným vystoupením: {slot.externalGuests}.
             {" "}{slot.estimatedMinutes ? `Odhad ${number(slot.estimatedMinutes)} min.` : "Bez přidělených minut."}</p>}
+          <GuestLinks slot={slot.id}/>
           {slot.creditSource && <a href={slot.creditSource}>Obsazení podle ČRo ↗</a>}
         </div>
       </li>)}</ol>

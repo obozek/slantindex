@@ -143,7 +143,7 @@ def main():
                     expect(page.locator("h1")).to_have_text("Pořady a zastoupené organizace")
                     recording = data["broadcasts"][0]
                     panel = page.locator(f"#dil-{recording['slots'][0]['id']}")
-                    query = page.get_by_role("searchbox", name="Hledat pořad, téma nebo organizaci")
+                    query = page.get_by_role("searchbox", name="Hledat pořad, téma, organizaci nebo hosta")
                     query.fill("nenalezeny-dil-999")
                     expect(page.locator("#recording-count")).to_have_text("Nalezené díly: 0")
                     page.evaluate("(id) => { location.hash = id; }", panel.get_attribute("id"))
@@ -208,12 +208,21 @@ def main():
                         expect(card.get_by_role("link", name=profile["example"]["topic"], exact=False)).to_have_attribute("href", profile["example"]["url"])
                 assert page.goto(base + "/hoste/").ok
                 if page.locator(".profile-list img").count():
-                    page.locator(".profile-list a").first.click()
+                    page.locator(".profile-list a").filter(has=page.locator("img")).first.click()
                     expect(page.locator(".profile-heading img")).to_be_visible()
                     assert page.locator(".profile-heading img").evaluate("image => image.naturalWidth > 0")
                     expect(page.locator("svg[data-axis]")).to_have_count(2)
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
                     page.screenshot(path=str(args.screenshots / f"guest-{mode}-{size}.png"))
+                    terms = page.get_by_role("list", name="Termíny v programu ČRo")
+                    if terms.count():
+                        name = page.locator("main h1").inner_text()
+                        # The last listed slot can be a repeat on a different Prague day.
+                        link = terms.last.get_by_role("link").last
+                        target = link.get_attribute("href").split("#")[1]
+                        link.click()
+                        page.locator("#" + target).get_by_role("link", name=name, exact=True).click()
+                        expect(page.locator("main h1")).to_have_text(name)
                     page.locator('main a[href^="/instituce/"]').last.click()
                     expect(page.locator("main h1")).to_be_visible()
                 page.get_by_role("link",name="Archiv",exact=True).click()

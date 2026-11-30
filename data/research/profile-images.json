@@ -4,6 +4,11 @@
     "credit": "ANO",
     "license": "Public domain"
   },
+  "ivan-bartos": {
+    "source": "https://commons.wikimedia.org/wiki/File:Ivan_Barto%C5%A1_16_December_2021.jpg",
+    "credit": "ZEWLAK 2021 / Česká pirátská strana",
+    "license": "CC BY-SA 2.0"
+  },
   "jan-hrncir": {
     "source": "https://commons.wikimedia.org/wiki/File:Jan_Hrn%C4%8D%C3%AD%C5%99_2019.jpg",
     "credit": "David Sedlecký",
@@ -18,6 +23,11 @@
     "source": "https://commons.wikimedia.org/wiki/File:Michaela_%C5%A0ebelov%C3%A1.jpg",
     "credit": "Ondřej Chalupa",
     "license": "CC BY-SA 4.0"
+  },
+  "pirati": {
+    "source": "https://commons.wikimedia.org/wiki/File:Czech_Pirate_Party_logo_2017.svg",
+    "credit": "Česká pirátská strana",
+    "license": "CC BY-SA 3.0"
   },
   "spd": {
     "source": "https://commons.wikimedia.org/wiki/File:SPD_Czechia_logo_%282026%29.svg",

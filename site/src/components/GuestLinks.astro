@@ -1,0 +1,8 @@
+---
+import {guestsBySlot} from "../lib/profiles";
+interface Props {slot: number}
+const credits = guestsBySlot.get(Astro.props.slot) ?? [];
+---
+{credits.length > 0 && <p>Hosté: {credits.map(({guest}, index) => <>
+  {index > 0 && " · "}<a href={"/hoste/" + guest.id + "/"}>{guest.name}</a>
+</>)}</p>}

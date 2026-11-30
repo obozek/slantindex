@@ -1,6 +1,7 @@
 ---
+import GuestLinks from "../components/GuestLinks.astro";
 import InstitutionMarks from "../components/InstitutionMarks.astro";
-import {institutionByName} from "../lib/profiles";
+import {guestsBySlot, institutionByName} from "../lib/profiles";
 import Layout from "../components/Layout.astro";
 import {axisName, data, dateText, number, timeText} from "../lib/data";
 import {pragueDay} from "../lib/days";
@@ -38,13 +39,14 @@ const episodeId = (ep: typeof data.broadcasts[number]) => "dil-" + ep.slots[0].i
 {data.excerpts.length > 0 && <p><a href="#ukazky">Přejít na ověřené části vysílání ({data.excerpts.length} nahrávek)</a></p>}
 {data.stationCues.length > 0 && <p><a href="#hodinove-zaznamy">Přejít na příspěvky v hodinových záznamech</a></p>}
 {shows.length > 0 && <div id="recording-search" class="search" hidden>
-<label for="recording-query">Hledat pořad, téma nebo organizaci</label>
+<label for="recording-query">Hledat pořad, téma, organizaci nebo hosta</label>
 <input type="search" id="recording-query" autocomplete="off"/><small id="recording-count" role="status"></small></div>}
 <nav aria-label="Pořady">{shows.map(([show, episodes]) => <a data-show-link href={"#"+anchor(show)}>{show} ({episodes.length})</a>)}</nav>
 {shows.map(([show, episodes]) => <section id={anchor(show)} data-show={show}><h2>{show}</h2>
 {showPaths.has(show) && <p><a href={showPaths.get(show)}>Přehled pořadu za 90 dní ↗</a></p>}
-{episodes.map(ep => <details id={episodeId(ep)} data-recording={[show, ep.topic, ...ep.organizations].join(" ")}><summary><time>{dateText(ep.slots[0].start)}</time> · {ep.topic}</summary>
+{episodes.map(ep => <details id={episodeId(ep)} data-recording={[show, ep.topic, ...ep.organizations, ...(guestsBySlot.get(ep.slots[0].id) ?? []).map(row => row.guest.name)].join(" ")}><summary><time>{dateText(ep.slots[0].start)}</time> · {ep.topic}</summary>
 <p><a href={ep.source}>Nahrávka ČRo ↗</a> · Archiv zveřejněn {dateText(ep.date)}. {ep.listedGuestCount !== undefined && <>Počet hostů podle ČRo je {ep.listedGuestCount}. </>}{ep.creditSource && <a href={ep.creditSource}>Hosté a jejich role podle ČRo ↗</a>}</p>
+<GuestLinks slot={ep.slots[0].id}/>
 {ep.organizations.length > 0 && <p>Doložené organizace: {ep.organizations.map((name, i) => <>{i > 0 && ", "}<a href={"#org-"+anchor(name)}>{name}</a></>)}.</p>}
 {ep.clips && ep.clips.length > 0 && <><p><strong>Samostatně dostupné komentáře</strong><br/>Čas označuje délku souboru v archivu. Od délky příspěvku v konkrétním vysílání se může lišit.</p>
 <ul>{ep.clips.map(clip => <li><a href={clip.source}>{clip.topic} ↗</a> · {Math.floor(clip.archiveSeconds / 60)}:{String(clip.archiveSeconds % 60).padStart(2, "0")}

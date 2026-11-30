@@ -22,3 +22,16 @@ if (new Set(institutions.map(item => item.id)).size !== institutions.length) {
   throw new Error("Two institutions share a profile URL");
 }
 export const institutionByName = new Map(institutions.map(item => [item.name, item]));
+
+type Appearance = (typeof guestProfiles)[number]["appearances"][number];
+type Episode = (typeof data.broadcasts)[number];
+
+export function episodeForAppearance(appearance: Appearance) {
+  return data.broadcasts.find(episode => episode.show === appearance.show && episode.date === appearance.date &&
+    (episode.creditSource === appearance.url || episode.source === appearance.url));
+}
+
+const guestSlots = guests.flatMap(guest => guest.appearances.flatMap(appearance =>
+  (episodeForAppearance(appearance)?.slots ?? []).map(slot => ({id: slot.id, guest}))
+));
+export const guestsBySlot = Map.groupBy(guestSlots, row => row.id);
