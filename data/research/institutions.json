@@ -634,5 +634,26 @@
       "topic": "Chystané demonstrace a spor o financování médií veřejné služby",
       "url": "https://plus.rozhlas.cz/stuchlikova-chystane-demonstrace-si-vlada-vyrobila-sama-klempir-je-pro-babise-9653864"
     }
+  },
+  {
+    "id": "dum-zahranicni-spoluprace",
+    "name": "Dům zahraniční spolupráce",
+    "kind": "Národní agentura pro mezinárodní vzdělávání a výzkum",
+    "description": "Dům zahraniční spolupráce je příspěvková organizace Ministerstva školství, mládeže a tělovýchovy. V Česku spravuje mimo jiné programy Erasmus+ a Evropský sbor solidarity.",
+    "about": "https://www.dzs.cz/o-dzs",
+    "finding": "Ve výzvě pro rok 2027 uvádí pro české projekty programu Erasmus+ téměř 109 milionů eur. Zveřejňuje také termíny a podmínky pro žadatele.",
+    "publication": "https://www.dzs.cz/clanek/vyzva-erasmus-pro-rok-2027-ziskejte-podporu-pro-vase-projekty",
+    "example": {
+      "date": "2026-07-11",
+      "show": "Názory a argumenty",
+      "topic": "Komentář Michala Uhla o českých vysokých školách v mezinárodním žebříčku QS",
+      "url": "https://plus.rozhlas.cz/michal-uhl-vysel-novy-zebricek-vysokych-skol-jak-si-stoji-cesko-9629579"
+    },
+    "verification": {
+      "first": "2026-11-29",
+      "last": "2026-11-29",
+      "text": "Moderátorka Odpoledního Plusu představila Michala Uhla jako ředitele Domu zahraniční spolupráce a ptala se ho na podporu z programu Erasmus+ v roce 2027. Představení začíná přibližně v čase 07:18 od začátku hodinového záznamu.",
+      "source": "https://croaod.cz/download/audiolog/plus/2026/11/29/15.mp3#t=435"
+    }
   }
 ]
