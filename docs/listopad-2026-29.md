@@ -19,8 +19,36 @@ Geograf Radim Perlín mluvil o rusínské identitě na Zakarpatské Ukrajině. A
 
 Pro každou ze tří hodin lze výsledek včetně jednotlivých shod reprodukovat příkazem `python3 scripts/compare_audio.py archiv.mp3 hodina.mp3 --scan --summary-json 0.55`.
 
-## Reprízy a otevřená přiřazení
+## Reprízy
 
 U Žárovek uvádí rozpis v 10:33 i 21:33 částicového fyzika Pavla Váňu a výzkum v CERNu. Těmto termínům odpovídá díl publikovaný už 31. října. U pořadu Mezi námi spojují nedělní anotaci se sobotním dílem mimo jiné jména herečky Anny Datiashvili a dokumentaristky Maji Penčić. [Žárovky s Pavlem Váňou](https://www.mujrozhlas.cz/rapi/view/episode/939ac911-d16a-3f5d-96f6-5a14d08c42b3) · [Mezi námi](https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3705032)
 
-U pěti nedělních termínů Názorů a argumentů je v programu shodná anotace se jménem Kamily Pešekové. Moderovala sobotní i nedělní vydání. Jednotlivé termíny proto čekají na rozlišení podle zvuku nebo dalšího dokladu. [Sobotní vydání](https://plus.rozhlas.cz/poslechnete-si-vsechny-sobotni-komentare-s-kamilou-pesekovou-9659651) · [Nedělní vydání](https://plus.rozhlas.cz/poslechnete-si-vsechny-nedelni-komentare-s-kamilou-pesekovou-9659764)
+## Názory a argumenty
+
+V pěti termínech se opakuje stejná anotace se jménem Kamily Pešekové. Každý hodinový záznam jsme porovnali s oběma archivními vydáními. Tabulka uvádí počet shodných osmivteřinových sond z celého vydání a délku nejdelší souvislé shody při stejném posunu. [Sobotní vydání](https://plus.rozhlas.cz/poslechnete-si-vsechny-sobotni-komentare-s-kamilou-pesekovou-9659651) · [Nedělní vydání](https://plus.rozhlas.cz/poslechnete-si-vsechny-nedelni-komentare-s-kamilou-pesekovou-9659764)
+
+| Termín a hodinový záznam | Doložené vydání | Sobotní sondy | Nedělní sondy | Nejdelší souvislá shoda |
+| --- | --- | ---: | ---: | ---: |
+| [02:33](https://croaod.cz/download/audiolog/plus/2026/11/29/02.mp3) | sobotní | 195 / 195 | 1 / 196 | 1560 s |
+| [06:34](https://croaod.cz/download/audiolog/plus/2026/11/29/06.mp3) | sobotní | 195 / 195 | 3 / 196 | 1560 s |
+| [12:34](https://croaod.cz/download/audiolog/plus/2026/11/29/12.mp3) | nedělní | 4 / 195 | 196 / 196 | 1561 s |
+| [18:33](https://croaod.cz/download/audiolog/plus/2026/11/29/18.mp3) | nedělní | 3 / 195 | 196 / 196 | 1561 s |
+| [23:04](https://croaod.cz/download/audiolog/plus/2026/11/29/23.mp3) | nedělní | 4 / 195 | 196 / 196 | 1561 s |
+
+## Polední Hlavní zprávy
+
+Nahrávku témat Euro 7, voleb ve Španělsku a útoků u Libye potvrdilo v polední hodině 150 z 150 sond. Kontrola proti poledni předchozího dne našla 0 z 150. Redakční soupis uvádí Petra Knapa, Milana Slezáka a Michaela Romancova. Přiřazení minut vyžaduje určit hranice jednotlivých rozhovorů. [Archivní vydání](https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/emisni-norma-euro-7-predcasne-volby-ve-spanelsku-ukrajinske) · [Obsazení](https://radiozurnal.rozhlas.cz/emisni-norma-euro-7-predcasne-volby-ve-spanelsku-ukrajinske-dronove-utoky-u-9659785)
+
+Obě porovnání pořadů lze zopakovat příkazem `python3 scripts/compare_audio.py vydani.mp3 hodina.mp3 --scan --summary-json 0.55`. Pro Názory a argumenty spusťte porovnání dvakrát nad každou hodinou, jednou s každým vydáním.
+
+| Stažený soubor | SHA-256 |
+| --- | --- |
+| [sobotní vydání](https://croaod.cz/download/55b94949-8e12-4a47-9999-c95abd6c4157.mp3) | `2cf29f8f77a6ea1e52ede5e9bf658419a5c4f0787087950ca1c9ac316c40dd61` |
+| [nedělní vydání](https://croaod.cz/download/0310b492-09b4-46ed-8fb0-b8538bb7018e.mp3) | `d5e482541269223aa613d0fbfbda7ee4bd84d0b30d1b098778194d386f87ea71` |
+| [polední publicistika](https://croaod.cz/download/9428e68d-f477-4984-b8f2-8f425e7bf8bc.mp3) | `e3319f17bb00d77e44bde5ad72cfd4adc42b32b0d965e5cce14408a8128c8f13` |
+| [Plus 02:00](https://croaod.cz/download/audiolog/plus/2026/11/29/02.mp3) | `f52df850742309b0bb3b561b03ea37d621399d5dda1dd5f426ff19d08ae6bebc` |
+| [Plus 06:00](https://croaod.cz/download/audiolog/plus/2026/11/29/06.mp3) | `5a77852b32551e83dc33bd55f580d444c2cdba5897f74558308c70cfb2af6adc` |
+| [Plus 12:00](https://croaod.cz/download/audiolog/plus/2026/11/29/12.mp3) | `a6796382e08ea91c9201e124770b5c19db7e5f505dffa3301ae0c1889a030cc8` |
+| [Plus 18:00](https://croaod.cz/download/audiolog/plus/2026/11/29/18.mp3) | `ccccb42547d2c17dcbc0c66965d1c2908acc60543bc5a86425c5c6f56e782281` |
+| [Plus 23:00](https://croaod.cz/download/audiolog/plus/2026/11/29/23.mp3) | `c9430c9a1f04b35bcdb7349c26de144cd6520387d5b7fcc444e3bb242559becd` |
+| [kontrolní polední hodina 28. listopadu](https://croaod.cz/download/audiolog/plus/2026/11/28/12.mp3) | `5f11025793cb19900545de11f3268e81dc400b6c2f5e49a34113e7a7837ab59d` |
