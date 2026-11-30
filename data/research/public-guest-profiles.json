@@ -83,6 +83,32 @@
     ]
   },
   {
+    "id": "jan-borovicka",
+    "name": "Jan Borovička",
+    "description": "Mykolog a geochemik. V Laboratoři vysvětloval, jak se výtrusy hub šíří pomocí hmyzu a proč se některé houby obtížně pěstují v laboratoři.",
+    "appearances": [
+      {
+        "date": "2026-11-28",
+        "show": "Laboratoř",
+        "topic": "Jak houby komunikují se stromy a hmyzem",
+        "url": "https://plus.rozhlas.cz/houby-mluvi-chemickou-reci-vedci-se-ji-snazi-rozlustit-aby-chranili-lesy-a-urodu-9659625",
+        "institution": null,
+        "roleNote": "Vystoupil jako odborník na houby. Ústav jaderné fyziky AV ČR v říjnu 2026 uvedl, že Borovička působí také v Geologickém ústavu AV ČR. ČRo mu v debatě nepřipisuje zastupování žádného z ústavů.",
+        "professionalSource": {
+          "label": "Obě pracoviště podle Ústavu jaderné fyziky AV ČR",
+          "url": "https://www.ujf.cas.cz/cs/novinky/Jan-Borovicka-ziskal-Cenu-predsedy-Akademie-ved-CR-za-popularizaci-vedy/"
+        },
+        "economic": "Borovička popisuje omezení laboratorních pokusů. V článku není jeho doporučení, kolik veřejných peněz má výzkum dostávat.",
+        "cultural": "Výklad o šíření výtrusů a počtu druhů hub neobsahuje osobní stanovisko k občanským právům ani společenským pravidlům."
+      }
+    ],
+    "portraitNote": {
+      "text": "Na společné fotografii ČRo je host jmenovitě uveden. Oprávnění k převzetí snímku se nepodařilo doložit.",
+      "url": "https://plus.rozhlas.cz/houby-mluvi-chemickou-reci-vedci-se-ji-snazi-rozlustit-aby-chranili-lesy-a-urodu-9659625",
+      "label": "Fotografie a popisek ČRo"
+    }
+  },
+  {
     "id": "jan-hrncir",
     "name": "Jan Hrnčíř",
     "description": "Poslanec za SPD. V debatě vysvětloval, jak má fungovat mimořádné zdanění rafinerií.",
@@ -231,6 +257,32 @@
       "text": "Autorem portrétu na webu Radiožurnálu je Karel Šanda. Oprávnění k převzetí snímku pro tento profil není doloženo.",
       "url": "https://radiozurnal.rozhlas.cz/milan-slezak-5003403",
       "label": "Profil Radiožurnálu"
+    }
+  },
+  {
+    "id": "miroslav-kolarik",
+    "name": "Miroslav Kolařík",
+    "description": "Mykolog a mikrobiolog. V Laboratoři vysvětloval vztah hub a kořenů rostlin i to, proč vůně téže houby jeden druh hmyzu přiláká a jiný odpudí.",
+    "appearances": [
+      {
+        "date": "2026-11-28",
+        "show": "Laboratoř",
+        "topic": "Jak houby komunikují se stromy a hmyzem",
+        "url": "https://plus.rozhlas.cz/houby-mluvi-chemickou-reci-vedci-se-ji-snazi-rozlustit-aby-chranili-lesy-a-urodu-9659625",
+        "institution": null,
+        "roleNote": "ČRo jej představuje jako mykologa. V listopadu 2026 byl řešitelem projektu Mycobiomics 2.0 II za Mikrobiologický ústav AV ČR. V rozhlasové debatě není zastupování ústavu doloženo.",
+        "professionalSource": {
+          "label": "Projekt a období řešení podle Mikrobiologického ústavu AV ČR",
+          "url": "https://mbu.cas.cz/project/joining-forces-to-exploit-the-mycobiota-of-the-world-for-beneficial-metabolites-and-potential-biocontrol-agents-using-omics-techniques-mycobiomics-2-0-ii"
+        },
+        "economic": "Zmínka o rozpočtu amerického výzkumu popisuje konkrétní projekt. Nedokládá Kolaříkův názor na výši veřejných výdajů.",
+        "cultural": "Popis soužití hub s rostlinami a hmyzem neobsahuje stanovisko k osobním svobodám nebo ke společenským normám."
+      }
+    ],
+    "portraitNote": {
+      "text": "Na společné fotografii ČRo je host jmenovitě uveden. Oprávnění k převzetí snímku se nepodařilo doložit.",
+      "url": "https://plus.rozhlas.cz/houby-mluvi-chemickou-reci-vedci-se-ji-snazi-rozlustit-aby-chranili-lesy-a-urodu-9659625",
+      "label": "Fotografie a popisek ČRo"
     }
   },
   {

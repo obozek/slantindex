@@ -16,6 +16,7 @@ const {person} = Astro.props;
 <section><h2>Doložená vystoupení</h2>{person.appearances.map(a => <article>
 <p class="kicker">{a.show} · {dateText(a.date)}</p><h3><a href={a.url}>{a.topic} ↗</a></h3>
 {a.institution ? <p>{a.workplace ? "Pracoviště v době vysílání: " : "ČRo uvádí hosta za "}<a href={"/instituce/"+a.institution+"/"}>{a.workplace ?? institutions.find(i=>i.id===a.institution)?.name}</a>.</p> : <p>{a.roleNote}</p>}
+{a.professionalSource && <p><a href={a.professionalSource.url}>{a.professionalSource.label}</a></p>}
 {a.slots.length > 0 && <ul aria-label="Termíny v programu ČRo">{a.slots.map(slot =>
   <li><a href={"/den/" + pragueDay(slot.start) + "/#termin-" + slot.id}>{timeText(slot.start)}</a> · {slot.repeat ? "repríza" : "v programu bez označení reprízy"}</li>)}</ul>}
 </article>)}</section>

@@ -243,6 +243,20 @@ def main():
                             page.locator(".schedule a").first.click()
                             expect(page.locator("li:target")).to_be_visible()
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+                saturday = data.get("additionalSchedules", {}).get("2026-11-28", {})
+                if not data["records"]["entity"] and {21384057, 21384101} <= {a["id"] for a in saturday.get("airings", [])}:
+                    assert page.goto(base + "/den/2026-11-28/").ok
+                    for slot_id in (21384057, 21384101):
+                        lab = page.locator(f"#termin-{slot_id}")
+                        expect(lab.locator('a[href^="/hoste/"]')).to_have_text(["Jan Borovička", "Miroslav Kolařík"])
+                        expect(lab).to_contain_text("· studentka")
+                        expect(lab).to_contain_text("Moderování a autorství článku ČRo: Martina Mašková.")
+                    lab.get_by_role("link", name="Jan Borovička").click()
+                    expect(page.get_by_role("heading", level=1)).to_have_text("Jan Borovička")
+                    expect(page.get_by_role("link", name="Obě pracoviště podle Ústavu jaderné fyziky AV ČR")).to_be_visible()
+                    expect(page.get_by_text("Bez schváleného skóre", exact=True)).to_have_count(2)
+                    terms = page.get_by_role("list", name="Termíny v programu ČRo")
+                    expect(terms.locator("li").filter(has_text=" · repríza").get_by_role("link", name="21:33", exact=False)).to_be_visible()
                 sunday = data.get("additionalSchedules", {}).get("2026-11-29", {})
                 sunday_slots = {airing["id"] for airing in sunday.get("airings", [])}
                 if not data["records"]["entity"] and {21384139, 21384141}.issubset(sunday_slots):
@@ -258,7 +272,7 @@ def main():
                     page.goto(base + "/den/2026-11-29/#termin-21384154")
                     slot = page.locator("#termin-21384154")
                     expect(slot.locator('a[href^="/hoste/"]')).to_have_text(["Michael Romancov", "Milan Slezák", "Petr Knap"])
-                    expect(slot.get_by_text("Moderuje Tomáš Pavlíček.", exact=False)).to_be_visible()
+                    expect(slot.get_by_text("Moderování a autorství článku ČRo: Tomáš Pavlíček.", exact=True)).to_be_visible()
                     slot.get_by_role("link", name="Petr Knap").click()
                     expect(page.locator("main h1")).to_have_text("Petr Knap")
                     expect(page.locator('main a[href^="/instituce/"]')).to_have_count(0)

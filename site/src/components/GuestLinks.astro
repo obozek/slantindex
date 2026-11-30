@@ -2,14 +2,28 @@
 import editions from "../../../data/research/text-edition-credits.json";
 import {guestsBySlot, institutions} from "../lib/profiles";
 interface Props {slot: number; source?: string | null; linkInstitutions?: boolean}
-const rolesBySource: Record<string, {presenter?: string; presenterSource?: string; byline?: string[]; bylineSource?: string}> = editions;
+interface EditionCredits {
+  presenter?: string;
+  presenterSource?: string;
+  byline?: string[];
+  bylineSource?: string;
+  additionalGuests?: string[];
+}
+const rolesBySource: Record<string, EditionCredits> = editions;
 const roles = rolesBySource[Astro.props.source ?? ""];
 const credits = guestsBySlot.get(Astro.props.slot) ?? [];
+const additionalGuests = roles?.additionalGuests ?? [];
+const sharedByline = roles?.presenter && roles.byline?.length === 1 &&
+  roles.byline[0] === roles.presenter &&
+  (roles.presenterSource ?? Astro.props.source) === (roles.bylineSource ?? Astro.props.source);
 ---
-{credits.length > 0 && <p>{credits.length === 1 ? "Host: " : "Hosté: "}{credits.map(({guest, institutionId}, index) => {
+{credits.length > 0 && <p>{credits.length + additionalGuests.length === 1 ? "Host: " : "Hosté: "}{credits.map(({guest, institutionId}, index) => {
   const institution = Astro.props.linkInstitutions && institutions.find(item => item.id === institutionId);
   return <>
   {index > 0 && " · "}<a href={"/hoste/" + guest.id + "/"}>{guest.name}</a>
   {institution && <> (<a href={"/instituce/" + institution.id + "/"}>{institution.name}</a>)</>}
-</>; })}</p>}
-{credits.length > 0 && roles && <p><small>{roles.presenter && <>Moderuje {roles.presenterSource ? <a href={roles.presenterSource}>{roles.presenter}</a> : roles.presenter}. </>}{roles.byline?.length && <>Podpis článku ČRo: {roles.bylineSource ? <a href={roles.bylineSource}>{roles.byline.join(", ")}</a> : roles.byline.join(", ")}.</>}</small></p>}
+</>; })}{additionalGuests.map(role => <> · {role}</>)}</p>}
+{credits.length > 0 && roles && <p><small>
+  {roles.presenter && <>{sharedByline ? "Moderování a autorství článku ČRo: " : "Moderuje "}{roles.presenterSource ? <a href={roles.presenterSource}>{roles.presenter}</a> : roles.presenter}. </>}
+  {!sharedByline && roles.byline?.length && <>Podpis článku ČRo: {roles.bylineSource ? <a href={roles.bylineSource}>{roles.byline.join(", ")}</a> : roles.byline.join(", ")}.</>}
+</small></p>}
