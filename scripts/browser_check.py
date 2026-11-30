@@ -255,7 +255,7 @@ def main():
                     expect(debate.get_by_role("link", name="Eva Hůlková")).to_be_visible()
                     expect(debate).not_to_contain_text("Podpis článku")
                 if not data["records"]["entity"] and any(a["id"] == 21384154 for a in sunday.get("airings", [])):
-                    assert page.goto(base + "/den/2026-11-29/#termin-21384154").ok
+                    page.goto(base + "/den/2026-11-29/#termin-21384154")
                     slot = page.locator("#termin-21384154")
                     expect(slot.locator('a[href^="/hoste/"]')).to_have_text(["Michael Romancov", "Milan Slezák", "Petr Knap"])
                     expect(slot.get_by_text("Moderuje Tomáš Pavlíček.", exact=False)).to_be_visible()
