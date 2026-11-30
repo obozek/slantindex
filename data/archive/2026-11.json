@@ -268,5 +268,25 @@
       85080
     ],
     "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/27/plus.json"
+  },
+  "2026-11-28": {
+    "counts": [
+      86,
+      27,
+      0,
+      18,
+      86220
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/28/plus.json"
+  },
+  "2026-11-29": {
+    "counts": [
+      87,
+      33,
+      0,
+      22,
+      85920
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/29/plus.json"
   }
 }
