@@ -1,0 +1,89 @@
+{
+  "show": "Odpolední Plus",
+  "station": "ČRo Plus",
+  "method": "Programový termín určuje nedělní rozpis. Archivní klip z Nové Pece má 150,48 s. Okna jsou v celých sekundách od začátku klipu. Začíná představením kynologa při ukázce práce se psem a končí podpisem reportérky. scripts/compare_audio.py --scan --summary-json 0.55 porovnal všechny osmivteřinové sondy s nedělní hodinou a stejnou hodinou předchozího dne. matchedCoreSeconds zahrnuje pouze sjednocení shod mezi koncem úvodu a začátkem podpisu, společně pro všechny hlasy.",
+  "recordings": [
+    {
+      "date": "2026-11-29",
+      "articleDate": "2026-11-26",
+      "source": "https://www.irozhlas.cz/zpravy-domov/ovcak-briketa-raketa-je-na-horach-nenahraditelna-v-lete-najde-ztracene-houbare-v_2611260817_tez",
+      "recording": {
+        "url": "https://www.irozhlas.cz/sites/default/files/audios/a8cf7e8a41edff979109c8c7868272c6.mp3",
+        "sha256": "543221ca3caccb5a6c91314516be5eaac8c9a7c8d9867d6fb5fd6223b06567d1"
+      },
+      "archiveSeconds": 150,
+      "segments": [
+        {
+          "kind": "correspondent_report",
+          "participants": [
+            {
+              "name": "Kristýna Barchini",
+              "capacity": "reportérka Českého rozhlasu",
+              "editorialRole": "station_reporter"
+            },
+            {
+              "name": "Václav Cipro",
+              "capacity": "kynolog šumavské horské služby",
+              "editorialRole": "external_guest"
+            }
+          ],
+          "introCue": [
+            0,
+            11
+          ],
+          "exitCue": [
+            146,
+            150
+          ],
+          "matchedCoreSeconds": 127
+        }
+      ],
+      "airchecks": [
+        {
+          "kind": "primary_part",
+          "slotId": 21384170,
+          "scheduledStart": "2026-11-29T16:07:00+01:00",
+          "scheduledEnd": "2026-11-29T16:30:00+01:00",
+          "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/29/plus.json",
+          "url": "https://croaod.cz/download/audiolog/plus/2026/11/29/16.mp3",
+          "sha256": "87fc6411888f1bd9e4dd397e5c40a453559055858747e2db15cf4790d979b998",
+          "audioMatch": {
+            "windowSeconds": 8,
+            "threshold": 0.55,
+            "probes": 19,
+            "matchedProbes": 18,
+            "intervals": [
+              {
+                "referenceStart": 0,
+                "referenceEnd": 104,
+                "aircheckStart": 1295.6,
+                "aircheckEnd": 1399.6,
+                "offsetSeconds": 1295.6,
+                "probes": 13,
+                "minSimilarity": 0.571
+              },
+              {
+                "referenceStart": 112,
+                "referenceEnd": 150,
+                "aircheckStart": 1407.6,
+                "aircheckEnd": 1445.6,
+                "offsetSeconds": 1295.6,
+                "probes": 5,
+                "minSimilarity": 0.561
+              }
+            ]
+          }
+        }
+      ],
+      "differentDayControl": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/28/16.mp3",
+        "sha256": "30959d045a9a331154ca657ca71424005bf9c17bb3eaf1d32f5f644abf9c8a21",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 19,
+        "matchedProbes": 0,
+        "intervals": []
+      }
+    }
+  ]
+}
