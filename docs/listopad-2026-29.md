@@ -152,4 +152,8 @@ Z 19 osmivteřinových sond [archivní nahrávky](https://www.irozhlas.cz/sites/
 
 Ostravský a liberecký vstup jsou měřené odděleně podle předání slova. Společné rozloučení po liberecké části nepřidává ostravské reportérce další čas. V příspěvku Lucie Špetové jsou zahrnuty také vložené výroky, v rozhovoru s Matějem Kratochvílem otázky moderátorky.
 
-K ověření zbývá [příspěvek o hodnocení ministra obrany po rozhovoru o Španělsku v 18. hodině](https://croaod.cz/download/audiolog/plus/2026/11/29/18.mp3#t=1230). Kontrolní porovnání výřezu 07:05–10:16 ze 17. hodiny s celou 18. hodinou při prahu 0,60 našlo 0 shod z 24 osmivteřinových sond. Pro nový vstup je třeba zvlášť určit účastníky a časové hranice.
+### Poslední dva rozhovory po 18. hodině
+
+Po volebním rozhovoru ze Španělska moderátorka uvádí prezidentovu kritiku práce ministra obrany. Na otázky pak odpovídá [politolog Ladislav Cabada ze Západočeské univerzity v Plzni](https://www.kap.zcu.cz/cs/vyzkum/research-fields.html). Mezi [přivítáním v čase 21:07–21:15](https://croaod.cz/download/audiolog/plus/2026/11/29/18.mp3#t=1267,1275) a [rozloučením v čase 26:01–26:14](https://croaod.cz/download/audiolog/plus/2026/11/29/18.mp3#t=1561,1574) je **4:46** včetně otázek. Při kontrole předchozího vstupu Adély Burešové (07:05–10:16 ze 17. hodiny) proti celé 18. hodině vyšlo při prahu 0,60 celkem 0 shod z 24 osmivteřinových sond.
+
+Po úvodu k normě Euro 7 moderátorka [představuje Lukáše Hataše v čase 26:43–26:53](https://croaod.cz/download/audiolog/plus/2026/11/29/18.mp3#t=1603,1613). Na konci znovu [jmenuje hosta a jeho funkci v čase 29:44–29:53](https://croaod.cz/download/audiolog/plus/2026/11/29/18.mp3#t=1784,1793). Mezi oběma okny je **2:51** včetně otázek. [Vedení Asociace pro elektromobilitu České republiky](https://www.elektromobily-os.cz/kontakty)

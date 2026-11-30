@@ -312,6 +312,36 @@
             1230
           ],
           "roleSource": "https://radiozurnal.rozhlas.cz/demonstrace-za-dostupne-bydleni-ve-spanelsku-nastup-sezony-respiracnich-9647415"
+        },
+        {
+          "name": "Ladislav Cabada",
+          "introducedAs": "politolog ze Západočeské univerzity v Plzni",
+          "appearance": "external_interview",
+          "introCue": [
+            1267,
+            1275
+          ],
+          "exitCue": [
+            1561,
+            1574
+          ],
+          "roleSource": "https://www.kap.zcu.cz/cs/vyzkum/research-fields.html",
+          "appearanceNote": "Moderátorka se ptá na prezidentovu kritiku ministra obrany a reakci vlády. Politologa jmenuje i při rozloučení."
+        },
+        {
+          "name": "Lukáš Hataš",
+          "introducedAs": "výkonný ředitel Asociace pro elektromobilitu České republiky",
+          "appearance": "external_interview",
+          "introCue": [
+            1603,
+            1613
+          ],
+          "exitCue": [
+            1784,
+            1793
+          ],
+          "roleSource": "https://www.elektromobily-os.cz/kontakty",
+          "appearanceNote": "Rozhovor o emisní normě Euro 7. Jméno a funkce zazní před první otázkou i v závěrečném shrnutí pořadu."
         }
       ]
     }
