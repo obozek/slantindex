@@ -115,4 +115,8 @@ Ve čtyřech nedělních blocích jsme v hodinových nahrávkách dohledali pře
 
 Po rozhovoru z Lotyšska uvádí moderátorka Janu Ciglerovou jako americkou zpravodajku. Od [předání slova v čase 15:02–15:10](https://croaod.cz/download/audiolog/plus/2026/11/29/17.mp3#t=902,910) do [podpisu z New Yorku v čase 19:20–19:24](https://croaod.cz/download/audiolog/plus/2026/11/29/17.mp3#t=1160,1164) zbývá mezi okny **4:10**. V reportáži z přehlídky československých filmů v MoMA mluví také Magda Vášáryová a návštěvníci projekce. Jejich individuální minutáž zůstává otevřená. [Reportáž Jany Ciglerové na iROZHLASu](https://www.irozhlas.cz/zpravy-svet/nejhorsi-je-autocenzura-protoze-je-nakazliva-ja-uz-se-nikdy-nebudu-bat-rika-v_2611290950_bod)
 
-Po podpisu následuje [příspěvek ke století vysílání pro školy](https://croaod.cz/download/audiolog/plus/2026/11/29/17.mp3#t=1164). Zbývá potvrdit jeho autorku a dohledat konec.
+### Školní rozhlas a rozhovor o blikání světel
+
+Redaktorku Michaelu Bacílkovou [uvádí moderátorka v čase 19:43–19:47](https://croaod.cz/download/audiolog/plus/2026/11/29/17.mp3#t=1183,1187). Příspěvek ke století prvního školního vysílání uzavírá [podpis redaktorky v čase 21:57–22:00](https://croaod.cz/download/audiolog/plus/2026/11/29/17.mp3#t=1317,1320). V **2:10** mezi okny zazní také archivní hlasy. Vlastní řeč redaktorky není změřená samostatně.
+
+V rozhovoru o kolísání světelného toku odpovídá Leoš Kukačka z Technické univerzity v Liberci. Mezi [přivítáním v čase 22:41–22:49](https://croaod.cz/download/audiolog/plus/2026/11/29/17.mp3#t=1361,1369) a [rozloučením v čase 28:48–29:06](https://croaod.cz/download/audiolog/plus/2026/11/29/17.mp3#t=1728,1746) je **5:59** včetně otázek. Úvodní výklad moderátorky před spojením s hostem je mimo tento interval. [Profil výzkumníka a seznam publikací](https://www.fm.tul.cz/personal/leos.kukacka)

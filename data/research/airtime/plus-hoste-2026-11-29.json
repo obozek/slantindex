@@ -137,6 +137,36 @@
           "roleSource": "https://plus.rozhlas.cz/z-cervene-floridy-do-modre-virginie-jak-politika-meni-kazdodenni-zivot-americanu-9643308",
           "topicSource": "https://www.irozhlas.cz/zpravy-svet/nejhorsi-je-autocenzura-protoze-je-nakazliva-ja-uz-se-nikdy-nebudu-bat-rika-v_2611290950_bod",
           "appearanceNote": "Předání slova a podpis z New Yorku vymezují reportáž o přehlídce československého filmu v MoMA. Uvnitř zazní mimo jiné Magda Vášáryová a návštěvníci projekce."
+        },
+        {
+          "name": "Michaela Bacílková",
+          "introducedAs": "redaktorka Českého rozhlasu",
+          "appearance": "station_report",
+          "introCue": [
+            1183,
+            1187
+          ],
+          "exitCue": [
+            1317,
+            1320
+          ],
+          "roleSource": "https://croaod.cz/download/audiolog/plus/2026/11/29/17.mp3#t=1183,1187",
+          "appearanceNote": "Reportáž o vysílání pro školy obsahuje historické zvukové ukázky. Autorku jmenuje moderátorka a na konci příspěvku se redaktorka podepisuje."
+        },
+        {
+          "name": "Leoš Kukačka",
+          "introducedAs": "výzkumník Ústavu mechatroniky a technické informatiky Technické univerzity v Liberci",
+          "appearance": "external_interview",
+          "introCue": [
+            1361,
+            1369
+          ],
+          "exitCue": [
+            1728,
+            1746
+          ],
+          "roleSource": "https://www.fm.tul.cz/personal/leos.kukacka",
+          "appearanceNote": "Čas mezi přivítáním hosta a rozloučením zahrnuje otázky moderátorky. Téma je kolísání světelného toku a jeho měření."
         }
       ]
     },
