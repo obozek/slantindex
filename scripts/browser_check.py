@@ -223,8 +223,10 @@ def main():
                         link.click()
                         page.locator("#" + target).get_by_role("link", name=name, exact=True).click()
                         expect(page.locator("main h1")).to_have_text(name)
-                    page.locator('main a[href^="/instituce/"]').last.click()
-                    expect(page.locator("main h1")).to_be_visible()
+                    institution = page.locator('main a[href^="/instituce/"]')
+                    if institution.count():
+                        institution.last.click()
+                        expect(page.locator("main h1")).to_be_visible()
                 page.get_by_role("link",name="Archiv",exact=True).click()
                 expect(page.locator("tr[id^='den-']")).to_have_count(len(data["days"]))
                 if data.get("programmeInventory"):
@@ -241,6 +243,16 @@ def main():
                             page.locator(".schedule a").first.click()
                             expect(page.locator("li:target")).to_be_visible()
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+                sunday = data.get("additionalSchedules", {}).get("2026-11-29", {})
+                if not data["records"]["entity"] and any(a["id"] == 21384154 for a in sunday.get("airings", [])):
+                    assert page.goto(base + "/den/2026-11-29/#termin-21384154").ok
+                    slot = page.locator("#termin-21384154")
+                    expect(slot.locator('a[href^="/hoste/"]')).to_have_text(["Michael Romancov", "Milan Slezák", "Petr Knap"])
+                    expect(slot.get_by_text("Moderuje Tomáš Pavlíček.", exact=False)).to_be_visible()
+                    slot.get_by_role("link", name="Petr Knap").click()
+                    expect(page.locator("main h1")).to_have_text("Petr Knap")
+                    expect(page.locator('main a[href^="/instituce/"]')).to_have_count(0)
+                    expect(page.get_by_role("link", name="iROZHLAS, rozhovor k normě Euro 7")).to_be_visible()
                 page.get_by_role("link", name="Ověření", exact=True).click()
                 expect(page.locator("h1")).to_have_text("Jak ověřit výsledky")
                 expect(page.get_by_role("link", name="kontrolní skript")).to_have_attribute("href", "/verify_release.py")

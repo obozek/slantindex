@@ -1,8 +1,12 @@
 ---
+import editions from "../../../data/research/text-edition-credits.json";
 import {guestsBySlot} from "../lib/profiles";
-interface Props {slot: number}
+interface Props {slot: number; source?: string | null}
+const rolesBySource: Record<string, {presenter?: string; byline: string[]}> = editions;
+const roles = rolesBySource[Astro.props.source ?? ""];
 const credits = guestsBySlot.get(Astro.props.slot) ?? [];
 ---
 {credits.length > 0 && <p>Hosté: {credits.map(({guest}, index) => <>
   {index > 0 && " · "}<a href={"/hoste/" + guest.id + "/"}>{guest.name}</a>
 </>)}</p>}
+{credits.length > 0 && roles && <p><small>{roles.presenter && <>Moderuje {roles.presenter}. </>}Podpis článku ČRo: {roles.byline.join(", ")}.</small></p>}

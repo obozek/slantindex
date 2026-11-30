@@ -108,6 +108,53 @@
     ]
   },
   {
+    "id": "milan-slezak",
+    "name": "Milan Slezák",
+    "description": "Zahraničněpolitický analytik. Radiožurnál ho v poledním vydání jmenuje mezi hosty Tomáše Pavlíčka.",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Polední vydání o normě Euro 7, volbách ve Španělsku a útocích u Libye",
+        "url": "https://radiozurnal.rozhlas.cz/emisni-norma-euro-7-predcasne-volby-ve-spanelsku-ukrajinske-dronove-utoky-u-9659785",
+        "institution": null,
+        "roleNote": "Vydání uvádí odbornou roli analytika. Starší profesní profil jej spojuje s Českým rozhlasem. Samotná pozvánka do rozhovoru nedokládá externí zastoupení.",
+        "economic": "Ekonomické téma normy Euro 7 probíral v tomto vydání Petr Knap. Seznam hostů nedokládá Slezákův postoj k daním nebo přerozdělování.",
+        "cultural": "Anotace se ptá na výsledek španělských voleb. Účast analytika nedokládá osobní podporu některé strany či její kulturní politiky."
+      }
+    ],
+    "portraitNote": {
+      "text": "Autorem portrétu na webu Radiožurnálu je Karel Šanda. Oprávnění k převzetí snímku pro tento profil není doloženo.",
+      "url": "https://radiozurnal.rozhlas.cz/milan-slezak-5003403",
+      "label": "Profil Radiožurnálu"
+    }
+  },
+  {
+    "id": "petr-knap",
+    "name": "Petr Knap",
+    "description": "Strategický poradce v automobilovém průmyslu. V Hlavních zprávách mluvil o normě Euro 7 a cenách energií pro výrobce.",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Polední vydání o normě Euro 7, volbách ve Španělsku a útocích u Libye",
+        "url": "https://radiozurnal.rozhlas.cz/emisni-norma-euro-7-predcasne-volby-ve-spanelsku-ukrajinske-dronove-utoky-u-9659785",
+        "institution": null,
+        "roleNote": "ČRo uvádí poradenskou roli. Zastupovanou organizaci v tomto vydání nejmenuje.",
+        "economic": "Knap popsal náklady automobilek na energie a konkurenci z Číny. Z rozboru nelze určit jeho postoj k celkovým daním či přerozdělování.",
+        "cultural": "Technické požadavky na automobily v tomto vydání nedokládají Knapův názor na osobní svobody ani rodinné právo.",
+        "economicEvidence": {
+          "url": "https://www.irozhlas.cz/zpravy-domov/cinska-konkurence-a-drahe-energie-trapi-vyrobce-aut-vice-nez-evropske-regulace_2611291256_bod",
+          "locator": "iROZHLAS, rozhovor k normě Euro 7",
+          "date": "2026-11-29"
+        }
+      }
+    ],
+    "portraitNote": {
+      "text": "Pro portrét se zatím nepodařilo ověřit licenci."
+    }
+  },
+  {
     "id": "radim-perlin",
     "name": "Radim Perlín",
     "description": "Sociální geograf. V Leonardu Plus popsal, jak se u Rusínů na Zakarpatské Ukrajině proměňuje národní identita.",
