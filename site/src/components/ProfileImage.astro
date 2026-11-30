@@ -7,8 +7,8 @@ const license = photo?.license === "CC BY-SA 4.0" ? "https://creativecommons.org
 ---
 {photo && <figure class:list={["profile-image",{logo}]}>
   <img src={"/profily/"+id+".webp"} alt={(logo ? "Logo " : "Portrét · ")+name} width="180" height="180"/>
-  <figcaption><a href={photo.source}>{photo.credit}</a> · {license ? <a href={license}>{photo.license}</a> : "Volné dílo"} · WebP</figcaption>
+  <figcaption><a href={photo.source}>{photo.credit}</a> · {license ? <a href={license}>{photo.license}</a> : "Volné dílo"}{!logo && " · výřez"}</figcaption>
 </figure>}
 <style>
-figure{margin:0;width:min(10rem,38vw)}img{width:100%;height:10rem;object-fit:contain;display:block;border-radius:.4rem;background:var(--wash)}.logo img{padding:1rem;background:white}figcaption{font-size:.72rem;line-height:1.4;margin-top:.45rem;color:var(--muted)}
+figure{margin:0;width:min(10rem,38vw)}img{width:100%;height:10rem;object-fit:cover;object-position:center 25%;display:block;border-radius:.4rem;background:var(--wash)}.logo img{object-fit:contain;padding:1rem;background:white}figcaption{font-size:.72rem;line-height:1.4;margin-top:.45rem;color:var(--muted)}
 </style>
