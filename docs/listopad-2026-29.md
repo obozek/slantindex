@@ -37,7 +37,15 @@ V pěti termínech se opakuje stejná anotace se jménem Kamily Pešekové. Kaž
 
 ## Polední Hlavní zprávy
 
-Nahrávku témat Euro 7, voleb ve Španělsku a útoků u Libye potvrdilo v polední hodině 150 z 150 sond. Kontrola proti poledni předchozího dne našla 0 z 150. Redakční soupis uvádí Petra Knapa, Milana Slezáka a Michaela Romancova. Přiřazení minut vyžaduje určit hranice jednotlivých rozhovorů. [Archivní vydání](https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/emisni-norma-euro-7-predcasne-volby-ve-spanelsku-ukrajinske) · [Obsazení](https://radiozurnal.rozhlas.cz/emisni-norma-euro-7-predcasne-volby-ve-spanelsku-ukrajinske-dronove-utoky-u-9659785)
+Nahrávku témat Euro 7, voleb ve Španělsku a útoků u Libye potvrdilo v polední hodině 150 z 150 sond. Kontrola proti poledni předchozího dne našla 0 z 150. Redakční soupis uvádí Petra Knapa, Milana Slezáka a Michaela Romancova. [Archivní vydání](https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/emisni-norma-euro-7-predcasne-volby-ve-spanelsku-ukrajinske) · [Obsazení](https://radiozurnal.rozhlas.cz/emisni-norma-euro-7-predcasne-volby-ve-spanelsku-ukrajinske-dronove-utoky-u-9659785)
+
+| Účastník | Představení | Rozloučení | Čas rozhovoru |
+| --- | ---: | ---: | ---: |
+| Petr Knap | 0:43–0:52 | 6:42–6:50 | 5:50 |
+| Milan Slezák | 7:22–7:30 | 12:34–12:45 | 5:04 |
+| Michael Romancov | 13:09–13:19 | 19:26–19:39 | 6:07 |
+
+Časy jsou od začátku archivní nahrávky. Představení a rozloučení jsme vymezili podle dvou strojových přepisů. Všechny tři rozhovory spadají do souvislé zvukové shody s vysíláním Plusu. Mezi představením a rozloučením mají včetně otázek moderátora celkem **17:01**. Na dva externí hosty připadá **11:57**. Milan Slezák vystupuje jako zahraničněpolitický analytik. Radiožurnál ho v říjnovém vydání označuje za spolupracovníka ČRo. [Časová okna a zvukové doklady](../data/research/airtime/hlavni-zpravy-poledne-2026-11-29.json) · [Doklad o spolupráci s ČRo](https://radiozurnal.rozhlas.cz/mistni-referenda-v-cesku-poprava-americkeho-armadniho-psychiatra-cena-miru-pro-9648747)
 
 Obě porovnání pořadů lze zopakovat příkazem `python3 scripts/compare_audio.py vydani.mp3 hodina.mp3 --scan --summary-json 0.55`. Pro Názory a argumenty spusťte porovnání dvakrát nad každou hodinou, jednou s každým vydáním.
 
