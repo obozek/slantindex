@@ -33,6 +33,8 @@ Katalog nově pokrývá všech 34 termínů *Vědy Plus*, 18 termínů *Portrét
 
 K jednotlivým nahrávkám je připojeno také všech 30 termínů *Radioknihy*. Číslo kapitoly a kniha v popisu programu určují díl i tehdy, když archiv zveřejnil nahrávku až po půlnoci. U 29 večerních termínů připadá datum zveřejnění na následující den. Výjimkou je patnáctá část *Dvanácti dnů*, kterou Plus uvedl 4. listopadu v 00:10 jako reprízu. Četba knihy nepřidává minuty externích rozhovorů. [Všech 30 kapitol s nahrávkami a časy](../data/research/broadcasts/2026-10-29_2026-11-27_radiokniha.json) · [Program 4. listopadu](https://api.rozhlas.cz/data/v2/schedule/day/2026/11/04/plus.json)
 
+U šesté části *Poletování jednoho ptáčka* nyní ČRo označuje vysílání 9. listopadu ve 23:33 (ID 21382073) jako reprízu. V denním rozpisu je tak 20 repríz z 87 termínů. Archiv zveřejnil díl 10. listopadu. Datum premiéry z tohoto údaje nelze určit. Zdrojová odpověď má časovou značku `2026-11-29T13:31:46+01:00` a SHA-256 `c8580b511ac6a41bd97e7ae1f8058f6067e71cbc5a36d52b0bd4a7602b1badad`. [Rozpis ČRo Plus](https://api.rozhlas.cz/data/v2/schedule/day/2026/11/09/plus.json) · [Archivní díl](https://www.mujrozhlas.cz/radiokniha/poletovani-jednoho-ptacka-3676937)
+
 ## Ověření z veřejné SQLite databáze
 
 Po sestavení webu otevřete `site/dist/slantindex.sqlite`. Pro součet minut, 60% publikační práh a podíl s použitelnými návrhy stačí tyto dotazy.
