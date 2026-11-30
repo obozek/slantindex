@@ -335,6 +335,31 @@ ORDER BY h.start, c.ordinal;
 | [Audiostopa Václava Havla 1/2](https://www.mujrozhlas.cz/dokument-plus/audiostopa-vaclava-havla-12) | 2026-06-07 | [17. listopadu](https://api.rozhlas.cz/data/v2/schedule/day/2026/11/17/plus.json) | 19:05 (21382917) |
 | [Audiostopa Václava Havla 2/2](https://www.mujrozhlas.cz/dokument-plus/audiostopa-vaclava-havla-22) | 2026-06-07 | [17. listopadu](https://api.rozhlas.cz/data/v2/schedule/day/2026/11/17/plus.json) | 19:34 (21382919) |
 
+### Zvuková kontrola odvysílaných dílů
+
+Tabulka uvádí počet nalezených osmivteřinových sond a posun vůči začátku archivního MP3. Každou sondu jsme hledali samostatně v celé hodině. Rozpis výše zachovává plánované časy. Posun popisuje umístění shodných ukázek v hodinovém souboru.
+
+| Díl | Hodinový záznam Plusu | Shodné sondy | Posuny v sekundách |
+| --- | --- | ---: | --- |
+| Slovenská lekce 1/3 | [8. 11. v 14 h](https://croaod.cz/download/audiolog/plus/2026/11/08/14.mp3) | 10 / 10 | +2032,3 |
+| Slovenská lekce 1/3 | [8. 11. v 22 h](https://croaod.cz/download/audiolog/plus/2026/11/08/22.mp3) | 10 / 10 | +1941,9 |
+| Slovenská lekce 2/3 | [15. 11. v 14 h](https://croaod.cz/download/audiolog/plus/2026/11/15/14.mp3) | 10 / 10 | +1938,0 |
+| Slovenská lekce 2/3 | [15. 11. v 22 h](https://croaod.cz/download/audiolog/plus/2026/11/15/22.mp3) | 10 / 10 | +1902,8 |
+| Slovenská lekce 3/3 | [22. 11. v 14 h](https://croaod.cz/download/audiolog/plus/2026/11/22/14.mp3) | 11 / 11 | +1971,7 |
+| Slovenská lekce 3/3 | [22. 11. v 22 h](https://croaod.cz/download/audiolog/plus/2026/11/22/22.mp3) | 11 / 11 | +1967,8 |
+| Audiostopa 1/2 | [17. 11. v 19 h](https://croaod.cz/download/audiolog/plus/2026/11/17/19.mp3) | 10 / 10 | +386,7 |
+| Audiostopa 2/2 | [17. 11. v 19 h](https://croaod.cz/download/audiolog/plus/2026/11/17/19.mp3) | 10 / 10 | +1977,7 |
+
+Pro zopakování použijte `python3 scripts/compare_audio.py dil.mp3 hodina.mp3 --anchors 45 150 360 540 720 900 1100 1300 1450 1510 --summary-json 0.55`. U třetího dílu Slovenské lekce přidejte poslední sondu v sekundě 1580. Každý archivní soubor jsme stejným příkazem porovnali také s [kontrolní hodinou z 22. listopadu v 18 h](https://croaod.cz/download/audiolog/plus/2026/11/22/18.mp3).
+
+| Zdrojový archivní zvuk | SHA-256 archivního MP3 | Shody v kontrolní hodině |
+| --- | --- | ---: |
+| [Slovenská lekce 1/3](https://portal.rozhlas.cz/sites/default/files/audios/943030177ada345b2bd074c64b24bdda.mp3) | `998970b56c4266156216805bb0a904e8f80403cd9a4b8fe3d0763fd7b6780ba3` | 0 / 10 |
+| [Slovenská lekce 2/3](https://portal.rozhlas.cz/sites/default/files/audios/70e1164da3b346351b5b590e80d4f44b.mp3) | `49b5e0682c490e4d634ea51ba259ff9ebb1d5b52e6de7e84d1d12f2adc5c969d` | 0 / 10 |
+| [Slovenská lekce 3/3](https://portal.rozhlas.cz/sites/default/files/audios/738ab117eb48d1c0491a3b174ffd675b.mp3) | `701910be8301ec8ee5ccbc73cc9359ecef76c0c411fb46c12dd94b0306ff545c` | 0 / 11 |
+| [Audiostopa 1/2](https://portal.rozhlas.cz/sites/default/files/audios/7e7e3bb4d9ed663df0c430ed2f806327.mp3) | `89a14a8eaa7a2a18f071782f99efe62fea36349173f035ff47bfd1c00051afa2` | 0 / 10 |
+| [Audiostopa 2/2](https://portal.rozhlas.cz/sites/default/files/audios/ddc632d274022e0bf193914e60909afb.mp3) | `91ffd8b662dd37d0bb72d74196633b968ef4c56f894f0fd586adcc1b30316f32` | 0 / 10 |
+
 ## Hlavní zprávy od 19. do 27. listopadu ve 12:00 a 18:00
 
 Každé z 18 vydání má v denním rozpisu Plusu vlastní desetiminutový termín. Viz rozpisy pro [19. 11.](https://api.rozhlas.cz/data/v2/schedule/day/2026/11/19/plus.json), [20. 11.](https://api.rozhlas.cz/data/v2/schedule/day/2026/11/20/plus.json), [21. 11.](https://api.rozhlas.cz/data/v2/schedule/day/2026/11/21/plus.json), [22. 11.](https://api.rozhlas.cz/data/v2/schedule/day/2026/11/22/plus.json), [23. 11.](https://api.rozhlas.cz/data/v2/schedule/day/2026/11/23/plus.json), [24. 11.](https://api.rozhlas.cz/data/v2/schedule/day/2026/11/24/plus.json), [25. 11.](https://api.rozhlas.cz/data/v2/schedule/day/2026/11/25/plus.json), [26. 11.](https://api.rozhlas.cz/data/v2/schedule/day/2026/11/26/plus.json), [27. 11.](https://api.rozhlas.cz/data/v2/schedule/day/2026/11/27/plus.json). Pro každé archivní vydání jsme porovnali osmivteřinové sondy s hodinou na Plusu a se stejnou hodinou následujícího dne. Časy souvislých shod v tabulce vedou přímo do vysílání.
