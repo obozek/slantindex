@@ -81,6 +81,36 @@
             1114
           ],
           "roleSource": "https://www.gulag.cz/cs/o-nas"
+        },
+        {
+          "name": "Pavel Novák",
+          "introducedAs": "zvláštní zpravodaj Českého rozhlasu v Madridu",
+          "appearance": "station_report",
+          "introCue": [
+            1155,
+            1160
+          ],
+          "exitCue": [
+            1266,
+            1271
+          ],
+          "roleSource": "https://informace.rozhlas.cz/pavel-novak-5003460",
+          "appearanceNote": "Předtočená volební reportáž zahrnuje hlasy voličů i český překlad. Po podpisu moderátorka ohlašuje živý vstup autora po 18. hodině."
+        },
+        {
+          "name": "Lucie Ruterlová",
+          "introducedAs": "zakladatelka projektu Školka v pohybu",
+          "appearance": "external_interview",
+          "introCue": [
+            1474,
+            1487
+          ],
+          "exitCue": [
+            1794,
+            1805
+          ],
+          "roleSource": "https://www.startupnow.cz/lucie-ruterlova-skolka-v-pohybu-kdyz-se-detska-energie-promeni-v-radostny-pohyb/",
+          "appearanceNote": "Ve studiu mluví o pohybu dětí v mateřských školách a vzdělávání učitelek. Interval mezi okny zahrnuje otázky moderátorky."
         }
       ]
     },
