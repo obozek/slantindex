@@ -41,6 +41,21 @@ class ReleaseBoundaries(unittest.TestCase):
             self.assertNotEqual(error.exception.code, 0)
             self.assertEqual(path.read_bytes(), before)
 
+    def test_cli_preserves_approvals_for_direct_and_aliased_paths(self):
+        approvals = self.root / "reviews.json"
+        approvals.write_text('{"review": "pending"}')
+        alias = self.root / "review-link"
+        alias.symlink_to(approvals)
+        hard_link = self.root / "review-copy"
+        hard_link.hardlink_to(approvals)
+        for target in (approvals, alias, hard_link):
+            with self.subTest(target=target), patch.object(sys, "argv", [
+                "release", "--approvals", str(approvals), "--out", str(target)
+            ]), redirect_stderr(StringIO()), self.assertRaises(SystemExit) as error:
+                release.main()
+            self.assertEqual(error.exception.code, 2)
+            self.assertEqual(target.read_text(), '{"review": "pending"}')
+
     def test_month_writer_checks_source_before_replacing_file(self):
         with closing(connect(":memory:")) as db:
             for origin in (source_url(FIXTURE_DATE), "fixture:2026-11-22"):

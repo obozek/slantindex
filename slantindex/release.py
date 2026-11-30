@@ -308,9 +308,10 @@ def main():
     require(args.to < today, "A release ends on a completed Prague day")
     if args.db and not args.db.is_file():
         cli.error("Database does not exist")
-    if args.db and (args.out.resolve() == args.db.resolve()
-                    or (args.out.exists() and args.out.samefile(args.db))):
-        cli.error("Choose an output path distinct from the database")
+    for source, label in ((args.db, "database"), (args.approvals, "approvals file")):
+        if source and (args.out.resolve() == source.resolve()
+                       or (args.out.exists() and source.exists() and args.out.samefile(source))):
+            cli.error(f"Choose an output path distinct from the {label}")
     with closing(connect(args.db or ":memory:")) as db:
         if args.mode=="demo" and not args.db:
             import_pack(db,demo_pack(args.to))
