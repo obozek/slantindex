@@ -6,14 +6,15 @@ const licenses: Record<string, string> = {
   "CC BY-SA 2.0": "https://creativecommons.org/licenses/by-sa/2.0/",
   "CC BY-SA 3.0": "https://creativecommons.org/licenses/by-sa/3.0/",
   "CC BY-SA 4.0": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "Podmínky Evropského parlamentu": "https://www.europarl.europa.eu/legal-notice/cs/",
   "CC0": "https://creativecommons.org/publicdomain/zero/1.0/",
 };
 const license = photo && licenses[photo.license];
 ---
-{photo && <figure class:list={["profile-image",{logo}]}>
+{photo && <figure class:list={["profile-image",{logo, full:photo.license === "Podmínky Evropského parlamentu"}]}>
   <img src={"/profily/"+id+".webp"} alt={photo.alt ?? (logo ? "Logo " : "Portrét · ")+name} width="180" height="180"/>
-  <figcaption><a href={photo.source}>{photo.credit}</a> · {license ? <a href={license}>{photo.license}</a> : photo.license === "Public domain" ? "Volné dílo" : photo.license} · {logo ? "převod do WebP" : "výřez"}</figcaption>
+  <figcaption><a href={photo.source}>{photo.credit}</a> · {license ? <a href={license}>{photo.license}</a> : photo.license === "Public domain" ? "Volné dílo" : photo.license} · {logo || photo.license === "Podmínky Evropského parlamentu" ? "převod do WebP" : "výřez"}</figcaption>
 </figure>}
 <style>
-figure{margin:0;width:min(10rem,38vw)}img{width:100%;height:10rem;object-fit:cover;object-position:center 25%;display:block;border-radius:.4rem;background:var(--wash)}.logo img{object-fit:contain;padding:1rem;background:white}figcaption{font-size:.72rem;line-height:1.4;margin-top:.45rem;color:var(--muted)}
+figure{margin:0;width:min(10rem,38vw)}img{width:100%;height:10rem;object-fit:cover;object-position:center 25%;display:block;border-radius:.4rem;background:var(--wash)}.full img{height:auto;object-fit:contain}.logo img{object-fit:contain;padding:1rem;background:white}figcaption{font-size:.72rem;line-height:1.4;margin-top:.45rem;color:var(--muted)}
 </style>

@@ -864,5 +864,36 @@
         "url": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3705032"
       }
     ]
+  },
+  {
+    "id": "vysoka-skola-ekonomicka-v-praze",
+    "name": "Vysoká škola ekonomická v Praze",
+    "kind": "Vysoká škola",
+    "description": "Pražská vysoká škola zaměřená na ekonomii a související obory. Ve Vinohradské 12 vystoupil její prorektor Pavel Hnát.",
+    "about": "https://www.vse.cz/",
+    "finding": "Škola uvádí Pavla Hnáta ve vedení jako prorektora pro pedagogickou činnost a řízení kvality a statutárního zástupce rektora.",
+    "publication": "https://www.vse.cz/informace-o-vse/profil-skoly/vedeni-vse/prorektor-pro-pedagogickou-cinnost-a-rizeni-kvality-statutarni-zastupce-rektora/",
+    "example": {
+      "date": "2026-11-28",
+      "show": "Vinohradská 12",
+      "topic": "Česká koruna a možné přijetí eura",
+      "url": "https://www.mujrozhlas.cz/vinohradska-12/koruna-bude-cim-dal-silnejsi-mame-ji-radi-dluh-neni-sproste-slovo-rika-ekonom"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-11-28",
+        "reason": "O preferenci nižšího dluhu mluví Pavel Hnát v první osobě. Rozhovor neobsahuje rozhodnutí školy o rozpočtové politice.",
+        "document": "Rozhovor s prorektorem VŠE, iROZHLAS",
+        "url": "https://www.irozhlas.cz/ekonomika/koruna-bude-cim-dal-silnejsi-mame-ji-radi-a-dluh-neni-sproste-slovo-rika-ekonom_2611280600_cen"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-11-28",
+        "reason": "Rozhovor se týká české měny. Stanovisko školy k právům jednotlivce v něm doloženo není.",
+        "document": "Rozhovor s prorektorem VŠE, iROZHLAS",
+        "url": "https://www.irozhlas.cz/ekonomika/koruna-bude-cim-dal-silnejsi-mame-ji-radi-a-dluh-neni-sproste-slovo-rika-ekonom_2611280600_cen"
+      }
+    ]
   }
 ]

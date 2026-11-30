@@ -1,0 +1,37 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-11-30",
+    "topic": "Půjčka Ukrajině a víceletý rozpočet Evropské unie",
+    "source": "https://plus.rozhlas.cz/evropska-pujcka-kyjevu-dostalova-vydiraji-nas-krutilek-muze-se-splacet-z-ruskych-9659899",
+    "organizations": [
+      "ANO",
+      "ODS"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/evropska-pujcka-kyjevu-dostalova-vydiraji-nas-krutilek-muze-se-splacet-z-ruskych-9659899",
+    "guestCredits": [
+      {
+        "name": "Klára Dostálová",
+        "capacity": "europoslankyně za ANO, frakce Patrioti pro Evropu"
+      },
+      {
+        "name": "Ondřej Krutílek",
+        "capacity": "europoslanec za ODS, frakce Evropští konzervativci a reformisté"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21384243,
+        "start": "2026-11-30T09:34:00+01:00",
+        "end": "2026-11-30T10:00:00+01:00",
+        "repeat": false
+      },
+      {
+        "id": 21384308,
+        "start": "2026-11-30T22:35:00+01:00",
+        "end": "2026-11-30T23:00:00+01:00",
+        "repeat": true
+      }
+    ]
+  }
+]

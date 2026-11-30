@@ -190,6 +190,23 @@
     ]
   },
   {
+    "id": "klara-dostalova",
+    "name": "Klára Dostálová",
+    "description": "Europoslankyně za ANO. V rozpočtové debatě vysvětlovala výhrady ke spojení půjčky Ukrajině s víceletým rozpočtem EU.",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "show": "Pro a proti",
+        "topic": "Půjčka Ukrajině a víceletý rozpočet Evropské unie",
+        "url": "https://plus.rozhlas.cz/evropska-pujcka-kyjevu-dostalova-vydiraji-nas-krutilek-muze-se-splacet-z-ruskych-9659899",
+        "institution": "ano",
+        "roleNote": "Europoslankyně za ANO, frakce Patrioti pro Evropu.",
+        "economic": "Odmítá krýt půjčku víceletým finančním rámcem EU. Z volby způsobu ručení nelze určit, jak vysoké daně nebo celkové přerozdělování podporuje.",
+        "cultural": "Debata se týká financování pomoci napadené zemi. ČRo v tomto vydání nedokládá stanovisko k občanským právům ani rodinné politice."
+      }
+    ]
+  },
+  {
     "id": "lenka-horakova",
     "name": "Lenka Horáková",
     "description": "Prezidentka Společnosti horské medicíny. V poledních Hlavních zprávách ji ČRo uvedl u vydání věnovaného také rizikům silných mrazů.",
@@ -359,6 +376,23 @@
     }
   },
   {
+    "id": "ondrej-krutilek",
+    "name": "Ondřej Krutílek",
+    "description": "Europoslanec za ODS. V debatě o půjčce Ukrajině vysvětloval, proč má podle něj Česko zohlednit i bezpečnostní výdaje.",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "show": "Pro a proti",
+        "topic": "Půjčka Ukrajině a víceletý rozpočet Evropské unie",
+        "url": "https://plus.rozhlas.cz/evropska-pujcka-kyjevu-dostalova-vydiraji-nas-krutilek-muze-se-splacet-z-ruskych-9659899",
+        "institution": "ods",
+        "roleNote": "Europoslanec za ODS, frakce Evropští konzervativci a reformisté.",
+        "economic": "Chce při rozpočtovém vyjednávání zohlednit bezpečnost vedle zemědělství a kohezní politiky. Rozdělení priorit neurčuje požadovanou celkovou výši výdajů.",
+        "cultural": "Debata se týká financování pomoci napadené zemi. ČRo v tomto vydání nedokládá stanovisko k občanským právům ani rodinné politice."
+      }
+    ]
+  },
+  {
     "id": "pavel-havlicek",
     "name": "Pavel Havlíček",
     "description": "Analytik AMO se zaměřením na východní Evropu. ČRo ho uvedl v poledním vydání věnovaném mimo jiné české muniční iniciativě.",
@@ -379,6 +413,72 @@
       "url": "https://amo.cz/lide/pavel-havlicek",
       "label": "Profesní profil u organizace"
     }
+  },
+  {
+    "id": "pavel-hnat",
+    "name": "Pavel Hnát",
+    "description": "Ekonom a prorektor VŠE pro pedagogickou činnost a řízení kvality. Ve Vinohradské 12 vysvětloval fungování bank a měn.",
+    "portraitNote": {
+      "text": "VŠE zveřejňuje Hnátův profesní profil. Oprávnění k převzetí portrétu zatím chybí.",
+      "url": "https://www.vse.cz/informace-o-vse/profil-skoly/vedeni-vse/prorektor-pro-pedagogickou-cinnost-a-rizeni-kvality-statutarni-zastupce-rektora/",
+      "label": "Profil na VŠE"
+    },
+    "appearances": [
+      {
+        "date": "2026-11-28",
+        "show": "Vinohradská 12",
+        "topic": "Česká koruna a možné přijetí eura",
+        "url": "https://www.mujrozhlas.cz/vinohradska-12/koruna-bude-cim-dal-silnejsi-mame-ji-radi-dluh-neni-sproste-slovo-rika-ekonom",
+        "institution": "vysoka-skola-ekonomicka-v-praze",
+        "workplace": "Vysoká škola ekonomická v Praze",
+        "economic": "Na otázku o měně státního dluhu odpovídá, že by dal přednost nižšímu dluhu. Výrok neurčuje, zda by volil vyšší daně, nebo nižší výdaje.",
+        "cultural": "Vztah Čechů ke koruně popisuje při debatě o měně. Z toho neplyne vlastní postoj k osobním svobodám.",
+        "professionalSource": {
+          "label": "Funkce a období podle VŠE",
+          "url": "https://www.vse.cz/informace-o-vse/profil-skoly/vedeni-vse/prorektor-pro-pedagogickou-cinnost-a-rizeni-kvality-statutarni-zastupce-rektora/"
+        },
+        "economicEvidence": {
+          "url": "https://www.irozhlas.cz/ekonomika/koruna-bude-cim-dal-silnejsi-mame-ji-radi-a-dluh-neni-sproste-slovo-rika-ekonom_2611280600_cen",
+          "date": "2026-11-28",
+          "locator": "iROZHLAS, závěrečná otázka o měně dluhu",
+          "author": "Pavel Hnát",
+          "quote": "tak bych hlavně chtěl dlužit méně"
+        }
+      },
+      {
+        "date": "2026-11-21",
+        "show": "Vinohradská 12",
+        "topic": "Česká účast v eurozóně",
+        "url": "https://www.irozhlas.cz/ekonomika/ekonom-euro-uz-je-cas-cech-chce-byt-u-stolu-s-nemeckem-a-francii-ne-cekat-za_2611210600_cen",
+        "institution": "vysoka-skola-ekonomicka-v-praze",
+        "workplace": "Vysoká škola ekonomická v Praze",
+        "economic": "Hnát podporuje přijetí eura. Volba měny sama neurčuje míru zdanění ani přerozdělování.",
+        "cultural": "Argument pro účast na rozhodování v eurozóně nedokládá postoj k právům jednotlivce.",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/3a4f340d-efd1-339a-8fba-c0d2d5d28a01"
+      },
+      {
+        "date": "2026-11-07",
+        "show": "Vinohradská 12",
+        "topic": "Mezinárodní role dolaru",
+        "url": "https://www.mujrozhlas.cz/vinohradska-12/trump-neni-chaot-dolar-je-umele-nadhodnoceny-amerika-za-plati-velkou-dan-tvrdi",
+        "institution": "vysoka-skola-ekonomicka-v-praze",
+        "workplace": "Vysoká škola ekonomická v Praze",
+        "economic": "Hodnotí dopady silného dolaru na americké hospodářství. Výraz „daň“ v titulku označuje náklady silné měny, nikoli návrh daňové sazby.",
+        "cultural": "Rozbor měnové politiky amerického prezidenta neurčuje hostův postoj k občanským svobodám.",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/3fab0397-55a4-3ca2-bb5e-011401d39e4d"
+      },
+      {
+        "date": "2026-10-31",
+        "show": "Vinohradská 12",
+        "topic": "Banky, hotovost a bezhotovostní platby",
+        "url": "https://www.irozhlas.cz/ekonomika/hotovost-v-ustave-je-anonymni-ma-svuj-smysl-ja-bych-ji-tam-psat-ale-nepotreboval_2610310600_med",
+        "institution": "vysoka-skola-ekonomicka-v-praze",
+        "workplace": "Vysoká škola ekonomická v Praze",
+        "economic": "Vysvětluje fungování bank a plateb. Rozhovor o formě peněz neurčuje cílovou výši veřejných výdajů.",
+        "cultural": "Přisuzuje význam anonymitě hotovosti, její zakotvení v ústavě však nepovažuje za nutné. Tento dílčí názor nestačí na celkové kulturní skóre.",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/cc923c12-81c8-3d1e-b0fe-5d0f500bb9cf"
+      }
+    ]
   },
   {
     "id": "petr-bohacek",
