@@ -1,6 +1,6 @@
 # Podklady za 29. října až 27. listopadu 2026
 
-Denní program ČRo Plus obsahuje 2 594 položek ve 30 pražských dnech. [Katalog nahrávek](../data/research/broadcasts/) spojuje 448 různých dílů s 1 034 termíny. U 195 dílů a 502 termínů evidujeme externího hosta či komentátora. Ve 20 pořadech jde celkem o 216 různých lidí a 12 720,73 odhadovaných minut. Čas v pořadu s nedoloženým složením panelu či délkou příspěvku zůstává nepřidělený.
+Denní program ČRo Plus obsahuje 2 594 položek ve 30 pražských dnech. [Katalog nahrávek](../data/research/broadcasts/) spojuje 453 různých dílů s 1 042 termíny. U 195 dílů a 502 termínů evidujeme externího hosta či komentátora. Ve 20 pořadech jde celkem o 216 různých lidí a 12 720,73 odhadovaných minut. Čas v pořadu s nedoloženým složením panelu či délkou příspěvku zůstává nepřidělený.
 
 | Ukazatel | Ekonomická osa | Kulturní osa |
 | --- | ---: | ---: |
@@ -322,6 +322,18 @@ FROM station_hour AS h JOIN station_cue AS c USING (slot_id)
 WHERE substr(h.start, 1, 10) IN ('2026-11-02', '2026-11-08')
 ORDER BY h.start, c.ordinal;
 ```
+
+## Listopadové reprízy Dokumentu Plus
+
+ČRo uvádí u všech osmi termínů jméno seriálu, číslo dílu a příznak reprízy. Každý díl má v archivu vlastní přehratelnou nahrávku. Datum u nahrávky označuje její zveřejnění. Jednotlivé hlasy a jejich minutáž vyžadují samostatné ověření.
+
+| Díl | Zveřejnění | Datum reprízy | Začátek a ID termínu |
+| --- | --- | --- | --- |
+| [Slovenská lekce 1/3: Televize a rozhlas se slučují a první tlaky na nezávislost](https://www.mujrozhlas.cz/dokument-plus/slovenska-lekce-13-televize-rozhlas-se-slucuji-prvni-tlaky-na-nezavislost) | 2026-05-17 | [8. listopadu](https://api.rozhlas.cz/data/v2/schedule/day/2026/11/08/plus.json) | 14:34 (21381926), 22:32 (21381956) |
+| [Slovenská lekce 2/3: Zákon, který změnil slovenská veřejnoprávní média](https://www.mujrozhlas.cz/dokument-plus/slovenska-lekce-23-zakon-ktery-zmenil-slovenska-verejnopravni-media) | 2026-05-17 | [15. listopadu](https://api.rozhlas.cz/data/v2/schedule/day/2026/11/15/plus.json) | 14:34 (21382672), 22:32 (21382702) |
+| [Slovenská lekce 3/3: Poslední stávka za RTVS. Od stávek až k výpovědím](https://www.mujrozhlas.cz/dokument-plus/slovenska-lekce-33-posledni-stavka-za-rtvs-od-stavek-az-k-vypovedim) | 2026-05-17 | [22. listopadu](https://api.rozhlas.cz/data/v2/schedule/day/2026/11/22/plus.json) | 14:34 (21383418), 22:32 (21383448) |
+| [Audiostopa Václava Havla 1/2](https://www.mujrozhlas.cz/dokument-plus/audiostopa-vaclava-havla-12) | 2026-06-07 | [17. listopadu](https://api.rozhlas.cz/data/v2/schedule/day/2026/11/17/plus.json) | 19:05 (21382917) |
+| [Audiostopa Václava Havla 2/2](https://www.mujrozhlas.cz/dokument-plus/audiostopa-vaclava-havla-22) | 2026-06-07 | [17. listopadu](https://api.rozhlas.cz/data/v2/schedule/day/2026/11/17/plus.json) | 19:34 (21382919) |
 
 ## Hlavní zprávy od 19. do 27. listopadu ve 12:00 a 18:00
 
