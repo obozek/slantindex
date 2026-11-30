@@ -67,6 +67,20 @@
             743
           ],
           "roleSource": "https://www.irozhlas.cz/jana-karasova-8143996"
+        },
+        {
+          "name": "Štěpán Černoušek",
+          "introducedAs": "předseda a zakladatel Gulag.cz",
+          "appearance": "external_interview",
+          "introCue": [
+            792,
+            803
+          ],
+          "exitCue": [
+            1100,
+            1114
+          ],
+          "roleSource": "https://www.gulag.cz/cs/o-nas"
         }
       ]
     },
@@ -93,6 +107,20 @@
             625
           ],
           "roleSource": "https://www.irozhlas.cz/adela-buresova-8174071"
+        },
+        {
+          "name": "Kateřina Havlíková",
+          "introducedAs": "zpravodajka Českého rozhlasu v Lotyšsku",
+          "appearance": "station_correspondent",
+          "introCue": [
+            637,
+            646
+          ],
+          "exitCue": [
+            858,
+            867
+          ],
+          "roleSource": "https://informace.rozhlas.cz/cesky-rozhlas-posila-na-zpravodajske-posty-do-zahranici-zkusene-novinarky-8921340"
         }
       ]
     },
@@ -119,6 +147,20 @@
             950
           ],
           "roleSource": "https://informace.rozhlas.cz/pavel-novak-5003460"
+        },
+        {
+          "name": "Kateřina Ferenčíková",
+          "introducedAs": "spolupracovnice Českého rozhlasu ve Španělsku",
+          "appearance": "station_collaborator",
+          "introCue": [
+            950,
+            961
+          ],
+          "exitCue": [
+            1213,
+            1230
+          ],
+          "roleSource": "https://radiozurnal.rozhlas.cz/demonstrace-za-dostupne-bydleni-ve-spanelsku-nastup-sezony-respiracnich-9647415"
         }
       ]
     }
