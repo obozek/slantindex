@@ -19,6 +19,11 @@
     "credit": "TOP 09",
     "license": "CC BY-SA 4.0"
   },
+  "michael-romancov": {
+    "source": "https://commons.wikimedia.org/wiki/File:Michael_Romancov_%282017%29.jpg",
+    "credit": "Jindřich Nosek (NoJin)",
+    "license": "CC BY-SA 4.0"
+  },
   "michaela-sebelova": {
     "source": "https://commons.wikimedia.org/wiki/File:Michaela_%C5%A0ebelov%C3%A1.jpg",
     "credit": "Ondřej Chalupa",
@@ -48,5 +53,11 @@
     "source": "https://commons.wikimedia.org/wiki/File:Logo_of_the_TOP_09_%282021%29.svg",
     "credit": "TOP 09",
     "license": "Public domain"
+  },
+  "univerzita-karlova": {
+    "source": "https://commons.wikimedia.org/wiki/File:Charles-University-symbol-4.svg",
+    "credit": "WikiWriter123",
+    "license": "Public domain",
+    "alt": "Pečeť Univerzity Karlovy"
   }
 }

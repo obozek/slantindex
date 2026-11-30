@@ -2,23 +2,20 @@
 import Layout from "../../components/Layout.astro";
 import ProfileImage from "../../components/ProfileImage.astro";
 import Dial from "../../components/Dial.astro";
-import {episodeForAppearance, guests, institutions, photos} from "../../lib/profiles";
+import {guests, institutions, photos} from "../../lib/profiles";
 import {pragueDay} from "../../lib/days";
 import {axes,axisName,dateText,timeText} from "../../lib/data";
 export const getStaticPaths = () => guests.map(person => ({params:{id:person.id},props:{person}}));
 const {person} = Astro.props;
-const appearances = person.appearances.map(appearance => ({
-  ...appearance, slots: episodeForAppearance(appearance)?.slots ?? []
-}));
 ---
 <Layout title={person.name}><div class="profile-page">
 <p class="crumb"><a href="/hoste/">Hosté</a> / {person.name}</p>
 <header class="profile-heading"><div><h1>{person.name}</h1><p class="lead">{person.description}</p>
-{!photos[person.id] && person.portraitNote && <p>{person.portraitNote.text} <a href={person.portraitNote.url}>Podmínky fotobanky</a></p>}</div>
+{!photos[person.id] && person.portraitNote && <p>{person.portraitNote.text} <a href={person.portraitNote.url}>{person.portraitNote.label ?? "Podmínky fotobanky"}</a></p>}</div>
 <ProfileImage id={person.id} name={person.name}/></header>
-<section><h2>Doložená vystoupení</h2>{appearances.map(a => <article>
+<section><h2>Doložená vystoupení</h2>{person.appearances.map(a => <article>
 <p class="kicker">{a.show} · {dateText(a.date)}</p><h3><a href={a.url}>{a.topic} ↗</a></h3>
-<p>ČRo uvádí hosta za <a href={"/instituce/"+a.institution+"/"}>{institutions.find(i=>i.id===a.institution)?.name}</a>.</p>
+<p>{a.workplace ? "Pracoviště v době vysílání: " : "ČRo uvádí hosta za "}<a href={"/instituce/"+a.institution+"/"}>{a.workplace ?? institutions.find(i=>i.id===a.institution)?.name}</a>.</p>
 {a.slots.length > 0 && <ul aria-label="Termíny v programu ČRo">{a.slots.map(slot =>
   <li><a href={"/den/" + pragueDay(slot.start) + "/#termin-" + slot.id}>{timeText(slot.start)}</a> · {slot.repeat ? "repríza" : "v programu bez označení reprízy"}</li>)}</ul>}
 </article>)}</section>

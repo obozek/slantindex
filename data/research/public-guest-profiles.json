@@ -75,6 +75,23 @@
     }
   },
   {
+    "id": "michael-romancov",
+    "name": "Michael Romancov",
+    "description": "Politický geograf. ČRo ho uvedl mezi účastníky nedělního poledního vydání Hlavních zpráv.",
+    "appearances": [
+      {
+        "institution": "univerzita-karlova",
+        "workplace": "Fakulta sociálních věd Univerzity Karlovy",
+        "date": "2026-11-29",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Polední vydání o normě Euro 7, volbách ve Španělsku a útocích u Libye",
+        "url": "https://radiozurnal.rozhlas.cz/emisni-norma-euro-7-predcasne-volby-ve-spanelsku-ukrajinske-dronove-utoky-u-9659785",
+        "economic": "Text ČRo uvádí Romancovovu odbornou roli a témata společného vydání. Nepřipisuje mu vlastní návrh k výši zdanění nebo přerozdělování.",
+        "cultural": "V seznamu účastníků ani v anotaci ČRo není Romancovův výrok k osobním svobodám či rovným právům."
+      }
+    ]
+  },
+  {
     "id": "michaela-sebelova",
     "name": "Michaela Šebelová",
     "description": "Poslankyně za STAN. V pořadu mluvila o vedení sněmovních debat a odpovědnosti koalice.",
@@ -89,6 +106,28 @@
         "cultural": "V tomto vydání není doložen postoj k osobním svobodám nebo společenským pravidlům ve smyslu kulturní osy."
       }
     ]
+  },
+  {
+    "id": "radim-perlin",
+    "name": "Radim Perlín",
+    "description": "Sociální geograf. V Leonardu Plus popsal, jak se u Rusínů na Zakarpatské Ukrajině proměňuje národní identita.",
+    "appearances": [
+      {
+        "institution": "univerzita-karlova",
+        "workplace": "Přírodovědecká fakulta Univerzity Karlovy",
+        "date": "2026-11-29",
+        "show": "Leonardo Plus",
+        "topic": "Rusínská a ukrajinská identita na Zakarpatské Ukrajině",
+        "url": "https://plus.rozhlas.cz/zakarpatsti-rusini-existuji-ale-ukrajinska-identita-uz-je-pro-ne-mnohem-silnejsi-9659493",
+        "economic": "Rozhovor o národní identitě nedokládá Perlínův postoj k daním ani přerozdělování.",
+        "cultural": "Perlín popsal, jak se k národnosti hlásí lidé na Zakarpatské Ukrajině. Z tohoto popisu nelze vyvodit, jaká práva nebo omezení sám prosazuje."
+      }
+    ],
+    "portraitNote": {
+      "text": "Pro použití portrétu se zatím nepodařilo ověřit licenci.",
+      "url": "https://is.cuni.cz/webapps/whois2/osoba/1992867157760994/?lang=cs",
+      "label": "Profil na Univerzitě Karlově"
+    }
   },
   {
     "id": "tatana-mala",

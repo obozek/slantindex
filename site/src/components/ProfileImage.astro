@@ -11,7 +11,7 @@ const licenses: Record<string, string> = {
 const license = photo && licenses[photo.license];
 ---
 {photo && <figure class:list={["profile-image",{logo}]}>
-  <img src={"/profily/"+id+".webp"} alt={(logo ? "Logo " : "Portrét · ")+name} width="180" height="180"/>
+  <img src={"/profily/"+id+".webp"} alt={photo.alt ?? (logo ? "Logo " : "Portrét · ")+name} width="180" height="180"/>
   <figcaption><a href={photo.source}>{photo.credit}</a> · {license ? <a href={license}>{photo.license}</a> : photo.license === "Public domain" ? "Volné dílo" : photo.license} · {logo ? "převod do WebP" : "výřez"}</figcaption>
 </figure>}
 <style>

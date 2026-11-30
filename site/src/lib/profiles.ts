@@ -1,14 +1,32 @@
 import pictures from "../../../data/research/profile-images.json";
 import guestProfiles from "../../../data/research/public-guest-profiles.json";
 import {data} from "./data";
+import {dayPackets, pragueDay} from "./days";
 import {anchor, organizations} from "./broadcasts";
 
-export const photos: Record<string, {source:string; credit:string; license:string}> = pictures;
+export const photos: Record<string, {source:string; credit:string; license:string; alt?:string}> = pictures;
+type Appearance = (typeof guestProfiles)[number]["appearances"][number];
+const airings = dayPackets.flatMap(day => day.airings);
+const byRecording = Map.groupBy(airings, airing => airing.recording);
+
+function appearanceSlots(appearance: Appearance) {
+  const matchesSource = (row: {show: string; creditSource?: string | null}, source: string) =>
+    row.show === appearance.show && (row.creditSource === appearance.url || source === appearance.url);
+  const episode = data.broadcasts.find(ep => ep.date === appearance.date && matchesSource(ep, ep.source));
+  // A separately archived day has the matched transmission but no episode table.
+  const first = airings.find(slot => !slot.repeat && pragueDay(slot.start) === appearance.date &&
+    matchesSource(slot, slot.recording));
+  const recording = episode?.source ?? first?.recording;
+  return (byRecording.get(recording ?? "") ?? []).filter(slot => slot.show === appearance.show)
+    .sort((a, b) => Date.parse(a.start) - Date.parse(b.start));
+}
+
 const namedRelease = Object.keys(data.records.entity).length > 0;
 export const guests = data.mode === "observed" && !namedRelease
-  ? guestProfiles.map(guest => ({...guest, appearances: guest.appearances.filter(
-      appearance => data.first <= appearance.date && appearance.date <= data.last
-    )})).filter(guest => guest.appearances.length > 0)
+  ? guestProfiles.map(guest => ({...guest, appearances: guest.appearances
+      .map(appearance => ({...appearance, slots: appearanceSlots(appearance)}))
+      .filter(a => (data.first <= a.date && a.date <= data.last) || a.slots.length > 0)
+    })).filter(guest => guest.appearances.length > 0)
   : [];
 
 const curated = new Map(data.institutions.map(profile => [profile.name, profile]));
@@ -23,15 +41,7 @@ if (new Set(institutions.map(item => item.id)).size !== institutions.length) {
 }
 export const institutionByName = new Map(institutions.map(item => [item.name, item]));
 
-type Appearance = (typeof guestProfiles)[number]["appearances"][number];
-type Episode = (typeof data.broadcasts)[number];
-
-export function episodeForAppearance(appearance: Appearance) {
-  return data.broadcasts.find(episode => episode.show === appearance.show && episode.date === appearance.date &&
-    (episode.creditSource === appearance.url || episode.source === appearance.url));
-}
-
 const guestSlots = guests.flatMap(guest => guest.appearances.flatMap(appearance =>
-  (episodeForAppearance(appearance)?.slots ?? []).map(slot => ({id: slot.id, guest}))
+  appearance.slots.map(slot => ({id: slot.id, guest}))
 ));
 export const guestsBySlot = Map.groupBy(guestSlots, row => row.id);
