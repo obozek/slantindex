@@ -1,0 +1,5 @@
+date,slot_id,scheduled_start,speaker,archive_start_s,archive_end_s,aircheck_start_s,aircheck_end_s,answer_seconds,archive_audio,aircheck_audio
+2026-11-18,21383039,2026-11-18T22:05:00+01:00,Jan Bartáček,1371,1391,1743.3,1763.3,20,https://croaod.cz/download/9c8bd279-3e34-40cb-b6e1-0fba98e83865.mp3,https://croaod.cz/download/audiolog/plus/2026/11/18/22.mp3
+2026-11-18,21383039,2026-11-18T22:05:00+01:00,Jan Bartáček,1396,1411,1768.3,1783.3,15,https://croaod.cz/download/9c8bd279-3e34-40cb-b6e1-0fba98e83865.mp3,https://croaod.cz/download/audiolog/plus/2026/11/18/22.mp3
+2026-11-19,21383055,2026-11-19T02:05:00+01:00,Jan Bartáček,1371,1391,1737.5,1757.5,20,https://croaod.cz/download/9c8bd279-3e34-40cb-b6e1-0fba98e83865.mp3,https://croaod.cz/download/audiolog/plus/2026/11/19/02.mp3
+2026-11-19,21383055,2026-11-19T02:05:00+01:00,Jan Bartáček,1396,1411,1762.5,1777.5,15,https://croaod.cz/download/9c8bd279-3e34-40cb-b6e1-0fba98e83865.mp3,https://croaod.cz/download/audiolog/plus/2026/11/19/02.mp3

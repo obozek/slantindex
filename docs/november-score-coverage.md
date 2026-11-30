@@ -1,6 +1,6 @@
 # Podklady za 29. října až 27. listopadu 2026
 
-Denní program ČRo Plus obsahuje 2 594 položek ve 30 pražských dnech. [Katalog nahrávek](../data/research/broadcasts/) spojuje 493 různých dílů s 1 082 termíny. U 195 dílů a 502 termínů evidujeme externího hosta či komentátora. Ve 20 pořadech jde celkem o 216 různých lidí a 12 720,73 odhadovaných minut. Čas v pořadu s nedoloženým složením panelu či délkou příspěvku zůstává nepřidělený.
+Denní program ČRo Plus obsahuje 2 594 položek ve 30 pražských dnech. [Katalog nahrávek](../data/research/broadcasts/) spojuje 494 různých dílů s 1 084 termíny. U 195 dílů a 502 termínů evidujeme externího hosta či komentátora. Ve 20 pořadech jde celkem o 216 různých lidí a 12 720,73 odhadovaných minut. Čas v pořadu s nedoloženým složením panelu či délkou příspěvku zůstává nepřidělený.
 
 | Ukazatel | Ekonomická osa | Kulturní osa |
 | --- | ---: | ---: |
@@ -29,7 +29,7 @@ V repríze *Hovorů* 29. října ve 2:05 popisuje tvůrce projektu *Postapo Prah
 
 V cyklu *Rekonstrukce Dálkového výslechu* jsou doložené dva rozhovory. Rozhovor s Karlem Hvížďalou má v archivu 46:51 a byl zařazen do dvou termínů dlouhých 55 a 46 minut. Rozhovor s Edou Kriseovou má 27:01 při 25 minutách v programu. U všech tří termínů evidujeme účast jednoho hosta. Přidělení minut čeká na ověření odvysílané verze. [Hvížďala](https://plus.rozhlas.cz/tri-sta-stran-na-podlaze-karel-hvizdala-o-vzniku-dalkoveho-vyslechu-9640843) · [Kriseová](https://www.mujrozhlas.cz/kosatik-rekonstrukce-dalkoveho-vyslechu/kniha-musi-vyjit-do-tri-dnu-eda-kriseova-o-napinavych-dnech)
 
-Katalog nově pokrývá všech 34 termínů *Vědy Plus*, 18 termínů *Portrétů*, osm termínů *Hlasů paměti*, osm termínů cyklu *Stopy, fakta, tajemství* a pět vysílání pořadu *Nic osobního, prostě byznys*. U dvou běžných termínů *Hovorů* z 18. a 19. listopadu obsahuje program jen obecný popis. Díl zveřejněný 18. listopadu zůstává pro oba termíny kandidátem. [Nové vazby na termíny a nahrávky](../data/research/broadcasts/2026-10-29_2026-11-27_doplneni.json) · [Soupis podle pořadů](../data/research/programy/2026-11-27.csv)
+Katalog nově pokrývá všech 34 termínů *Vědy Plus*, 18 termínů *Portrétů*, osm termínů *Hlasů paměti*, osm termínů cyklu *Stopy, fakta, tajemství* a pět vysílání pořadu *Nic osobního, prostě byznys*. U dvou běžných termínů *Hovorů* z 18. a 19. listopadu obsahuje program jen obecný popis. Oba termíny se zvukově shodují s dílem s Janem Bartáčkem. [Nové vazby na termíny a nahrávky](../data/research/broadcasts/2026-10-29_2026-11-27_doplneni.json) · [Soupis podle pořadů](../data/research/programy/2026-11-27.csv)
 
 K jednotlivým nahrávkám je připojeno také všech 30 termínů *Radioknihy*. Číslo kapitoly a kniha v popisu programu určují díl i tehdy, když archiv zveřejnil nahrávku až po půlnoci. U 29 večerních termínů připadá datum zveřejnění na následující den. Výjimkou je patnáctá část *Dvanácti dnů*, kterou Plus uvedl 4. listopadu v 00:10 jako reprízu. Četba knihy nepřidává minuty externích rozhovorů. [Všech 30 kapitol s nahrávkami a časy](../data/research/broadcasts/2026-10-29_2026-11-27_radiokniha.json) · [Program 4. listopadu](https://api.rozhlas.cz/data/v2/schedule/day/2026/11/04/plus.json)
 
@@ -322,6 +322,21 @@ FROM station_hour AS h JOIN station_cue AS c USING (slot_id)
 WHERE substr(h.start, 1, 10) IN ('2026-11-02', '2026-11-08')
 ORDER BY h.start, c.ordinal;
 ```
+
+## Hovory s Janem Bartáčkem
+
+ČRo uvádí Jana Bartáčka jako novináře a autora knihy *Celková záležitost*. Večer i při noční repríze zazněl týž rozhovor. V katalogu má jednoho jmenovaného hosta a dva termíny. Řádky měsíčního soupisu mají zatím nulu přidělených externích minut a nulu účastníků se započteným vystoupením. Zařazení do měsíčního auditu vyžaduje vymezit čas rozhovoru po úvodu moderátorky a ověřit identitu vůči dosud započteným hostům. [Obsazení podle ČRo](https://plus.rozhlas.cz/novinar-a-spisovatel-bartacek-rad-bych-se-pustil-do-delsi-tvorby-priste-bude-9657281) · [Archivní vydání](https://www.mujrozhlas.cz/hovory/novinar-spisovatel-bartacek-rad-bych-se-pustil-do-delsi-tvorby-priste-bude-novela)
+
+| Termín ČRo Plus a ID | Shodné sondy při posunu v tabulce | Posun v hodinovém záznamu |
+| --- | ---: | ---: |
+| [18. 11. v 22:05](https://api.rozhlas.cz/data/v2/schedule/day/2026/11/18/plus.json) · 21383039 | [176 / 180](https://croaod.cz/download/audiolog/plus/2026/11/18/22.mp3) | +372,3 s |
+| [19. 11. v 02:05](https://api.rozhlas.cz/data/v2/schedule/day/2026/11/19/plus.json) · 21383055 | [180 / 180](https://croaod.cz/download/audiolog/plus/2026/11/19/02.mp3) | +366,5 s |
+
+Pro ověření spusťte `python3 scripts/compare_audio.py dil.mp3 hodina.mp3 --scan --summary-json 0.55`. U večerního vysílání našla ještě jedna sonda shodu v jiné části hodiny při posunu +2 070,8 s. V tabulce započítáváme pouze shody v průběhu rozhovoru. V [kontrolní hodině v 18 h](https://croaod.cz/download/audiolog/plus/2026/11/18/18.mp3) prošlo 0 ze 180 sond. [Archivní MP3](https://croaod.cz/download/9c8bd279-3e34-40cb-b6e1-0fba98e83865.mp3) má SHA-256 `6d1bfea680d54b72d9369e38b2b39589e4582ad43aa8c6c47dd7bf5307b34b8b`.
+
+### Dvě odpovědi na konci Hovorů
+
+Po otázce na další psaní Bartáček mluví o delší próze. Když se moderátorka zeptá na román, vysvětluje, proč by mu víc vyhovovala novela. Hranice odpovědí jsme porovnali ve dvou nezávisle spočtených českých přepisech posledních 75 sekund (Whisper base a small). Vykazujeme celé sekundy uvnitř každé odpovědi s rezervou na obou koncích. Na [první výběr v čase 22:51–23:11](https://croaod.cz/download/9c8bd279-3e34-40cb-b6e1-0fba98e83865.mp3#t=1371,1391) připadá 20 s, na [druhý v čase 23:16–23:31](https://croaod.cz/download/9c8bd279-3e34-40cb-b6e1-0fba98e83865.mp3#t=1396,1411) dalších 15 s. Oba úseky leží uvnitř souvislé zvukové shody v obou hodinách. Celkem tak připadá na vybrané části odpovědí 35 s v každém vysílání, dohromady 70 s. Měsíční odhad celého rozhovoru včetně otázek se vede zvlášť. [Čtyři intervaly v čase archivního dílu i stanice](../data/research/airtime/hovory-odpovedi-2026-11-18_19.csv)
 
 ## Listopadové reprízy Dokumentu Plus
 
