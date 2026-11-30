@@ -153,7 +153,23 @@
       "show": "Pro a proti",
       "topic": "Vztahy mezi koalicí a opozicí v Poslanecké sněmovně",
       "url": "https://plus.rozhlas.cz/odpovednost-za-atmosferu-ve-snemovne-ma-koalice-tvrdi-sebelova-mala-zlepsit-muze-9657229"
-    }
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "reason": "ANO v programu navrhlo snižování daní. Debata o jednotlivé dani z rafinerií ukazuje, proč k určení celkového dopadu nestačí jeden návrh.",
+        "date": "2026-11-20",
+        "document": "ČRo Plus, debata o mimořádném zdanění rafinerií",
+        "url": "https://plus.rozhlas.cz/mimoradne-zdaneni-rafinerii-ochudi-obce-varuje-jakob-hrncir-budou-nizsi-stovky-9657730"
+      },
+      {
+        "axis": "cultural",
+        "reason": "V debatě o vedení ÚOHS mluvil poslanec ANO o výběrovém řízení a prověrce pro výkon funkce. Z těchto bodů nelze určit postoj hnutí k osobním svobodám.",
+        "date": "2026-11-25",
+        "document": "ČRo Plus, výběr předsedy ÚOHS",
+        "url": "https://plus.rozhlas.cz/vyberove-rizeni-na-sefa-uohs-bylo-vyhlaseno-pozde-vadi-piratum-vse-probiha-9658835"
+      }
+    ]
   },
   {
     "id": "besip",
@@ -468,7 +484,23 @@
       "show": "Pro a proti",
       "topic": "Průběh výběrového řízení na předsedu ÚOHS",
       "url": "https://plus.rozhlas.cz/vyberove-rizeni-na-sefa-uohs-bylo-vyhlaseno-pozde-vadi-piratum-vse-probiha-9658835"
-    }
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "reason": "Piráti navrhují silnější dohled nad cenami potravin. Návrh mění pravidla hospodářské soutěže, jeho text ale neurčuje celkovou míru zdanění ani přerozdělování.",
+        "date": "2026-03-09",
+        "document": "Piráti, návrh pravomocí antimonopolního úřadu",
+        "url": "https://www.pirati.cz/jak-pirati-pracuji/pirati-jednali-s-potravinovym-ombudsmanem-o-ferovych-cenach-potravin-navrhuji-silnejsi-pravomoci-antimonopolniho-uradu/"
+      },
+      {
+        "axis": "cultural",
+        "reason": "Strana navrhla otevřít manželství i párům stejného pohlaví. Jde o rozšíření práv v rodinném právu.",
+        "date": "2026-08-07",
+        "document": "Piráti, stanovisko k manželství",
+        "url": "https://www.pirati.cz/jak-pirati-pracuji/stejna-laska-stejna-prava-pirati-chteji-ve-snemovne-znovu-otevrit-manzelstvi-pro-vsechny-davaji-dohromady-podporu-napric-stranami/"
+      }
+    ]
   },
   {
     "id": "spd",
@@ -528,7 +560,23 @@
       "show": "Leonardo Plus",
       "topic": "Ústup tropických ledovců a podmínky jejich vzniku",
       "url": "https://plus.rozhlas.cz/uz-jsme-ztratili-polovinu-ledovcu-v-alpach-rika-polarni-ekolozka-sabacka-vede-i-9652719"
-    }
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "reason": "ČRo uvádí Fakultu sociálních věd jako pracoviště hostujícího politického geografa. Anotace nedokládá stanovisko univerzity k daním ani přerozdělování.",
+        "date": "2026-11-29",
+        "document": "ČRo, obsazení poledních Hlavních zpráv",
+        "url": "https://radiozurnal.rozhlas.cz/emisni-norma-euro-7-predcasne-volby-ve-spanelsku-ukrajinske-dronove-utoky-u-9659785"
+      },
+      {
+        "axis": "cultural",
+        "reason": "Geograf Přírodovědecké fakulty popisoval identitu zakarpatských Rusínů. Text neobsahuje stanovisko univerzity k právům menšin.",
+        "date": "2026-11-29",
+        "document": "ČRo Plus, vydání o identitě zakarpatských Rusínů",
+        "url": "https://plus.rozhlas.cz/zakarpatsti-rusini-existuji-ale-ukrajinska-identita-uz-je-pro-ne-mnohem-silnejsi-9659493"
+      }
+    ]
   },
   {
     "id": "ceska-televize",

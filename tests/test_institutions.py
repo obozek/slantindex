@@ -29,3 +29,14 @@ class InstitutionalBaselineTests(TestCase):
                                for ep in json.loads(path.read_text()))
                     self.assertTrue(any(ep.get("creditSource") == example["url"] and ep["date"] == example["date"]
                                         and p["name"] in ep["organizations"] for ep in records))
+
+    def test_public_axis_notes_cite_a_dated_source_for_each_reason(self):
+        profiles = json.loads((ROOT / "data/research/institutions.json").read_text())
+        for profile in profiles:
+            for note in profile.get("axisNotes", []):
+                with self.subTest(institution=profile["id"], axis=note["axis"]):
+                    self.assertIn(note["axis"], {"economic", "cultural"})
+                    date.fromisoformat(note["date"])
+                    self.assertTrue(note["reason"].strip() and note["document"].strip())
+                    self.assertEqual(urlsplit(note["url"]).scheme, "https")
+                    self.assertTrue(urlsplit(note["url"]).hostname)

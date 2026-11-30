@@ -3,7 +3,7 @@ import Layout from "../../components/Layout.astro";
 import ProfileImage from "../../components/ProfileImage.astro";
 import InstitutionMarks from "../../components/InstitutionMarks.astro";
 import {institutions, guests} from "../../lib/profiles";
-import {data,dateText,axisName} from "../../lib/data";
+import {axes,data,dateText,axisName} from "../../lib/data";
 import {anchor} from "../../lib/broadcasts";
 export const getStaticPaths = () => institutions.filter(item=>!data.views["instituce/"+item.id])
   .map(item=>({params:{id:item.id},props:{item}}));
@@ -17,7 +17,16 @@ const participants = guests.filter(person=>person.appearances.some(a=>a.institut
 <p class="lead">{profile?.description ?? "ČRo tuto organizaci uvádí u účastníka vysílání."}</p>
 {profile && <a href={profile.about}>O organizaci ↗</a>}</div><ProfileImage id={item.id} name={item.name} logo/></header>
 <section><h2>Zařazení na osách</h2><InstitutionMarks id={item.id}/>
-{sources.map(s=><p><b>{axisName[s.axis]}</b> · {dateText(s.date)}<br/><q>{s.quote}</q> <a href={s.url}>{s.locator} ↗</a></p>)}</section>
+{axes.map(axis => {
+  const notes = profile?.axisNotes?.filter(n => n.axis === axis) ?? [];
+  const evidence = sources.filter(s => s.axis === axis);
+  if (!notes.length && !evidence.length) return null;
+  return <div><h3>{axisName[axis]}</h3>
+    {notes.map(note => <p>{note.reason} <a href={note.url}>{note.document}</a> · {dateText(note.date)}</p>)}
+    {evidence.map(s => <p><q>{s.quote}</q> {notes.some(n => n.url === s.url) ? dateText(s.date) :
+      <a href={s.url}>{s.locator} · {dateText(s.date)}</a>}</p>)}
+  </div>;
+})}</section>
 {profile && <section><h2>Činnost a zdroje</h2><p>{profile.finding} <a href={profile.publication}>Původní podklad ↗</a></p></section>}
 <section><h2>Ve vysílání</h2>{profile && <p>{profile.example.show} · {dateText(profile.example.date)}<br/><a href={profile.example.url}>{profile.example.topic} ↗</a></p>}
 {participants.map(person=><p><a href={"/hoste/"+person.id+"/"}>{person.name}</a></p>)}

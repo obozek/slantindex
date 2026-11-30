@@ -68,11 +68,14 @@ def public_research_window(raw):
     return result
 
 
-def institutions(research_dir):
+def institutions(research_dir, last_document_day):
     profiles = []
     for item in json.loads((research_dir / "institutions.json").read_text()):
         profile = {field: item[field] for field in ("id", "name", "kind", "description", "about", "finding", "publication")}
         profile["example"] = {field: item["example"][field] for field in ("date", "show", "topic", "url")}
+        if "axisNotes" in item:
+            profile["axisNotes"] = [{k: note[k] for k in ("axis", "reason", "date", "document", "url")}
+                                    for note in item["axisNotes"] if note["date"] <= last_document_day]
         if "verification" in item:
             note = item["verification"]
             require(date.fromisoformat(note["first"]) <= date.fromisoformat(note["last"]), "Invalid verification period")
@@ -268,7 +271,7 @@ def build(db, last, mode, monthly, *, approvals=None, research_dir=RESEARCH):
                 broadcasts=observed,
                 stationCues=observed_station_cues(research_dir / "airtime", first, last) if mode == "observed" else [],
                 excerpts=observed_excerpts(research_dir / "excerpts", first, last) if mode == "observed" else [],
-                institutions=institutions(research_dir) if mode=="observed" else [],
+                institutions=institutions(research_dir, max([str(last), *extra_days])) if mode=="observed" else [],
                 ledger={r["airing"]+"/"+r["person"]:dict(axes=r["axes"], roles=r["roles"],
                         seconds=sum((Fraction(b-a,n) for a,b,n,e in r["spans"]), Fraction()),
                         estimated=sum((Fraction(b-a,n) for a,b,n,e in r["spans"] if e), Fraction()))
