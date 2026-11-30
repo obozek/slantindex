@@ -8,7 +8,7 @@ Archiv u obou souborů uvádí 08:00. V programu odpovídá první soubor termí
 
 ## Vysílací a archivní verze Leonarda Plus
 
-Geograf Radim Perlín mluvil o rusínské identitě na Zakarpatské Ukrajině. Archivní vydání trvá 34:42. V obou nedělních záznamech Plusu se s archivem souvisle shoduje prvních **23:36**. Poté jsou shodné ještě jednotlivé krátké úseky. Katalog uvádí dvě vysílání jednoho dílu. K přidělení minut hostovi zbývá označit představení, rozloučení a případné další vložky. [Karta vydání](https://plus.rozhlas.cz/zakarpatsti-rusini-existuji-ale-ukrajinska-identita-uz-je-pro-ne-mnohem-silnejsi-9659493)
+Geograf Radim Perlín mluvil o rusínské identitě na Zakarpatské Ukrajině. Archivní vydání trvá 34:42. V obou nedělních záznamech Plusu se s archivem souvisle shoduje prvních **23:36**. Poté jsou shodné ještě jednotlivé krátké úseky. Katalog uvádí dvě vysílání jednoho dílu. [Karta vydání](https://plus.rozhlas.cz/zakarpatsti-rusini-existuji-ale-ukrajinska-identita-uz-je-pro-ne-mnohem-silnejsi-9659493)
 
 | Zdroj | Shodné osmivteřinové sondy | Začátek prvního souvislého úseku v hodinovém souboru | SHA-256 souboru |
 | --- | ---: | ---: | --- |
@@ -16,6 +16,15 @@ Geograf Radim Perlín mluvil o rusínské identitě na Zakarpatské Ukrajině. A
 | [Plus 29. 11., hodina od 10:00](https://croaod.cz/download/audiolog/plus/2026/11/29/10.mp3) | 179 z 261 | 351,7 s | `8354c7836a6da2f0f418a291d4482baf3a74b3f098be4b686d45d5d475979349` |
 | [Plus 29. 11., hodina od 21:00](https://croaod.cz/download/audiolog/plus/2026/11/29/21.mp3) | 180 z 261 | 363,5 s | `28ce6c6e3e751b6ad8dcb6f3568dc60b444b420c42a6932d6de37425640d3b4b` |
 | [Kontrola, Plus 27. 11. od 12:00](https://croaod.cz/download/audiolog/plus/2026/11/27/12.mp3) | 0 z 261 | | `21c16af4ffaf0f9833dfba08eaa27fb3687d420e0b481d8ff050ca30478aaad0` |
+
+V obou hodinách Libor Dvořák nejdříve samostatně představuje téma a teprve potom uvádí Radima Perlína. Uprostřed rozhovoru vstupuje upoutávka Leonarda Plus. Po rozloučení moderátor odkazuje na rozšířené vydání. Následující časy jsou od začátku odkazované vysílací hodiny. Hranice v celých sekundách vycházejí ze strojových přepisů. U upoutávky jsme zahrnuli i přechod k další otázce.
+
+| Vysílací hodina | Představení hosta | Vynechaná upoutávka | Rozloučení | Rozhovor včetně otázek |
+| --- | ---: | ---: | ---: | ---: |
+| [10:00](https://croaod.cz/download/audiolog/plus/2026/11/29/10.mp3) | 09:09–09:36 | 17:11–17:27 | 29:28–29:38 | 19:36 |
+| [21:00](https://croaod.cz/download/audiolog/plus/2026/11/29/21.mp3) | 09:21–09:48 | 17:23–17:39 | 29:40–29:49 | 19:36 |
+
+Mezi koncem představení a začátkem rozloučení je v každém vysílání 1 192 sekund. Po odečtení 16 sekund na upoutávku zbývá 1 176 sekund, za jedno vydání a jeho reprízu celkem **39:12**. Při vzájemném porovnání se v každém směru shodovalo 153 ze 153 sond s absolutním posunem 11,8 sekundy. Proti polední hodině z 28. listopadu nevyšla ani jedna sonda. V datovém souboru je pro každý termín jako reference použita druhá vysílací hodina. K ní se vztahují okna představení, vložky a rozloučení. [Úseky, porovnání a kontrolní součty](../data/research/airtime/leonardo-plus-2026-11-29.json)
 
 Pro každou ze tří hodin lze výsledek včetně jednotlivých shod reprodukovat příkazem `python3 scripts/compare_audio.py archiv.mp3 hodina.mp3 --scan --summary-json 0.55`.
 
