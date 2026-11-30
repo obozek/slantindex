@@ -1,0 +1,256 @@
+{
+  "date": "2026-11-08",
+  "station": "cro-plus",
+  "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/08/plus.json",
+  "method": "Výběr z nedělního Odpoledního Plusu. Časy jsou v sekundách od začátku konkrétního hodinového MP3. Hranice určuje uvedení a rozloučení nebo konečný podpis reportéra. Okna dohledaná v průběžném českém přepisu byla ověřena v druhém přepisu začátku a závěru. Role je rolí při daném vystoupení. roleSource pomáhá ověřit jméno a profesní roli; příslušnost ke konkrétní hodině dokládá zvuk. U reportáže jde o celý redakční příspěvek s dalšími hlasy. Klipy Miroslavy Paškové a Ondřeje Klípy jsou samostatně v excerpts/odpoledni-plus-2026-11-08.json. Některé vstupy pokračují po plánovaném konci bloku, až k rozloučení moderátorky.",
+  "blocks": [
+    {
+      "show": "Odpolední Plus",
+      "slotId": 21381928,
+      "scheduledStart": "2026-11-08T15:07:00+01:00",
+      "scheduledEnd": "2026-11-08T15:30:00+01:00",
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/08/15.mp3",
+        "sha256": "a7761735982550b774837068bc408eb8d3b65f6a6fa9fd42ddb3c7697d7694e8"
+      },
+      "appearanceTimebase": "station_hour",
+      "appearances": [
+        {
+          "name": "Jakub Vik",
+          "capacity": "reportér ČRo na jednání grémia SPD",
+          "appearance": "station_reporter",
+          "introCue": [
+            908,
+            915
+          ],
+          "exitCue": [
+            1074,
+            1082
+          ],
+          "roleSource": "https://www.irozhlas.cz/jakub-vik-8675781"
+        },
+        {
+          "name": "Jiří Chábera",
+          "capacity": "redaktor zahraniční redakce ČRo",
+          "appearance": "station_reporter",
+          "introCue": [
+            1099,
+            1108
+          ],
+          "exitCue": [
+            1321,
+            1327
+          ],
+          "roleSource": "https://wave.rozhlas.cz/jiri-chabera-9425951"
+        },
+        {
+          "name": "František Kuča",
+          "capacity": "autor reportáže o azylovém domě ve Frýdku-Místku",
+          "appearance": "station_report",
+          "introCue": [
+            1327,
+            1347
+          ],
+          "exitCue": [
+            1464,
+            1469
+          ],
+          "roleSource": "https://www.irozhlas.cz/zpravy-domov/nedostatek-soukromi-i-chybejici-kanalizace-frydek-mistek-planuje-nahradit_2601050500_jkd"
+        },
+        {
+          "name": "Soňa Dorňáková Stamu",
+          "capacity": "spolupracovnice Českého rozhlasu v Řecku",
+          "appearance": "station_collaborator",
+          "introCue": [
+            1493,
+            1503
+          ],
+          "exitCue": [
+            1740,
+            1750
+          ],
+          "roleSource": "https://radiozurnal.rozhlas.cz/odpoledni-publicistika-financovani-nepedagogu-pozary-na-krete-archeologicky-9508465"
+        }
+      ]
+    },
+    {
+      "show": "Odpolední Plus",
+      "slotId": 21381932,
+      "scheduledStart": "2026-11-08T16:07:00+01:00",
+      "scheduledEnd": "2026-11-08T16:30:00+01:00",
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/08/16.mp3",
+        "sha256": "844433216edeafbd6df86f846d39fd6b9b69561407cf0e0dc88b49a1797954c1"
+      },
+      "appearanceTimebase": "station_hour",
+      "appearances": [
+        {
+          "name": "Kateřina Havlíková",
+          "capacity": "zpravodajka ČRo v Polsku, při vstupu v Krakově",
+          "appearance": "station_correspondent",
+          "introCue": [
+            429,
+            435
+          ],
+          "exitCue": [
+            670,
+            676
+          ],
+          "roleSource": "https://radiozurnal.rozhlas.cz/strelba-v-krakove-gremium-spd-rusky-tanker-9655116"
+        },
+        {
+          "name": "Ľubomír Smatana",
+          "capacity": "autor reportáže s psychiatričkou Boženou Andruščyšynovou",
+          "appearance": "station_report",
+          "introCue": [
+            677,
+            710
+          ],
+          "exitCue": [
+            914,
+            920
+          ],
+          "roleSource": "https://www.irozhlas.cz/zpravy-svet/zajeti-je-na-cely-zivot-po-osvobozeni-se-vojaci-uci-znovu-zit-rika-ukrajinska_2611081630_vsn"
+        },
+        {
+          "name": "Jaroslav Šebek",
+          "capacity": "v pořadu představen jako historik, téma papežovy cesty po Latinské Americe",
+          "appearance": "interview",
+          "introCue": [
+            965,
+            973
+          ],
+          "exitCue": [
+            1333,
+            1345
+          ],
+          "roleSource": "https://informace.rozhlas.cz/jaroslav-sebek-8712460"
+        },
+        {
+          "name": "Jaromír Marek",
+          "capacity": "zvláštní zpravodaj ČRo při vzpomínkové neděli v Londýně",
+          "appearance": "station_correspondent",
+          "introCue": [
+            1619,
+            1626
+          ],
+          "exitCue": [
+            1831,
+            1838
+          ],
+          "roleSource": "https://www.irozhlas.cz/zpravy-svet/muzu-na-ne-zavzpominat-a-vzdat-jim-hold-britanie-si-pripomnela-valecne-veterany_2611091525_cen"
+        }
+      ]
+    },
+    {
+      "show": "Odpolední Plus",
+      "slotId": 21381936,
+      "scheduledStart": "2026-11-08T17:05:00+01:00",
+      "scheduledEnd": "2026-11-08T17:30:00+01:00",
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/08/17.mp3",
+        "sha256": "679ab79f138156863087ab9b960ba1ac4a4e0ab949e7bef5c6a1b11aadc6859c"
+      },
+      "appearanceTimebase": "station_hour",
+      "appearances": [
+        {
+          "name": "Jana Karasová",
+          "capacity": "blízkovýchodní zpravodajka ČRo",
+          "appearance": "station_correspondent",
+          "introCue": [
+            380,
+            388
+          ],
+          "exitCue": [
+            665,
+            674
+          ],
+          "roleSource": "https://radiozurnal.rozhlas.cz/evropska-klasika-s-orientalnim-nadechem-jordansko-ozivuje-biblicka-mista-9646315"
+        },
+        {
+          "name": "Anna Müllerová",
+          "capacity": "redaktorka domácí redakce ČRo, vývoj povinného ručení",
+          "appearance": "station_reporter",
+          "introCue": [
+            697,
+            703
+          ],
+          "exitCue": [
+            883,
+            890
+          ],
+          "roleSource": "https://informace.rozhlas.cz/anna-mullerova-9199825"
+        },
+        {
+          "name": "Zdeňka Trachtová",
+          "capacity": "bruselská zpravodajka ČRo",
+          "appearance": "station_correspondent",
+          "introCue": [
+            1180,
+            1187
+          ],
+          "exitCue": [
+            1366,
+            1376
+          ],
+          "roleSource": "https://www.irozhlas.cz/zdenka-trachtova-5958910"
+        }
+      ]
+    },
+    {
+      "show": "Odpolední Plus",
+      "slotId": 21381940,
+      "scheduledStart": "2026-11-08T18:10:00+01:00",
+      "scheduledEnd": "2026-11-08T18:30:00+01:00",
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/08/18.mp3",
+        "sha256": "6ba792e6acdf607b3548aa4f461d9b7adc5ac729c1ec714c7c593b1a0b7df351"
+      },
+      "appearanceTimebase": "station_hour",
+      "appearances": [
+        {
+          "name": "Lukáš Linek",
+          "capacity": "politolog, host k výsledkům voleb a stranickým průzkumům",
+          "appearance": "external_interview",
+          "introCue": [
+            664,
+            670
+          ],
+          "exitCue": [
+            1043,
+            1053
+          ],
+          "roleSource": "https://www.soc.cas.cz/cz/lide/lukas-linek"
+        },
+        {
+          "name": "Milan Slezák",
+          "capacity": "analytik ČRo, formování izraelské vlády",
+          "appearance": "station_analyst",
+          "introCue": [
+            1093,
+            1100
+          ],
+          "exitCue": [
+            1377,
+            1388
+          ],
+          "roleSource": "https://radiozurnal.rozhlas.cz/lide"
+        },
+        {
+          "name": "Tomáš Havlín",
+          "capacity": "zpravodaj ČRo v Německu, připomínka Arnošta Lustiga",
+          "appearance": "station_correspondent",
+          "introCue": [
+            1711,
+            1718
+          ],
+          "exitCue": [
+            1962,
+            1970
+          ],
+          "roleSource": "https://radiozurnal.rozhlas.cz/evropska-komise-a-agrofert-zadrzeni-sabotera-v-nemecku-jednani-o-nove-kulturni-9641815"
+        }
+      ]
+    }
+  ]
+}

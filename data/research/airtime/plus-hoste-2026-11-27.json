@@ -1,0 +1,489 @@
+{
+  "date": "2026-11-27",
+  "station": "cro-plus",
+  "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/27/plus.json",
+  "method": "Časy introCue a exitCue označují vyhledávací okna v sekundách. U Hlavních zpráv se počítají od začátku samostatné nahrávky, u ostatních od začátku hodinového souboru. Vodítkem bylo představení nebo rozloučení ve vysílání dohledané automatickým přepisem češtiny. Pro kontrolu slouží původní zvuk. Čas programu v rozpisu je plánovaný. Každý řádek morningMatches odpovídá samostatně ověřenému osmivteřinovému vzorku hledanému v celé ranní hodině. Jde o vybranou část vydání.",
+  "blocks": [
+    {
+      "show": "Ranní Plus",
+      "slotId": 21383940,
+      "scheduledStart": "2026-11-27T08:10:00+01:00",
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/08.mp3",
+        "sha256": "6060f4541e604a792e50d8898f55402af694f77b25e558fd210216273d017386"
+      },
+      "appearances": [
+        {
+          "name": "Radek Vondráček",
+          "introducedAs": "předseda zahraničního výboru Poslanecké sněmovny, ANO",
+          "appearance": "interview",
+          "introCue": [
+            539,
+            549
+          ],
+          "exitCue": [
+            1218,
+            1237
+          ]
+        },
+        {
+          "name": "Petr Sokol",
+          "introducedAs": "předseda výboru pro evropské záležitosti Poslanecké sněmovny, ODS",
+          "appearance": "interview",
+          "introCue": [
+            547,
+            558
+          ],
+          "exitCue": [
+            1218,
+            1237
+          ]
+        }
+      ],
+      "jointInterviews": [
+        {
+          "participants": [
+            "Radek Vondráček",
+            "Petr Sokol"
+          ],
+          "introCue": [
+            539,
+            558
+          ],
+          "exitCue": [
+            1218,
+            1237
+          ],
+          "note": "Po samostatném představení obou hostů následují střídavé otázky pro oba. Na konci jmenuje oba a společně se loučí. Délka tohoto úseku zahrnuje moderaci. Rozdělení konkrétních replik není změřeno."
+        }
+      ],
+      "appearanceTimebase": "station_hour"
+    },
+    {
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "slotId": 21383963,
+      "creditSource": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531",
+      "recording": {
+        "url": "https://croaod.cz/download/4dcacb62-c134-4214-be6c-619b24ac8576.mp3",
+        "sha256": "db7bf2c4b91d337d691bbcf0c694620b9e3b4dd8c532efce07b44dbed8912f15"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/12.mp3",
+        "sha256": "21c16af4ffaf0f9833dfba08eaa27fb3687d420e0b481d8ff050ca30478aaad0"
+      },
+      "audioMatch": {
+        "probes": 149,
+        "offsetSeconds": 607.9,
+        "minSimilarity": 0.915,
+        "lastAnchor": 1182,
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "matchedProbes": 149,
+        "intervals": [
+          {
+            "referenceStart": 0,
+            "referenceEnd": 1190,
+            "aircheckStart": 607.9,
+            "aircheckEnd": 1797.9,
+            "offsetSeconds": 607.9,
+            "probes": 149,
+            "minSimilarity": 0.915
+          }
+        ]
+      },
+      "appearances": [
+        {
+          "name": "Leo Steiner",
+          "introducedAs": "dotační expert, bývalý vrchní ředitel na ministerstvu pro místní rozvoj",
+          "appearance": "interview",
+          "introCue": [
+            80,
+            92
+          ],
+          "exitCue": [
+            414,
+            431
+          ],
+          "editorialRole": "external_guest"
+        },
+        {
+          "name": "Filip Křenek",
+          "introducedAs": "projektový koordinátor a analytik institutu EUROPEUM",
+          "appearance": "interview",
+          "introCue": [
+            502,
+            513
+          ],
+          "exitCue": [
+            904,
+            918
+          ],
+          "editorialRole": "external_guest"
+        },
+        {
+          "name": "Jan Šůra",
+          "introducedAs": "vedoucí právního oddělení dTestu",
+          "appearance": "interview",
+          "introCue": [
+            936,
+            947
+          ],
+          "exitCue": [
+            1163,
+            1175
+          ],
+          "editorialRole": "external_guest"
+        }
+      ]
+    },
+    {
+      "show": "Odpolední Plus",
+      "slotId": 21383975,
+      "scheduledStart": "2026-11-27T14:10:00+01:00",
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/14.mp3",
+        "sha256": "de3b2dc780d2832b43b3ab3b80b3dcecef436940fbca79019b18e13383246007"
+      },
+      "appearances": [
+        {
+          "name": "Radek Vondráček",
+          "introducedAs": "předseda zahraničního výboru Poslanecké sněmovny, ANO",
+          "appearance": "excerpt",
+          "introCue": [
+            540,
+            555
+          ],
+          "exitCue": [
+            607,
+            616
+          ],
+          "morningMatches": [
+            {
+              "afternoonSecond": 555,
+              "morningSecond": 563.4,
+              "similarity": 0.983
+            },
+            {
+              "afternoonSecond": 563,
+              "morningSecond": 571.4,
+              "similarity": 0.975
+            },
+            {
+              "afternoonSecond": 571,
+              "morningSecond": 579.4,
+              "similarity": 0.982
+            },
+            {
+              "afternoonSecond": 589,
+              "morningSecond": 606.0,
+              "similarity": 0.689
+            },
+            {
+              "afternoonSecond": 597,
+              "morningSecond": 614.0,
+              "similarity": 0.67
+            }
+          ]
+        },
+        {
+          "name": "Petr Sokol",
+          "introducedAs": "předseda výboru pro evropské záležitosti Poslanecké sněmovny, ODS",
+          "appearance": "excerpt",
+          "introCue": [
+            613,
+            627
+          ],
+          "exitCue": [
+            681,
+            690
+          ],
+          "morningMatches": [
+            {
+              "afternoonSecond": 631,
+              "morningSecond": 673.9,
+              "similarity": 0.914
+            },
+            {
+              "afternoonSecond": 639,
+              "morningSecond": 681.9,
+              "similarity": 0.906
+            },
+            {
+              "afternoonSecond": 653,
+              "morningSecond": 699.0,
+              "similarity": 0.679
+            },
+            {
+              "afternoonSecond": 661,
+              "morningSecond": 707.0,
+              "similarity": 0.646
+            },
+            {
+              "afternoonSecond": 669,
+              "morningSecond": 715.0,
+              "similarity": 0.635
+            }
+          ]
+        },
+        {
+          "name": "Ondřej Houska",
+          "introducedAs": "redaktor Hospodářských novin, spoluautor podcastu Bruselský diktát",
+          "appearance": "interview",
+          "introCue": [
+            686,
+            697
+          ],
+          "exitCue": [
+            1068,
+            1080
+          ],
+          "roleSource": "https://hn.cz/autori/ondrej-houska-12937270"
+        },
+        {
+          "name": "Tomáš Havlín",
+          "introducedAs": "zpravodaj ČRo v Berlíně",
+          "appearance": "station_correspondent",
+          "introCue": [
+            1097,
+            1107
+          ],
+          "roleSource": "https://www.irozhlas.cz/tomas-havlin-7551962",
+          "exitCue": [
+            1373,
+            1381
+          ]
+        },
+        {
+          "name": "Tereza Chlubná",
+          "introducedAs": "redaktorka ekonomické redakce ČRo",
+          "appearance": "station_reporter",
+          "introCue": [
+            1441,
+            1446
+          ],
+          "exitCue": [
+            1642,
+            1649
+          ],
+          "roleSource": "https://www.irozhlas.cz/tereza-chlubna-5343735"
+        }
+      ],
+      "appearanceTimebase": "station_hour"
+    },
+    {
+      "show": "Odpolední Plus",
+      "slotId": 21383981,
+      "scheduledStart": "2026-11-27T15:10:00+01:00",
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/15.mp3",
+        "sha256": "03ebe699fa87a1ea5d6c9e8824fbf860e9cc2e9d784ca4eb5f57df064c092fe8"
+      },
+      "appearances": [
+        {
+          "name": "Libor Dvořák",
+          "introducedAs": "komentátor ČRo pro Rusko a postsovětský prostor",
+          "appearance": "station_commentary",
+          "introCue": [
+            523,
+            536
+          ],
+          "exitCue": [
+            731,
+            742
+          ],
+          "roleSource": "https://informace.rozhlas.cz/libor-dvorak-5003286"
+        },
+        {
+          "name": "Jiří Šedivý",
+          "introducedAs": "bezpečnostní expert CEVRO Univerzity, bývalý náčelník Generálního štábu AČR",
+          "appearance": "interview",
+          "introCue": [
+            739,
+            757
+          ],
+          "exitCue": [
+            1053,
+            1067
+          ],
+          "roleSource": "https://www.cevro.cz/kontakty-koho-u-nas-potkate/"
+        },
+        {
+          "name": "Martin Balucha",
+          "introducedAs": "redaktor zahraniční redakce ČRo",
+          "appearance": "station_reporter",
+          "introCue": [
+            1263,
+            1270
+          ],
+          "exitCue": [
+            1625,
+            1630
+          ],
+          "roleSource": "https://informace.rozhlas.cz/martin-balucha-5343516"
+        },
+        {
+          "name": "Jiří Kordík",
+          "introducedAs": "redaktor zahraniční redakce ČRo",
+          "appearance": "station_reporter",
+          "introCue": [
+            1653,
+            1660
+          ],
+          "exitCue": [
+            1872,
+            1879
+          ],
+          "roleSource": "https://radiozurnal.rozhlas.cz/jiri-kordik-5981993",
+          "appearanceNote": "Po rozloučení předává moderátorka slovo zprávám. Konec tohoto vstupu leží přibližně 79 sekund po plánovaném konci Odpoledního Plusu."
+        }
+      ],
+      "appearanceTimebase": "station_hour"
+    },
+    {
+      "show": "Odpolední Plus",
+      "slotId": 21383987,
+      "scheduledStart": "2026-11-27T16:10:00+01:00",
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/16.mp3",
+        "sha256": "e20b132f4d79014deff962afdd835e642d7e304e9c6515c49a8bf0dce5d7ac2d"
+      },
+      "appearances": [
+        {
+          "name": "Petr Hartman",
+          "introducedAs": "komentátor Českého rozhlasu",
+          "appearance": "station_commentary",
+          "introCue": [
+            500,
+            512
+          ],
+          "exitCue": [
+            962,
+            973
+          ],
+          "roleSource": "https://plus.rozhlas.cz/poslechnete-si-vsechny-uterni-komentare-s-petrem-hartmanem-9658514"
+        },
+        {
+          "name": "Jana Karasová",
+          "introducedAs": "blízkovýchodní zpravodajka ČRo",
+          "appearance": "station_correspondent",
+          "introCue": [
+            1000,
+            1014
+          ],
+          "roleSource": "https://www.irozhlas.cz/jana-karasova-8143996",
+          "exitCue": [
+            1285,
+            1294
+          ]
+        },
+        {
+          "name": "Ivan Malý",
+          "introducedAs": "autor knižního tipu v rubrice Kniha dne",
+          "appearance": "station_book_review",
+          "introCue": [
+            1447,
+            1454
+          ],
+          "exitCue": [
+            1709,
+            1722
+          ],
+          "roleSource": "https://www.mujrozhlas.cz/kniha-dne/karel-osoha-ondrej-kavalir-na-dosah-labyrint",
+          "archiveMatch": {
+            "source": "https://www.mujrozhlas.cz/rapi/view/episode/45935c5e-fc62-3b03-b446-d4925bc12672",
+            "slotId": 21383988,
+            "scheduledStart": "2026-11-27T16:20:00+01:00",
+            "recording": {
+              "url": "https://croaod.cz/download/7173fd0e-b117-4179-bfda-616b219f1f24.mp3",
+              "sha256": "f942d4fe3b9ce78f1b9a11168ad17f78b97edbb0a027fd4457aebeeaab22a87c"
+            },
+            "audioMatch": {
+              "windowSeconds": 8,
+              "threshold": 0.6,
+              "probes": 39,
+              "matchedProbes": 39,
+              "intervals": [
+                {
+                  "referenceStart": 0,
+                  "referenceEnd": 308,
+                  "aircheckStart": 1412.7,
+                  "aircheckEnd": 1720.7,
+                  "offsetSeconds": 1412.7,
+                  "probes": 39,
+                  "minSimilarity": 0.836
+                }
+              ]
+            },
+            "differentHourControl": {
+              "aircheck": {
+                "url": "https://croaod.cz/download/audiolog/plus/2026/11/27/15.mp3",
+                "sha256": "03ebe699fa87a1ea5d6c9e8824fbf860e9cc2e9d784ca4eb5f57df064c092fe8"
+              },
+              "audioMatch": {
+                "windowSeconds": 8,
+                "threshold": 0.6,
+                "probes": 39,
+                "matchedProbes": 1,
+                "intervals": [
+                  {
+                    "referenceStart": 0,
+                    "referenceEnd": 8,
+                    "aircheckStart": 1232.4,
+                    "aircheckEnd": 1240.4,
+                    "offsetSeconds": 1232.4,
+                    "probes": 1,
+                    "minSimilarity": 0.796
+                  }
+                ]
+              }
+            },
+            "method": "Samostatný soubor rubriky vůči hodině uvedené v tomto bloku a vůči kontrolní 15. hodině. scripts/compare_audio.py --scan --summary-json 0.6. Polootevřené intervaly jsou v sekundách od začátku zvukových souborů."
+          }
+        },
+        {
+          "name": "Adéla Burešová",
+          "introducedAs": "reportérka ČRo ve Sněmovně",
+          "appearance": "station_correspondent",
+          "introCue": [
+            2025,
+            2036
+          ],
+          "exitCue": [
+            2230,
+            2239
+          ],
+          "roleSource": "https://www.irozhlas.cz/adela-buresova-8174071"
+        },
+        {
+          "name": "Kryscina Šyjanok",
+          "introducedAs": "Kancelář demokratických sil Běloruska v Česku, zástupkyně Svjatlany Cichanouské",
+          "appearance": "interview",
+          "introCue": [
+            2271,
+            2292
+          ],
+          "roleSource": "https://plus.rozhlas.cz/belorusove-ukazali-ze-se-chteji-rezimu-zbavit-v-rusku-se-o-volby-ani-nepokusili-9623166",
+          "exitCue": [
+            2736,
+            2755
+          ]
+        },
+        {
+          "name": "Bára Vránová",
+          "introducedAs": "zpravodajka ČRo na Slovensku",
+          "appearance": "station_correspondent",
+          "introCue": [
+            3070,
+            3076
+          ],
+          "exitCue": [
+            3277,
+            3284
+          ],
+          "roleSource": "https://www.irozhlas.cz/node/8973915"
+        }
+      ],
+      "appearanceTimebase": "station_hour"
+    }
+  ]
+}

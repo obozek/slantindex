@@ -1,0 +1,322 @@
+# Podklady za 29. října až 27. listopadu 2026
+
+Denní program ČRo Plus obsahuje 2 594 položek ve 30 pražských dnech. [Katalog nahrávek](../data/research/broadcasts/) spojuje 430 různých dílů s 1 016 termíny. U 195 dílů a 502 termínů evidujeme externího hosta či komentátora. Ve 20 pořadech jde celkem o 216 různých lidí a 12 720,73 odhadovaných minut. Čas v pořadu s nedoloženým složením panelu či délkou příspěvku zůstává nepřidělený.
+
+| Ukazatel | Ekonomická osa | Kulturní osa |
+| --- | ---: | ---: |
+| Schválené minuty | 0 | 0 |
+| Minuty s použitelným návrhem | 1 336,5 | 1 281,17 |
+| Různí hosté s návrhem | 30 | 27 |
+| Vystoupení s návrhem v ověřených premiérách | 34 | 31 |
+| Podíl minut s návrhem | 10,51 % | 10,07 % |
+| Do hranice 60 % při schválení návrhů zbývá minut | 6 295,94 | 6 351,27 |
+
+Publikační hranice je 7 632,44 minut na osu. Doložená příslušnost k organizaci připadá na 6 325,67 externích minut. I kdyby všechny uvedené instituce získaly skóre, chybělo by 1 306,77 minut. Výsledek nelze dopočítat přiřazením nuly dosud nezařazeným lidem. Nula vyžaduje doložený středový postoj.
+
+Z 502 termínů s externí účastí má 498 přidělenou kladnou minutáž. V premiéře pořadu *Peníze a vliv* 24. listopadu v 11:10 je doložen jeden host. Délka jeho příspěvku zůstala neurčená. Opravený soupis proto u názvu *Peníze a vliv Jany Klímové* uvádí sedm termínů s externí účastí. Osmý termín tohoto názvu je spárovaný s nahrávkou a do počtu externích vystoupení nevstoupil. [Denní program ČRo](https://api.rozhlas.cz/data/v2/schedule/day/2026/11/24/plus.json) · [Nahrávka](https://www.mujrozhlas.cz/rapi/view/episode/55164918-248b-3061-bad5-8bc1e424a71a)
+
+Kulatý stůl 9. listopadu měl tři účastníky. V padesátiminutovém termínu dostává každý 16 minut a 40 sekund. SPD a Motoristé pozvání odmítli a za tento díl mají nulu výskytů. [Seznam hostů přímo u vysílatele](https://radiozurnal.rozhlas.cz/jak-vypada-nova-koncepce-armady-a-kolik-penez-melo-jit-na-obranu-poslechnete-si-9655409)
+
+[Termíny, minuty a oba zdrojové odkazy](../data/research/airtime/2026-11-27.csv) · [Součty podle pořadu a organizace](../data/research/windows/2026-11-27.json) · [Zastoupení organizací](november-organization-research.md) · [Ověření pořadu PAQ v hodinových nahrávkách](paq-listopad.md) · [Metodika](../METHODOLOGY.md)
+
+## Doklady k rozhovorům a listopadovým reprízám
+
+Všech 70 dílů pořadů *Interview Plus*, *Osobnost Plus* a *Pro a proti* má vedle nahrávky také odkaz na datovanou stránku pořadu, kde ČRo představuje hosty. Dne 4. listopadu Osobnost Plus představila hosta jako ředitele Občanského institutu. Na tři odvysílání rozhovoru v okně připadá dohromady 80 již přidělených minut. [Katalog rozhovorů](../data/research/broadcasts/2026-10-29_2026-11-27.json) · [Představení za Občanský institut](https://plus.rozhlas.cz/trump-jako-chroma-kachna-bude-spis-hyperaktivni-v-zahranicni-politice-9654251)
+
+V repríze *Hovorů* 29. října ve 2:05 popisuje tvůrce projektu *Postapo Praha* vlastní fotografickou práci. ČRo uvádí také jeho zaměstnání v TV Prima. V rozhovoru vystupuje za svůj projekt. Všech 25 minut proto patří externímu hostu bez přiřazené organizace. [Rozhovor o vzniku projektu](https://plus.rozhlas.cz/cele-vzniklo-nahodou-chtel-jsem-si-vystrelit-z-kolegy-vzpomina-tvurce-projektu-9601678) · [Program k termínu 21322190](https://api.rozhlas.cz/data/v2/schedule/day/2026/10/29/plus.json)
+
+ČRo u speciálu *Hovorů* odvysílaného 4. listopadu uvádí moderátora a tři účastníky besedy v Kině Pilotů. Archivní nahrávka trvá 53 minut a 44 sekund, v programu měla prostor 55 minut. Jako odhad používáme délku nahrávky. Na každého účastníka vychází třetina z 3 224 sekund, přibližně 17 minut a 55 sekund včetně otázek. [Nahrávka a obsazení](https://plus.rozhlas.cz/divadlo-jary-cimrmana-zahajuje-60-sezonu-ja-se-tesim-na-kazdy-predstaveni-tvrdi-9652880) · [Termín 4. listopadu](https://api.rozhlas.cz/data/v2/schedule/day/2026/11/04/plus.json)
+
+V cyklu *Rekonstrukce Dálkového výslechu* jsou doložené dva rozhovory. Rozhovor s Karlem Hvížďalou má v archivu 46:51 a byl zařazen do dvou termínů dlouhých 55 a 46 minut. Rozhovor s Edou Kriseovou má 27:01 při 25 minutách v programu. U všech tří termínů evidujeme účast jednoho hosta. Přidělení minut čeká na ověření odvysílané verze. [Hvížďala](https://plus.rozhlas.cz/tri-sta-stran-na-podlaze-karel-hvizdala-o-vzniku-dalkoveho-vyslechu-9640843) · [Kriseová](https://www.mujrozhlas.cz/kosatik-rekonstrukce-dalkoveho-vyslechu/kniha-musi-vyjit-do-tri-dnu-eda-kriseova-o-napinavych-dnech)
+
+Katalog nově pokrývá všech 34 termínů *Vědy Plus*, 18 termínů *Portrétů*, osm termínů *Hlasů paměti*, osm termínů cyklu *Stopy, fakta, tajemství* a pět vysílání pořadu *Nic osobního, prostě byznys*. U dvou běžných termínů *Hovorů* z 18. a 19. listopadu obsahuje program jen obecný popis. Díl zveřejněný 18. listopadu zůstává pro oba termíny kandidátem. [Nové vazby na termíny a nahrávky](../data/research/broadcasts/2026-10-29_2026-11-27_doplneni.json) · [Soupis podle pořadů](../data/research/programy/2026-11-27.csv)
+
+K jednotlivým nahrávkám je připojeno také všech 30 termínů *Radioknihy*. Číslo kapitoly a kniha v popisu programu určují díl i tehdy, když archiv zveřejnil nahrávku až po půlnoci. U 29 večerních termínů připadá datum zveřejnění na následující den. Výjimkou je patnáctá část *Dvanácti dnů*, kterou Plus uvedl 4. listopadu v 00:10 jako reprízu. Četba knihy nepřidává minuty externích rozhovorů. [Všech 30 kapitol s nahrávkami a časy](../data/research/broadcasts/2026-10-29_2026-11-27_radiokniha.json) · [Program 4. listopadu](https://api.rozhlas.cz/data/v2/schedule/day/2026/11/04/plus.json)
+
+## Ověření z veřejné SQLite databáze
+
+Po sestavení webu otevřete `site/dist/slantindex.sqlite`. Pro součet minut, 60% publikační práh a podíl s použitelnými návrhy stačí tyto dotazy.
+
+```sql
+SELECT COUNT(*) AS terminy_s_hostem, SUM(minutes) AS minuty, 0.6 * SUM(minutes) AS prah
+FROM airtime WHERE external_guests > 0;
+SELECT axis, scenario, scored_minutes, scored_guests, first_appearances, coverage, missing_minutes
+FROM research_coverage ORDER BY axis, scenario;
+SELECT name, score FROM axis;
+```
+
+Řádek `includingProposals` ukazuje dopad případného schválení návrhů platných ke vzniku dílů. Veřejný index čte pouze schválené posudky. Sestavení ze zdrojů popisuje [veřejný datový formát](../docs/public-data.md).
+
+Přiřazení organizací lze u opravených termínů ověřit přímo proti odkazu na představení hosta. U prvního termínu vychází jeden host, 25 minut a prázdná organizace. Zbývající tři řádky patří Občanskému institutu a jejich součet je 80 minut.
+
+```sql
+SELECT t.slot_id, t.external_guests, t.minutes, a.organization, r.credit_source
+FROM airtime AS t
+JOIN recording AS r ON r.source = t.recording
+LEFT JOIN affiliation AS a ON a.recording = r.source
+WHERE t.slot_id IN (21322190, 21381491, 21381532, 21381561)
+ORDER BY t.slot_id;
+```
+
+## Hlavní zprávy
+
+Ke všem 45 publicistickým blokům Hlavních zpráv v programu Plusu je přiřazena nahrávka. U každé najdete také stránku Radiožurnálu, kde redakce uvádí hosty a jejich role. Rozhoduje datum a polední či podvečerní vydání. Vydání z 29. října má v podcastovém katalogu další obecnou položku pro tutéž hodinu; v programu ji počítáme jednou. Počet organizací se opírá o představení hostů. V položce s několika po sobě jdoucími rozhovory zůstává délka každého bez ověření hranic nepřidělená. [Všech 45 vazeb mezi termínem, nahrávkou a zdrojem obsazení](../data/research/broadcasts/2026-10-29_2026-11-27_zpravodajstvi.json)
+
+### Koho vysílatel uvedl mezi hosty
+
+V kartách všech 45 vydání uvádí ČRo celkem **140 účastí pod 123 různými jmény**. Ve 40 vydáních redakce vyjmenovala po třech hostech a v pěti po čtyřech. Jde o obsazení podle vysílatele, které zahrnuje také jeho vlastní redaktory. Každá položka `guestCredits` má jméno a kapacitu uvedenou u konkrétního vydání. [Katalog se zdroji obsazení](../data/research/broadcasts/2026-10-29_2026-11-27_zpravodajstvi.json)
+
+Pro sestavení s implementací z PR #2 se z těchto seznamů do `/data.json` přenáší počet `listedGuestCount`. V databázi `/slantindex.sqlite` jej lze ověřit následujícím dotazem. Prázdná hodnota znamená, že seznam pro danou nahrávku chybí.
+
+```sql
+SELECT listed_guest_count, count(*) AS vydani
+FROM recording
+WHERE show = 'Hlavní zprávy – rozhovory a komentáře'
+GROUP BY listed_guest_count;
+```
+
+V poledním vydání z 27. listopadu jsme dohledali představení i rozloučení u všech tří rozhovorů. Časy v tabulce jsou poslechová okna v samostatném souboru ČRo. Přesun do hodinové nahrávky Plusu má ve všech 149 osmivteřinových sondách stejný posun +607,9 sekundy. Nejnižší podobnost byla 0,915.
+
+| Host | Kde začít hledat představení | Kde začít hledat rozloučení |
+| --- | --- | --- |
+| Leo Steiner, dotační expert | 1:20–1:32 | 6:54–7:11 |
+| Filip Křenek, analytik EUROPEUM | 8:22–8:33 | 15:04–15:18 |
+| Jan Šůra, vedoucí právního oddělení dTestu | 15:36–15:47 | 19:23–19:35 |
+
+### Představení a rozloučení v devíti dalších poledních vydáních
+
+V nahrávkách z 18.–26. listopadu jsme dohledali představení a rozloučení ve 28 rozhovorech. Všechny tři hosty uvedené na kartě každého vydání jsme našli také ve zvuku. Dne 24. listopadu následuje po rozhovoru s Lubošem Krečem ještě Václav Kopta, kterého se moderátorka ptala na koncert k poctě Hany Zagorové. V pořadu vystupoval jako textař a moderátor koncertu. [Obsazení na kartě ČRo](https://radiozurnal.rozhlas.cz/obrana-vychodni-hranice-nato-satelit-s-jadernou-nalozi-navrat-jensena-huanga-9658616) · [Program koncertu](https://informace.rozhlas.cz/program-do-konce-roku-2026-vyrazne-osobnosti-audioserie-kulturni-udalosti-i-9622831)
+
+Rozhovory zahrnují také vstupy redakce. Petr Hartman vystupoval jako komentátor, Martin Dorazín jako zpravodaj a Jana Klímová a Viktor Daněk jako analytici ČRo. U Jakuba Dopierally se text karty a mluvené představení rozcházejí v názvu pracoviště na Univerzitě Karlově. Zdrojový soubor zachovává oba údaje.
+
+Při porovnání s poledními hodinami Plusu prošlo 1 334 z 1 338 osmivteřinových sond prahem podobnosti 0,45. Stejné nahrávky a sondy jsme porovnali také s následujícím dnem. Prahem prošly tři sondy, pokaždé jen prvních osm sekund pořadu. Přesný rozsah zvukové shody a mezery jsou uložené u každého vydání. Souvislost hlasu mezi sondami sama neurčuje totožnost hosta. [Zvukové soubory, SHA-256 a poslechová okna](../data/research/airtime/hlavni-zpravy-poledne-2026-11.json)
+
+Vezmeme-li u každého rozhovoru čas od konce okna představení do začátku okna rozloučení a ponecháme jen sekundy potvrzené shodou s hodinovým záznamem Plusu, vychází pro devět vydání **2 h 29 min 12 s**. Na 23 rozhovorů s externími hosty připadá 2 h 2 min 47 s, na čtyři rozhovory s analytiky, komentátorem a zpravodajem ČRo 23 min 25 s. Tři minuty patří rozhovoru s moderátorem koncertu. Do měsíčních externích minut tento samostatný výsledek zatím nevstupuje.
+
+Pro opakování porovnání stáhněte `recording.url` a `aircheck.url` konkrétního bloku a spusťte `python3 scripts/compare_audio.py vydani.mp3 hodina.mp3 --scan --summary-json 0.45` z PR #2. Pole `introCue` a `exitCue` určují, kde v samostatné nahrávce hledat začátek a konec příspěvku. Rozmezí zahrnují i hlas moderátora.
+
+### Polední vysílání 16. a 17. listopadu
+
+V pondělí 16. listopadu v rozhovorech odpovídali politolog Lubomír Kopeček, odborník na Blízký východ Břetislav Tureček a předsedkyně potravinové banky Věra Doušová. V úterý 17. listopadu odpovídali reportérka Tereza Hübscherová z Národní třídy, komentátor Petr Hartman, zpravodaj Martin Dorazín a Ondřej Hrab z Centra dokumentárního divadla. Karta vysílatele Hübscherovou mezi hosty neuvádí. Uvádí naopak Kateřinu Havlíkovou, jejíž reportáž z Varšavy předchází rozhovoru s Hrabem. V archivu lze slyšet její uvedení v čase 14:57–15:04 a podpis v čase 16:45–16:50. [Vydání ze 16. listopadu](https://radiozurnal.rozhlas.cz/demonstrace-na-letne-babis-v-izraeli-potravinova-sbirka-9656857) · [Vydání ze 17. listopadu](https://radiozurnal.rozhlas.cz/vyroci-17-listopadu-poskozeni-krymskeho-mostu-predstaveni-researching-havel-9657083)
+
+V obou vysíláních se s hodinovým zvukem shodlo všech 301 osmivteřinových sond při prahu 0,6. V kontrolní hodině z 18. listopadu neprošla žádná. Od konce okna představení do začátku okna rozloučení pokrývá sedm rozhovorů 32 min 15 s, z toho 19 min 49 s ve čtyřech rozhovorech s externími hosty a 12 min 26 s ve třech rozhovorech s redakcí. Tyto intervaly zahrnují otázky i vložené citace. [Poslechová okna, role, nahrávky a kontroly](../data/research/airtime/hlavni-zpravy-poledne-2026-11-16_17.json)
+
+### První tři ověřená podvečerní vydání
+
+V podvečerních Hlavních zprávách z 25.–27. listopadu odpovídalo deset hostů v samostatných rozhovorech. Všech 439 osmivteřinových sond z těchto tří archivních vydání našlo shodu s hodinou Plusu od 18:00 při prahu 0,55. V kontrolní 18. hodině z jiného dne neprošla žádná. Od konce představení do začátku rozloučení vychází dohromady **48 min 28 s** včetně otázek.
+
+| Datum | Hosté v pořadí vysílání | Součet vnitřních intervalů |
+| --- | --- | ---: |
+| 25. 11. | Aleš Juchelka, Ondřej Knotek, Tomáš Nahodil | 16:02 |
+| 26. 11. | Petra Sýkorová, Jan Rýdl, Filip Rožánek, Štěpán Filípek | 15:41 |
+| 27. 11. | Tomáš Holub, Jakub Janovský, Jan Růžička | 16:45 |
+
+[Poslechová okna, role podle vysílatele a ověření v hodinových nahrávkách](../data/research/airtime/hlavni-zpravy-podvecer-2026-11-25_27.json)
+
+Společné sestavení dat a PR #2 poskytuje obě poslechová okna pro **139 rozhovorů ve 45 ze 45 vydání** Hlavních zpráv. U každého vede stránka `/porady/` na představení a rozloučení v samostatném MP3. Shodu se skutečným vysíláním uchovávají soubory měření níže.
+
+### Rozšíření zvukové kontroly
+
+K prvním 15 vydáním přibylo 30 vydání a 91 rozhovorů. Do jejich vnitřních úseků připadá **8 h 7 min 51 s** prokazatelně shodných s hodinou Plusu. Čas zahrnuje otázky moderátora. Mezery ve zvukové shodě a doložené vložené nahrávky se odečítají. Společný rozhovor se počítá jednou. Osobní řečnický čas by vyžadoval hranice jednotlivých replik.
+
+| Zdroj poslechových oken | Vydání | Rozhovory | Ověřený čas (min:s) | Shodné sondy / všechny | Shody proti jiné hodině stejného času |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [2026-10-29 až 2026-11-02](../data/research/airtime/hlavni-zpravy-2026-10-29_11-02.json) | 7 | 22 | 112:18 | 1008/1057 | 0 |
+| [2026-11-04 až 2026-11-08](../data/research/airtime/hlavni-zpravy-2026-11-04_08.json) | 8 | 24 | 136:58 | 1232/1234 | 1 |
+| [2026-11-09 až 2026-11-15](../data/research/airtime/hlavni-zpravy-2026-11-09_15.json) | 11 | 33 | 173:58 | 1595/1649 | 0 |
+| [2026-11-18 až 2026-11-24](../data/research/airtime/hlavni-zpravy-2026-11-18_24.json) | 4 | 12 | 64:37 | 590/591 | 0 |
+
+V poledním vydání z 27. listopadu jsou nyní uloženy i intervaly původních 149 shodných sond. Tři dříve vymezené rozhovory tak lze přepočítat stejným postupem. Souhrn `/summary.json` uvádí `interviewMeasurements.verifiedCoreSeconds` = 43995 pro 139 rozhovorů. Role a délky jsou v `/data.json` pod `broadcasts[].slots[].interviewCues.windows[]` a v SQLite v tabulkách `interview_role` a `interview_measurement`. Tento rozpis je oddělen od schvalované minutáže a skóre.
+
+V poledním vydání 4. listopadu přidal zvuk ke jmenovaným na kartě také amerického mediálního konzultanta Bradyho Clougha. Moderátor jej představuje spolu s Markem Kotenem. Oba vystupují v jedné debatě. V předchozím vstupu Pavla Nováka rozpis vyčleňuje záznam výroku Donalda Trumpa. Archivní MP3 končí rozloučením s účastníky debaty. V hodině Plusu potom následuje rozhovor s hokejovým reportérem Františkem Kunou. Má vlastní odkazy v hodinovém souboru a nezávislou zvukovou kontrolu s hodinou Radiožurnálu. [Karta vydání](https://radiozurnal.rozhlas.cz/volby-v-usa-demokrate-v-kongresu-rusko-a-hokej-9654293) · [Samostatný článek k debatě](https://www.irozhlas.cz/zpravy-svet/demokrati-budou-muset-drit-rika-medialni-expert-republikani-zacnou-hledat-noveho_2611041733_jho)
+
+```sql
+SELECT a.start, r.listed_guest_count, count(c.ordinal) AS rozhovoru_s_obema_okny
+FROM interview_cue c JOIN airing a ON a.id = c.airing
+JOIN recording r ON r.source = a.recording
+GROUP BY a.id ORDER BY a.start;
+```
+
+### Hlasy v Odpoledním Plusu 27. listopadu
+
+Ve třech odpoledních hodinách jsme dohledali patnáct jmenovaných hlasů. Mezi hosty byli redaktor Hospodářských novin Ondřej Houska, bezpečnostní expert Jiří Šedivý a Kryscina Šyjanok z Kanceláře demokratických sil Běloruska v Česku. Deset vystoupení patřilo členům redakce a autorovi knižního tipu. U každého je k dispozici čas představení v původním zvuku.
+
+Radek Vondráček (ANO) a Petr Sokol (ODS) byli hosty Ranního Plusu. Ve 14. hodině odvysílala moderátorka vybrané části jejich ranních odpovědí před rozhovorem s Ondřejem Houskou. U každého politika bylo ověřeno pět vzájemně se nepřekrývajících osmivteřinových vzorků shodných s ranní hodinou. Prokazují tedy nejméně 40 sekund převzatého zvuku na osobu. Oba sestřihy mají více časových posunů. V původní ranní hodině jsme dohledali společné rozloučení v čase 20:18–20:37. Od konce představení druhého hosta do začátku rozloučení trvá společná diskuse 11 minut včetně otázek. Rozdělení jednotlivých replik mezi hosty zůstává otevřené.
+
+V odpoledních hodinách jsou nově dohledaná obě poslechová okna u pěti redakčních vstupů. V časech od začátku jednotlivých hodin je lze přehrát přímo ze zdrojového zvuku.
+
+| Hodina | Kdo vystoupil | Představení | Rozloučení |
+| --- | --- | --- | --- |
+| 14 | Tereza Chlubná, ekonomická redakce | 24:01–24:06 | 27:22–27:29 |
+| 15 | Martin Balucha, zahraniční redakce | 21:03–21:10 | 27:05–27:10 |
+| 15 | Jiří Kordík, zahraniční redakce | 27:33–27:40 | 31:12–31:19 |
+| 16 | Ivan Malý, knižní tip | 24:07–24:14 | 28:29–28:42 |
+| 16 | Bára Vránová, zpravodajka na Slovensku | 51:10–51:16 | 54:37–54:44 |
+
+Zvuk také dokládá konce tří dříve identifikovaných vstupů. Tomáš Havlín se ve 14. hodině loučí v čase 22:53–23:01, Jana Karasová v 16. hodině v čase 21:25–21:34 a Kryscina Šyjanok v čase 45:36–45:55. Rozhovor s Jiřím Kordíkem končí v 15:31 podle hodinové nahrávky. Rozpis uváděl konec magazínu v 15:30.
+
+Rubrika Kniha dne má v programu vlastní termín v 16:20 uvnitř Odpoledního Plusu. V hodinovém zvuku se u všech 39 sond samostatného klipu shodl posun +1 412,7 s, což dokládá vysílání v 16:23:32,7–16:28:40,7. V kontrolní 15. hodině prošla jediná úvodní sonda. Těchto 5 min 8 s zahrnuje celý ověřený úsek rubriky. V měsíčním součtu externích minut se rubrika samostatně nepřičítá. [Samostatná rubrika ČRo](https://www.mujrozhlas.cz/kniha-dne/karel-osoha-ondrej-kavalir-na-dosah-labyrint)
+
+[Zdroje nahrávek, kontrolní součty, poslechová okna a shodné vzorky](../data/research/airtime/plus-hoste-2026-11-27.json). Představení a rozloučení byla vyhledána strojovým přepisem českého zvuku. Jména a role lze ověřit v uvedených úsecích. Pro zopakování porovnání Radka Vondráčka spusťte po stažení obou hodin `python3 scripts/compare_audio.py 14.mp3 08.mp3 --anchors 555 563 571 589 597`. Žádná z těchto časových kontrol sama nemění skóre ani dosud započtené externí minuty.
+
+## Komentáře a další dokumentované pořady
+
+U Názorů a argumentů se podařilo přiřadit nahrávku ke všem 133 termínům. Jde o 30 různých vydání. Do začátku okna spadají i dvě noční reprízy z 28. října. K vydání jsme připojili opakování se shodnou programovou anotací až do dalšího nového dílu. Kde se během víkendu opakuje stejné obecné znění, rozlišuje vydání datum nové relace, moderátor a pořadí repríz. U deseti vydání z 18.–27. listopadu je nově 51 odkazů na 50 samostatných nahrávek komentářů a glos. Jeden komentář zazněl v popisu dvou vydání. Zdrojem párování je výslovně uvedené téma ve skladbě vydání a odpovídající nahrávka v archivu. Archivní délky souborů jsou v sekundách v tabulce `clip`. Za samostatný díl nepočítáme každý úryvek, který má ČRo ve svém podcastovém kanálu. Bez ověřených délek jednotlivých komentářů ani redakčních rolí se celé vydání nepřipisuje jedné osobě.
+
+Stejný katalog zahrnuje také všechna čtyři týdenní vydání Týdne Plus a Světa ve 20 minutách a šest očíslovaných dílů rozhlasové dokumentární série. [Vydání, termíny a nahrávky](../data/research/broadcasts/2026-10-29_2026-11-27_publicistika.json)
+
+Profily PAQ Research, Centra veřejných financí a IDEA odkazují na společně vydanou daňovou reformu. Doložené účasti každé ze tří institucí se počítají zvlášť. Díl Hlavních zpráv z 27. listopadu představuje hosta konkrétně za Centrum veřejných financí při IES FSV UK. Případný postoj centra proto nepřevádíme na celou univerzitu. [Společná publikace](https://idea.cerge-ei.cz/zpravy/chytrejsi-dane-navrh-reformy-pro-odolne-a-prosperujici-cesko) · [Obsazení vysílání](https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620)
+
+## Zvukové hranice komentářů v Názorech a argumentech
+
+U všech 51 vazeb z 18.–27. listopadu jsme našli souvislý úsek samostatného komentáře zároveň v archivním vydání pořadu a v poledním hodinovém záznamu Plusu. Sjednocení ověřených intervalů uvnitř každé hodiny dává **3 h 10 min 4,1 s** za deset vysílání. Výsledek měří zvukovou shodu včetně případných znělek a úvodů. U komentáře Terezy Zavadilové o hodnotě technologické společnosti jsme 18. listopadu doložili 210 sekund a 21. listopadu 162 sekund. Rozdíl vyjadřuje rozsah potvrzené shody. Příčinu zbývající mezery měření samo neurčuje.
+
+| Doložená role autora | Příspěvky v deseti vysíláních | Ověřený úsek v hodinových nahrávkách |
+| --- | ---: | ---: |
+| Externí komentátor či komentátorka | 4 | 14 min 19 s |
+| Komentář pracovníka nebo pracovnice stanice | 14 | 50 min 31,7 s |
+| Vztah k redakci zůstává otevřený | 33 | 2 h 5 min 13,4 s |
+
+Nahrávky uvádějí celkem 32 různých autorů. U deseti je doložený vztah k redakci. U všech deseti vydání uvádí denní program také moderátora. Například Petr Hartman moderoval 24. listopadu a následující den přispěl vlastním komentářem do vydání Ondřeje Konráda. Uvedené časy se zatím nepřičítají do měsíčního součtu externích hostů. Autor textu a hlas, který jej předčítá, mohou být různí lidé.
+
+Dvě páteční vydání přidala oproti původním 40 vazbám tři další. Dne 20. listopadu jde o komentář Ondřeje Konráda k vedení Senátu a glosu Evy Turnové *La Niña*. Vydání z 27. listopadu uzavírá její glosa *Zprávy z OZ*. Těchto 81 sond prošlo zároveň v archivním vydání a v polední hodině Plusu. Ve vzájemně prohozených pátečních hodinách neprošla žádná. Za obě polední vysílání přibylo 10 min 28,6 s ověřeného zvuku. [Komentář o Senátu](https://plus.rozhlas.cz/ondrej-konrad-senat-sice-neuplny-ale-s-kompletnim-vedenim-9657887) · [La Niña](https://plus.rozhlas.cz/eva-turnova-la-nina-9657732) · [Zprávy z OZ](https://plus.rozhlas.cz/eva-turnova-zpravy-z-oz-9659407)
+
+Dalších osm samostatných nahrávek přidává do poledních vydání 31 min 14 s ověřeného zvuku. Patří mezi ně glosy Ivy Pekárkové a Ondřeje Neffa, komentáře Julie Hrstkové k superdávce a Petra Honzejka k senátním volbám i dva různé příspěvky k 17. listopadu. V souvislých intervalech prošlo 238 z 244 sond současně v samostatném klipu, archivním vydání a v hodině Plusu. V kontrolní polední hodině z 27. listopadu neprošla žádná. U textu Lukáše Jelínka vyšly shody v sobotním vydání z 21. listopadu. Ve středečním vydání z 18. listopadu neprošla ani jedna z jeho třiceti sond. Tam zazněl komentář Petra Hartmana k politikům na Národní třídě.
+
+Na stránce `/porady/` vede odkaz u komentáře přímo k ohlášení ve zvuku celého vydání. JSON obsahuje jeho adresu a SHA-256 v `broadcasts[].creditAudio`, poslechová okna v `clips[].creditCues` a počty příspěvků v `/summary.json` pod `clipCredits`. SQLite ukládá každé okno do tabulky `clip_credit`. Pro počet příspěvků rozlište dvojici vydání a zdroje klipu, protože předčítajícího může moderátor jmenovat dvakrát.
+
+U 50 příspěvků máme poslechové okno, ve kterém moderátor uvádí profesní roli nebo instituci autora. U 19 příspěvků přímo pojmenovává mluvčího. Dne 26. listopadu ohlásil komentář evropského editora Deníku Luboše Palaty a jako předčítajícího uvedl Ladislava Dvořáka (18:12–18:20). Zopakoval to po skončení příspěvku (21:32–21:39). Dne 27. listopadu ohlásil Kamilu Pešekovou jako editorku Českého rozhlasu. Pole `onAirCredit` zachovává konkrétní ohlášení u každého příspěvku. Tabulka výše třídí podle doloženého vztahu **autora** k redakci. [Palatův komentář](https://plus.rozhlas.cz/lubos-palata-europarlament-varuje-babise-ze-si-zpusobem-ruseni-poplatku-vyrabi-9659157)
+
+Dne 27. listopadu se čtyři komentáře i závěrečná glosa potvrdily v obou dalších termínech, v hodinách od 18 a od 23 hodin. Tabulka výše zahrnuje pouze polední vydání. Jako kontrolu jsme původní čtyři klipy hledali v polední hodině předchozího dne. Z celkem 124 sond nepřekročila žádná práh 0,45. Nejvyšší podobnost byla 0,247.
+
+[Intervaly, kredity, zdroje rolí a kontrolní součty 72 zvukových souborů](../data/research/airtime/nazory-a-argumenty-audio-2026-11.json). Pro propojení s veřejnou SQLite odpovídá dvojice `editions[].source` a `clips[].source` sloupcům `clip.recording` a `clip.source`. Časy v polích `clip`, `edition` a `hour` jsou sekundy od začátku příslušného souboru. Mezery mezi intervaly zůstávají otevřené.
+
+Pro zopakování konkrétního měření stáhněte soubor komentáře, archivní vydání a hodinový záznam z polí `audio.url` a `aircheck.url` a ověřte jejich SHA-256. S [verzí porovnávacího nástroje z PR #2](https://github.com/obozek/slantindex/blob/0a236282e77a17d32230aa55b8ccb76863a1423a/scripts/compare_audio.py) spusťte oba příkazy. Například prvních 211 sekund klipu Lídy Rakušanové z 27. listopadu odpovídá intervalu 293,7–504,7 sekundy v archivním vydání a 2331,6–2542,6 sekundy v poledním souboru.
+
+```sh
+python3 scripts/compare_audio.py komentar.mp3 vydani.mp3 --scan
+python3 scripts/compare_audio.py komentar.mp3 hodina.mp3 --scan
+```
+
+### Co zaznělo v reprízách
+
+Všech 35 plánovaných repríz devíti vydání z 18.–26. listopadu jsme porovnali se skutečným vysíláním Plusu. Ve 34 reprízách se potvrdil zvuk u všech dříve doložených komentářů daného vydání. V repríze 22. listopadu v 06:34 prošlo pět ze šesti. U komentáře Ondřeje Soukupa nebyl nalezen odpovídající souvislý úsek. Celkem se potvrdilo **178 ze 179** možných dvojic termín–komentář. Sjednocené průniky s hranicemi komentářů dávají za tyto reprízy **10 h 54 min 34,3 s** na časové ose vydání. Mohou zahrnovat úvod či moderaci. Měsíční součet přidělených externích minut se počítá samostatně.
+
+V devíti kontrolách se stejnou hodinou vysílání a jiným archivním vydáním překonalo práh 21 z 1 751 sond. Žádná kontrola nedosáhla 24 sekund souvislé shody při stabilním posunu. K potvrzení komentáře navíc požadujeme alespoň osm souvislých sekund uvnitř jeho doložených hranic. Výpočet kontroluje identifikátory a úplnost repríz i hranice komentářů proti veřejné SQLite. [Termíny, zdrojové nahrávky, kontrolní součty a výsledky sond](../data/research/airtime/nazory-a-argumenty-reprizy-2026-11.json)
+
+Při sestavení stejného měsíce z PR #2 použijte cestu k datovému adresáři v proměnné `RESEARCH`.
+
+```sh
+python3 scripts/check_commentary_repeats.py --research-dir "$RESEARCH" --sqlite site/dist/slantindex.sqlite "$RESEARCH/airtime/nazory-a-argumenty-reprizy-2026-11.json" --details
+```
+
+### Sváteční vydání 17. listopadu
+
+V poledním vydání moderovaném Petrem Schwarzem jsme ověřili šest samostatných komentářů. U všech zároveň souhlasí zvuk klipu, vydání a hodinové nahrávky Plusu. Z 169 sond prošlo 168. Při hledání ve stejné hodině z 27. listopadu neprošla žádná. V archivním vydání měří sjednocené úseky **22 min 8,9 s** a v poledním hodinovém souboru **22 min 8,8 s**. Dva úseky Palatova komentáře se na časové ose hodiny překrývají o 0,1 s. Jelínkův příspěvek se objevuje také ve vydání z 21. listopadu. Spolu s deseti vydáními popsanými výše tak veřejný katalog obsahuje **57 vazeb na 55 různých klipů v 11 vydáních**. V poledních hodinách těchto 11 vydání jsme ověřili celkem 3 h 32 min 12,9 s. Kontrolní součty všech 55 zvukových souborů klipů, 11 vydání a 11 poledních hodin souhlasí se zveřejněnými hodnotami SHA-256. [Vydání Českého rozhlasu](https://plus.rozhlas.cz/poslechnete-si-vsechny-uterni-komentare-s-petrem-schwarzem-9657009) · [Intervaly, profesní role, kontroly a odkazy na zvuk](../data/research/airtime/nazory-a-argumenty-audio-2026-11-17.json)
+
+U komentáře Karla Hvížďaly se rozcházejí ohlášení a odvysílaný obsah. Moderátor v čase 13:20–13:33 ohlásí humor ve veřejnoprávní televizi a na konci se k tématu vrátí. Od 13:32 však zaznívá text o věznění rodičů Jana Zábrany a o jeho zápiscích. Všech 34 sond odpovídá archivnímu klipu *Rozptýlené části Jana Zábrany*. V katalogu je veden tento klip. Jiřího Leschtinu moderátor uvádí u mikrofonu, Ondřeje Konráda jako komentátora Českého rozhlasu. [Ohlášení a začátek Hvížďalova příspěvku](https://croaod.cz/download/25951461-e90e-48f0-a66f-f31928ab65ff.mp3#t=800,849) · [Samostatná nahrávka](https://plus.rozhlas.cz/karel-hvizdala-rozptylene-casti-jana-zabrany-9657046)
+
+Všech šest komentářů prošlo i ve všech čtyřech plánovaných reprízách, celkem 24 ověřených dvojic termín–příspěvek. Sjednocená shoda uvnitř doložených hranic činí za samotné reprízy **1 h 28 min 35,6 s**. Pro zopakování výpočtu použijte s veřejnou SQLite skript `scripts/check_commentary_repeats.py` a soubor níže. [Čtyři vysílací termíny a měření](../data/research/airtime/nazory-a-argumenty-reprizy-2026-11-17.json)
+
+
+## Rozhovory Ranního Plusu
+
+U devíti klipů z 16.–27. listopadu jsme ověřili účast 14 jmenovaných lidí podle doprovodných článků a popisků přehrávače ČRo. Zvuk každého klipu jsme porovnali s hodinovým záznamem Plusu. Pět klipů s jediným hostem uvedeným v původním soupisu se shoduje s hodinami Plusu po celých doložených 43 minut a 40 sekund. Podrobná kontrola odhalila v těchto klipech šest samostatných rozhovorů s externími hosty. Od konce představení do začátku rozloučení mají dohromady **33 minut a 37 sekund** včetně otázek.
+
+| Datum | Externí host | Od konce okna představení do začátku okna rozloučení |
+| --- | --- | ---: |
+| 16. 11. | Jitka Uhrová | 4:58 |
+| 18. 11. | Radek Špicar | 4:11 |
+| 18. 11. | Daniel Prokop (PAQ Research) | 3:44 |
+| 19. 11. | Petr Smejkal | 7:36 |
+| 26. 11. | Petr Zahradník | 6:39 |
+| 27. 11. | Aleš Kuda | 6:29 |
+
+Před Jitkou Uhrovou vystoupil 16. listopadu redaktor domácího zpravodajství Jan Duchoslav. Dne 18. listopadu vstoupil po Radku Špicarovi do vysílání samostatně Daniel Prokop. Moderátorka ho představila v čase 7:19–7:27 klipu a rozloučila se s ním v čase 11:11–11:24. Hlavní ekonom České bankovní asociace Jaromír Šindel v tomto klipu zazněl v sestřihu. V předchozí hodině jsme dohledali i původní rozhovor s ním. Mezi oběma odvysíláními se shodlo jedenáct nepřekrývajících se osmivteřinových vzorků, celkem 88 sekund zvuku.
+
+V hodinovém záznamu z 18. listopadu navazuje přehled balkánského tisku spolupracovnice ČRo Tey Veselákové. Před rozhovorem s Petrem Smejkalem 19. listopadu se ozval z pražského magistrátu reportér Petr Kastner. Dne 27. listopadu před Alešem Kudou odpovídal ze Španělska zvláštní zpravodaj Pavel Novák. Identitu programu dokládají hlášení stanice a času v hodinových souborech a shoda témat v denním programu. U vstupů po ranních zprávách 16. a 18. listopadu pořad začal podle hlášení již osm minut po celé. Plán udává deset minut po celé. [Jména, role, termíny a poslechová okna](../data/research/airtime/ranni-plus-rozhovory-2026-11.json)
+
+Klip o ODS z 23. listopadu obsahuje střih. V čase 12:48 klipu přeskočí shoda v hodinovém záznamu z 21:04,6 na 33:48,3. U diskusí s více hlasy je třeba ještě doložit rozdělení mezi účastníky. Časy jsou relativní k začátku zvukového souboru. Hranice čtyř stříhaných nebo vícehlasých klipů jsou doložené níže. Měsíční součty zatím tyto podklady nezahrnují.
+
+[Podklady pro všech devět klipů, zdroje, SHA-256 souborů a ověřené intervaly](../data/research/airtime/ranni-plus-audio-2026-11.json). Pro zopakování kontroly posledního rozhovoru stáhněte soubory z polí `clip` a `aircheck` a porovnejte je tímto příkazem. Výsledných 55 sond má posun +740,7 sekundy.
+
+```sh
+python3 scripts/compare_audio.py clip.mp3 aircheck.mp3 --anchors $(seq 0 8 432)
+```
+
+## Jedenáct ranních klipů od 29. října do 13. listopadu
+
+Ve všech jedenácti klipech jsme ověřili představení a rozloučení. V odpovídajících hodinových nahrávkách Plusu se shodlo všech 894 osmivteřinových sond. Při porovnání s jinými dny ve stejnou hodinu prošla jediná sonda z 894, prvních osm sekund klipu z 13. listopadu s ohlášením pořadu. Vnitřní intervaly níže zahrnují otázky moderátorů.
+
+| Typ vstupu | Počet | Ověřený vnitřní čas |
+| --- | ---: | ---: |
+| Rozhovor s jedním externím hostem | 13 | 1:23:49 |
+| Společný rozhovor se dvěma poslanci | 1 | 12:11 |
+| Zpravodajské vstupy Jana Kaliby a Jany Karasové | 2 | 8:15 |
+
+Dne 29. října odpovídaly postupně Jana Murová (ANO) a Lucie Bartošová (ODS). Mezi představením a rozloučením má každý rozhovor 5:27. Po deváté hodině se vrátilo 56 sekund z prvního rozhovoru a 48 sekund z druhého. Dne 2. listopadu naopak hovořili ve společné debatě Ondřej Babka (ANO) a František Talíř (KDU-ČSL). Rozdělení jejích 12:11 mezi poslance zůstává otevřené.
+
+Dne 9. listopadu nejprve informovala z Antalye zpravodajka Jana Karasová. Následoval rozhovor s ministrem životního prostředí Igorem Červeným. V další hodině moderátor uvedl výňatek z předchozího rozhovoru, v němž se potvrdilo 32 sekund zvuku. Dne 11. listopadu byly před vystoupením ekonoma Tomáše Maiera zařazeny ukázky z předchozích samostatných rozhovorů s Martinem Pýchou (Zemědělský svaz ČR, 48 sekund shody) a Jaroslavem Šebkem (Asociace soukromého zemědělství ČR, 32 sekund). V sedmé hodině mají oba původní rozhovory vlastní představení a rozloučení.
+
+V přehledu pořadů jsou klipy pod „Ověřené části vysílání“. V sestavení s PR #2 je obsahuje pole `excerpts` obou JSON exportů a tabulky `excerpt` a `excerpt_segment` v SQLite. Počet celých vydání a schválený měsíční čas se počítají zvlášť. Pro reprodukci stáhněte soubory z `recording.url` a vybraného `airchecks[].url`. Výstup příkazu `python3 scripts/compare_audio.py clip.mp3 hodina.mp3 --scan --summary-json 0.45` obsahuje oba kontrolní součty i všechny intervaly shody. [Prameny, role a časová okna všech jedenácti klipů](../data/research/excerpts/ranni-plus-2026-10-29_11-13.json)
+
+## Osm rozhovorů ze čtyř dalších ranních klipů
+
+Ve čtyřech klipech z 20.–25. listopadu se podařilo oddělit sedm postupných rozhovorů a jednu společnou debatu. S hodinovým vysíláním se mezi koncem představení a začátkem rozloučení shoduje dohromady **54 min 26 s** včetně otázek.
+
+| Datum | Hosté v pořadí vysílání | Potvrzený vnitřní čas |
+| --- | --- | --- |
+| 20. 11. | Jakub Landovský za Ministerstvo obrany, potom Jan Jireš jako odborník CEVRO Univerzity | 6:02 a 5:12 |
+| 23. 11. | Předseda ODS Martin Kupka, člen regionální rady ODS Radim Ivan, potom politoložka Petra Vodová | 5:47, 5:52 a 5:59 |
+| 24. 11. | Filip Medelský za Ministerstvo dopravy, v další hodině Lukáš Týfa z ČVUT | 7:09 a 5:59 |
+| 25. 11. | Náměstek ministryně financí Petr Mach a ekonom Aleš Bělohradský z Centra veřejných financí společně | 12:26 za debatu |
+
+Archivní zvuk z 24. listopadu spojuje dvě různé hodiny. Prvních 488 sekund odpovídá sedmé hodině. Zbývajících 420 sekund se shoduje s osmou hodinou při posunu +1 480,3 s. Oba rozhovory proto vedou z přehledu pořadů do různých zvukových souborů. V kontrolách všech pěti dvojic proti jinému dni ve stejnou hodinu neprošla žádná z 574 sond při prahu 0,45. Počet zahrnuje dvě měření téhož klipu z 24. listopadu.
+
+V deváté hodině se podařilo potvrdit dalších 24 sekund převzatého zvuku z 20. listopadu, 56 sekund z 23. listopadu a 80 sekund z 25. listopadu. Počítají se úseky dlouhé alespoň 24 sekund s neměnným posunem a podobností alespoň 0,55. V klipu z 23. listopadu se po střihu znovu ozve Radim Ivan. Porovnání s jeho předchozím rozhovorem dokládá 24 sekund společného zvuku. Tato rekapitulace předchází představení politoložky. Protože se stejný zvuk ozývá dvakrát, některé sondy při prohledání celé hodiny našly bližší shodu při druhém odvysílání. Samostatná kontrola obou půlhodin potvrdila nepřerušený první výskyt i pokračování po střihu. U společné debaty z 25. listopadu zůstává rozdělení času mezi hosty otevřené.
+
+[Poslechová okna, role, termíny, SHA-256 a výsledky porovnání](../data/research/excerpts/ranni-plus-2026-11-20_25.json). Délku ověřeného jádra pro každý rozhovor lze ze sestavení PR #2 získat tímto dotazem. Jednotlivé úseky na časové ose hodinového záznamu obsahuje tabulka `excerpt_aircheck_interval`.
+
+```sql
+SELECT e.date, s.ordinal, s.kind, s.core_seconds
+FROM excerpt_segment AS s JOIN excerpt AS e ON e.source = s.excerpt
+WHERE e.show = 'Ranní Plus' AND e.date BETWEEN '2026-11-20' AND '2026-11-25'
+ORDER BY e.date, s.ordinal;
+```
+
+### Tři další hlasy v sedmé hodině 25. listopadu
+
+Ještě před společnou rozpočtovou debatou v osmé hodině odvysílal Ranní Plus tři samostatné vstupy. Redaktorka Lucie Špetová nejprve vysvětlovala přesuny v rozpočtu. Po ní odpovídala Věra Jourová k připravované rezoluci Evropského parlamentu a Oldřich Bureš k narušení polského vzdušného prostoru. Všechny tři hlasy lze v hodinovém souboru ověřit podle uvedení i rozloučení.
+
+| Hlas | Čas mezi poslechovými okny | Představení ve vysílání |
+| --- | ---: | --- |
+| Lucie Špetová, domácí redakce ČRo | 2:37 | [07:08:30](https://croaod.cz/download/audiolog/plus/2026/11/25/07.mp3#t=510,518) |
+| Věra Jourová, poradkyně prezidenta a bývalá místopředsedkyně Evropské komise | 5:24 | [07:12:05](https://croaod.cz/download/audiolog/plus/2026/11/25/07.mp3#t=725,738) |
+| Oldřich Bureš, Centrum bezpečnostních studií Metropolitní univerzity Praha | 4:39 | [07:18:30](https://croaod.cz/download/audiolog/plus/2026/11/25/07.mp3#t=1110,1126) |
+
+V podvečerních Hlavních zprávách se moderátor v čase 10:07–10:23 archivní nahrávky na ranní výrok Věry Jourové odvolává v otázce Ondřeji Knotkovi. Rozhovor s Jourovou je doložen v ranní hodině. [Termín, role, poslechová okna a kontrolní součet](../data/research/airtime/plus-hoste-2026-11-25.json)
+
+### Odpolední Plus 8. listopadu a Ranní Plus 26. listopadu
+
+Nedělní rozhovor s Miroslavou Paškovou, předsedkyní spolku Vlčí máky, zveřejnil iROZHLAS v úterý 10. listopadu. V programu 8. listopadu je téma uvedeno v bloku od 15:07. Všech 66 sond z archivního MP3 se shoduje se zvukem nedělní 15. hodiny při posunu +364,7 s. Z pondělní kontroly vychází jediná shoda v úvodní znělce. Vnitřní úsek rozhovoru trvá 7:56 včetně otázek. Je dostupný v obou JSON exportech a v SQLite v tabulce `excerpt_segment`. [Článek s nahrávkou](https://www.irozhlas.cz/zpravy-domov/veterani-vzpominka-pomoc-spolek-vlci-mak_2611100820_elev) · [Termín, otisky obou nahrávek a měření](../data/research/excerpts/odpoledni-plus-2026-11-08.json)
+
+V první půlhodině Ranního Plusu z 26. listopadu mají vlastní představení a závěr bruselská zpravodajka Zdeňka Trachtová (rozpočet EU), Jarolím Antal z Centra evropských studií VŠE (americká cla) a Martin Zrzavecký z ČHMÚ (podzemní voda). Ohlášení dalšího rozhovoru s Petrem Zahradníkem následuje po vstupu Trachtové. Zahradník vystoupil až po půl osmé. [Představení Trachtové](https://croaod.cz/download/audiolog/plus/2026/11/26/07.mp3#t=527,535) · [Antal](https://croaod.cz/download/audiolog/plus/2026/11/26/07.mp3#t=895,907) · [Zrzavecký](https://croaod.cz/download/audiolog/plus/2026/11/26/07.mp3#t=1254,1266) · [Role, závěrečná okna a zdrojové hodiny](../data/research/airtime/ranni-plus-rozhovory-2026-11.json)
+
+### Ranní Plus 2. listopadu a nedělní vysílání 8. listopadu
+
+V termínech Ranního Plusu od 06:10, 06:34 a 07:10 jsme u **11 příspěvků** dohledali začátek, závěr i roli. V 7. hodině po sobě následovaly informace domácí redakce o koncepci armády, rozhovor s bývalým náčelníkem generálního štábu Jiřím Šedivým a vstup zpravodajky Jany Karasové. V 6. hodině vystoupila mimo jiné Jana Ciglerová z Miami a autorský výběr z českého tisku připravil Michael Rozsypal. U tří vstupů domácí redakce uvádíme roli a poslechová okna. Spolehlivý zápis jména chybí. [Termíny, hodiny, role a poslechová okna](../data/research/airtime/plus-hoste-2026-11-02.json)
+
+Část o projektu Škola tančí je sestřihem rozhovoru s Evou Papánkovou z Reparátu. Z 25 osmivteřinových sond v ranní hodině se 23 shoduje s původním pořadem, tedy 184 sekund. V čase 16:34 od začátku hodinového souboru přeskočí začátek odpovídajícího úseku na 15:07 Reparátu, zatímco předchozí shoda končila v jeho 12:07. V reportáži Veroniky Bartes Vohralíkové z Vícenic se s archivním klipem shoduje 15 ze 17 sond ve třech intervalech o celkové délce 113 sekund. V kontrolní 7. hodině obě porovnání vyšla bez shody. [Reparát](https://plus.rozhlas.cz/zatancit-si-v-matematice-kultura-a-umeni-muze-pomahat-ucit-i-snizit-napeti-ve-9653898) · [Reportáž z Vícenic](https://www.irozhlas.cz/zpravy-domov/rozsirovani-sberneho-dvora-ve-vicenicich-odmitlo-120-mistnich-vadi-jim-provoz_2611021300_zfr)
+
+Ve čtyřech nedělních blocích Odpoledního Plusu od 15:07, 16:07, 17:05 a 18:10 jsme vymezili dalších **14 příspěvků** přímo v hodinách stanice. Patří k nim reportérské vstupy, reportáže, rozhovor s historikem Jaroslavem Šebkem, rozbor izraelského povolebního jednání analytikem Milanem Slezákem a rozhovor s politologem Lukášem Linkem. Jaromír Marek z Londýna a Tomáš Havlín z Berlína dokončili své vstupy až po plánované půlhodině. Poslechová okna zahrnují skutečné rozloučení. [Jména, role, termíny a zvukové zdroje](../data/research/airtime/plus-hoste-2026-11-08.json)
+
+Vedle těchto 14 příspěvků máme samostatné archivní klipy dvou dalších rozhovorů v týchž hodinách. K Miroslavě Paškové přibyl Ondřej Klípa z Institutu mezinárodních studií FSV UK. Všech 39 sond z Klípova klipu se shoduje s nahrávkou od 18 hodin, v odpovídající pondělní hodině žádná. Od konce představení do začátku rozloučení je doloženo 4:30 včetně otázek. Součet obou samostatných rozhovorů je 12:26. [Článek s klipem](https://www.irozhlas.cz/zpravy-svet/utok-v-krakove-se-podoba-strelbe-na-filozoficke-fakulte-spis-nez-breivikovi_2611082027_bod) · [Zdrojové klipy a přesné výsledky](../data/research/excerpts/odpoledni-plus-2026-11-08.json)
+
+Veřejný export ze sestavení PR #2 uchovává doložené hranice přímo z hodin stanice v `stationCues`. V SQLite lze rozlišit obě hodiny ranního programu i různé termíny uvnitř jedné hodiny podle `slot_id`. Tyto nálezy se nezapočítávají do přidělených minut ani politického skóre.
+
+```sql
+SELECT h.show, h.start, c.kind, c.intro_start, c.intro_end, c.exit_start, c.exit_end
+FROM station_hour AS h JOIN station_cue AS c USING (slot_id)
+WHERE substr(h.start, 1, 10) IN ('2026-11-02', '2026-11-08')
+ORDER BY h.start, c.ordinal;
+```

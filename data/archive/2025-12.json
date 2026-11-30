@@ -1,0 +1,312 @@
+{
+  "2025-12-01": {
+    "counts": [
+      86,
+      22,
+      0,
+      22,
+      83662
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/01/plus.json"
+  },
+  "2025-12-02": {
+    "counts": [
+      87,
+      22,
+      0,
+      20,
+      82993
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/02/plus.json"
+  },
+  "2025-12-03": {
+    "counts": [
+      85,
+      22,
+      0,
+      19,
+      83183
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/03/plus.json"
+  },
+  "2025-12-04": {
+    "counts": [
+      86,
+      23,
+      0,
+      19,
+      83814
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/04/plus.json"
+  },
+  "2025-12-05": {
+    "counts": [
+      85,
+      24,
+      0,
+      18,
+      83054
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/05/plus.json"
+  },
+  "2025-12-06": {
+    "counts": [
+      87,
+      28,
+      0,
+      21,
+      83438
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/06/plus.json"
+  },
+  "2025-12-07": {
+    "counts": [
+      88,
+      31,
+      0,
+      26,
+      84321
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/07/plus.json"
+  },
+  "2025-12-08": {
+    "counts": [
+      86,
+      22,
+      0,
+      23,
+      83609
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/08/plus.json"
+  },
+  "2025-12-09": {
+    "counts": [
+      86,
+      24,
+      0,
+      20,
+      83685
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/09/plus.json"
+  },
+  "2025-12-10": {
+    "counts": [
+      85,
+      25,
+      0,
+      19,
+      83087
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/10/plus.json"
+  },
+  "2025-12-11": {
+    "counts": [
+      87,
+      23,
+      0,
+      20,
+      83816
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/11/plus.json"
+  },
+  "2025-12-12": {
+    "counts": [
+      87,
+      24,
+      0,
+      20,
+      82842
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/12/plus.json"
+  },
+  "2025-12-13": {
+    "counts": [
+      81,
+      27,
+      0,
+      17,
+      83009
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/13/plus.json"
+  },
+  "2025-12-14": {
+    "counts": [
+      87,
+      30,
+      0,
+      24,
+      83853
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/14/plus.json"
+  },
+  "2025-12-15": {
+    "counts": [
+      85,
+      22,
+      0,
+      21,
+      83001
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/15/plus.json"
+  },
+  "2025-12-16": {
+    "counts": [
+      87,
+      25,
+      0,
+      20,
+      82639
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/16/plus.json"
+  },
+  "2025-12-17": {
+    "counts": [
+      85,
+      24,
+      0,
+      19,
+      82742
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/17/plus.json"
+  },
+  "2025-12-18": {
+    "counts": [
+      86,
+      25,
+      0,
+      19,
+      83102
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/18/plus.json"
+  },
+  "2025-12-19": {
+    "counts": [
+      87,
+      25,
+      0,
+      20,
+      82798
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/19/plus.json"
+  },
+  "2025-12-20": {
+    "counts": [
+      85,
+      29,
+      0,
+      19,
+      83547
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/20/plus.json"
+  },
+  "2025-12-21": {
+    "counts": [
+      87,
+      35,
+      0,
+      23,
+      83699
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/21/plus.json"
+  },
+  "2025-12-22": {
+    "counts": [
+      86,
+      23,
+      0,
+      24,
+      83562
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/22/plus.json"
+  },
+  "2025-12-23": {
+    "counts": [
+      87,
+      24,
+      0,
+      20,
+      82448
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/23/plus.json"
+  },
+  "2025-12-24": {
+    "counts": [
+      74,
+      33,
+      0,
+      18,
+      83245
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/24/plus.json"
+  },
+  "2025-12-25": {
+    "counts": [
+      71,
+      30,
+      0,
+      20,
+      82626
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/25/plus.json"
+  },
+  "2025-12-26": {
+    "counts": [
+      74,
+      33,
+      0,
+      20,
+      82643
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/26/plus.json"
+  },
+  "2025-12-27": {
+    "counts": [
+      80,
+      33,
+      0,
+      20,
+      82640
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/27/plus.json"
+  },
+  "2025-12-28": {
+    "counts": [
+      87,
+      32,
+      0,
+      24,
+      83457
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/28/plus.json"
+  },
+  "2025-12-29": {
+    "counts": [
+      81,
+      22,
+      0,
+      23,
+      83399
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/29/plus.json"
+  },
+  "2025-12-30": {
+    "counts": [
+      80,
+      23,
+      0,
+      20,
+      82744
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/30/plus.json"
+  },
+  "2025-12-31": {
+    "counts": [
+      74,
+      28,
+      0,
+      14,
+      82814
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/31/plus.json"
+  }
+}

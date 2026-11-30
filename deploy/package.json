@@ -1,0 +1,8 @@
+{
+  "name": "slantindex-deploy",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "cf": "1.0.0-rc.1"
+  }
+}

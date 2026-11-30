@@ -1,0 +1,137 @@
+{
+  "station": "cro-plus",
+  "method": "Pro každý termín je referencí archivovaná vysílací hodina druhého nedělního termínu. Časová okna v sekundách se vztahují k souboru recording. Soubor aircheck patří měřenému termínu. Hranice vycházejí ze strojových přepisů pořadu a jeho předělů. Otázky moderátora patří k rozhovoru. Upoutávky uvnitř rozhovoru vyjímáme pomocí recordedInsertWindows.",
+  "comparison": "scripts/compare_audio.py recording.mp3 aircheck.mp3 --anchors $(seq START 8 END) --summary-json 0.55; pro referenci 10:00 jsou START a END 560 a 1776, pro 21:00 jsou 572 a 1788. Pro kontrolu nahraďte aircheck.mp3 polední hodinou 28. listopadu.",
+  "blocks": [
+    {
+      "date": "2026-11-29",
+      "slotId": 21384147,
+      "scheduledStart": "2026-11-29T10:07:00+01:00",
+      "show": "Leonardo Plus",
+      "source": "https://plus.rozhlas.cz/zakarpatsti-rusini-existuji-ale-ukrajinska-identita-uz-je-pro-ne-mnohem-silnejsi-9659493",
+      "creditSource": "https://plus.rozhlas.cz/zakarpatsti-rusini-existuji-ale-ukrajinska-identita-uz-je-pro-ne-mnohem-silnejsi-9659493",
+      "recording": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/29/21.mp3",
+        "sha256": "28ce6c6e3e751b6ad8dcb6f3568dc60b444b420c42a6932d6de37425640d3b4b"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/29/10.mp3",
+        "sha256": "8354c7836a6da2f0f418a291d4482baf3a74b3f098be4b686d45d5d475979349"
+      },
+      "audioMatch": {
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 153,
+        "matchedProbes": 153,
+        "intervals": [
+          {
+            "referenceStart": 572,
+            "referenceEnd": 1796,
+            "aircheckStart": 560.2,
+            "aircheckEnd": 1784.2,
+            "offsetSeconds": -11.8,
+            "probes": 153,
+            "minSimilarity": 0.979
+          }
+        ]
+      },
+      "differentDayControl": {
+        "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/28/12.mp3",
+        "sha256": "5f11025793cb19900545de11f3268e81dc400b6c2f5e49a34113e7a7837ab59d",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 153,
+        "matchedProbes": 0,
+        "intervals": []
+      },
+      "appearances": [
+        {
+          "name": "Radim Perlín",
+          "capacity": "geograf na Přírodovědecké fakultě Univerzity Karlovy",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "listed": true,
+          "introCue": [
+            561,
+            588
+          ],
+          "recordedInsertWindows": [
+            [
+              1043,
+              1059
+            ]
+          ],
+          "exitCue": [
+            1780,
+            1789
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "slotId": 21384189,
+      "scheduledStart": "2026-11-29T21:05:00+01:00",
+      "show": "Leonardo Plus",
+      "source": "https://plus.rozhlas.cz/zakarpatsti-rusini-existuji-ale-ukrajinska-identita-uz-je-pro-ne-mnohem-silnejsi-9659493",
+      "creditSource": "https://plus.rozhlas.cz/zakarpatsti-rusini-existuji-ale-ukrajinska-identita-uz-je-pro-ne-mnohem-silnejsi-9659493",
+      "recording": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/29/10.mp3",
+        "sha256": "8354c7836a6da2f0f418a291d4482baf3a74b3f098be4b686d45d5d475979349"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/29/21.mp3",
+        "sha256": "28ce6c6e3e751b6ad8dcb6f3568dc60b444b420c42a6932d6de37425640d3b4b"
+      },
+      "audioMatch": {
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 153,
+        "matchedProbes": 153,
+        "intervals": [
+          {
+            "referenceStart": 560,
+            "referenceEnd": 1784,
+            "aircheckStart": 571.8,
+            "aircheckEnd": 1795.8,
+            "offsetSeconds": 11.8,
+            "probes": 153,
+            "minSimilarity": 0.979
+          }
+        ]
+      },
+      "differentDayControl": {
+        "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/28/12.mp3",
+        "sha256": "5f11025793cb19900545de11f3268e81dc400b6c2f5e49a34113e7a7837ab59d",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 153,
+        "matchedProbes": 0,
+        "intervals": []
+      },
+      "appearances": [
+        {
+          "name": "Radim Perlín",
+          "capacity": "geograf na Přírodovědecké fakultě Univerzity Karlovy",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "listed": true,
+          "introCue": [
+            549,
+            576
+          ],
+          "recordedInsertWindows": [
+            [
+              1031,
+              1047
+            ]
+          ],
+          "exitCue": [
+            1768,
+            1778
+          ]
+        }
+      ]
+    }
+  ]
+}

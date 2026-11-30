@@ -1,0 +1,29 @@
+---
+import InstitutionMarks from "../components/InstitutionMarks.astro";
+import Layout from "../components/Layout.astro";
+import {anchor, organizations} from "../lib/broadcasts";
+import { data, dateText } from "../lib/data";
+---
+<Layout title="Instituce ve vysílání">
+  <div class="prose">
+    <h1>Instituce ve vysílání</h1>
+    {data.institutions.length > 0 ? <>
+      <p class="lead">Čím se organizace zabývají a ve kterých rozhovorech ČRo Plus představuje hosty s vazbou na ně?</p>
+      <p>Počty vycházejí z nahrávek spárovaných s programem od {dateText(data.first)} do {dateText(data.last)}. Repríza zvyšuje počet termínů. U každé organizace najdete také ukázku její práce a příklad z archivu.</p>
+      <ul>{data.institutions.map(profile => <li><a href={"#"+profile.id}>{profile.name}</a></li>)}</ul>
+      {data.institutions.map(profile => <article id={profile.id} class="person">
+        <h2>{profile.name}</h2>
+        <p class="kicker">{profile.kind}</p>
+        <InstitutionMarks id={profile.id}/>
+        {organizations.filter(org => org.name === profile.name).map(org =>
+          <p><a href={"/porady/#org-"+anchor(org.name)}>Spárované díly: {org.episodes.length} · Termíny v programu: {org.slots} ↗</a></p>)}
+        {profile.verification && <p><strong>Kontrola za období {dateText(profile.verification.first)} – {dateText(profile.verification.last)}</strong><br/>
+          {profile.verification.text} <a href={profile.verification.source}>Porovnání a zdrojové nahrávky ↗</a></p>}
+        <p>{profile.description} <a href={profile.about}>O organizaci ↗</a></p>
+        <p>{profile.finding} <a href={profile.publication}>Původní podklad ↗</a></p>
+        <p>{profile.example.show} · <time datetime={profile.example.date}>{dateText(profile.example.date)}</time><br/>
+          <a href={profile.example.url}>{profile.example.topic} ↗</a></p>
+      </article>)}
+    </> : <p>V modelové ukázce nejsou zahrnuty profily skutečných organizací.</p>}
+  </div>
+</Layout>

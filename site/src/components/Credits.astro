@@ -1,0 +1,13 @@
+---
+import {airKinds, data, entityUrl, name, number, signed, statuses, roleNames, timeText, axes,axisName} from "../lib/data";
+import type {Credit} from "../lib/data";
+interface Props {rows:Credit[]}
+const {rows}=Astro.props;
+---
+{rows.length===0 ? <p class="empty">Pro tento výběr nejsou doložená vystoupení.</p> :
+ <ul class="credits">{rows.map(r=><li>
+ <div><a href={entityUrl(r.person)}><b>{name(r.person)}</b></a><small>{r.roles.map(k=>roleNames[k]).join(" · ")}</small></div>
+ <div><a href={"/vysilani/"+r.airing+"/#"+r.person}>{data.records.episode[r.episode].title}</a><small>{timeText(data.records.airing[r.airing].start)} · {airKinds[data.records.airing[r.airing].kind]}</small></div>
+ <div><strong>{number(r.seconds/60)} min</strong><small>odhad {number(r.estimated/60)} min</small></div>
+ <div>{axes.map(axis=>{const score=r.axes[axis];return <small>{axisName[axis]} · {score.assessment ? <a href={"/posudek/"+score.assessment+"/"}>{score.score === null ? statuses[score.status] : signed(score.score)} · {name(score.subject!)}</a>:statuses[score.status]}</small>})}</div>
+ </li>)}</ul>}

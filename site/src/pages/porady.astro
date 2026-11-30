@@ -1,0 +1,130 @@
+---
+import InstitutionMarks from "../components/InstitutionMarks.astro";
+import Layout from "../components/Layout.astro";
+import {axisName, data, dateText, number, timeText} from "../lib/data";
+import {pragueDay} from "../lib/days";
+import {anchor, organizations, shows, slotCount} from "../lib/broadcasts";
+const creditLabels = {author:"Autor u mikrofonu", reader:"Předčítající", capacity:"Představení role"};
+type CreditCue = {kind:keyof typeof creditLabels; window:[number,number]};
+function creditLinks(cues: CreditCue[]) {
+  const byTime = Map.groupBy(cues, cue => cue.window.join(","));
+  return Array.from(byTime, ([fragment, group]) => ({
+    fragment, label: group.map(c => creditLabels[c.kind]).join(" · "), window: group[0].window
+  })).sort((a, b) => a.window[0] - b.window[0]);
+}
+const cueTime = (s:number) => Math.floor(s / 60) + ":" + String(Math.floor(s) % 60).padStart(2, "0") + (Number.isInteger(s) ? "" : "," + Math.round((s % 1) * 10));
+const stationHour = new Intl.DateTimeFormat("cs-CZ", {hour:"2-digit", timeZone:"Europe/Prague"});
+const interviewRoles:Record<string,string> = {external_guest:"Externí host", station_reporter:"Reportér ČRo", station_analyst:"Analytik ČRo", station_commentator:"Komentátor ČRo", station_correspondent:"Zpravodaj ČRo", former_station_correspondent:"Bývalý zpravodaj ČRo", station_collaborator:"Spolupráce s ČRo", concert_presenter:"Moderátor koncertu"};
+const stationKinds:Record<string,string> = {
+  interview:"Rozhovor", external_interview:"Rozhovor s externím hostem", joint_interview:"Společný rozhovor",
+  excerpt:"Ukázka nebo převzatý výrok", press_review:"Přehled tisku", station_correspondent:"Vstup zpravodaje", station_reporter:"Vstup reportéra",
+  station_commentary:"Redakční komentář", station_book_review:"Knižní recenze", station_collaborator:"Spolupráce s ČRo",
+  station_analyst:"Vstup analytika ČRo", station_report:"Reportáž"
+};
+const segmentNames = {interview:"Rozhovor", sequential_interview:"Rozhovor", joint_interview:"Společný rozhovor", correspondent_report:"Vstup zpravodaje"};
+const showPaths = new Map(Object.entries(data.views).filter(([,view]) => view.kind === "show")
+  .map(([slug, view]) => [view.title, "/" + slug + "/"] as const));
+const profiles = new Map(data.institutions.map(profile => [profile.name, profile]));
+const subjects = new Map(Object.values(data.records.entity).filter(e => e.type !== "person").map(e => [e.name, e.id]));
+const sources = Map.groupBy(data.positionSources, item => item.organization);
+const episodeId = (ep: typeof data.broadcasts[number]) => "dil-" + ep.slots[0].id;
+---
+<Layout title="Pořady a zastoupené organizace"><a href="/">Přehled stanice</a>
+<h1>Pořady a zastoupené organizace</h1>
+<p class="lead">{dateText(data.first)} – {dateText(data.last)} · {data.broadcasts.length} různých dílů · {slotCount(data.broadcasts)} termínů v programu.</p>
+{data.broadcasts.length === 0 ? <p>Ve zvoleném období zatím nemáme spárované díly.</p> : <p>Každý díl má odkaz na nahrávku Českého rozhlasu a na denní program ČRo. Stejný rozhovor počítáme jako jeden díl i při opakovaném zařazení do programu. Časy jsou plánované.</p>}
+{organizations.length > 0 && <p><a href="#organizace">Najít organizaci ve vysílání ↓</a></p>}
+{data.excerpts.length > 0 && <p><a href="#ukazky">Přejít na ověřené části vysílání ({data.excerpts.length} nahrávek)</a></p>}
+{data.stationCues.length > 0 && <p><a href="#hodinove-zaznamy">Přejít na příspěvky v hodinových záznamech</a></p>}
+{shows.length > 0 && <div id="recording-search" class="search" hidden>
+<label for="recording-query">Hledat pořad, téma nebo organizaci</label>
+<input type="search" id="recording-query" autocomplete="off"/><small id="recording-count" role="status"></small></div>}
+<nav aria-label="Pořady">{shows.map(([show, episodes]) => <a data-show-link href={"#"+anchor(show)}>{show} ({episodes.length})</a>)}</nav>
+{shows.map(([show, episodes]) => <section id={anchor(show)} data-show={show}><h2>{show}</h2>
+{showPaths.has(show) && <p><a href={showPaths.get(show)}>Přehled pořadu za 90 dní ↗</a></p>}
+{episodes.map(ep => <details id={episodeId(ep)} data-recording={[show, ep.topic, ...ep.organizations].join(" ")}><summary><time>{dateText(ep.slots[0].start)}</time> · {ep.topic}</summary>
+<p><a href={ep.source}>Nahrávka ČRo ↗</a> · Archiv zveřejněn {dateText(ep.date)}. {ep.listedGuestCount !== undefined && <>Počet hostů podle ČRo je {ep.listedGuestCount}. </>}{ep.creditSource && <a href={ep.creditSource}>Hosté a jejich role podle ČRo ↗</a>}</p>
+{ep.organizations.length > 0 && <p>Doložené organizace: {ep.organizations.map((name, i) => <>{i > 0 && ", "}<a href={"#org-"+anchor(name)}>{name}</a></>)}.</p>}
+{ep.clips && ep.clips.length > 0 && <><p><strong>Samostatně dostupné komentáře</strong><br/>Čas označuje délku souboru v archivu. Od délky příspěvku v konkrétním vysílání se může lišit.</p>
+<ul>{ep.clips.map(clip => <li><a href={clip.source}>{clip.topic} ↗</a> · {Math.floor(clip.archiveSeconds / 60)}:{String(clip.archiveSeconds % 60).padStart(2, "0")}
+{clip.authorRole && <> · <a href={clip.authorRole.source}>{clip.authorRole.role === "station_commentator" ? "Autor z redakce ČRo" : "Externí autor komentáře"} · zdroj</a></>}
+{ep.creditAudio && clip.announcementConflict && <p>Moderátor ohlásil téma „{clip.announcementConflict.announcedTopic}“.
+  <a href={ep.creditAudio.url + "#t=" + clip.announcementConflict.intro.join(",")}> Ohlášení</a> ·
+  <a href={ep.creditAudio.url + "#t=" + clip.announcementConflict.content.join(",")}> Odvysílaný komentář</a> ·
+  <a href={ep.creditAudio.url + "#t=" + clip.announcementConflict.exit.join(",")}> Závěrečné ohlášení</a></p>}
+{ep.creditAudio && creditLinks(clip.creditCues ?? []).map(c => <> · <a href={ep.creditAudio!.url + "#t=" + c.fragment}>{c.label} {cueTime(c.window[0])}–{cueTime(c.window[1])}</a></>)}
+{ep.creditAudio && !!clip.editionWindows?.length && <details><summary>Ověřené úseky komentáře v pořadu</summary>
+<ul>{clip.editionWindows.map(w => <li><a href={ep.creditAudio!.url + "#t=" + w.join(",")}>{cueTime(w[0])}–{cueTime(w[1])}</a></li>)}</ul></details>}</li>)}</ul></>}
+<ul data-airings>{ep.slots.map(slot => <li><a href={"/den/" + pragueDay(slot.start) + "/#termin-" + slot.id}>{timeText(slot.start)}</a> · <a href={slot.source}>denní program ČRo ↗</a>{slot.repeat && " · označeno jako repríza"}
+{slot.interviewCues && <><p>Rozhovory ve vysílání</p><ol>{slot.interviewCues.windows.map(pair =>
+  <li>{pair.recording && <>Pokračování v další nahrávce · </>}{pair.roles && <>{pair.roles.map(role => interviewRoles[role]).join(", ")} · </>}{pair.verifiedCoreSeconds !== undefined && <>Ověřený úsek včetně otázek {cueTime(pair.verifiedCoreSeconds)} · </>}{(["intro", "exit"] as const).map((key, i) => <>{i > 0 && " · "}<a href={(pair.recording?.url ?? slot.interviewCues!.audio) + "#t=" + pair[key].join(",")}>{key === "intro" ? "Představení" : "Závěr"} {cueTime(pair[key][0])}–{cueTime(pair[key][1])}</a></>)}{pair.recordedInsertWindows?.map(w => <> · <a href={(pair.recording?.url ?? slot.interviewCues!.audio) + "#t=" + w.join(",")}>Vložená nahrávka mimo měřený čas {cueTime(w[0])}–{cueTime(w[1])}</a></>)}</li>
+)}</ol></>}
+</li>)}</ul>
+</details>)}</section>)}
+{data.excerpts.length > 0 && <section id="ukazky"><h2>Ověřené části vysílání</h2>
+<p>Každou ukázku jsme porovnali s hodinovým záznamem stanice. Minutáž zachycuje ověřený úsek mezi představením a rozloučením včetně otázek moderátora. Tyto ukázky vedeme mimo součet celých pořadů.</p>
+{data.excerpts.map(clip => <details id={"ukazka-" + clip.source}><summary>{clip.show} · plánovaný začátek {timeText(clip.start)}</summary>
+<p><a href={clip.source}>Archivní klip ČRo</a> · <a href={clip.schedule}>Denní program</a> · <a href={clip.aircheck.url}>Hodinový záznam</a></p>
+<ol>{clip.segments.map(s => <li>{segmentNames[s.kind]} · {cueTime(s.coreSeconds)} · <a href={clip.audio.url + "#t=" + s.intro.join(",")}>Představení {cueTime(s.intro[0])}</a> · <a href={clip.audio.url + "#t=" + s.exit.join(",")}>Rozloučení {cueTime(s.exit[0])}</a>{!!s.aircheckWindows?.length && <> · <a href={(s.aircheck ?? clip.aircheck).url + "#t=" + s.aircheckWindows[0][0]}>Hodina {stationHour.format(new Date(s.aircheck?.start ?? clip.start))} h · od {cueTime(s.aircheckWindows[0][0])}</a></>}</li>)}</ol>
+</details>)}</section>}
+{data.stationCues.length > 0 && <section id="hodinove-zaznamy"><h2>Příspěvky v hodinových záznamech</h2>
+<p>Začátek a závěr se přehrávají v hodinovém souboru ČRo Plus. Čas se počítá od začátku této hodiny.</p>
+{data.stationCues.map(h => <details id={"hodina-" + h.slotId}><summary>{h.show} · {timeText(h.start)} · {h.segments.length} {h.segments.length === 1 ? "příspěvek" : h.segments.length < 5 ? "příspěvky" : "příspěvků"}</summary>
+<p><a href={h.schedule}>Denní program ČRo ↗</a></p><ol>{h.segments.map(c => <li>{stationKinds[c.kind]} · <a href={h.audio.url + "#t=" + c.intro.join(",")}>Začátek {cueTime(c.intro[0])}–{cueTime(c.intro[1])}</a> · <a href={h.audio.url + "#t=" + c.exit.join(",")}>Závěr {cueTime(c.exit[0])}–{cueTime(c.exit[1])}</a></li>)}</ol>
+</details>)}</section>}
+{organizations.length > 0 && <section id="organizace"><h2>Organizace ve vybraných pořadech</h2>
+<p>Počítáme organizaci uvedenou u vystupujícího hosta jednou za vysílací termín. Samotná zmínka v debatě se nezapočítává. Počty popisují pouze zde uvedené pořady.</p>
+<div id="org-search" class="search" hidden><label for="org-query">Hledat podle názvu organizace</label>
+<input type="search" id="org-query" autocomplete="off"/><small id="org-count" role="status"></small></div>
+{organizations.map((org, i) => <details id={"org-"+anchor(org.name)} data-organization={org.name}><summary>{org.name} · díly {org.episodes.length} · termíny {org.slots}</summary>
+<InstitutionMarks id={"adresar-"+i} subject={subjects.get(org.name) ?? null}/>
+{profiles.has(org.name) && <p><a href={"/instituce/#"+profiles.get(org.name)!.id}>Profil a výzkum organizace ↗</a></p>}
+{data.researchWindow?.organizationMinutes[org.name] !== undefined &&
+  <p>Přidělený čas v ověřeném vzorku: {number(data.researchWindow.organizationMinutes[org.name])} min.</p>}
+<ul>{org.episodes.map(ep => <li><a href={"#"+episodeId(ep)}>{ep.show} · {ep.topic}</a></li>)}</ul>
+{sources.get(org.name)?.map(item => <p><strong>{axisName[item.axis]} · veřejné stanovisko</strong><br/>
+<q>{item.quote}</q><br/><a href={item.url}>{item.locator} ↗</a> · {item.date}</p>)}
+</details>)}</section>}
+<script is:inline>
+const normalize = value => value.normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase("cs").trim();
+function enableSearch(kind, attribute, label, updateGroups) {
+  const input = document.getElementById(kind + "-query");
+  if (!input) return;
+  const items = Array.from(document.querySelectorAll("[" + attribute + "]"), element =>
+    [element, normalize(element.getAttribute(attribute))]);
+  function apply() {
+    const query = normalize(input.value);
+    let count = 0;
+    for (const [element, words] of items) {
+      element.hidden = !words.includes(query);
+      if (!element.hidden) count++;
+    }
+    document.getElementById(kind + "-count").textContent = query ? label + count : "";
+    if (updateGroups) updateGroups();
+  }
+  document.getElementById(kind + "-search").hidden = false;
+  input.addEventListener("input", apply);
+  return () => { input.value = ""; apply(); };
+}
+const resetOrganizations = enableSearch("org", "data-organization", "Nalezené organizace: ");
+const resetRecordings = enableSearch("recording", "data-recording", "Nalezené díly: ", () => {
+  for (const group of document.querySelectorAll("[data-show]")) {
+    group.hidden = !group.querySelector("[data-recording]:not([hidden])");
+  }
+  for (const link of document.querySelectorAll("[data-show-link]")) {
+    link.hidden = document.getElementById(link.hash.slice(1)).hidden;
+  }
+});
+function openTarget() {
+  const el = document.querySelector(":target");
+  if (!el) return;
+  if (el.matches("[data-organization][hidden]")) resetOrganizations?.();
+  if (el.matches("[data-recording][hidden], [data-show][hidden]")) resetRecordings?.();
+  if (el instanceof HTMLDetailsElement) el.open = true;
+}
+openTarget();
+addEventListener("hashchange", openTarget);
+</script>
+</Layout>
+<style>nav{display:flex;gap:1rem;flex-wrap:wrap}details{padding:.6rem 0;border-bottom:1px solid var(--line)}summary{cursor:pointer}details p,details li{font-size:.95rem}time{white-space:nowrap}.search:not([hidden]){display:grid;gap:.35rem;max-width:27rem;margin:1rem 0}.search input{font:inherit;color:inherit;padding:.55rem .7rem;border:1px solid var(--line);border-radius:.3rem;background:var(--paper,#fff)}
+</style>

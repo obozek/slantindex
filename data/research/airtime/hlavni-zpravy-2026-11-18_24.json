@@ -1,0 +1,359 @@
+{
+  "station": "cro-plus",
+  "method": "Seznam účastníků na kartě vydání a jejich představení či rozloučení v české nahrávce. Krátká poslechová okna jsou v sekundách od začátku archivního MP3. Místa přechodů byla vyhledána místním automatickým přepisem. U společných rozhovorů je dvojice oken shodná pro oba účastníky. Vnitřní úsek zahrnuje otázky i odpovědi. Role odpovídá danému vysílání.",
+  "comparison": "scripts/compare_audio.py vydani.mp3 hodina.mp3 --scan --summary-json 0.55. Všechna měření včetně mezer jsou vztažena k uvedeným SHA-256. Záporná kontrola používá stejnou vysílací hodinu jiného dne. Do měřeného času se započítává průnik vnitřního úseku a sjednocení shodných intervalů v archivní nahrávce.",
+  "blocks": [
+    {
+      "date": "2026-11-18",
+      "slotId": 21383026,
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/opakovani-senatnich-voleb-na-zdarsku-hokejove-ms-zen-do-18-let",
+      "creditSource": "https://radiozurnal.rozhlas.cz/opakovani-senatnich-voleb-na-zdarsku-hokejove-ms-zen-do-18-let-sametovy-most-na-9657387",
+      "recording": {
+        "url": "https://croaod.cz/download/e083fe2d-4e44-49cb-b373-d6d8b94539d9.mp3",
+        "sha256": "1d586289381af214780ab56e68d1e4ec0af88e7299a20dff1ecae9e1652e44f1"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/18/18.mp3",
+        "sha256": "c87e462a229b98dfc8cc395bc970b13882a5647c03341cc7724453a71b6d7d50"
+      },
+      "audioMatch": {
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 149,
+        "matchedProbes": 149,
+        "intervals": [
+          {
+            "referenceStart": 0,
+            "referenceEnd": 1192,
+            "aircheckStart": 605.8,
+            "aircheckEnd": 1797.8,
+            "offsetSeconds": 605.8,
+            "probes": 149,
+            "minSimilarity": 0.742
+          }
+        ]
+      },
+      "differentDayControl": {
+        "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/27/18.mp3",
+        "sha256": "ee073939bc9bcfead62eebb35f9c1c5a40ccdf902e4d7608221502ed3b395890",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 149,
+        "matchedProbes": 0,
+        "intervals": []
+      },
+      "appearances": [
+        {
+          "name": "Vojtěch Šimíček",
+          "capacity": "předseda volebního senátu Nejvyššího správního soudu",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            43,
+            52
+          ],
+          "exitCue": [
+            462,
+            471
+          ],
+          "listed": true
+        },
+        {
+          "name": "Jan Černý",
+          "capacity": "generální sekretář Českého hokeje",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            502,
+            510
+          ],
+          "exitCue": [
+            802,
+            810
+          ],
+          "listed": true
+        },
+        {
+          "name": "Petr Sís",
+          "capacity": "světoznámý výtvarník",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            838,
+            848
+          ],
+          "exitCue": [
+            1173,
+            1183
+          ],
+          "listed": true
+        }
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "slotId": 21383138,
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/koalice-ochotnych-pomoc-ukrajine-nove-vedeni-prahy-lecba-rakoviny",
+      "creditSource": "https://radiozurnal.rozhlas.cz/koalice-ochotnych-a-pomoc-ukrajine-nove-vedeni-prahy-lecba-rakoviny-slinivky-9657638",
+      "recording": {
+        "url": "https://croaod.cz/download/787da75c-6057-43a6-be71-d56418ce90f7.mp3",
+        "sha256": "e868dc04c323047e5acfc5357093f564d82b504227373c9a70a9df4ca26da1d7"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/19/18.mp3",
+        "sha256": "ab7a633797e2d64ef7d21a86dbcdb251d216b721e7ac9e7ffab0d80f0103115a"
+      },
+      "audioMatch": {
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 149,
+        "matchedProbes": 148,
+        "intervals": [
+          {
+            "referenceStart": 0,
+            "referenceEnd": 1184,
+            "aircheckStart": 606.2,
+            "aircheckEnd": 1790.2,
+            "offsetSeconds": 606.2,
+            "probes": 148,
+            "minSimilarity": 0.623
+          }
+        ]
+      },
+      "differentDayControl": {
+        "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/27/18.mp3",
+        "sha256": "ee073939bc9bcfead62eebb35f9c1c5a40ccdf902e4d7608221502ed3b395890",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 149,
+        "matchedProbes": 0,
+        "intervals": []
+      },
+      "appearances": [
+        {
+          "name": "David Mareček",
+          "capacity": "odborník na transatlantické vztahy z katedry mezinárodních vztahů a evropských studií pražské Metropolitní univerzity",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            60,
+            74
+          ],
+          "exitCue": [
+            463,
+            475
+          ],
+          "listed": true
+        },
+        {
+          "name": "Jindřich Šídlo",
+          "capacity": "komentátor serveru Seznam Zprávy",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            538,
+            549
+          ],
+          "exitCue": [
+            817,
+            828
+          ],
+          "listed": true
+        },
+        {
+          "name": "Aleksi Šedo",
+          "capacity": "ředitel Národního ústavu pro výzkum rakoviny",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            862,
+            875
+          ],
+          "exitCue": [
+            1159,
+            1167
+          ],
+          "listed": true
+        }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "slotId": 21383251,
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/naruseni-vzdusneho-prostoru-polska-bezpecnost-na-zeleznici-horici",
+      "creditSource": "https://radiozurnal.rozhlas.cz/naruseni-vzdusneho-prostoru-polska-bezpecnost-na-zeleznici-horici-hermanicka-9657982",
+      "recording": {
+        "url": "https://croaod.cz/download/922f9337-f31b-469a-9e9c-1f0b9e5375cd.mp3",
+        "sha256": "e551f4c299af5a41a5dec8030ddec2e9222329aa90c29a835787e2886204ee7c"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/20/18.mp3",
+        "sha256": "38fd8586a207b0ebf694f7de40f01483b4b053892a72bcbc2cfbfd1c8c1aef10"
+      },
+      "audioMatch": {
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 148,
+        "matchedProbes": 148,
+        "intervals": [
+          {
+            "referenceStart": 0,
+            "referenceEnd": 1177,
+            "aircheckStart": 620.0,
+            "aircheckEnd": 1797.0,
+            "offsetSeconds": 620.0,
+            "probes": 148,
+            "minSimilarity": 0.725
+          }
+        ]
+      },
+      "differentDayControl": {
+        "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/27/18.mp3",
+        "sha256": "ee073939bc9bcfead62eebb35f9c1c5a40ccdf902e4d7608221502ed3b395890",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 148,
+        "matchedProbes": 0,
+        "intervals": []
+      },
+      "appearances": [
+        {
+          "name": "Martina Heranová",
+          "capacity": "vedoucí katedry bezpečnostních studií na CEVRO univerzitě",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            101,
+            109
+          ],
+          "exitCue": [
+            466,
+            474
+          ],
+          "listed": true
+        },
+        {
+          "name": "Radek Šafránek",
+          "capacity": "ředitel technické sekce Drážního úřadu",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            513,
+            521
+          ],
+          "exitCue": [
+            814,
+            822
+          ],
+          "listed": true
+        },
+        {
+          "name": "Tomáš Pika",
+          "capacity": "redaktor serveru iRozhlas",
+          "appearance": "interview",
+          "editorialRole": "station_reporter",
+          "introCue": [
+            858,
+            865
+          ],
+          "exitCue": [
+            1157,
+            1167
+          ],
+          "listed": true
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "slotId": 21383659,
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/odolnost-vuci-bezpecnostnim-hrozbam-darcovstvi-v-cesku-limity-na",
+      "creditSource": "https://radiozurnal.rozhlas.cz/odolnost-vuci-bezpecnostnim-hrozbam-darcovstvi-v-cesku-limity-na-dovoz-9658753",
+      "recording": {
+        "url": "https://croaod.cz/download/1fa8ccff-5b07-4f08-84af-1085f3c924c6.mp3",
+        "sha256": "df7f7b857fc08b33c60ab47ab2586a6733b42be431a44004671e7435d33ff0ec"
+      },
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/24/18.mp3",
+        "sha256": "7fce8a8082cfc5738ee7d9cd75cdf63f0eee6b382d2f64a95b8134ae64ef8b7f"
+      },
+      "audioMatch": {
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 145,
+        "matchedProbes": 145,
+        "intervals": [
+          {
+            "referenceStart": 0,
+            "referenceEnd": 1158,
+            "aircheckStart": 639.8,
+            "aircheckEnd": 1797.8,
+            "offsetSeconds": 639.8,
+            "probes": 145,
+            "minSimilarity": 0.644
+          }
+        ]
+      },
+      "differentDayControl": {
+        "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/27/18.mp3",
+        "sha256": "ee073939bc9bcfead62eebb35f9c1c5a40ccdf902e4d7608221502ed3b395890",
+        "windowSeconds": 8,
+        "threshold": 0.55,
+        "probes": 145,
+        "matchedProbes": 0,
+        "intervals": []
+      },
+      "appearances": [
+        {
+          "name": "Petr Mlejnek",
+          "capacity": "bezpečnostní expert, bývalý ředitel civilní rozvědky",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            54,
+            65
+          ],
+          "exitCue": [
+            337,
+            345
+          ],
+          "listed": true
+        },
+        {
+          "name": "Klára Šplíchalová",
+          "capacity": "výkonná ředitelka Fóra dárců",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            366,
+            374
+          ],
+          "exitCue": [
+            734,
+            745
+          ],
+          "listed": true
+        },
+        {
+          "name": "Petr Knap",
+          "capacity": "strategický poradce v sektoru automotive",
+          "appearance": "interview",
+          "editorialRole": "external_guest",
+          "introCue": [
+            787,
+            795
+          ],
+          "exitCue": [
+            1130,
+            1139
+          ],
+          "listed": true
+        }
+      ]
+    }
+  ]
+}

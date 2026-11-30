@@ -20,6 +20,11 @@ The first release can extract explicit credits without a language model. Where a
 
 - **Two guests and a repeat.** The episode description names both guests and mentions an earlier premiere. Expect two appearances in one original episode and a separate broadcast for the repeat. [Pro a proti](https://plus.rozhlas.cz/dan-ze-slazenych-napoju-snizi-obezitu-soudi-ekonom-napoje-za-nemuzou-mini-9324188)
 - **Guest versus article author.** The introduction on 25 November 2026 names Daniel Prokop. Three people signed the article. Use the introduction for the guest credit and the Plus schedule to verify whether this station aired it. [Život k nezaplacení](https://radiozurnal.rozhlas.cz/danime-praci-ale-majetek-temer-vubec-cesko-je-v-tom-vyjimecne-rika-sociolog-9658893)
-- **Archive coverage.** Compare every Plus show in the last complete week and one week near the start of the two-year history. Report missing episodes, incorrect identities and timing errors by genre. The pilot is pending.
+- **Archive coverage.** Compare every Plus show in the last complete week and one week near the start of the two-year history. Report missing episodes, incorrect identities and timing errors by genre. The completed two-week audit includes genre and show counts, overlapping starts and the limits of identity verification. [Pilot report](docs/archive-pilot.md)
 
 For another Czech Radio station, try the same import with its station ID. For a different broadcaster, check one episode against its schedule before adapting the importer. Radio Prostor lists broadcast slots. Guest segment lengths and historical archive coverage still need verification. After adding a station, verify that the Plus results are unchanged. [Radio Prostor schedule](https://www.radioprostor.cz/program)
+
+
+## Public evidence for a reviewed schedule window
+
+The November research bundle includes the [whitelisted schedule projection](data/research/schedules/2026-11-27.csv) for all 30 daily responses. Each row identifies the source response day, transmission ID, timing with UTC offset, schedule title, edition ID when present and repeat flag. The date selects the same broadcaster API URL used by the daily importer. Descriptions and the broadcaster's person records stay outside this projection. The dated recording catalogue supplies a separate claim linking a recording to a specific transmission. The [replay instructions](TESTING.md#independent-public-arithmetic-and-source-replay) reproduce the CSV from saved responses.

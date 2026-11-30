@@ -1,0 +1,95 @@
+from copy import deepcopy
+from datetime import date
+import csv
+import json
+import unittest
+
+from slantindex.analysis import contributions, window_rows
+from slantindex.archive import connect
+from slantindex.broadcasts import observed_broadcasts
+from slantindex.demo import demo_pack
+from slantindex.editorial import catalog, import_pack
+from slantindex.release import ROOT
+from slantindex.research_window import axis_totals, projected_rows
+from slantindex.schedule import STATION, day_bounds
+
+
+class ResearchWindowTests(unittest.TestCase):
+    def test_projection_keeps_unscored_minutes_and_never_changes_reviews(self):
+        pack = demo_pack(date(2026, 11, 27))
+        with connect(":memory:") as db:
+            import_pack(db, pack)
+            records = catalog(db)
+        candidate = records["assessment"]["ustav-economic"]
+        candidate.update(decision="pending", publishable=False)
+        rows = window_rows(contributions(records, STATION), day_bounds(date(2026, 10, 29))[0],
+                           day_bounds(date(2026, 11, 27))[1], ("guest", "commentator"))
+        expected = sum(r["seconds"] for r in rows if r["represents"] == "ustav") / 60
+        approved = axis_totals(rows, "economic")
+        projected = axis_totals(projected_rows(rows, records), "economic")
+        self.assertEqual(projected["scoredMinutes"] - approved["scoredMinutes"], expected)
+        self.assertEqual(candidate["decision"], "pending")
+        self.assertEqual(axis_totals(rows, "economic"), approved)
+        records["assessment"]["other"] = deepcopy(candidate)
+        self.assertEqual(axis_totals(projected_rows(rows, records), "economic"), approved)
+        candidate["decision"] = "approved"  # A private decision still takes precedence.
+        self.assertEqual(axis_totals(projected_rows(rows, records), "economic"), approved)
+
+    def test_observed_sample_denominators(self):
+        window = json.loads((ROOT/"data/research/windows/2026-11-27.json").read_text())
+        self.assertEqual(sum(s["minutes"] for s in window["shows"].values()), window["minutes"])
+        self.assertAlmostEqual(sum(window["organizationMinutes"].values()), window["representedMinutes"])
+        self.assertEqual(sum(d[1] for d in window["archiveCounts"]), window["scheduleSlots"])
+        self.assertEqual(len(window["archiveCounts"]), window["scheduleDays"])
+        with (ROOT/"data/research/airtime/2026-11-27.csv").open() as file:
+            airings = list(csv.DictReader(file))
+        self.assertEqual(len({a["airing"] for a in airings}), len(airings))
+        external = [a for a in airings if int(a["external_guests"])]
+        self.assertEqual(len(external), window["airings"])
+        self.assertEqual(len({a["episode"] for a in external}), window["episodes"])
+        self.assertEqual(sum(float(a["external_minutes"]) for a in external), window["minutes"])
+        for axis, totals in window["includingProposals"].items():
+            self.assertAlmostEqual(totals["missingMinutes"],
+                                   max(0, 0.6 * window["minutes"] - totals["scoredMinutes"]))
+            self.assertEqual(window["approved"][axis]["scoredMinutes"], 0)
+
+    def test_recordings_and_monthly_ledger_match_on_source_and_both_timestamps(self):
+        source = ROOT / "data/research"
+        last = date(2026, 11, 27)
+        records = observed_broadcasts(source / "broadcasts", date(2026, 10, 29), last)
+        linked = {s["id"]: (s["start"], s["end"], ep["source"], s["source"])
+                  for ep in records for s in ep["slots"]}
+        with (source / "airtime" / f"{last}.csv").open() as f:
+            ledger = {int(row["airing"].removeprefix("cro-")): (
+                row["start"], row["end"], row["episode_source"], row["schedule_source"]) for row in csv.DictReader(f)}
+        for key, evidence in linked.items():
+            self.assertEqual(ledger[key], evidence)
+        inventory = source / "programy" / f"{last}.csv"
+        if inventory.exists():
+            with inventory.open() as f:
+                rows = list(csv.DictReader(f))
+            self.assertEqual(sum(int(r["matched_recording"]) for r in rows), len(linked))
+            self.assertEqual(ledger, linked)
+
+    def test_organizational_proposals_reconcile_with_november_airtime(self):
+        # All represented guests in this reviewed window appeared in one capacity
+        # per episode. Every current candidate predates the earliest interview.
+        source = ROOT/"data/research"
+        window = json.loads((source/"windows/2026-11-27.json").read_text())
+        proposals = json.loads((source/"organization-proposals.json").read_text())
+        for axis in ("economic", "cultural"):
+            active = {}
+            for proposal in proposals:
+                if proposal["axis"] != axis:
+                    continue
+                if proposal.get("until") and proposal["until"] <= window["first"]:
+                    continue
+                self.assertLessEqual(proposal["since"], window["first"])
+                self.assertIsNone(proposal.get("until"))
+                name = proposal["organization"]
+                self.assertNotIn(name, active)
+                self.assertEqual(proposal["decision"], "pending")
+                self.assertTrue(proposal["evidence"]["quote"].strip())
+                active[name] = proposal["proposedScore"]
+            minutes = sum(amount for name, amount in window["organizationMinutes"].items() if name in active)
+            self.assertAlmostEqual(minutes, window["includingProposals"][axis]["scoredMinutes"])

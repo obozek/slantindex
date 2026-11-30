@@ -1,0 +1,438 @@
+{
+  "show": "Ranní Plus",
+  "station": "cro-plus",
+  "method": "Časy jsou sekundy od začátku příslušného souboru. scripts/compare_audio.py porovnává osmisekundové úryvky. Volba --anchors: 0, 8, 16, … až po poslední celý úryvek a navíc lastAnchor u konce. Uvádíme polootevřené intervaly nejméně dvou sond se stejným posunem na desetinu sekundy, minimální podobností 0,45 a rozdílem mezi první a poslední kotvou alespoň osm sekund. Každá sonda hledá maximum v celé hodině. Mezery ponecháváme otevřené. Hranice měří shodu zvuku. Popis hostů se vztahuje k archivnímu klipu jako celku. Rozdělení mezi jednotlivé mluvčí ani převod na občanský čas z měření neplyne.",
+  "recordings": [
+    {
+      "date": "2026-11-16",
+      "source": "https://plus.rozhlas.cz/letna-muze-mit-dopad-spis-do-budoucna-pro-vladu-je-ted-klicove-zrusit-poplatky-9656812",
+      "clip": "https://portal.rozhlas.cz/sites/default/files/audios/9e385cae62882e8b6640023af4d65531.mp3",
+      "clipSha256": "59ea17fbcfe5ff3c665c4c99fb77c9a7bf48809fb348daaf288a442ed5660964",
+      "archiveSeconds": 519,
+      "participants": [
+        {
+          "name": "Jitka Uhrová",
+          "capacity": "analytička STEM"
+        }
+      ],
+      "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/16/plus.json",
+      "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/16/07.mp3",
+      "aircheckSha256": "13253fb5697e5141c52647383d464d76c960248eb623f98ac66f34ba6fc55345",
+      "lastAnchor": 510,
+      "intervals": [
+        {
+          "clipStart": 0,
+          "clipEnd": 518,
+          "aircheckStart": 495.2,
+          "aircheckEnd": 1013.2,
+          "probes": 65,
+          "minSimilarity": 0.976
+        }
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "source": "https://plus.rozhlas.cz/ceske-firmy-brzdi-ceny-energii-i-situace-nemecka-expert-spicar-umensuji-az-9657218",
+      "clip": "https://portal.rozhlas.cz/sites/default/files/audios/24347fb27d4111861715fa715c0759c5.mp3",
+      "clipSha256": "1e8b5729fe0f5b9a5dd46591a38c8e295bd6935a274d257852b5040844329742",
+      "archiveSeconds": 684,
+      "participants": [
+        {
+          "name": "Radek Špicar",
+          "capacity": "viceprezident Svazu průmyslu a dopravy ČR"
+        }
+      ],
+      "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/18/plus.json",
+      "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/18/08.mp3",
+      "aircheckSha256": "e844510b835a37fdb27caeb2e6433c4f099b31b6b09d5cdaf37005fab84c0486",
+      "lastAnchor": 676,
+      "intervals": [
+        {
+          "clipStart": 0,
+          "clipEnd": 684,
+          "aircheckStart": 500.3,
+          "aircheckEnd": 1184.3,
+          "probes": 86,
+          "minSimilarity": 0.872
+        }
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "source": "https://plus.rozhlas.cz/smejkal-antibiotika-jen-draha-nebo-zadna-i-tam-se-muzeme-dostat-musime-zmenit-9657507",
+      "clip": "https://portal.rozhlas.cz/sites/default/files/audios/b27359cf8108ab95ddec456d56f7eb20.mp3",
+      "clipSha256": "62e178a2f55cd07f7bfe17c1608219b8e9af8052636ed341f4c5225f76cebe55",
+      "archiveSeconds": 530,
+      "participants": [
+        {
+          "name": "Petr Smejkal",
+          "capacity": "infektolog a epidemiolog IKEM"
+        }
+      ],
+      "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/19/plus.json",
+      "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/19/09.mp3",
+      "aircheckSha256": "6271c19252d3a200dede6f3db7a90759e994edb9c02de56412e874172d179441",
+      "lastAnchor": 521,
+      "intervals": [
+        {
+          "clipStart": 0,
+          "clipEnd": 529,
+          "aircheckStart": 659.5,
+          "aircheckEnd": 1188.5,
+          "probes": 67,
+          "minSimilarity": 0.598
+        }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "source": "https://plus.rozhlas.cz/landovsky-o-podpore-ukrajiny-nejsme-otloukanek-vzadu-dlouhodobe-pomahame-jak-nam-9657760",
+      "clip": "https://portal.rozhlas.cz/sites/default/files/audios/d069dffad9c5bbc01d143ed9ee1a4da6.mp3",
+      "clipSha256": "1f59d4163e832dce3f74971404b1d185947aba74d0e9e30f2923b853967e7032",
+      "archiveSeconds": 729,
+      "participants": [
+        {
+          "name": "Jakub Landovský",
+          "capacity": "ředitel sekce obranné politiky a strategie Ministerstva obrany"
+        },
+        {
+          "name": "Jan Jireš",
+          "capacity": null
+        }
+      ],
+      "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/20/plus.json",
+      "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/20/08.mp3",
+      "aircheckSha256": "d3c1fd94eadab1eeb97ebeca5c7b430820d082be7b1831aade8a70c05a74805e",
+      "lastAnchor": 720,
+      "intervals": [
+        {
+          "clipStart": 0,
+          "clipEnd": 728,
+          "aircheckStart": 533.9,
+          "aircheckEnd": 1261.9,
+          "probes": 91,
+          "minSimilarity": 0.977
+        }
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "source": "https://plus.rozhlas.cz/co-pomuze-ods-zamerit-se-na-nevolice-i-pravy-stred-a-znovu-se-spojit-v-opozici-9658294",
+      "clip": "https://portal.rozhlas.cz/sites/default/files/audios/ccc0eb03a37e94427077ace1efd6d8b9.mp3",
+      "clipSha256": "d481d2502c92fc3539aa57f3355f1da0ac915d5ec3cb77f8dfcf38a9de369abe",
+      "archiveSeconds": 1211,
+      "participants": [
+        {
+          "name": "Martin Kupka",
+          "capacity": "ODS"
+        },
+        {
+          "name": "Radim Ivan",
+          "capacity": "ODS"
+        },
+        {
+          "name": "Petra Vodová",
+          "capacity": "politoložka Filozofické fakulty Univerzity Hradec Králové"
+        }
+      ],
+      "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/23/plus.json",
+      "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/23/07.mp3",
+      "aircheckSha256": "851117fc5e6e8e1c3e519b0d9912724e34214ba49852eba8763505a57ec34884",
+      "lastAnchor": 1203,
+      "intervals": [
+        {
+          "clipStart": 0,
+          "clipEnd": 512,
+          "aircheckStart": 496.6,
+          "aircheckEnd": 1008.6,
+          "probes": 64,
+          "minSimilarity": 0.696
+        },
+        {
+          "clipStart": 536,
+          "clipEnd": 768,
+          "aircheckStart": 1032.6,
+          "aircheckEnd": 1264.6,
+          "probes": 29,
+          "minSimilarity": 0.704
+        },
+        {
+          "clipStart": 768,
+          "clipEnd": 800,
+          "aircheckStart": 2028.3,
+          "aircheckEnd": 2060.3,
+          "probes": 4,
+          "minSimilarity": 0.648
+        },
+        {
+          "clipStart": 808,
+          "clipEnd": 1211,
+          "aircheckStart": 2068.3,
+          "aircheckEnd": 2471.3,
+          "probes": 51,
+          "minSimilarity": 0.547
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "source": "https://plus.rozhlas.cz/ceska-vysokorychlostni-trat-expert-rok-2035-je-na-hrane-ale-realny-musime-mit-9658583",
+      "clip": "https://portal.rozhlas.cz/sites/default/files/audios/fc69681a26397034e44b1249367ab9a1_0.mp3",
+      "clipSha256": "861fb8c84e513aacf23f0b683a8673d35e0520f0f36938fc94caf888968c65fb",
+      "archiveSeconds": 908,
+      "participants": [
+        {
+          "name": "Filip Medelský",
+          "capacity": "vedoucí komunikace Ministerstva dopravy"
+        },
+        {
+          "name": "Lukáš Týfa",
+          "capacity": "Katedra dopravního inženýrství Fakulty dopravní ČVUT"
+        }
+      ],
+      "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/24/plus.json",
+      "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/24/07.mp3",
+      "aircheckSha256": "ec687313298c749b8d5f6e87a49908cbfad8a41272d844eae7f09052c42d5f20",
+      "lastAnchor": 900,
+      "intervals": [
+        {
+          "clipStart": 16,
+          "clipEnd": 56,
+          "aircheckStart": 716.5,
+          "aircheckEnd": 756.5,
+          "probes": 5,
+          "minSimilarity": 0.52
+        },
+        {
+          "clipStart": 96,
+          "clipEnd": 112,
+          "aircheckStart": 796.5,
+          "aircheckEnd": 812.5,
+          "probes": 2,
+          "minSimilarity": 0.573
+        },
+        {
+          "clipStart": 120,
+          "clipEnd": 160,
+          "aircheckStart": 820.5,
+          "aircheckEnd": 860.5,
+          "probes": 5,
+          "minSimilarity": 0.512
+        },
+        {
+          "clipStart": 168,
+          "clipEnd": 192,
+          "aircheckStart": 868.5,
+          "aircheckEnd": 892.5,
+          "probes": 3,
+          "minSimilarity": 0.566
+        },
+        {
+          "clipStart": 200,
+          "clipEnd": 312,
+          "aircheckStart": 900.5,
+          "aircheckEnd": 1012.5,
+          "probes": 14,
+          "minSimilarity": 0.487
+        },
+        {
+          "clipStart": 320,
+          "clipEnd": 344,
+          "aircheckStart": 1020.5,
+          "aircheckEnd": 1044.5,
+          "probes": 3,
+          "minSimilarity": 0.504
+        },
+        {
+          "clipStart": 368,
+          "clipEnd": 392,
+          "aircheckStart": 1068.5,
+          "aircheckEnd": 1092.5,
+          "probes": 3,
+          "minSimilarity": 0.553
+        },
+        {
+          "clipStart": 416,
+          "clipEnd": 480,
+          "aircheckStart": 1116.5,
+          "aircheckEnd": 1180.5,
+          "probes": 8,
+          "minSimilarity": 0.53
+        }
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "source": "https://plus.rozhlas.cz/vule-vlady-snizovat-deficit-je-znat-ujistuje-namestek-mach-ekonom-jenze-9658840",
+      "clip": "https://portal.rozhlas.cz/sites/default/files/audios/6be23441827a614f395128b244793364.mp3",
+      "clipSha256": "b32e0a6eb0c66f03e4289786dec6666a2e77e500b20cdb6184de004a4777939f",
+      "archiveSeconds": 818,
+      "participants": [
+        {
+          "name": "Petr Mach",
+          "capacity": "náměstek ministra financí, SPD"
+        },
+        {
+          "name": "Aleš Bělohradský",
+          "capacity": "analytik Centra veřejných financí Univerzity Karlovy"
+        }
+      ],
+      "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/25/plus.json",
+      "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/25/08.mp3",
+      "aircheckSha256": "9f44635cd5ce7379205ae0ae88a5c02ad4d025b348eda4d21f3e29248d3efb7a",
+      "lastAnchor": 809,
+      "intervals": [
+        {
+          "clipStart": 16,
+          "clipEnd": 72,
+          "aircheckStart": 529.2,
+          "aircheckEnd": 585.2,
+          "probes": 7,
+          "minSimilarity": 0.497
+        },
+        {
+          "clipStart": 80,
+          "clipEnd": 144,
+          "aircheckStart": 593.2,
+          "aircheckEnd": 657.2,
+          "probes": 8,
+          "minSimilarity": 0.482
+        },
+        {
+          "clipStart": 152,
+          "clipEnd": 192,
+          "aircheckStart": 665.2,
+          "aircheckEnd": 705.2,
+          "probes": 5,
+          "minSimilarity": 0.535
+        },
+        {
+          "clipStart": 200,
+          "clipEnd": 320,
+          "aircheckStart": 713.2,
+          "aircheckEnd": 833.2,
+          "probes": 15,
+          "minSimilarity": 0.551
+        },
+        {
+          "clipStart": 320,
+          "clipEnd": 336,
+          "aircheckStart": 833.1,
+          "aircheckEnd": 849.1,
+          "probes": 2,
+          "minSimilarity": 0.496
+        },
+        {
+          "clipStart": 336,
+          "clipEnd": 352,
+          "aircheckStart": 849.2,
+          "aircheckEnd": 865.2,
+          "probes": 2,
+          "minSimilarity": 0.542
+        },
+        {
+          "clipStart": 360,
+          "clipEnd": 384,
+          "aircheckStart": 873.2,
+          "aircheckEnd": 897.2,
+          "probes": 3,
+          "minSimilarity": 0.56
+        },
+        {
+          "clipStart": 392,
+          "clipEnd": 560,
+          "aircheckStart": 905.2,
+          "aircheckEnd": 1073.2,
+          "probes": 21,
+          "minSimilarity": 0.519
+        },
+        {
+          "clipStart": 560,
+          "clipEnd": 584,
+          "aircheckStart": 1073.1,
+          "aircheckEnd": 1097.1,
+          "probes": 3,
+          "minSimilarity": 0.533
+        },
+        {
+          "clipStart": 584,
+          "clipEnd": 736,
+          "aircheckStart": 1097.2,
+          "aircheckEnd": 1249.2,
+          "probes": 19,
+          "minSimilarity": 0.512
+        },
+        {
+          "clipStart": 744,
+          "clipEnd": 776,
+          "aircheckStart": 1257.2,
+          "aircheckEnd": 1289.2,
+          "probes": 4,
+          "minSimilarity": 0.557
+        },
+        {
+          "clipStart": 784,
+          "clipEnd": 817,
+          "aircheckStart": 1297.2,
+          "aircheckEnd": 1330.2,
+          "probes": 5,
+          "minSimilarity": 0.554
+        }
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "source": "https://plus.rozhlas.cz/ekonom-k-evropskemu-rozpoctu-uz-drive-se-rozhodovalo-na-posledni-chvili-ale-9659145",
+      "clip": "https://portal.rozhlas.cz/sites/default/files/audios/1d7347d468abcde23bcc0c8cb21e057a.mp3",
+      "clipSha256": "27ffa82b28612aba35a478a2a1af68a22b93ae9dfcddf202557a6bf41e0a4796",
+      "archiveSeconds": 450,
+      "participants": [
+        {
+          "name": "Petr Zahradník",
+          "capacity": "ekonom BeePartner a výzkumný pracovník GLOBSEC"
+        }
+      ],
+      "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/26/plus.json",
+      "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/26/07.mp3",
+      "aircheckSha256": "a0766fc2097266dc21026d098ea0b05ae7c88808ed0d7b8113839162aa82e36b",
+      "lastAnchor": 441,
+      "intervals": [
+        {
+          "clipStart": 0,
+          "clipEnd": 449,
+          "aircheckStart": 2031.6,
+          "aircheckEnd": 2480.6,
+          "probes": 57,
+          "minSimilarity": 0.755
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "source": "https://plus.rozhlas.cz/boj-o-zdroje-pudy-korist-adiktolog-popisuje-co-se-odehrava-v-mozku-pri-nakupech-9659480",
+      "clip": "https://portal.rozhlas.cz/sites/default/files/audios/7eed88a69a5d6f5132c88816168bae88.mp3",
+      "clipSha256": "06246abe841589d2a2c4b690c8db1f39e6f56764c8da3d96d61519a0e22f4ff5",
+      "archiveSeconds": 441,
+      "participants": [
+        {
+          "name": "Aleš Kuda",
+          "capacity": "psycholog a adiktolog Institutu Origanum"
+        }
+      ],
+      "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/27/plus.json",
+      "aircheck": "https://croaod.cz/download/audiolog/plus/2026/11/27/09.mp3",
+      "aircheckSha256": "b749f7d6392969f92b925ee66c4a8aadf11867c51454c6a1bbd0cb3a64f02442",
+      "lastAnchor": 432,
+      "intervals": [
+        {
+          "clipStart": 0,
+          "clipEnd": 440,
+          "aircheckStart": 740.7,
+          "aircheckEnd": 1180.7,
+          "probes": 55,
+          "minSimilarity": 0.968
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+---
+import {axes, axisName, dateText, signed} from "../lib/data";
+import type {Point} from "../lib/data";
+interface Props {points: Point[]; scope: string; filter: string}
+const {points, scope, filter} = Astro.props;
+const url = (p: Point) => "/okno/" + scope + "/" + filter + "/" + p.end + "/";
+const x = (i: number) => 38 + 656 * i / Math.max(1, points.length - 1);
+const y = (v: number) => 88 - 35 * v;
+const hasValues = points.some(p => axes.some(axis => p[axis] !== null));
+const periods:{first:string; last:string; complete:boolean}[] = [];
+if (!hasValues) {
+  for (const point of points) {
+    const complete = point.days === point.length;
+    const previous = periods.at(-1);
+    if (previous && previous.complete === complete) previous.last = point.end;
+    else periods.push({first:point.end, last:point.end, complete});
+  }
+}
+const incomplete = points.filter(p => p.days < p.length).length;
+function line(axis: "economic" | "cultural") {
+  return points.map((p,i) => p[axis] === null ? "" :
+    ((i && points[i-1][axis] !== null) ? "L" : "M") + x(i) + " " + y(p[axis]!)).join(" ");
+}
+---
+<section class="history" aria-labelledby="trend"><div class="sectionHeading"><h2 id="trend">Vývoj v čase</h2>
+{hasValues && <div class="legend"><span>Ekonomická osa</span><span>Kulturní osa</span></div>}</div>
+{points.length > 0 && <p class="muted">Každý bod shrnuje předchozích {points[0].length} dní včetně uvedeného data.</p>}
+{hasValues ? <div class="plot">
+<svg viewBox="0 0 720 178" role="img" aria-label="Vývoj ekonomického a kulturního indexu od −2 do +2. Hodnoty jsou také v tabulce.">
+  {[-2,-1,0,1,2].map(t => <g><line x1="38" x2="694" y1={y(t)} y2={y(t)} stroke={t===0?"#8c9c98":"#dfe3da"} stroke-dasharray={t===0?"4 3":undefined}/>
+  <text x="25" y={y(t)+4} text-anchor="end">{signed(t)}</text></g>)}
+  {axes.map(axis => <g class={axis}>
+    <path d={line(axis)} fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray={axis==="cultural"?"5 3":undefined}/>
+    {points.map((p,i) => p[axis] !== null && <a href={url(p)} aria-label={dateText(p.end)+" · "+axisName[axis]+" "+signed(p[axis])}>
+    <title>{dateText(p.end)} · {axisName[axis]} {signed(p[axis])}</title>
+    <circle cx={x(i)} cy={y(p[axis]!)} r="5" fill="transparent"/><circle cx={x(i)} cy={y(p[axis]!)} r="1.9" fill="currentColor"/></a>)}
+  </g>)}
+</svg>
+</div> : <p>Pro žádné z těchto časových oken zatím nelze zveřejnit skóre.</p>}
+{points.length>0 && <div class="dates"><span>{dateText(points[0].end)}</span><span>{dateText(points[points.length-1].end)}</span></div>}
+{incomplete > 0 && <p>U {incomplete} koncových dat chybí část denních programů potřebných pro celé okno.</p>}
+{hasValues && <details><summary>Hodnoty po dnech a jejich podklady</summary><div class="tablebox"><table><thead><tr><th>Konec období</th><th>Ekonomická osa</th><th>Kulturní osa</th><th>Dnů programu v okně</th></tr></thead><tbody>
+{points.slice().reverse().map(p=><tr><th>{p.credits?<a href={url(p)}>{dateText(p.end)}</a>:dateText(p.end)}</th><td>{signed(p.economic)}</td><td>{signed(p.cultural)}</td><td>{p.days} / {p.length}</td></tr>)}</tbody></table></div></details>}
+{periods.length > 0 && <details><summary>Pokrytí časových oken</summary><ul>
+{periods.map(p=><li>{dateText(p.first)} – {dateText(p.last)} · {p.complete ? "celé okno programu, skóre neurčeno" : "část denních programů chybí"}</li>)}
+</ul></details>}
+</section>
+<style>
+.history{padding:1.4rem clamp(1rem,3vw,2.5rem);border:1px solid var(--line);background:#fffefa;border-radius:.45rem;margin-top:1.25rem}.history h2{font-size:clamp(1.55rem,3vw,2.05rem)}.history p,.dates,.legend{font-size:.85rem;color:var(--muted)}.legend,.dates{display:flex;gap:1rem}.legend{flex-wrap:wrap}.legend span:before{content:"";display:inline-block;width:1.45rem;border-top:3px solid #24645f;margin-right:.4rem;vertical-align:middle}.legend span+span:before{border-color:#76588c;border-top-style:dashed}.plot{position:relative}.plot svg{width:100%;height:clamp(8rem,19vw,15rem);display:block}.plot text{fill:var(--muted);font:11px system-ui,sans-serif}.plot a{color:inherit}.economic{color:#24645f}.cultural{color:#76588c}.dates{justify-content:space-between;margin-bottom:.4rem}
+</style>

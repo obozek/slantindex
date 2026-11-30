@@ -1,0 +1,104 @@
+name: Verify static site
+on:
+  pull_request:
+  push:
+    branches: [main, release/pages]
+  release:
+    types: [published]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [observed, demo]
+    env:
+      SLANTINDEX_MODE: ${{ matrix.mode }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: python -m unittest discover -s tests -v
+      - run: node --test tests/corrections.test.mjs
+      - name: Build the release data
+        run: |
+          if [[ "$SLANTINDEX_MODE" == observed ]]; then
+            python -m slantindex.release --mode observed --latest-archived
+          else
+            python -m slantindex.release --mode demo
+          fi
+      - run: npm ci --no-audit --no-fund && npm run build
+        working-directory: site
+      - name: Reproduce observed research from the versioned bundle
+        if: matrix.mode == 'observed'
+        run: python scripts/check_summary.py site/dist --research-dir data/research
+      - run: pip install playwright==1.55.0 && python -m playwright install chromium
+      - run: python scripts/browser_check.py site/dist
+      - name: Render the hand-calculated methodology example
+        if: matrix.mode == 'demo'
+        run: python -m scripts.check_methodology_site
+      - name: Validate both Cloudflare targets with the observed site
+        if: matrix.mode == 'observed'
+        working-directory: deploy
+        run: |
+          npm ci --no-audit --no-fund
+          npx --no-install cf deploy ../site/dist --mode staging --dry-run
+          npx --no-install cf deploy ../site/dist --mode production --dry-run
+      - uses: actions/upload-artifact@v4
+        with:
+          name: slantindex-${{ matrix.mode }}
+          path: site/dist/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshots-${{ matrix.mode }}
+          path: build/screenshots/
+  deploy:
+    needs: build
+    if: vars.SLANTINDEX_CUSTOM_DOMAINS == 'true' && ((github.event_name == 'push' && github.ref == 'refs/heads/main') || (github.event_name == 'release' && !github.event.release.prerelease))
+    runs-on: ubuntu-24.04
+    environment:
+      name: ${{ github.event_name == 'release' && 'production' || 'staging' }}
+      url: ${{ github.event_name == 'release' && 'https://slantindex.tap2.dev' || 'https://staging.slantindex.tap2.dev' }}
+    concurrency:
+      group: slantindex-deploy-${{ github.event_name }}
+      cancel-in-progress: false
+    env:
+      TARGET: ${{ github.event_name == 'release' && 'production' || 'staging' }}
+      SITE_URL: ${{ github.event_name == 'release' && 'https://slantindex.tap2.dev' || 'https://staging.slantindex.tap2.dev' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/download-artifact@v4
+        with:
+          name: slantindex-observed
+          path: site/dist
+      - name: Install deployment CLI
+        working-directory: deploy
+        run: npm ci --no-fund --no-audit
+      - name: Deploy verified files
+        working-directory: deploy
+        env:
+          CLOUDFLARE_ACCOUNT_ID: 605636cb505b626bbb368015afad1a2c
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          : "${CLOUDFLARE_API_TOKEN:?Set the GitHub Actions secret CLOUDFLARE_API_TOKEN}"
+          npx --no-install cf deploy ../site/dist --mode "$TARGET"
+      - name: Verify the published snapshot over HTTPS
+        run: |
+          for attempt in {1..20}; do
+            if python3 scripts/verify_deployment.py site/dist "$SITE_URL" "$GITHUB_SHA"; then
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::error::The configured hostname did not serve the verified homepage, frontend assets and data."
+          exit 1

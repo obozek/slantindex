@@ -1,0 +1,398 @@
+{
+  "date": "2026-11-02",
+  "station": "cro-plus",
+  "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/02/plus.json",
+  "method": "Vybrané příspěvky ve třech termínech Ranního Plusu. Sekundy počítáme od začátku zvukového souboru, u dvou termínů v šesté hodině stále od 06:00. Představení, podpis reportáže a rozloučení byly vyhledány v českém přepisu a ověřeny druhým přepisem krátkých úseků. Časy programu jsou plánované; pořad se na začátku obou hodin hlásí už osm minut po celé. U převzaté ukázky je uveden původní pořad. Pole sourceComparison zachycuje shody původní nahrávky s termínem a kontrolu v sousední 7. hodině. Při reference=archive je prvním vstupem skriptu compare_audio.py archivní nahrávka, při reference=station_hour je prvním vstupem hodinové vysílání. Otisky vstupů, sondy a nedoložené mezery zůstávají u každého měření.",
+  "blocks": [
+    {
+      "show": "Ranní Plus",
+      "slotId": 21381240,
+      "scheduledStart": "2026-11-02T06:10:00+01:00",
+      "scheduledEnd": "2026-11-02T06:30:00+01:00",
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/02/06.mp3",
+        "sha256": "544c03e137d29a104308d02abde5be490cbe17576d81a215506ac26514993169"
+      },
+      "clockCues": [
+        {
+          "localTime": "06:08",
+          "window": [
+            490,
+            498
+          ]
+        }
+      ],
+      "appearanceTimebase": "station_hour",
+      "appearances": [
+        {
+          "appearance": "station_correspondent",
+          "capacity": "zpravodajka ČRo ve Spojených státech, při vstupu v Miami",
+          "introCue": [
+            522,
+            531
+          ],
+          "exitCue": [
+            825,
+            832
+          ],
+          "roleSource": "https://radiozurnal.rozhlas.cz/co-je-hlavni-zpravou-voleb-v-usa-ve-specialu-radiozurnalu-hodnoti-amerikanistka-9654208",
+          "name": "Jana Ciglerová"
+        },
+        {
+          "appearance": "excerpt",
+          "capacity": "koordinátorka projektu Škola tančí, ukázka rozhovoru z pořadu Reparát",
+          "introCue": [
+            857,
+            866
+          ],
+          "exitCue": [
+            1066,
+            1077
+          ],
+          "roleSource": "https://plus.rozhlas.cz/zatancit-si-v-matematice-kultura-a-umeni-muze-pomahat-ucit-i-snizit-napeti-ve-9653898",
+          "name": "Eva Papánková",
+          "sourceComparison": {
+            "reference": "station_hour",
+            "original": "https://croaod.cz/download/cb8103f2-7cb1-400e-8b6c-63f8dfb5d8a7.mp3",
+            "controlHour": {
+              "url": "https://croaod.cz/download/audiolog/plus/2026/11/02/07.mp3",
+              "sha256": "057167c3031d5f980844dc9c9b4963292f4ee5309b07a6c2f24738126d9d86ed"
+            },
+            "measurement": {
+              "windowSeconds": 8,
+              "threshold": 0.55,
+              "probes": 25,
+              "matchedProbes": 23,
+              "intervals": [
+                {
+                  "referenceStart": 866,
+                  "referenceEnd": 906,
+                  "aircheckStart": 597.4,
+                  "aircheckEnd": 637.4,
+                  "offsetSeconds": -268.6,
+                  "probes": 5,
+                  "minSimilarity": 0.567
+                },
+                {
+                  "referenceStart": 914,
+                  "referenceEnd": 922,
+                  "aircheckStart": 645.4,
+                  "aircheckEnd": 653.4,
+                  "offsetSeconds": -268.6,
+                  "probes": 1,
+                  "minSimilarity": 0.683
+                },
+                {
+                  "referenceStart": 930,
+                  "referenceEnd": 994,
+                  "aircheckStart": 663.5,
+                  "aircheckEnd": 727.5,
+                  "offsetSeconds": -266.5,
+                  "probes": 8,
+                  "minSimilarity": 0.601
+                },
+                {
+                  "referenceStart": 994,
+                  "referenceEnd": 1002,
+                  "aircheckStart": 907.2,
+                  "aircheckEnd": 915.2,
+                  "offsetSeconds": -86.8,
+                  "probes": 1,
+                  "minSimilarity": 0.568
+                },
+                {
+                  "referenceStart": 1002,
+                  "referenceEnd": 1010,
+                  "aircheckStart": 915.3,
+                  "aircheckEnd": 923.3,
+                  "offsetSeconds": -86.7,
+                  "probes": 1,
+                  "minSimilarity": 0.851
+                },
+                {
+                  "referenceStart": 1010,
+                  "referenceEnd": 1066,
+                  "aircheckStart": 924.2,
+                  "aircheckEnd": 980.2,
+                  "offsetSeconds": -85.8,
+                  "probes": 7,
+                  "minSimilarity": 0.593
+                }
+              ],
+              "referenceSha256": "544c03e137d29a104308d02abde5be490cbe17576d81a215506ac26514993169",
+              "aircheckSha256": "2b98a0c025be0ded70c2ea3df557059209861921cfd99b93b289c0603f53bd62"
+            },
+            "control": {
+              "windowSeconds": 8,
+              "threshold": 0.55,
+              "probes": 25,
+              "matchedProbes": 0,
+              "intervals": [],
+              "referenceSha256": "057167c3031d5f980844dc9c9b4963292f4ee5309b07a6c2f24738126d9d86ed",
+              "aircheckSha256": "2b98a0c025be0ded70c2ea3df557059209861921cfd99b93b289c0603f53bd62"
+            },
+            "arguments": [
+              "--anchors",
+              866,
+              874,
+              882,
+              890,
+              898,
+              906,
+              914,
+              922,
+              930,
+              938,
+              946,
+              954,
+              962,
+              970,
+              978,
+              986,
+              994,
+              1002,
+              1010,
+              1018,
+              1026,
+              1034,
+              1042,
+              1050,
+              1058,
+              "--summary-json",
+              "0.55"
+            ]
+          }
+        },
+        {
+          "appearance": "station_reporter",
+          "capacity": "redaktor domácí redakce, informace o výroku poslance Rajchla",
+          "introCue": [
+            1114,
+            1121
+          ],
+          "exitCue": [
+            1312,
+            1318
+          ],
+          "roleSource": "https://croaod.cz/download/audiolog/plus/2026/11/02/06.mp3#t=1114,1121",
+          "identityNote": "Moderace výslovně uvádí domácí redakci. Jednoznačný zápis jména není ověřen."
+        }
+      ]
+    },
+    {
+      "show": "Ranní Plus",
+      "slotId": 21381243,
+      "scheduledStart": "2026-11-02T06:34:00+01:00",
+      "scheduledEnd": "2026-11-02T07:00:00+01:00",
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/02/06.mp3",
+        "sha256": "544c03e137d29a104308d02abde5be490cbe17576d81a215506ac26514993169"
+      },
+      "clockCues": [
+        {
+          "localTime": "06:34",
+          "window": [
+            2018,
+            2026
+          ]
+        }
+      ],
+      "appearanceTimebase": "station_hour",
+      "appearances": [
+        {
+          "appearance": "press_review",
+          "capacity": "novinář a moderátor Hovorů, autorský výběr z českého tisku",
+          "introCue": [
+            2034,
+            2049
+          ],
+          "exitCue": [
+            2407,
+            2423
+          ],
+          "roleSource": "https://plus.rozhlas.cz/michael-rozsypal-5000469",
+          "name": "Michael Rozsypal"
+        },
+        {
+          "appearance": "station_report",
+          "capacity": "autorka reportáže o rozšíření sběrného dvora ve Vícenicích",
+          "introCue": [
+            2427,
+            2456
+          ],
+          "exitCue": [
+            2579,
+            2586
+          ],
+          "roleSource": "https://www.irozhlas.cz/zpravy-domov/rozsirovani-sberneho-dvora-ve-vicenicich-odmitlo-120-mistnich-vadi-jim-provoz_2611021300_zfr",
+          "name": "Veronika Bartes Vohralíková",
+          "sourceComparison": {
+            "reference": "archive",
+            "original": "https://www.irozhlas.cz/sites/default/files/audios/d36eb051cb08dd267dcdef2fb52bde3c.mp3",
+            "controlHour": {
+              "url": "https://croaod.cz/download/audiolog/plus/2026/11/02/07.mp3",
+              "sha256": "057167c3031d5f980844dc9c9b4963292f4ee5309b07a6c2f24738126d9d86ed"
+            },
+            "measurement": {
+              "windowSeconds": 8,
+              "threshold": 0.55,
+              "probes": 17,
+              "matchedProbes": 15,
+              "intervals": [
+                {
+                  "referenceStart": 0,
+                  "referenceEnd": 32,
+                  "aircheckStart": 2455.8,
+                  "aircheckEnd": 2487.8,
+                  "offsetSeconds": 2455.8,
+                  "probes": 4,
+                  "minSimilarity": 0.576
+                },
+                {
+                  "referenceStart": 40,
+                  "referenceEnd": 80,
+                  "aircheckStart": 2495.8,
+                  "aircheckEnd": 2535.8,
+                  "offsetSeconds": 2455.8,
+                  "probes": 5,
+                  "minSimilarity": 0.556
+                },
+                {
+                  "referenceStart": 88,
+                  "referenceEnd": 129,
+                  "aircheckStart": 2543.8,
+                  "aircheckEnd": 2584.8,
+                  "offsetSeconds": 2455.8,
+                  "probes": 6,
+                  "minSimilarity": 0.598
+                }
+              ],
+              "referenceSha256": "b7213dd7a252df4e728c25af2d2d72e8967641397153daf74cd3b186bd20da18",
+              "aircheckSha256": "544c03e137d29a104308d02abde5be490cbe17576d81a215506ac26514993169"
+            },
+            "control": {
+              "windowSeconds": 8,
+              "threshold": 0.55,
+              "probes": 17,
+              "matchedProbes": 0,
+              "intervals": [],
+              "referenceSha256": "b7213dd7a252df4e728c25af2d2d72e8967641397153daf74cd3b186bd20da18",
+              "aircheckSha256": "057167c3031d5f980844dc9c9b4963292f4ee5309b07a6c2f24738126d9d86ed"
+            },
+            "arguments": [
+              "--scan",
+              "--summary-json",
+              "0.55"
+            ]
+          }
+        },
+        {
+          "appearance": "station_reporter",
+          "capacity": "redaktor zahraniční redakce, příměří u města Olešky",
+          "introCue": [
+            2604,
+            2610
+          ],
+          "exitCue": [
+            2822,
+            2827
+          ],
+          "roleSource": "https://radiozurnal.rozhlas.cz/jiri-kordik-5981993",
+          "name": "Jiří Kordík"
+        },
+        {
+          "appearance": "station_report",
+          "capacity": "autorka reportáže z polských hřbitovů, zpravodajka ČRo v Polsku",
+          "introCue": [
+            2827,
+            2862
+          ],
+          "exitCue": [
+            3104,
+            3109
+          ],
+          "roleSource": "https://radiozurnal.rozhlas.cz/zpravodajka-z-krakova-polaci-se-po-teroru-nechteji-poddat-strachu-policiste-se-9655156",
+          "name": "Kateřina Havlíková"
+        },
+        {
+          "appearance": "station_reporter",
+          "capacity": "redaktorka domácí redakce, globální minimální daň",
+          "introCue": [
+            3210,
+            3216
+          ],
+          "exitCue": [
+            3447,
+            3453
+          ],
+          "roleSource": "https://croaod.cz/download/audiolog/plus/2026/11/02/06.mp3#t=3447,3453",
+          "identityNote": "Moderace výslovně uvádí domácí redakci. Jednoznačný zápis jména není ověřen."
+        }
+      ]
+    },
+    {
+      "show": "Ranní Plus",
+      "slotId": 21381246,
+      "scheduledStart": "2026-11-02T07:10:00+01:00",
+      "scheduledEnd": "2026-11-02T08:00:00+01:00",
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/02/07.mp3",
+        "sha256": "057167c3031d5f980844dc9c9b4963292f4ee5309b07a6c2f24738126d9d86ed"
+      },
+      "clockCues": [
+        {
+          "localTime": "07:08",
+          "window": [
+            488,
+            497
+          ]
+        }
+      ],
+      "appearanceTimebase": "station_hour",
+      "appearances": [
+        {
+          "appearance": "station_reporter",
+          "capacity": "redaktor domácí redakce, podklady ke koncepci výstavby armády",
+          "introCue": [
+            526,
+            533
+          ],
+          "exitCue": [
+            716,
+            724
+          ],
+          "roleSource": "https://croaod.cz/download/audiolog/plus/2026/11/02/07.mp3#t=716,724",
+          "identityNote": "Moderace výslovně uvádí domácí redakci. Jednoznačný zápis jména není ověřen."
+        },
+        {
+          "appearance": "external_interview",
+          "capacity": "bývalý náčelník Generálního štábu AČR a bezpečnostní expert CEVRO Univerzity",
+          "introCue": [
+            730,
+            740
+          ],
+          "exitCue": [
+            1155,
+            1168
+          ],
+          "roleSource": "https://www.cevro.cz/kontakty-koho-u-nas-potkate/",
+          "name": "Jiří Šedivý"
+        },
+        {
+          "appearance": "station_correspondent",
+          "capacity": "blízkovýchodní zpravodajka ČRo, povolební jednání v Izraeli",
+          "introCue": [
+            1203,
+            1211
+          ],
+          "exitCue": [
+            1503,
+            1513
+          ],
+          "roleSource": "https://radiozurnal.rozhlas.cz/evropska-klasika-s-orientalnim-nadechem-jordansko-ozivuje-biblicka-mista-9646315",
+          "name": "Jana Karasová"
+        }
+      ]
+    }
+  ]
+}

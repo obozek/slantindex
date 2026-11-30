@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-25",
+  "station": "cro-plus",
+  "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/25/plus.json",
+  "method": "Přímá kontrola hodinového souboru s uvedením pořadu a času. U každého vstupu je začátek uvedení a rozloučení dohledatelný v přiložených poslechových oknech. Okna byla vyhledána místním českým přepisem a zkontrolována druhým přepisem krátkých úseků. coreSeconds počítá od konce prvního okna do začátku druhého, včetně otázek moderace. Jde o výběr ze 7. hodiny.",
+  "blocks": [
+    {
+      "show": "Ranní Plus",
+      "slotId": 21383710,
+      "scheduledStart": "2026-11-25T07:10:00+01:00",
+      "scheduledEnd": "2026-11-25T08:00:00+01:00",
+      "aircheck": {
+        "url": "https://croaod.cz/download/audiolog/plus/2026/11/25/07.mp3",
+        "sha256": "1eddd032b87106cf7d6c3181de7d9074ff33f45881817534d2fcf69ef1fe38a6"
+      },
+      "clockCues": [
+        {
+          "localTime": "07:00",
+          "window": [
+            3,
+            15
+          ]
+        },
+        {
+          "localTime": "07:08",
+          "window": [
+            479,
+            489
+          ]
+        }
+      ],
+      "appearances": [
+        {
+          "name": "Lucie Špetová",
+          "introducedAs": "redaktorka domácí redakce ČRo",
+          "appearance": "station_reporter",
+          "introCue": [
+            510,
+            518
+          ],
+          "exitCue": [
+            675,
+            681
+          ],
+          "coreSeconds": 157,
+          "roleSource": "https://www.irozhlas.cz/lucie-spetova-8986701"
+        },
+        {
+          "name": "Věra Jourová",
+          "introducedAs": "poradkyně prezidenta, bývalá místopředsedkyně Evropské komise pro hodnoty a transparentnost",
+          "appearance": "external_interview",
+          "introCue": [
+            725,
+            738
+          ],
+          "exitCue": [
+            1062,
+            1073
+          ],
+          "coreSeconds": 324,
+          "roleSource": "https://www.hrad.cz/cs/prezident-cr/soucasny-prezident-cr/poradci-prezidenta-republiky"
+        },
+        {
+          "name": "Oldřich Bureš",
+          "introducedAs": "vedoucí Centra bezpečnostních studií Metropolitní univerzity Praha, působí také na FSV UK",
+          "appearance": "external_interview",
+          "introCue": [
+            1110,
+            1126
+          ],
+          "exitCue": [
+            1405,
+            1416
+          ],
+          "coreSeconds": 279,
+          "roleSource": "https://www.c4ss.cz/lide/interni-vyzkumni-pracovnici/oldrich-bures/"
+        }
+      ],
+      "appearanceTimebase": "station_hour"
+    }
+  ]
+}

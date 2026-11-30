@@ -1,0 +1,57 @@
+---
+import Layout from "../components/Layout.astro";
+import Dashboard from "../components/Dashboard.astro";
+import Credits from "../components/Credits.astro";
+import {axes,axisName,airKinds,data,dateText,entityUrl,evidenceUrl,filters,name,number,roleNames,signed,statuses,timeText,viewUrl} from "../lib/data";
+import type {Credit,Point} from "../lib/data";
+
+export function getStaticPaths() {
+  const paths=[];
+  for(const [slug,view] of Object.entries(data.views)){
+    for(const [filter,selection] of Object.entries(view.filters)){
+      const route=viewUrl(slug,filter).slice(1,-1);
+      if(route) paths.push({params:{route},props:{type:"dashboard",slug,filter}});
+      for(const point of selection.trend??[]){
+        if(point.credits) paths.push({params:{route:"okno/"+slug+"/"+filter+"/"+point.end},props:{type:"window",slug,filter,point}});
+      }
+    }
+  }
+  for(const [kind,prefix] of [["assessment","posudek"],["episode","dil"],["airing","vysilani"]] as const)
+    for(const id of Object.keys(data.records[kind])) paths.push({params:{route:prefix+"/"+id},props:{type:kind,id}});
+  return paths;
+}
+const {type,slug,filter,id,point}=Astro.props;
+const rec=data.records;
+const air=type==="airing"?rec.airing[id]:null;
+const ep=air?rec.episode[air.episode]:type==="episode"?rec.episode[id]:null;
+const review=type==="assessment"?rec.assessment[id]:null;
+const windowPoint=point as Point|undefined;
+const title=review?"Podklad pro skóre":ep?.title||"Podklady k bodu trendu";
+const windowRows:Credit[]=windowPoint?.credits?.map(([airing,person,seconds,estimated,original])=>({
+  ...data.ledger[airing+"/"+person],episode:rec.airing[airing].episode,airing,person,seconds,estimated,original
+}))??[];
+---
+{type==="dashboard"?<Dashboard slug={slug} filter={filter}/>:<Layout title={title}>
+<p class="crumb"><a href="/">Přehled stanice</a> / {type==="airing"?"Vysílání":type==="episode"?"Epizoda":type==="window"?"Vývoj v čase":"Hodnocení"}</p>
+<h1>{title}</h1>
+{windowPoint && <><p class="lead">{data.views[slug].title} · {filters[filter]}</p><p>{dateText(windowPoint.start)} – {dateText(windowPoint.end)}</p>
+<p>{axes.map(a=>axisName[a]+" "+signed(windowPoint[a])).join(" · ")}</p><Credits rows={windowRows}/></>}
+{ep && <><p class="lead"><a href={"/porad/"+ep.show+"/"}>{rec.show[ep.show].name}</a></p>
+{air?<><p>{timeText(air.start)} – {timeText(air.end)} · {airKinds[air.kind]}</p><p><a href={"/dil/"+ep.id+"/"}>Původní epizoda a všechna vysílání</a> · <a href={evidenceUrl(air.source)}>Zdroj odvysílání ↗</a></p></>:
+<><p>Datum vzniku {ep.made?dateText(ep.made):"neověřeno"} · <a href={evidenceUrl(ep.source)}>Zdroj epizody ↗</a></p><h2>Vysílání epizody</h2><ul>{Object.values(rec.airing).filter(a=>a.episode===ep.id).map(a=><li><a href={"/vysilani/"+a.id+"/"}>{timeText(a.start)} · {airKinds[a.kind]}</a></li>)}</ul></>}
+{air?.segments && <details><summary>Časové úseky použité pro výpočet</summary>
+<p>Začátek a konec jsou v sekundách od začátku tohoto vysílání. Úsek s neúplným obsazením zůstává nepřidělený.</p>
+<div class="tablebox"><table><thead><tr><th>Od–do (s)</th><th>Účastníci</th><th>Podklad</th></tr></thead>
+<tbody>{air.segments.map(segment => <tr><th>{segment.start}–{segment.end}</th>
+<td>{segment.people.map(name).join(", ")}</td><td>{!segment.complete ? "Neúplné obsazení" :
+ segment.estimated ? "Odhad hranic úseku" : "Doložené hranice úseku"}</td></tr>)}</tbody></table></div></details>}
+<h2>{air?"Započtené příspěvky ve vysílání":"Doložené obsazení"}</h2>
+{Object.entries(ep.appearances).filter(([p])=>!air||data.ledger[air.id+"/"+p]).map(([p,app])=>{
+const line=air?data.ledger[air.id+"/"+p]:null;
+return <article class="person" id={p}><h3><a href={entityUrl(p)}>{name(p)}</a></h3><p>{app.roles.map(k=>roleNames[k]).join(", ")}{app.represents && <> · zastupuje <a href={entityUrl(app.represents)}>{name(app.represents)}</a></>}</p>
+{line&&<><p><b>{number(line.seconds/60)} min</b>, z toho odhad {number(line.estimated/60)} min.</p>{axes.map(a=>{const s=line.axes[a];return <p>{axisName[a]} · {s.score===null?statuses[s.status]:signed(s.score)} · {s.subject?({person:"osobní profil",institution:"profil instituce",party:"profil strany"}[rec.entity[s.subject].type])+" "+name(s.subject):"původ neurčen"} {s.assessment&&<a href={"/posudek/"+s.assessment+"/"}>Podklad pro skóre</a>}</p>})}</>}
+<blockquote>{app.passage}</blockquote><a href={evidenceUrl(app.source)}>Doklad o účasti ↗</a></article>})}</>}
+{review && <><p class="lead"><a href={entityUrl(review.subject)}>{name(review.subject)}</a> · {axisName[review.axis]} · {review.score===null?statuses[review.status]:signed(review.score)}</p>
+<p>{review.reason}</p><p>Platí od {dateText(review.since)}{review.until && " do "+dateText(review.until)+" (mimo tento den)"} · revize {review.revision} z {dateText(review.reviewedAt)}</p>
+{review.evidence && <section><h2>Podklad hodnocení</h2><blockquote>{review.evidence.quote}</blockquote><p>{review.evidence.author} · {dateText(review.evidence.date)} · {review.evidence.locator}</p><a href={evidenceUrl(review.evidence.url)}>Otevřít původní doklad ↗</a></section>}</>}
+</Layout>}

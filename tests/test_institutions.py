@@ -1,0 +1,31 @@
+import json
+from datetime import date
+from unittest import TestCase
+from urllib.parse import urlsplit
+
+from slantindex.release import ROOT
+
+
+class InstitutionalBaselineTests(TestCase):
+    def test_each_profile_has_a_unique_identity_and_traceable_sources(self):
+        profiles = json.loads((ROOT / "data/research/institutions.json").read_text())
+        self.assertGreater(len(profiles), 0)
+        self.assertEqual(len(profiles), len({p["id"] for p in profiles}))
+        for p in profiles:
+            with self.subTest(profile=p["id"]):
+                self.assertRegex(p["id"], r"^[a-z0-9]+(-[a-z0-9]+)*$")
+                for key in ("name", "kind", "description", "finding"):
+                    self.assertTrue(p[key].strip())
+                example = p["example"]
+                date.fromisoformat(example["date"])
+                self.assertTrue(example["show"] and example["topic"])
+                for url in (p["about"], p["publication"], example["url"]):
+                    self.assertEqual(urlsplit(url).scheme, "https")
+                    self.assertTrue(urlsplit(url).hostname)
+                hostname = urlsplit(example["url"]).hostname
+                self.assertIn(hostname, {"plus.rozhlas.cz", "radiozurnal.rozhlas.cz"})
+                if hostname == "radiozurnal.rozhlas.cz":
+                    records = (ep for path in (ROOT / "data/research/broadcasts").glob("*.json")
+                               for ep in json.loads(path.read_text()))
+                    self.assertTrue(any(ep.get("creditSource") == example["url"] and ep["date"] == example["date"]
+                                        and p["name"] in ep["organizations"] for ep in records))
