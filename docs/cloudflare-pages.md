@@ -2,7 +2,7 @@
 
 ## Custom domains
 
-GitHub Actions deploys the observed build to `staging.slantindex.tap2.dev` after a push to `main`. Publishing a stable GitHub Release deploys the observed build from the release tag to `slantindex.tap2.dev`. Both paths require passing observed and demo checks, the repository variable `SLANTINDEX_CUSTOM_DOMAINS=true`, and the Actions secret `CLOUDFLARE_API_TOKEN`. The [workflow](../.github/workflows/check.yml) downloads the tested artifact and checks the public files over HTTPS. See the [repository deployment settings](../README.md#optional-custom-domain-deployment) for credentials and target configuration.
+The dedicated Pages project `slantindex-staging` builds `main` in observed mode after a merge. Open [staging](https://staging.slantindex.tap2.dev) or its [Pages address](https://slantindex-staging.pages.dev). Preview branches are disabled. A stable GitHub release uses the separate optional production Worker at `slantindex.tap2.dev`. Its Actions job requires `SLANTINDEX_CUSTOM_DOMAINS=true` and `CLOUDFLARE_API_TOKEN`.
 
 ## Separate Pages sites
 
@@ -50,5 +50,3 @@ The local decision and its changes commit atomically. The remote acknowledgement
 ## Release boundaries
 
 Real named editorial packs require a private privacyDecision with reference, controller, purpose, lawfulBasis, retention and reviewer. A personal assessment additionally requires sensitiveBasis and its own personalDecisionReference. Withdrawal records and private proposals are excluded from publication. Rendering the current revisions additionally requires a private approvals file keyed by kind/id with digest, reviewer, decisionReference and formats containing both pages and download. The reference identifies the editor's underlying purpose, retention and disclosure decision. Changed digests require fresh review. The public builds here use the versioned non-personal schedule and curated research aggregates, with no approvals file or named SQLite database in CI.
-
-The dedicated staging Pages project `slantindex-staging` builds the observed site from `main`. Its hosts are https://staging.slantindex.tap2.dev and https://slantindex-staging.pages.dev. Preview branches are disabled. Keep the alternative Actions Worker deployment disabled on this hostname while Pages owns it.
