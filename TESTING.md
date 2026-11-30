@@ -93,3 +93,5 @@ To reproduce the public schedule evidence CSV from saved broadcaster responses, 
 python3 -m slantindex.schedule_evidence "$SAVED_DAYS" --from 2026-10-29 --to 2026-11-27 --out /tmp/schedule-evidence.csv
 cmp /tmp/schedule-evidence.csv data/research/schedules/2026-11-27.csv
 ```
+
+The browser journeys open each curated institution from the directory, check both axes and follow the primary evidence. When public guest cards are present, they check the guest portrait, both axes, the linked institution and viewport width.

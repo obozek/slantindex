@@ -1,0 +1,26 @@
+---
+import Layout from "../../components/Layout.astro";
+import ProfileImage from "../../components/ProfileImage.astro";
+import InstitutionMarks from "../../components/InstitutionMarks.astro";
+import {institutions, guests} from "../../lib/profiles";
+import {data,dateText,axisName} from "../../lib/data";
+import {anchor} from "../../lib/broadcasts";
+export const getStaticPaths = () => institutions.filter(item=>!data.views["instituce/"+item.id])
+  .map(item=>({params:{id:item.id},props:{item}}));
+const {item} = Astro.props;
+const {profile, broadcasts} = item;
+const sources = data.positionSources.filter(s=>s.organization===item.name);
+const participants = guests.filter(person=>person.appearances.some(a=>a.institution===item.id));
+---
+<Layout title={item.name}><div class="profile-page"><p class="crumb"><a href="/instituce/">Instituce</a> / {item.name}</p>
+<header class="profile-heading"><div>{profile && <p class="kicker">{profile.kind}</p>}<h1>{item.name}</h1>
+<p class="lead">{profile?.description ?? "ČRo tuto organizaci uvádí u účastníka vysílání."}</p>
+{profile && <a href={profile.about}>O organizaci ↗</a>}</div><ProfileImage id={item.id} name={item.name} logo/></header>
+<section><h2>Zařazení na osách</h2><InstitutionMarks id={item.id}/>
+{sources.map(s=><p><b>{axisName[s.axis]}</b> · {dateText(s.date)}<br/><q>{s.quote}</q> <a href={s.url}>{s.locator} ↗</a></p>)}</section>
+{profile && <section><h2>Činnost a zdroje</h2><p>{profile.finding} <a href={profile.publication}>Původní podklad ↗</a></p></section>}
+<section><h2>Ve vysílání</h2>{profile && <p>{profile.example.show} · {dateText(profile.example.date)}<br/><a href={profile.example.url}>{profile.example.topic} ↗</a></p>}
+{participants.map(person=><p><a href={"/hoste/"+person.id+"/"}>{person.name}</a></p>)}
+{broadcasts && <a href={"/porady/#org-"+anchor(item.name)}>Spárované díly: {broadcasts.episodes.length} · Termíny v programu: {broadcasts.slots}</a>}
+{profile?.verification && <p>{profile.verification.text} <a href={profile.verification.source}>Porovnání a zdrojové nahrávky ↗</a></p>}
+</section></div></Layout>

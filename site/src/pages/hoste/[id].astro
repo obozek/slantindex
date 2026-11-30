@@ -1,0 +1,20 @@
+---
+import Layout from "../../components/Layout.astro";
+import ProfileImage from "../../components/ProfileImage.astro";
+import InstitutionMarks from "../../components/InstitutionMarks.astro";
+import {guests, institutions} from "../../lib/profiles";
+import {axes,axisName,dateText} from "../../lib/data";
+export const getStaticPaths = () => guests.map(person => ({params:{id:person.id},props:{person}}));
+const {person} = Astro.props;
+---
+<Layout title={person.name}><div class="profile-page">
+<p class="crumb"><a href="/hoste/">Hosté</a> / {person.name}</p>
+<header class="profile-heading"><div><h1>{person.name}</h1><p class="lead">{person.description}</p></div>
+<ProfileImage id={person.id} name={person.name}/></header>
+<section><h2>Zařazení na osách</h2><InstitutionMarks id={person.id} subject={null}/>
+{person.appearances.map(a=><dl>{axes.map(axis=><div><dt><strong>{axisName[axis]}</strong></dt>
+<dd>{a[axis]} <a href={a.url}>Vyjádření v pořadu ↗</a></dd></div>)}</dl>)}</section>
+<section><h2>Doložená vystoupení</h2>{person.appearances.map(a => <article>
+<p class="kicker">{a.show} · {dateText(a.date)}</p><h3><a href={a.url}>{a.topic} ↗</a></h3>
+<p>ČRo uvádí hosta za <a href={"/instituce/"+a.institution+"/"}>{institutions.find(i=>i.id===a.institution)?.name}</a>.</p>
+</article>)}</section></div></Layout>

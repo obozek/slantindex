@@ -1,5 +1,6 @@
 ---
 import InstitutionMarks from "../components/InstitutionMarks.astro";
+import {institutionByName} from "../lib/profiles";
 import Layout from "../components/Layout.astro";
 import {axisName, data, dateText, number, timeText} from "../lib/data";
 import {pragueDay} from "../lib/days";
@@ -24,7 +25,7 @@ const stationKinds:Record<string,string> = {
 const segmentNames = {interview:"Rozhovor", sequential_interview:"Rozhovor", joint_interview:"Společný rozhovor", correspondent_report:"Vstup zpravodaje"};
 const showPaths = new Map(Object.entries(data.views).filter(([,view]) => view.kind === "show")
   .map(([slug, view]) => [view.title, "/" + slug + "/"] as const));
-const profiles = new Map(data.institutions.map(profile => [profile.name, profile]));
+
 const subjects = new Map(Object.values(data.records.entity).filter(e => e.type !== "person").map(e => [e.name, e.id]));
 const sources = Map.groupBy(data.positionSources, item => item.organization);
 const episodeId = (ep: typeof data.broadcasts[number]) => "dil-" + ep.slots[0].id;
@@ -78,7 +79,7 @@ const episodeId = (ep: typeof data.broadcasts[number]) => "dil-" + ep.slots[0].i
 <input type="search" id="org-query" autocomplete="off"/><small id="org-count" role="status"></small></div>
 {organizations.map((org, i) => <details id={"org-"+anchor(org.name)} data-organization={org.name}><summary>{org.name} · díly {org.episodes.length} · termíny {org.slots}</summary>
 <InstitutionMarks id={"adresar-"+i} subject={subjects.get(org.name) ?? null}/>
-{profiles.has(org.name) && <p><a href={"/instituce/#"+profiles.get(org.name)!.id}>Profil a výzkum organizace ↗</a></p>}
+{institutionByName.has(org.name) && <p><a href={"/instituce/"+institutionByName.get(org.name)!.id+"/"}>Profil a výzkum organizace ↗</a></p>}
 {data.researchWindow?.organizationMinutes[org.name] !== undefined &&
   <p>Přidělený čas v ověřeném vzorku: {number(data.researchWindow.organizationMinutes[org.name])} min.</p>}
 <ul>{org.episodes.map(ep => <li><a href={"#"+episodeId(ep)}>{ep.show} · {ep.topic}</a></li>)}</ul>
