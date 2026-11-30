@@ -32,6 +32,10 @@ Pro každou ze tří hodin lze výsledek včetně jednotlivých shod reprodukova
 
 U Žárovek uvádí rozpis v 10:33 i 21:33 částicového fyzika Pavla Váňu a výzkum v CERNu. Těmto termínům odpovídá díl publikovaný už 31. října. U pořadu Mezi námi spojují nedělní anotaci se sobotním dílem mimo jiné jména herečky Anny Datiashvili a dokumentaristky Maji Penčić. [Žárovky s Pavlem Váňou](https://www.mujrozhlas.cz/rapi/view/episode/939ac911-d16a-3f5d-96f6-5a14d08c42b3) · [Mezi námi](https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3705032)
 
+## Svět ve 20 minutách
+
+V sobotu 28. listopadu je k termínu ve 13:05 (ID `21384070`) přiřazen díl o příjmech influencerů v manosféře. ČRo uvádí dvě pravidelné nedělní reprízy, ve 2:05 a v 19:05. Rozpis na 29. listopadu označuje jako reprízy termíny 2:05–2:30 (ID `21384117`) a 19:07–19:30 (ID `21384182`). Číslo `6504146` označuje pořad a je společné i jiným vydáním. Obě nedělní přiřazení zůstávají otevřená pro zvukové porovnání se sobotním dílem. [Sobotní vydání](https://plus.rozhlas.cz/jak-manosfera-vydelava-na-nejistote-muzu-influenceri-propaguji-kosmetiku-modu-i-9659429) · [Vysílací časy pořadu](https://plus.rozhlas.cz/svet-ve-20-minutach-6504146/o-poradu) · [Záznam od 2:00](https://croaod.cz/download/audiolog/plus/2026/11/29/02.mp3) · [Záznam od 19:00](https://croaod.cz/download/audiolog/plus/2026/11/29/19.mp3)
+
 ## Názory a argumenty
 
 V pěti termínech se opakuje stejná anotace se jménem Kamily Pešekové. Každý hodinový záznam jsme porovnali s oběma archivními vydáními. Tabulka uvádí počet shodných osmivteřinových sond z celého vydání a délku nejdelší souvislé shody při stejném posunu. [Sobotní vydání](https://plus.rozhlas.cz/poslechnete-si-vsechny-sobotni-komentare-s-kamilou-pesekovou-9659651) · [Nedělní vydání](https://plus.rozhlas.cz/poslechnete-si-vsechny-nedelni-komentare-s-kamilou-pesekovou-9659764)
