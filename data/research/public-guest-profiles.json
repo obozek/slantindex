@@ -1,5 +1,54 @@
 [
   {
+    "id": "anna-abramchuk",
+    "name": "Anna Abramchuk",
+    "description": "Spoluzakladatelka Asociace MOST UA-CZ. V pořadu s ní vedla rozhovor Oleksandra Simochko.",
+    "appearances": [
+      {
+        "date": "2026-11-28",
+        "show": "Mezi námi",
+        "topic": "Zapojení lidí z Ukrajiny do života v Česku",
+        "url": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3705032",
+        "institution": "most-ua-cz",
+        "roleNote": "ČRo ji představuje jako spoluzakladatelku spolku a studentku žurnalistiky. Anotace jí nepřipisuje oficiální prohlášení spolku.",
+        "economic": "Anotace rozhovoru neuvádí její návrh na financování integrace nebo změnu veřejných výdajů.",
+        "cultural": "Účast v rozhovoru o integraci sama nedokládá její stanovisko ke konkrétním právům či povinnostem příchozích.",
+        "affiliationRole": "Spoluzakladatelka",
+        "professionalSource": {
+          "label": "Vedení spolku MOST UA-CZ",
+          "url": "https://www.most-uacz.com/cs/o-nas"
+        }
+      }
+    ],
+    "portraitNote": {
+      "text": "Oprávnění k převzetí portrétu zatím není doloženo."
+    }
+  },
+  {
+    "id": "anna-datiashvili",
+    "name": "Anna Datiashvili",
+    "description": "Herečka. S Tatianou Čabákovou hovořila o vyrůstání ve dvou jazycích a kulturách.",
+    "appearances": [
+      {
+        "date": "2026-11-28",
+        "show": "Mezi námi",
+        "topic": "Dětství mezi češtinou a gruzínštinou",
+        "url": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3705032",
+        "institution": null,
+        "roleNote": "ČRo ji uvádí jako herečku. V anotaci nevystupuje za konkrétní divadlo.",
+        "economic": "V popisu rozhovoru o dvojjazyčném dětství není stanovisko k daním ani k veřejným výdajům.",
+        "cultural": "Z vyprávění o vyrůstání ve dvou kulturách nelze určit její názor na jazykovou nebo integrační politiku.",
+        "professionalSource": {
+          "label": "Téma rozhovoru v programu ČRo k repríze",
+          "url": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/29/plus.json"
+        }
+      }
+    ],
+    "portraitNote": {
+      "text": "Oprávnění k převzetí portrétu zatím není doloženo."
+    }
+  },
+  {
     "id": "benedikt-mohelnik",
     "name": "Benedikt Mohelník",
     "description": "Dominikán, který ve Vertikále debatoval o významu adventu v konzumní společnosti.",
@@ -160,6 +209,30 @@
       "text": "Licence k převzetí portrétu zatím není ověřena.",
       "url": "https://www.horska-medicina.cz/spolecnost/kontakt/",
       "label": "Profesní profil u organizace"
+    }
+  },
+  {
+    "id": "maja-pencic",
+    "name": "Maja Penčić",
+    "description": "Dokumentaristka. Příspěvek Lidije Stevanović se věnoval tomu, jak ve filmech zpracovává rodinnou minulost.",
+    "appearances": [
+      {
+        "date": "2026-11-28",
+        "show": "Mezi námi",
+        "topic": "Rodinná minulost v dokumentárním filmu",
+        "url": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3705032",
+        "institution": null,
+        "roleNote": "Sobotní anotace jmenuje filmařku jako téma příspěvku. Program nedělní reprízy výslovně uvádí, že sama mluví o své práci. Zastupovanou instituci neuvádí.",
+        "economic": "Text se věnuje námětu její tvorby. Otázku financování filmu ani její názor na veřejné výdaje neřeší.",
+        "cultural": "Rodinné téma dokumentu nedokládá postoj autorky k rodinnému právu nebo občanským svobodám.",
+        "professionalSource": {
+          "label": "Doklad vystoupení v programu ČRo k repríze",
+          "url": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/29/plus.json"
+        }
+      }
+    ],
+    "portraitNote": {
+      "text": "Oprávnění k převzetí portrétu zatím není doloženo."
     }
   },
   {

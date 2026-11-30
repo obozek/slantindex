@@ -833,5 +833,36 @@
         "reason": "Rozhovor vysvětluje chování zvířat a jejich péči. Neobsahuje stanovisko zahrady k právům lidí nebo osobním svobodám."
       }
     ]
+  },
+  {
+    "id": "most-ua-cz",
+    "name": "Asociace MOST UA-CZ",
+    "kind": "Zapsaný spolek",
+    "description": "Spolek propojuje mladé lidi z Ukrajiny v Česku s českými a evropskými institucemi.",
+    "about": "https://www.most-uacz.com/cs/o-nas",
+    "finding": "Mezi cíle spolku patří účast ukrajinské komunity na veřejném životě a zachování její kulturní identity při integraci.",
+    "publication": "https://www.most-uacz.com/cs/o-nas",
+    "example": {
+      "date": "2026-11-28",
+      "show": "Mezi námi",
+      "topic": "Rozhovor se spoluzakladatelkou spolku Annou Abramchuk",
+      "url": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3705032"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "reason": "ČRo dokládá účast spoluzakladatelky. V anotaci není návrh spolku na výši daní, přerozdělování ani financování integrace.",
+        "date": "2026-11-28",
+        "document": "ČRo, vydání Mezi námi",
+        "url": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3705032"
+      },
+      {
+        "axis": "cultural",
+        "reason": "Pořad představuje činnost spoluzakladatelky. Anotace neobsahuje stanovisko spolku k právnímu postavení menšin ani k rozsahu občanských svobod.",
+        "date": "2026-11-28",
+        "document": "ČRo, vydání Mezi námi",
+        "url": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3705032"
+      }
+    ]
   }
 ]

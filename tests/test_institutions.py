@@ -23,7 +23,15 @@ class InstitutionalBaselineTests(TestCase):
                     self.assertEqual(urlsplit(url).scheme, "https")
                     self.assertTrue(urlsplit(url).hostname)
                 hostname = urlsplit(example["url"]).hostname
-                self.assertIn(hostname, {"plus.rozhlas.cz", "radiozurnal.rozhlas.cz"})
+                self.assertIn(hostname, {"plus.rozhlas.cz", "radiozurnal.rozhlas.cz", "www.mujrozhlas.cz"})
+                if hostname == "www.mujrozhlas.cz":
+                    episodes = json.loads((ROOT / "data/research/broadcasts" / (example["date"] + ".json")).read_text())
+                    self.assertTrue(any(ep["source"] == example["url"] and ep["show"] == example["show"]
+                                        for ep in episodes))
+                    guests = json.loads((ROOT / "data/research/public-guest-profiles.json").read_text())
+                    self.assertTrue(any(a["institution"] == p["id"] and a["url"] == example["url"]
+                                        and a["date"] == example["date"] and a["show"] == example["show"]
+                                        for guest in guests for a in guest["appearances"]))
                 if hostname == "radiozurnal.rozhlas.cz":
                     records = (ep for path in (ROOT / "data/research/broadcasts").glob("*.json")
                                for ep in json.loads(path.read_text()))
