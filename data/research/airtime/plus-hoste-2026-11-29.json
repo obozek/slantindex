@@ -2,7 +2,7 @@
   "date": "2026-11-29",
   "station": "cro-plus",
   "scheduleSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/29/plus.json",
-  "method": "V každém hodinovém záznamu vymezují introCue a exitCue okna představení a rozloučení v sekundách od začátku souboru. Hranice v celých sekundách vycházejí ze strojového přepisu. Mezi okny mohou zaznít otázky moderátorky i vložené citace dalších osob.",
+  "method": "V každém hodinovém záznamu vymezují introCue a exitCue okna představení a rozloučení nebo závěrečného podpisu reportáže v sekundách od začátku souboru. Hranice v celých sekundách vycházejí ze strojového přepisu. Mezi okny mohou zaznít otázky moderátorky i vložené citace dalších osob.",
   "blocks": [
     {
       "show": "Odpolední Plus",
@@ -121,6 +121,22 @@
             867
           ],
           "roleSource": "https://informace.rozhlas.cz/cesky-rozhlas-posila-na-zpravodajske-posty-do-zahranici-zkusene-novinarky-8921340"
+        },
+        {
+          "name": "Jana Ciglerová",
+          "introducedAs": "americká zpravodajka Českého rozhlasu",
+          "appearance": "station_report",
+          "introCue": [
+            902,
+            910
+          ],
+          "exitCue": [
+            1160,
+            1164
+          ],
+          "roleSource": "https://plus.rozhlas.cz/z-cervene-floridy-do-modre-virginie-jak-politika-meni-kazdodenni-zivot-americanu-9643308",
+          "topicSource": "https://www.irozhlas.cz/zpravy-svet/nejhorsi-je-autocenzura-protoze-je-nakazliva-ja-uz-se-nikdy-nebudu-bat-rika-v_2611290950_bod",
+          "appearanceNote": "Předání slova a podpis z New Yorku vymezují reportáž o přehlídce československého filmu v MoMA. Uvnitř zazní mimo jiné Magda Vášáryová a návštěvníci projekce."
         }
       ]
     },

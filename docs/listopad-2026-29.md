@@ -110,3 +110,9 @@ Ve čtyřech nedělních blocích jsme v hodinových nahrávkách dohledali pře
 | 18:10 | Kateřina Ferenčíková, [spolupracovnice Českého rozhlasu ve Španělsku](https://radiozurnal.rozhlas.cz/demonstrace-za-dostupne-bydleni-ve-spanelsku-nastup-sezony-respiracnich-9647415). Španělské volby a podpora strany Vox. | [15:50–16:01](https://croaod.cz/download/audiolog/plus/2026/11/29/18.mp3#t=950,961) | [20:13–20:30](https://croaod.cz/download/audiolog/plus/2026/11/29/18.mp3#t=1213,1230) | 04:12 |
 
 [Časová okna, role a kontrolní součty čtyř hodinových souborů](../data/research/airtime/plus-hoste-2026-11-29.json)
+
+### Reportáž z New Yorku
+
+Po rozhovoru z Lotyšska uvádí moderátorka Janu Ciglerovou jako americkou zpravodajku. Od [předání slova v čase 15:02–15:10](https://croaod.cz/download/audiolog/plus/2026/11/29/17.mp3#t=902,910) do [podpisu z New Yorku v čase 19:20–19:24](https://croaod.cz/download/audiolog/plus/2026/11/29/17.mp3#t=1160,1164) zbývá mezi okny **4:10**. V reportáži z přehlídky československých filmů v MoMA mluví také Magda Vášáryová a návštěvníci projekce. Jejich individuální minutáž zůstává otevřená. [Reportáž Jany Ciglerové na iROZHLASu](https://www.irozhlas.cz/zpravy-svet/nejhorsi-je-autocenzura-protoze-je-nakazliva-ja-uz-se-nikdy-nebudu-bat-rika-v_2611290950_bod)
+
+Po podpisu následuje [příspěvek ke století vysílání pro školy](https://croaod.cz/download/audiolog/plus/2026/11/29/17.mp3#t=1164). Zbývá potvrdit jeho autorku a dohledat konec.
