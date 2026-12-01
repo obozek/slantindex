@@ -428,7 +428,23 @@
       "show": "Pro a proti",
       "topic": "Spolupráce poslaneckých klubů a průběh jednání Sněmovny",
       "url": "https://plus.rozhlas.cz/odpovednost-za-atmosferu-ve-snemovne-ma-koalice-tvrdi-sebelova-mala-zlepsit-muze-9657229"
-    }
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2025-05-17",
+        "reason": "Program upravuje progresi daně z příjmů a vratný bonus tak, aby zvýšil příjmy veřejných rozpočtů a snížil příjmovou nerovnost.",
+        "document": "STAN, Dobrý program – Daně",
+        "url": "https://www.starostove.cz/dobry-program-detailne"
+      },
+      {
+        "axis": "cultural",
+        "date": "2025-05-17",
+        "reason": "Program prosazuje rovné manželství a samostatně možnost lékařsky asistovaného dobrovolného odchodu nevyléčitelně nemocných.",
+        "document": "STAN, Dobrý program – Rodinná politika a Důstojný odchod ze života",
+        "url": "https://www.starostove.cz/dobry-program-detailne"
+      }
+    ]
   },
   {
     "id": "aperio",

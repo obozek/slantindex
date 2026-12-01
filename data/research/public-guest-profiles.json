@@ -2065,5 +2065,79 @@
         }
       }
     ]
+  },
+  {
+    "id": "josef-nerusil",
+    "name": "Josef Nerušil",
+    "description": "Poslanec za SPD a místopředseda sněmovního výboru pro evropské záležitosti. V Pro a proti hájil zrušení poplatků za veřejnoprávní média a reagoval na studentské protesty.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-11-16",
+        "topic": "Studentské protesty a financování veřejnoprávních médií",
+        "url": "https://plus.rozhlas.cz/o-zmene-poplatku-je-treba-diskutovat-zni-od-starostu-spd-vzkazuje-pro-nas-se-ani-9656816",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/5da6f1cf-91fe-3357-a329-9e920a63a3c9",
+        "institution": "spd",
+        "affiliationRole": "Poslanec za",
+        "roleNote": "ČRo uvádí Josefa Nerušila a Zdenu Kašparovou jako diskutující poslance. Moderátorem vydání je Lukáš Matoška; do hostovské účasti se nepočítá.",
+        "professionalSource": {
+          "label": "Profil poslance a členství v klubu SPD",
+          "url": "https://www.psp.cz/sqw/detail.sqw?id=6664&s=1"
+        },
+        "economic": "Nerušil obhajuje zrušení povinných poplatků a nahrazení financování veřejnoprávních médií. Pro výpočet platí schválené ekonomické skóre SPD −1; nejde o jeho osobní skóre.",
+        "economicEvidence": {
+          "author": "Josef Nerušil",
+          "date": "2026-11-16",
+          "locator": "Odpověď k výzvě na stažení návrhu a zahájení diskuse o financování médií",
+          "quote": "Je to součást našeho programového prohlášení, že se koncesionářský poplatek zruší a že se financování veřejnoprávních médií nahradí jiným způsobem.",
+          "url": "https://plus.rozhlas.cz/o-zmene-poplatku-je-treba-diskutovat-zni-od-starostu-spd-vzkazuje-pro-nas-se-ani-9656816"
+        },
+        "cultural": "Nerušil označuje protest a kritiku za legitimní. Pro výpočet kulturní osy se použije schválené skóre SPD −1, založené na programu hnutí, nikoli osobní skóre tohoto výroku.",
+        "culturalEvidence": {
+          "author": "Josef Nerušil",
+          "date": "2026-11-16",
+          "locator": "Odpověď na otázku k demonstraci na Letné",
+          "quote": "Určitě mám pro protest pochopení, nepovažuji je za nic špatného. Kritika je legitimní záležitost.",
+          "url": "https://plus.rozhlas.cz/o-zmene-poplatku-je-treba-diskutovat-zni-od-starostu-spd-vzkazuje-pro-nas-se-ani-9656816"
+        }
+      }
+    ]
+  },
+  {
+    "id": "zdena-kasparova",
+    "name": "Zdena Kašparová",
+    "description": "Poslankyně za STAN a členka sněmovních výborů pro životní prostředí a vzdělávání. V Pro a proti hájila veřejnou diskusi o financování médií a legitimitu studentských protestů.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-11-16",
+        "topic": "Studentské protesty a financování veřejnoprávních médií",
+        "url": "https://plus.rozhlas.cz/o-zmene-poplatku-je-treba-diskutovat-zni-od-starostu-spd-vzkazuje-pro-nas-se-ani-9656816",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/5da6f1cf-91fe-3357-a329-9e920a63a3c9",
+        "institution": "stan",
+        "affiliationRole": "Poslankyně za",
+        "roleNote": "ČRo uvádí Zdenu Kašparovou a Josefa Nerušila jako diskutující poslance. Moderátorem vydání je Lukáš Matoška; do hostovské účasti se nepočítá.",
+        "professionalSource": {
+          "label": "Profil poslankyně a členství v klubu STAN",
+          "url": "https://www.psp.cz/sqw/detail.sqw?id=7008"
+        },
+        "economic": "Kašparová požaduje celospolečenskou diskusi o změně financování veřejnoprávních médií. Pro výpočet platí schválené ekonomické skóre STAN +1; nejde o její osobní skóre.",
+        "economicEvidence": {
+          "author": "Zdena Kašparová",
+          "date": "2026-11-16",
+          "locator": "Odpověď k výzvě na stažení návrhu a zahájení diskuse o financování médií",
+          "quote": "Starostové svolali jednání s představiteli veřejnoprávních médií a odborníky z řad kultury i médií, ale nikdo z vládních představitelů, ani z koalice na jednání nepřišel.",
+          "url": "https://plus.rozhlas.cz/o-zmene-poplatku-je-treba-diskutovat-zni-od-starostu-spd-vzkazuje-pro-nas-se-ani-9656816"
+        },
+        "cultural": "Kašparová považuje veřejný protest za normální součást demokracie. Pro výpočet kulturní osy se použije schválené skóre STAN +2, založené na programu hnutí, nikoli osobní skóre tohoto výroku.",
+        "culturalEvidence": {
+          "author": "Zdena Kašparová",
+          "date": "2026-11-16",
+          "locator": "Odpověď na otázku k demonstraci na Letné",
+          "quote": "Žijeme v demokratické společnosti a to, že lidé projeví svůj názor na demonstracích, je úplně normální.",
+          "url": "https://plus.rozhlas.cz/o-zmene-poplatku-je-treba-diskutovat-zni-od-starostu-spd-vzkazuje-pro-nas-se-ani-9656816"
+        }
+      }
+    ]
   }
 ]
