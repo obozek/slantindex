@@ -229,6 +229,33 @@
     }
   },
   {
+    "id": "lukas-houdek",
+    "name": "Lukáš Houdek",
+    "description": "Dokumentarista a investigativní novinář. Petru Vizinovi popsal, jak Jeffrey Epstein získával další oběti.",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "show": "Interview Plus",
+        "topic": "Jak fungoval nábor dívek v Epsteinově síti",
+        "url": "https://plus.rozhlas.cz/epstein-provozoval-pyramidove-schema-sve-obeti-nutil-privadet-nove-divky-9659926",
+        "archiveUrl": "https://www.mujrozhlas.cz/interview-plus/lukas-houdek-dokumentarista-investigativni-novinar",
+        "institution": null,
+        "roleNote": "ČRo zde Houdka uvádí jako novináře. Zastupovanou redakci v anotaci nejmenuje.",
+        "economic": "Houdek vysvětluje způsob náboru dívek. Z popisu finančních pobídek pachatele nelze odvodit novinářův vlastní postoj k daním.",
+        "cultural": "Popis nátlaku na oběti dokládá předmět jeho reportáže. Text nedokládá jeho návrh změny trestního práva nebo osobních svobod.",
+        "professionalSource": {
+          "label": "Představení hosta v archivu ČRo",
+          "url": "https://www.mujrozhlas.cz/interview-plus/lukas-houdek-dokumentarista-investigativni-novinar"
+        }
+      }
+    ],
+    "portraitNote": {
+      "text": "Autorkou portrétu pro Radio Wave je Veronika Ruppert. Oprávnění k převzetí snímku zatím není doloženo.",
+      "url": "https://wave.rozhlas.cz/dokumentarista-lukas-houdek-rasismus-v-cesku-je-skryty-ale-odhaluji-ho-vsedni-8224734",
+      "label": "Portrét na webu ČRo"
+    }
+  },
+  {
     "id": "maja-pencic",
     "name": "Maja Penčić",
     "description": "Dokumentaristka. Příspěvek Lidije Stevanović se věnoval tomu, jak ve filmech zpracovává rodinnou minulost.",
@@ -389,6 +416,29 @@
         "roleNote": "Europoslanec za ODS, frakce Evropští konzervativci a reformisté.",
         "economic": "Chce při rozpočtovém vyjednávání zohlednit bezpečnost vedle zemědělství a kohezní politiky. Rozdělení priorit neurčuje požadovanou celkovou výši výdajů.",
         "cultural": "Debata se týká financování pomoci napadené zemi. ČRo v tomto vydání nedokládá stanovisko k občanským právům ani rodinné politice."
+      }
+    ]
+  },
+  {
+    "id": "otakar-foltyn",
+    "name": "Otakar Foltýn",
+    "description": "Bezpečnostní analytik. S Barborou Tachecí mluvil o připravenosti české armády a nákladech na odstrašení Ruska.",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "show": "Osobnost Plus",
+        "topic": "Obranyschopnost Česka a půjčka Ukrajině",
+        "url": "https://plus.rozhlas.cz/foltyn-politici-maji-hajit-zajmy-ceska-pujcka-ukrajine-je-nejlevnejsi-zpusob-jak-9659958",
+        "archiveUrl": "https://www.mujrozhlas.cz/osobnost-plus/otakar-foltyn-bezpecnostni-analytik-zastupce-nacelnika-vojenske-kancelare-prezidenta",
+        "institution": "vojenska-kancelar-prezidenta-republiky",
+        "roleNote": "ČRo jej při vysílání představil jako zástupce náčelníka kanceláře. Funkci státního koordinátora strategické komunikace uvedl jako dřívější.",
+        "economic": "Půjčku Ukrajině obhajuje srovnáním nákladů na obranu. Tato volba mezi dvěma výdaji nedokládá, jakou míru zdanění nebo přerozdělování podporuje.",
+        "cultural": "Popisuje rozdíl mezi právním vymezením války a míru v demokraciích a v ruské doktríně. Z tohoto srovnání neplyne názor na rozsah osobních svobod.",
+        "professionalSource": {
+          "label": "Představení hosta v archivu ČRo",
+          "url": "https://www.mujrozhlas.cz/osobnost-plus/otakar-foltyn-bezpecnostni-analytik-zastupce-nacelnika-vojenske-kancelare-prezidenta"
+        },
+        "affiliationRole": "Zástupce náčelníka"
       }
     ]
   },

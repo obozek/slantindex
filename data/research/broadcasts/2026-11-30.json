@@ -1,5 +1,29 @@
 [
   {
+    "show": "Osobnost Plus",
+    "date": "2026-11-28",
+    "topic": "Péče o vombaty a luskouny v pražské zoo",
+    "source": "https://plus.rozhlas.cz/kazde-zvire-ma-osobnost-vombat-trucuje-i-dva-mesice-a-luskoun-je-nachylny-na-9659351",
+    "organizations": [
+      "Zoo Praha"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/kazde-zvire-ma-osobnost-vombat-trucuje-i-dva-mesice-a-luskoun-je-nachylny-na-9659351",
+    "guestCredits": [
+      {
+        "name": "David Vala",
+        "capacity": "ošetřovatel v Zoo Praha"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21384217,
+        "start": "2026-11-30T04:33:00+01:00",
+        "end": "2026-11-30T05:00:00+01:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
     "show": "Pro a proti",
     "date": "2026-11-30",
     "topic": "Půjčka Ukrajině a víceletý rozpočet Evropské unie",
@@ -30,6 +54,64 @@
         "id": 21384308,
         "start": "2026-11-30T22:35:00+01:00",
         "end": "2026-11-30T23:00:00+01:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Osobnost Plus",
+    "date": "2026-11-30",
+    "topic": "Obranyschopnost Česka a půjčka Ukrajině",
+    "source": "https://www.mujrozhlas.cz/osobnost-plus/otakar-foltyn-bezpecnostni-analytik-zastupce-nacelnika-vojenske-kancelare-prezidenta",
+    "organizations": [
+      "Vojenská kancelář prezidenta republiky"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/foltyn-politici-maji-hajit-zajmy-ceska-pujcka-ukrajine-je-nejlevnejsi-zpusob-jak-9659958",
+    "guestCredits": [
+      {
+        "name": "Otakar Foltýn",
+        "capacity": "bezpečnostní analytik, zástupce náčelníka Vojenské kanceláře prezidenta republiky"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21384249,
+        "start": "2026-11-30T10:34:00+01:00",
+        "end": "2026-11-30T11:00:00+01:00",
+        "repeat": false
+      },
+      {
+        "id": 21384290,
+        "start": "2026-11-30T17:33:00+01:00",
+        "end": "2026-11-30T18:00:00+01:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Interview Plus",
+    "date": "2026-11-30",
+    "topic": "Jak fungoval nábor dívek v Epsteinově síti",
+    "source": "https://www.mujrozhlas.cz/interview-plus/lukas-houdek-dokumentarista-investigativni-novinar",
+    "organizations": [],
+    "creditSource": "https://plus.rozhlas.cz/epstein-provozoval-pyramidove-schema-sve-obeti-nutil-privadet-nove-divky-9659926",
+    "guestCredits": [
+      {
+        "name": "Lukáš Houdek",
+        "capacity": "dokumentarista a investigativní novinář"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21384255,
+        "start": "2026-11-30T11:34:00+01:00",
+        "end": "2026-11-30T12:00:00+01:00",
+        "repeat": false
+      },
+      {
+        "id": 21384279,
+        "start": "2026-11-30T15:33:00+01:00",
+        "end": "2026-11-30T16:00:00+01:00",
         "repeat": true
       }
     ]

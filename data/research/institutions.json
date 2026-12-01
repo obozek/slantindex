@@ -895,5 +895,36 @@
         "url": "https://www.irozhlas.cz/ekonomika/koruna-bude-cim-dal-silnejsi-mame-ji-radi-a-dluh-neni-sproste-slovo-rika-ekonom_2611280600_cen"
       }
     ]
+  },
+  {
+    "id": "vojenska-kancelar-prezidenta-republiky",
+    "name": "Vojenská kancelář prezidenta republiky",
+    "kind": "Vojenský útvar",
+    "description": "Kancelář zajišťuje úkoly prezidenta jako vrchního velitele ozbrojených sil. V Osobnosti Plus vystoupil zástupce jejího náčelníka Otakar Foltýn.",
+    "about": "https://www.hrad.cz/cs/prezident-cr/vojenska-kancelar-prezidenta-republiky-a-hradni-straz/vojenska-kancelar-prezidenta-republiky/pusobnost",
+    "finding": "Podle Pražského hradu kancelář také zajišťuje úkoly spojené s řízením Hradní stráže.",
+    "publication": "https://www.hrad.cz/cs/prezident-cr/vojenska-kancelar-prezidenta-republiky-a-hradni-straz/vojenska-kancelar-prezidenta-republiky/pusobnost",
+    "example": {
+      "date": "2026-11-30",
+      "show": "Osobnost Plus",
+      "topic": "Rozhovor se zástupcem náčelníka Otakarem Foltýnem",
+      "url": "https://plus.rozhlas.cz/foltyn-politici-maji-hajit-zajmy-ceska-pujcka-ukrajine-je-nejlevnejsi-zpusob-jak-9659958"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "reason": "Srovnání nákladů na podporu Ukrajiny připisuje ČRo Foltýnovi. Oficiální rozpočtový návrh kanceláře v článku uveden není.",
+        "date": "2026-11-30",
+        "document": "Rozhovor ČRo s Otakarem Foltýnem",
+        "url": "https://plus.rozhlas.cz/foltyn-politici-maji-hajit-zajmy-ceska-pujcka-ukrajine-je-nejlevnejsi-zpusob-jak-9659958"
+      },
+      {
+        "axis": "cultural",
+        "reason": "Článek uvádí Foltýnův rozbor ruské vojenské doktríny. Stanovisko kanceláře k občanským právům v něm doloženo není.",
+        "date": "2026-11-30",
+        "document": "Rozhovor ČRo s Otakarem Foltýnem",
+        "url": "https://plus.rozhlas.cz/foltyn-politici-maji-hajit-zajmy-ceska-pujcka-ukrajine-je-nejlevnejsi-zpusob-jak-9659958"
+      }
+    ]
   }
 ]
