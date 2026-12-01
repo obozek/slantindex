@@ -307,7 +307,12 @@ def main():
                         expect(page.locator("main h1")).to_have_text(name)
                         day_link = page.locator('main a[href*="#cast-"]')
                         expect(day_link).to_have_attribute("href", f"/den/2026-11-24/#cast-{block}")
-                        day_link.click()
+                        page.get_by_role("link", name="Doložená část pořadu").click()
+                        parts = page.locator("details:target").get_by_role("list", name="Části podle programových bloků")
+                        group = parts.get_by_role("listitem").filter(has=page.get_by_role("link", name=name))
+                        expect(group.locator('a[href^="/hoste/"]')).to_have_count(1)
+                        group.locator('a[href^="/den/"]').click()
+                        expect(page.locator(f"#cast-{block}:target")).to_be_visible()
                 sunday = data.get("additionalSchedules", {}).get("2026-11-29", {})
                 sunday_slots = {airing["id"] for airing in sunday.get("airings", [])}
                 if not data["records"]["entity"] and {21384139, 21384141}.issubset(sunday_slots):

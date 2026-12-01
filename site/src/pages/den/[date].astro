@@ -1,5 +1,5 @@
 ---
-import {guests, guestsByExcerpt, excerptSlotIds} from "../../lib/profiles";
+import {guests, guestsByExcerpt, excerptBlocks} from "../../lib/profiles";
 import GuestLinks from "../../components/GuestLinks.astro";
 import Layout from "../../components/Layout.astro";
 import { dateText, number, timeText } from "../../lib/data";
@@ -17,9 +17,8 @@ const untimedGuests = guests.flatMap(guest => guest.appearances
 const matched = new Set(packet.airings.map(slot => slot.id));
 const evidence = [
   ...packet.excerpts.flatMap(clip => {
-    const ids = excerptSlotIds(clip);
     const participants = guestsByExcerpt.get(clip.source) ?? [];
-    return ids.map(id => ({id, show: clip.show, label: "Ověřená část pořadu", guests: participants.filter(p => p.blockId === id),
+    return excerptBlocks(clip).map(({id}) => ({id, show: clip.show, label: "Ověřená část pořadu", guests: participants.filter(p => p.blockId === id),
       href: "/porady/#ukazka-" + encodeURIComponent(clip.source)}));
   }),
   ...packet.stationCues.map(hour => ({id: hour.slotId, show: hour.show, label: "Příspěvky v hodinovém záznamu", guests: [],

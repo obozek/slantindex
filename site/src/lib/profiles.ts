@@ -27,18 +27,22 @@ function appearanceSlots(appearance: Appearance) {
 }
 
 // A compiled interview can contain parts from different schedule blocks.
-export function excerptSlotIds(clip: (typeof data.excerpts)[number]) {
-  return [...new Set(clip.segments.map(segment => segment.aircheck?.slotId ?? clip.slotId))];
+export function excerptBlocks(clip: (typeof data.excerpts)[number]) {
+  const starts = new Map<number, string>();
+  for (const segment of clip.segments) {
+    const block = segment.aircheck ?? clip;
+    starts.set(block.slotId, block.start);
+  }
+  return Array.from(starts, ([id, start]) => ({id, start}))
+    .sort((a, b) => Date.parse(a.start) - Date.parse(b.start));
 }
 
 function guestExcerptBlock(clip: (typeof data.excerpts)[number], reviewedId?: number) {
-  const ids = excerptSlotIds(clip);
-  const id = reviewedId ?? (ids.length === 1 ? ids[0] : undefined);
-  if (id === undefined) return;
-  if (!ids.includes(id)) throw new Error("Guest block absent from excerpt: " + clip.source);
-  if (id === clip.slotId) return {id, start: clip.start};
-  const part = clip.segments.find(s => s.aircheck?.slotId === id)!.aircheck!;
-  return {id, start: part.start};
+  const blocks = excerptBlocks(clip);
+  if (reviewedId === undefined) return blocks.length === 1 ? blocks[0] : undefined;
+  const block = blocks.find(block => block.id === reviewedId);
+  if (!block) throw new Error("Guest block absent from excerpt: " + clip.source);
+  return block;
 }
 
 const excerptBySource = new Map(data.excerpts.map(clip => [clip.source, clip]));

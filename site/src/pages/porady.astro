@@ -1,7 +1,7 @@
 ---
 import GuestLinks from "../components/GuestLinks.astro";
 import InstitutionMarks from "../components/InstitutionMarks.astro";
-import {guestsByExcerpt, guestsBySlot, institutionByName} from "../lib/profiles";
+import {excerptBlocks, guestsByExcerpt, guestsBySlot, institutionByName} from "../lib/profiles";
 import Layout from "../components/Layout.astro";
 import {axisName, data, dateText, number, timeText} from "../lib/data";
 import {pragueDay} from "../lib/days";
@@ -15,6 +15,7 @@ function creditLinks(cues: CreditCue[]) {
   })).sort((a, b) => a.window[0] - b.window[0]);
 }
 const cueTime = (s:number) => Math.floor(s / 60) + ":" + String(Math.floor(s) % 60).padStart(2, "0") + (Number.isInteger(s) ? "" : "," + Math.round((s % 1) * 10));
+const blockClock = new Intl.DateTimeFormat("cs-CZ", {hour:"2-digit", minute:"2-digit", timeZone:"Europe/Prague"});
 const stationHour = new Intl.DateTimeFormat("cs-CZ", {hour:"2-digit", timeZone:"Europe/Prague"});
 const interviewRoles:Record<string,string> = {external_guest:"Externí host", station_reporter:"Reportér ČRo", station_analyst:"Analytik ČRo", station_commentator:"Komentátor ČRo", station_correspondent:"Zpravodaj ČRo", former_station_correspondent:"Bývalý zpravodaj ČRo", station_collaborator:"Spolupráce s ČRo", concert_presenter:"Moderátor koncertu"};
 const stationKinds:Record<string,string> = {
@@ -66,12 +67,24 @@ const episodeId = (ep: typeof data.broadcasts[number]) => "dil-" + ep.slots[0].i
 </details>)}</section>)}
 {data.excerpts.length > 0 && <section id="ukazky"><h2>Ověřené části vysílání</h2>
 <p>Každou ukázku jsme porovnali s hodinovým záznamem stanice. Minutáž zachycuje ověřený úsek mezi představením a rozloučením včetně otázek moderátora. Tyto ukázky vedeme mimo součet celých pořadů.</p>
-{data.excerpts.map(clip => <details id={"ukazka-" + clip.source}><summary>{clip.show} · plánovaný začátek {timeText(clip.start)}</summary>
-{guestsByExcerpt.has(clip.source) && <p>Hosté rozhovoru: {guestsByExcerpt.get(clip.source)!.map(({guest}, i) =>
+{data.excerpts.map(clip => {
+  const blocks = excerptBlocks(clip);
+  const split = blocks.length > 1;
+  const people = guestsByExcerpt.get(clip.source) ?? [];
+  const ungrouped = split ? people.filter(row => row.blockId === undefined) : people;
+  return <details id={"ukazka-" + clip.source}><summary>{clip.show} · {split
+    ? dateText(clip.date) + " · více programových bloků"
+    : "plánovaný začátek " + timeText(clip.start)}</summary>
+{split && <ul aria-label="Části podle programových bloků">{blocks.map(block => <li>
+  <a href={"/den/" + clip.date + "/#cast-" + block.id}>Blok od {blockClock.format(new Date(block.start))}</a>
+  {people.filter(row => row.blockId === block.id).map(({guest}) =>
+    <> · <a href={"/hoste/" + guest.id + "/"}>{guest.name}</a></>)}
+</li>)}</ul>}
+{ungrouped.length > 0 && <p>Hosté rozhovoru: {ungrouped.map(({guest}, i) =>
   <>{i > 0 && " · "}<a href={"/hoste/" + guest.id + "/"}>{guest.name}</a></>)}</p>}
 <p><a href={clip.source}>Archivní klip ČRo</a> · <a href={clip.schedule}>Denní program</a> · <a href={clip.aircheck.url}>Hodinový záznam</a></p>
 <ol>{clip.segments.map(s => <li>{segmentNames[s.kind]} · {cueTime(s.coreSeconds)} · <a href={clip.audio.url + "#t=" + s.intro.join(",")}>Představení {cueTime(s.intro[0])}</a> · <a href={clip.audio.url + "#t=" + s.exit.join(",")}>Rozloučení {cueTime(s.exit[0])}</a>{!!s.aircheckWindows?.length && <> · <a href={(s.aircheck ?? clip.aircheck).url + "#t=" + s.aircheckWindows[0][0]}>Hodina {stationHour.format(new Date(s.aircheck?.start ?? clip.start))} h · od {cueTime(s.aircheckWindows[0][0])}</a></>}</li>)}</ol>
-</details>)}</section>}
+</details>; })}</section>}
 {data.stationCues.length > 0 && <section id="hodinove-zaznamy"><h2>Příspěvky v hodinových záznamech</h2>
 <p>Začátek a závěr se přehrávají v hodinovém souboru ČRo Plus. Čas se počítá od začátku této hodiny.</p>
 {data.stationCues.map(h => <details id={"hodina-" + h.slotId}><summary>{h.show} · {timeText(h.start)} · {h.segments.length} {h.segments.length === 1 ? "příspěvek" : h.segments.length < 5 ? "příspěvky" : "příspěvků"}</summary>
