@@ -9,13 +9,14 @@ const licenses: Record<string, string> = {
   "CC BY-SA 3.0": "https://creativecommons.org/licenses/by-sa/3.0/",
   "CC BY-SA 4.0": "https://creativecommons.org/licenses/by-sa/4.0/",
   "Podmínky Evropského parlamentu": "https://www.europarl.europa.eu/legal-notice/cs/",
+  "Podmínky Fotobanky PSP": "https://www.psp.cz/sqw/hp.sqw?k=1506",
   "CC0": "https://creativecommons.org/publicdomain/zero/1.0/",
 };
 const license = photo && licenses[photo.license];
 ---
-{photo && <figure class:list={["profile-image",{logo, full:photo.license === "Podmínky Evropského parlamentu"}]}>
-  <img src={"/profily/"+id+".webp"} alt={photo.alt ?? (logo ? "Logo " : "Portrét · ")+name} width="180" height="180"/>
-  <figcaption><a href={photo.source}>{photo.credit}</a> · {license ? <a href={license}>{photo.license}</a> : photo.license === "Public domain" ? "Volné dílo" : photo.license} · {logo || photo.license === "Podmínky Evropského parlamentu" ? "převod do WebP" : "výřez"}</figcaption>
+{photo && <figure class:list={["profile-image",{logo, full:photo.original || photo.license === "Podmínky Evropského parlamentu"}]}>
+  <img src={photo.image ?? "/profily/"+id+".webp"} alt={photo.alt ?? (logo ? "Logo " : "Portrét · ")+name} width="180" height="180"/>
+  <figcaption><a href={photo.source}>{photo.credit}</a> · {license ? <a href={license}>{photo.license}</a> : photo.license === "Public domain" ? "Volné dílo" : photo.license}{photo.retrievalSource && <> · <a href={photo.retrievalSource}>kopie zdrojového snímku</a></>}{!photo.original && <> · {logo || photo.license === "Podmínky Evropského parlamentu" ? "převod do WebP" : "výřez"}</>}</figcaption>
 </figure>}
 <style>
 figure{margin:0;width:min(10rem,38vw)}img{width:100%;height:10rem;object-fit:cover;object-position:center 25%;display:block;border-radius:.4rem;background:var(--wash)}.full img{height:auto;object-fit:contain}.logo img{object-fit:contain;padding:1rem;background:white}figcaption{overflow-wrap:anywhere;font-size:.72rem;line-height:1.4;margin-top:.45rem;color:var(--muted)}

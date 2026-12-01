@@ -1751,6 +1751,42 @@
     }
   },
   {
+    "id": "renata-zajickova",
+    "name": "Renáta Zajíčková",
+    "description": "Poslankyně ODS a místopředsedkyně sněmovního výboru pro vzdělávání. V Pro a proti hájila volbu pedagogicko-psychologické poradny a popsala veřejné financování podpory ve školách.",
+    "appearances": [
+      {
+        "date": "2026-11-02",
+        "show": "Pro a proti",
+        "topic": "Financování inkluze a spádovost školských poraden",
+        "url": "https://plus.rozhlas.cz/mene-inkluze-jiny-pristup-deti-ve-studiu-nepoznamena-slibuji-motoriste-9653884",
+        "institution": "ods",
+        "affiliationRole": "Poslankyně",
+        "professionalSource": {
+          "label": "Členství v poslaneckém klubu ODS od 8. října 2025",
+          "url": "https://www.psp.cz/sqw/detail.sqw?id=6793&s=1"
+        },
+        "roleNote": "ČRo ji v titulku a úvodu označuje jako poslankyni ODS. Členství v klubu bylo platné i v den vysílání.",
+        "economic": "Debata se týká veřejného financování asistentů pedagoga, školních psychologů a poraden, proto je účast relevantní pro ekonomickou osu. Osobní ekonomické skóre není schválené; použije se schválené skóre zastoupené ODS.",
+        "economicEvidence": {
+          "quote": "dali do zákona nárok na financování školních pedagogů a psychologů",
+          "author": "Renáta Zajíčková",
+          "date": "2026-11-02",
+          "url": "https://plus.rozhlas.cz/mene-inkluze-jiny-pristup-deti-ve-studiu-nepoznamena-slibuji-motoriste-9653884",
+          "locator": "Odpověď k předchozím změnám financování podpory ve školách"
+        },
+        "cultural": "Zajíčková odmítá spádovost poraden jako omezení svobodné volby rodičů. Jde o postoj k jedné volbě ve veřejné službě; osobní ani stranické kulturní skóre pro toto období není schválené, proto zůstává bez skóre.",
+        "culturalEvidence": {
+          "quote": "nemůžeme ho řešit tím, že omezíme svobodnou volbu našich občanů",
+          "author": "Renáta Zajíčková",
+          "date": "2026-11-02",
+          "url": "https://plus.rozhlas.cz/mene-inkluze-jiny-pristup-deti-ve-studiu-nepoznamena-slibuji-motoriste-9653884",
+          "locator": "Odpověď na otázku k výhradám vůči spádovosti poraden"
+        }
+      }
+    ]
+  },
+  {
     "id": "tatana-mala",
     "name": "Taťána Malá",
     "description": "Poslankyně za ANO. V pořadu mluvila o vztazích mezi koalicí a opozicí ve Sněmovně.",

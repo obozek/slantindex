@@ -50,8 +50,8 @@ def reviewed_window(directory, audit, broadcasts, timings, summary, complete):
         if not ep:
             continue
         axis = claim["axis"]
-        key = ep["source"], axis
-        require(axis in AXES and key not in used, "Ambiguous single-guest decision")
+        key = ep["source"], axis, claim["person"]
+        require(axis in AXES and key not in used, "Ambiguous guest decision")
         used.add(key)
         require(claim["source"] == ep.get("creditSource") and ep["date"] == claim["date"] and
                 all(claim[k] for k in ("person", "quote", "reason", "author", "origin", "ruleVersion", "reviewedAt")),
@@ -71,16 +71,25 @@ def reviewed_window(directory, audit, broadcasts, timings, summary, complete):
         slots = {s["id"]: s for s in ep["slots"]}
         require(set(claim) <= {"recording", "date", "person", "capacity", "organization", "axis", "status",
                 "assessment", "source", "scopeSource", "quote", "reason", "author", "revision", "reviewedAt",
-                "ruleVersion", "origin"}, "Unexpected public appearance fields")
+                "ruleVersion", "origin", "creditMethod", "participantCount"}, "Unexpected public appearance fields")
         if "scopeSource" in claim:
             source(claim["scopeSource"], False)
         terms = []
         for term in timings:
             if term["recording"] != ep["source"]:
                 continue
-            require(term["externalGuests"] == 1 and term["slotId"] in slots, "Single-guest timing required")
+            require(term["externalGuests"] > 0 and term["slotId"] in slots, "Guest timing required")
+            if term["externalGuests"] == 1:
+                require("creditMethod" not in claim and "participantCount" not in claim,
+                        "Single-guest contribution must use the whole credit")
+                divisor = 1
+            else:
+                require(claim.get("creditMethod") == "equal-share"
+                        and claim.get("participantCount") == term["externalGuests"],
+                        "Multi-guest contribution requires a published equal-share method")
+                divisor = term["externalGuests"]
             terms.append(term["slotId"])
-            rows[axis].append(dict(seconds=Fraction(str(term["minutes"]))*60, axes={axis: applied},
+            rows[axis].append(dict(seconds=Fraction(str(term["minutes"]))*60/divisor, axes={axis: applied},
                                    original=False, person=claim["person"], episode=ep["source"]))
         # An unmarked slot alone is not proof of a station premiere.
         decisions.append({**claim, "slots": terms})

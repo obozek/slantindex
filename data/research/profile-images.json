@@ -125,6 +125,14 @@
     "credit": "www.mil.gov.ua",
     "license": "CC BY 4.0"
   },
+  "ods": {
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_of_ODS_(2015).svg",
+    "credit": "Občanská demokratická strana",
+    "license": "Public domain",
+    "image": "/profily/ods.svg",
+    "original": true,
+    "alt": "Logo Občanské demokratické strany"
+  },
   "ondrej-krutilek": {
     "source": "https://commons.wikimedia.org/wiki/File:1718282852492_20240612_KRUTILEK_Ondrej_CZ_003.jpg",
     "credit": "© European Union, 2024 – Source: European Parliament",
@@ -149,6 +157,15 @@
     "source": "https://commons.wikimedia.org/wiki/File:Petr_Mach.jpg",
     "license": "CC BY 3.0",
     "credit": "Dezidor (2009)"
+  },
+  "renata-zajickova": {
+    "source": "https://www.psp.cz/sqw/detail.sqw?id=6793&s=1",
+    "credit": "Foto: Kancelář Poslanecké sněmovny (autor u profilového snímku neuveden)",
+    "license": "Podmínky Fotobanky PSP",
+    "image": "/profily/renata-zajickova.jpg",
+    "retrievalSource": "https://www.bezservitek.cz/politika/osoby/renata-zajickova",
+    "original": true,
+    "alt": "Oficiální portrét Renáty Zajíčkové"
   },
   "pirati": {
     "source": "https://commons.wikimedia.org/wiki/File:Czech_Pirate_Party_logo_2017.svg",

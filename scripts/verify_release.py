@@ -256,7 +256,7 @@ def verify_sample(data, slots, lower, upper):
         bins = {str(k): 0 for k in range(-2, 3)}
         excluded = 0
         people = set()
-        covered_slots = set()
+        covered_slots = defaultdict(Fraction)
         for decision in audit.get("decisions", []):
             if decision["axis"] != axis:
                 continue
@@ -264,18 +264,27 @@ def verify_sample(data, slots, lower, upper):
             check(sorted(decision["slots"]), sorted(t["slotId"] for t in terms), "reviewed transmissions")
             for term in terms:
                 slot = term["slotId"]
-                if slot in covered_slots:
-                    raise ValueError("Duplicate reviewed weight")
-                covered_slots.add(slot)
                 ep, _ = slots[slot]
-                check(term["externalGuests"], 1, "reviewed single-guest weight")
+                if term["externalGuests"] == 1:
+                    check(decision.get("creditMethod"), None, "single-guest credit method")
+                    check(decision.get("participantCount"), None, "single-guest participant count")
+                    divisor = 1
+                else:
+                    check(decision.get("creditMethod"), "equal-share", "multi-guest credit method")
+                    check(decision.get("participantCount"), term["externalGuests"],
+                          "multi-guest participant count")
+                    divisor = term["externalGuests"]
+                share = Fraction(1, divisor)
+                if covered_slots[slot] + share > 1:
+                    raise ValueError("Reviewed shares exceed transmission weight")
+                covered_slots[slot] += share
                 check(decision["source"], ep["creditSource"], "edition evidence")
                 check(decision["date"], ep["date"], "edition date")
                 if not all(decision[k] for k in ("person", "quote", "reason", "author")):
                     raise ValueError("Incomplete relevance evidence")
                 if decision["status"] == "excluded":
                     check(decision.get("assessment"), None, "excluded assessment")
-                    excluded += term["minutes"]
+                    excluded += term["minutes"] / divisor
                     continue
                 check(decision["status"], "relevant", "contribution relevance")
                 review = audit["assessments"][decision["assessment"]]
@@ -284,7 +293,7 @@ def verify_sample(data, slots, lower, upper):
                         and review["organization"] in ep["organizations"]
                         and review["since"] <= ep["date"] and (not review["until"] or ep["date"] < review["until"])):
                     raise ValueError("Inapplicable institutional assessment")
-                bins[str(review["score"])] += term["minutes"] * 60
+                bins[str(review["score"])] += term["minutes"] * 60 / divisor
                 if term["minutes"]:
                     people.add(decision["person"])
         eligible = audit["minutes"] - excluded

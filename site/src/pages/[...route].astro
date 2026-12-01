@@ -58,7 +58,7 @@ return <article class="person" id={p}><h3><a href={entityUrl(p)}>{name(p)}</a></
 {review && <><p class="lead"><a href={institutional ? "/instituce/"+review.subject+"/" : entityUrl(review.subject)}>{institutional?.organization ?? name(review.subject)}</a> · {axisName[review.axis]} · {review.score===null?statuses[review.status]:signed(review.score)}</p>
 <p>{review.reason}</p><p>Platí od {dateText(review.since)}{review.until && " do "+dateText(review.until)+" (mimo tento den)"} · revize {review.revision} z {dateText(review.reviewedAt)}</p>
 {institutional && <><p>{institutional.counterevidence}</p><p>Automatické posouzení podle metodiky <a href={"https://github.com/obozek/slantindex/blob/"+institutional.ruleVersion+"/METHODOLOGY.md"}>{institutional.ruleVersion}</a>.</p>
-{data.researchWindow?.decisions?.filter(d=>d.assessment===id).map(d=><p>{d.person} · {dateText(d.date)} · {d.reason} <a href={d.source}>Doklad ČRo</a></p>)}
+{data.researchWindow?.decisions?.filter(d=>d.assessment===id).map(d=><p>{d.person} · {dateText(d.date)} · {d.reason}{d.creditMethod === "equal-share" && <> Minuty jsou odhadnuty rovným dílem mezi {d.participantCount} hosty.</>}{" "}<a href={d.source}>Doklad ČRo</a></p>)}
 <a href="/opravy/">Navrhnout opravu</a></>}
 {review.evidence && <section><h2>Podklad hodnocení</h2><blockquote>{review.evidence.quote}</blockquote><p>{review.evidence.author} · {dateText(review.evidence.date)} · {review.evidence.locator}</p><a href={evidenceUrl(review.evidence.url)}>Otevřít původní doklad ↗</a></section>}</>}
 </Layout>}

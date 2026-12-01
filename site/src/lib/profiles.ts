@@ -5,7 +5,7 @@ import {data} from "./data";
 import {dayPackets, pragueDay} from "./days";
 import {anchor, organizations} from "./broadcasts";
 
-export const photos: Record<string, {source:string; credit:string; license:string; alt?:string}> = pictures;
+export const photos: Record<string, {source:string; credit:string; license:string; alt?:string; image?:string; original?:boolean; retrievalSource?:string}> = pictures;
 type Appearance = (typeof guestProfiles)[number]["appearances"][number];
 const airings = dayPackets.flatMap(day => day.airings);
 const byRecording = Map.groupBy(airings, airing => airing.recording);
