@@ -49,8 +49,16 @@ class PublicVerificationTests(unittest.TestCase):
         ods = next(d for d in data["researchWindow"]["decisions"] if d["person"] == "Renáta Zajíčková")
         self.assertEqual((ods["creditMethod"], ods["participantCount"]), ("equal-share", 2))
         self.assertEqual(axes["cultural"]["time"]["excluded"], 77 * 60)
-        self.assertEqual(axes["economic"]["time"]["excluded"], 52.5 * 60)
+        self.assertEqual(axes["economic"]["time"]["excluded"], 105 * 60)
         verify(data)
+        referendum = next(d["recording"] for d in data["researchWindow"]["decisions"]
+                          if d["person"] == "Karel Haas" and d["axis"] == "economic")
+        with closing(sqlite3.connect(":memory:")) as db:
+            populate(db, data)
+            people = db.execute("""SELECT person FROM reviewed_appearance
+                                   WHERE recording = ? AND axis = 'economic' ORDER BY person""",
+                                (referendum,)).fetchall()
+        self.assertEqual(people, [("Karel Haas",), ("Libor Vondráček",)])
         data["researchWindow"]["decisions"][0]["slots"].pop()
         with self.assertRaisesRegex(ValueError, "reviewed transmissions"):
             verify(data)
