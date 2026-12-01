@@ -1,6 +1,33 @@
 {
   "assessments": [
     {
+      "id": "ano-economic-2025",
+      "subject": "ano",
+      "organization": "ANO",
+      "axis": "economic",
+      "score": -1,
+      "since": "2025-09-04",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "0993979",
+      "reviewedAt": "2026-12-01",
+      "reason": "Program slibuje postupné snižování daní, obnovu daňových slev a snížení sazby daně z příjmů firem z 21 na 19 procent. Jde o omezené snížení celkového zdanění.",
+      "counterevidence": "Hnutí současně navrhuje posílit výběr daní a v listopadu 2026 jeho koaliční partner hájil mimořádnou daň z rafinerií. Jde o jednotlivé příjmové kroky; oficiální program přesto výslovně určuje celkový směr jako snižování daní.",
+      "evidence": {
+        "author": "Hnutí ANO",
+        "date": "2025-09-04",
+        "locator": "Volební program 2025, s. 4, Finance a hospodaření státu — Snížíme daně",
+        "quote": "Místo zvyšování daní je budeme postupně snižovat, jako jsme to dělali vždy.",
+        "url": "https://www.anobudelip.cz/file/edee/ke-stazeni/volebni-program-2025.pdf#page=4"
+      },
+      "evidenceHash": "32f1935b7ce849ea8e20545faa2e179ce012585153d242308fa0a3466ab4e899"
+    },
+    {
       "id": "stan-economic-2025",
       "subject": "stan",
       "organization": "STAN",
@@ -29,6 +56,24 @@
     }
   ],
   "appearances": [
+    {
+      "recording": "https://www.mujrozhlas.cz/rapi/view/episode/69c34aa1-3a89-3a73-9df8-aa1431e649e8",
+      "date": "2026-11-27",
+      "person": "Patrik Nacher",
+      "capacity": "politician",
+      "organization": "ANO",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "ano-economic-2025",
+      "source": "https://plus.rozhlas.cz/nacher-o-ruseni-poplatku-jsou-zastarale-plnime-predvolebni-slib-a-jsme-biti-za-9659428",
+      "quote": "místopředseda Sněmovny Patrik Nacher (ANO)",
+      "reason": "Rozhovor se zabývá zrušením individuálních poplatků, nahrazením financováním ze státního rozpočtu a budoucím objemem nákladů veřejné služby. ČRo uvádí hosta za ANO.",
+      "author": "Český rozhlas Plus",
+      "revision": 1,
+      "reviewedAt": "2026-12-01",
+      "ruleVersion": "0993979",
+      "origin": "automated"
+    },
     {
       "recording": "https://www.mujrozhlas.cz/rapi/view/episode/1513f93f-7d8d-34c7-8e86-fa483ccdef88",
       "date": "2026-11-24",

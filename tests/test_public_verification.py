@@ -40,6 +40,9 @@ class PublicVerificationTests(unittest.TestCase):
         data = deepcopy(self.observed)
         axes = data["views"]["prehled"]["filters"]["externi"]["summary"]["axes"]
         self.assertEqual(axes["economic"]["time"]["bins"]["1"], 77 * 60)
+        self.assertEqual(axes["economic"]["time"]["bins"]["-1"], 53 * 60)
+        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredMinutes"], 130)
+        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredGuests"], 2)
         self.assertEqual(axes["cultural"]["time"]["excluded"], 77 * 60)
         self.assertEqual(axes["economic"]["time"]["excluded"], 0)
         verify(data)

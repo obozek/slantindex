@@ -1356,6 +1356,28 @@
     ]
   },
   {
+    "id": "patrik-nacher",
+    "name": "Patrik Nacher",
+    "description": "Místopředseda Poslanecké sněmovny za hnutí ANO. V Interview Plus obhajoval zrušení rozhlasových a televizních poplatků a přechod k financování ze státního rozpočtu.",
+    "appearances": [
+      {
+        "date": "2026-11-27",
+        "show": "Interview Plus",
+        "topic": "Financování veřejnoprávních médií",
+        "url": "https://plus.rozhlas.cz/nacher-o-ruseni-poplatku-jsou-zastarale-plnime-predvolebni-slib-a-jsme-biti-za-9659428",
+        "institution": "ano",
+        "affiliationRole": "Místopředseda Sněmovny za hnutí ANO",
+        "roleNote": "ČRo uvádí Nachera jako místopředsedu Sněmovny z hnutí ANO. Ekonomické skóre −1 patří hnutí, nikoli jeho osobnímu profilu.",
+        "economic": "Nacher obhajuje zrušení individuálních poplatků a přechod k financování ze státního rozpočtu. Rozhovor je proto na ekonomické ose relevantní; použité skóre popisuje doložený program hnutí ANO.",
+        "cultural": "Rozhovor se dotýká nezávislosti médií a pojistek proti politickým zásahům. Z textu nelze poctivě odvodit Nacherovo obecné osobní skóre na kulturní ose ani příspěvek doloženě vyřadit.",
+        "professionalSource": {
+          "label": "Představení hosta v textu ČRo Plus",
+          "url": "https://plus.rozhlas.cz/nacher-o-ruseni-poplatku-jsou-zastarale-plnime-predvolebni-slib-a-jsme-biti-za-9659428"
+        }
+      }
+    ]
+  },
+  {
     "id": "pavel-havlicek",
     "name": "Pavel Havlíček",
     "description": "Analytik AMO se zaměřením na východní Evropu. ČRo ho uvedl v poledním vydání věnovaném mimo jiné české muniční iniciativě.",
