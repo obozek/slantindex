@@ -1112,5 +1112,36 @@
         "url": "https://plus.rozhlas.cz/zakazat-umelou-inteligenci-ve-skole-nepomuze-zaci-potrebuji-vedet-kdy-ji-smeji-9659629"
       }
     ]
+  },
+  {
+    "id": "sdruzeni-pro-integraci-a-migraci",
+    "name": "Sdružení pro integraci a migraci",
+    "kind": "Nevládní organizace",
+    "description": "SIMI poskytuje právní poradenství migrantům včetně žadatelů o azyl a lidí bez oprávnění k pobytu.",
+    "about": "https://migrace.com/o-nas/kdo-jsme/pravni-poradenstvi/",
+    "finding": "V září 2025 se SIMI připojilo ke společnému prohlášení proti navrženým pravidlům EU pro deportace. V seznamu podepsaných organizací je pod číslem 100.",
+    "publication": "https://www.hrw.org/news/2025/09/16/more-than-200-organisations-inhumane-deportation-rules-should-be-rejected",
+    "example": {
+      "date": "2026-11-30",
+      "show": "Bruselské chlebíčky",
+      "url": "https://radiozurnal.rozhlas.cz/faltova-deportacni-hub-ve-rwande-je-problematicky-jde-spis-o-divadlo-pro-domaci-9659793",
+      "topic": "Návratové centrum ve Rwandě a přístup k právní pomoci"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "reason": "Signatáři upozorňují na očekávané vysoké náklady center mimo EU. Kritika ceny konkrétního opatření neurčuje požadovanou celkovou výši výdajů.",
+        "date": "2025-09-16",
+        "document": "Společné prohlášení, část o návratových centrech",
+        "url": "https://www.hrw.org/news/2025/09/16/more-than-200-organisations-inhumane-deportation-rules-should-be-rejected"
+      },
+      {
+        "axis": "cultural",
+        "reason": "SIMI podpisem podpořilo odmítnutí návrhu kvůli riziku svévolného zajištění, dalšího vyhoštění a ztráty přístupu k právní ochraně. Prohlášení předchází konkrétnímu rwandskému projektu z listopadu 2026.",
+        "date": "2025-09-16",
+        "document": "Společné prohlášení a seznam signatářů",
+        "url": "https://www.hrw.org/news/2025/09/16/more-than-200-organisations-inhumane-deportation-rules-should-be-rejected"
+      }
+    ]
   }
 ]

@@ -178,5 +178,50 @@
     "additionalGuests": [
       "student střední školy"
     ]
+  },
+  "https://radiozurnal.rozhlas.cz/faltova-deportacni-hub-ve-rwande-je-problematicky-jde-spis-o-divadlo-pro-domaci-9659793": {
+    "byline": [
+      "Jakub Lucký"
+    ]
+  },
+  "https://radiozurnal.rozhlas.cz/deportacni-centrum-ve-rwande-unijni-staty-se-vrhaji-do-slepe-ulicky-jako-velka-9657374": {
+    "presenter": "Vladimír Kroc",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/18/plus.json",
+    "byline": [
+      "Vladimír Kroc",
+      "jkh"
+    ]
+  },
+  "https://www.mujrozhlas.cz/kniha-dne/anders-anette-de-la-motte-vrazdy-pod-sluncem-kalibr": {
+    "preparedBy": "Kateřina Svátková",
+    "preparedBySource": "https://www.mujrozhlas.cz/kniha-dne/anders-anette-de-la-motte-vrazdy-pod-sluncem-kalibr"
+  },
+  "https://www.mujrozhlas.cz/rapi/view/episode/45935c5e-fc62-3b03-b446-d4925bc12672": {
+    "preparedBy": "Ivan Malý",
+    "preparedBySource": "https://www.mujrozhlas.cz/kniha-dne/karel-osoha-ondrej-kavalir-na-dosah-labyrint"
+  },
+  "https://www.mujrozhlas.cz/rapi/view/episode/dd13736e-2c0b-3b60-9fce-32f05bb6621f": {
+    "preparedBy": "Martina Vacková",
+    "preparedBySource": "https://www.mujrozhlas.cz/kniha-dne/scarlett-wilkova-takove-velke-stesti-motto"
+  },
+  "https://www.mujrozhlas.cz/rapi/view/episode/981168a1-76bc-375f-a319-1947e92db547": {
+    "preparedBy": "Michaela Vetešková",
+    "preparedBySource": "https://www.mujrozhlas.cz/kniha-dne/kolektiv-autoru-byt-novinarem-edice-ct"
+  },
+  "https://www.mujrozhlas.cz/rapi/view/episode/0bbc67ff-ada2-3719-8b0f-a91f77c16359": {
+    "preparedBy": "Michaela Vetešková",
+    "preparedBySource": "https://www.mujrozhlas.cz/kniha-dne/aaron-wess-mitchell-umeni-sila-diplomacie-lingea"
+  },
+  "https://www.mujrozhlas.cz/rapi/view/episode/63d9d855-2f2b-32f6-b863-c515b07adbdd": {
+    "preparedBy": "Kateřina Svátková",
+    "preparedBySource": "https://www.mujrozhlas.cz/kniha-dne/irena-douskova-nech-zajice-bezet-host"
+  },
+  "https://www.mujrozhlas.cz/rapi/view/episode/ef204446-5123-306a-8272-7cc75d21d5bc": {
+    "preparedBy": "Ivan Malý",
+    "preparedBySource": "https://www.mujrozhlas.cz/kniha-dne/dalibor-vacha-jsme-tady-epocha"
+  },
+  "https://www.mujrozhlas.cz/rapi/view/episode/f3207545-c149-3dad-a79e-3740e25ae707": {
+    "preparedBy": "Martina Vacková",
+    "preparedBySource": "https://www.mujrozhlas.cz/kniha-dne/nicoletta-verna-dny-ze-skla-jota"
   }
 }

@@ -507,6 +507,55 @@
     }
   },
   {
+    "id": "magda-faltova",
+    "name": "Magda Faltová",
+    "description": "Ředitelka Sdružení pro integraci a migraci. Ve dvou listopadových vydáních rozebírala, co by pro lidi bez práva pobytu v EU znamenal přesun do Rwandy.",
+    "portraitNote": {
+      "text": "Oprávnění k převzetí portrétu zatím chybí.",
+      "label": "Profil u Českého rozhlasu",
+      "url": "https://plus.rozhlas.cz/magda-faltova-9634813"
+    },
+    "appearances": [
+      {
+        "institution": "sdruzeni-pro-integraci-a-migraci",
+        "affiliationRole": "Ředitelka",
+        "professionalSource": {
+          "label": "Vedení SIMI",
+          "url": "https://migrace.com/o-nas/nas-tym/"
+        },
+        "date": "2026-11-30",
+        "show": "Bruselské chlebíčky",
+        "url": "https://radiozurnal.rozhlas.cz/faltova-deportacni-hub-ve-rwande-je-problematicky-jde-spis-o-divadlo-pro-domaci-9659793",
+        "archiveUrl": "https://www.mujrozhlas.cz/bruselske-chlebicky/faltova-deportacni-hub-ve-rwande-je-problematicky-jde-spis-o-divadlo-pro-domaci",
+        "topic": "Návratové centrum ve Rwandě a přístup k právní pomoci",
+        "economic": "Faltová upozorňuje na poptávku po pracovnících s nižší kvalifikací. Návrh legálních pracovních cest neurčuje, jak vysoké mají být daně nebo veřejné výdaje.",
+        "cultural": "Prosazuje humanitární cesty, které by lidem umožnily žádat o ochranu před vstupem do EU. U návratového centra požaduje vyjasnit přístup k soudu a právní pomoci.",
+        "culturalEvidence": {
+          "author": "Magda Faltová",
+          "date": "2026-11-30",
+          "quote": "otevřeli i nějaké humanitární trasy nebo cesty ve smyslu těch právních možností",
+          "locator": "Bruselské chlebíčky, oddíl Politický vzkaz místo skutečného řešení",
+          "url": "https://radiozurnal.rozhlas.cz/faltova-deportacni-hub-ve-rwande-je-problematicky-jde-spis-o-divadlo-pro-domaci-9659793"
+        }
+      },
+      {
+        "institution": "sdruzeni-pro-integraci-a-migraci",
+        "affiliationRole": "Ředitelka",
+        "professionalSource": {
+          "label": "Vedení SIMI",
+          "url": "https://migrace.com/o-nas/nas-tym/"
+        },
+        "date": "2026-11-18",
+        "show": "Dvacet minut Radiožurnálu",
+        "url": "https://radiozurnal.rozhlas.cz/deportacni-centrum-ve-rwande-unijni-staty-se-vrhaji-do-slepe-ulicky-jako-velka-9657374",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/fc2e3cd6-05a9-3456-a204-f9098ff1cb4e",
+        "topic": "Návrh na deportační centrum ve Rwandě",
+        "economic": "Částku vydanou na britský projekt uvádí v otázce moderátor. Z této částky nelze odvodit postoj hostky k veřejným výdajům.",
+        "cultural": "Faltová zpochybňuje, jak by státy po přemístění lidí mimo vlastní jurisdikci zajišťovaly ochranu jejich práv."
+      }
+    ]
+  },
+  {
     "id": "maja-pencic",
     "name": "Maja Penčić",
     "description": "Dokumentaristka. Příspěvek Lidije Stevanović se věnoval tomu, jak ve filmech zpracovává rodinnou minulost.",

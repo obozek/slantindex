@@ -251,6 +251,11 @@ def main():
                             expect(page.locator("li:target")).to_be_visible()
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
                 monday = data.get("additionalSchedules", {}).get("2026-11-30", {})
+                if any(slot["id"] == 21384283 for slot in monday.get("airings", [])):
+                    page.goto(base + "/den/2026-11-30/#termin-21384283")
+                    book = page.locator("#termin-21384283")
+                    expect(book).to_contain_text("Kateřina Svátková")
+                    expect(book.locator('a[href^="/hoste/"]')).to_have_count(0)
                 if not data["records"]["entity"] and any(slot["id"] == 21384264 for slot in monday.get("airings", [])):
                     page.goto(base + "/den/2026-11-30/#termin-21384264")
                     repeat = page.locator("#termin-21384264")

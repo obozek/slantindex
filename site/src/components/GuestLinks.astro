@@ -5,6 +5,7 @@ interface Props {slot: number; source?: string | null; linkInstitutions?: boolea
 interface EditionCredits {
   presenter?: string;
   preparedBy?: string;
+  preparedBySource?: string;
   presenterSource?: string;
   byline?: string[];
   bylineSource?: string;
@@ -25,9 +26,9 @@ const sharedByline = roles?.presenter && roles.byline?.length === 1 &&
   {index > 0 && " · "}<a href={"/hoste/" + guest.id + "/"}>{guest.name}</a>
   {institution && <> ({affiliationRole && <>{affiliationRole.toLocaleLowerCase("cs")} · </>}<a href={"/instituce/" + institution.id + "/"}>{institution.name}</a>)</>}
 </>; })}{additionalGuests.map(role => <> · {role}</>)}</p>}
-{credits.length > 0 && roles && <p><small>
+{roles && (roles.presenter || roles.preparedBy || !!roles.byline?.length || roles.simulcast) && <p><small>
   {roles.presenter && <>{sharedByline ? "Moderování a autorství článku ČRo: " : "Moderuje "}{roles.presenterSource ? <a href={roles.presenterSource}>{roles.presenter}</a> : roles.presenter}. </>}
-  {roles.preparedBy && <>Pořad připravila {roles.preparedBy}. </>}
+  {roles.preparedBy && <>Příprava pořadu · {roles.preparedBySource ? <a href={roles.preparedBySource}>{roles.preparedBy}</a> : roles.preparedBy}. </>}
   {!sharedByline && roles.byline?.length && <>Podpis článku ČRo: {roles.bylineSource ? <a href={roles.bylineSource}>{roles.byline.join(", ")}</a> : roles.byline.join(", ")}.</>}
   {roles.simulcast && <> Souběžné vysílání: <a href={roles.simulcast.schedule}>{roles.simulcast.station} · termín {roles.simulcast.slotId}</a>.</>}
 </small></p>}
