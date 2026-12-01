@@ -42,6 +42,6 @@ if (new Set(institutions.map(item => item.id)).size !== institutions.length) {
 export const institutionByName = new Map(institutions.map(item => [item.name, item]));
 
 const guestSlots = guests.flatMap(guest => guest.appearances.flatMap(appearance =>
-  appearance.slots.map(slot => ({id: slot.id, guest, institutionId: appearance.institution}))
+  appearance.slots.map(slot => ({id: slot.id, guest, institutionId: appearance.institution, affiliationRole: appearance.affiliationRole}))
 ));
 export const guestsBySlot = Map.groupBy(guestSlots, row => row.id);

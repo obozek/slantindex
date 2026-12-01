@@ -9,6 +9,7 @@ interface EditionCredits {
   byline?: string[];
   bylineSource?: string;
   additionalGuests?: string[];
+  simulcast?: {station: string; schedule: string; slotId: number};
 }
 const rolesBySource: Record<string, EditionCredits> = editions;
 const roles = rolesBySource[Astro.props.source ?? ""];
@@ -18,14 +19,15 @@ const sharedByline = roles?.presenter && roles.byline?.length === 1 &&
   roles.byline[0] === roles.presenter &&
   (roles.presenterSource ?? Astro.props.source) === (roles.bylineSource ?? Astro.props.source);
 ---
-{credits.length > 0 && <p>{credits.length + additionalGuests.length === 1 ? "Host: " : "Hosté: "}{credits.map(({guest, institutionId}, index) => {
+{credits.length > 0 && <p>{credits.length + additionalGuests.length === 1 ? "Host: " : "Hosté: "}{credits.map(({guest, institutionId, affiliationRole}, index) => {
   const institution = Astro.props.linkInstitutions && institutions.find(item => item.id === institutionId);
   return <>
   {index > 0 && " · "}<a href={"/hoste/" + guest.id + "/"}>{guest.name}</a>
-  {institution && <> (<a href={"/instituce/" + institution.id + "/"}>{institution.name}</a>)</>}
+  {institution && <> ({affiliationRole && <>{affiliationRole.toLocaleLowerCase("cs")} · </>}<a href={"/instituce/" + institution.id + "/"}>{institution.name}</a>)</>}
 </>; })}{additionalGuests.map(role => <> · {role}</>)}</p>}
 {credits.length > 0 && roles && <p><small>
   {roles.presenter && <>{sharedByline ? "Moderování a autorství článku ČRo: " : "Moderuje "}{roles.presenterSource ? <a href={roles.presenterSource}>{roles.presenter}</a> : roles.presenter}. </>}
   {roles.preparedBy && <>Pořad připravila {roles.preparedBy}. </>}
   {!sharedByline && roles.byline?.length && <>Podpis článku ČRo: {roles.bylineSource ? <a href={roles.bylineSource}>{roles.byline.join(", ")}</a> : roles.byline.join(", ")}.</>}
+  {roles.simulcast && <> Souběžné vysílání: <a href={roles.simulcast.schedule}>{roles.simulcast.station} · termín {roles.simulcast.slotId}</a>.</>}
 </small></p>}

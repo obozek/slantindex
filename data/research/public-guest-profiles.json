@@ -190,6 +190,70 @@
     ]
   },
   {
+    "id": "jana-klimova",
+    "name": "Jana Klímová",
+    "description": "Hlavní ekonomická analytička Českého rozhlasu. Vysvětlovala dopad regulovaných cen energií na domácnosti a souvislost s investicemi do sítí.",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Proč zdražuje regulovaná část energií",
+        "url": "https://radiozurnal.rozhlas.cz/prezident-pavel-kritizuje-ministra-obrany-regulovane-slozky-energii-podrazi-9659955",
+        "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/prezident-pavel-kritizuje-ministra-obrany-regulovane-slozky",
+        "institution": "cesky-rozhlas",
+        "economic": "Klímová vysvětluje růst regulované ceny náklady na sítě. Vysvětlení rozhodnutí regulátora neříká, jak vysoké poplatky nebo dotace sama podporuje.",
+        "cultural": "Rozbor dopadu cen na domácnosti nedokládá postoj k rodinnému právu ani k občanským svobodám.",
+        "professionalSource": {
+          "label": "Profesní profil v Českém rozhlase",
+          "url": "https://informace.rozhlas.cz/jana-klimova-5344713"
+        },
+        "affiliationRole": "Hlavní ekonomická analytička",
+        "economicEvidence": {
+          "url": "https://www.irozhlas.cz/ekonomika/zdrazovani-energii-se-dotkne-hlavne-domacnosti-duvodem-jsou-investice-do-siti_2611301247_vaa",
+          "date": "2026-11-30",
+          "locator": "iROZHLAS, rozhovor o investicích do sítí"
+        }
+      }
+    ],
+    "portraitNote": {
+      "text": "Oprávnění k převzetí portrétu se zatím nepodařilo doložit.",
+      "url": "https://www.irozhlas.cz/jana-klimova-5344713",
+      "label": "Zdroj portrétu"
+    }
+  },
+  {
+    "id": "jiri-pesek",
+    "name": "Jiří Pešek",
+    "description": "Hispanista, katalánista a překladatel. V polední publicistice vysvětloval možnosti sestavení španělské vlády po volbách.",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Koaliční vyjednávání po volbách ve Španělsku",
+        "url": "https://radiozurnal.rozhlas.cz/prezident-pavel-kritizuje-ministra-obrany-regulovane-slozky-energii-podrazi-9659955",
+        "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/prezident-pavel-kritizuje-ministra-obrany-regulovane-slozky",
+        "institution": null,
+        "economic": "Pešek rozebírá možnosti sestavení vlády. V rozboru neuvádí vlastní daňový nebo výdajový program.",
+        "cultural": "Předpověď, že lidovci budou potřebovat stranu Vox, nedokládá souhlas s jejím programem.",
+        "professionalSource": {
+          "label": "Výuka katalánštiny na MU v podzimním semestru 2026",
+          "url": "https://is.muni.cz/predmet/phil/podzim2026/ROM1BKA01"
+        },
+        "roleNote": "Radiožurnál jej představil jako odborníka na Španělsko a Katalánsko. V době rozhovoru vyučoval na Masarykově univerzitě. Zastupování univerzity v tomto vydání doloženo není.",
+        "culturalEvidence": {
+          "url": "https://www.irozhlas.cz/zpravy-svet/hispanista-k-volbam-ve-spanelsku-lidova-strana-bude-muset-sestavit-koalici-s_2611301348_lhv",
+          "date": "2026-11-30",
+          "locator": "iROZHLAS, rozhovor o povolebních koalicích"
+        }
+      }
+    ],
+    "portraitNote": {
+      "text": "Oprávnění k převzetí portrétu se zatím nepodařilo doložit.",
+      "url": "https://www.euskaldun.cz/syscontact/52/6/20/jiri-pesek/",
+      "label": "Zdroj portrétu"
+    }
+  },
+  {
     "id": "klara-dostalova",
     "name": "Klára Dostálová",
     "description": "Europoslankyně za ANO. V rozpočtové debatě vysvětlovala výhrady ke spojení půjčky Ukrajině s víceletým rozpočtem EU.",
@@ -550,6 +614,33 @@
       "text": "Oprávnění k převzetí portrétu zatím není ověřeno.",
       "url": "https://amo.cz/lide/petr-bohacek",
       "label": "Profil analytika AMO"
+    }
+  },
+  {
+    "id": "petr-hartman",
+    "name": "Petr Hartman",
+    "description": "Komentátor Českého rozhlasu. V polední publicistice vystoupil při rozboru prezidentovy kritiky ministra obrany.",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Kritika ministra obrany ze strany prezidenta",
+        "url": "https://radiozurnal.rozhlas.cz/prezident-pavel-kritizuje-ministra-obrany-regulovane-slozky-energii-podrazi-9659955",
+        "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/prezident-pavel-kritizuje-ministra-obrany-regulovane-slozky",
+        "institution": "cesky-rozhlas",
+        "economic": "Otázka k prezidentovu hodnocení ministra nedokládá Hartmanův návrh na výši daní nebo výdajů na obranu.",
+        "cultural": "Komentování vztahu prezidenta a ministra samo nedokládá názor na rozsah občanských svobod.",
+        "professionalSource": {
+          "label": "Profesní profil v Českém rozhlase",
+          "url": "https://informace.rozhlas.cz/petr-hartman-5003241"
+        },
+        "affiliationRole": "Komentátor"
+      }
+    ],
+    "portraitNote": {
+      "text": "Oprávnění k převzetí portrétu se zatím nepodařilo doložit.",
+      "url": "https://informace.rozhlas.cz/petr-hartman-5003241",
+      "label": "Zdroj portrétu"
     }
   },
   {

@@ -926,5 +926,36 @@
         "url": "https://plus.rozhlas.cz/foltyn-politici-maji-hajit-zajmy-ceska-pujcka-ukrajine-je-nejlevnejsi-zpusob-jak-9659958"
       }
     ]
+  },
+  {
+    "id": "cesky-rozhlas",
+    "name": "Český rozhlas",
+    "kind": "Veřejnoprávní médium",
+    "description": "Provozovatel stanic Radiožurnál a Plus. V poledních Hlavních zprávách byli mezi hosty také jeho vlastní komentátor a ekonomická analytička.",
+    "about": "https://informace.rozhlas.cz/",
+    "finding": "Článek 6.7 Kodexu Českého rozhlasu ukládá ve vysílání rozlišovat zprávy a hodnotící komentáře.",
+    "publication": "https://rada.rozhlas.cz/kodex-ceskeho-rozhlasu-7722382",
+    "example": {
+      "date": "2026-11-30",
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "topic": "Petr Hartman a Jana Klímová v poledních Hlavních zprávách",
+      "url": "https://radiozurnal.rozhlas.cz/prezident-pavel-kritizuje-ministra-obrany-regulovane-slozky-energii-podrazi-9659955"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-11-30",
+        "reason": "Analýza cen energií vysvětluje rozhodnutí regulátora. ČRo v rozhovoru nevyhlašuje vlastní stanovisko k cenovým regulacím nebo dotacím.",
+        "url": "https://www.irozhlas.cz/ekonomika/zdrazovani-energii-se-dotkne-hlavne-domacnosti-duvodem-jsou-investice-do-siti_2611301247_vaa",
+        "document": "Rozhovor s Janou Klímovou"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-11-30",
+        "reason": "Výběr hostů k rozboru španělských voleb ani prognóza možné koalice nedokládají podporu některého stranického programu ze strany ČRo.",
+        "url": "https://radiozurnal.rozhlas.cz/prezident-pavel-kritizuje-ministra-obrany-regulovane-slozky-energii-podrazi-9659955",
+        "document": "Obsazení a témata vydání"
+      }
+    ]
   }
 ]

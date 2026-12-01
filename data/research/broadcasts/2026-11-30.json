@@ -115,5 +115,37 @@
         "repeat": true
       }
     ]
+  },
+  {
+    "show": "Hlavní zprávy – rozhovory a komentáře",
+    "date": "2026-11-30",
+    "topic": "Prezidentova kritika ministra obrany, ceny energií a španělské volby",
+    "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/prezident-pavel-kritizuje-ministra-obrany-regulovane-slozky",
+    "creditSource": "https://radiozurnal.rozhlas.cz/prezident-pavel-kritizuje-ministra-obrany-regulovane-slozky-energii-podrazi-9659955",
+    "organizations": [
+      "Český rozhlas"
+    ],
+    "guestCredits": [
+      {
+        "name": "Petr Hartman",
+        "capacity": "komentátor ČRo"
+      },
+      {
+        "name": "Jana Klímová",
+        "capacity": "hlavní ekonomická analytička ČRo"
+      },
+      {
+        "name": "Jiří Pešek",
+        "capacity": "hispanista a katalánista"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21384258,
+        "start": "2026-11-30T12:10:00+01:00",
+        "end": "2026-11-30T12:30:00+01:00",
+        "repeat": false
+      }
+    ]
   }
 ]
