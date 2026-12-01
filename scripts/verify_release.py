@@ -254,6 +254,7 @@ def verify_sample(data, slots, lower, upper):
     check(audit["scheduleSlots"], data["slots"], "audited schedule")
     for axis in AXES:
         bins = {str(k): 0 for k in range(-2, 3)}
+        reviewed_missing = defaultdict(Fraction)
         excluded = 0
         people = set()
         covered_slots = defaultdict(Fraction)
@@ -293,10 +294,17 @@ def verify_sample(data, slots, lower, upper):
                         and review["organization"] in ep["organizations"]
                         and review["since"] <= ep["date"] and (not review["until"] or ep["date"] < review["until"])):
                     raise ValueError("Inapplicable institutional assessment")
-                bins[str(review["score"])] += term["minutes"] * 60 / divisor
-                if term["minutes"]:
-                    people.add(decision["person"])
-        eligible = audit["minutes"] - excluded
+                weight = Fraction(str(term["minutes"])) * 60 / divisor
+                if review["status"] == "scored":
+                    bins[str(review["score"])] += weight
+                    if term["minutes"]:
+                        people.add(decision["person"])
+                else:
+                    check(review["score"], None, "unresolved assessment score")
+                    if review["status"] not in ("disputed", "insufficient"):
+                        raise ValueError("Invalid reviewed assessment status")
+                    reviewed_missing[review["status"]] += weight
+        eligible = Fraction(str(audit["minutes"])) - excluded
         approved = audit["approved"][axis]
         scored = sum(bins.values()) / 60
         check(approved["scoredMinutes"], scored, "approved minutes")
@@ -316,7 +324,10 @@ def verify_sample(data, slots, lower, upper):
             check(reading[field], value, f"{axis}.time.{field}")
         for key, weight in bins.items():
             check(reading["bins"][key], weight, f"{axis}.bin.{key}")
-        check(reading["missing"].get("unclassified", 0), (eligible-scored)*60, "unresolved weight")
+        for status, weight in reviewed_missing.items():
+            check(reading["missing"].get(status, 0), weight, status + " weight")
+        check(reading["missing"].get("unclassified", 0),
+              (eligible-scored)*60-sum(reviewed_missing.values()), "unresolved weight")
         check(reading["missing"].get("excluded", 0), excluded*60, "excluded weight")
         if "eligible" in reading:
             check(reading["eligible"], eligible*60, "eligible weight")

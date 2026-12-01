@@ -60,6 +60,12 @@
     "credit": "Kresťanskodemokratické hnutie",
     "license": "Public domain"
   },
+  "kdu-csl": {
+    "source": "https://commons.wikimedia.org/wiki/File:KDU-%C4%8CSL_Lidovci.svg",
+    "credit": "KDU-ČSL",
+    "license": "Public domain",
+    "alt": "Logo KDU-ČSL"
+  },
   "klara-dostalova": {
     "source": "https://commons.wikimedia.org/wiki/File:1718282852630_20240611_DOSTALOVA_Klara_CZ_005.jpg",
     "credit": "© European Union, 2024 – Source: European Parliament",
@@ -79,6 +85,12 @@
     "source": "https://commons.wikimedia.org/wiki/File:Mariana_Novotn%C3%A1_Nachtigallov%C3%A1_%282026%29_II.jpg",
     "credit": "Jindřich Nosek (NoJin)",
     "license": "CC BY 4.0"
+  },
+  "marek-vyborny": {
+    "source": "https://commons.wikimedia.org/wiki/File:Marek_V%C3%BDborn%C3%BD_2023.jpg",
+    "credit": "David Sedlecký",
+    "license": "CC BY 4.0",
+    "alt": "Marek Výborný na Národní třídě v roce 2023"
   },
   "martin-kupka": {
     "source": "https://commons.wikimedia.org/wiki/File:Martin_Kupka_2022_portrait_crop.jpg",

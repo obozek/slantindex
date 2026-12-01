@@ -1,6 +1,6 @@
 ---
 import ProfileDirectorySearch from "../components/ProfileDirectorySearch.astro";
-import {axes, axisName, signed} from "../lib/data";
+import {axes, axisName, signed, statuses} from "../lib/data";
 import {institutionAssessment} from "../lib/institutions";
 import Layout from "../components/Layout.astro";
 import {guests, guestsAtInstitution, institutions} from "../lib/profiles";
@@ -9,7 +9,7 @@ import {guests, guestsAtInstitution, institutions} from "../lib/profiles";
 {institutions.length > 0 && <><ProfileDirectorySearch id="institution-query" label={guests.length ? "Vyhledat instituci podle názvu nebo jména hosta" : "Vyhledat instituci"} countLabel="Nalezené instituce" list="institution-list"/>
 <ul id="institution-list" class="profile-list institution-list">{institutions.map(item=><li id={item.id} data-keywords={guestsAtInstitution(item.id).flatMap(person => [person.name, ...(person.aliases ?? [])]).join(" ")}><a href={"/instituce/"+item.id+"/"}>{item.name}</a>{axes.map(axis => {
   const review = institutionAssessment(item.id, axis);
-  return review && <small><a class="assessment" href={"/posudek/" + review[0] + "/"}>{axisName[axis]} · {signed(review[1].score)}</a></small>;
+  return review && <small><a class="assessment" href={"/posudek/" + review[0] + "/"}>{axisName[axis]} · {review[1].score === null ? statuses[review[1].status] : signed(review[1].score)}</a></small>;
 })}</li>)}</ul></>}
 {!institutions.length && <p>Pro toto období nejsou v katalogu profily organizací.</p>}</div></Layout>
 

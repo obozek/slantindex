@@ -21,8 +21,11 @@ def reviewed_window(directory, audit, broadcasts, timings, summary, complete):
         digest = hashlib.sha256(json.dumps(evidence, ensure_ascii=False, sort_keys=True,
                                            separators=(",", ":")).encode()).hexdigest()
         require(review["id"] not in reviews and digest == review["evidenceHash"], "Invalid assessment identity")
-        require(review["decision"] == "approved" and review["publishable"] is True and review["status"] == "scored"
-                and type(review["score"]) is int and review["score"] in range(-2, 3), "Unpublishable score")
+        require(review["decision"] == "approved" and review["publishable"] is True
+                and review["status"] in ("scored", "disputed", "insufficient")
+                and ((type(review["score"]) is int and review["score"] in range(-2, 3))
+                     if review["status"] == "scored" else review["score"] is None),
+                "Unpublishable assessment")
         require(review["axis"] in AXES and all(review[k] for k in (
             "counterevidence", "reason", "subject", "ruleVersion", "origin", "model", "revision")), "Incomplete assessment")
         require(all(evidence[k] for k in ("author", "locator", "quote")), "Incomplete quotation")
@@ -67,7 +70,7 @@ def reviewed_window(directory, audit, broadcasts, timings, summary, complete):
                     and claim["capacity"] in ("politician", "institution")
                     and claim["organization"] == review["organization"] in ep["organizations"],
                     "Score does not apply to this appearance")
-            applied = dict(score=review["score"], status="scored")
+            applied = dict(score=review["score"], status=review["status"])
         slots = {s["id"]: s for s in ep["slots"]}
         require(set(claim) <= {"recording", "date", "person", "capacity", "organization", "axis", "status",
                 "assessment", "source", "scopeSource", "quote", "reason", "author", "revision", "reviewedAt",

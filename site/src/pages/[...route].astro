@@ -29,7 +29,7 @@ const ep=air?rec.episode[air.episode]:type==="episode"?rec.episode[id]:null;
 const institutional = type==="assessment" ? data.researchWindow?.assessments?.[id] : undefined;
 const review=type==="assessment"?institutional ?? rec.assessment[id]:null;
 const windowPoint=point as Point|undefined;
-const title=review?"Podklad pro skóre":ep?.title||"Podklady k bodu trendu";
+const title=review?"Podklad posouzení":ep?.title||"Podklady k bodu trendu";
 const windowRows:Credit[]=windowPoint?.credits?.map(([airing,person,seconds,estimated,original])=>({
   ...data.ledger[airing+"/"+person],episode:rec.airing[airing].episode,airing,person,seconds,estimated,original
 }))??[];
@@ -52,7 +52,7 @@ const windowRows:Credit[]=windowPoint?.credits?.map(([airing,person,seconds,esti
 {Object.entries(ep.appearances).filter(([p])=>!air||data.ledger[air.id+"/"+p]).map(([p,app])=>{
 const line=air?data.ledger[air.id+"/"+p]:null;
 return <article class="person" id={p}><h3><a href={entityUrl(p)}>{name(p)}</a></h3><p>{app.roles.map(k=>roleNames[k]).join(", ")}{app.represents && <> · zastupuje <a href={entityUrl(app.represents)}>{name(app.represents)}</a></>}</p>
-{line&&<><p><b>{number(line.seconds/60)} min</b>, z toho odhad {number(line.estimated/60)} min.</p>{axes.map(a=>{const s=line.axes[a];return <p>{axisName[a]} · {s.score===null?statuses[s.status]:signed(s.score)} · {s.subject?({person:"osobní profil",institution:"profil instituce",party:"profil strany"}[rec.entity[s.subject].type])+" "+name(s.subject):"původ neurčen"} {s.assessment&&<a href={"/posudek/"+s.assessment+"/"}>Podklad pro skóre</a>}</p>})}</>}
+{line&&<><p><b>{number(line.seconds/60)} min</b>, z toho odhad {number(line.estimated/60)} min.</p>{axes.map(a=>{const s=line.axes[a];return <p>{axisName[a]} · {s.score===null?statuses[s.status]:signed(s.score)} · {s.subject?({person:"osobní profil",institution:"profil instituce",party:"profil strany"}[rec.entity[s.subject].type])+" "+name(s.subject):"původ neurčen"} {s.assessment&&<a href={"/posudek/"+s.assessment+"/"}>Podklad posouzení</a>}</p>})}</>}
 {axes.map(axis=>{const e=app.exclusions?.[axis]; return e && <p>{axisName[axis]} · Mimo rozsah osy · {e.reason} <a href={evidenceUrl(e.source)}>{e.author} · {dateText(e.date)}</a> · <q>{e.quote}</q></p>;})}
 <blockquote>{app.passage}</blockquote><a href={evidenceUrl(app.source)}>Doklad o účasti ↗</a></article>})}</>}
 {review && <><p class="lead"><a href={institutional ? "/instituce/"+review.subject+"/" : entityUrl(review.subject)}>{institutional?.organization ?? name(review.subject)}</a> · {axisName[review.axis]} · {review.score===null?statuses[review.status]:signed(review.score)}</p>

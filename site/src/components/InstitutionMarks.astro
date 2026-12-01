@@ -1,6 +1,6 @@
 ---
 import Dial from "./Dial.astro";
-import {axes, axisName, signed} from "../lib/data";
+import {axes, axisName, signed, statuses} from "../lib/data";
 import {institutionAssessment} from "../lib/institutions";
 interface Props {id: string; subject?: string | null}
 const {id, subject = id} = Astro.props;
@@ -10,7 +10,7 @@ const {id, subject = id} = Astro.props;
   const value = result?.[1].score ?? null;
   return <div class="mark-axis">
     <Dial compact axis={axis} value={value} id={"scale-"+id+"-"+axis}/>
-    <small>{axisName[axis]}<br/>{result ? <a href={"/posudek/"+result[0]+"/"}>{signed(value)}</a> : "Bez skóre"}</small>
+    <small>{axisName[axis]}<br/>{result ? <a href={"/posudek/"+result[0]+"/"}>{value === null ? statuses[result[1].status] : signed(value)}</a> : "Bez skóre"}</small>
   </div>;
 })}</div>
 <style>

@@ -1047,6 +1047,42 @@
     }
   },
   {
+    "id": "marek-vyborny",
+    "name": "Marek Výborný",
+    "description": "Poslanec KDU-ČSL a bývalý ministr zemědělství. V Pro a proti odmítl skokové zvýšení poplatku za podzemní vodu a převod jeho výnosu z krajů na stát.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-11-11",
+        "topic": "Cena podzemní vody a rozdělení výnosu poplatků",
+        "url": "https://plus.rozhlas.cz/nestrasme-kraje-ze-prijdou-o-penize-za-odber-vody-zni-z-ano-lidovci-babis-utoci-9655768",
+        "institution": "kdu-csl",
+        "affiliationRole": "Poslanec",
+        "roleNote": "ČRo jej v tomto vydání uvádí jako poslance KDU-ČSL a bývalého ministra zemědělství. Vystupoval jako odpůrce návrhu poslance ANO.",
+        "professionalSource": {
+          "label": "Hosté a jejich politická příslušnost podle ČRo Plus",
+          "url": "https://plus.rozhlas.cz/nestrasme-kraje-ze-prijdou-o-penize-za-odber-vody-zni-z-ano-lidovci-babis-utoci-9655768"
+        },
+        "economic": "Odmítl zvýšení poplatku a převod jeho výnosu z krajů na stát, současně však požadoval předvídatelné financování vodohospodářské infrastruktury. Podklad nestačí k určení postoje KDU-ČSL k celkové výši daní a přerozdělování.",
+        "economicEvidence": {
+          "quote": "Ale špatně je změna určení, je to útok na krajské rozpočty.",
+          "author": "Marek Výborný",
+          "date": "2026-11-11",
+          "url": "https://plus.rozhlas.cz/nestrasme-kraje-ze-prijdou-o-penize-za-odber-vody-zni-z-ano-lidovci-babis-utoci-9655768",
+          "locator": "Úvod vydání a odpovědi k rozdělení výnosu poplatku"
+        },
+        "cultural": "Vydání se týká ceny vody a veřejných příjmů. Nedokládá Výborného postoj k osobním svobodám, rovným právům ani tradičním společenským pravidlům.",
+        "culturalEvidence": {
+          "quote": "Vláda prosazuje zvýšení poplatků za čerpání podzemní vody, a to ze dvou korun na sedm.",
+          "author": "Český rozhlas Plus",
+          "date": "2026-11-11",
+          "url": "https://plus.rozhlas.cz/nestrasme-kraje-ze-prijdou-o-penize-za-odber-vody-zni-z-ano-lidovci-babis-utoci-9655768",
+          "locator": "Perex vydání"
+        }
+      }
+    ]
+  },
+  {
     "id": "mariana-novotna-nachtigallova",
     "name": "Mariana Novotná Nachtigallová",
     "description": "Místopředsedkyně Milionu chvilek pro demokracii. V debatě Pro a proti hájila výzvu spolku k veřejnému jednání s vládou.",

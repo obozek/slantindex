@@ -46,10 +46,13 @@ class PublicVerificationTests(unittest.TestCase):
         self.assertEqual(axes["cultural"]["time"]["bins"]["1"], 91.5 * 60)
         self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredMinutes"], 91.5)
         self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredGuests"], 1)
+        kdu = data["researchWindow"]["assessments"]["kdu-csl-economic-insufficient-2026"]
+        self.assertEqual((kdu["status"], kdu["score"]), ("insufficient", None))
         ods = next(d for d in data["researchWindow"]["decisions"] if d["person"] == "Renáta Zajíčková")
         self.assertEqual((ods["creditMethod"], ods["participantCount"]), ("equal-share", 2))
-        self.assertEqual(axes["cultural"]["time"]["excluded"], 77 * 60)
+        self.assertEqual(axes["cultural"]["time"]["excluded"], 129 * 60)
         self.assertEqual(axes["economic"]["time"]["excluded"], 105 * 60)
+        self.assertEqual(axes["economic"]["time"]["missing"]["insufficient"], 52 * 60)
         verify(data)
         referendum = next(d["recording"] for d in data["researchWindow"]["decisions"]
                           if d["person"] == "Karel Haas" and d["axis"] == "economic")
@@ -59,6 +62,20 @@ class PublicVerificationTests(unittest.TestCase):
                                    WHERE recording = ? AND axis = 'economic' ORDER BY person""",
                                 (referendum,)).fetchall()
         self.assertEqual(people, [("Karel Haas",), ("Libor Vondráček",)])
+        water = next(d["recording"] for d in data["researchWindow"]["decisions"]
+                     if d["person"] == "Marek Výborný" and d["axis"] == "economic")
+        with closing(sqlite3.connect(":memory:")) as db:
+            populate(db, data)
+            rows = db.execute("""SELECT axis, assessment, document FROM reviewed_appearance
+                                 WHERE recording = ? AND person = ? ORDER BY axis""",
+                              (water, "Marek Výborný")).fetchall()
+            assessment = json.loads(db.execute("""SELECT document FROM public_assessment
+                                WHERE id = 'kdu-csl-economic-insufficient-2026'""").fetchone()[0])
+        self.assertEqual([(axis, linked, json.loads(document)["status"])
+                          for axis, linked, document in rows],
+                         [("cultural", None, "excluded"),
+                          ("economic", "kdu-csl-economic-insufficient-2026", "relevant")])
+        self.assertEqual((assessment["status"], assessment["score"]), ("insufficient", None))
         data["researchWindow"]["decisions"][0]["slots"].pop()
         with self.assertRaisesRegex(ValueError, "reviewed transmissions"):
             verify(data)

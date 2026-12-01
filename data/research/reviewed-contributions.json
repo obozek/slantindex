@@ -1,6 +1,33 @@
 {
   "assessments": [
     {
+      "id": "kdu-csl-economic-insufficient-2026",
+      "subject": "kdu-csl",
+      "organization": "KDU-ČSL",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-10-22",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "0993979",
+      "reviewedAt": "2026-12-01",
+      "reason": "Odmítnutí skokového zvýšení poplatku za podzemní vodu dokládá postoj k jedné sektorové platbě, nikoli k celkové výši daní, veřejných výdajů nebo přerozdělování. Podklad proto nestačí k ekonomickému skóre KDU-ČSL.",
+      "counterevidence": "KDU-ČSL současně požaduje zachovat příjmy krajů a dlouhodobé financování vodohospodářské infrastruktury, ale neuvádí zdroj nahrazující odmítnuté zvýšení. Z dostupného podkladu nelze odvodit snížení ani zachování celkové zátěže.",
+      "evidence": {
+        "author": "Marek Výborný",
+        "date": "2026-10-22",
+        "locator": "Vyjádření k financování vodohospodářské infrastruktury",
+        "quote": "Nemůžeme je ale financovat tak, že skokově zvýšíme poplatky a zároveň připravíme kraje o jejich příjmy.",
+        "url": "https://www.kdu.cz/aktualne/tiskove-zpravy-snemovna-pcr/hladik-a-vyborny-ano-chce-zvysit-poplatek-za-podze"
+      },
+      "evidenceHash": "1483285c087ec64e1a621abbcdbfbf972df6d91ed8577bceb1c6a00466832c57"
+    },
+    {
       "id": "svobodni-cultural-2025",
       "subject": "svobodni",
       "organization": "Svobodní",
@@ -110,6 +137,45 @@
     }
   ],
   "appearances": [
+    {
+      "recording": "https://www.mujrozhlas.cz/rapi/view/episode/633fd167-c29d-3437-b4a8-7a65820b0b75",
+      "date": "2026-11-11",
+      "person": "Marek Výborný",
+      "capacity": "politician",
+      "organization": "KDU-ČSL",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "kdu-csl-economic-insufficient-2026",
+      "source": "https://plus.rozhlas.cz/nestrasme-kraje-ze-prijdou-o-penize-za-odber-vody-zni-z-ano-lidovci-babis-utoci-9655768",
+      "quote": "Ale špatně je změna určení, je to útok na krajské rozpočty",
+      "reason": "Debata se týká výše poplatku za podzemní vodu a rozdělení jeho výnosu mezi stát a kraje, proto je pro ekonomickou osu relevantní. ČRo uvádí Výborného jako poslance KDU-ČSL; dokončený posudek strany však kvůli nedostatečným podkladům nemá skóre.",
+      "author": "Marek Výborný",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-01",
+      "ruleVersion": "0993979",
+      "origin": "automated"
+    },
+    {
+      "recording": "https://www.mujrozhlas.cz/rapi/view/episode/633fd167-c29d-3437-b4a8-7a65820b0b75",
+      "date": "2026-11-11",
+      "person": "Marek Výborný",
+      "capacity": "politician",
+      "organization": "KDU-ČSL",
+      "axis": "cultural",
+      "status": "excluded",
+      "source": "https://plus.rozhlas.cz/nestrasme-kraje-ze-prijdou-o-penize-za-odber-vody-zni-z-ano-lidovci-babis-utoci-9655768",
+      "quote": "Vláda prosazuje zvýšení poplatků za čerpání podzemní vody, a to ze dvou korun na sedm",
+      "reason": "Celé vydání řeší cenu podzemní vody a rozdělení veřejných příjmů. Výborného příspěvek neřeší osobní svobody, rovná práva ani tradiční pravidla, proto do kulturní osy nepatří.",
+      "author": "Český rozhlas Plus",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-01",
+      "ruleVersion": "0993979",
+      "origin": "automated"
+    },
     {
       "recording": "https://www.mujrozhlas.cz/rapi/view/episode/582b9894-fbfa-3987-b2d9-bbb35c3367dd",
       "date": "2026-11-12",

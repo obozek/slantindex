@@ -3,7 +3,7 @@ import type {Axis, Credit} from "./data";
 
 export function institutionAssessment(id: string, axis: Axis) {
   return Object.entries({...data.researchWindow?.assessments, ...data.records.assessment}).find(([, review]) =>
-    review.subject === id && review.axis === axis && review.status === "scored" &&
+    review.subject === id && review.axis === axis &&
     review.since <= data.last && (!review.until || data.last < review.until)
   );
 }
