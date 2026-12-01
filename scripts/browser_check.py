@@ -298,6 +298,16 @@ def main():
                     expect(page.locator('main a[href*="#termin-"]')).to_have_count(0)
                     page.get_by_role("link", name="Doložená část pořadu").click()
                     expect(page.locator("details:target").get_by_role("link", name="Aleš Bělohradský")).to_be_visible()
+                if not data["records"]["entity"] and any(clip["slotId"] == 21383597 for clip in data["excerpts"]):
+                    page.goto(base + "/den/2026-11-24/")
+                    for block, name in [(21383597, "Filip Medelský"), (21383602, "Lukáš Týfa")]:
+                        links = page.locator(f'#cast-{block} a[href^="/hoste/"]')
+                        expect(links).to_have_text([name])
+                        links.click()
+                        expect(page.locator("main h1")).to_have_text(name)
+                        day_link = page.locator('main a[href*="#cast-"]')
+                        expect(day_link).to_have_attribute("href", f"/den/2026-11-24/#cast-{block}")
+                        day_link.click()
                 sunday = data.get("additionalSchedules", {}).get("2026-11-29", {})
                 sunday_slots = {airing["id"] for airing in sunday.get("airings", [])}
                 if not data["records"]["entity"] and {21384139, 21384141}.issubset(sunday_slots):

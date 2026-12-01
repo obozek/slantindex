@@ -1267,5 +1267,36 @@
         "url": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/vlada-se-dohodla-na-podobe-rozpoctu-mf-nyni-pripra-65253"
       }
     ]
+  },
+  {
+    "id": "ministerstvo-dopravy",
+    "name": "Ministerstvo dopravy",
+    "kind": "Ministerstvo",
+    "description": "Úřad odpovědný za dopravní politiku Česka. V pořadu o vysokorychlostních tratích za něj vystoupil vedoucí oddělení komunikace Filip Medelský.",
+    "about": "https://md.gov.cz/Media/Kontakt-pro-media",
+    "finding": "Při jednání se španělským protějškem český ministr podpořil zachování evropského financování dopravní infrastruktury prostřednictvím Nástroje pro propojení Evropy.",
+    "publication": "https://md.gov.cz/Media/Media-a-tiskove-zpravy/Cesko-a-Spanelsko-chteji-posilit-evropske-investic",
+    "example": {
+      "date": "2026-11-24",
+      "show": "Ranní Plus",
+      "topic": "Česká příprava vysokorychlostní železnice a zkušenosti z Itálie",
+      "url": "https://plus.rozhlas.cz/ceska-vysokorychlostni-trat-expert-rok-2035-je-na-hrane-ale-realny-musime-mit-9658583"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "reason": "Ministerstvo požaduje zachování konkrétního evropského zdroje pro dopravní stavby. Dokument neurčuje požadovanou celkovou úroveň výdajů nebo daní.",
+        "date": "2026-06-18",
+        "document": "Jednání ministrů dopravy Česka a Španělska",
+        "url": "https://md.gov.cz/Media/Media-a-tiskove-zpravy/Cesko-a-Spanelsko-chteji-posilit-evropske-investic"
+      },
+      {
+        "axis": "cultural",
+        "reason": "Jednání se týkalo železniční infrastruktury a evropského rozpočtu. Pro postoj úřadu k občanským právům tento podklad nestačí.",
+        "date": "2026-06-18",
+        "document": "Jednání ministrů dopravy Česka a Španělska",
+        "url": "https://md.gov.cz/Media/Media-a-tiskove-zpravy/Cesko-a-Spanelsko-chteji-posilit-evropske-investic"
+      }
+    ]
   }
 ]

@@ -18,8 +18,8 @@ const matched = new Set(packet.airings.map(slot => slot.id));
 const evidence = [
   ...packet.excerpts.flatMap(clip => {
     const ids = excerptSlotIds(clip);
-    const participants = ids.length === 1 ? guestsByExcerpt.get(clip.source) ?? [] : [];
-    return ids.map(id => ({id, show: clip.show, label: "Ověřená část pořadu", guests: participants,
+    const participants = guestsByExcerpt.get(clip.source) ?? [];
+    return ids.map(id => ({id, show: clip.show, label: "Ověřená část pořadu", guests: participants.filter(p => p.blockId === id),
       href: "/porady/#ukazka-" + encodeURIComponent(clip.source)}));
   }),
   ...packet.stationCues.map(hour => ({id: hour.slotId, show: hour.show, label: "Příspěvky v hodinovém záznamu", guests: [],

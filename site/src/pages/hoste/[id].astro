@@ -2,7 +2,7 @@
 import Layout from "../../components/Layout.astro";
 import ProfileImage from "../../components/ProfileImage.astro";
 import Dial from "../../components/Dial.astro";
-import {guests, institutions, photos, excerptSlotIds} from "../../lib/profiles";
+import {guests, institutions, photos} from "../../lib/profiles";
 import {pragueDay} from "../../lib/days";
 import {axes,axisName,dateText,timeText} from "../../lib/data";
 export const getStaticPaths = () => guests.map(person => ({params:{id:person.id},props:{person}}));
@@ -17,7 +17,7 @@ const {person} = Astro.props;
 <p class="kicker">{a.show} · {dateText(a.date)}</p><h3><a href={a.url}>{a.topic} ↗</a></h3>
 {a.institution ? <p>{a.affiliationRole ? a.affiliationRole + ": " : a.workplace ? "Pracoviště v době vysílání: " : "ČRo uvádí hosta za "}<a href={"/instituce/"+a.institution+"/"}>{a.workplace ?? institutions.find(i=>i.id===a.institution)?.name}</a>.</p> : null}
 {a.otherAffiliation && <p>{a.otherAffiliation.role}: <a href={"/instituce/" + a.otherAffiliation.institution + "/"}>{institutions.find(i => i.id === a.otherAffiliation.institution)?.name}</a>.</p>}
-{a.excerpt && <p><a href={"/porady/#ukazka-" + encodeURIComponent(a.excerpt.source)}>Doložená část pořadu</a>{excerptSlotIds(a.excerpt).length === 1 && <> · <a href={"/den/" + a.date + "/#cast-" + a.excerpt.slotId}>Začátek bloku podle programu: {timeText(a.excerpt.start)}</a></>}</p>}
+{a.excerpt && <p><a href={"/porady/#ukazka-" + encodeURIComponent(a.excerpt.source)}>Doložená část pořadu</a>{a.excerptBlock && <> · <a href={"/den/" + a.date + "/#cast-" + a.excerptBlock.id}>Začátek bloku podle programu: {timeText(a.excerptBlock.start)}</a></>}</p>}
 {a.exactSlotUnknown && <p><a href={"/den/" + a.date + "/#hoste-bez-casu"}>Denní program ČRo Plus</a> · přesný čas rozhovoru není ověřen.</p>}
 {a.roleNote && <p>{a.roleNote}</p>}
 {a.professionalSource && <p><a href={a.professionalSource.url}>{a.professionalSource.label}</a></p>}

@@ -202,6 +202,31 @@
     }
   },
   {
+    "id": "filip-medelsky",
+    "name": "Filip Medelský",
+    "description": "Vedoucí oddělení komunikace Ministerstva dopravy. V Ranním Plus vystoupil k cestě ministra do Itálie a přípravě vysokorychlostní železnice.",
+    "portraitNote": {
+      "text": "Oprávnění k převzetí portrétu zatím chybí."
+    },
+    "appearances": [
+      {
+        "date": "2026-11-24",
+        "show": "Ranní Plus",
+        "topic": "Česká příprava vysokorychlostní železnice a zkušenosti z Itálie",
+        "url": "https://plus.rozhlas.cz/ceska-vysokorychlostni-trat-expert-rok-2035-je-na-hrane-ale-realny-musime-mit-9658583",
+        "excerptSlotId": 21383597,
+        "institution": "ministerstvo-dopravy",
+        "affiliationRole": "Vedoucí oddělení komunikace",
+        "economic": "ČRo připisuje Medelskému roli zástupce ministerstva. V publikovaném textu není jeho vlastní návrh na změnu daní nebo přerozdělování.",
+        "cultural": "Rozhovor se týká železniční dopravy. ČRo neuvádí Medelského stanovisko k rozsahu občanských práv.",
+        "professionalSource": {
+          "label": "Kontakty oddělení komunikace",
+          "url": "https://md.gov.cz/Media/Kontakt-pro-media"
+        }
+      }
+    ]
+  },
+  {
     "id": "ivan-bartos",
     "name": "Ivan Bartoš",
     "description": "Poslanec za Piráty. V debatě o vedení antimonopolního úřadu žádal dřívější vypsání výběrového řízení a zveřejnění hodnoticích kritérií.",
@@ -675,6 +700,39 @@
       "url": "https://wave.rozhlas.cz/dokumentarista-lukas-houdek-rasismus-v-cesku-je-skryty-ale-odhaluji-ho-vsedni-8224734",
       "label": "Portrét na webu ČRo"
     }
+  },
+  {
+    "id": "lukas-tyfa",
+    "name": "Lukáš Týfa",
+    "description": "Dopravní inženýr z Fakulty dopravní ČVUT. Zabývá se železničním provozem, vysokorychlostními tratěmi a dopravní obslužností.",
+    "portraitNote": {
+      "text": "Oprávnění k převzetí portrétu zatím chybí."
+    },
+    "appearances": [
+      {
+        "date": "2026-11-24",
+        "show": "Ranní Plus",
+        "topic": "Česká příprava vysokorychlostní železnice a zkušenosti z Itálie",
+        "url": "https://plus.rozhlas.cz/ceska-vysokorychlostni-trat-expert-rok-2035-je-na-hrane-ale-realny-musime-mit-9658583",
+        "excerptSlotId": 21383602,
+        "institution": "cvut",
+        "workplace": "Katedra dopravního inženýrství Fakulty dopravní ČVUT",
+        "roleNote": "Týfa v pořadu podal odborný výklad. ČRo jej nepředstavuje jako mluvčího univerzity.",
+        "economic": "Týfa doporučuje z italské praxe zjistit, které spoje mohou dopravci provozovat na vlastní riziko a kde bude potřeba veřejné dofinancování. Celkový objem veřejných výdajů nenavrhuje.",
+        "cultural": "Při srovnání vnitrostátních a mezinárodních tratí hodnotí jejich dopravní význam. Z toho nelze určit postoj k osobním svobodám.",
+        "economicEvidence": {
+          "author": "Lukáš Týfa",
+          "date": "2026-11-24",
+          "quote": "které z nich jsou dopravci schopni provozovat na vlastní podnikatelské riziko",
+          "locator": "Odpověď na otázku o italském modelu",
+          "url": "https://plus.rozhlas.cz/ceska-vysokorychlostni-trat-expert-rok-2035-je-na-hrane-ale-realny-musime-mit-9658583"
+        },
+        "professionalSource": {
+          "label": "Odborné zaměření a pracoviště na ČVUT",
+          "url": "https://www.fd.cvut.cz/fakulta/lide-na-fakulte/osoba/8ad27460-67d1-41e7-9bd7-ce959ef10a75"
+        }
+      }
+    ]
   },
   {
     "id": "magda-faltova",

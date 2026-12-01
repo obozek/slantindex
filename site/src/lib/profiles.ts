@@ -31,6 +31,16 @@ export function excerptSlotIds(clip: (typeof data.excerpts)[number]) {
   return [...new Set(clip.segments.map(segment => segment.aircheck?.slotId ?? clip.slotId))];
 }
 
+function guestExcerptBlock(clip: (typeof data.excerpts)[number], reviewedId?: number) {
+  const ids = excerptSlotIds(clip);
+  const id = reviewedId ?? (ids.length === 1 ? ids[0] : undefined);
+  if (id === undefined) return;
+  if (!ids.includes(id)) throw new Error("Guest block absent from excerpt: " + clip.source);
+  if (id === clip.slotId) return {id, start: clip.start};
+  const part = clip.segments.find(s => s.aircheck?.slotId === id)!.aircheck!;
+  return {id, start: part.start};
+}
+
 const excerptBySource = new Map(data.excerpts.map(clip => [clip.source, clip]));
 const namedRelease = Object.keys(data.records.entity).length > 0;
 export const guests = data.mode === "observed" && !namedRelease
@@ -38,7 +48,8 @@ export const guests = data.mode === "observed" && !namedRelease
       .map(appearance => {
         const clip = excerptBySource.get(appearance.url);
         const excerpt = clip?.show === appearance.show && clip.date === appearance.date ? clip : undefined;
-        return {...appearance, slots: appearanceSlots(appearance), excerpt};
+        const excerptBlock = excerpt && guestExcerptBlock(excerpt, appearance.excerptSlotId);
+        return {...appearance, slots: appearanceSlots(appearance), excerpt, excerptBlock};
       })
       .filter(a => a.exactSlotUnknown
         ? dayPackets.some(day => day.date === a.date && day.entries?.some(slot => slot.title === a.show))
@@ -47,7 +58,7 @@ export const guests = data.mode === "observed" && !namedRelease
   : [];
 
 export const guestsByExcerpt = Map.groupBy(
-  guests.flatMap(guest => guest.appearances.filter(a => a.excerpt).map(a => ({source: a.url, guest}))),
+  guests.flatMap(guest => guest.appearances.filter(a => a.excerpt).map(a => ({source: a.url, guest, blockId: a.excerptBlock?.id}))),
   row => row.source
 );
 
