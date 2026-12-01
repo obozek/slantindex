@@ -485,6 +485,28 @@
     ]
   },
   {
+    "show": "Jak to bylo doopravdy",
+    "date": "2026-11-30",
+    "topic": "Perzekuce intelektuálů a příběh Otty Bednářové",
+    "source": "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/5",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21384300,
+        "start": "2026-11-30T20:05:00+01:00",
+        "end": "2026-11-30T20:30:00+01:00",
+        "repeat": false
+      }
+    ],
+    "creditSource": "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/5",
+    "guestCredits": [
+      {
+        "name": "Michal Stehlík",
+        "capacity": "historik"
+      }
+    ]
+  },
+  {
     "show": "Hovory",
     "date": "2026-11-30",
     "topic": "Sebekritika a tlak na výkon v tanci a sportu",

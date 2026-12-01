@@ -223,5 +223,35 @@
   "https://www.mujrozhlas.cz/rapi/view/episode/f3207545-c149-3dad-a79e-3740e25ae707": {
     "preparedBy": "Martina Vacková",
     "preparedBySource": "https://www.mujrozhlas.cz/kniha-dne/nicoletta-verna-dny-ze-skla-jota"
+  },
+  "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/1": {
+    "preparedBy": "Ivana Chmel Denčevová",
+    "preparedBySource": "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/1",
+    "cast": "Martin Zahálka, Václav Neužil, Lukáš Hlavica a Jan Vondráček",
+    "director": "Michal Bureš"
+  },
+  "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/2": {
+    "preparedBy": "Ivana Chmel Denčevová",
+    "preparedBySource": "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/2",
+    "cast": "Martin Matejka, Igor Šebo, Lukáš Král, Miloslav Mejzlík a Michal Zelenka",
+    "director": "Michal Bureš"
+  },
+  "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/3": {
+    "preparedBy": "Ivana Chmel Denčevová",
+    "preparedBySource": "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/3",
+    "cast": "Martin Zahálka, Lukáš Hlavica, Jan Vondráček, Václav Neužil a Otakar Brousek ml.",
+    "director": "Michal Bureš"
+  },
+  "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/4": {
+    "preparedBy": "Ivana Chmel Denčevová",
+    "preparedBySource": "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/4",
+    "cast": "Jitka Ježková, Martin Matejka, Miloslav Mejzlík, Bořek Joura, Igor Bareš a Michal Zelenka",
+    "director": "Michal Bureš"
+  },
+  "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/5": {
+    "preparedBy": "Ivana Chmel Denčevová",
+    "preparedBySource": "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/5",
+    "cast": "Adéla Kubačáková, Václav Neužil a Jan Vondráček",
+    "director": "Michal Bureš"
   }
 }

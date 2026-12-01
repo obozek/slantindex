@@ -238,6 +238,46 @@
     ]
   },
   {
+    "id": "jan-kalous",
+    "name": "Jan Kalous",
+    "description": "Historik politické represe. V sérii Idealisté a ideologie přiblížil rozdílné životní dráhy někdejších komunistů.",
+    "appearances": [
+      {
+        "date": "2026-11-23",
+        "show": "Jak to bylo doopravdy",
+        "topic": "Od komunistických přesvědčení k Chartě 77",
+        "url": "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/4",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/657523bd-bda5-3c8a-95b5-0cddd02a15ad",
+        "institution": null,
+        "roleNote": "ČRo uvádí účast v odborné roli historika. Zastupování instituce v tomto vydání není doloženo.",
+        "professionalSource": {
+          "label": "Odborný profil historika",
+          "url": "https://www.ustrcr.cz/o-nas/organizacni-struktura/organizacni-struktura-odbory/odbor-vyzkumu-vzdelavani/oddeleni-vyzkumu-represe-1938-1989/phdr-jan-kalous-ph-d-1972/"
+        },
+        "economic": "Hospodářský program hosta nelze určit z vyprávění o lidech, kteří se rozešli s komunistickou stranou.",
+        "cultural": "Přiblížení politických procesů a Charty 77 není vyjádřením hostova postoje ke konkrétní dnešní kulturní politice."
+      },
+      {
+        "date": "2026-11-09",
+        "show": "Jak to bylo doopravdy",
+        "topic": "Věrnost komunistické ideologii i po politických procesech",
+        "url": "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/2",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/24232220-86b2-37cd-be3b-53ce62db9f74",
+        "institution": null,
+        "roleNote": "ČRo uvádí účast v odborné roli historika. Zastupování instituce v tomto vydání není doloženo.",
+        "professionalSource": {
+          "label": "Odborný profil historika",
+          "url": "https://www.ustrcr.cz/o-nas/organizacni-struktura/organizacni-struktura-odbory/odbor-vyzkumu-vzdelavani/oddeleni-vyzkumu-represe-1938-1989/phdr-jan-kalous-ph-d-1972/"
+        },
+        "economic": "Kalous popisuje oddanost některých komunistů ideologii i po politických procesech. Vlastní daňový návrh zde nepředkládá.",
+        "cultural": "Výklad životních drah Husáka, Novomeského a Londona nedokládá souhlas historika s jejich postoji."
+      }
+    ],
+    "portraitNote": {
+      "text": "Oprávnění k převzetí portrétu dosud není doloženo."
+    }
+  },
+  {
     "id": "jana-hnykova",
     "name": "Jana Hnyková",
     "description": "Předsedkyně zdravotnických odborů. Vladimíru Krocovi popsala požadavek svazu na dofinancování sociálních služeb.",
@@ -323,6 +363,31 @@
       "text": "Sněmovna zveřejňuje portrét poslankyně. Licence k jeho převzetí zatím není doložena.",
       "label": "Profil ve Sněmovně",
       "url": "https://pspen.psp.cz/poslance/jana-murova-2/"
+    }
+  },
+  {
+    "id": "jaroslav-rokosky",
+    "name": "Jaroslav Rokoský",
+    "description": "Historik československých dějin. V pořadu rozebíral odchod Ladislava Feierabenda a Pavla Tigrida do exilu.",
+    "appearances": [
+      {
+        "date": "2026-11-16",
+        "show": "Jak to bylo doopravdy",
+        "topic": "Odpor intelektuálů vůči komunistickému režimu",
+        "url": "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/3",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/d96b097c-fead-3975-aa51-8a4c094d07c8",
+        "institution": null,
+        "roleNote": "ČRo uvádí účast v odborné roli historika. Zastupování instituce v tomto vydání není doloženo.",
+        "professionalSource": {
+          "label": "Odborný profil historika",
+          "url": "https://ff.ujep.cz/khi/personalni-slozeni/jaroslav-rokosky"
+        },
+        "economic": "Feierabendovo působení v politice je předmětem historického výkladu. Rokoský v textu nepředkládá vlastní návrh na přerozdělování.",
+        "cultural": "Rozbor omezené poválečné demokracie a osudů exulantů nedokládá historikovo stanovisko k dnešní podobě občanských práv."
+      }
+    ],
+    "portraitNote": {
+      "text": "Oprávnění k převzetí portrétu dosud není doloženo."
     }
   },
   {
@@ -653,6 +718,43 @@
       "url": "https://www.egu.cz/kontakt/",
       "label": "Profesní profil u organizace"
     }
+  },
+  {
+    "id": "michal-stehlik",
+    "name": "Michal Stehlík",
+    "description": "Historik moderních českých dějin. V prvním a posledním díle série Idealisté a ideologie se věnoval vztahu československých intelektuálů ke komunismu.",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "show": "Jak to bylo doopravdy",
+        "topic": "Perzekuce intelektuálů a příběh Otty Bednářové",
+        "url": "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/5",
+        "archiveUrl": "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/5",
+        "institution": null,
+        "roleNote": "ČRo uvádí účast v odborné roli historika. Zastupování instituce v tomto vydání není doloženo.",
+        "professionalSource": {
+          "label": "Odborný profil historika",
+          "url": "https://ucd.ff.cuni.cz/o-ustavu/lide/akademicti-pracovnici/michal-stehlik/"
+        },
+        "economic": "Text se věnuje perzekuci intelektuálů. Nedokládá návrh historika na výši veřejných výdajů či daní.",
+        "cultural": "Výklad proměny názorů Otty Bednářové popisuje její život. Nedokládá současný politický postoj historika."
+      },
+      {
+        "date": "2026-11-02",
+        "show": "Jak to bylo doopravdy",
+        "topic": "Střet politických ideálů s komunistickým režimem",
+        "url": "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/1",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/74b026b5-f481-3e1a-aabb-965f3f12b597",
+        "institution": null,
+        "roleNote": "ČRo uvádí účast v odborné roli historika. Zastupování instituce v tomto vydání není doloženo.",
+        "professionalSource": {
+          "label": "Odborný profil historika",
+          "url": "https://ucd.ff.cuni.cz/o-ustavu/lide/akademicti-pracovnici/michal-stehlik/"
+        },
+        "economic": "Výklad příčin příklonu k socialismu po hospodářských krizích nedokládá vlastní rozpočtový program historika.",
+        "cultural": "Historik rozebírá vývoj přesvědčení osobností, o nichž pořad pojednává. Jejich ideály nelze připsat hostovi."
+      }
+    ]
   },
   {
     "id": "milan-slezak",
