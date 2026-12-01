@@ -41,18 +41,19 @@ class PublicVerificationTests(unittest.TestCase):
         axes = data["views"]["prehled"]["filters"]["externi"]["summary"]["axes"]
         self.assertEqual(axes["economic"]["time"]["bins"]["1"], 77 * 60)
         self.assertEqual(axes["economic"]["time"]["bins"]["-1"], 143 * 60)
-        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredMinutes"], 220)
-        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredGuests"], 4)
-        self.assertEqual(axes["cultural"]["time"]["bins"]["1"], 91.5 * 60)
-        self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredMinutes"], 91.5)
-        self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredGuests"], 1)
+        self.assertEqual(axes["economic"]["time"]["bins"]["-2"], 39 * 60)
+        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredMinutes"], 259)
+        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredGuests"], 5)
+        self.assertEqual(axes["cultural"]["time"]["bins"]["1"], 130.5 * 60)
+        self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredMinutes"], 130.5)
+        self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredGuests"], 2)
         kdu = data["researchWindow"]["assessments"]["kdu-csl-economic-insufficient-2026"]
         self.assertEqual((kdu["status"], kdu["score"]), ("insufficient", None))
         ods = next(d for d in data["researchWindow"]["decisions"] if d["person"] == "Renáta Zajíčková")
         self.assertEqual((ods["creditMethod"], ods["participantCount"]), ("equal-share", 2))
         self.assertEqual(axes["cultural"]["time"]["excluded"], 285 * 60)
         self.assertEqual(axes["economic"]["time"]["excluded"], 209 * 60)
-        self.assertEqual(axes["economic"]["time"]["missing"]["insufficient"], 52 * 60)
+        self.assertEqual(axes["economic"]["time"]["missing"]["insufficient"], 91 * 60)
         verify(data)
         referendum = next(d["recording"] for d in data["researchWindow"]["decisions"]
                           if d["person"] == "Karel Haas" and d["axis"] == "economic")
@@ -96,6 +97,31 @@ class PublicVerificationTests(unittest.TestCase):
                           ("Ivan Bartoš", "economic", None, "excluded"),
                           ("Martin Kupec", "cultural", None, "excluded"),
                           ("Martin Kupec", "economic", None, "excluded")])
+        letna = "https://www.mujrozhlas.cz/rapi/view/episode/bd52d21e-7f7c-312c-a753-e7c7398ff974"
+        with closing(sqlite3.connect(":memory:")) as db:
+            populate(db, data)
+            rows = db.execute("""SELECT person, axis, assessment, document FROM reviewed_appearance
+                                 WHERE recording = ? ORDER BY person, axis""", (letna,)).fetchall()
+            assessments = {
+                row[0]: json.loads(row[1]) for row in db.execute(
+                    """SELECT id, document FROM public_assessment
+                       WHERE id IN ('svobodni-economic-2025',
+                                    'milion-chvilek-economic-insufficient-2026',
+                                    'milion-chvilek-cultural-2026')""")
+            }
+        self.assertEqual([(person, axis, linked, json.loads(document)["status"])
+                          for person, axis, linked, document in rows],
+                         [("Libor Vondráček", "cultural", "svobodni-cultural-2025", "relevant"),
+                          ("Libor Vondráček", "economic", "svobodni-economic-2025", "relevant"),
+                          ("Mariana Novotná Nachtigallová", "cultural", "milion-chvilek-cultural-2026", "relevant"),
+                          ("Mariana Novotná Nachtigallová", "economic", "milion-chvilek-economic-insufficient-2026", "relevant")])
+        self.assertEqual((assessments["svobodni-economic-2025"]["status"],
+                          assessments["svobodni-economic-2025"]["score"]), ("scored", -2))
+        self.assertEqual((assessments["milion-chvilek-cultural-2026"]["status"],
+                          assessments["milion-chvilek-cultural-2026"]["score"]), ("scored", 1))
+        self.assertEqual((assessments["milion-chvilek-economic-insufficient-2026"]["status"],
+                          assessments["milion-chvilek-economic-insufficient-2026"]["score"]),
+                         ("insufficient", None))
         data["researchWindow"]["decisions"][0]["slots"].pop()
         with self.assertRaisesRegex(ValueError, "reviewed transmissions"):
             verify(data)

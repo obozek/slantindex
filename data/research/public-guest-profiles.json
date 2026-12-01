@@ -882,12 +882,13 @@
           "label": "Uvedení hostů v programu ČRo",
           "url": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/23/plus.json"
         },
-        "economic": "V červnu 2026 kritizoval povinnost domácností a firem platit mediální poplatky bez ohledu na využívání služby. Výrok se týká konkrétní platby.",
+        "economic": "Při debatě o nezávislosti médií veřejné služby připomněl spor o povinné poplatky České televizi a Českému rozhlasu. Jde o konkrétní veřejnou platbu; zveřejněné skóre patří Svobodným, nikoli osobně Vondráčkovi.",
         "economicEvidence": {
           "author": "Libor Vondráček",
-          "date": "2026-06-19",
-          "locator": "Vystoupení v pořadu 360 podle Svobodných",
-          "url": "https://svobodni.cz/video/libor-vondracek-v-360-koncesionarske-poplatky-jsou-skryta-dan-ne-ferovy-model/"
+          "date": "2026-11-23",
+          "locator": "Odpověď k poplatkům České televizi a Českému rozhlasu",
+          "quote": "Kdybychom nekomunikovali, tak se objevují nové a nové argumenty, ale mám pocit, že se objevují stále stejné, třeba v otázce poplatků České televizi a Českému rozhlasu.",
+          "url": "https://plus.rozhlas.cz/co-zmeni-letna-vlada-komunikuje-permanentne-rika-vondracek-milion-chvilek-dialog-9658278"
         },
         "cultural": "Právo demonstrantů veřejně prosazovat jejich témata označil za legitimní. Rozhodnutí, se kterými skupinami a jak často jednat, ponechává vládě.",
         "culturalEvidence": {
@@ -1143,8 +1144,27 @@
         "url": "https://plus.rozhlas.cz/co-zmeni-letna-vlada-komunikuje-permanentne-rika-vondracek-milion-chvilek-dialog-9658278",
         "institution": "milion-chvilek",
         "affiliationRole": "Místopředsedkyně",
-        "economic": "Požadovala stabilní a předvídatelné financování veřejnoprávních médií. Připouští několik způsobů financování a v článku neurčuje částku ani výši poplatku.",
-        "cultural": "Prosazovala pojistky redakční nezávislosti a soustavné veřejné projednávání změn s odborníky. Jako důvod uváděla zkušenost spolku s dosavadním jednáním vlády."
+        "roleNote": "ČRo ji uvádí jako místopředsedkyni Milionu chvilek pro demokracii. Vystupovala jako hostka za spolek; debatu moderoval Lukáš Matoška.",
+        "professionalSource": {
+          "label": "Uvedení hostů a moderátora v textu ČRo Plus",
+          "url": "https://plus.rozhlas.cz/co-zmeni-letna-vlada-komunikuje-permanentne-rika-vondracek-milion-chvilek-dialog-9658278"
+        },
+        "economic": "Požadovala stabilní a předvídatelné financování médií veřejné služby. Připouští několik způsobů a neurčuje celkovou výši daní, výdajů ani přerozdělování; ekonomický posudek spolku je proto zveřejněn jako nedostatečný.",
+        "economicEvidence": {
+          "author": "Mariana Novotná Nachtigallová",
+          "date": "2026-11-23",
+          "locator": "Odpověď k nezávislosti a financování médií veřejné služby",
+          "quote": "Myslím si, že způsobů, jak zajistit nezávislost a pojistky nezávislosti veřejnoprávních médií a jak zajistit stabilní a předvídatelné financování pro Českou televizi a Český rozhlas je plno.",
+          "url": "https://plus.rozhlas.cz/co-zmeni-letna-vlada-komunikuje-permanentne-rika-vondracek-milion-chvilek-dialog-9658278"
+        },
+        "cultural": "Prosazovala pojistky redakční nezávislosti a veřejné projednávání změn s odborníky. Zveřejněné skóre patří spolku Milion chvilek a platí pro tuto institucionální účast, nikoli jako osobní skóre hostky.",
+        "culturalEvidence": {
+          "author": "Mariana Novotná Nachtigallová",
+          "date": "2026-11-23",
+          "locator": "Odpověď k dialogu vlády s odborníky a veřejností",
+          "quote": "Vláda by měla začít s odborníky a s veřejností komunikovat všechna ta témata, která vzbuzují znepokojení a obavy veřejnosti.",
+          "url": "https://plus.rozhlas.cz/co-zmeni-letna-vlada-komunikuje-permanentne-rika-vondracek-milion-chvilek-dialog-9658278"
+        }
       }
     ]
   },
