@@ -464,12 +464,32 @@
     "appearances": [
       {
         "institution": "spd",
+        "affiliationRole": "Poslanec",
         "date": "2026-11-20",
         "show": "Pro a proti",
         "topic": "Mimořádné zdanění rafinerií a jeho dopady na obce",
         "url": "https://plus.rozhlas.cz/mimoradne-zdaneni-rafinerii-ochudi-obce-varuje-jakob-hrncir-budou-nizsi-stovky-9657730",
-        "economic": "Hrnčíř v debatě popsal preferenci regulace cen při mimořádných výkyvech. Samotný tento výrok neurčuje jeho postoj k celkové výši daní.",
-        "cultural": "V tomto vydání není doložen postoj k osobním svobodám nebo společenským pravidlům ve smyslu kulturní osy."
+        "roleNote": "ČRo uvádí Hrnčíře jako poslance SPD a zastánce mimořádné daně. Debatu moderoval Lukáš Matoška; Hrnčíř vystupoval jako host, nikoli moderátor nebo autor textu.",
+        "professionalSource": {
+          "label": "Účast, politická příslušnost a moderátor podle ČRo Plus",
+          "url": "https://plus.rozhlas.cz/mimoradne-zdaneni-rafinerii-ochudi-obce-varuje-jakob-hrncir-budou-nizsi-stovky-9657730"
+        },
+        "economic": "Hrnčíř osobně obhajoval regulaci cen a mimořádné zdanění rafinerií. Započtené skóre −1 patří SPD a vychází z širšího programu omezení výdajů; nejde o osobní skóre Hrnčíře.",
+        "economicEvidence": {
+          "author": "Jan Hrnčíř",
+          "date": "2026-11-20",
+          "locator": "Odpověď k důvodům mimořádného zdanění rafinerií",
+          "url": "https://plus.rozhlas.cz/mimoradne-zdaneni-rafinerii-ochudi-obce-varuje-jakob-hrncir-budou-nizsi-stovky-9657730",
+          "quote": "My jsme vždycky říkali, že je lepší regulovat cenu v mimořádných situacích v celém řetězci."
+        },
+        "cultural": "Vydání se týká mimořádné daně, cen paliv a veřejných rozpočtů. Nedokládá Hrnčířův postoj k osobním svobodám, rovným právům ani společenským pravidlům.",
+        "culturalEvidence": {
+          "author": "Český rozhlas Plus",
+          "date": "2026-11-20",
+          "locator": "Perex vydání",
+          "url": "https://plus.rozhlas.cz/mimoradne-zdaneni-rafinerii-ochudi-obce-varuje-jakob-hrncir-budou-nizsi-stovky-9657730",
+          "quote": "Vláda chce mimořádně zdanit rafinerie."
+        }
       }
     ]
   },
@@ -480,12 +500,32 @@
     "appearances": [
       {
         "institution": "top-09",
+        "affiliationRole": "Poslanec",
         "date": "2026-11-20",
         "show": "Pro a proti",
         "topic": "Mimořádná daň pro rafinerie a její dopad na veřejné rozpočty",
         "url": "https://plus.rozhlas.cz/mimoradne-zdaneni-rafinerii-ochudi-obce-varuje-jakob-hrncir-budou-nizsi-stovky-9657730",
-        "economic": "Jakob odmítl konkrétní podobu mimořádné daně. Z jeho výhrad k retroaktivitě a dopadu na obce nelze určit postoj k celkové míře přerozdělování.",
-        "cultural": "V tomto vydání není doložen postoj k osobním svobodám nebo společenským pravidlům ve smyslu kulturní osy."
+        "roleNote": "ČRo uvádí Jakoba jako poslance TOP 09 a odpůrce mimořádné daně. Debatu moderoval Lukáš Matoška; Jakob vystupoval jako host, nikoli moderátor nebo autor textu.",
+        "professionalSource": {
+          "label": "Účast, politická příslušnost a moderátor podle ČRo Plus",
+          "url": "https://plus.rozhlas.cz/mimoradne-zdaneni-rafinerii-ochudi-obce-varuje-jakob-hrncir-budou-nizsi-stovky-9657730"
+        },
+        "economic": "Jakob osobně odmítl mimořádnou daň kvůli retroaktivitě, pokřivení trhu a dopadu na investice. Započtené skóre −1 patří TOP 09 a vychází z širšího návrhu rozpočtových úspor; nejde o osobní skóre Jakoba.",
+        "economicEvidence": {
+          "author": "Jan Jakob",
+          "date": "2026-11-20",
+          "locator": "Odpověď k důvodům odmítnutí mimořádné daně",
+          "url": "https://plus.rozhlas.cz/mimoradne-zdaneni-rafinerii-ochudi-obce-varuje-jakob-hrncir-budou-nizsi-stovky-9657730",
+          "quote": "Ale co návrhu vyčítám nejvíce, kromě toho, že pokřivuje trh a ohrožuje investice této firmy, je retroaktivita."
+        },
+        "cultural": "Vydání se týká mimořádné daně, investic a veřejných rozpočtů. Nedokládá Jakobův postoj k osobním svobodám, rovným právům ani společenským pravidlům.",
+        "culturalEvidence": {
+          "author": "Český rozhlas Plus",
+          "date": "2026-11-20",
+          "locator": "Perex vydání",
+          "url": "https://plus.rozhlas.cz/mimoradne-zdaneni-rafinerii-ochudi-obce-varuje-jakob-hrncir-budou-nizsi-stovky-9657730",
+          "quote": "Vláda chce mimořádně zdanit rafinerie."
+        }
       }
     ]
   },

@@ -564,7 +564,23 @@
       "show": "Pro a proti",
       "topic": "Mimořádné zdanění rafinerií a jeho dopady na obce",
       "url": "https://plus.rozhlas.cz/mimoradne-zdaneni-rafinerii-ochudi-obce-varuje-jakob-hrncir-budou-nizsi-stovky-9657730"
-    }
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2025-08-26",
+        "reason": "Program požaduje audit a ukončení nepotřebných státních výdajů a duplicitních agend, rušení úřadů a návrat od dotací k tržnímu hospodaření.",
+        "document": "Volební program SPD 2025, ekonomika, daně a finance",
+        "url": "https://spd.cz/wp-content/uploads/2025/09/Program-SPD-pro-volby-do-Poslanecke-snemovny-2025.pdf#page=20"
+      },
+      {
+        "axis": "cultural",
+        "date": "2024-03-05",
+        "reason": "Hnutí požaduje ústavně vymezit manželství jako svazek muže a ženy a odmítá adopci dětí stejnopohlavními páry.",
+        "document": "SPD, stanovisko k novele občanského zákoníku",
+        "url": "https://spd.cz/cely-klub-spd-hlasoval-proti-novele-zakona-upravujici-manzelstvi-pro-vsechny/"
+      }
+    ]
   },
   {
     "id": "svobodni",
@@ -610,7 +626,23 @@
       "show": "Pro a proti",
       "topic": "Mimořádná daň pro rafinerie a její dopad na veřejné rozpočty",
       "url": "https://plus.rozhlas.cz/mimoradne-zdaneni-rafinerii-ochudi-obce-varuje-jakob-hrncir-budou-nizsi-stovky-9657730"
-    }
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-03-03",
+        "reason": "Strana navrhla cílené úspory 64 miliard korun v dotacích, jízdném a provozu státu a snížení rozpočtového schodku.",
+        "document": "TOP 09, návrh změn státního rozpočtu",
+        "url": "https://www.top09.cz/co-delame/tiskove-zpravy/top-09-predklada-konkretni-plan-jak-setrit-tam-kde-stat-plytva-a-soucasne-posilit-obranu-statu-vedu-a-zdravotnictvi-32901.html"
+      },
+      {
+        "axis": "cultural",
+        "date": "2024-02-07",
+        "reason": "Strana podpořila srovnání majetkových, rodinných a adopčních práv stejnopohlavních párů.",
+        "document": "TOP 09, stanovisko k manželství pro všechny",
+        "url": "https://www.top09.cz/co-delame/tiskove-zpravy/manzelstvi-pro-vsechny-projedna-snemovna-ve-druhem-cteni-31359.html"
+      }
+    ]
   },
   {
     "id": "univerzita-karlova",
