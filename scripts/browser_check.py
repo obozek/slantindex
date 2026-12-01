@@ -328,6 +328,23 @@ def main():
                     panel = page.locator("details:target")
                     expect(panel).to_contain_text("Hosté jednotlivých rozhovorů")
                     expect(panel).to_contain_text("Podpis článku ČRo: Martina Mašková, ntu.")
+                if not data["records"]["entity"] and {21382343, 21383497} <= {
+                    slot["id"] for episode in data["broadcasts"] for slot in episode["slots"]
+                }:
+                    page.goto(base + "/hoste/libor-vondracek/")
+                    terms = page.get_by_role("list", name="Termíny v programu ČRo")
+                    expect(terms).to_have_count(2)
+                    for day, slot_id, guests, repeats in [
+                        ("12", 21382343, ["Karel Haas", "Libor Vondráček"], 3),
+                        ("23", 21383497, ["Libor Vondráček", "Mariana Novotná Nachtigallová"], 2),
+                    ]:
+                        first = page.locator(f'a[href="/den/2026-11-{day}/#termin-{slot_id}"]')
+                        episode = terms.filter(has=first)
+                        expect(episode.locator("li").filter(has_text=" · repríza")).to_have_count(repeats)
+                        first.click()
+                        row = page.locator(f"#termin-{slot_id}")
+                        expect(row.locator('a[href^="/hoste/"]')).to_have_text(guests)
+                        row.get_by_role("link", name="Libor Vondráček", exact=True).click()
                 sunday = data.get("additionalSchedules", {}).get("2026-11-29", {})
                 sunday_slots = {airing["id"] for airing in sunday.get("airings", [])}
                 if not data["records"]["entity"] and {21384139, 21384141}.issubset(sunday_slots):

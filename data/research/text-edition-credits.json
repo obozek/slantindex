@@ -321,5 +321,14 @@
       "aha"
     ],
     "bylineSource": "https://plus.rozhlas.cz/co-zmeni-letna-vlada-komunikuje-permanentne-rika-vondracek-milion-chvilek-dialog-9658278"
+  },
+  "https://plus.rozhlas.cz/nevybavuji-si-kdy-cesko-potrebovalo-referendum-zni-z-ods-obohacuje-demokracii-9656069": {
+    "presenter": "Lukáš Matoška",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/12/plus.json",
+    "byline": [
+      "Lukáš Matoška",
+      "jud"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/nevybavuji-si-kdy-cesko-potrebovalo-referendum-zni-z-ods-obohacuje-demokracii-9656069"
   }
 }

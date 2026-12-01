@@ -641,6 +641,33 @@
     ]
   },
   {
+    "id": "karel-haas",
+    "name": "Karel Haas",
+    "description": "Poslanec ODS a v době debaty místopředseda ústavně-právního výboru Sněmovny. V Pro a proti vysvětloval výhrady k zavedení celostátního obecného referenda.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-11-12",
+        "topic": "Má Česko zavést obecné celostátní referendum?",
+        "url": "https://plus.rozhlas.cz/nevybavuji-si-kdy-cesko-potrebovalo-referendum-zni-z-ods-obohacuje-demokracii-9656069",
+        "professionalSource": {
+          "label": "Hosté, funkce ve výboru a moderátor podle programu ČRo",
+          "url": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/12/plus.json"
+        },
+        "institution": "ods",
+        "affiliationRole": "Poslanec",
+        "economic": "Při debatě o státním rozpočtu v roce 2024 upřednostnil dopravní infrastrukturu a plnění obranných závazků vůči NATO. Z těchto priorit nelze určit, kolik chce celkem vybrat na daních.",
+        "economicEvidence": {
+          "author": "Karel Haas",
+          "date": "2024-08-28",
+          "locator": "Rozpočtové priority v rozhovoru pro CNN Prima News",
+          "url": "https://www.ods.cz/clanek/26069-karel-haas-prioritou-rozpoctu-jsou-dopravni-stavby-a-obrana"
+        },
+        "cultural": "Návrh obecného referenda odmítl. Uvedl, že v dosavadní praxi České republiky neviděl případ, kdy by tento způsob rozhodování byl nezbytný."
+      }
+    ]
+  },
+  {
     "id": "karel-klatovsky",
     "name": "Karel Klatovský",
     "description": "Autor příručky pro využití umělé inteligence ve školství. V Reparátu popsal, jak může učitel používat AI při přípravě výuky.",
@@ -726,6 +753,21 @@
           "url": "https://svobodni.cz/video/libor-vondracek-v-360-koncesionarske-poplatky-jsou-skryta-dan-ne-ferovy-model/"
         },
         "cultural": "Právo demonstrantů veřejně prosazovat jejich témata označil za legitimní. Rozhodnutí, se kterými skupinami a jak často jednat, ponechává vládě."
+      },
+      {
+        "show": "Pro a proti",
+        "date": "2026-11-12",
+        "topic": "Má Česko zavést obecné celostátní referendum?",
+        "url": "https://plus.rozhlas.cz/nevybavuji-si-kdy-cesko-potrebovalo-referendum-zni-z-ods-obohacuje-demokracii-9656069",
+        "professionalSource": {
+          "label": "Hosté, funkce ve výboru a moderátor podle programu ČRo",
+          "url": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/12/plus.json"
+        },
+        "institution": "svobodni",
+        "affiliationRole": "Poslanec za SPD, člen strany",
+        "roleNote": "V debatě vystupoval jako jeden ze dvou místopředsedů ústavně-právního výboru Sněmovny.",
+        "economic": "Předmětem debaty byly pravomoci voličů při referendu. Výši daní ani pravidla přerozdělování zde Vondráček nenavrhoval.",
+        "cultural": "Podpořil zavedení obecného referenda. Přál by si, aby mohli občané rozhodovat i o otázkách, které projednávaný návrh z hlasování vylučuje."
       }
     ]
   },
