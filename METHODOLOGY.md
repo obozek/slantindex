@@ -12,13 +12,34 @@ For one station, period and axis, the index is the average score weighted by cre
 | D | 10 min | Awaiting review. |
 
 - **Index +0.5.** A and B account for 80 scored minutes. The calculation is `(60 × 1 + 20 × (−1)) / 80 = +0.5`.
-- **80% scored, 90% reviewed.** C counts toward review coverage. Only A and B contribute to the average. D counts toward neither percentage’s numerator. Both percentages use all 100 credited minutes as their denominator.
+- **80% scored, 90% reviewed.** C counts toward review coverage. Only A and B contribute to the average. D counts toward neither percentage’s numerator. All 100 credited minutes in this example are eligible on the economic axis.
 - **Episode-weighted index 0.** If each guest appeared in one episode first aired on this station during the period, A and B each get one vote. Their average is `(1 − 1) / 2 = 0`.
 - **Missing-score range 0 to +0.8.** Assigning −2 to both C and D gives 0 across all 100 minutes. Assigning +2 to both gives +0.8. Exclude cases explicitly marked “axis does not apply” from this sensitivity calculation.
 
 Alongside the index show the number of guests, the largest individual share of airtime, minutes at each score, reasons for missing scores and the estimated share of credited airtime. Report schedule and participant coverage separately. A segment with unknown guests or duration never entered the 100 credited minutes.
 
-**When to publish a number.** For the selected station, axis, roles and window, require at least three distinct scored guests, ten scored guest–episode appearances first aired on that station in the window, and scores for at least 60% of credited minutes (or 60% of appearances in the episode view). Two guests in one episode count as two appearances. A repeat alone cannot meet the ten-appearance threshold. The example above would show counts, minutes and the reason the index is unavailable. Validate these proposed thresholds on pilot data.
+**When to publish a number.** For the selected station, axis, roles and window, require at least three distinct scored guests, ten scored guest–episode appearances first aired on that station in the window, and scores for at least 60% of axis-eligible credited minutes (or 60% of eligible original guest–episode appearances in the episode view). Two guests in one episode count as two appearances. A repeat alone cannot meet the ten-appearance threshold. The example above would show counts, minutes and the reason the index is unavailable. Validate these proposed thresholds on pilot data.
+
+## Which contributions belong on an axis?
+
+Decide relevance for each axis before applying a score. The unit is a guest’s appearance in a documented contribution. A source establishing that the entire edition concerns a single out-of-scope subject can support an edition-wide exclusion. A recurring show may have a documented scope rule with a dated source describing its format. Check the edition text for exceptions. A mixed magazine requires separate decisions for distinguishable topics or guests. Where a mixed segment cannot be split from textual evidence, keep the uncertain share unresolved. Repeats inherit the decision for the material actually repeated.
+
+For example, a weather forecast can be outside both axes. An interview on public spending on flood protection can be economically relevant. A technical explanation by a mycologist can be outside both axes even if the speaker’s institution has a published policy assessment. A tax debate can be economically relevant and outside the cultural axis. A title, occupation, missing personal score or lack of time to investigate is insufficient evidence for exclusion.
+
+For each axis and selected role/window:
+
+| Quantity | Definition |
+|---|---|
+| Credited | All allocated seconds, or original guest–episode appearances for episode weighting |
+| Excluded | Credited weight with an affirmative, sourced out-of-scope decision for this axis |
+| Eligible | Credited minus excluded, including undecided relevance and unresolved scores |
+| Score coverage | Weight with a publishable applicable score divided by eligible weight |
+| Review coverage | Eligible weight with a completed score review divided by eligible weight |
+| Index | Sum of score × scored weight divided by scored weight |
+
+Excluded contributions enter neither the average, the coverage denominator, the sensitivity range nor the scored guest and premiere minima. An evidenced zero counts as a score. Pending, disputed and insufficient evidence remain in the eligible denominator. Unknown airtime remains visible in schedule and timing completeness. With zero eligible weight show **Žádné relevantní příspěvky** and undefined coverage. With positive eligible weight and zero scored weight, coverage is 0% and the index is unavailable. Publish excluded weight and its share of credited weight separately so that exclusions can be audited.
+
+**Verification example.** Of 100 credited minutes, 40 have a documented exclusion on economics, 36 have an applicable score of +1 and 24 await review. Economic coverage is 36/60 = 60% and the underlying average is +1. The minimum guest and premiere counts still apply. If the 40-minute exclusion is corrected to relevant but unscored, coverage becomes 36/100 = 36% and the public index is withheld. The cultural axis is recalculated only from its own decisions.
 
 ## Counting broadcasts and roles
 

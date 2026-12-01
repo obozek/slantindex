@@ -49,3 +49,9 @@ The editorial store keeps immutable revisions of entities, shows, original episo
 The observed project accepts corrections through one Pages Function backed by a dedicated private D1 database. Accepted corrections update the source SQLite store before the next build. See the [Pages deployment and correction procedure](docs/cloudflare-pages.md).
 
 [Product scope](DESIGN.md) · [Source and matching rules](SOURCES.md) · [Scoring rules](METHODOLOGY.md) · [Archive pilot](docs/archive-pilot.md)
+
+## Required editorial contract
+
+Store relevance independently of assessment, keyed by contribution and axis, with a reason, source and revision. Resolve an applicable edition or format rule to the underlying contribution and expose the rule reference. Previously imported records without an explicit decision are unresolved. Do not bulk-convert missing scores or historical aggregate minutes into exclusions. Derived monthly aggregates must be rebuilt from the corrected ledger or clearly labelled with their previous methodology version. Provide the credited, excluded, eligible and scored weights alongside every coverage figure.
+
+Use one revisioned write path for batch imports and a future authenticated API. Source snapshots, evidence references, decisions and correction history allow a release to be reproduced with its data and methodology versions. A correction can change either the classification or the relevance decision independently. Verify individual pages, station index and downloads against the same revisions in CI.
