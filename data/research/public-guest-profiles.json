@@ -1043,6 +1043,23 @@
     ]
   },
   {
+    "id": "michal-horacek",
+    "name": "Michal Horáček",
+    "description": "Básník a textař. Ve speciálním vydání Osobnosti Plus z pražské Národní třídy diskutoval s Mirkem Topolánkem o vládě a občanských protestech.",
+    "appearances": [
+      {
+        "show": "Osobnost Plus",
+        "date": "2026-11-18",
+        "url": "https://plus.rozhlas.cz/horacek-a-topolanek-babis-je-oproti-ostatnim-panakum-akcni-hrdina-od-letne-9657265",
+        "topic": "Česká politika po listopadu 1989",
+        "roleNote": "ČRo jej v tomto vydání uvádí jako básníka a textaře. Politickou stranu ani pořadatele demonstrace mu jako zastupovanou organizaci nepřipisuje.",
+        "economic": "Kritizoval vládu za vysoké rozpočtové schodky a upozornil na náklady jejich splácení. Konkrétní daňové změny nebo výdajové škrty v publikované odpovědi neurčil.",
+        "cultural": "Horáček kritizoval populismus v souvislosti s rušením poplatků za veřejnoprávní média. Článek neuvádí jeho návrh právních záruk nezávislosti médií.",
+        "institution": null
+      }
+    ]
+  },
+  {
     "id": "michal-kocurek",
     "name": "Michal Kocůrek",
     "description": "Odborník na plynárenství v EGÚ Brno. ČRo ho uvedl v poledním vydání o úbytku zásob plynu a vysokém odběru.",
@@ -1149,6 +1166,23 @@
       "url": "https://radiozurnal.rozhlas.cz/milan-slezak-5003403",
       "label": "Profil Radiožurnálu"
     }
+  },
+  {
+    "id": "mirek-topolanek",
+    "name": "Mirek Topolánek",
+    "description": "Bývalý premiér a někdejší předseda ODS. Na Národní třídě v rozhovoru s Michalem Horáčkem hodnotil vládu a protesty na Letné.",
+    "appearances": [
+      {
+        "show": "Osobnost Plus",
+        "date": "2026-11-18",
+        "url": "https://plus.rozhlas.cz/horacek-a-topolanek-babis-je-oproti-ostatnim-panakum-akcni-hrdina-od-letne-9657265",
+        "topic": "Česká politika po listopadu 1989",
+        "roleNote": "ČRo připomíná Topolánkovu někdejší funkci předsedy ODS. V tomto vydání jej neuvádí jako zástupce strany.",
+        "economic": "Spor o poplatky za veřejnoprávní média označil za okrajový. Článek mu nepřipisuje návrh jiné výše poplatku ani celkové úrovně veřejných výdajů.",
+        "cultural": "Shromáždění na Letné považoval za legitimní způsob vyjádření nesouhlasu. Současně připomněl volební mandát vlády a vysvětlil, proč od protestu neočekává její výměnu.",
+        "institution": null
+      }
+    ]
   },
   {
     "id": "miroslav-kolarik",
@@ -1301,6 +1335,33 @@
         "economic": "Vysvětluje fungování bank a plateb. Rozhovor o formě peněz neurčuje cílovou výši veřejných výdajů.",
         "cultural": "Přisuzuje význam anonymitě hotovosti, její zakotvení v ústavě však nepovažuje za nutné. Tento dílčí názor nestačí na celkové kulturní skóre.",
         "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/cc923c12-81c8-3d1e-b0fe-5d0f500bb9cf"
+      }
+    ]
+  },
+  {
+    "id": "pavel-pospech",
+    "name": "Pavel Pospěch",
+    "description": "Sociolog z Fakulty sociálních studií Masarykovy univerzity. V Osobnosti Plus mluvil o důvěře v instituce, individualismu a rozdílech v majetku českých domácností.",
+    "portraitNote": {
+      "text": "Fotografii Věry Marčíkové nabízí nakladatelství Host novinářům. Oprávnění k převzetí do stálého profilu zatím není ověřeno.",
+      "label": "Fotografie pro média u nakladatele",
+      "url": "https://www.hostbrno.cz/pro-media"
+    },
+    "appearances": [
+      {
+        "date": "2026-11-19",
+        "show": "Osobnost Plus",
+        "url": "https://plus.rozhlas.cz/nenechame-si-do-toho-mluvit-porad-se-odvolavame-na-komunismus-a-odmitame-zakazy-9657510",
+        "topic": "Majetková nerovnost a vztah české společnosti ke svobodě",
+        "institution": "masarykova-univerzita",
+        "workplace": "Katedra sociologie Fakulty sociálních studií Masarykovy univerzity",
+        "roleNote": "ČRo hosta představil jako sociologa. V rozhovoru vykládal výsledky výzkumů a společenské postoje.",
+        "professionalSource": {
+          "label": "Odborné zaměření a pracoviště podle katedry sociologie",
+          "url": "https://soc.fss.muni.cz/lide/zamestnanci/pavel-pospech"
+        },
+        "economic": "Pospěch popisuje, jak vlastnictví bytu v rodině ovlivňuje životní šance mladých lidí. V rozhovoru nenavrhuje výši daní ani způsob přerozdělování.",
+        "cultural": "Na příkladu telefonů ve školách vysvětluje, proč část české společnosti odmítá zákazy. Z jeho popisu nelze určit, jaké pravidlo by sám zavedl."
       }
     ]
   },

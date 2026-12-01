@@ -296,7 +296,7 @@
     "id": "masarykova-univerzita",
     "name": "Masarykova univerzita",
     "kind": "Veřejná vysoká škola",
-    "description": "Na brněnské univerzitě se politickými stranami a volbami zabývají výzkumníci Fakulty sociálních studií.",
+    "description": "Na brněnské univerzitě se politickými stranami a volbami zabývají výzkumníci Fakulty sociálních studií. Na stejné fakultě se sociologové věnují také nerovnostem a proměnám české společnosti.",
     "about": "https://www.muni.cz/o-univerzite",
     "finding": "Kniha čtyř autorů z roku 2018 zkoumá, jak osobní zdroje zakladatelů a budování členské základny ovlivnily vývoj Věcí veřejných, ANO, Úsvitu a SPD.",
     "publication": "https://www.muni.cz/vyzkum/publikace/1469267",
@@ -305,7 +305,24 @@
       "show": "Osobnost Plus",
       "topic": "Proměny českých politických stran od devadesátých let",
       "url": "https://plus.rozhlas.cz/politolog-kopecek-zijeme-v-dobe-andreje-babise-jeho-vlada-dnes-priskrcuje-9658649"
-    }
+    },
+    "logoRules": "https://commons.wikimedia.org/wiki/File:LogoMUNI-2018.png#Licensing",
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-06-02",
+        "document": "Rozpočet Masarykovy univerzity na rok 2026",
+        "url": "https://www.em.muni.cz/udalosti/18691-rozpocet-masarykovy-univerzity-pro-rok-2026-opet-roste-presahne-14-6-miliardy-korun",
+        "reason": "Senát schválil univerzitní rozpočet kombinující státní příspěvek s granty a dalšími zdroji. Rozhodnutí o vlastním hospodaření nevyjadřuje preferovanou míru zdanění nebo přerozdělování v Česku."
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-11-03",
+        "document": "Rozhodnutí o účasti studentů na shromáždění 10. listopadu",
+        "url": "https://www.em.muni.cz/udalosti/18899-masarykova-univerzita-omluvi-studentum-absenci-take-pri-shromazdeni-10-listopadu",
+        "reason": "Univerzita podpořila nezávislost médií veřejné služby a právo studentů zapojit se do veřejného dění. Účastníkům shromáždění umožnila omluvit absenci při zachování ostatních studijních povinností."
+      }
+    ]
   },
   {
     "id": "milion-chvilek",

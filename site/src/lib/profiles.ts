@@ -84,6 +84,6 @@ export function guestsAtInstitution(id: string) {
 }
 
 const guestSlots = guests.flatMap(guest => guest.appearances.flatMap(appearance =>
-  appearance.slots.map(slot => ({id: slot.id, guest, institutionId: appearance.institution, affiliationRole: appearance.affiliationRole}))
+  appearance.slots.map(slot => ({id: slot.id, guest, institutionId: appearance.institution, affiliationRole: appearance.affiliationRole, workplace: appearance.workplace}))
 ));
 export const guestsBySlot = Map.groupBy(guestSlots, row => row.id);

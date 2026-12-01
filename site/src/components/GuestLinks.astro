@@ -22,11 +22,11 @@ const sharedByline = roles?.presenter && roles.byline?.length === 1 &&
   roles.byline[0] === roles.presenter &&
   (roles.presenterSource ?? Astro.props.source) === (roles.bylineSource ?? Astro.props.source);
 ---
-{credits.length > 0 && <p>{credits.length + additionalGuests.length === 1 ? "Host: " : "Hosté: "}{credits.map(({guest, institutionId, affiliationRole}, index) => {
+{credits.length > 0 && <p>{credits.length + additionalGuests.length === 1 ? "Host: " : "Hosté: "}{credits.map(({guest, institutionId, affiliationRole, workplace}, index) => {
   const institution = Astro.props.linkInstitutions && institutions.find(item => item.id === institutionId);
   return <>
   {index > 0 && " · "}<a href={"/hoste/" + guest.id + "/"}>{guest.name}</a>
-  {institution && <> ({affiliationRole && <>{affiliationRole.toLocaleLowerCase("cs")} · </>}<a href={"/instituce/" + institution.id + "/"}>{institution.name}</a>)</>}
+  {institution && <> ({affiliationRole ? affiliationRole.toLocaleLowerCase("cs") + " · " : workplace && "pracoviště: "}<a href={"/instituce/" + institution.id + "/"}>{institution.name}</a>)</>}
 </>; })}{additionalGuests.map(role => <> · {role}</>)}</p>}
 {roles && (roles.presenter || roles.preparedBy || roles.director || roles.cast || !!roles.byline?.length || roles.simulcast) && <p><small>
   {roles.presenter && <>{sharedByline ? "Moderování a autorství článku ČRo: " : "Moderuje "}{roles.presenterSource ? <a href={roles.presenterSource}>{roles.presenter}</a> : roles.presenter}. </>}
