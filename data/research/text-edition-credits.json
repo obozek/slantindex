@@ -120,9 +120,8 @@
     ]
   },
   "https://radiozurnal.rozhlas.cz/demonstrace-na-letne-babis-v-izraeli-potravinova-sbirka-9656857": {
-    "additionalGuests": [
-      "Břetislav Tureček",
-      "Věra Doušová"
+    "byline": [
+      "Věra Štechrová"
     ]
   },
   "https://www.mujrozhlas.cz/jak-vidi/politolog-lubomir-kopecek-restart-ods-posun-doprava-strane-nepomuze-resenim-je-obnoveni": {
@@ -257,5 +256,17 @@
   "https://www.mujrozhlas.cz/veda-plus/hleda-se-vedec-na-staz": {
     "presenter": "Renata Kropáčková",
     "presenterSource": "https://www.mujrozhlas.cz/veda-plus/hleda-se-vedec-na-staz"
+  },
+  "https://plus.rozhlas.cz/cop31-bez-trumpovy-vlady-ale-s-demokraty-nejvetsi-historicky-znecistovatel-znovu-9658705": {
+    "preparedBy": "Jana Ciglerová a Jan Kaliba",
+    "preparedBySource": "https://plus.rozhlas.cz/cop31-bez-trumpovy-vlady-ale-s-demokraty-nejvetsi-historicky-znecistovatel-znovu-9658705"
+  },
+  "https://radiozurnal.rozhlas.cz/babis-jede-do-izraele-narychlo-navsteva-prichazi-v-dobe-kdy-maji-izraelci-uplne-9655945": {
+    "presenter": "Vladimír Kroc",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/11/plus.json"
+  },
+  "https://plus.rozhlas.cz/jaka-byla-slavna-automobilova-zavodnice-eliska-junkova-poslouchejte-v-navratech-9659874": {
+    "preparedBy": "Peter Duhan a Karel Tejkal",
+    "preparedBySource": "https://plus.rozhlas.cz/jaka-byla-slavna-automobilova-zavodnice-eliska-junkova-poslouchejte-v-navratech-9659874"
   }
 }

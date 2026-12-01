@@ -151,6 +151,10 @@ def main():
                     expect(query).to_have_value("")
                     expect(panel.get_by_role("link", name="Nahrávka ČRo ↗")).to_have_attribute(
                         "href", recording["source"])
+                    page.goto(base + "/porady/#" + panel.get_attribute("id"))
+                    page.reload()
+                    expect(panel).to_have_js_property("open", True)
+                    expect(panel.get_by_role("link", name="Nahrávka ČRo ↗")).to_be_visible()
                     assert panel.locator("[data-airings] > li").count() == len(recording["slots"])
                     bounded = next((clip for clip in recording.get("clips", []) if clip.get("editionWindows")), None)
                     if bounded:

@@ -1143,5 +1143,36 @@
         "url": "https://www.hrw.org/news/2025/09/16/more-than-200-organisations-inhumane-deportation-rules-should-be-rejected"
       }
     ]
+  },
+  {
+    "id": "potravinova-banka-pro-prahu-a-stredocesky-kraj",
+    "name": "Potravinová banka pro Prahu a Středočeský kraj",
+    "kind": "Potravinová banka",
+    "description": "Banka sváží potraviny od obchodníků a výrobců a předává je organizacím i lidem v nouzi. Je členem České federace potravinových bank.",
+    "about": "https://potravinovabankapraha.cz/",
+    "finding": "Banka ve svém představení popisuje také vzdělávání škol a firem o tom, jak předcházet plýtvání jídlem.",
+    "publication": "https://www.fassatiartfestival.com/wp-content/uploads/2025/06/FAF-pruvodce-vecerem-cerven-25-na-web.pdf#page=17",
+    "example": {
+      "date": "2026-11-16",
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "url": "https://radiozurnal.rozhlas.cz/demonstrace-na-letne-babis-v-izraeli-potravinova-sbirka-9656857",
+      "topic": "Podzimní sbírka potravin a příjemci pomoci"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "reason": "Banka popisuje rozdělování darovaných potravin. Z jejího popisu činnosti nevyplývá návrh na změnu daní nebo přerozdělování z veřejných rozpočtů.",
+        "date": "2025-06-10",
+        "document": "Představení banky na Fassati Art Festivalu, s. 17",
+        "url": "https://www.fassatiartfestival.com/wp-content/uploads/2025/06/FAF-pruvodce-vecerem-cerven-25-na-web.pdf#page=17"
+      },
+      {
+        "axis": "cultural",
+        "reason": "Vzdělávání o plýtvání potravinami dokládá činnost banky. Dokument nestanoví požadavky na omezení či rozšíření občanských práv.",
+        "date": "2025-06-10",
+        "document": "Představení banky na Fassati Art Festivalu, s. 17",
+        "url": "https://www.fassatiartfestival.com/wp-content/uploads/2025/06/FAF-pruvodce-vecerem-cerven-25-na-web.pdf#page=17"
+      }
+    ]
   }
 ]

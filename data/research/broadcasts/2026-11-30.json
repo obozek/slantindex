@@ -1,5 +1,21 @@
 [
   {
+    "show": "Přes Atlantik",
+    "date": "2026-11-25",
+    "topic": "Americká klimatická politika po konferenci OSN",
+    "source": "https://www.mujrozhlas.cz/rapi/view/episode/e7560c29-f978-3faa-b695-49c7a06e5a79",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21384200,
+        "start": "2026-11-30T00:10:00+01:00",
+        "end": "2026-11-30T00:33:00+01:00",
+        "repeat": true
+      }
+    ],
+    "creditSource": "https://plus.rozhlas.cz/cop31-bez-trumpovy-vlady-ale-s-demokraty-nejvetsi-historicky-znecistovatel-znovu-9658705"
+  },
+  {
     "show": "Vertikála",
     "date": "2026-11-29",
     "topic": "Návštěva metropolity Rastislava v Moskvě a odkaz Jana Amose Komenského",
@@ -524,6 +540,22 @@
       {
         "name": "Michal Stehlík",
         "capacity": "historik"
+      }
+    ]
+  },
+  {
+    "show": "Návraty časem",
+    "date": "2026-11-30",
+    "topic": "Miklós Horthy a Eliška Junková v reprízách pořadů Portréty a Rádio na kolečkách",
+    "source": "https://www.mujrozhlas.cz/navraty-casem/jaka-byla-slavna-automobilova-zavodnice-eliska-junkova-poslouchejte-v-navratech-casem",
+    "creditSource": "https://plus.rozhlas.cz/jaka-byla-slavna-automobilova-zavodnice-eliska-junkova-poslouchejte-v-navratech-9659874",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21384304,
+        "start": "2026-11-30T21:10:00+01:00",
+        "end": "2026-11-30T22:00:00+01:00",
+        "repeat": false
       }
     ]
   },

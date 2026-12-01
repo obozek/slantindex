@@ -89,6 +89,43 @@
     ]
   },
   {
+    "id": "bretislav-turecek",
+    "name": "Břetislav Tureček",
+    "description": "Analytik Blízkého východu na Metropolitní univerzitě Praha. V listopadu 2026 ve dvou pořadech rozebíral načasování návštěvy české vlády v Izraeli.",
+    "appearances": [
+      {
+        "date": "2026-11-16",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "url": "https://radiozurnal.rozhlas.cz/demonstrace-na-letne-babis-v-izraeli-potravinova-sbirka-9656857",
+        "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/demonstrace-na-letne-babis-v-izraeli-potravinova-sbirka",
+        "topic": "Česká vládní návštěva v době sestavování izraelské vlády",
+        "institution": "metropolitni-univerzita-praha",
+        "affiliationRole": "Vedoucí Centra pro studium Blízkého východu",
+        "professionalSource": {
+          "label": "Výzkumné centrum na MUP",
+          "url": "https://www.mup.cz/veda/vedecka-centra/centrum-pro-studium-blizkeho-vychodu/"
+        },
+        "economic": "Anotace uvádí obranu a zdravotnictví jako témata mezivládních jednání. Turečkův názor na výši veřejných výdajů z ní určit nelze.",
+        "cultural": "ČRo dokládá Turečkovu účast jako odborníka na Izrael. Anotace neuvádí jeho vlastní návrh týkající se občanských práv."
+      },
+      {
+        "date": "2026-11-11",
+        "show": "Dvacet minut Radiožurnálu",
+        "url": "https://radiozurnal.rozhlas.cz/babis-jede-do-izraele-narychlo-navsteva-prichazi-v-dobe-kdy-maji-izraelci-uplne-9655945",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/c897b838-0a33-3127-ae03-ab7254f63aeb",
+        "topic": "Co mohou ministři vyjednat s dosluhující izraelskou vládou?",
+        "institution": "metropolitni-univerzita-praha",
+        "affiliationRole": "Vedoucí Centra pro studium Blízkého východu",
+        "professionalSource": {
+          "label": "Výzkumné centrum na MUP",
+          "url": "https://www.mup.cz/veda/vedecka-centra/centrum-pro-studium-blizkeho-vychodu/"
+        },
+        "economic": "Tureček zpochybnil možnost sjednat dlouhodobé zbrojní zakázky před výměnou izraelské vlády. K výši obranných výdajů se v citované odpovědi nevyjádřil.",
+        "cultural": "Tureček popisuje rozdíly uvnitř možné izraelské koalice. Z tohoto rozboru nelze určit jeho vlastní postoj k rozsahu práv jednotlivce."
+      }
+    ]
+  },
+  {
     "id": "daniel-mrazek",
     "name": "Daniel Mrázek",
     "description": "Teolog. Ve Vertikále komentoval, jaký význam mělo setkání metropolity Rastislava a patriarchy Kirilla v Moskvě.",
@@ -1090,6 +1127,33 @@
         "url": "https://plus.rozhlas.cz/odpovednost-za-atmosferu-ve-snemovne-ma-koalice-tvrdi-sebelova-mala-zlepsit-muze-9657229",
         "economic": "Debata o pravidlech jednání Sněmovny nedokládá postoj k daním ani přerozdělování.",
         "cultural": "V tomto vydání není doložen postoj k osobním svobodám nebo společenským pravidlům ve smyslu kulturní osy."
+      }
+    ]
+  },
+  {
+    "id": "vera-dousova",
+    "name": "Věra Doušová",
+    "description": "Předsedkyně potravinové banky pro Prahu a Středočeský kraj. V polední publicistice vystoupila k podzimní sbírce potravin.",
+    "portraitNote": {
+      "text": "Oprávnění k převzetí portrétu zatím chybí.",
+      "label": "Profil v Paměti národa",
+      "url": "https://www.pametnaroda.cz/cs/dousova-vera-1947"
+    },
+    "appearances": [
+      {
+        "date": "2026-11-16",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "url": "https://radiozurnal.rozhlas.cz/demonstrace-na-letne-babis-v-izraeli-potravinova-sbirka-9656857",
+        "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/demonstrace-na-letne-babis-v-izraeli-potravinova-sbirka",
+        "topic": "Kdo po podzimní sbírce potřebuje potravinovou pomoc?",
+        "institution": "potravinova-banka-pro-prahu-a-stredocesky-kraj",
+        "affiliationRole": "Předsedkyně",
+        "professionalSource": {
+          "label": "Regionální banka v adresáři České federace potravinových bank",
+          "url": "https://www.potravinovebanky.cz/kontakty"
+        },
+        "economic": "ČRo spojuje účast Doušové s potravinovou sbírkou. V anotaci chybí její vlastní návrh na změnu daní nebo státních sociálních výdajů.",
+        "cultural": "Anotace pokládá otázku, kdo potřebuje pomoc. Neobsahuje vyjádření Doušové k zákonným právům příjemců."
       }
     ]
   },
