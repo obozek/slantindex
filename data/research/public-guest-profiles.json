@@ -306,6 +306,34 @@
     }
   },
   {
+    "id": "josef-bartos",
+    "name": "Josef Bartoš",
+    "description": "Taneční vědec a psycholog. V Hovorech vysvětloval, jak se perfekcionismus a sebekritika promítají do práce tanečníků a sportovců.",
+    "portraitNote": {
+      "text": "ČRo uvádí jako autorku fotografie Janu Přinosilovou. Oprávnění k převzetí snímku zatím není doloženo.",
+      "label": "Fotografie u rozhovoru ČRo",
+      "url": "https://plus.rozhlas.cz/tanecni-vedec-laskavost-je-nekonecna-cesta-nemusite-se-bicovat-za-ze-neslo-ale-9659913"
+    },
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "show": "Hovory",
+        "topic": "Sebekritika a tlak na výkon v tanci a sportu",
+        "url": "https://plus.rozhlas.cz/tanecni-vedec-laskavost-je-nekonecna-cesta-nemusite-se-bicovat-za-ze-neslo-ale-9659913",
+        "archiveUrl": "https://www.mujrozhlas.cz/hovory/tanecni-vedec-laskavost-je-nekonecna-cesta-nemusite-se-bicovat-za-ze-neslo-ale-prijmout",
+        "institution": "tanecni-aktuality",
+        "workplace": "Taneční aktuality",
+        "professionalSource": {
+          "label": "Složení redakce Tanečních aktualit",
+          "url": "https://www.tanecniaktuality.cz/redakce"
+        },
+        "roleNote": "V době rozhovoru vedl redakci Tanečních aktualit. O psychologii výkonu hovořil jako odborník z vlastní praxe.",
+        "economic": "Rozhovor o motivaci sportovců a tanečníků nedokládá Bartošův postoj k financování sportu nebo kultury.",
+        "cultural": "Doporučení pracovat se sebekritikou se týká duševní pohody. Nedává podklad pro hodnocení jeho postoje k občanským svobodám."
+      }
+    ]
+  },
+  {
     "id": "klara-dostalova",
     "name": "Klára Dostálová",
     "description": "Europoslankyně za ANO. V rozpočtové debatě vysvětlovala výhrady ke spojení půjčky Ukrajině s víceletým rozpočtem EU.",

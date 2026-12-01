@@ -1019,5 +1019,36 @@
         "url": "https://radiozurnal.rozhlas.cz/platy-v-socialnich-sluzbach-se-musi-zvysit-jinak-se-vylidni-upozornuje-sefka-9660077"
       }
     ]
+  },
+  {
+    "id": "tanecni-aktuality",
+    "name": "Taneční aktuality",
+    "kind": "Taneční publicistika",
+    "description": "Český portál o tanci, který provozuje Dance Context, z. ú. V listopadu 2026 vedl jeho redakci Josef Bartoš.",
+    "about": "https://www.tanecniaktuality.cz/kontakt",
+    "finding": "Redakce uvádí Josefa Bartoše jako šéfredaktora odpovědného za vedení portálu a spolupráci s autory.",
+    "publication": "https://www.tanecniaktuality.cz/redakce",
+    "example": {
+      "date": "2026-11-30",
+      "show": "Hovory",
+      "topic": "Sebekritika a tlak na výkon v tanci a sportu",
+      "url": "https://plus.rozhlas.cz/tanecni-vedec-laskavost-je-nekonecna-cesta-nemusite-se-bicovat-za-ze-neslo-ale-9659913"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "reason": "Rozhovor šéfredaktora o taneční psychologii nedokládá stanovisko redakce k veřejné podpoře kultury.",
+        "date": "2026-11-30",
+        "document": "Hovory s Josefem Bartošem",
+        "url": "https://plus.rozhlas.cz/tanecni-vedec-laskavost-je-nekonecna-cesta-nemusite-se-bicovat-za-ze-neslo-ale-9659913"
+      },
+      {
+        "axis": "cultural",
+        "reason": "Bartoš popisuje vlastní práci s tanečníky. Článek neuvádí stanovisko redakce k občanským právům.",
+        "date": "2026-11-30",
+        "document": "Hovory s Josefem Bartošem",
+        "url": "https://plus.rozhlas.cz/tanecni-vedec-laskavost-je-nekonecna-cesta-nemusite-se-bicovat-za-ze-neslo-ale-9659913"
+      }
+    ]
   }
 ]
