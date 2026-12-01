@@ -274,6 +274,35 @@
     }
   },
   {
+    "id": "jana-murova",
+    "name": "Jana Murová",
+    "description": "Poslankyně za ANO ve sněmovním rozpočtovém výboru. V Kulatém stole debatovali jeho členové o rozpočtu na rok 2027.",
+    "appearances": [
+      {
+        "show": "Kulatý stůl",
+        "date": "2026-11-30",
+        "topic": "Slevy na jízdném, podpora sportu a sektorové daně v návrhu rozpočtu",
+        "url": "https://radiozurnal.rozhlas.cz/jake-zmeny-cekaji-navrh-statniho-rozpoctu-a-maji-smysl-sektorove-dane-9660090",
+        "archiveUrl": "https://www.mujrozhlas.cz/kulaty-stul-radiozurnalu/jake-zmeny-cekaji-navrh-statniho-rozpoctu-maji-smysl-sektorove-dane",
+        "institution": "ano",
+        "economic": "V červenci uvedla elektronickou evidenci tržeb jako jeden z nástrojů snížení schodku. Výrok neříká, zda chce zvýšit celkovou daňovou zátěž.",
+        "economicEvidence": {
+          "quote": "Snižování deficitu má zajistit například EET nebo snižování inflace",
+          "author": "Jana Murová",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/vlada-nepredstavila-uspory-kritizuje-munzar-nebudeme-kouzlit-namita-murova-376049",
+          "date": "2026-07-29",
+          "locator": "ČT24 o návrhu rozpočtu na rok 2027"
+        },
+        "cultural": "Text ČRo uvádí otázky k daním a výdajům. Osobní postoj k občanským právům nebo společenským normám v tomto vydání nedokládá."
+      }
+    ],
+    "portraitNote": {
+      "text": "Sněmovna zveřejňuje portrét poslankyně. Licence k jeho převzetí zatím není doložena.",
+      "label": "Profil ve Sněmovně",
+      "url": "https://pspen.psp.cz/poslance/jana-murova-2/"
+    }
+  },
+  {
     "id": "jiri-pesek",
     "name": "Jiří Pešek",
     "description": "Hispanista, katalánista a překladatel. V polední publicistice vysvětloval možnosti sestavení španělské vlády po volbách.",
@@ -836,6 +865,68 @@
         "url": "https://plus.rozhlas.cz/odpovednost-za-atmosferu-ve-snemovne-ma-koalice-tvrdi-sebelova-mala-zlepsit-muze-9657229",
         "economic": "Debata o pravidlech jednání Sněmovny nedokládá postoj k daním ani přerozdělování.",
         "cultural": "V tomto vydání není doložen postoj k osobním svobodám nebo společenským pravidlům ve smyslu kulturní osy."
+      }
+    ]
+  },
+  {
+    "id": "vera-kovarova",
+    "name": "Věra Kovářová",
+    "description": "Poslankyně za STAN ve sněmovním rozpočtovém výboru. V Kulatém stole debatovali jeho členové o rozpočtu na rok 2027.",
+    "appearances": [
+      {
+        "show": "Kulatý stůl",
+        "date": "2026-11-30",
+        "topic": "Slevy na jízdném, podpora sportu a sektorové daně v návrhu rozpočtu",
+        "url": "https://radiozurnal.rozhlas.cz/jake-zmeny-cekaji-navrh-statniho-rozpoctu-a-maji-smysl-sektorove-dane-9660090",
+        "archiveUrl": "https://www.mujrozhlas.cz/kulaty-stul-radiozurnalu/jake-zmeny-cekaji-navrh-statniho-rozpoctu-maji-smysl-sektorove-dane",
+        "institution": "stan",
+        "economic": "V březnu připravila návrh přidat 50 milionů korun mládežnickým organizacím. Klub navrhoval přesuny uvnitř rozpočtu. Z tohoto návrhu nelze určit její postoj k celkové výši výdajů.",
+        "economicEvidence": {
+          "quote": "Předkládáme návrhy, které nejsou jen seznamem přání, ale zodpovědným plánem s jasnými zdroji financování.",
+          "author": "Věra Kovářová",
+          "url": "https://www.starostove.cz/prectete-si/starostove-navrhuji-pres-tri-desitky-uprav-rozpoctu-prioritou-je-bezpecnost-podp",
+          "date": "2026-03-04",
+          "locator": "STAN o návrzích k rozpočtu na rok 2026"
+        },
+        "cultural": "V červenci 2023 výslovně podpořila otevření manželství párům stejného pohlaví. Platnost tohoto postoje ke dni vysílání v listopadu 2026 zůstává k ověření.",
+        "culturalEvidence": {
+          "author": "Věra Kovářová",
+          "quote": "lidé stejného pohlaví by měli mít právo uzavřít manželství",
+          "url": "https://www.idnes.cz/zpravy/domaci/manzelstvi-osob-stejneho-pohlavi-partnerstvi-registrovane-partnerstvi.A230728_120644_domaci_kop",
+          "date": "2023-07-28",
+          "locator": "Odpověď poslankyně v anketě iDNES.cz"
+        }
+      }
+    ]
+  },
+  {
+    "id": "vojtech-munzar",
+    "name": "Vojtěch Munzar",
+    "description": "Poslanec za ODS ve sněmovním rozpočtovém výboru. V Kulatém stole debatovali jeho členové o rozpočtu na rok 2027.",
+    "appearances": [
+      {
+        "show": "Kulatý stůl",
+        "date": "2026-11-30",
+        "topic": "Slevy na jízdném, podpora sportu a sektorové daně v návrhu rozpočtu",
+        "url": "https://radiozurnal.rozhlas.cz/jake-zmeny-cekaji-navrh-statniho-rozpoctu-a-maji-smysl-sektorove-dane-9660090",
+        "archiveUrl": "https://www.mujrozhlas.cz/kulaty-stul-radiozurnalu/jake-zmeny-cekaji-navrh-statniho-rozpoctu-maji-smysl-sektorove-dane",
+        "institution": "ods",
+        "economic": "V červencové debatě kritizoval tempo zadlužování a chybějící úspory. Z výroku nelze určit, které veřejné výdaje by snížil.",
+        "economicEvidence": {
+          "quote": "Navíc nepředstavila žádné úspory",
+          "author": "Vojtěch Munzar",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/vlada-nepredstavila-uspory-kritizuje-munzar-nebudeme-kouzlit-namita-murova-376049",
+          "date": "2026-07-29",
+          "locator": "ČT24 o návrhu rozpočtu na rok 2027"
+        },
+        "cultural": "V červnu 2023 připustil úpravu jednotlivých práv stejnopohlavních párů. Pojmenování svazku považoval za otázku principu. Platnost jeho postoje v listopadu 2026 zůstává k ověření.",
+        "culturalEvidence": {
+          "author": "Vojtěch Munzar",
+          "quote": "my nemáme problém upravit nějaká individuální práva, která komplikují každodenní život stejnopohlavním párům",
+          "url": "https://www.psp.cz/eknih/2021ps/stenprot/070schuz/s070119.htm",
+          "date": "2023-06-29",
+          "locator": "Sněmovní stenozáznam, 70. schůze"
+        }
       }
     ]
   }

@@ -225,6 +225,40 @@
     ]
   },
   {
+    "show": "Kulatý stůl",
+    "date": "2026-11-30",
+    "topic": "Slevy na jízdném, podpora sportu a sektorové daně v návrhu rozpočtu",
+    "source": "https://www.mujrozhlas.cz/kulaty-stul-radiozurnalu/jake-zmeny-cekaji-navrh-statniho-rozpoctu-maji-smysl-sektorove-dane",
+    "creditSource": "https://radiozurnal.rozhlas.cz/jake-zmeny-cekaji-navrh-statniho-rozpoctu-a-maji-smysl-sektorove-dane-9660090",
+    "organizations": [
+      "STAN",
+      "ODS",
+      "ANO"
+    ],
+    "guestCredits": [
+      {
+        "name": "Věra Kovářová",
+        "capacity": "poslankyně za STAN"
+      },
+      {
+        "name": "Vojtěch Munzar",
+        "capacity": "poslanec za ODS"
+      },
+      {
+        "name": "Jana Murová",
+        "capacity": "poslankyně za ANO"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21384292,
+        "start": "2026-11-30T18:10:00+01:00",
+        "end": "2026-11-30T19:00:00+01:00",
+        "repeat": false
+      }
+    ]
+  },
+  {
     "show": "Hovory",
     "date": "2026-11-30",
     "topic": "Sebekritika a tlak na výkon v tanci a sportu",

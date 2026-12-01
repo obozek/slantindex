@@ -84,5 +84,15 @@
     "credit": "WikiWriter123",
     "license": "Public domain",
     "alt": "Pečeť Univerzity Karlovy"
+  },
+  "vera-kovarova": {
+    "source": "https://commons.wikimedia.org/wiki/File:V%C4%9Bra_Kov%C3%A1%C5%99ov%C3%A1_%28cropped%29.tif",
+    "credit": "Zemanovav",
+    "license": "CC BY-SA 4.0"
+  },
+  "vojtech-munzar": {
+    "source": "https://commons.wikimedia.org/wiki/File:Vojtech_Munzar.jpg",
+    "credit": "Matej.Travnicek",
+    "license": "CC BY-SA 4.0"
   }
 }
