@@ -50,8 +50,8 @@ class PublicVerificationTests(unittest.TestCase):
         self.assertEqual((kdu["status"], kdu["score"]), ("insufficient", None))
         ods = next(d for d in data["researchWindow"]["decisions"] if d["person"] == "Renáta Zajíčková")
         self.assertEqual((ods["creditMethod"], ods["participantCount"]), ("equal-share", 2))
-        self.assertEqual(axes["cultural"]["time"]["excluded"], 181 * 60)
-        self.assertEqual(axes["economic"]["time"]["excluded"], 105 * 60)
+        self.assertEqual(axes["cultural"]["time"]["excluded"], 285 * 60)
+        self.assertEqual(axes["economic"]["time"]["excluded"], 209 * 60)
         self.assertEqual(axes["economic"]["time"]["missing"]["insufficient"], 52 * 60)
         verify(data)
         referendum = next(d["recording"] for d in data["researchWindow"]["decisions"]
@@ -85,6 +85,17 @@ class PublicVerificationTests(unittest.TestCase):
                           for axis, linked, document in rows],
                          [("cultural", None, "excluded"),
                           ("economic", "ano-economic-2025", "relevant")])
+        uohs = "https://www.mujrozhlas.cz/rapi/view/episode/2f74e153-4af0-3643-a1b4-ee04e85a4588"
+        with closing(sqlite3.connect(":memory:")) as db:
+            populate(db, data)
+            rows = db.execute("""SELECT person, axis, assessment, document FROM reviewed_appearance
+                                 WHERE recording = ? ORDER BY person, axis""", (uohs,)).fetchall()
+        self.assertEqual([(person, axis, linked, json.loads(document)["status"])
+                          for person, axis, linked, document in rows],
+                         [("Ivan Bartoš", "cultural", None, "excluded"),
+                          ("Ivan Bartoš", "economic", None, "excluded"),
+                          ("Martin Kupec", "cultural", None, "excluded"),
+                          ("Martin Kupec", "economic", None, "excluded")])
         data["researchWindow"]["decisions"][0]["slots"].pop()
         with self.assertRaisesRegex(ValueError, "reviewed transmissions"):
             verify(data)

@@ -321,11 +321,24 @@
     "appearances": [
       {
         "institution": "pirati",
+        "affiliationRole": "Poslanec",
         "date": "2026-11-25",
         "show": "Pro a proti",
         "topic": "Výběr předsedy Úřadu pro ochranu hospodářské soutěže",
         "url": "https://plus.rozhlas.cz/vyberove-rizeni-na-sefa-uohs-bylo-vyhlaseno-pozde-vadi-piratum-vse-probiha-9658835",
+        "roleNote": "ČRo uvádí Bartoše jako poslance Pirátů a oponenta vládního postupu. Debatu moderoval Lukáš Matoška; Bartoš vystupoval jako host, nikoli moderátor nebo autor textu.",
+        "professionalSource": {
+          "label": "Účast a role ve vydání podle ČRo Plus",
+          "url": "https://plus.rozhlas.cz/vyberove-rizeni-na-sefa-uohs-bylo-vyhlaseno-pozde-vadi-piratum-vse-probiha-9658835"
+        },
         "economic": "Bartoš navrhl změnit rozhodování o veřejných zakázkách. Z návrhu nelze odvodit, zda chce zvýšit nebo snížit celkové zdanění či přerozdělování.",
+        "economicEvidence": {
+          "author": "Ivan Bartoš",
+          "date": "2026-11-25",
+          "locator": "Odpověď na otázku, jak měl probíhat výběr předsedy ÚOHS",
+          "url": "https://plus.rozhlas.cz/vyberove-rizeni-na-sefa-uohs-bylo-vyhlaseno-pozde-vadi-piratum-vse-probiha-9658835",
+          "quote": "Vypsal bych to výrazně dříve a věnoval tomu pozornost."
+        },
         "cultural": "Při projednávání trestního zákoníku Bartoš kritizoval limit pro držení sklizeného konopí pro vlastní potřebu. Jde o jeho doložený postoj k jedné otázce osobní volby.",
         "culturalEvidence": {
           "author": "Ivan Bartoš",
@@ -1142,18 +1155,27 @@
     "appearances": [
       {
         "institution": "ano",
+        "affiliationRole": "Poslanec",
         "date": "2026-11-25",
         "show": "Pro a proti",
         "topic": "Výběr předsedy Úřadu pro ochranu hospodářské soutěže",
         "url": "https://plus.rozhlas.cz/vyberove-rizeni-na-sefa-uohs-bylo-vyhlaseno-pozde-vadi-piratum-vse-probiha-9658835",
+        "roleNote": "ČRo uvádí Kupce jako poslance ANO a obhájce vládního postupu. Debatu moderoval Lukáš Matoška; Kupec vystupoval jako host, nikoli moderátor nebo autor textu.",
+        "professionalSource": {
+          "label": "Poslanecký mandát a klub ANO podle Poslanecké sněmovny",
+          "url": "https://www.psp.cz/sqw/detail.sqw?id=7021"
+        },
         "economic": "Kupec hájil pravomoci předsedy úřadu. V tomto rozhovoru nevyjádřil stanovisko k celkové výši daní, výdajů ani přerozdělování.",
+        "economicEvidence": {
+          "author": "Martin Kupec",
+          "date": "2026-11-25",
+          "locator": "Odpověď na hodnocení postupu vlády při výběru předsedy ÚOHS",
+          "url": "https://plus.rozhlas.cz/vyberove-rizeni-na-sefa-uohs-bylo-vyhlaseno-pozde-vadi-piratum-vse-probiha-9658835",
+          "quote": "Za mě to probíhá naprosto transparentně."
+        },
         "cultural": "Kupec mluvil o podmínkách bezpečnostní prověrky pro vedení úřadu. Ty se týkají konkrétní funkce a nedokládají postoj k osobním svobodám v kulturní ose."
       }
-    ],
-    "portraitNote": {
-      "text": "K portrétu na webu Sněmovny chybí potvrzení, že jej lze převzít pro tento profil.",
-      "url": "https://www.psp.cz/sqw/hp.sqw?k=1506"
-    }
+    ]
   },
   {
     "id": "martin-kupka",
