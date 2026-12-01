@@ -1236,5 +1236,36 @@
         "url": "https://cesky.radio.cz/kousek-ceska-na-spanelskem-pobrezi-skola-v-torrevieje-odkud-deti-nechteji-domu-8883575"
       }
     ]
+  },
+  {
+    "id": "ministerstvo-financi",
+    "name": "Ministerstvo financí",
+    "kind": "Ministerstvo",
+    "description": "Ústřední úřad, který připravuje návrh státního rozpočtu. V Ranním Plus o něm mluvil náměstek Petr Mach.",
+    "about": "https://mf.gov.cz/cs/ministerstvo/zakladni-informace/organizacni-struktura",
+    "finding": "Ministerstvo zveřejnilo výdaje rozpočtových kapitol a dodatečná opatření, k nimž byla podle vlády potřeba změna zákona.",
+    "publication": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/vlada-se-dohodla-na-podobe-rozpoctu-mf-nyni-pripra-65253",
+    "example": {
+      "date": "2026-11-25",
+      "show": "Ranní Plus",
+      "topic": "Přesuny v návrhu státního rozpočtu a možnosti snížení schodku",
+      "url": "https://plus.rozhlas.cz/vule-vlady-snizovat-deficit-je-znat-ujistuje-namestek-mach-ekonom-jenze-9658840"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "reason": "Ministerstvo popsalo plán zlepšit saldo kombinací změn příjmů a výdajů. Samotné snížení schodku neurčuje, jak se má změnit celková míra přerozdělování.",
+        "date": "2026-09-30",
+        "document": "Návrh rozpočtu a přehled výdajů kapitol",
+        "url": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/vlada-se-dohodla-na-podobe-rozpoctu-mf-nyni-pripra-65253"
+      },
+      {
+        "axis": "cultural",
+        "reason": "Tabulka uvádí výdaje na kulturu. Částka přidělená kapitole nedokládá stanovisko k osobním svobodám.",
+        "date": "2026-09-30",
+        "document": "Návrh rozpočtu a přehled výdajů kapitol",
+        "url": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/vlada-se-dohodla-na-podobe-rozpoctu-mf-nyni-pripra-65253"
+      }
+    ]
   }
 ]

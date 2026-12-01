@@ -26,15 +26,25 @@ function appearanceSlots(appearance: Appearance) {
     .sort((a, b) => Date.parse(a.start) - Date.parse(b.start));
 }
 
+const excerptBySource = new Map(data.excerpts.map(clip => [clip.source, clip]));
 const namedRelease = Object.keys(data.records.entity).length > 0;
 export const guests = data.mode === "observed" && !namedRelease
   ? guestProfiles.map(guest => ({...guest, appearances: guest.appearances
-      .map(appearance => ({...appearance, slots: appearanceSlots(appearance)}))
+      .map(appearance => {
+        const clip = excerptBySource.get(appearance.url);
+        const excerpt = clip?.show === appearance.show && clip.date === appearance.date ? clip : undefined;
+        return {...appearance, slots: appearanceSlots(appearance), excerpt};
+      })
       .filter(a => a.exactSlotUnknown
         ? dayPackets.some(day => day.date === a.date && day.entries?.some(slot => slot.title === a.show))
         : (data.first <= a.date && a.date <= data.last) || a.slots.length > 0)
     })).filter(guest => guest.appearances.length > 0)
   : [];
+
+export const guestsByExcerpt = Map.groupBy(
+  guests.flatMap(guest => guest.appearances.filter(a => a.excerpt).map(a => ({source: a.url, guest}))),
+  row => row.source
+);
 
 const curated = new Map(data.institutions.map(profile => [profile.name, profile]));
 const broadcasts = new Map(organizations.map(org => [org.name, org]));

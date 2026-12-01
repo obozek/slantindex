@@ -1,5 +1,38 @@
 [
   {
+    "id": "ales-belohradsky",
+    "name": "Aleš Bělohradský",
+    "description": "Analytik Centra veřejných financí se zaměřením na státní rozpočet. V Ranním Plus hodnotil návrh na rok 2027 a možnosti konsolidace.",
+    "portraitNote": {
+      "text": "Oprávnění k převzetí portrétu zatím chybí.",
+      "url": "https://fsv.cuni.cz/kontakty/pro-media/tz-lepsi-verejne-finance-lepsi-zivot-v-cesku-vznika-unikatni-centrum-verejnych",
+      "label": "Profesní profil na FSV UK"
+    },
+    "appearances": [
+      {
+        "date": "2026-11-25",
+        "show": "Ranní Plus",
+        "topic": "Přesuny v návrhu státního rozpočtu a možnosti snížení schodku",
+        "url": "https://plus.rozhlas.cz/vule-vlady-snizovat-deficit-je-znat-ujistuje-namestek-mach-ekonom-jenze-9658840",
+        "institution": "centrum-verejnych-financi",
+        "affiliationRole": "Analytik",
+        "economic": "Bělohradský považuje zvýšení daní za nezbytné pro plánované snížení zadlužení. Jde o jeho vyjádření k možnostem konsolidace. Redakční schválení skóre chybí.",
+        "cultural": "V rozhovoru rozebírá skladbu příjmů a výdajů. Podklad pro jeho stanovisko k osobním svobodám chybí.",
+        "economicEvidence": {
+          "quote": "bez zvýšení daní to nepůjde",
+          "author": "Aleš Bělohradský",
+          "date": "2026-11-25",
+          "url": "https://plus.rozhlas.cz/vule-vlady-snizovat-deficit-je-znat-ujistuje-namestek-mach-ekonom-jenze-9658840",
+          "locator": "Oddíl Zvyšování daní"
+        },
+        "professionalSource": {
+          "url": "https://fsv.cuni.cz/kontakty/pro-media/tz-lepsi-verejne-finance-lepsi-zivot-v-cesku-vznika-unikatni-centrum-verejnych",
+          "label": "Profil analytika na FSV UK"
+        }
+      }
+    ]
+  },
+  {
     "id": "aneta-bernardova",
     "name": "Aneta Bernardová",
     "description": "Právnička a lektorka etiky umělé inteligence. V Reparátu vysvětlovala, proč mají školy žákům předem říct, k čemu smějí nástroje používat.",
@@ -1126,6 +1159,35 @@
     "portraitNote": {
       "text": "Pro portrét nebyla ověřena fotografie s oprávněním k převzetí."
     }
+  },
+  {
+    "id": "petr-mach",
+    "name": "Petr Mach",
+    "description": "Ekonom a náměstek ministryně financí. V rozpočtové debatě vysvětloval, která opatření má připravit ministerstvo a která vyžadují dohodu vládní koalice.",
+    "appearances": [
+      {
+        "date": "2026-11-25",
+        "show": "Ranní Plus",
+        "topic": "Přesuny v návrhu státního rozpočtu a možnosti snížení schodku",
+        "url": "https://plus.rozhlas.cz/vule-vlady-snizovat-deficit-je-znat-ujistuje-namestek-mach-ekonom-jenze-9658840",
+        "institution": "ministerstvo-financi",
+        "affiliationRole": "Náměstek ministryně",
+        "economic": "Mach připomněl vládní závazek nezvyšovat daně. Rozhodnutí o případné výjimce přisoudil koaličním lídrům. Osobní návrh na celkovou změnu zdanění v této odpovědi nepředložil.",
+        "cultural": "Debata se týkala také přesunů peněz na kulturu. Mach se vyjadřoval k jejich rozpočtovému dopadu, nikoli k pravidlům pro tvorbu či občanským právům.",
+        "economicEvidence": {
+          "quote": "pokud by se měly daně zvyšovat, je to v rozporu s programovým prohlášením",
+          "author": "Petr Mach",
+          "date": "2026-11-25",
+          "url": "https://plus.rozhlas.cz/vule-vlady-snizovat-deficit-je-znat-ujistuje-namestek-mach-ekonom-jenze-9658840",
+          "locator": "Odpověď na otázku o dalších sektorových daních"
+        },
+        "professionalSource": {
+          "url": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/ministerstvo-financi-ma-dva-nove-politicke-namestk-62786",
+          "label": "Jmenování na ministerstvu financí"
+        },
+        "roleNote": "ČRo u jména uvádí SPD. V rozhovoru Mach popisuje práci ministerstva ve funkci náměstka."
+      }
+    ]
   },
   {
     "id": "radim-perlin",
