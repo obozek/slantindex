@@ -285,6 +285,27 @@
     ]
   },
   {
+    "id": "jakub-landovsky",
+    "name": "Jakub Landovský",
+    "description": "V době rozhovoru vedl sekci obranné politiky a strategie Ministerstva obrany. Vysvětloval českou účast na jednáních o podpoře Ukrajiny.",
+    "appearances": [
+      {
+        "date": "2026-11-20",
+        "show": "Ranní Plus",
+        "topic": "Česká účast v koalici ochotných a pomoc Ukrajině",
+        "url": "https://plus.rozhlas.cz/landovsky-o-podpore-ukrajiny-nejsme-otloukanek-vzadu-dlouhodobe-pomahame-jak-nam-9657760",
+        "institution": "ministerstvo-obrany",
+        "affiliationRole": "Vrchní ředitel sekce obranné politiky a strategie",
+        "professionalSource": {
+          "label": "Jmenování do funkce v červnu 2026 podle ČTK",
+          "url": "https://www.ceskenoviny.cz/zpravy/landovsky-se-stal-sefem-sekce-obranne-politiky-na-ministerstvu-obrany/2843909"
+        },
+        "economic": "Landovský popisuje financování muniční iniciativy a zdůrazňuje schopnost Česka dodržet závazky. Nenavrhuje výši daní ani celkových výdajů státu.",
+        "cultural": "Vyjadřuje se k diplomatickým jednáním a roli evropských států. V publikovaných odpovědích chybí jeho stanovisko k osobním svobodám."
+      }
+    ]
+  },
+  {
     "id": "jakub-stanek",
     "name": "Jakub Staněk",
     "description": "Psycholog Pedagogické fakulty Jihočeské univerzity. S Matějem Skalickým rozebíral, co studie dovolují říci o násilí ve hrách a chování hráčů.",
@@ -364,6 +385,45 @@
         "url": "https://plus.rozhlas.cz/mimoradne-zdaneni-rafinerii-ochudi-obce-varuje-jakob-hrncir-budou-nizsi-stovky-9657730",
         "economic": "Jakob odmítl konkrétní podobu mimořádné daně. Z jeho výhrad k retroaktivitě a dopadu na obce nelze určit postoj k celkové míře přerozdělování.",
         "cultural": "V tomto vydání není doložen postoj k osobním svobodám nebo společenským pravidlům ve smyslu kulturní osy."
+      }
+    ]
+  },
+  {
+    "id": "jan-jires",
+    "name": "Jan Jireš",
+    "description": "Bezpečnostní analytik Centra transatlantických vztahů při CEVRO Univerzitě. Před návratem na univerzitu působil na Ministerstvu obrany.",
+    "portraitNote": {
+      "text": "Oprávnění k převzetí portrétu zatím chybí.",
+      "label": "Portrét na webu Prague Security Studies Institute",
+      "url": "https://www.old.pssi.cz/conferences/13-8th-prague-space-security-conference"
+    },
+    "appearances": [
+      {
+        "date": "2026-11-20",
+        "show": "Ranní Plus",
+        "topic": "Česká účast v koalici ochotných a pomoc Ukrajině",
+        "url": "https://plus.rozhlas.cz/landovsky-o-podpore-ukrajiny-nejsme-otloukanek-vzadu-dlouhodobe-pomahame-jak-nam-9657760",
+        "institution": "centrum-transatlantickych-vztahu",
+        "affiliationRole": "Seniorní analytik",
+        "roleNote": "Účast dokládá textový titulek přehrávače na stránce ČRo: „Ranní Plus s Jakubem Landovským a Janem Jirešem“. Článek uvádí odpovědi Landovského.",
+        "professionalSource": {
+          "label": "Návrat do centra podle CEVRO Areny",
+          "url": "https://www.cevroarena.cz/post/jan-jire%C5%A1-vzd%C3%A1t-se-veden%C3%AD-muni%C4%8Dn%C3%AD-iniciativy-by-bylo-velmi-nev%C3%BDhodn%C3%A9"
+        },
+        "economic": "V rozhovoru z prosince 2025 kladně hodnotil dosažení obranných výdajů ve výši dvou procent HDP. Z tohoto sektorového stanoviska nevyplývá preferovaná výše daní.",
+        "economicEvidence": {
+          "date": "2025-12-12",
+          "url": "https://www.cevroarena.cz/post/jan-jire%C5%A1-vzd%C3%A1t-se-veden%C3%AD-muni%C4%8Dn%C3%AD-iniciativy-by-bylo-velmi-nev%C3%BDhodn%C3%A9",
+          "locator": "Hodnocení výdajů na obranu",
+          "author": "Jan Jireš"
+        },
+        "cultural": "Ve stejném rozhovoru příznivě hodnotil integraci ukrajinských uprchlíků v Česku. Podmínky azylu ani práva dalších skupin v této odpovědi nerozebíral.",
+        "culturalEvidence": {
+          "date": "2025-12-12",
+          "url": "https://www.cevroarena.cz/post/jan-jire%C5%A1-vzd%C3%A1t-se-veden%C3%AD-muni%C4%8Dn%C3%AD-iniciativy-by-bylo-velmi-nev%C3%BDhodn%C3%A9",
+          "locator": "Odpověď o respektu spojenců a integraci uprchlíků",
+          "author": "Jan Jireš"
+        }
       }
     ]
   },

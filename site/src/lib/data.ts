@@ -25,7 +25,7 @@ type Records = {
     evidence:{author:string;date:string;quote:string;url:string;locator?:string}|null;
     since:string;until:string|null;revision:number;reviewedAt:string}>;
 };
-type InstitutionProfile = {axisNotes?:{axis:Axis; reason:string; date:string; document:string; url:string}[]; verification?:{first:string; last:string; text:string; source:string}; id:string; name:string; kind:string; description:string; about:string;
+type InstitutionProfile = {logoRules?:string; axisNotes?:{axis:Axis; reason:string; date:string; document:string; url:string}[]; verification?:{first:string; last:string; text:string; source:string}; id:string; name:string; kind:string; description:string; about:string;
   finding:string; publication:string; example:{date:string; show:string; topic:string; url:string}};
 export type Broadcast = {show:string; date:string; topic:string; source:string; creditSource?:string; listedGuestCount?:number; creditAudio?:{url:string;sha256:string}; clips?:{topic:string;source:string;archiveSeconds:number;announcementConflict?:{announcedTopic:string;intro:[number,number];exit:[number,number];content:[number,number]};authorRole?:{role:"station_commentator"|"external_commentator";source:string};editionWindows?:[number,number][];creditCues?:{kind:"author"|"reader"|"capacity";window:[number,number]}[]}[]; organizations:string[];
   slots:{id:number;start:string;end:string;repeat:boolean;source:string;

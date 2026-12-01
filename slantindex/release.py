@@ -73,6 +73,8 @@ def institutions(research_dir, last_document_day):
     for item in json.loads((research_dir / "institutions.json").read_text()):
         profile = {field: item[field] for field in ("id", "name", "kind", "description", "about", "finding", "publication")}
         profile["example"] = {field: item["example"][field] for field in ("date", "show", "topic", "url")}
+        if "logoRules" in item:
+            profile["logoRules"] = item["logoRules"]
         if "axisNotes" in item:
             profile["axisNotes"] = [{k: note[k] for k in ("axis", "reason", "date", "document", "url")}
                                     for note in item["axisNotes"] if note["date"] <= last_document_day]

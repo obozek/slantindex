@@ -16,7 +16,7 @@ const participants = guestsAtInstitution(item.id);
 <header class="profile-heading"><div>{profile && <p class="kicker">{profile.kind}</p>}<h1>{item.name}</h1>
 <p class="lead">{profile?.description ?? "ČRo tuto organizaci uvádí u účastníka vysílání."}</p>
 {profile && <a href={profile.about}>O organizaci ↗</a>}
-{!photos[item.id] && <p><small>Logo s ověřeným oprávněním k převzetí zatím chybí.</small></p>}</div><ProfileImage id={item.id} name={item.name} logo/></header>
+{!photos[item.id] && <p><small>Logo s ověřeným oprávněním k převzetí zatím chybí. {profile?.logoRules && <a href={profile.logoRules}>Pravidla užití znaku</a>}</small></p>}</div><ProfileImage id={item.id} name={item.name} logo/></header>
 <section><h2>Zařazení na osách</h2><InstitutionMarks id={item.id}/>
 {axes.map(axis => {
   const notes = profile?.axisNotes?.filter(n => n.axis === axis) ?? [];

@@ -1329,5 +1329,68 @@
         "url": "https://www.uhk.cz/file/edee/univerzita-hradec-kralove/uhk/uredni-deska/vnitrni-predpisy-a-ridici-akty/ridici-akty/rektor/rady/plan-genderove-rovnosti-uhk-na-obdobi-2026-2028.pdf"
       }
     ]
+  },
+  {
+    "id": "ministerstvo-obrany",
+    "name": "Ministerstvo obrany",
+    "kind": "Ministerstvo",
+    "description": "Úřad odpovědný za obrannou politiku Česka. V Ranním Plus o podpoře Ukrajiny vystoupil vrchní ředitel jeho sekce obranné politiky a strategie Jakub Landovský.",
+    "about": "https://mocr.mo.gov.cz/",
+    "finding": "Ministr obrany ve Sněmovně popsal plán zvýšit rozpočet resortu a využít prostředky na vybavení, výcvik a infrastrukturu armády.",
+    "publication": "https://mocr.mo.gov.cz/informacni-servis/zpravodajstvi/vystoupeni-ministra-obrany-v-poslanecke-snemovne-266237/",
+    "example": {
+      "date": "2026-11-20",
+      "show": "Ranní Plus",
+      "topic": "Česká účast v koalici ochotných a pomoc Ukrajině",
+      "url": "https://plus.rozhlas.cz/landovsky-o-podpore-ukrajiny-nejsme-otloukanek-vzadu-dlouhodobe-pomahame-jak-nam-9657760"
+    },
+    "logoRules": "https://statnisluzba.mo.gov.cz/sites/statnisluzba/files/2026-06/Komunikace%20A%C4%8CR%20s%20ve%C5%99ejnost%C3%AD_priloha_1.pdf#page=16",
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "reason": "Ministr obhajoval výdaje na obranu ve výši dvou procent HDP. Celkový rozsah veřejných výdajů ani jejich daňové krytí tento projev neurčuje.",
+        "date": "2026-10-01",
+        "document": "Vystoupení ministra obrany ve Sněmovně",
+        "url": "https://mocr.mo.gov.cz/informacni-servis/zpravodajstvi/vystoupeni-ministra-obrany-v-poslanecke-snemovne-266237/"
+      },
+      {
+        "axis": "cultural",
+        "reason": "Pracovní skupina ministerstva má navrhovat opatření k rovnému zacházení se ženami a muži uvnitř resortu. Statut vymezuje její poradní působnost.",
+        "date": "2021-06-21",
+        "document": "Statut pracovní skupiny, článek 2 (datum souboru)",
+        "url": "https://mocr.mo.gov.cz/assets/informacni-servis/povinne-informace/1-rovne-prilezitosti/5aktualni-statut-a-jednaci-rad-pracovni-skupiny-k-reseni-problematiky-rovnosti-zen-a-muzu-v-pusobnosti-rezhortu-mo.pdf"
+      }
+    ]
+  },
+  {
+    "id": "centrum-transatlantickych-vztahu",
+    "name": "Centrum transatlantických vztahů",
+    "kind": "Výzkumné pracoviště CEVRO Univerzity",
+    "description": "Centrum při CEVRO Univerzitě se věnuje zahraniční a bezpečnostní politice. Jeho seniorní analytik Jan Jireš byl hostem Ranního Plus.",
+    "about": "https://www.pctr.cz/o-nas/",
+    "finding": "Expertní tým centra zveřejnil po volbách 2025 doporučení pro českou diplomacii a obranu.",
+    "publication": "https://www.pctr.cz/2025/11/02/priority-ceske-zahranicni-bezpecnostni-a-obranne-politiky-po-volbach-2025/",
+    "example": {
+      "date": "2026-11-20",
+      "show": "Ranní Plus",
+      "topic": "Česká účast v koalici ochotných a pomoc Ukrajině",
+      "url": "https://plus.rozhlas.cz/landovsky-o-podpore-ukrajiny-nejsme-otloukanek-vzadu-dlouhodobe-pomahame-jak-nam-9657760"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "reason": "Tým doporučil postupně zvýšit výdaje na obranu na 3,5 procenta HDP do roku 2035. Jde o výdaj v jednom odvětví. Celkovou míru přerozdělování dokument neurčuje.",
+        "date": "2025-11-02",
+        "document": "Priority po volbách 2025, oddíl o obraně",
+        "url": "https://www.pctr.cz/2025/11/02/priority-ceske-zahranicni-bezpecnostni-a-obranne-politiky-po-volbach-2025/"
+      },
+      {
+        "axis": "cultural",
+        "reason": "Tým kladně hodnotí přijetí lidí prchajících před válkou na Ukrajině v souvislosti s mezinárodní pověstí Česka. Z této úvahy nelze vyvodit obecnou pozici centra k právům migrantů.",
+        "date": "2025-11-02",
+        "document": "Priority po volbách 2025, vztahy s Ukrajinou",
+        "url": "https://www.pctr.cz/2025/11/02/priority-ceske-zahranicni-bezpecnostni-a-obranne-politiky-po-volbach-2025/"
+      }
+    ]
   }
 ]
