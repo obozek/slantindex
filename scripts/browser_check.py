@@ -243,6 +243,14 @@ def main():
                             page.locator(".schedule a").first.click()
                             expect(page.locator("li:target")).to_be_visible()
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+                monday = data.get("additionalSchedules", {}).get("2026-11-30", {})
+                if not data["records"]["entity"] and any(slot["id"] == 21384264 for slot in monday.get("airings", [])):
+                    page.goto(base + "/den/2026-11-30/#termin-21384264")
+                    repeat = page.locator("#termin-21384264")
+                    expect(repeat).to_contain_text("repríza")
+                    repeat.get_by_role("link", name="Lubomír Kopeček", exact=True).click()
+                    terms = page.get_by_role("list", name="Termíny v programu ČRo")
+                    expect(terms.locator('a[href="/den/2026-11-30/#termin-21384264"]')).to_be_visible()
                 saturday = data.get("additionalSchedules", {}).get("2026-11-28", {})
                 if not data["records"]["entity"] and {21384057, 21384101} <= {a["id"] for a in saturday.get("airings", [])}:
                     assert page.goto(base + "/den/2026-11-28/").ok

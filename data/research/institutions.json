@@ -957,5 +957,67 @@
         "document": "Obsazení a témata vydání"
       }
     ]
+  },
+  {
+    "id": "jihoceska-univerzita-v-ceskych-budejovicich",
+    "name": "Jihočeská univerzita v Českých Budějovicích",
+    "kind": "Veřejná vysoká škola",
+    "description": "Univerzita v Českých Budějovicích. Na její pedagogické fakultě působí psycholog Jakub Staněk.",
+    "about": "https://www.jcu.cz/",
+    "finding": "Fakulta ocenila Staňkovu disertaci o psychologii profesionálního hraní digitálních her.",
+    "publication": "https://www.pf.jcu.cz/cz/fakulta/aktualne/akademici-nasi-fakulty-ziskali-oceneni-rektora-jihoceske-univerzity-gratulujeme",
+    "example": {
+      "date": "2026-11-30",
+      "show": "Vinohradská 12",
+      "topic": "Psychologie digitálních her",
+      "url": "https://radiozurnal.rozhlas.cz/delaji-hry-jako-gta-z-lidi-zlocince-necetl-jsem-studii-ktera-me-presvedcila-rika-9659619"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "reason": "Účast odborníka na digitální hry nedokládá rozpočtový nebo daňový návrh univerzity.",
+        "date": "2026-11-30",
+        "document": "Rozhovor ČRo",
+        "url": "https://radiozurnal.rozhlas.cz/delaji-hry-jako-gta-z-lidi-zlocince-necetl-jsem-studii-ktera-me-presvedcila-rika-9659619"
+      },
+      {
+        "axis": "cultural",
+        "reason": "Staněk popisuje výsledky výzkumu. ČRo neuvádí oficiální stanovisko univerzity k regulaci obsahu her.",
+        "date": "2026-11-30",
+        "document": "Rozhovor ČRo",
+        "url": "https://radiozurnal.rozhlas.cz/delaji-hry-jako-gta-z-lidi-zlocince-necetl-jsem-studii-ktera-me-presvedcila-rika-9659619"
+      }
+    ]
+  },
+  {
+    "id": "odborovy-svaz-zdravotnictvi-a-socialni-pece-cr",
+    "name": "Odborový svaz zdravotnictví a sociální péče ČR",
+    "kind": "Odborový svaz",
+    "description": "Svaz zastupuje zaměstnance ve zdravotnictví a sociálních službách. V listopadu 2026 si zvolil předsedkyní Janu Hnykovou.",
+    "about": "https://www.zdravotnickeodbory.cz/",
+    "finding": "Na sociální tripartitě svaz požadoval čtyři miliardy korun na šestiprocentní růst odměn zaměstnanců v roce 2027.",
+    "publication": "https://www.zdravotnickeodbory.cz/aktuality/socialni-tripartita-o-penezich-pro-zarizeni-i-pro-zamestnance/",
+    "example": {
+      "date": "2026-11-30",
+      "show": "Dvacet minut Radiožurnálu",
+      "topic": "Odměňování zaměstnanců sociálních služeb",
+      "url": "https://radiozurnal.rozhlas.cz/platy-v-socialnich-sluzbach-se-musi-zvysit-jinak-se-vylidni-upozornuje-sefka-9660077"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "reason": "Svaz požaduje dodatečné veřejné výdaje na konkrétní službu. Vyčíslil částku i účel. Číselné skóre ekonomické osy zatím nebylo schváleno.",
+        "date": "2026-11-30",
+        "document": "Rozhovor ČRo",
+        "url": "https://radiozurnal.rozhlas.cz/platy-v-socialnich-sluzbach-se-musi-zvysit-jinak-se-vylidni-upozornuje-sefka-9660077"
+      },
+      {
+        "axis": "cultural",
+        "reason": "Požadavek na zvýšení platů a mezd v sociálních službách nedokládá stanovisko k občanským svobodám ani rodinnému právu.",
+        "date": "2026-11-30",
+        "document": "Rozhovor ČRo",
+        "url": "https://radiozurnal.rozhlas.cz/platy-v-socialnich-sluzbach-se-musi-zvysit-jinak-se-vylidni-upozornuje-sefka-9660077"
+      }
+    ]
   }
 ]

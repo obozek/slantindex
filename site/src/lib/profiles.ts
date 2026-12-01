@@ -16,7 +16,11 @@ function appearanceSlots(appearance: Appearance) {
   // A separately archived day has the matched transmission but no episode table.
   const first = airings.find(slot => !slot.repeat && pragueDay(slot.start) === appearance.date &&
     matchesSource(slot, slot.recording));
-  const recording = episode?.source ?? first?.recording;
+  // Plus may carry only a repeat of an edition first broadcast on another station.
+  const archive = appearance.archiveUrl ?? appearance.url;
+  const datedRepeat = byRecording.get(archive)?.find(slot =>
+    slot.repeat && slot.show === appearance.show && pragueDay(slot.start) === appearance.date);
+  const recording = episode?.source ?? first?.recording ?? datedRepeat?.recording;
   return (byRecording.get(recording ?? "") ?? []).filter(slot => slot.show === appearance.show)
     .sort((a, b) => Date.parse(a.start) - Date.parse(b.start));
 }

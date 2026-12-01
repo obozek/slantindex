@@ -59,6 +59,36 @@
     ]
   },
   {
+    "show": "Vinohradská 12",
+    "date": "2026-11-30",
+    "topic": "Co víme o vztahu mezi hraním násilných her a kriminalitou",
+    "source": "https://www.mujrozhlas.cz/vinohradska-12/delaji-hry-jako-gta-z-lidi-zlocince-necetl-jsem-studii-ktera-me-presvedcila-rika",
+    "creditSource": "https://radiozurnal.rozhlas.cz/delaji-hry-jako-gta-z-lidi-zlocince-necetl-jsem-studii-ktera-me-presvedcila-rika-9659619",
+    "organizations": [
+      "Jihočeská univerzita v Českých Budějovicích"
+    ],
+    "guestCredits": [
+      {
+        "name": "Jakub Staněk",
+        "capacity": "psycholog zaměřený na digitální hry"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21384246,
+        "start": "2026-11-30T10:10:00+01:00",
+        "end": "2026-11-30T10:30:00+01:00",
+        "repeat": false
+      },
+      {
+        "id": 21384296,
+        "start": "2026-11-30T19:05:00+01:00",
+        "end": "2026-11-30T19:30:00+01:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
     "show": "Osobnost Plus",
     "date": "2026-11-30",
     "topic": "Obranyschopnost Česka a půjčka Ukrajině",
@@ -144,6 +174,52 @@
         "id": 21384258,
         "start": "2026-11-30T12:10:00+01:00",
         "end": "2026-11-30T12:30:00+01:00",
+        "repeat": false
+      }
+    ]
+  },
+  {
+    "show": "Jak to vidí...",
+    "date": "2026-11-30",
+    "topic": "Klesající podpora ODS a budoucnost koalice SPOLU",
+    "source": "https://www.mujrozhlas.cz/jak-vidi/politolog-lubomir-kopecek-restart-ods-posun-doprava-strane-nepomuze-resenim-je-obnoveni",
+    "creditSource": "https://www.mujrozhlas.cz/jak-vidi/politolog-lubomir-kopecek-restart-ods-posun-doprava-strane-nepomuze-resenim-je-obnoveni",
+    "organizations": [],
+    "guestCredits": [
+      {
+        "name": "Lubomír Kopeček",
+        "capacity": "politolog"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21384264,
+        "start": "2026-11-30T13:05:00+01:00",
+        "end": "2026-11-30T13:30:00+01:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Dvacet minut Radiožurnálu",
+    "date": "2026-11-30",
+    "topic": "Financování sociálních služeb a požadavek na růst platů a mezd",
+    "source": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/platy-v-socialnich-sluzbach-se-musi-zvysit-jinak-se-vylidni-upozornuje",
+    "creditSource": "https://radiozurnal.rozhlas.cz/platy-v-socialnich-sluzbach-se-musi-zvysit-jinak-se-vylidni-upozornuje-sefka-9660077",
+    "organizations": [
+      "Odborový svaz zdravotnictví a sociální péče ČR"
+    ],
+    "guestCredits": [
+      {
+        "name": "Jana Hnyková",
+        "capacity": "předsedkyně zdravotnických odborů"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21384287,
+        "start": "2026-11-30T17:06:00+01:00",
+        "end": "2026-11-30T17:30:00+01:00",
         "repeat": false
       }
     ]

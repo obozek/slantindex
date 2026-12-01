@@ -112,5 +112,34 @@
       "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/30/radiozurnal.json",
       "slotId": 21457830
     }
+  },
+  "https://radiozurnal.rozhlas.cz/delaji-hry-jako-gta-z-lidi-zlocince-necetl-jsem-studii-ktera-me-presvedcila-rika-9659619": {
+    "presenter": "Matěj Skalický",
+    "byline": [
+      "Matěj Skalický"
+    ]
+  },
+  "https://radiozurnal.rozhlas.cz/demonstrace-na-letne-babis-v-izraeli-potravinova-sbirka-9656857": {
+    "additionalGuests": [
+      "Břetislav Tureček",
+      "Věra Doušová"
+    ]
+  },
+  "https://www.mujrozhlas.cz/jak-vidi/politolog-lubomir-kopecek-restart-ods-posun-doprava-strane-nepomuze-resenim-je-obnoveni": {
+    "presenter": "Věra Štechrová",
+    "byline": [
+      "Věra Štechrová",
+      "Lubomír Kopeček",
+      "krt"
+    ],
+    "bylineSource": "https://dvojka.rozhlas.cz/politolog-lubomir-kopecek-restart-ods-posun-doprava-strane-nepomuze-resenim-je-9659891",
+    "presenterSource": "https://dvojka.rozhlas.cz/politolog-lubomir-kopecek-restart-ods-posun-doprava-strane-nepomuze-resenim-je-9659891"
+  },
+  "https://radiozurnal.rozhlas.cz/platy-v-socialnich-sluzbach-se-musi-zvysit-jinak-se-vylidni-upozornuje-sefka-9660077": {
+    "presenter": "Vladimír Kroc",
+    "byline": [
+      "Vladimír Kroc",
+      "krt"
+    ]
   }
 }

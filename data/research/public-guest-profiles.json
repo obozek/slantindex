@@ -132,6 +132,31 @@
     ]
   },
   {
+    "id": "jakub-stanek",
+    "name": "Jakub Staněk",
+    "description": "Psycholog Pedagogické fakulty Jihočeské univerzity. S Matějem Skalickým rozebíral, co studie dovolují říci o násilí ve hrách a chování hráčů.",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "show": "Vinohradská 12",
+        "topic": "Co víme o vztahu mezi hraním násilných her a kriminalitou",
+        "url": "https://radiozurnal.rozhlas.cz/delaji-hry-jako-gta-z-lidi-zlocince-necetl-jsem-studii-ktera-me-presvedcila-rika-9659619",
+        "archiveUrl": "https://www.mujrozhlas.cz/vinohradska-12/delaji-hry-jako-gta-z-lidi-zlocince-necetl-jsem-studii-ktera-me-presvedcila-rika",
+        "institution": "jihoceska-univerzita-v-ceskych-budejovicich",
+        "economic": "Rozhovor zkoumá účinky hraní. Staněk zde nepředkládá návrh na zdanění her ani na změnu veřejných výdajů.",
+        "cultural": "Závěr o průkaznosti studií není sám o sobě stanoviskem k zákazu či regulaci her.",
+        "workplace": "Jihočeská univerzita v Českých Budějovicích",
+        "professionalSource": {
+          "label": "Profesní profil na Jihočeské univerzitě",
+          "url": "https://www.jcu.cz/cz/univerzita/lide/clovek?identita=STANEK_Jakub_62936"
+        }
+      }
+    ],
+    "portraitNote": {
+      "text": "Oprávnění k převzetí portrétu Jakuba Staňka zatím není doloženo."
+    }
+  },
+  {
     "id": "jan-borovicka",
     "name": "Jan Borovička",
     "description": "Mykolog a geochemik. V Laboratoři vysvětloval, jak se výtrusy hub šíří pomocí hmyzu a proč se některé houby obtížně pěstují v laboratoři.",
@@ -188,6 +213,33 @@
         "cultural": "V tomto vydání není doložen postoj k osobním svobodám nebo společenským pravidlům ve smyslu kulturní osy."
       }
     ]
+  },
+  {
+    "id": "jana-hnykova",
+    "name": "Jana Hnyková",
+    "description": "Předsedkyně zdravotnických odborů. Vladimíru Krocovi popsala požadavek svazu na dofinancování sociálních služeb.",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "show": "Dvacet minut Radiožurnálu",
+        "topic": "Financování sociálních služeb a požadavek na růst platů a mezd",
+        "url": "https://radiozurnal.rozhlas.cz/platy-v-socialnich-sluzbach-se-musi-zvysit-jinak-se-vylidni-upozornuje-sefka-9660077",
+        "archiveUrl": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/platy-v-socialnich-sluzbach-se-musi-zvysit-jinak-se-vylidni-upozornuje",
+        "institution": "odborovy-svaz-zdravotnictvi-a-socialni-pece-cr",
+        "economic": "Čtyři miliardy korun a šestiprocentní zvýšení odměn uvádí jako požadavek odborů z jednání tripartity. Tento výrok je podkladem pro profil svazu.",
+        "cultural": "Vysvětluje, proč je obtížné udržet pracovníky v sociálních službách. Rozhovor nedokládá její vlastní stanovisko k občanským právům.",
+        "affiliationRole": "Předsedkyně",
+        "professionalSource": {
+          "label": "Volba nového vedení na sjezdu svazu",
+          "url": "https://www.zdravotnickeodbory.cz/aktuality/x-sjezd-odboroveho-svazu/"
+        }
+      }
+    ],
+    "portraitNote": {
+      "text": "U fotografií z volebního sjezdu se nepodařilo doložit licenci k převzetí portrétu.",
+      "url": "https://www.zdravotnickeodbory.cz/aktuality/x-sjezd-odboroveho-svazu/",
+      "label": "Zpráva ze sjezdu"
+    }
   },
   {
     "id": "jana-klimova",
@@ -291,6 +343,39 @@
       "url": "https://www.horska-medicina.cz/spolecnost/kontakt/",
       "label": "Profesní profil u organizace"
     }
+  },
+  {
+    "id": "lubomir-kopecek",
+    "name": "Lubomír Kopeček",
+    "description": "Politolog, který ve vysílání rozebíral protest na Letné a vyhlídky ODS po poklesu jejích preferencí.",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "show": "Jak to vidí...",
+        "topic": "Klesající podpora ODS a budoucnost koalice SPOLU",
+        "url": "https://dvojka.rozhlas.cz/politolog-lubomir-kopecek-restart-ods-posun-doprava-strane-nepomuze-resenim-je-9659891",
+        "archiveUrl": "https://www.mujrozhlas.cz/jak-vidi/politolog-lubomir-kopecek-restart-ods-posun-doprava-strane-nepomuze-resenim-je-obnoveni",
+        "institution": null,
+        "economic": "Kopeček hodnotí, zda by posun doprava pomohl ODS získat voliče. Neformuluje vlastní představu o daních ani veřejných výdajích.",
+        "cultural": "Rozbor možné spolupráce stran neurčuje jeho osobní postoj ke společenským normám.",
+        "roleNote": "ČRo jej v tomto vydání uvádí jako politologa. Na podzim 2026 vyučoval na Masarykově univerzitě. Zastupování univerzity v tomto rozhovoru není doloženo.",
+        "professionalSource": {
+          "label": "Výuka na Fakultě sociálních studií v podzimním semestru 2026",
+          "url": "https://is.muni.cz/predmet/fss/podzim2026/POLb1007"
+        }
+      },
+      {
+        "date": "2026-11-16",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "url": "https://radiozurnal.rozhlas.cz/demonstrace-na-letne-babis-v-izraeli-potravinova-sbirka-9656857",
+        "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/demonstrace-na-letne-babis-v-izraeli-potravinova-sbirka",
+        "topic": "Demonstrace na Letné a požadavky na premiéra",
+        "institution": "masarykova-univerzita",
+        "workplace": "Katedra politologie Fakulty sociálních studií MU",
+        "economic": "Rozbor protestu nedokládá vlastní návrh na výši daní nebo výdajů.",
+        "cultural": "Rozbor požadavků demonstrantů nevyjadřuje souhlas s jejich postoji."
+      }
+    ]
   },
   {
     "id": "lukas-houdek",
