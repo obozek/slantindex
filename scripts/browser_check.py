@@ -207,6 +207,13 @@ def main():
                             card.screenshot(path=str(args.screenshots / f"institution-{profile['id']}-{size}.png"))
                         expect(card.get_by_role("link", name=profile["example"]["topic"], exact=False)).to_have_attribute("href", profile["example"]["url"])
                 assert page.goto(base + "/hoste/").ok
+                if page.locator('a[href="/hoste/pavel-vana/"]').count():
+                    query = page.get_by_role("searchbox", name="Vyhledat hosta")
+                    query.fill("vana   pavel")
+                    rows = page.locator("#guest-list li:visible")
+                    expect(rows).to_have_count(1)
+                    expect(rows.first).to_contain_text("Pavel Váňa")
+                    query.fill("")
                 if page.locator(".profile-list img").count():
                     page.locator(".profile-list a").filter(has=page.locator("img")).first.click()
                     expect(page.locator(".profile-heading img")).to_be_visible()

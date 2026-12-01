@@ -18,9 +18,10 @@ for (const form of document.querySelectorAll<HTMLElement>("[data-directory-searc
   }));
   function filter() {
     const term = normalize(input.value);
+    const words = term.split(/\s+/);
     let count = 0;
     for (const {row, text} of rows) {
-      row.hidden = !text.includes(term);
+      row.hidden = !words.every(word => text.includes(word));
       if (!row.hidden) count++;
     }
     status.textContent = term ? form.dataset.countLabel + ": " + count : "";
