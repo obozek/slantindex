@@ -40,9 +40,9 @@ class PublicVerificationTests(unittest.TestCase):
         data = deepcopy(self.observed)
         axes = data["views"]["prehled"]["filters"]["externi"]["summary"]["axes"]
         self.assertEqual(axes["economic"]["time"]["bins"]["1"], 77 * 60)
-        self.assertEqual(axes["economic"]["time"]["bins"]["-1"], 91 * 60)
-        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredMinutes"], 168)
-        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredGuests"], 3)
+        self.assertEqual(axes["economic"]["time"]["bins"]["-1"], 143 * 60)
+        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredMinutes"], 220)
+        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredGuests"], 4)
         self.assertEqual(axes["cultural"]["time"]["bins"]["1"], 91.5 * 60)
         self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredMinutes"], 91.5)
         self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredGuests"], 1)
@@ -50,7 +50,7 @@ class PublicVerificationTests(unittest.TestCase):
         self.assertEqual((kdu["status"], kdu["score"]), ("insufficient", None))
         ods = next(d for d in data["researchWindow"]["decisions"] if d["person"] == "Renáta Zajíčková")
         self.assertEqual((ods["creditMethod"], ods["participantCount"]), ("equal-share", 2))
-        self.assertEqual(axes["cultural"]["time"]["excluded"], 129 * 60)
+        self.assertEqual(axes["cultural"]["time"]["excluded"], 181 * 60)
         self.assertEqual(axes["economic"]["time"]["excluded"], 105 * 60)
         self.assertEqual(axes["economic"]["time"]["missing"]["insufficient"], 52 * 60)
         verify(data)
@@ -76,6 +76,15 @@ class PublicVerificationTests(unittest.TestCase):
                          [("cultural", None, "excluded"),
                           ("economic", "kdu-csl-economic-insufficient-2026", "relevant")])
         self.assertEqual((assessment["status"], assessment["score"]), ("insufficient", None))
+        with closing(sqlite3.connect(":memory:")) as db:
+            populate(db, data)
+            rows = db.execute("""SELECT axis, assessment, document FROM reviewed_appearance
+                                 WHERE recording = ? AND person = ? ORDER BY axis""",
+                              (water, "Karel Tureček")).fetchall()
+        self.assertEqual([(axis, linked, json.loads(document)["status"])
+                          for axis, linked, document in rows],
+                         [("cultural", None, "excluded"),
+                          ("economic", "ano-economic-2025", "relevant")])
         data["researchWindow"]["decisions"][0]["slots"].pop()
         with self.assertRaisesRegex(ValueError, "reviewed transmissions"):
             verify(data)
