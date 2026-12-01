@@ -348,5 +348,32 @@
       "jud"
     ],
     "bylineSource": "https://plus.rozhlas.cz/horacek-a-topolanek-babis-je-oproti-ostatnim-panakum-akcni-hrdina-od-letne-9657265"
+  },
+  "https://plus.rozhlas.cz/nikdo-normalni-ted-do-izraele-nejezdi-babisova-navsteva-nic-moc-neprinese-mini-9657256": {
+    "presenter": "Pavlína Nečásková",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/18/plus.json",
+    "byline": [
+      "Pavlína Nečásková",
+      "ert"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/nikdo-normalni-ted-do-izraele-nejezdi-babisova-navsteva-nic-moc-neprinese-mini-9657256"
+  },
+  "https://plus.rozhlas.cz/ctvrtina-rusu-je-s-putinovym-rezimem-spokojena-nabidl-jim-socialni-vytah-9656955": {
+    "presenter": "Barbora Tachecí",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/17/plus.json",
+    "byline": [
+      "Barbora Tachecí",
+      "esta"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/ctvrtina-rusu-je-s-putinovym-rezimem-spokojena-nabidl-jim-socialni-vytah-9656955"
+  },
+  "https://plus.rozhlas.cz/miklosko-cele-slovensko-je-dnes-v-pohybu-fico-nas-sjednotil-tim-ze-chtel-17-9656865": {
+    "presenter": "Pavlína Nečásková",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/17/plus.json",
+    "byline": [
+      "Pavlína Nečásková",
+      "kac"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/miklosko-cele-slovensko-je-dnes-v-pohybu-fico-nas-sjednotil-tim-ze-chtel-17-9656865"
   }
 }

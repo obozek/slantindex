@@ -180,6 +180,55 @@
     }
   },
   {
+    "id": "daniela-kolenovska",
+    "name": "Daniela Kolenovská",
+    "description": "Historička se zaměřením na Rusko a východní Evropu. V Osobnosti Plus vysvětlovala podporu války v části ruské společnosti.",
+    "portraitNote": {
+      "text": "Institut zveřejňuje portrét historičky. Oprávnění k převzetí fotografie do tohoto profilu zatím není ověřeno.",
+      "label": "Profil na Institutu mezinárodních studií",
+      "url": "https://ims.fsv.cuni.cz/contacts/institute-members/37465501"
+    },
+    "appearances": [
+      {
+        "date": "2026-11-17",
+        "show": "Osobnost Plus",
+        "url": "https://plus.rozhlas.cz/ctvrtina-rusu-je-s-putinovym-rezimem-spokojena-nabidl-jim-socialni-vytah-9656955",
+        "topic": "Rusko, válka a veřejné mínění",
+        "institution": "univerzita-karlova",
+        "workplace": "Institut mezinárodních studií Fakulty sociálních věd Univerzity Karlovy",
+        "roleNote": "ČRo ji v článku představuje jako historičku. Univerzitní seznam předmětů dokládá její výuku v akademickém roce 2026/27. Pověření vystupovat za univerzitu nebo politickou stranu článek neuvádí.",
+        "professionalSource": {
+          "label": "Výuka Daniely Kolenovské v roce 2026/27",
+          "url": "https://is.cuni.cz/studium/predmety/index.php?do=ucit&kod=00252&skr=2026"
+        },
+        "economic": "Kolenovská vysvětluje podporu ruského režimu příležitostmi k výdělku a postupu v armádě a zbrojním průmyslu. Její výklad motivací těchto lidí nedokládá vlastní stanovisko k přerozdělování.",
+        "cultural": "Na příkladu policejních zásahů v moskevských klubech popsala, jak režim omezuje svobodu mladých lidí a přístup k informacím. Text dokládá její analýzu represí."
+      }
+    ]
+  },
+  {
+    "id": "david-klimes",
+    "name": "David Klimeš",
+    "description": "Komentátor a vysokoškolský pedagog. V Interview Plus hodnotil cestu české vlády do Izraele a roli opozice v české politice.",
+    "appearances": [
+      {
+        "date": "2026-11-18",
+        "show": "Interview Plus",
+        "url": "https://plus.rozhlas.cz/nikdo-normalni-ted-do-izraele-nejezdi-babisova-navsteva-nic-moc-neprinese-mini-9657256",
+        "topic": "Česká zahraniční politika a návštěva Izraele",
+        "institution": "univerzita-karlova",
+        "workplace": "Fakulta sociálních věd Univerzity Karlovy",
+        "roleNote": "V pořadu vystoupil jako komentátor a vysokoškolský pedagog. Ve svém životopisu datuje vedení Nadačního fondu nezávislé žurnalistiky do let 2023 až 2025.",
+        "professionalSource": {
+          "label": "Profesní životopis Davida Klimeše",
+          "url": "https://davidklimes.cz/o-mne"
+        },
+        "economic": "Klimeš upozornil, že podle schválené koncepce nebudou armádě do roku 2030 stačit peníze ani na některé její závazky. Z textu nelze určit, jak by potřebné výdaje financoval.",
+        "cultural": "V parlamentní demokracii považuje za problém, když kritiku vlády nese hlavně občanská společnost a parlamentní opozice se málo ozývá. K právní úpravě protestů se v textu nevyjádřil."
+      }
+    ]
+  },
+  {
     "id": "david-vala",
     "name": "David Vala",
     "description": "Ošetřovatel v Zoo Praha. V rozhovoru se Světlanou Witowskou popsal každodenní práci s vombaty a luskouny.",
@@ -223,6 +272,28 @@
           "label": "Kontakty oddělení komunikace",
           "url": "https://md.gov.cz/Media/Kontakt-pro-media"
         }
+      }
+    ]
+  },
+  {
+    "id": "frantisek-miklosko",
+    "name": "František Mikloško",
+    "description": "Slovenský poslanec a jeden z aktérů listopadu 1989. V Interview Plus mluvil o významu výročí na Slovensku a o občanských protestech.",
+    "appearances": [
+      {
+        "date": "2026-11-17",
+        "show": "Interview Plus",
+        "url": "https://plus.rozhlas.cz/miklosko-cele-slovensko-je-dnes-v-pohybu-fico-nas-sjednotil-tim-ze-chtel-17-9656865",
+        "topic": "Výročí listopadu 1989 na Slovensku",
+        "institution": "kdh",
+        "affiliationRole": "Člen poslaneckého klubu",
+        "roleNote": "ČRo uvádí Mikloška jako opozičního poslance. Slovenská Národní rada jej v devátém volebním období řadí do klubu KDH. Hnutí Verejnosť proti násiliu připomíná ČRo v souvislosti s listopadem 1989.",
+        "professionalSource": {
+          "label": "Zařazení do klubu v devátém volebním období Národní rady SR",
+          "url": "https://www.nrsr.sk/web/Default.aspx?CisObdobia=9&PoslanecID=92&sid=poslanci%2Fposlanec"
+        },
+        "economic": "Připomněl příspěvky Evropské unie na obnovu slovenských škol a parků. V publikovaném rozhovoru nenavrhl změnu daní ani pravidel pro rozdělování dotací.",
+        "cultural": "Kritizoval zrušení pracovního volna 17. listopadu a ocenil, že si lidé výročí společně připomínají na veřejnosti. Vyjádřil se k významu tohoto konkrétního svátku."
       }
     ]
   },

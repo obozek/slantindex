@@ -18,5 +18,5 @@ const license = photo && licenses[photo.license];
   <figcaption><a href={photo.source}>{photo.credit}</a> · {license ? <a href={license}>{photo.license}</a> : photo.license === "Public domain" ? "Volné dílo" : photo.license} · {logo || photo.license === "Podmínky Evropského parlamentu" ? "převod do WebP" : "výřez"}</figcaption>
 </figure>}
 <style>
-figure{margin:0;width:min(10rem,38vw)}img{width:100%;height:10rem;object-fit:cover;object-position:center 25%;display:block;border-radius:.4rem;background:var(--wash)}.full img{height:auto;object-fit:contain}.logo img{object-fit:contain;padding:1rem;background:white}figcaption{font-size:.72rem;line-height:1.4;margin-top:.45rem;color:var(--muted)}
+figure{margin:0;width:min(10rem,38vw)}img{width:100%;height:10rem;object-fit:cover;object-position:center 25%;display:block;border-radius:.4rem;background:var(--wash)}.full img{height:auto;object-fit:contain}.logo img{object-fit:contain;padding:1rem;background:white}figcaption{overflow-wrap:anywhere;font-size:.72rem;line-height:1.4;margin-top:.45rem;color:var(--muted)}
 </style>

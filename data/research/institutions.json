@@ -640,6 +640,20 @@
         "date": "2026-11-29",
         "document": "ČRo Plus, vydání o identitě zakarpatských Rusínů",
         "url": "https://plus.rozhlas.cz/zakarpatsti-rusini-existuji-ale-ukrajinska-identita-uz-je-pro-ne-mnohem-silnejsi-9659493"
+      },
+      {
+        "axis": "economic",
+        "date": "2026-10-25",
+        "reason": "Vedení univerzity žádalo předvídatelné a dostatečné financování médií veřejné služby. Konkrétní výši poplatku ani celkové daňové zatížení v prohlášení neurčilo.",
+        "document": "Vyjádření vedení UK k financování veřejnoprávních médií",
+        "url": "https://cuni.cz/UK-16160.html"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-11-02",
+        "reason": "Univerzita podpořila právo studujících veřejně vyjádřit názor a zapojit se do protestu na podporu nezávislosti médií. Na 10. listopadu rektor přislíbil studujícím i vyučujícím volno z výuky.",
+        "document": "Prohlášení UK k listopadovým studentským protestům",
+        "url": "https://cuni.cz/UK-16174.html"
       }
     ]
   },
@@ -1439,6 +1453,37 @@
         "date": "2025-11-02",
         "document": "Priority po volbách 2025, vztahy s Ukrajinou",
         "url": "https://www.pctr.cz/2025/11/02/priority-ceske-zahranicni-bezpecnostni-a-obranne-politiky-po-volbach-2025/"
+      }
+    ]
+  },
+  {
+    "id": "kdh",
+    "name": "KDH",
+    "kind": "Slovenské politické hnutí",
+    "description": "Kresťanskodemokratické hnutie je slovenské křesťanskodemokratické hnutí s poslaneckým klubem v Národní radě SR. V Interview Plus vystoupil člen tohoto klubu František Mikloško.",
+    "about": "https://kdh.sk/",
+    "finding": "Při projednávání slovenského rozpočtu na rok 2027 hnutí zveřejnilo své výhrady k daňové politice vlády a k plánovanému schodku.",
+    "publication": "https://kdh.sk/rozpocet-sa-stal-sluzkou-hospodarskeho-diletantizmu/",
+    "example": {
+      "date": "2026-11-17",
+      "show": "Interview Plus",
+      "topic": "Výročí listopadu 1989 na Slovensku",
+      "url": "https://plus.rozhlas.cz/miklosko-cele-slovensko-je-dnes-v-pohybu-fico-nas-sjednotil-tim-ze-chtel-17-9656865"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-10-03",
+        "reason": "Hnutí kritizovalo odklad zrušení transakční daně a další zvyšování odvodů. Při snižování schodku požadovalo nejprve úspory na straně státu.",
+        "document": "Stanovisko KDH k návrhu rozpočtu na rok 2027",
+        "url": "https://kdh.sk/rozpocet-sa-stal-sluzkou-hospodarskeho-diletantizmu/"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-11-17",
+        "reason": "KDH při výročí listopadu 1989 hájilo možnost občanů veřejně se ozvat proti vládě. Odvolalo se na tuto svobodu při kritice obnovených mezivládních jednání s Ruskem.",
+        "document": "Prohlášení KDH k výročí 17. listopadu",
+        "url": "https://kdh.sk/na-sviatok-slobody-si-vlada-vybrala-moskvu-vyzyvame-ju-aby-s-ruskom-nespolupracovala-kym-neukonci-vojnu/"
       }
     ]
   }

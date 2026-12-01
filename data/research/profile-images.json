@@ -14,6 +14,16 @@
     "credit": "Jindřich Nosek (NoJin)",
     "license": "CC BY-SA 4.0"
   },
+  "david-klimes": {
+    "source": "https://commons.wikimedia.org/wiki/File:David_Klime%C5%A1_%282023%29.jpg",
+    "credit": "Odolena",
+    "license": "CC BY-SA 4.0"
+  },
+  "frantisek-miklosko": {
+    "source": "https://commons.wikimedia.org/wiki/File:Franti%C5%A1ek_Miklo%C5%A1ko_5660.jpg",
+    "credit": "Pelz",
+    "license": "CC BY-SA 3.0"
+  },
   "ivan-bartos": {
     "source": "https://commons.wikimedia.org/wiki/File:Ivan_Barto%C5%A1_16_December_2021.jpg",
     "credit": "ZEWLAK 2021 / Česká pirátská strana",
@@ -39,6 +49,11 @@
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Karel_Haas.jpg",
     "alt": "Karel Haas při tréninku orientačního běhu v roce 2021"
+  },
+  "kdh": {
+    "source": "https://commons.wikimedia.org/wiki/File:KDH_Logo.svg",
+    "credit": "Kresťanskodemokratické hnutie",
+    "license": "Public domain"
   },
   "klara-dostalova": {
     "source": "https://commons.wikimedia.org/wiki/File:1718282852630_20240611_DOSTALOVA_Klara_CZ_005.jpg",

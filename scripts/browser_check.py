@@ -356,6 +356,15 @@ def main():
                     expect(terms.locator("li").filter(has_text=" · repríza")).to_have_count(2)
                     page.locator('main a[href="/instituce/masarykova-univerzita/"]').click()
                     expect(page.get_by_role("link", name="Pavel Pospěch")).to_be_visible()
+                if not data["records"]["entity"] and any(slot["id"] == 21382876
+                        for episode in data["broadcasts"] for slot in episode["slots"]):
+                    page.goto(base + "/den/2026-11-17/#termin-21382876")
+                    row = page.locator("#termin-21382876")
+                    expect(row.locator('a[href^="/hoste/"]')).to_have_text(["František Mikloško"])
+                    row.get_by_role("link", name="KDH", exact=True).click()
+                    expect(page.get_by_role("heading", level=1)).to_have_text("KDH")
+                    expect(page.locator("figcaption a").first).to_have_text("Kresťanskodemokratické hnutie")
+                    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
                 sunday = data.get("additionalSchedules", {}).get("2026-11-29", {})
                 sunday_slots = {airing["id"] for airing in sunday.get("airings", [])}
                 if not data["records"]["entity"] and {21384139, 21384141}.issubset(sunday_slots):
