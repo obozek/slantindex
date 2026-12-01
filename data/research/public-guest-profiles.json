@@ -702,6 +702,34 @@
     }
   },
   {
+    "id": "libor-vondracek",
+    "name": "Libor Vondráček",
+    "description": "Předseda Svobodných a poslanec zvolený za SPD. V debatě po demonstraci na Letné vysvětloval, jak vláda podle něj komunikuje s veřejností.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-11-23",
+        "topic": "Komunikace vlády s veřejností po demonstraci na Letné",
+        "url": "https://plus.rozhlas.cz/co-zmeni-letna-vlada-komunikuje-permanentne-rika-vondracek-milion-chvilek-dialog-9658278",
+        "institution": "svobodni",
+        "affiliationRole": "Předseda",
+        "roleNote": "ČRo u Vondráčka uvádí členství ve Svobodných a volební příslušnost „za SPD“.",
+        "professionalSource": {
+          "label": "Uvedení hostů v programu ČRo",
+          "url": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/23/plus.json"
+        },
+        "economic": "V červnu 2026 kritizoval povinnost domácností a firem platit mediální poplatky bez ohledu na využívání služby. Výrok se týká konkrétní platby.",
+        "economicEvidence": {
+          "author": "Libor Vondráček",
+          "date": "2026-06-19",
+          "locator": "Vystoupení v pořadu 360 podle Svobodných",
+          "url": "https://svobodni.cz/video/libor-vondracek-v-360-koncesionarske-poplatky-jsou-skryta-dan-ne-ferovy-model/"
+        },
+        "cultural": "Právo demonstrantů veřejně prosazovat jejich témata označil za legitimní. Rozhodnutí, se kterými skupinami a jak často jednat, ponechává vládě."
+      }
+    ]
+  },
+  {
     "id": "lubomir-kopecek",
     "name": "Lubomír Kopeček",
     "description": "Politolog, který ve vysílání rozebíral protest na Letné a vyhlídky ODS po poklesu jejích preferencí.",
@@ -868,6 +896,23 @@
     }
   },
   {
+    "id": "mariana-novotna-nachtigallova",
+    "name": "Mariana Novotná Nachtigallová",
+    "description": "Místopředsedkyně Milionu chvilek pro demokracii. V debatě Pro a proti hájila výzvu spolku k veřejnému jednání s vládou.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-11-23",
+        "topic": "Komunikace vlády s veřejností po demonstraci na Letné",
+        "url": "https://plus.rozhlas.cz/co-zmeni-letna-vlada-komunikuje-permanentne-rika-vondracek-milion-chvilek-dialog-9658278",
+        "institution": "milion-chvilek",
+        "affiliationRole": "Místopředsedkyně",
+        "economic": "Požadovala stabilní a předvídatelné financování veřejnoprávních médií. Připouští několik způsobů financování a v článku neurčuje částku ani výši poplatku.",
+        "cultural": "Prosazovala pojistky redakční nezávislosti a soustavné veřejné projednávání změn s odborníky. Jako důvod uváděla zkušenost spolku s dosavadním jednáním vlády."
+      }
+    ]
+  },
+  {
     "id": "martin-kupec",
     "name": "Martin Kupec",
     "description": "Poslanec za ANO. V debatě obhajoval postup komise při výběru předsedy antimonopolního úřadu.",
@@ -1011,6 +1056,33 @@
         },
         "economic": "Výklad příčin příklonu k socialismu po hospodářských krizích nedokládá vlastní rozpočtový program historika.",
         "cultural": "Historik rozebírá vývoj přesvědčení osobností, o nichž pořad pojednává. Jejich ideály nelze připsat hostovi."
+      }
+    ]
+  },
+  {
+    "id": "mikulas-minar",
+    "name": "Mikuláš Minář",
+    "description": "Předseda spolku Milion chvilek pro demokracii. Po demonstraci na Letné v Interview Plus vysvětloval požadavky organizátorů vůči vládě.",
+    "appearances": [
+      {
+        "show": "Interview Plus",
+        "date": "2026-11-19",
+        "topic": "Požadavky organizátorů demonstrace na Letné",
+        "url": "https://plus.rozhlas.cz/babis-je-nejslabsi-premier-v-dejinach-chceme-aby-zemi-nenechal-napospas-spd-9657523",
+        "institution": "milion-chvilek",
+        "affiliationRole": "Předseda",
+        "professionalSource": {
+          "label": "Host a moderátorka podle karty Interview Plus",
+          "url": "https://www.mujrozhlas.cz/interview-plus/mikulas-minar-predseda-milionu-chvilek"
+        },
+        "economic": "Minář žádal přepracování návrhu na změnu financování České televize a Českého rozhlasu. Konkrétní výši příjmů médií ani celkových daní v článku nenavrhuje.",
+        "cultural": "Požadoval, aby nový návrh obsahoval pojistky nezávislosti veřejnoprávních médií a aby vláda jednala s občany.",
+        "culturalEvidence": {
+          "author": "Mikuláš Minář",
+          "date": "2026-11-19",
+          "locator": "Odpověď k návrhu na změnu financování médií",
+          "url": "https://plus.rozhlas.cz/babis-je-nejslabsi-premier-v-dejinach-chceme-aby-zemi-nenechal-napospas-spd-9657523"
+        }
       }
     ]
   },

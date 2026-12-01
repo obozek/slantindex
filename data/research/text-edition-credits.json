@@ -303,5 +303,23 @@
       "ntu"
     ],
     "bylineSource": "https://plus.rozhlas.cz/vule-vlady-snizovat-deficit-je-znat-ujistuje-namestek-mach-ekonom-jenze-9658840"
+  },
+  "https://plus.rozhlas.cz/babis-je-nejslabsi-premier-v-dejinach-chceme-aby-zemi-nenechal-napospas-spd-9657523": {
+    "presenter": "Pavlína Nečásková",
+    "presenterSource": "https://www.mujrozhlas.cz/interview-plus/mikulas-minar-predseda-milionu-chvilek",
+    "byline": [
+      "Pavlína Nečásková",
+      "ert"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/babis-je-nejslabsi-premier-v-dejinach-chceme-aby-zemi-nenechal-napospas-spd-9657523"
+  },
+  "https://plus.rozhlas.cz/co-zmeni-letna-vlada-komunikuje-permanentne-rika-vondracek-milion-chvilek-dialog-9658278": {
+    "presenter": "Lukáš Matoška",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/23/plus.json",
+    "byline": [
+      "Lukáš Matoška",
+      "aha"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/co-zmeni-letna-vlada-komunikuje-permanentne-rika-vondracek-milion-chvilek-dialog-9658278"
   }
 }

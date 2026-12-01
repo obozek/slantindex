@@ -320,7 +320,23 @@
       "show": "Pro a proti",
       "topic": "Požadavky demonstrace na Letné a komunikace vlády",
       "url": "https://plus.rozhlas.cz/co-zmeni-letna-vlada-komunikuje-permanentne-rika-vondracek-milion-chvilek-dialog-9658278"
-    }
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-10-04",
+        "reason": "Spolek žádá kandidáty o závazek odmítat zadlužování kvůli krátkodobé volební podpoře. V deklaraci neurčuje, které daně nebo výdaje by změnil.",
+        "document": "Deklarace 27 z 27, čtvrtý bod",
+        "url": "https://milionchvilek.cz/clanek/deklarace-27-z-27-rozhodovani-s-ohledem-na-budoucnost"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-11-15",
+        "reason": "Před demonstrací spolek žádal veřejné projednání změn a záruky nezávislosti České televize a Českého rozhlasu.",
+        "document": "Požadavky zveřejněné v den demonstrace",
+        "url": "https://milionchvilek.cz/clanek/proc-jdeme-na-letnou"
+      }
+    ]
   },
   {
     "id": "motoriste-sobe",
@@ -546,7 +562,23 @@
       "show": "Pro a proti",
       "topic": "Ústavní úprava celostátního referenda",
       "url": "https://plus.rozhlas.cz/nevybavuji-si-kdy-cesko-potrebovalo-referendum-zni-z-ods-obohacuje-demokracii-9656069"
-    }
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2025-03-09",
+        "reason": "Strana chce postupně zrušit daň z příjmů fyzických osob a omezit objem veřejného přerozdělování.",
+        "document": "Politický program, oddíl o zdanění práce",
+        "url": "https://svobodni.cz/politicky-program/"
+      },
+      {
+        "axis": "cultural",
+        "date": "2025-03-09",
+        "reason": "Strana chce změnit právní normy omezující svobodu projevu, shromažďování a přístup k informacím.",
+        "document": "Politický program, oddíl Občanské svobody",
+        "url": "https://svobodni.cz/politicky-program/"
+      }
+    ]
   },
   {
     "id": "top-09",

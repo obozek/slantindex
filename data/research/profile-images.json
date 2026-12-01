@@ -39,10 +39,20 @@
     "credit": "© European Union, 2024 – Source: European Parliament",
     "license": "Podmínky Evropského parlamentu"
   },
+  "libor-vondracek": {
+    "source": "https://commons.wikimedia.org/wiki/File:Libor_Vondr%C3%A1%C4%8Dek_v%C3%ADt%C4%9Bz_5._ro%C4%8Dn%C3%ADku_Riegrovy_ceny.jpg",
+    "credit": "JUDRdavid",
+    "license": "CC BY-SA 4.0"
+  },
   "lubomir-kopecek": {
     "source": "https://commons.wikimedia.org/wiki/File:Lubomir_Kopecek.jpg",
     "credit": "Luboš12",
     "license": "CC BY-SA 4.0"
+  },
+  "mariana-novotna-nachtigallova": {
+    "source": "https://commons.wikimedia.org/wiki/File:Mariana_Novotn%C3%A1_Nachtigallov%C3%A1_%282026%29_II.jpg",
+    "credit": "Jindřich Nosek (NoJin)",
+    "license": "CC BY 4.0"
   },
   "martin-kupka": {
     "source": "https://commons.wikimedia.org/wiki/File:Martin_Kupka_2022_portrait_crop.jpg",
@@ -62,6 +72,16 @@
   "michal-stehlik": {
     "source": "https://commons.wikimedia.org/wiki/File:Doc._PhDr._Michal_Stehl%C3%ADk%2C_Ph.D._%282021%29.jpg",
     "credit": "Jindřich Nosek (NoJin)",
+    "license": "CC BY-SA 4.0"
+  },
+  "mikulas-minar": {
+    "source": "https://commons.wikimedia.org/wiki/File:Mikul%C3%A1%C5%A1_Min%C3%A1%C5%99_%282019%29.jpg",
+    "credit": "Jindřich Nosek (NoJin)",
+    "license": "CC BY-SA 4.0"
+  },
+  "milion-chvilek": {
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_MilionChvilek_new.png",
+    "credit": "Milion chvilek, z. s.",
     "license": "CC BY-SA 4.0"
   },
   "ondrej-krutilek": {
@@ -93,6 +113,11 @@
     "source": "https://commons.wikimedia.org/wiki/File:Logo_STAROSTOV%C3%89.svg",
     "credit": "Bruex",
     "license": "CC0"
+  },
+  "svobodni": {
+    "source": "https://commons.wikimedia.org/wiki/File:Svobodn%C3%AD_logo_vertical.svg",
+    "credit": "Sparta.nek",
+    "license": "CC BY-SA 4.0"
   },
   "tatana-mala": {
     "source": "https://commons.wikimedia.org/wiki/File:Mala_tatana.jpg",
