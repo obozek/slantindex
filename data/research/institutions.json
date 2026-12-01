@@ -1298,5 +1298,36 @@
         "url": "https://md.gov.cz/Media/Media-a-tiskove-zpravy/Cesko-a-Spanelsko-chteji-posilit-evropske-investic"
       }
     ]
+  },
+  {
+    "id": "univerzita-hradec-kralove",
+    "name": "Univerzita Hradec Králové",
+    "kind": "Veřejná vysoká škola",
+    "description": "Na Filozofické fakultě Univerzity Hradec Králové působí katedra politologie. Z tohoto pracoviště pozval Český rozhlas do Ranního Plus Petru Vodovou.",
+    "about": "https://www.uhk.cz/cs/osoba/6140/petra-vodova",
+    "finding": "Univerzita se v plánu na roky 2026–2028 zavázala sledovat rovné příležitosti při přijímání zaměstnanců a zastoupení žen a mužů ve vedení.",
+    "publication": "https://www.uhk.cz/file/edee/univerzita-hradec-kralove/uhk/uredni-deska/vnitrni-predpisy-a-ridici-akty/ridici-akty/rektor/rady/plan-genderove-rovnosti-uhk-na-obdobi-2026-2028.pdf",
+    "example": {
+      "date": "2026-11-23",
+      "show": "Ranní Plus",
+      "topic": "Jak může ODS po volbách oslovit další voliče?",
+      "url": "https://plus.rozhlas.cz/co-pomuze-ods-zamerit-se-na-nevolice-i-pravy-stred-a-znovu-se-spojit-v-opozici-9658294"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "reason": "UHK plánuje prověřit rovnost odměňování na vlastních pracovištích. Tento závazek neurčuje její stanovisko k celkové výši daní nebo veřejných výdajů.",
+        "date": "2025-12-10",
+        "document": "Plán genderové rovnosti UHK na období 2026–2028",
+        "url": "https://www.uhk.cz/file/edee/univerzita-hradec-kralove/uhk/uredni-deska/vnitrni-predpisy-a-ridici-akty/ridici-akty/rektor/rady/plan-genderove-rovnosti-uhk-na-obdobi-2026-2028.pdf"
+      },
+      {
+        "axis": "cultural",
+        "reason": "Univerzita sleduje rovné příležitosti při náboru a povyšování. Plán popisuje pravidla uvnitř UHK. Závěr o postoji univerzity k právům občanů mimo vlastní pracoviště by vyžadoval další zdroj.",
+        "date": "2025-12-10",
+        "document": "Plán genderové rovnosti UHK na období 2026–2028",
+        "url": "https://www.uhk.cz/file/edee/univerzita-hradec-kralove/uhk/uredni-deska/vnitrni-predpisy-a-ridici-akty/ridici-akty/rektor/rady/plan-genderove-rovnosti-uhk-na-obdobi-2026-2028.pdf"
+      }
+    ]
   }
 ]

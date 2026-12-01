@@ -1,7 +1,7 @@
 ---
 import editions from "../../../data/research/text-edition-credits.json";
 import {guestsBySlot, institutions} from "../lib/profiles";
-interface Props {slot: number; source?: string | null; linkInstitutions?: boolean}
+interface Props {slot?: number; source?: string | null; linkInstitutions?: boolean}
 interface EditionCredits {
   presenter?: string;
   director?: string;
@@ -16,7 +16,7 @@ interface EditionCredits {
 }
 const rolesBySource: Record<string, EditionCredits> = editions;
 const roles = rolesBySource[Astro.props.source ?? ""];
-const credits = guestsBySlot.get(Astro.props.slot) ?? [];
+const credits = Astro.props.slot === undefined ? [] : guestsBySlot.get(Astro.props.slot) ?? [];
 const additionalGuests = roles?.additionalGuests ?? [];
 const sharedByline = roles?.presenter && roles.byline?.length === 1 &&
   roles.byline[0] === roles.presenter &&

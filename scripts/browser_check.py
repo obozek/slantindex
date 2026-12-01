@@ -313,6 +313,17 @@ def main():
                         expect(group.locator('a[href^="/hoste/"]')).to_have_count(1)
                         group.locator('a[href^="/den/"]').click()
                         expect(page.locator(f"#cast-{block}:target")).to_be_visible()
+                if not data["records"]["entity"] and any(clip["slotId"] == 21383484 for clip in data["excerpts"]):
+                    page.goto(base + "/den/2026-11-23/#cast-21383484")
+                    block = page.locator("#cast-21383484")
+                    expect(block.locator('a[href^="/hoste/"]')).to_have_text(["Martin Kupka", "Petra Vodová", "Radim Ivan"])
+                    block.get_by_role("link", name="Petra Vodová").click()
+                    expect(page.locator('main a[href^="/instituce/"]')).to_have_attribute("href", "/instituce/univerzita-hradec-kralove/")
+                    expect(page.get_by_text("Bez schváleného skóre", exact=True)).to_have_count(2)
+                    page.get_by_role("link", name="Doložená část pořadu").click()
+                    panel = page.locator("details:target")
+                    expect(panel).to_contain_text("Hosté jednotlivých rozhovorů")
+                    expect(panel).to_contain_text("Podpis článku ČRo: Martina Mašková, ntu.")
                 sunday = data.get("additionalSchedules", {}).get("2026-11-29", {})
                 sunday_slots = {airing["id"] for airing in sunday.get("airings", [])}
                 if not data["records"]["entity"] and {21384139, 21384141}.issubset(sunday_slots):

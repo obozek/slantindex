@@ -828,6 +828,41 @@
     }
   },
   {
+    "id": "martin-kupka",
+    "name": "Martin Kupka",
+    "description": "Předseda Občanské demokratické strany. V Ranním Plus vystoupil k dalšímu směřování ODS po volbách.",
+    "appearances": [
+      {
+        "date": "2026-11-23",
+        "show": "Ranní Plus",
+        "topic": "Jak může ODS po volbách oslovit další voliče?",
+        "url": "https://plus.rozhlas.cz/co-pomuze-ods-zamerit-se-na-nevolice-i-pravy-stred-a-znovu-se-spojit-v-opozici-9658294",
+        "institution": "ods",
+        "affiliationRole": "Předseda",
+        "professionalSource": {
+          "label": "Výsledek volby předsedy ODS",
+          "url": "https://www.ods.cz/kongres/2026/volba-predsedy"
+        },
+        "economic": "V lednu 2026 navrhl nižší zdanění práce. Z výroku nelze určit, jak by se změnil celkový výběr daní.",
+        "economicEvidence": {
+          "author": "Martin Kupka",
+          "date": "2026-01-23",
+          "url": "https://www.ods.cz/kongres/2026/projevy-a-vystoupeni/clanek/28005-cnn-prima-news-novy-sef-ods-martin-kupka-odmitl-vladu-s-ano-a-slibil-danovou-reformu",
+          "locator": "Rozhovor pro CNN Prima News zveřejněný ODS",
+          "quote": "snížení celkového daňového zatížení práce"
+        },
+        "cultural": "V listopadu 2025 jako místopředseda ODS považoval tehdejší úpravu práv stejnopohlavních párů za dostatečnou. V listopadovém vydání Ranního Plus z roku 2026 ČRo jeho stanovisko k této otázce neuvádí.",
+        "culturalEvidence": {
+          "author": "Martin Kupka",
+          "date": "2025-11-13",
+          "url": "https://www.ods.cz/clanek/27756-martin-kupka-pro-cnn-prima-news-chci-ostre-rezanou-ods-ktera-ale-bude-schopna-dobrymi-praktickymi-resenimi-pro-bezne-situace-oslovit-mnohem-sirsi-skupiny-lidi",
+          "locator": "Odpověď na otázku o manželství pro všechny",
+          "quote": "A co se týče manželství pro všechny, tak tam jsme se už dneska dobrali k tomu podstatnému."
+        }
+      }
+    ]
+  },
+  {
     "id": "michael-romancov",
     "name": "Michael Romancov",
     "description": "Politický geograf. ČRo ho uvedl mezi účastníky nedělního poledního vydání Hlavních zpráv.",
@@ -1244,6 +1279,69 @@
           "label": "Jmenování na ministerstvu financí"
         },
         "roleNote": "ČRo u jména uvádí SPD. V rozhovoru Mach popisuje práci ministerstva ve funkci náměstka."
+      }
+    ]
+  },
+  {
+    "id": "petra-vodova",
+    "name": "Petra Vodová",
+    "aliases": [
+      "Petra Svačinová"
+    ],
+    "description": "Politoložka z Filozofické fakulty Univerzity Hradec Králové. V Ranním Plus vysvětlovala, které skupiny voličů může ODS oslovit.",
+    "portraitNote": {
+      "text": "Oprávnění k převzetí portrétu zatím chybí.",
+      "label": "Profesní profil Petry Vodové na UHK",
+      "url": "https://www.uhk.cz/cs/osoba/6140/petra-vodova"
+    },
+    "appearances": [
+      {
+        "date": "2026-11-23",
+        "show": "Ranní Plus",
+        "topic": "Jak může ODS po volbách oslovit další voliče?",
+        "url": "https://plus.rozhlas.cz/co-pomuze-ods-zamerit-se-na-nevolice-i-pravy-stred-a-znovu-se-spojit-v-opozici-9658294",
+        "institution": "univerzita-hradec-kralove",
+        "workplace": "Katedra politologie Filozofické fakulty UHK",
+        "professionalSource": {
+          "label": "Pracoviště podle Univerzity Hradec Králové",
+          "url": "https://www.uhk.cz/cs/osoba/6140/petra-vodova"
+        },
+        "roleNote": "Vodová hodnotila strategii ODS jako odbornice. ČRo jí nepřipisuje stanovisko jménem univerzity.",
+        "economic": "U návratu karenční doby a odmítání eura odhaduje odezvu voličů ODS. Vlastní preferenci v těchto otázkách v rozhovoru nevyjadřuje.",
+        "cultural": "Hodnotí, koho může ODS oslovit a s kým může spolupracovat v opozici. Na otázku týkající se jejího vlastního postoje k osobním právům text odpověď nedává."
+      }
+    ]
+  },
+  {
+    "id": "radim-ivan",
+    "name": "Radim Ivan",
+    "description": "Člen ODS, v lednu 2026 kandidoval na předsedu strany proti Martinu Kupkovi. V Ranním Plus mluvil o potřebě změn v systému pojištění.",
+    "portraitNote": {
+      "text": "Oprávnění k převzetí portrétu zatím chybí.",
+      "label": "Profil Radima Ivana na webu ODS",
+      "url": "https://www.ods.cz/profil/10182-radim-ivan"
+    },
+    "appearances": [
+      {
+        "date": "2026-11-23",
+        "show": "Ranní Plus",
+        "topic": "Jak může ODS po volbách oslovit další voliče?",
+        "url": "https://plus.rozhlas.cz/co-pomuze-ods-zamerit-se-na-nevolice-i-pravy-stred-a-znovu-se-spojit-v-opozici-9658294",
+        "institution": "ods",
+        "affiliationRole": "Člen",
+        "professionalSource": {
+          "label": "Kandidáti a výsledek lednové volby předsedy ODS",
+          "url": "https://www.ods.cz/kongres/2026/volba-predsedy"
+        },
+        "economic": "V nominačním projevu hájil dodržení slibu nezvyšovat daně. Podle ČRo v listopadu požadoval změny sociálního, důchodového a zdravotního pojištění. Jejich dopad na celkové zatížení v textu vyčíslen není.",
+        "economicEvidence": {
+          "author": "Radim Ivan",
+          "date": "2026-01-17",
+          "url": "https://www.ods.cz/profil/10182-radim-ivan/clanek/27928-nominacni-projev-radima-ivana-pred-volbou-predsedy-ods",
+          "locator": "Nominační projev na kongresu ODS",
+          "quote": "Když říkáme, že nebudeme zvyšovat daně, tak je prostě nemůžeme zvýšit."
+        },
+        "cultural": "ČRo připisuje Ivanovi návrh reformovat pojištění. K osobním svobodám ani k rozsahu práv jednotlivce od něj článek žádný výrok neuvádí."
       }
     ]
   },

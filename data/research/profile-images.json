@@ -39,6 +39,11 @@
     "credit": "Luboš12",
     "license": "CC BY-SA 4.0"
   },
+  "martin-kupka": {
+    "source": "https://commons.wikimedia.org/wiki/File:Martin_Kupka_2022_portrait_crop.jpg",
+    "credit": "David Sedlecký",
+    "license": "CC BY-SA 4.0"
+  },
   "michael-romancov": {
     "source": "https://commons.wikimedia.org/wiki/File:Michael_Romancov_%282017%29.jpg",
     "credit": "Jindřich Nosek (NoJin)",
@@ -93,6 +98,11 @@
     "source": "https://commons.wikimedia.org/wiki/File:Logo_of_the_TOP_09_%282021%29.svg",
     "credit": "TOP 09",
     "license": "Public domain"
+  },
+  "univerzita-hradec-kralove": {
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_UHK.png",
+    "credit": "Jiří Toman",
+    "license": "CC BY-SA 4.0"
   },
   "univerzita-karlova": {
     "source": "https://commons.wikimedia.org/wiki/File:Charles-University-symbol-4.svg",

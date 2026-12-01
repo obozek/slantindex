@@ -80,8 +80,9 @@ const episodeId = (ep: typeof data.broadcasts[number]) => "dil-" + ep.slots[0].i
   {people.filter(row => row.blockId === block.id).map(({guest}) =>
     <> · <a href={"/hoste/" + guest.id + "/"}>{guest.name}</a></>)}
 </li>)}</ul>}
-{ungrouped.length > 0 && <p>Hosté rozhovoru: {ungrouped.map(({guest}, i) =>
+{ungrouped.length > 0 && <p>{clip.segments.some(segment => segment.kind === "sequential_interview") ? "Hosté jednotlivých rozhovorů: " : "Hosté rozhovoru: "}{ungrouped.map(({guest}, i) =>
   <>{i > 0 && " · "}<a href={"/hoste/" + guest.id + "/"}>{guest.name}</a></>)}</p>}
+<GuestLinks source={clip.source}/>
 <p><a href={clip.source}>Archivní klip ČRo</a> · <a href={clip.schedule}>Denní program</a> · <a href={clip.aircheck.url}>Hodinový záznam</a></p>
 <ol>{clip.segments.map(s => <li>{segmentNames[s.kind]} · {cueTime(s.coreSeconds)} · <a href={clip.audio.url + "#t=" + s.intro.join(",")}>Představení {cueTime(s.intro[0])}</a> · <a href={clip.audio.url + "#t=" + s.exit.join(",")}>Rozloučení {cueTime(s.exit[0])}</a>{!!s.aircheckWindows?.length && <> · <a href={(s.aircheck ?? clip.aircheck).url + "#t=" + s.aircheckWindows[0][0]}>Hodina {stationHour.format(new Date(s.aircheck?.start ?? clip.start))} h · od {cueTime(s.aircheckWindows[0][0])}</a></>}</li>)}</ol>
 </details>; })}</section>}
