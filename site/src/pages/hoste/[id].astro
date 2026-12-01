@@ -1,8 +1,11 @@
 ---
+import GuestAffiliations from "../../components/GuestAffiliations.astro";
 import Layout from "../../components/Layout.astro";
 import ProfileImage from "../../components/ProfileImage.astro";
 import Dial from "../../components/Dial.astro";
 import {guests, institutions, photos} from "../../lib/profiles";
+import {institutionAssessment as assessmentForSubject} from "../../lib/institutions";
+import {signed} from "../../lib/data";
 import {pragueDay} from "../../lib/days";
 import {axes,axisName,dateText,timeText} from "../../lib/data";
 export const getStaticPaths = () => guests.map(person => ({params:{id:person.id},props:{person}}));
@@ -13,6 +16,8 @@ const {person} = Astro.props;
 <header class="profile-heading"><div><h1>{person.name}</h1><p class="lead">{person.description}</p>
 {!photos[person.id] && person.portraitNote && <p>{person.portraitNote.text} {person.portraitNote.url && <a href={person.portraitNote.url}>{person.portraitNote.label ?? "Podmínky fotobanky"}</a>}</p>}</div>
 <ProfileImage id={person.id} name={person.name}/></header>
+<section aria-labelledby="instituce-hosta"><h2 id="instituce-hosta">Vazby na instituce</h2>
+<GuestAffiliations guest={person.id}/></section>
 <section><h2>Doložená vystoupení</h2>{person.appearances.map(a => <article>
 <p class="kicker">{a.show} · {dateText(a.date)}</p><h3><a href={a.url}>{a.topic} ↗</a></h3>
 {a.institution ? <p>{a.affiliationRole ? a.affiliationRole + ": " : a.workplace ? "Pracoviště v době vysílání: " : "ČRo uvádí hosta za "}<a href={"/instituce/"+a.institution+"/"}>{a.workplace ?? institutions.find(i=>i.id===a.institution)?.name}</a>.</p> : null}
@@ -24,13 +29,16 @@ const {person} = Astro.props;
 {a.slots.length > 0 && <ul aria-label="Termíny v programu ČRo">{a.slots.map(slot =>
   <li><a href={"/den/" + pragueDay(slot.start) + "/#termin-" + slot.id}>{timeText(slot.start)}</a> · {slot.repeat ? "repríza" : "v programu bez označení reprízy"}</li>)}</ul>}
 </article>)}</section>
-<section><h2>Zařazení na osách</h2><div class="profile-axes">{axes.map(axis=><article>
-<div class="axis-heading"><Dial compact axis={axis} value={null} id={person.id+"-"+axis}/><div>
-<h3>{axisName[axis]}</h3><small>Bez schváleného skóre</small></div></div>
+<section><h2>Zařazení na osách</h2><div class="profile-axes">{axes.map(axis => {
+  const personal = assessmentForSubject(person.id, axis);
+  return <article>
+<div class="axis-heading"><Dial compact axis={axis} value={personal?.[1].score ?? null} id={person.id+"-"+axis}/><div>
+<h3>{axisName[axis]}</h3><small>{personal ? <a href={"/posudek/" + personal[0] + "/"}>Osobní skóre {signed(personal[1].score)}</a> : "Bez schváleného skóre"}</small></div></div>
 {person.appearances.map(a => {
   const evidence = axis === "cultural" ? a.culturalEvidence : a.economicEvidence;
   return <><p>{a[axis]}</p>{evidence
     ? <p>{evidence.quote && <><q>{evidence.quote}</q> — {evidence.author}. </>}<a href={evidence.url}>{evidence.locator}</a> · {dateText(evidence.date)}</p>
     : <a href={a.url}>{a.show} · {dateText(a.date)}</a>}</>;
-})}</article>)}</div></section>
+})}</article>;
+})}</div></section>
 </div></Layout>

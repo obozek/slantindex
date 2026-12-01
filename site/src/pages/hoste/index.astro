@@ -1,5 +1,6 @@
 ---
 import ProfileDirectorySearch from "../../components/ProfileDirectorySearch.astro";
+import GuestAffiliations from "../../components/GuestAffiliations.astro";
 import Layout from "../../components/Layout.astro";
 import {data, entityUrl} from "../../lib/data";
 import {guests, institutions, photos} from "../../lib/profiles";
@@ -13,7 +14,7 @@ const people = Object.values(data.records.entity).filter(person => person.type =
   [...(person.aliases ?? []), a.show, a.workplace, institutions.find(i => i.id === a.otherAffiliation?.institution)?.name, institutions.find(i => i.id === a.institution)?.name].filter(Boolean).join(" ")
 ).join(" ")}><a href={"/hoste/"+person.id+"/"}>
 {photos[person.id] && <img src={"/profily/"+person.id+".webp"} alt="" width="52" height="60"/>}
-<span><b>{person.name}</b><small>{person.appearances[0].show}</small></span></a></li>)}
+<span><b>{person.name}</b><small>{person.appearances[0].show}</small></span></a><GuestAffiliations guest={person.id} compact/></li>)}
 {people.map(person => <li><a href={entityUrl(person.id)}>{person.name}</a></li>)}</ul>
 {!guests.length && !people.length && <p>Pro toto období zatím nejsou zveřejněny profily hostů.</p>}
 </div></Layout>

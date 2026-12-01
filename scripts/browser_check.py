@@ -217,6 +217,7 @@ def main():
                     rows = page.locator("#guest-list li:visible")
                     expect(rows).to_have_count(1)
                     expect(rows.first).to_contain_text("Pavel Váňa")
+                    expect(rows.first.get_by_role("link", name="Univerzita Karlova")).to_be_visible()
                     query.fill("")
                 if page.locator(".profile-list img").count():
                     page.locator(".profile-list a").filter(has=page.locator("img")).first.click()
@@ -286,7 +287,7 @@ def main():
                     row = page.locator("#termin-21384078")
                     expect(row.locator('a[href^="/hoste/"]')).to_have_text(["Anna Abramchuk", "Anna Datiashvili", "Maja Penčić"])
                     row.get_by_role("link", name="Anna Abramchuk", exact=True).click()
-                    page.get_by_role("link", name="Asociace MOST UA-CZ", exact=True).click()
+                    page.get_by_role("region", name="Vazby na instituce").get_by_role("link", name="Asociace MOST UA-CZ", exact=True).click()
                     expect(page.get_by_role("heading", level=1)).to_have_text("Asociace MOST UA-CZ")
                     expect(page.get_by_role("link", name="Anna Abramchuk", exact=True)).to_be_visible()
                 if not data["records"]["entity"] and any(clip["slotId"] == 21383715 for clip in data["excerpts"]):
@@ -322,7 +323,7 @@ def main():
                     card = block.get_by_role("link", name="Karta ČRo")
                     expect(card).to_have_attribute("href", re.compile(r"^https://plus\.rozhlas\.cz/.*-9658294$"))
                     block.get_by_role("link", name="Petra Vodová").click()
-                    expect(page.locator('main a[href^="/instituce/"]')).to_have_attribute("href", "/instituce/univerzita-hradec-kralove/")
+                    expect(page.get_by_role("region", name="Vazby na instituce").get_by_role("link").first).to_have_attribute("href", "/instituce/univerzita-hradec-kralove/")
                     expect(page.get_by_text("Bez schváleného skóre", exact=True)).to_have_count(2)
                     page.get_by_role("link", name="Doložená část pořadu").click()
                     panel = page.locator("details:target")
@@ -354,7 +355,7 @@ def main():
                     row.get_by_role("link", name="Pavel Pospěch").click()
                     terms = page.get_by_role("list", name="Termíny v programu ČRo")
                     expect(terms.locator("li").filter(has_text=" · repríza")).to_have_count(2)
-                    page.locator('main a[href="/instituce/masarykova-univerzita/"]').click()
+                    page.get_by_role("region", name="Vazby na instituce").locator('a[href="/instituce/masarykova-univerzita/"]').click()
                     expect(page.get_by_role("link", name="Pavel Pospěch")).to_be_visible()
                 if not data["records"]["entity"] and any(slot["id"] == 21382876
                         for episode in data["broadcasts"] for slot in episode["slots"]):

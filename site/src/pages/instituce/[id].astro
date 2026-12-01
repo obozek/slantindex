@@ -29,8 +29,9 @@ const participants = guestsAtInstitution(item.id);
   </div>;
 })}</section>
 {profile && <section><h2>Činnost a zdroje</h2><p>{profile.finding} <a href={profile.publication}>Původní podklad ↗</a></p></section>}
+{participants.length > 0 && <section><h2>Hosté s doloženou vazbou</h2>
+{participants.map(person=><p><a href={"/hoste/"+person.id+"/"}>{person.name}</a></p>)}</section>}
 <section><h2>Ve vysílání</h2>{profile && <p>{profile.example.show} · {dateText(profile.example.date)}<br/><a href={profile.example.url}>{profile.example.topic} ↗</a></p>}
-{participants.map(person=><p><a href={"/hoste/"+person.id+"/"}>{person.name}</a></p>)}
 {broadcasts && <a href={"/porady/#org-"+anchor(item.name)}>Spárované díly: {broadcasts.episodes.length} · Termíny v programu: {broadcasts.slots}</a>}
 {profile?.verification && <p>{profile.verification.text} <a href={profile.verification.source}>Porovnání a zdrojové nahrávky ↗</a></p>}
 </section></div></Layout>

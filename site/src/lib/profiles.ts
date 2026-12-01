@@ -1,3 +1,4 @@
+import affiliationFacts from "../../../data/research/guest-affiliations.json";
 import pictures from "../../../data/research/profile-images.json";
 import guestProfiles from "../../../data/research/public-guest-profiles.json";
 import {data} from "./data";
@@ -78,9 +79,48 @@ if (new Set(institutions.map(item => item.id)).size !== institutions.length) {
 }
 export const institutionByName = new Map(institutions.map(item => [item.name, item]));
 
+const institutionById = new Map(institutions.map(item => [item.id, item]));
+type Affiliation = {
+  institution: (typeof institutions)[number];
+  role: string;
+  source: string;
+  label: string;
+  date: string;
+  fromAppearance: boolean;
+};
+
+function affiliationsFor(guest: (typeof guests)[number]) {
+  const links: Affiliation[] = [];
+  function add(id: string, detail: Omit<Affiliation, "institution">) {
+    const institution = institutionById.get(id);
+    if (!institution) throw new Error("Missing institution profile: " + id);
+    links.push({institution, ...detail});
+  }
+  for (const fact of affiliationFacts.filter(row => row.guest === guest.id)) {
+    add(fact.institution, {role: fact.role, date: fact.checked, source: fact.source,
+      label: fact.label, fromAppearance: false});
+  }
+  for (const a of [...guest.appearances].sort((a, b) => b.date.localeCompare(a.date))) {
+    const evidence = {source: a.url, label: a.show, date: a.date, fromAppearance: true};
+    if (a.institution) {
+      const role = a.affiliationRole ?? (a.workplace ? "Pracoviště" : "Zastoupení ve vysílání");
+      add(a.institution, {...evidence, role});
+    }
+    if (a.otherAffiliation) add(a.otherAffiliation.institution, {...evidence, role: a.otherAffiliation.role});
+  }
+  // Keep the latest dated credit for each distinct role in the overview.
+  const groups = Map.groupBy(links, link => link.institution.id);
+  return Array.from(groups.values(), group => ({
+    institution: group[0].institution,
+    roles: group.filter((link, index) => group.findIndex(other =>
+      other.role === link.role && other.fromAppearance === link.fromAppearance) === index)
+  }));
+}
+
+export const guestAffiliations = new Map(guests.map(guest => [guest.id, affiliationsFor(guest)]));
+
 export function guestsAtInstitution(id: string) {
-  return guests.filter(person => person.appearances.some(appearance =>
-    appearance.institution === id || appearance.otherAffiliation?.institution === id));
+  return guests.filter(person => guestAffiliations.get(person.id)?.some(link => link.institution.id === id));
 }
 
 const guestSlots = guests.flatMap(guest => guest.appearances.flatMap(appearance =>

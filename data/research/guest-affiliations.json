@@ -1,0 +1,34 @@
+[
+  {
+    "guest": "danuse-nerudova",
+    "institution": "stan",
+    "role": "Vstup do hnutí v červnu 2024",
+    "checked": "2026-12-01",
+    "source": "https://sbirka.nssoud.cz/cz/volby-do-evropskeho-parlamentu-zmena-udaju-na-hlasovacich-listcich-spravnost-udaju-o-kandidatech-soucinnost-volebni-strany.p4925.html",
+    "label": "Nejvyšší správní soud – rozhodnutí, bod 25"
+  },
+  {
+    "guest": "jan-jakob",
+    "institution": "top-09",
+    "role": "Předseda poslaneckého klubu",
+    "checked": "2026-12-01",
+    "source": "https://www.psp.cz/sqw/detail.sqw?id=6687&s=1",
+    "label": "Poslanecká sněmovna – seznam činností"
+  },
+  {
+    "guest": "michaela-sebelova",
+    "institution": "stan",
+    "role": "Místopředsedkyně hnutí",
+    "checked": "2026-12-01",
+    "source": "https://www.starostove.cz/persons/michaela-sebelova",
+    "label": "STAN – profil místopředsedkyně"
+  },
+  {
+    "guest": "michal-stehlik",
+    "institution": "univerzita-karlova",
+    "role": "Profesor na Ústavu českých dějin FF UK",
+    "checked": "2026-12-01",
+    "source": "https://ucd.ff.cuni.cz/o-ustavu/lide/akademicti-pracovnici/michal-stehlik/",
+    "label": "Filozofická fakulta UK – odborný profil"
+  }
+]
