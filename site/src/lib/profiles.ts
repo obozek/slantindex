@@ -12,6 +12,7 @@ const byRecording = Map.groupBy(airings, airing => airing.recording);
 function appearanceSlots(appearance: Appearance) {
   const matchesSource = (row: {show: string; creditSource?: string | null}, source: string) =>
     row.show === appearance.show && (row.creditSource === appearance.url || source === appearance.url || source === appearance.archiveUrl);
+  if (appearance.exactSlotUnknown) return [];
   const episode = data.broadcasts.find(ep => ep.date === appearance.date && matchesSource(ep, ep.source));
   // A separately archived day has the matched transmission but no episode table.
   const first = airings.find(slot => !slot.repeat && pragueDay(slot.start) === appearance.date &&
@@ -29,7 +30,9 @@ const namedRelease = Object.keys(data.records.entity).length > 0;
 export const guests = data.mode === "observed" && !namedRelease
   ? guestProfiles.map(guest => ({...guest, appearances: guest.appearances
       .map(appearance => ({...appearance, slots: appearanceSlots(appearance)}))
-      .filter(a => (data.first <= a.date && a.date <= data.last) || a.slots.length > 0)
+      .filter(a => a.exactSlotUnknown
+        ? dayPackets.some(day => day.date === a.date && day.entries?.some(slot => slot.title === a.show))
+        : (data.first <= a.date && a.date <= data.last) || a.slots.length > 0)
     })).filter(guest => guest.appearances.length > 0)
   : [];
 

@@ -1174,5 +1174,67 @@
         "url": "https://www.fassatiartfestival.com/wp-content/uploads/2025/06/FAF-pruvodce-vecerem-cerven-25-na-web.pdf#page=17"
       }
     ]
+  },
+  {
+    "id": "ceska-skola-v-jiznim-spanelsku",
+    "name": "Česká škola v jižním Španělsku",
+    "kind": "Krajanská škola",
+    "about": "https://mzv.gov.cz/jnp/cz/encyklopedie_statu/evropa/spanelsko/krajane/-mzv-publish-cz-zahranicni_vztahy-krajane-krajane_ve_svete-adresare-spanelsko_adresar_krajanskych_spolku.html",
+    "description": "Škola v Torrevieji vyučuje děti v češtině. V Murcii nabízí víkendovou výuku pro děti z dvojjazyčných rodin.",
+    "publication": "https://cesky.radio.cz/kousek-ceska-na-spanelskem-pobrezi-skola-v-torrevieje-odkud-deti-nechteji-domu-8883575",
+    "finding": "Zakladatelka v dubnu popsala také možnost krátkodobé docházky pro děti českých rodin pobývajících ve Španělsku.",
+    "example": {
+      "date": "2026-11-30",
+      "show": "Ranní Plus",
+      "topic": "Jak sledovali španělské volby obyvatelé Torrevieji?",
+      "url": "https://plus.rozhlas.cz/spanelsko-bylo-z-voleb-nervozni-tematy-byly-bytova-krize-a-migrace-popisuje-9659917"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "reason": "Popis provozu školy nedokládá návrh na výši daní nebo přerozdělování.",
+        "date": "2026-04-15",
+        "document": "Rozhovor se zakladateli",
+        "url": "https://cesky.radio.cz/kousek-ceska-na-spanelskem-pobrezi-skola-v-torrevieje-odkud-deti-nechteji-domu-8883575"
+      },
+      {
+        "axis": "cultural",
+        "reason": "Výuka češtiny v zahraničí dokládá vzdělávací činnost. V rozhovoru chybí požadavek školy na změnu občanských práv.",
+        "date": "2026-04-15",
+        "document": "Rozhovor se zakladateli",
+        "url": "https://cesky.radio.cz/kousek-ceska-na-spanelskem-pobrezi-skola-v-torrevieje-odkud-deti-nechteji-domu-8883575"
+      }
+    ]
+  },
+  {
+    "id": "krajansky-spolek-cechu-a-slovaku-v-torrevieje",
+    "name": "Krajanský spolek Čechů a Slováků v Torrevieji",
+    "kind": "Krajanský spolek",
+    "about": "https://mzv.gov.cz/jnp/cz/encyklopedie_statu/evropa/spanelsko/krajane/-mzv-publish-cz-zahranicni_vztahy-krajane-krajane_ve_svete-adresare-spanelsko_adresar_krajanskych_spolku.html",
+    "description": "Spolek je zřizovatelem české školy v Torrevieji a organizuje společné akce pro krajany.",
+    "publication": "https://cesky.radio.cz/kousek-ceska-na-spanelskem-pobrezi-skola-v-torrevieje-odkud-deti-nechteji-domu-8883575",
+    "finding": "Zakladatelé v dubnovém rozhovoru popsali ochotnické divadlo a oslavy svátků pro místní krajanskou komunitu.",
+    "example": {
+      "date": "2026-11-30",
+      "show": "Ranní Plus",
+      "topic": "Jak sledovali španělské volby obyvatelé Torrevieji?",
+      "url": "https://plus.rozhlas.cz/spanelsko-bylo-z-voleb-nervozni-tematy-byly-bytova-krize-a-migrace-popisuje-9659917"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "reason": "Činnost zřizovatele školy nedokládá návrh spolku na změnu veřejných výdajů.",
+        "date": "2026-04-15",
+        "document": "Rozhovor se zakladateli",
+        "url": "https://cesky.radio.cz/kousek-ceska-na-spanelskem-pobrezi-skola-v-torrevieje-odkud-deti-nechteji-domu-8883575"
+      },
+      {
+        "axis": "cultural",
+        "reason": "Pořádání masopustu a divadelních představení dokládá kulturní činnost. Z podkladu nelze určit postoj spolku k právní úpravě osobních svobod.",
+        "date": "2026-04-15",
+        "document": "Rozhovor se zakladateli",
+        "url": "https://cesky.radio.cz/kousek-ceska-na-spanelskem-pobrezi-skola-v-torrevieje-odkud-deti-nechteji-domu-8883575"
+      }
+    ]
   }
 ]

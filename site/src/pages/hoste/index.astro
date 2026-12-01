@@ -10,7 +10,7 @@ const people = Object.values(data.records.entity).filter(person => person.type =
 <p class="lead">Kdo vystoupil na ČRo Plus, v jaké roli a ve kterém pořadu.</p>
 {(guests.length > 0 || people.length > 0) && <ProfileDirectorySearch id="guest-query" label="Vyhledat hosta" countLabel="Nalezení hosté" list="guest-list"/>}
 <ul id="guest-list" class="profile-list">{guests.map(person => <li data-keywords={person.appearances.map(a =>
-  [a.show, a.workplace, institutions.find(i => i.id === a.institution)?.name].filter(Boolean).join(" ")
+  [...(person.aliases ?? []), a.show, a.workplace, institutions.find(i => i.id === a.otherAffiliation?.institution)?.name, institutions.find(i => i.id === a.institution)?.name].filter(Boolean).join(" ")
 ).join(" ")}><a href={"/hoste/"+person.id+"/"}>
 {photos[person.id] && <img src={"/profily/"+person.id+".webp"} alt="" width="52" height="60"/>}
 <span><b>{person.name}</b><small>{person.appearances[0].show}</small></span></a></li>)}

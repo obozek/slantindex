@@ -1,4 +1,5 @@
 ---
+import {guests} from "../../lib/profiles";
 import GuestLinks from "../../components/GuestLinks.astro";
 import Layout from "../../components/Layout.astro";
 import { dateText, number, timeText } from "../../lib/data";
@@ -10,6 +11,9 @@ export function getStaticPaths() {
 const { packet } = Astro.props;
 const day = packet.schedule;
 const showRecordings = !packet.outsideWindow || packet.airings.length > 0;
+const untimedGuests = guests.flatMap(guest => guest.appearances
+  .filter(a => a.exactSlotUnknown && a.date === day.date)
+  .map(appearance => ({guest, appearance})));
 const matched = new Set(packet.airings.map(slot => slot.id));
 const evidence = [
   ...packet.excerpts.flatMap(clip => Array.from(new Set(clip.segments.map(s => s.aircheck?.slotId ?? clip.slotId)), id =>
@@ -30,6 +34,13 @@ const clock = new Intl.DateTimeFormat("cs-CZ", {timeZone: "Europe/Prague", hour:
     : "Pro tento den chybí uložený denní program."}</p>
   <p>{day.source && <><a href={day.source}>Původní denní program ČRo ↗</a> · </>}
     <a href={"/den/" + day.date + ".json"}>Denní data v JSON</a></p>
+  {untimedGuests.length > 0 && <section id="hoste-bez-casu">
+    <h2>Hosté bez ověřeného času vysílání</h2>
+    <ul>{untimedGuests.map(({guest, appearance}) => <li>
+      <a href={"/hoste/" + guest.id + "/"}>{guest.name}</a> · {appearance.show}<br/>
+      <a href={appearance.url}>{appearance.topic}</a>
+    </li>)}</ul>
+  </section>}
   {packet.entries && <details class="schedule" open={packet.outsideWindow}><summary>Celý denní rozpis · {packet.entries.length} záznamů</summary>
     <div class="tablebox"><table><thead><tr><th>Začátek</th><th>Název podle programu</th>{showRecordings && <th>Nahrávka</th>}</tr></thead>
       <tbody>{packet.entries.map(slot => <tr><th><time datetime={slot.start}>{pragueDay(slot.start) === day.date

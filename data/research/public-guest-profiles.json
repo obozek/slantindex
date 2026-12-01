@@ -192,6 +192,41 @@
     ]
   },
   {
+    "id": "ivana-anderlova",
+    "name": "Ivana Anderlová",
+    "aliases": [
+      "Iva Anderlová"
+    ],
+    "description": "Zakladatelka české školy v Torrevieji. Český rozhlas ji uvádí také pod jménem Iva Anderlová.",
+    "portraitNote": {
+      "text": "Fotografii zakladatelů poskytla škola. Oprávnění k jejímu převzetí zatím chybí.",
+      "url": "https://cesky.radio.cz/kousek-ceska-na-spanelskem-pobrezi-skola-v-torrevieje-odkud-deti-nechteji-domu-8883575",
+      "label": "Fotografie u Radio Prague International"
+    },
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "show": "Ranní Plus",
+        "topic": "Jak sledovali španělské volby obyvatelé Torrevieji?",
+        "url": "https://plus.rozhlas.cz/spanelsko-bylo-z-voleb-nervozni-tematy-byly-bytova-krize-a-migrace-popisuje-9659917",
+        "exactSlotUnknown": true,
+        "institution": "ceska-skola-v-jiznim-spanelsku",
+        "affiliationRole": "Ředitelka",
+        "otherAffiliation": {
+          "institution": "krajansky-spolek-cechu-a-slovaku-v-torrevieje",
+          "role": "Předsedkyně"
+        },
+        "roleNote": "Rozhovor vedla Daniela Vrbová. Anderlová popisovala vlastní zkušenost a názory místních obyvatel. ČRo neuvádí oficiální volební stanovisko školy ani spolku.",
+        "professionalSource": {
+          "label": "Škola a vedení spolku v adresáři MZV",
+          "url": "https://mzv.gov.cz/jnp/cz/encyklopedie_statu/evropa/spanelsko/krajane/-mzv-publish-cz-zahranicni_vztahy-krajane-krajane_ve_svete-adresare-spanelsko_adresar_krajanskych_spolku.html"
+        },
+        "economic": "Vysoké daně uvádí mezi problémy, které podle ní v regionu řešili voliči. V rozhovoru nepředkládá vlastní návrh na změnu daňové zátěže.",
+        "cultural": "Na otázku o násilí vůči ženám odpovídá vlastní zkušeností z Torrevieji. Její odpověď nedokládá stanovisko k zákonům na ochranu žen."
+      }
+    ]
+  },
+  {
     "id": "jakub-stanek",
     "name": "Jakub Staněk",
     "description": "Psycholog Pedagogické fakulty Jihočeské univerzity. S Matějem Skalickým rozebíral, co studie dovolují říci o násilí ve hrách a chování hráčů.",

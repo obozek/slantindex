@@ -10,7 +10,7 @@ export const getStaticPaths = () => institutions.filter(item=>!data.views["insti
 const {item} = Astro.props;
 const {profile, broadcasts} = item;
 const sources = data.positionSources.filter(s=>s.organization===item.name);
-const participants = guests.filter(person=>person.appearances.some(a=>a.institution===item.id));
+const participants = guests.filter(person=>person.appearances.some(a=>a.institution===item.id || a.otherAffiliation?.institution===item.id));
 ---
 <Layout title={item.name}><div class="profile-page"><p class="crumb"><a href="/instituce/">Instituce</a> / {item.name}</p>
 <header class="profile-heading"><div>{profile && <p class="kicker">{profile.kind}</p>}<h1>{item.name}</h1>
