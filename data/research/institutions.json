@@ -275,7 +275,23 @@
       "show": "Pro a proti",
       "topic": "Kdo má dostávat výnos z poplatků za odběr podzemní vody",
       "url": "https://plus.rozhlas.cz/nestrasme-kraje-ze-prijdou-o-penize-za-odber-vody-zni-z-ano-lidovci-babis-utoci-9655768"
-    }
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-10-22",
+        "reason": "Odmítnutí skokového zvýšení poplatku za podzemní vodu dokládá jednu sektorovou platbu, nikoli celkovou výši daní, výdajů nebo přerozdělování; ekonomické skóre proto zůstává bez dostatečného podkladu.",
+        "document": "KDU-ČSL, vyjádření k financování vodohospodářské infrastruktury",
+        "url": "https://www.kdu.cz/aktualne/tiskove-zpravy-snemovna-pcr/hladik-a-vyborny-ano-chce-zvysit-poplatek-za-podze"
+      },
+      {
+        "axis": "cultural",
+        "date": "2025-07-08",
+        "reason": "Artikuly strany zachovávají manželství jako svazek muže a ženy a odmítají náhradní mateřství i legalizaci eutanazie; jde o tradiční právní omezení ve třech oblastech.",
+        "document": "KDU-ČSL, Artikuly křesťanských demokratů, s. 2",
+        "url": "https://www.kdu.cz/getattachment/Aktualne/Ruzne/Artikuly-krestanskych-demokratu/Artikuly-krestanskych-demokratu.pdf.aspx#page=2"
+      }
+    ]
   },
   {
     "id": "lekari-bez-hranic",

@@ -2067,6 +2067,43 @@
     ]
   },
   {
+    "id": "jan-grolich",
+    "name": "Jan Grolich",
+    "description": "Předseda KDU-ČSL, místopředseda Senátu a jihomoravský hejtman. V Dvaceti minutách Radiožurnálu vysvětloval svou roli v Senátu, vztah k celostátní politice a reagoval na demonstraci na Letné.",
+    "appearances": [
+      {
+        "show": "Dvacet minut Radiožurnálu",
+        "date": "2026-11-19",
+        "topic": "Role Senátu v celostátní politice a reakce na demonstraci",
+        "url": "https://radiozurnal.rozhlas.cz/grolich-do-senatu-jsem-kandidoval-abych-ovlivnoval-celostatni-politiku-ne-az-za-9657613",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/16becca2-6d41-3640-af47-b7d3ec7a155e",
+        "institution": "kdu-csl",
+        "affiliationRole": "Předseda",
+        "roleNote": "ČRo uvádí Jana Grolicha jako jediného hosta a předsedu KDU-ČSL, místopředsedu Senátu a jihomoravského hejtmana. Tomáš Pancíř je moderátor; do hostovské účasti se nepočítá.",
+        "professionalSource": {
+          "label": "Profil předsedy KDU-ČSL",
+          "url": "https://www.kdu.cz/o-nas/nasi-lide/hejtmani/grolich"
+        },
+        "economic": "Rozhovor se dotýká hospodaření veřejného Vinařského fondu. Ekonomický posudek KDU-ČSL zůstává kvůli nedostatečným podkladům bez skóre; nejde o osobní skóre Jana Grolicha.",
+        "economicEvidence": {
+          "author": "Český rozhlas Radiožurnál",
+          "date": "2026-11-19",
+          "locator": "Anotace závěru vydání",
+          "quote": "A proč zpochybňuje závěry Nejvyššího kontrolního úřadu o hospodaření Vinařského fondu?",
+          "url": "https://radiozurnal.rozhlas.cz/grolich-do-senatu-jsem-kandidoval-abych-ovlivnoval-celostatni-politiku-ne-az-za-9657613"
+        },
+        "cultural": "Grolich popisuje demokratický mandát a snahu ovlivňovat celostátní politiku. Pro výpočet kulturní osy se použije schválené skóre KDU-ČSL −2, založené na programu strany, nikoli osobní skóre tohoto výroku.",
+        "culturalEvidence": {
+          "author": "Jan Grolich",
+          "date": "2026-11-19",
+          "locator": "Odpověď k důvodu kandidatury do vedení Senátu",
+          "quote": "Do Senátu jsem kandidoval s tím, že chci celostátní politiku ovlivňovat. Ne až za tři roky, ale už teď.",
+          "url": "https://radiozurnal.rozhlas.cz/grolich-do-senatu-jsem-kandidoval-abych-ovlivnoval-celostatni-politiku-ne-az-za-9657613"
+        }
+      }
+    ]
+  },
+  {
     "id": "josef-nerusil",
     "name": "Josef Nerušil",
     "description": "Poslanec za SPD a místopředseda sněmovního výboru pro evropské záležitosti. V Pro a proti hájil zrušení poplatků za veřejnoprávní média a reagoval na studentské protesty.",

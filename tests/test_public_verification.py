@@ -47,15 +47,16 @@ class PublicVerificationTests(unittest.TestCase):
         self.assertEqual(axes["cultural"]["time"]["bins"]["1"], 130.5 * 60)
         self.assertEqual(axes["cultural"]["time"]["bins"]["-1"], 39 * 60)
         self.assertEqual(axes["cultural"]["time"]["bins"]["2"], 39 * 60)
-        self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredMinutes"], 208.5)
-        self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredGuests"], 4)
+        self.assertEqual(axes["cultural"]["time"]["bins"]["-2"], 50 * 60)
+        self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredMinutes"], 258.5)
+        self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredGuests"], 5)
         kdu = data["researchWindow"]["assessments"]["kdu-csl-economic-insufficient-2026"]
         self.assertEqual((kdu["status"], kdu["score"]), ("insufficient", None))
         ods = next(d for d in data["researchWindow"]["decisions"] if d["person"] == "Renáta Zajíčková")
         self.assertEqual((ods["creditMethod"], ods["participantCount"]), ("equal-share", 2))
         self.assertEqual(axes["cultural"]["time"]["excluded"], 390 * 60)
         self.assertEqual(axes["economic"]["time"]["excluded"], 209 * 60)
-        self.assertEqual(axes["economic"]["time"]["missing"]["insufficient"], 91 * 60)
+        self.assertEqual(axes["economic"]["time"]["missing"]["insufficient"], 141 * 60)
         verify(data)
         referendum = next(d["recording"] for d in data["researchWindow"]["decisions"]
                           if d["person"] == "Karel Haas" and d["axis"] == "economic")
@@ -161,6 +162,18 @@ class PublicVerificationTests(unittest.TestCase):
                           ("Zdena Kašparová", "cultural", "stan-cultural-2025", "relevant"),
                           ("Zdena Kašparová", "economic", "stan-economic-2025", "relevant")])
         self.assertEqual((stan_cultural["status"], stan_cultural["score"]), ("scored", 2))
+        grolich = "https://www.mujrozhlas.cz/rapi/view/episode/16becca2-6d41-3640-af47-b7d3ec7a155e"
+        with closing(sqlite3.connect(":memory:")) as db:
+            populate(db, data)
+            rows = db.execute("""SELECT person, axis, assessment, document FROM reviewed_appearance
+                                 WHERE recording = ? ORDER BY person, axis""", (grolich,)).fetchall()
+            kdu_cultural = json.loads(db.execute(
+                "SELECT document FROM public_assessment WHERE id = 'kdu-csl-cultural-2025'").fetchone()[0])
+        self.assertEqual([(person, axis, linked, json.loads(document)["status"])
+                          for person, axis, linked, document in rows],
+                         [("Jan Grolich", "cultural", "kdu-csl-cultural-2025", "relevant"),
+                          ("Jan Grolich", "economic", "kdu-csl-economic-insufficient-2026", "relevant")])
+        self.assertEqual((kdu_cultural["status"], kdu_cultural["score"]), ("scored", -2))
         data["researchWindow"]["decisions"][0]["slots"].pop()
         with self.assertRaisesRegex(ValueError, "reviewed transmissions"):
             verify(data)
