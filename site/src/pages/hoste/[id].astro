@@ -31,6 +31,6 @@ const {person} = Astro.props;
   const evidence = axis === "cultural" ? a.culturalEvidence : a.economicEvidence;
   return <><p>{a[axis]}</p>{evidence
     ? <p>{evidence.quote && <><q>{evidence.quote}</q> — {evidence.author}. </>}<a href={evidence.url}>{evidence.locator}</a> · {dateText(evidence.date)}</p>
-    : <a href={a.url}>Podklad ČRo</a>}</>;
+    : <a href={a.url}>{a.show} · {dateText(a.date)}</a>}</>;
 })}</article>)}</div></section>
 </div></Layout>

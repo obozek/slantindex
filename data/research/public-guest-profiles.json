@@ -1282,6 +1282,23 @@
     }
   },
   {
+    "id": "oleksij-reznikov",
+    "name": "Oleksij Reznikov",
+    "description": "Bývalý ukrajinský ministr obrany. V Interview Plus mluvil o bezpečnostních zárukách pro Ukrajinu a o podmínkách pro konání voleb za války.",
+    "appearances": [
+      {
+        "date": "2026-11-16",
+        "show": "Interview Plus",
+        "url": "https://plus.rozhlas.cz/reznikov-kdyz-rusko-prestane-bojovat-valka-skonci-kdyz-prestane-bojovat-ukrajina-9656861",
+        "topic": "Bezpečnostní záruky pro Ukrajinu",
+        "roleNote": "ČRo uvádí jeho někdejší ministerskou funkci. Pověření jednat v tomto rozhovoru za současnou ukrajinskou vládu text nedokládá.",
+        "economic": "Rozhovor se věnuje bezpečnostním zárukám a územním požadavkům. Reznikov v publikovaném textu nenavrhuje výši obranných výdajů, jejich financování ani změnu daní.",
+        "cultural": "Reznikov vysvětlil svůj nesouhlas s volbami za válečného stavu omezením svobody shromažďování, veřejné kritiky a možnosti vést volební kampaň.",
+        "institution": null
+      }
+    ]
+  },
+  {
     "id": "ondrej-krutilek",
     "name": "Ondřej Krutílek",
     "description": "Europoslanec za ODS. V debatě o půjčce Ukrajině vysvětloval, proč má podle něj Česko zohlednit i bezpečnostní výdaje.",
@@ -1433,6 +1450,27 @@
         },
         "economic": "Pospěch popisuje, jak vlastnictví bytu v rodině ovlivňuje životní šance mladých lidí. V rozhovoru nenavrhuje výši daní ani způsob přerozdělování.",
         "cultural": "Na příkladu telefonů ve školách vysvětluje, proč část české společnosti odmítá zákazy. Z jeho popisu nelze určit, jaké pravidlo by sám zavedl."
+      }
+    ]
+  },
+  {
+    "id": "pavel-rychetsky",
+    "name": "Pavel Rychetský",
+    "description": "Právník, bývalý vicepremiér a předseda Ústavního soudu. V Osobnosti Plus hodnotil demonstraci na Letné a postup Sněmovny při projednávání změn financování veřejnoprávních médií.",
+    "appearances": [
+      {
+        "date": "2026-11-16",
+        "show": "Osobnost Plus",
+        "url": "https://plus.rozhlas.cz/rychetsky-babisova-vlada-nevnima-verejne-mineni-jejich-opojeni-moci-prekracuje-9656864",
+        "topic": "Demonstrace a stav demokracie",
+        "roleNote": "ČRo hosta představil jako bývalého předsedu Ústavního soudu. Jeho druhé funkční období skončilo v srpnu 2023. V rozhovoru vyjádřil vlastní názor.",
+        "professionalSource": {
+          "label": "Funkční období podle Ústavního soudu",
+          "url": "https://usoud.cz/emeritni-funkcionari-a-soudci"
+        },
+        "economic": "U návrhu na zrušení rozhlasových a televizních poplatků vysvětlil, za jakých okolností by mohl zasáhnout Ústavní soud. V článku neuvádí preferovanou výši poplatků ani náhradní zdroj financování.",
+        "cultural": "Podpořil právo občanů protestovat proti krokům zvolené vlády. Demonstraci na Letné spojil s obranou svobody a nezávislosti médií veřejné služby.",
+        "institution": null
       }
     ]
   },

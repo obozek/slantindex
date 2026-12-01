@@ -375,5 +375,23 @@
       "kac"
     ],
     "bylineSource": "https://plus.rozhlas.cz/miklosko-cele-slovensko-je-dnes-v-pohybu-fico-nas-sjednotil-tim-ze-chtel-17-9656865"
+  },
+  "https://plus.rozhlas.cz/reznikov-kdyz-rusko-prestane-bojovat-valka-skonci-kdyz-prestane-bojovat-ukrajina-9656861": {
+    "presenter": "Petr Dudek",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/16/plus.json",
+    "byline": [
+      "Petr Dudek",
+      "esta"
+    ],
+    "bylineSource": "https://www.irozhlas.cz/zpravy-svet/reznikov-kdyz-rusko-prestane-bojovat-skonci-valka-kdyz-prestane-bojovat-ukrajina_2611161545_aru"
+  },
+  "https://plus.rozhlas.cz/rychetsky-babisova-vlada-nevnima-verejne-mineni-jejich-opojeni-moci-prekracuje-9656864": {
+    "presenter": "Barbora Tachecí",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/16/plus.json",
+    "byline": [
+      "Barbora Tachecí",
+      "jud"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/rychetsky-babisova-vlada-nevnima-verejne-mineni-jejich-opojeni-moci-prekracuje-9656864"
   }
 }
