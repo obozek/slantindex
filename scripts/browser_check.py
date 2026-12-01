@@ -200,7 +200,7 @@ def main():
                         page.get_by_role("link", name="Instituce", exact=True).click()
                     for profile in data["institutions"]:
                         assert page.goto(base + "/instituce/").ok
-                        page.locator("li#" + profile["id"]).get_by_role("link").click()
+                        page.locator("li#" + profile["id"]).get_by_role("link", name=profile["name"], exact=True).click()
                         card = page.locator("main")
                         expect(card.locator("h1")).to_have_text(profile["name"])
                         expect(card.locator("svg[data-axis]")).to_have_count(2)

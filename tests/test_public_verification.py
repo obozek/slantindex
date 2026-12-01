@@ -36,6 +36,17 @@ class PublicVerificationTests(unittest.TestCase):
         cls.observed = edition("observed")
         cls.demo = edition("demo", demo_pack(LAST))
 
+    def test_institution_decision_replays_from_single_guest_credits(self):
+        data = deepcopy(self.observed)
+        axes = data["views"]["prehled"]["filters"]["externi"]["summary"]["axes"]
+        self.assertEqual(axes["economic"]["time"]["bins"]["1"], 77 * 60)
+        self.assertEqual(axes["cultural"]["time"]["excluded"], 77 * 60)
+        self.assertEqual(axes["economic"]["time"]["excluded"], 0)
+        verify(data)
+        data["researchWindow"]["decisions"][0]["slots"].pop()
+        with self.assertRaisesRegex(ValueError, "reviewed transmissions"):
+            verify(data)
+
     def test_observed_zero_minute_appearance_and_schedule_titles(self):
         # Two transmissions of one recording, with one external guest each.
         # The first has eight estimated minutes. The repeat has no measured time.

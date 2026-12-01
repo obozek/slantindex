@@ -10,10 +10,12 @@ import tempfile
 import unicodedata
 import re
 
-from .analysis import contributions, publication_reasons, public_measure, summarize, window_rows
+from .analysis import contributions, publication_reasons, window_rows
+from .axis_scoring import apply_exclusions, public_measure, summarize
 from .archive import archive_day, connect, dates, snapshot
 from .broadcasts import observed_broadcasts, observed_excerpts, observed_station_cues
 from .research_window import public_airtime, programme_inventory
+from .reviewed_contributions import reviewed_window
 from .demo import demo_pack
 from .editorial import AXES, FILTERS, catalog, import_pack, require
 from .schedule_evidence import additional_schedules, reviewed_schedules
@@ -142,7 +144,7 @@ def build(db, last, mode, monthly, *, approvals=None, research_dir=RESEARCH):
         projections = {key: item for key, item in projections.items()
                        if key not in archive or archive[key] == item["schedule"]}
         archive.update({key: item["schedule"] for key, item in projections.items() if str(first) <= key <= str(last)})
-    rows = contributions(records,STATION)
+    rows = apply_exclusions(contributions(records, STATION), records)
     lower,upper = day_bounds(first)[0],day_bounds(last)[1]
     history_start = max(last-timedelta(days=730-1),min([first]+[date.fromisoformat(k) for k in archive if k <= str(last)]))
     available = [archive[str(d)] for d in dates(first,last) if str(d) in archive]
@@ -214,7 +216,7 @@ def build(db, last, mode, monthly, *, approvals=None, research_dir=RESEARCH):
             require(audited["scoredMinutes"] == 0,
                     "A graded aggregate needs public score bins and evidence before publication")
             reading = sample["axes"][axis]["time"]
-            reading.update(total=seconds, missing={"unclassified":seconds}, reviewed=None, coverage=audited["coverage"], guests=audited["scoredGuests"],
+            reading.update(total=seconds, eligible=seconds, missing={"unclassified":seconds}, reviewed=None, coverage=audited["coverage"], guests=audited["scoredGuests"],
                            appearances=audited["firstAppearances"])
             reading["reasons"] = publication_reasons(reading["guests"], reading["appearances"], reading["coverage"])
             if len(available) < WINDOW:
@@ -241,6 +243,8 @@ def build(db, last, mode, monthly, *, approvals=None, research_dir=RESEARCH):
         ) if field in evidence} if evidence else None
         public["assessment"][key] = entry
     public["episode"]={k:dict(v,appearances={p:{f:a.get(f) for f in ("roles","capacity","represents","source","passage")}
+        | ({"exclusions": {axis: {k: decision[k] for k in ("reason", "quote", "author", "date", "ruleVersion", "origin", "source")}
+                                  for axis, decision in a["exclusions"].items()}} if a.get("exclusions") else {})
         for p,a in v["appearances"].items()}) for k,v in public["episode"].items()}
     # Existing approvals cover credited totals. Only the fictional example exposes individual segment boundaries.
     if mode == "demo":
@@ -256,6 +260,8 @@ def build(db, last, mode, monthly, *, approvals=None, research_dir=RESEARCH):
                 position_sources.append(dict(organization=item["organization"], axis=item["axis"],
                                              **{k: evidence[k] for k in ("date", "quote", "url", "locator")}))
     airtime = public_airtime(research_window, research_dir, observed)
+    if research_window:
+        reviewed_window(research_dir, research_window, observed, airtime, sample, len(available) == WINDOW)
     schedule_entries = {key: item["entries"] for key, item in projections.items() if str(first) <= key <= str(last)} or None
     extra_days = additional_schedules(research_dir, projections, first, last)
     full_evidence = schedule_entries if schedule_entries and len(schedule_entries) == len(available) else None

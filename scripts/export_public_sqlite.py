@@ -86,6 +86,10 @@ CREATE TABLE programme_inventory(schedule_title TEXT PRIMARY KEY, scheduled INTE
                                 matched INTEGER NOT NULL, with_external INTEGER NOT NULL);
 CREATE TABLE axis(name TEXT PRIMARY KEY, score REAL CHECK(score BETWEEN -2 AND 2),
                   coverage REAL CHECK(coverage BETWEEN 0 AND 1), reasons_json TEXT NOT NULL);
+CREATE TABLE public_assessment(id TEXT PRIMARY KEY, subject TEXT NOT NULL, axis TEXT NOT NULL, document TEXT NOT NULL);
+CREATE TABLE reviewed_appearance(recording TEXT NOT NULL REFERENCES recording(source), axis TEXT NOT NULL,
+                                 assessment TEXT REFERENCES public_assessment(id), document TEXT NOT NULL,
+                                 PRIMARY KEY(recording,axis));
 CREATE TABLE sample(guests INTEGER NOT NULL, recordings INTEGER NOT NULL, airings INTEGER NOT NULL,
                     estimated_minutes REAL NOT NULL);
 CREATE TABLE show_sample(show TEXT PRIMARY KEY, guests INTEGER NOT NULL, recordings INTEGER NOT NULL,
@@ -192,6 +196,12 @@ def populate(db, data):
         db.execute("INSERT INTO axis VALUES(?,?,?,?)", (key, m["index"], m["coverage"], json.dumps(m["reasons"])))
     audit = data["researchWindow"]
     if audit:
+        for key, review in audit.get("assessments", {}).items():
+            db.execute("INSERT INTO public_assessment VALUES(?,?,?,?)", (key, review["subject"], review["axis"],
+                       json.dumps(review, ensure_ascii=False)))
+        for decision in audit.get("decisions", []):
+            db.execute("INSERT INTO reviewed_appearance VALUES(?,?,?,?)", (decision["recording"], decision["axis"],
+                       decision.get("assessment"), json.dumps(decision, ensure_ascii=False)))
         columns = ("guests", "episodes", "airings", "minutes")
         db.execute("INSERT INTO sample VALUES(?,?,?,?)", tuple(audit[k] for k in columns))
         db.executemany("INSERT INTO show_sample VALUES(?,?,?,?,?)", [

@@ -18,13 +18,16 @@ export function getStaticPaths() {
   }
   for(const [kind,prefix] of [["assessment","posudek"],["episode","dil"],["airing","vysilani"]] as const)
     for(const id of Object.keys(data.records[kind])) paths.push({params:{route:prefix+"/"+id},props:{type:kind,id}});
+  for (const id of Object.keys(data.researchWindow?.assessments ?? {}))
+    paths.push({params:{route:"posudek/"+id},props:{type:"assessment",id}});
   return paths;
 }
 const {type,slug,filter,id,point}=Astro.props;
 const rec=data.records;
 const air=type==="airing"?rec.airing[id]:null;
 const ep=air?rec.episode[air.episode]:type==="episode"?rec.episode[id]:null;
-const review=type==="assessment"?rec.assessment[id]:null;
+const institutional = type==="assessment" ? data.researchWindow?.assessments?.[id] : undefined;
+const review=type==="assessment"?institutional ?? rec.assessment[id]:null;
 const windowPoint=point as Point|undefined;
 const title=review?"Podklad pro skóre":ep?.title||"Podklady k bodu trendu";
 const windowRows:Credit[]=windowPoint?.credits?.map(([airing,person,seconds,estimated,original])=>({
@@ -50,8 +53,12 @@ const windowRows:Credit[]=windowPoint?.credits?.map(([airing,person,seconds,esti
 const line=air?data.ledger[air.id+"/"+p]:null;
 return <article class="person" id={p}><h3><a href={entityUrl(p)}>{name(p)}</a></h3><p>{app.roles.map(k=>roleNames[k]).join(", ")}{app.represents && <> · zastupuje <a href={entityUrl(app.represents)}>{name(app.represents)}</a></>}</p>
 {line&&<><p><b>{number(line.seconds/60)} min</b>, z toho odhad {number(line.estimated/60)} min.</p>{axes.map(a=>{const s=line.axes[a];return <p>{axisName[a]} · {s.score===null?statuses[s.status]:signed(s.score)} · {s.subject?({person:"osobní profil",institution:"profil instituce",party:"profil strany"}[rec.entity[s.subject].type])+" "+name(s.subject):"původ neurčen"} {s.assessment&&<a href={"/posudek/"+s.assessment+"/"}>Podklad pro skóre</a>}</p>})}</>}
+{axes.map(axis=>{const e=app.exclusions?.[axis]; return e && <p>{axisName[axis]} · Mimo rozsah osy · {e.reason} <a href={evidenceUrl(e.source)}>{e.author} · {dateText(e.date)}</a> · <q>{e.quote}</q></p>;})}
 <blockquote>{app.passage}</blockquote><a href={evidenceUrl(app.source)}>Doklad o účasti ↗</a></article>})}</>}
-{review && <><p class="lead"><a href={entityUrl(review.subject)}>{name(review.subject)}</a> · {axisName[review.axis]} · {review.score===null?statuses[review.status]:signed(review.score)}</p>
+{review && <><p class="lead"><a href={institutional ? "/instituce/"+review.subject+"/" : entityUrl(review.subject)}>{institutional?.organization ?? name(review.subject)}</a> · {axisName[review.axis]} · {review.score===null?statuses[review.status]:signed(review.score)}</p>
 <p>{review.reason}</p><p>Platí od {dateText(review.since)}{review.until && " do "+dateText(review.until)+" (mimo tento den)"} · revize {review.revision} z {dateText(review.reviewedAt)}</p>
+{institutional && <><p>{institutional.counterevidence}</p><p>Automatické posouzení podle metodiky <a href={"https://github.com/obozek/slantindex/blob/"+institutional.ruleVersion+"/METHODOLOGY.md"}>{institutional.ruleVersion}</a>.</p>
+{data.researchWindow?.decisions?.filter(d=>d.assessment===id).map(d=><p>{d.person} · {dateText(d.date)} · {d.reason} <a href={d.source}>Doklad ČRo</a></p>)}
+<a href="/opravy/">Navrhnout opravu</a></>}
 {review.evidence && <section><h2>Podklad hodnocení</h2><blockquote>{review.evidence.quote}</blockquote><p>{review.evidence.author} · {dateText(review.evidence.date)} · {review.evidence.locator}</p><a href={evidenceUrl(review.evidence.url)}>Otevřít původní doklad ↗</a></section>}</>}
 </Layout>}

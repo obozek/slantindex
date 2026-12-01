@@ -61,7 +61,7 @@ const examples = data.institutions.map(profile => profile.example)
       <Dial axis={axis} value={value} id={"face-"+axis}/>
     </a>
     <div class="reading"><a href={"#detail-"+axis} aria-label={"Podklady k hodnotě · "+axisName[axis]}>{value === null ? "Skóre neurčeno" : signed(value)}</a></div>
-    {audit && <p class="gauge-coverage">Schválené skóre pokrývá {number(audit.approved[axis].scoredMinutes)} z {number(audit.minutes)} min.</p>}
+    {audit && <p class="gauge-coverage">Schválené skóre pokrývá {number(audit.approved[axis].scoredMinutes)} z {number(summary.axes[axis].time.eligible/60)} relevantních min.</p>}
     <div class="poles"><span>{ends[axis][0]}</span><span>{ends[axis][1]}</span></div>
   </article>;
 })}</div>
@@ -125,8 +125,10 @@ const examples = data.institutions.map(profile => profile.example)
 {axes.map(axis => <details id={"detail-"+axis}><summary>{axisName[axis]} · rozložení minut a zdroje</summary>
 {audit ? <div>
 <p>V {Object.keys(audit.shows).length} zpracovaných pořadech jsme přiřadili {number(audit.minutes)} minut externím hostům a komentátorům. Základem je plánovaná délka rozhovoru. U společných debat se čas dělí mezi hosty.</p>
-<p>Schválené skóre pokrývá {audit.approved[axis].coverage === null ? "neurčený podíl" : number(100*audit.approved[axis].coverage)+" %"} započtené minutáže. Zařazení hosté: {audit.approved[axis].scoredGuests}. Zařazená vystoupení v premiérách: {audit.approved[axis].firstAppearances}.</p>
-{audit.approved[axis].scoredMinutes === 0 && <p>V každém pásmu od −2 do +2 je 0 schválených minut. Bez skóre zůstává {number(audit.minutes)} minut. <a href="/minuty/">Vysílání a zdroje ↗</a></p>}
+<p>Schválené skóre pokrývá {audit.approved[axis].coverage === null ? "neurčený podíl" : number(100*audit.approved[axis].coverage)+" %"} minutáže zahrnuté do jmenovatele. Zařazení hosté: {audit.approved[axis].scoredGuests}. Zařazená vystoupení v premiérách: {audit.approved[axis].firstAppearances}.</p>
+{summary.axes[axis].time.excluded > 0 && <p>Mimo rozsah osy: {number(summary.axes[axis].time.excluded/60)} min. {summary.axes[axis].time.eligible === 0 && "Žádné relevantní příspěvky"}</p>}
+{audit.approved[axis].scoredMinutes === 0 && <p>V každém pásmu od −2 do +2 je 0 schválených minut. Bez skóre zůstává {number(summary.axes[axis].time.eligible/60)} minut. <a href="/minuty/">Vysílání a zdroje ↗</a></p>}
+{audit.decisions?.filter(d=>d.axis===axis).map(d=><p>{d.person} · <a href={d.source}>{dateText(d.date)}</a> · {d.assessment ? <a href={"/posudek/"+d.assessment+"/"}>Posudek zastoupené instituce</a> : <>Mimo rozsah osy · {d.reason} <q>{d.quote}</q> {d.scopeSource && <a href={d.scopeSource}>Vymezení tématu v programu</a>}</>}</p>)}
 <dl class="facts"><dt>Minuty se schváleným skóre</dt><dd>{number(audit.approved[axis].scoredMinutes)} min</dd>
 <dt>Minuty po případném schválení všech současných návrhů</dt><dd>{number(audit.includingProposals[axis].scoredMinutes)} min</dd>
 <dt>Do hranice 60 % by potom zbývalo</dt><dd>{number(audit.includingProposals[axis].missingMinutes)} min</dd></dl>

@@ -42,6 +42,11 @@ def midnight(day):
 
 def dated_evidence(records, person, episode, axis):
     app = episode["appearances"][person]
+    exclusion = app.get("exclusions", {}).get(axis)
+    if exclusion is not None:
+        if not all(exclusion.get(k) for k in ("reason", "quote", "author", "date", "source", "origin", "ruleVersion")):
+            raise ValueError("Incomplete public exclusion")
+        return dict(subject=None, assessment=None, score=None, status="excluded")
     made = episode["made"]
     reviews = {r["subject"]: (key, r) for key, r in records["assessment"].items()
                if r["axis"] == axis and made and r["since"] <= made and (not r["until"] or made < r["until"])}
@@ -172,21 +177,22 @@ def calculate_axis(rows, axis, weighting, complete):
                 bins[score] += weight
     scored = sum(bins.values())
     total = scored + sum(missing.values())
-    coverage = scored / total if total else None
+    eligible = total - missing.get("excluded", 0)
+    coverage = scored / eligible if eligible else None
     failures = []
     if len(people) < 3:
         failures.append("guests")
     if len(firsts) < 10:
         failures.append("appearances")
-    if not total or 5 * scored < 3 * total:
+    if not eligible or 5 * scored < 3 * eligible:
         failures.append("coverage")
     if not complete:
         failures.append("schedule")
     weighted = sum(k * v for k, v in bins.items())
     expected = dict(total=total, guests=len(people), appearances=len(firsts), coverage=coverage,
-                    reviewed=(total - missing.get("awaiting", 0)) / total if total else None,
+                    reviewed=(eligible - missing.get("awaiting", 0)) / eligible if eligible else None,
                     index=None if failures else weighted / scored, reasons=failures)
-    denominator = total - missing.get("inapplicable", 0)
+    denominator = eligible
     sensitivity = None if failures else [
         (weighted + bound * (denominator - scored)) / denominator for bound in (-2, 2)]
     return dict(expected, bins={str(k): v for k, v in bins.items()}, missing=dict(missing), sensitivity=sensitivity)
@@ -247,27 +253,67 @@ def verify_sample(data, slots, lower, upper):
     check(sum(audit["organizationMinutes"].values()), audit["representedMinutes"], "represented minutes")
     check(audit["scheduleSlots"], data["slots"], "audited schedule")
     for axis in AXES:
+        bins = {str(k): 0 for k in range(-2, 3)}
+        excluded = 0
+        people = set()
+        covered_slots = set()
+        for decision in audit.get("decisions", []):
+            if decision["axis"] != axis:
+                continue
+            terms = [t for t in data["airtime"] if t["recording"] == decision["recording"]]
+            check(sorted(decision["slots"]), sorted(t["slotId"] for t in terms), "reviewed transmissions")
+            for term in terms:
+                slot = term["slotId"]
+                if slot in covered_slots:
+                    raise ValueError("Duplicate reviewed weight")
+                covered_slots.add(slot)
+                ep, _ = slots[slot]
+                check(term["externalGuests"], 1, "reviewed single-guest weight")
+                check(decision["source"], ep["creditSource"], "edition evidence")
+                check(decision["date"], ep["date"], "edition date")
+                if not all(decision[k] for k in ("person", "quote", "reason", "author")):
+                    raise ValueError("Incomplete relevance evidence")
+                if decision["status"] == "excluded":
+                    check(decision.get("assessment"), None, "excluded assessment")
+                    excluded += term["minutes"]
+                    continue
+                check(decision["status"], "relevant", "contribution relevance")
+                review = audit["assessments"][decision["assessment"]]
+                if not (review["decision"] == "approved" and review["publishable"] is True
+                        and review["axis"] == axis and review["organization"] == decision["organization"]
+                        and review["organization"] in ep["organizations"]
+                        and review["since"] <= ep["date"] and (not review["until"] or ep["date"] < review["until"])):
+                    raise ValueError("Inapplicable institutional assessment")
+                bins[str(review["score"])] += term["minutes"] * 60
+                if term["minutes"]:
+                    people.add(decision["person"])
+        eligible = audit["minutes"] - excluded
+        approved = audit["approved"][axis]
+        scored = sum(bins.values()) / 60
+        check(approved["scoredMinutes"], scored, "approved minutes")
+        check(approved["scoredGuests"], len(people), "scored guests")
+        check(approved["firstAppearances"], 0, "documented premieres")
         for scenario in ("approved", "includingProposals"):
             result = audit[scenario][axis]
+            denominator = eligible if scenario == "approved" else audit["minutes"]
             minutes = result["scoredMinutes"]
-            if not 0 <= minutes <= audit["minutes"]:
-                raise ValueError(f"{axis}.{scenario} scored minutes outside denominator")
-            check(result["coverage"], minutes / audit["minutes"] if audit["minutes"] else None,
-                  f"{axis}.{scenario}.coverage")
-            check(result["missingMinutes"], max(0, 0.6 * audit["minutes"] - minutes), f"{axis}.{scenario}.missing")
-        # This aggregate format supports withheld indices and carries no public scored contributions.
-        approved = audit["approved"][axis]
-        for field in ("scoredMinutes", "scoredGuests", "firstAppearances"):
-            check(approved[field], 0, f"{axis}.approved.{field}")
+            if not 0 <= minutes <= denominator:
+                raise ValueError("Scored minutes outside denominator")
+            check(result["coverage"], minutes / denominator if denominator else None, scenario + ".coverage")
+            check(result["missingMinutes"], max(0, 0.6 * denominator - minutes), scenario + ".missing")
         reading = data["views"]["prehled"]["filters"]["externi"]["summary"]["axes"][axis]["time"]
         for field, value in (("total", audit["minutes"] * 60), ("index", None), ("coverage", approved["coverage"]),
-                             ("guests", 0), ("appearances", 0)):
+                             ("guests", len(people)), ("appearances", 0), ("reviewed", None), ("sensitivity", None)):
             check(reading[field], value, f"{axis}.time.{field}")
-        check(reading["bins"], {str(k): 0 for k in range(-2, 3)}, f"{axis}.time.bins")
-        check(reading["reviewed"], None, f"{axis}.time.reviewed")
-        check(reading["sensitivity"], None, f"{axis}.time.sensitivity")
-        check(reading["missing"]["unclassified"], audit["minutes"] * 60, f"{axis}.time.unclassified")
-        reasons = ["guests", "appearances", "coverage"]
+        for key, weight in bins.items():
+            check(reading["bins"][key], weight, f"{axis}.bin.{key}")
+        check(reading["missing"].get("unclassified", 0), (eligible-scored)*60, "unresolved weight")
+        check(reading["missing"].get("excluded", 0), excluded*60, "excluded weight")
+        if "eligible" in reading:
+            check(reading["eligible"], eligible*60, "eligible weight")
+        reasons = ([] if len(people) >= 3 else ["guests"]) + ["appearances"]
+        if not eligible or scored < 0.6 * eligible:
+            reasons.append("coverage")
         if data["recovered"] != len(data["days"]):
             reasons.append("schedule")
         check(reading["reasons"], reasons, f"{axis}.time.reasons")

@@ -7,7 +7,7 @@ import {guests, institutions, photos} from "../../lib/profiles";
 import {institutionAssessment as assessmentForSubject} from "../../lib/institutions";
 import {signed} from "../../lib/data";
 import {pragueDay} from "../../lib/days";
-import {axes,axisName,dateText,timeText} from "../../lib/data";
+import {data,axes,axisName,dateText,timeText} from "../../lib/data";
 export const getStaticPaths = () => guests.map(person => ({params:{id:person.id},props:{person}}));
 const {person} = Astro.props;
 ---
@@ -24,6 +24,11 @@ const {person} = Astro.props;
 {a.otherAffiliation && <p>{a.otherAffiliation.role}: <a href={"/instituce/" + a.otherAffiliation.institution + "/"}>{institutions.find(i => i.id === a.otherAffiliation.institution)?.name}</a>.</p>}
 {a.excerpt && <p><a href={"/porady/#ukazka-" + encodeURIComponent(a.excerpt.source)}>Doložená část pořadu</a>{a.excerptBlock && <> · <a href={"/den/" + a.date + "/#cast-" + a.excerptBlock.id}>Začátek bloku podle programu: {timeText(a.excerptBlock.start)}</a></>}</p>}
 {a.exactSlotUnknown && <p><a href={"/den/" + a.date + "/#hoste-bez-casu"}>Denní program ČRo Plus</a> · přesný čas rozhovoru není ověřen.</p>}
+{data.researchWindow?.decisions?.filter(d=>d.person===person.name && d.source===a.url && d.assessment).map(d=>{
+  const review = data.researchWindow?.assessments?.[d.assessment!];
+  return review && <p>{axisName[d.axis]} · Započtené skóre zastoupené instituce: <a href={"/posudek/"+d.assessment+"/"}>{review.organization} · {review.score > 0 ? "+" : ""}{review.score}</a></p>;
+})}
+{data.researchWindow?.decisions?.filter(d=>d.person===person.name && d.source===a.url && !d.assessment).map(d=><p>{axisName[d.axis]} · Mimo rozsah osy. {d.reason} <a href={d.scopeSource ?? d.source}>Doklad k vyřazení</a></p>)}
 {a.roleNote && <p>{a.roleNote}</p>}
 {a.professionalSource && <p><a href={a.professionalSource.url}>{a.professionalSource.label}</a></p>}
 {a.slots.length > 0 && <ul aria-label="Termíny v programu ČRo">{a.slots.map(slot =>

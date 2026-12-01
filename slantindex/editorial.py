@@ -75,6 +75,12 @@ def verify(records, demo):
                 required = "party" if capacity == "politician" else "institution"
                 require(capacity in ("politician", "institution") and
                         entities.get(org, {}).get("type") == required, "Invalid representation")
+            for axis, decision in app.get("exclusions", {}).items():
+                require(axis in AXES and isinstance(decision, dict), "Invalid appearance exclusion")
+                require(all(isinstance(decision.get(k), str) and decision[k].strip()
+                            for k in ("reason", "quote", "author", "ruleVersion", "origin")), "Incomplete exclusion")
+                date.fromisoformat(decision["date"])
+                source(decision["source"], demo)
             source(app["source"], demo)
             require(app["passage"].strip(), "Missing on-air evidence")
     for air in airings.values():

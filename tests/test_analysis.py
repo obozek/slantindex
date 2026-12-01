@@ -5,7 +5,8 @@ from pathlib import Path
 import unittest
 
 from scripts.verify_release import station_credits, verify as verify_release
-from slantindex.analysis import applied_scores, contributions, measure, public_measure, window_rows
+from slantindex.analysis import applied_scores, contributions, window_rows
+from slantindex.axis_scoring import measure, public_measure
 from slantindex.archive import connect
 from slantindex.demo import demo_pack
 from slantindex.editorial import catalog, import_pack, match_episode
@@ -35,6 +36,15 @@ class WeightTests(unittest.TestCase):
         self.assertIsNone(public["sensitivity"])
         self.assertEqual(public["reasons"],["guests","appearances"])
 
+    def test_axis_exclusion_and_retroactive_correction(self):
+        rows = [credit("a", "1", 40, None, "excluded"), credit("b", "2", 36, 1),
+                credit("c", "3", 24, None, "awaiting")]
+        result = measure(rows, "economic")
+        self.assertEqual((result["coverage"], result["eligible"], result["index"]), (Fraction(3,5), 3600, 1))
+        self.assertIsNone(measure(rows[:1], "economic")["coverage"])
+        rows[0]["axes"]["economic"]["status"] = "awaiting"
+        self.assertEqual(measure(rows, "economic")["coverage"], Fraction(36,100))
+
     def test_exact_threshold_and_each_side(self):
         rows=[credit(str(i%3),str(i),6,1) for i in range(10)]
         rows.append(credit("z","unknown",40,None,"awaiting"))
@@ -48,8 +58,10 @@ class WeightTests(unittest.TestCase):
             r["person"]="one"
         self.assertIn("guests",public_measure(rows,"economic","episode")["reasons"])
 
-    def test_not_applicable_excluded_from_bounds_and_zero_is_scored(self):
+    def test_only_contribution_exclusion_removes_weight_from_bounds(self):
         rows=[credit("a","p",10,0),credit("b","p",100,None,"inapplicable")]
+        self.assertEqual(measure(rows,"economic")["sensitivity"],[Fraction(-20,11), Fraction(20,11)])
+        rows[1]["axes"]["economic"]["status"] = "excluded"
         self.assertEqual(measure(rows,"economic")["sensitivity"],[0,0])
         self.assertIsNone(measure([],"economic")["coverage"])
 

@@ -1,0 +1,103 @@
+"""Apply published edition-level decisions to documented single-guest credits."""
+from collections import defaultdict
+from datetime import date
+from fractions import Fraction
+import hashlib
+import json
+
+from .axis_scoring import public_measure
+from .editorial import AXES, require, source
+
+
+def reviewed_window(directory, audit, broadcasts, timings, summary, complete):
+    path = directory / "reviewed-contributions.json"
+    if not path.exists():
+        return
+    bundle = json.loads(path.read_text())
+    episodes = {ep["source"]: ep for ep in broadcasts}
+    reviews = {}
+    for review in bundle["assessments"]:
+        evidence = review["evidence"]
+        digest = hashlib.sha256(json.dumps(evidence, ensure_ascii=False, sort_keys=True,
+                                           separators=(",", ":")).encode()).hexdigest()
+        require(review["id"] not in reviews and digest == review["evidenceHash"], "Invalid assessment identity")
+        require(review["decision"] == "approved" and review["publishable"] is True and review["status"] == "scored"
+                and type(review["score"]) is int and review["score"] in range(-2, 3), "Unpublishable score")
+        require(review["axis"] in AXES and all(review[k] for k in (
+            "counterevidence", "reason", "subject", "ruleVersion", "origin", "model", "revision")), "Incomplete assessment")
+        require(all(evidence[k] for k in ("author", "locator", "quote")), "Incomplete quotation")
+        source(evidence["url"], False)
+        for day in (review["reviewedAt"], review["since"], evidence["date"]):
+            date.fromisoformat(day)
+        require(set(review) == {"id", "subject", "organization", "axis", "score", "since", "until", "decision",
+                "status", "publishable", "revision", "origin", "model", "ruleVersion", "reviewedAt", "reason",
+                "counterevidence", "evidence", "evidenceHash"} and
+                set(evidence) == {"author", "date", "url", "quote", "locator"}, "Unexpected public review fields")
+        since = date.fromisoformat(review["since"])
+        until = date.fromisoformat(review["until"]) if review["until"] else date.max
+        require(since < until, "Empty review interval")
+        for old in reviews.values():
+            if (old["subject"], old["axis"]) == (review["subject"], review["axis"]):
+                require((old["until"] and old["until"] <= review["since"]) or
+                        (review["until"] and review["until"] <= old["since"]), "Overlapping assessments")
+        reviews[review["id"]] = review
+
+    decisions = []
+    rows = defaultdict(list)
+    used = set()
+    for claim in bundle["appearances"]:
+        ep = episodes.get(claim["recording"])
+        if not ep:
+            continue
+        axis = claim["axis"]
+        key = ep["source"], axis
+        require(axis in AXES and key not in used, "Ambiguous single-guest decision")
+        used.add(key)
+        require(claim["source"] == ep.get("creditSource") and ep["date"] == claim["date"] and
+                all(claim[k] for k in ("person", "quote", "reason", "author", "origin", "ruleVersion", "reviewedAt")),
+                "Missing edition evidence")
+        source(claim["source"], False)
+        review = reviews.get(claim.get("assessment"))
+        if claim["status"] == "excluded":
+            require(claim.get("assessment") is None, "Excluded contribution carries a score")
+            applied = dict(score=None, status="excluded")
+        else:
+            require(claim["status"] == "relevant" and review and review["axis"] == axis
+                    and review["since"] <= ep["date"] and (not review["until"] or ep["date"] < review["until"])
+                    and claim["capacity"] in ("politician", "institution")
+                    and claim["organization"] == review["organization"] in ep["organizations"],
+                    "Score does not apply to this appearance")
+            applied = dict(score=review["score"], status="scored")
+        slots = {s["id"]: s for s in ep["slots"]}
+        require(set(claim) <= {"recording", "date", "person", "capacity", "organization", "axis", "status",
+                "assessment", "source", "scopeSource", "quote", "reason", "author", "revision", "reviewedAt",
+                "ruleVersion", "origin"}, "Unexpected public appearance fields")
+        if "scopeSource" in claim:
+            source(claim["scopeSource"], False)
+        terms = []
+        for term in timings:
+            if term["recording"] != ep["source"]:
+                continue
+            require(term["externalGuests"] == 1 and term["slotId"] in slots, "Single-guest timing required")
+            terms.append(term["slotId"])
+            rows[axis].append(dict(seconds=Fraction(str(term["minutes"]))*60, axes={axis: applied},
+                                   original=False, person=claim["person"], episode=ep["source"]))
+        # An unmarked slot alone is not proof of a station premiere.
+        decisions.append({**claim, "slots": terms})
+
+    audit["decisions"] = decisions
+    audit["assessments"] = reviews
+    for axis, credits in rows.items():
+        total = Fraction(str(audit["minutes"]))*60
+        remaining = total - sum(c["seconds"] for c in credits)
+        require(remaining >= 0, "Reviewed weights exceed the audited total")
+        credits.append(dict(seconds=remaining, original=False, person=None, episode=None,
+                            axes={axis: dict(status="unclassified", score=None)}))
+        reading = public_measure(credits, axis, "time", complete=complete)
+        # Review status of the anonymous remainder has not been published.
+        reading["reviewed"] = None
+        summary["axes"][axis]["time"] = reading
+        scored = sum(reading["bins"].values())/60
+        audit["approved"][axis].update(scoredMinutes=float(scored), scoredGuests=reading["guests"],
+            firstAppearances=reading["appearances"], coverage=float(reading["coverage"]) if reading["eligible"] else None,
+            missingMinutes=float(max(0, Fraction(3,5)*reading["eligible"]/60-scored)))

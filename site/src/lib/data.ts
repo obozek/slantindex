@@ -6,7 +6,7 @@ export type Credit = {person: string; airing: string; episode: string; roles: st
   original: boolean; estimated: number; axes: Record<Axis, Applied>};
 export type Measure = {index: number | null; coverage: number | null; reviewed: number | null;
   sensitivity: number[] | null; bins: Record<string, number>; missing: Record<string,number>;
-  total: number; guests:number; appearances:number; reasons:string[]};
+  total: number; eligible:number; excluded:number; guests:number; appearances:number; reasons:string[]};
 export type Summary = {axes: Record<Axis,Record<"time"|"episode",Measure>>; seconds:number;
   estimated:number; voiceCount:number; originals:number|null; voices:[string,number][]; largestShare:number|null};
 export type Point = {end:string; start:string; days:number; length:number; economic:number|null; cultural:number|null;
@@ -15,7 +15,7 @@ export type Selection = {summary:Summary; credits:Credit[]; trendWindow?:number;
 export type View = {recordings?:Broadcast[];first:string;kind:string; title:string; filters:Record<string,Selection>; commentary?:Credit[]};
 export type Day = {date:string; available:boolean; source:string|null; slots?:number; repeatSlots?:number;
   secondsInDay?:number; coveredSeconds?:number; unknownRepeatSlots?:number; missingShowId?:number};
-type Appearance = {roles:string[]; capacity:string; represents:string|null; source:string; passage:string};
+type Appearance = {exclusions?:Partial<Record<Axis,{reason:string;quote:string;source:string;author:string;date:string}>>;roles:string[]; capacity:string; represents:string|null; source:string; passage:string};
 type Records = {
   entity:Record<string,{id:string;name:string;type:string}>;
   show:Record<string,{id:string;name:string;genre:string}>;
@@ -35,7 +35,9 @@ export type Excerpt = {show:string; date:string; source:string; slotId:number; s
     kind:"interview"|"sequential_interview"|"joint_interview"|"correspondent_report";
     intro:[number,number];exit:[number,number];coreSeconds:number;aircheckWindows?:[number,number][];aircheck?:{url:string;sha256:string;slotId:number;start:string}}[]};
 type Coverage = {scoredMinutes:number; scoredGuests:number; firstAppearances:number; coverage:number|null; missingMinutes:number};
-type ResearchWindow = {organizationMinutes:Record<string,number>;first:string; last:string; minutes:number; guests:number; airings:number; episodes:number;
+type ReviewedPosition = Records["assessment"][string] & {organization:string; counterevidence:string; origin:string; ruleVersion:string};
+type ReviewedContribution = {scopeSource?:string; assessment?:string; axis:Axis; person:string; reason:string; source:string; quote:string; date:string; slots:number[]; recording:string};
+type ResearchWindow = {assessments?:Record<string,ReviewedPosition>; decisions?:ReviewedContribution[];organizationMinutes:Record<string,number>;first:string; last:string; minutes:number; guests:number; airings:number; episodes:number;
   shows:Record<string,{minutes:number; guests:number; episodes:number; airings:number}>;
   approved:Record<Axis,Coverage>; includingProposals:Record<Axis,Coverage>};
 type PositionSource = {organization:string; axis:Axis; date:string; quote:string; url:string; locator:string};
@@ -61,7 +63,7 @@ export const filters:Record<string,string>={externi:"Hosté a externí komentá�
 export const reasons:Record<string,string>={guests:"méně než 3 zařazení hosté",appearances:"méně než 10 zařazených vystoupení v premiérách",
   schedule:"neúplný program za období", coverage:"pokrytí skórem pod 60 % nebo chybí jmenovatel"};
 export const statuses:Record<string,string>={unclassified:"stav revize není zveřejněn",scored:"zařazeno",disputed:"rozporné podklady",insufficient:"málo důkazů",
-  inapplicable:"osa se neuplatní",awaiting:"čeká na posouzení"};
+  excluded:"Mimo rozsah osy",inapplicable:"osa se neuplatní",awaiting:"čeká na posouzení"};
 export const kinds:Record<string,string>={station:"Stanice",show:"Pořad",person:"Osoba",institution:"Instituce",journalist:"Novinář"};
 export const airKinds:Record<string,string>={first:"Ověřená premiéra na stanici", repeat:"Repríza", unknown:"Premiéra neověřena"};
 export const number=(n:number|null,digits=1) => n===null ? "—" : n.toLocaleString("cs-CZ",{maximumFractionDigits:digits});
