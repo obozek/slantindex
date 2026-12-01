@@ -40,16 +40,16 @@ class PublicVerificationTests(unittest.TestCase):
         data = deepcopy(self.observed)
         axes = data["views"]["prehled"]["filters"]["externi"]["summary"]["axes"]
         self.assertEqual(axes["economic"]["time"]["bins"]["1"], 116 * 60)
-        self.assertEqual(axes["economic"]["time"]["bins"]["-1"], 287 * 60)
+        self.assertEqual(axes["economic"]["time"]["bins"]["-1"], 325 * 60)
         self.assertEqual(axes["economic"]["time"]["bins"]["-2"], 39 * 60)
-        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredMinutes"], 442)
-        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredGuests"], 9)
+        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredMinutes"], 480)
+        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredGuests"], 10)
         self.assertEqual(axes["cultural"]["time"]["bins"]["1"], 130.5 * 60)
-        self.assertEqual(axes["cultural"]["time"]["bins"]["-1"], 39 * 60)
+        self.assertEqual(axes["cultural"]["time"]["bins"]["-1"], 77 * 60)
         self.assertEqual(axes["cultural"]["time"]["bins"]["2"], 39 * 60)
         self.assertEqual(axes["cultural"]["time"]["bins"]["-2"], 50 * 60)
-        self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredMinutes"], 258.5)
-        self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredGuests"], 5)
+        self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredMinutes"], 296.5)
+        self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredGuests"], 6)
         kdu = data["researchWindow"]["assessments"]["kdu-csl-economic-insufficient-2026"]
         self.assertEqual((kdu["status"], kdu["score"]), ("insufficient", None))
         ods = next(d for d in data["researchWindow"]["decisions"] if d["person"] == "Renáta Zajíčková")
@@ -174,6 +174,26 @@ class PublicVerificationTests(unittest.TestCase):
                          [("Jan Grolich", "cultural", "kdu-csl-cultural-2025", "relevant"),
                           ("Jan Grolich", "economic", "kdu-csl-economic-insufficient-2026", "relevant")])
         self.assertEqual((kdu_cultural["status"], kdu_cultural["score"]), ("scored", -2))
+        inclusion = "https://www.mujrozhlas.cz/rapi/view/episode/0c77686f-03ae-326d-87c7-e723b7f634d5"
+        with closing(sqlite3.connect(":memory:")) as db:
+            populate(db, data)
+            rows = db.execute("""SELECT person, axis, assessment, document FROM reviewed_appearance
+                                 WHERE recording = ? ORDER BY person, axis""", (inclusion,)).fetchall()
+            assessments = {
+                row[0]: json.loads(row[1]) for row in db.execute(
+                    """SELECT id, document FROM public_assessment
+                       WHERE id IN ('motoriste-sobe-economic-2025',
+                                    'motoriste-sobe-cultural-2025')""")
+            }
+        self.assertEqual([(person, axis, linked, json.loads(document)["status"])
+                          for person, axis, linked, document in rows],
+                         [("Miroslav Krejčí", "cultural", "motoriste-sobe-cultural-2025", "relevant"),
+                          ("Miroslav Krejčí", "economic", "motoriste-sobe-economic-2025", "relevant"),
+                          ("Renáta Zajíčková", "economic", "ods-economic-2026", "relevant")])
+        self.assertEqual({key: (review["status"], review["score"])
+                          for key, review in assessments.items()},
+                         {"motoriste-sobe-economic-2025": ("scored", -1),
+                          "motoriste-sobe-cultural-2025": ("scored", -1)})
         data["researchWindow"]["decisions"][0]["slots"].pop()
         with self.assertRaisesRegex(ValueError, "reviewed transmissions"):
             verify(data)

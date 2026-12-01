@@ -384,7 +384,23 @@
       "show": "Pro a proti",
       "topic": "Změny financování inkluze a spádovost školských poraden",
       "url": "https://plus.rozhlas.cz/mene-inkluze-jiny-pristup-deti-ve-studiu-nepoznamena-slibuji-motoriste-9653884"
-    }
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2025-07-19",
+        "reason": "Program požaduje velké škrty v dotacích, omezení části sociálních dávek a některé daňové úlevy. Současně zachovává nebo rozšiřuje výdaje v několika veřejných službách; jde proto o omezený, nikoli plošný posun k nižšímu přerozdělování.",
+        "document": "Motoristé sobě, volební program 2025 – Konsolidace veřejných financí",
+        "url": "https://motoristesobe.cz/program2025"
+      },
+      {
+        "axis": "cultural",
+        "date": "2025-06-26",
+        "reason": "Strana požaduje návrat k přísnější podmínce pro úřední změnu pohlaví. Doklad zpřísňuje pravidla osobní volby v jedné oblasti, proto odpovídá hodnotě −1, nikoli širšímu zařazení −2.",
+        "document": "Motoristé sobě, stanovisko k úřední změně pohlaví",
+        "url": "https://motoristesobe.cz/boris-stastny-narizeni-umoznujici-zmenu-pohlavi-bez-operace-je-desivym-krokem-zadame-navrat-k-normalu-3170"
+      }
+    ]
   },
   {
     "id": "ods",

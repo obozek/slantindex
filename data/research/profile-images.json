@@ -162,6 +162,23 @@
     "credit": "David Sedlecký",
     "license": "CC BY 4.0"
   },
+  "miroslav-krejci": {
+    "source": "https://www.psp.cz/sqw/detail.sqw?id=7016&o=10&s=1",
+    "credit": "Foto: Kancelář Poslanecké sněmovny (autor u profilového snímku neuveden)",
+    "license": "Podmínky Fotobanky PSP",
+    "image": "/profily/miroslav-krejci.webp",
+    "retrievalSource": "https://www.bezservitek.cz/politika/osoby/miroslav-krejci",
+    "original": true,
+    "alt": "Oficiální portrét Miroslava Krejčího"
+  },
+  "motoriste-sobe": {
+    "source": "https://commons.wikimedia.org/wiki/File:Motorist%C3%A9_sob%C4%9B_logo.svg",
+    "credit": "Motoristé sobě",
+    "license": "Public domain",
+    "image": "/profily/motoriste-sobe.webp",
+    "original": true,
+    "alt": "Logo strany Motoristé sobě"
+  },
   "oleksij-reznikov": {
     "source": "https://commons.wikimedia.org/wiki/File:Oleksii_Reznikov_official_portrait.jpg",
     "credit": "www.mil.gov.ua",

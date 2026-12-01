@@ -1474,6 +1474,43 @@
     }
   },
   {
+    "id": "miroslav-krejci",
+    "name": "Miroslav Krejčí",
+    "description": "Poslanec za Motoristy sobě, bývalý ředitel CERMATu a místopředseda sněmovního výboru pro vzdělávání. V Pro a proti obhajoval změny financování inkluze a spádovost pedagogicko-psychologických poraden.",
+    "appearances": [
+      {
+        "date": "2026-11-02",
+        "show": "Pro a proti",
+        "topic": "Financování inkluze a spádovost školských poraden",
+        "url": "https://plus.rozhlas.cz/mene-inkluze-jiny-pristup-deti-ve-studiu-nepoznamena-slibuji-motoriste-9653884",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/0c77686f-03ae-326d-87c7-e723b7f634d5",
+        "institution": "motoriste-sobe",
+        "affiliationRole": "Poslanec",
+        "roleNote": "ČRo uvádí dva hosty debaty: poslance Miroslava Krejčího za Motoristy a poslankyni Renátu Zajíčkovou za ODS. Lukáš Matoška a redakční značka esta jsou uvedeni jako autoři textu, nikoli jako hosté. Moderátor není v textové verzi samostatně označen.",
+        "professionalSource": {
+          "label": "Poslanecký mandát a členství v klubu Motoristé sobě",
+          "url": "https://www.psp.cz/sqw/detail.sqw?id=7016&o=10&s=1"
+        },
+        "economic": "Krejčí výslovně spojuje změnu inkluze s úsporou ve školství. Pro ekonomickou osu se použije schválené skóre Motoristů sobě −1, založené na programu strany, nikoli osobní skóre tohoto výroku.",
+        "economicEvidence": {
+          "quote": "aby se podařilo něco ušetřit v systému školství",
+          "author": "Miroslav Krejčí",
+          "date": "2026-11-02",
+          "url": "https://plus.rozhlas.cz/mene-inkluze-jiny-pristup-deti-ve-studiu-nepoznamena-slibuji-motoriste-9653884",
+          "locator": "Odpověď k důvodu změn inkluze"
+        },
+        "cultural": "Návrh omezuje volbu pedagogicko-psychologické poradny a současně upravuje oddělování části dětí do podpůrných skupin. Jde o relevantní zásah do osobní volby; použije se institucionální kulturní skóre Motoristů sobě −1, nikoli osobní skóre Krejčího.",
+        "culturalEvidence": {
+          "quote": "Naším cílem je zajistit, aby rodič mohl jít pouze na jedno jediné vyšetření",
+          "author": "Miroslav Krejčí",
+          "date": "2026-11-02",
+          "url": "https://plus.rozhlas.cz/mene-inkluze-jiny-pristup-deti-ve-studiu-nepoznamena-slibuji-motoriste-9653884",
+          "locator": "Odpověď k zamýšlené spádovosti poraden"
+        }
+      }
+    ]
+  },
+  {
     "id": "oleksij-reznikov",
     "name": "Oleksij Reznikov",
     "description": "Bývalý ukrajinský ministr obrany. V Interview Plus mluvil o bezpečnostních zárukách pro Ukrajinu a o podmínkách pro konání voleb za války.",
