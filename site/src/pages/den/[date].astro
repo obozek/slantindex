@@ -18,10 +18,10 @@ const matched = new Set(packet.airings.map(slot => slot.id));
 const evidence = [
   ...packet.excerpts.flatMap(clip => {
     const participants = guestsByExcerpt.get(clip.source) ?? [];
-    return excerptBlocks(clip).map(({id}) => ({id, show: clip.show, label: "Ověřená část pořadu", guests: participants.filter(p => p.blockId === id),
+    return excerptBlocks(clip).map(({id, start}) => ({id, start, source: clip.source, show: clip.show, label: "Ověřená část pořadu", guests: participants.filter(p => p.blockId === id),
       href: "/porady/#ukazka-" + encodeURIComponent(clip.source)}));
   }),
-  ...packet.stationCues.map(hour => ({id: hour.slotId, show: hour.show, label: "Příspěvky v hodinovém záznamu", guests: [],
+  ...packet.stationCues.map(hour => ({id: hour.slotId, start: hour.start, source: null, show: hour.show, label: "Příspěvky v hodinovém záznamu", guests: [],
     href: "/porady/#hodina-" + hour.slotId})),
 ];
 const partials = Map.groupBy(evidence, item => item.id);
@@ -57,7 +57,7 @@ const clock = new Intl.DateTimeFormat("cs-CZ", {timeZone: "Europe/Prague", hour:
     <h2>Doložené části vysílání</h2>
     <p>Tyto podklady dokládají jednotlivé příspěvky. Do počtu spárovaných nahrávek pořadů se samostatně nezapočítávají.</p>
     <ul>{Array.from(partials, ([id, items]) => <li id={"cast-" + id}>
-      {items[0].show} · termín {id}<ul>{items.map(item => <li><a href={item.href}>{item.label}</a>{item.guests.map(({guest}) => <> · <a href={"/hoste/" + guest.id + "/"}>{guest.name}</a></>)}</li>)}</ul></li>)}</ul>
+      <time datetime={items[0].start}>{clock.format(new Date(items[0].start))}</time> · {items[0].show}<ul>{items.map(item => <li><a href={item.href}>{item.label}</a>{item.source && <> · <a href={item.source}>Karta ČRo ↗</a></>}{item.guests.map(({guest}) => <> · <a href={"/hoste/" + guest.id + "/"}>{guest.name}</a></>)}</li>)}</ul></li>)}</ul>
   </section>}
   {packet.airings.length > 0 && <section>
     <h2>Doložené nahrávky</h2>

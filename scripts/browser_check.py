@@ -298,6 +298,7 @@ def main():
                     expect(page.locator('main a[href*="#termin-"]')).to_have_count(0)
                     page.get_by_role("link", name="Doložená část pořadu").click()
                     expect(page.locator("details:target").get_by_role("link", name="Aleš Bělohradský")).to_be_visible()
+                    expect(page.locator("details:target")).to_contain_text("Podpis článku ČRo: Daniela Vrbová, ntu.")
                 if not data["records"]["entity"] and any(clip["slotId"] == 21383597 for clip in data["excerpts"]):
                     page.goto(base + "/den/2026-11-24/")
                     for block, name in [(21383597, "Filip Medelský"), (21383602, "Lukáš Týfa")]:
@@ -317,6 +318,9 @@ def main():
                     page.goto(base + "/den/2026-11-23/#cast-21383484")
                     block = page.locator("#cast-21383484")
                     expect(block.locator('a[href^="/hoste/"]')).to_have_text(["Martin Kupka", "Petra Vodová", "Radim Ivan"])
+                    expect(block.locator("time")).to_have_text("07:10")
+                    card = block.get_by_role("link", name="Karta ČRo")
+                    expect(card).to_have_attribute("href", re.compile(r"^https://plus\.rozhlas\.cz/.*-9658294$"))
                     block.get_by_role("link", name="Petra Vodová").click()
                     expect(page.locator('main a[href^="/instituce/"]')).to_have_attribute("href", "/instituce/univerzita-hradec-kralove/")
                     expect(page.get_by_text("Bez schváleného skóre", exact=True)).to_have_count(2)
