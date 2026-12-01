@@ -1,0 +1,70 @@
+{
+  "assessments": [
+    {
+      "id": "stan-economic-2025",
+      "subject": "stan",
+      "organization": "STAN",
+      "axis": "economic",
+      "score": 1,
+      "since": "2025-05-17",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "0993979",
+      "reviewedAt": "2026-12-01",
+      "reason": "Úprava daňové progrese a vratný bonus mají zvýšit příjmy i míru přerozdělování. Rozsah celého balíku není vyčíslen.",
+      "counterevidence": "Program současně navrhuje daňové odpočty u spoření na stáří. Progresi daně z příjmů ale výslovně spojuje s dodatečnými příjmy veřejných rozpočtů.",
+      "evidence": {
+        "author": "Starostové a nezávislí",
+        "date": "2025-05-17",
+        "locator": "Daně",
+        "quote": "Tím získáme dodatečné příjmy do veřejných rozpočtů, snížíme nerovnost ve společnosti",
+        "url": "https://www.starostove.cz/dobry-program-detailne"
+      },
+      "evidenceHash": "24600e3a7cf69a52ac38e590188f41c3cab0663e12d2557d72da8b797e7b6cad"
+    }
+  ],
+  "appearances": [
+    {
+      "recording": "https://www.mujrozhlas.cz/rapi/view/episode/1513f93f-7d8d-34c7-8e86-fa483ccdef88",
+      "date": "2026-11-24",
+      "person": "Danuše Nerudová",
+      "capacity": "politician",
+      "organization": "STAN",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "stan-economic-2025",
+      "source": "https://plus.rozhlas.cz/nerudova-unijni-rozpocet-je-neakceptovatelny-babis-svym-volicum-lhal-a-mohl-pro-9658608",
+      "quote": "europoslankyně Danuše Nerudová (STAN)",
+      "reason": "Rozhovor se zabývá výší víceletého rozpočtu EU a rozdělením výdajů na kohezi a další programy. ČRo uvádí hostku za STAN.",
+      "author": "Český rozhlas Plus",
+      "revision": 1,
+      "reviewedAt": "2026-12-01",
+      "ruleVersion": "0993979",
+      "origin": "automated"
+    },
+    {
+      "recording": "https://www.mujrozhlas.cz/rapi/view/episode/1513f93f-7d8d-34c7-8e86-fa483ccdef88",
+      "date": "2026-11-24",
+      "person": "Danuše Nerudová",
+      "capacity": "politician",
+      "organization": "STAN",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/nerudova-unijni-rozpocet-je-neakceptovatelny-babis-svym-volicum-lhal-a-mohl-pro-9658608",
+      "quote": "Na jedné straně sporu o rozpočet stojí čistí příjemci jako Česko",
+      "reason": "Anotace programu vymezuje rozhovor otázkami o příjmech Česka z rozpočtu EU. Text ČRo rozvádí objem a rozdělení výdajů a vyjednávání o emisních povolenkách. Tato rozpočtová a regulatorní témata leží mimo kulturní osu vymezenou právy a osobní volbou.",
+      "author": "Český rozhlas Plus",
+      "revision": 1,
+      "reviewedAt": "2026-12-01",
+      "ruleVersion": "0993979",
+      "origin": "automated",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/24/plus.json"
+    }
+  ]
+}

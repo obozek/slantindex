@@ -207,6 +207,23 @@
     ]
   },
   {
+    "id": "danuse-nerudova",
+    "name": "Danuše Nerudová",
+    "description": "Europoslankyně zvolená za STAN a členka rozpočtového výboru Evropského parlamentu. V Interview Plus hodnotila návrh víceletého rozpočtu Evropské unie.",
+    "appearances": [
+      {
+        "date": "2026-11-24",
+        "show": "Interview Plus",
+        "url": "https://plus.rozhlas.cz/nerudova-unijni-rozpocet-je-neakceptovatelny-babis-svym-volicum-lhal-a-mohl-pro-9658608",
+        "topic": "Výše rozpočtu EU a škrty ve společných programech",
+        "institution": "stan",
+        "affiliationRole": "Europoslankyně za",
+        "economic": "Nerudová v rozhovoru kritizuje navržené škrty ve fondu konkurenceschopnosti a v programech Horizont a Erasmus. Článek nevyčísluje její preferovanou celkovou úroveň zdanění.",
+        "cultural": "Rozhovor se zabývá také emisními povolenkami a vyjednáváním v Radě EU. Tyto výroky neposkytují podklad pro osobní skóre na kulturní ose."
+      }
+    ]
+  },
+  {
     "id": "david-klimes",
     "name": "David Klimeš",
     "description": "Komentátor a vysokoškolský pedagog. V Interview Plus hodnotil cestu české vlády do Izraele a roli opozice v české politice.",

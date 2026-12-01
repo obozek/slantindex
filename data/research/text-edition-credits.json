@@ -393,5 +393,14 @@
       "jud"
     ],
     "bylineSource": "https://plus.rozhlas.cz/rychetsky-babisova-vlada-nevnima-verejne-mineni-jejich-opojeni-moci-prekracuje-9656864"
+  },
+  "https://plus.rozhlas.cz/nerudova-unijni-rozpocet-je-neakceptovatelny-babis-svym-volicum-lhal-a-mohl-pro-9658608": {
+    "byline": [
+      "Pavlína Nečásková",
+      "ert"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/nerudova-unijni-rozpocet-je-neakceptovatelny-babis-svym-volicum-lhal-a-mohl-pro-9658608",
+    "presenter": "Pavlína Nečásková",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/24/plus.json"
   }
 }
