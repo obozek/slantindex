@@ -1,5 +1,5 @@
 ---
-import {guests} from "../../lib/profiles";
+import {guests, guestsByExcerpt, excerptSlotIds} from "../../lib/profiles";
 import GuestLinks from "../../components/GuestLinks.astro";
 import Layout from "../../components/Layout.astro";
 import { dateText, number, timeText } from "../../lib/data";
@@ -16,9 +16,13 @@ const untimedGuests = guests.flatMap(guest => guest.appearances
   .map(appearance => ({guest, appearance})));
 const matched = new Set(packet.airings.map(slot => slot.id));
 const evidence = [
-  ...packet.excerpts.flatMap(clip => Array.from(new Set(clip.segments.map(s => s.aircheck?.slotId ?? clip.slotId)), id =>
-    ({id, show: clip.show, label: "Ověřená část pořadu", href: "/porady/#ukazka-" + encodeURIComponent(clip.source)}))),
-  ...packet.stationCues.map(hour => ({id: hour.slotId, show: hour.show, label: "Příspěvky v hodinovém záznamu",
+  ...packet.excerpts.flatMap(clip => {
+    const ids = excerptSlotIds(clip);
+    const participants = ids.length === 1 ? guestsByExcerpt.get(clip.source) ?? [] : [];
+    return ids.map(id => ({id, show: clip.show, label: "Ověřená část pořadu", guests: participants,
+      href: "/porady/#ukazka-" + encodeURIComponent(clip.source)}));
+  }),
+  ...packet.stationCues.map(hour => ({id: hour.slotId, show: hour.show, label: "Příspěvky v hodinovém záznamu", guests: [],
     href: "/porady/#hodina-" + hour.slotId})),
 ];
 const partials = Map.groupBy(evidence, item => item.id);
@@ -54,7 +58,7 @@ const clock = new Intl.DateTimeFormat("cs-CZ", {timeZone: "Europe/Prague", hour:
     <h2>Doložené části vysílání</h2>
     <p>Tyto podklady dokládají jednotlivé příspěvky. Do počtu spárovaných nahrávek pořadů se samostatně nezapočítávají.</p>
     <ul>{Array.from(partials, ([id, items]) => <li id={"cast-" + id}>
-      {items[0].show} · termín {id}<ul>{items.map(item => <li><a href={item.href}>{item.label}</a></li>)}</ul></li>)}</ul>
+      {items[0].show} · termín {id}<ul>{items.map(item => <li><a href={item.href}>{item.label}</a>{item.guests.map(({guest}) => <> · <a href={"/hoste/" + guest.id + "/"}>{guest.name}</a></>)}</li>)}</ul></li>)}</ul>
   </section>}
   {packet.airings.length > 0 && <section>
     <h2>Doložené nahrávky</h2>

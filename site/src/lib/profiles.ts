@@ -26,6 +26,11 @@ function appearanceSlots(appearance: Appearance) {
     .sort((a, b) => Date.parse(a.start) - Date.parse(b.start));
 }
 
+// A compiled interview can contain parts from different schedule blocks.
+export function excerptSlotIds(clip: (typeof data.excerpts)[number]) {
+  return [...new Set(clip.segments.map(segment => segment.aircheck?.slotId ?? clip.slotId))];
+}
+
 const excerptBySource = new Map(data.excerpts.map(clip => [clip.source, clip]));
 const namedRelease = Object.keys(data.records.entity).length > 0;
 export const guests = data.mode === "observed" && !namedRelease

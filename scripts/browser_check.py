@@ -289,6 +289,15 @@ def main():
                     page.get_by_role("link", name="Asociace MOST UA-CZ", exact=True).click()
                     expect(page.get_by_role("heading", level=1)).to_have_text("Asociace MOST UA-CZ")
                     expect(page.get_by_role("link", name="Anna Abramchuk", exact=True)).to_be_visible()
+                if not data["records"]["entity"] and any(clip["slotId"] == 21383715 for clip in data["excerpts"]):
+                    page.goto(base + "/den/2026-11-25/#cast-21383715")
+                    excerpt = page.locator("#cast-21383715")
+                    expect(excerpt.locator('a[href^="/hoste/"]')).to_have_text(["Aleš Bělohradský", "Petr Mach"])
+                    excerpt.get_by_role("link", name="Petr Mach").click()
+                    expect(page.locator("main h1")).to_have_text("Petr Mach")
+                    expect(page.locator('main a[href*="#termin-"]')).to_have_count(0)
+                    page.get_by_role("link", name="Doložená část pořadu").click()
+                    expect(page.locator("details:target").get_by_role("link", name="Aleš Bělohradský")).to_be_visible()
                 sunday = data.get("additionalSchedules", {}).get("2026-11-29", {})
                 sunday_slots = {airing["id"] for airing in sunday.get("airings", [])}
                 if not data["records"]["entity"] and {21384139, 21384141}.issubset(sunday_slots):
