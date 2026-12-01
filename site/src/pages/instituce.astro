@@ -1,9 +1,9 @@
 ---
 import ProfileDirectorySearch from "../components/ProfileDirectorySearch.astro";
 import Layout from "../components/Layout.astro";
-import {institutions} from "../lib/profiles";
+import {guests, guestsAtInstitution, institutions} from "../lib/profiles";
 ---
 <Layout title="Instituce"><div class="profile-directory"><h1>Instituce</h1><p class="lead">Organizace ve vysílání ČRo Plus. Na profilu najdete doložená vystoupení a podklady k hodnocení.</p>
-{institutions.length > 0 && <><ProfileDirectorySearch id="institution-query" label="Vyhledat instituci" countLabel="Nalezené instituce" list="institution-list"/>
-<ul id="institution-list" class="profile-list institution-list">{institutions.map(item=><li id={item.id}><a href={"/instituce/"+item.id+"/"}>{item.name}</a></li>)}</ul></>}
+{institutions.length > 0 && <><ProfileDirectorySearch id="institution-query" label={guests.length ? "Vyhledat instituci podle názvu nebo jména hosta" : "Vyhledat instituci"} countLabel="Nalezené instituce" list="institution-list"/>
+<ul id="institution-list" class="profile-list institution-list">{institutions.map(item=><li id={item.id} data-keywords={guestsAtInstitution(item.id).flatMap(person => [person.name, ...(person.aliases ?? [])]).join(" ")}><a href={"/instituce/"+item.id+"/"}>{item.name}</a></li>)}</ul></>}
 {!institutions.length && <p>Pro toto období nejsou v katalogu profily organizací.</p>}</div></Layout>

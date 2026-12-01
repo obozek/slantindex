@@ -48,6 +48,11 @@ if (new Set(institutions.map(item => item.id)).size !== institutions.length) {
 }
 export const institutionByName = new Map(institutions.map(item => [item.name, item]));
 
+export function guestsAtInstitution(id: string) {
+  return guests.filter(person => person.appearances.some(appearance =>
+    appearance.institution === id || appearance.otherAffiliation?.institution === id));
+}
+
 const guestSlots = guests.flatMap(guest => guest.appearances.flatMap(appearance =>
   appearance.slots.map(slot => ({id: slot.id, guest, institutionId: appearance.institution, affiliationRole: appearance.affiliationRole}))
 ));
