@@ -1050,5 +1050,67 @@
         "url": "https://plus.rozhlas.cz/tanecni-vedec-laskavost-je-nekonecna-cesta-nemusite-se-bicovat-za-ze-neslo-ale-9659913"
       }
     ]
+  },
+  {
+    "id": "e2b",
+    "name": "E2B",
+    "kind": "Technologická společnost",
+    "description": "Technologická firma, která nabízí výpočetní prostředí pro aplikace využívající AI. V době rozhovoru řídila její provoz Aneta Bernardová.",
+    "about": "https://e2b.dev/about",
+    "finding": "E2B zveřejňuje zdrojový kód prostředí pro spouštění programů vytvářených pomocí AI.",
+    "publication": "https://e2b.dev/open-source",
+    "example": {
+      "date": "2026-11-30",
+      "show": "Reparát",
+      "topic": "Pravidla pro používání umělé inteligence při výuce",
+      "url": "https://plus.rozhlas.cz/zakazat-umelou-inteligenci-ve-skole-nepomuze-zaci-potrebuji-vedet-kdy-ji-smeji-9659629"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "reason": "Doporučení financovat školní přístup k AI patří Bernardové. Článek je neoznačuje za návrh firmy.",
+        "date": "2026-11-30",
+        "document": "Hosté a jejich role v Reparátu",
+        "url": "https://plus.rozhlas.cz/zakazat-umelou-inteligenci-ve-skole-nepomuze-zaci-potrebuji-vedet-kdy-ji-smeji-9659629"
+      },
+      {
+        "axis": "cultural",
+        "reason": "Otevřený zdrojový kód je způsob vývoje softwaru. Článek nepřináší stanovisko firmy k občanským právům.",
+        "date": "2026-11-30",
+        "document": "Hosté a jejich role v Reparátu",
+        "url": "https://plus.rozhlas.cz/zakazat-umelou-inteligenci-ve-skole-nepomuze-zaci-potrebuji-vedet-kdy-ji-smeji-9659629"
+      }
+    ]
+  },
+  {
+    "id": "microsoft",
+    "name": "Microsoft",
+    "kind": "Technologická společnost",
+    "description": "Technologická společnost, jejíž vzdělávací programy v pořadu představil jejich manažer Karel Klatovský.",
+    "about": "https://www.microsoft.com/cs-cz/",
+    "finding": "Česká pobočka zveřejnila v roce 2025 bezplatnou příručku o využití AI pro učitele.",
+    "publication": "https://news.microsoft.com/cs-cz/2025/08/28/microsoft-pomaha-skolam-vstoupit-do-noveho-skolniho-roku-s-umelou-inteligenci/",
+    "example": {
+      "date": "2026-11-30",
+      "show": "Reparát",
+      "topic": "Pravidla pro používání umělé inteligence při výuce",
+      "url": "https://plus.rozhlas.cz/zakazat-umelou-inteligenci-ve-skole-nepomuze-zaci-potrebuji-vedet-kdy-ji-smeji-9659629"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "reason": "Bezplatná příručka pro učitele nedokládá postoj firmy k daním či k přerozdělování.",
+        "date": "2026-11-30",
+        "document": "Hosté a jejich role v Reparátu",
+        "url": "https://plus.rozhlas.cz/zakazat-umelou-inteligenci-ve-skole-nepomuze-zaci-potrebuji-vedet-kdy-ji-smeji-9659629"
+      },
+      {
+        "axis": "cultural",
+        "reason": "Vystoupení manažera o bezpečné práci se školními daty neurčuje stanovisko firmy k občanským právům.",
+        "date": "2026-11-30",
+        "document": "Hosté a jejich role v Reparátu",
+        "url": "https://plus.rozhlas.cz/zakazat-umelou-inteligenci-ve-skole-nepomuze-zaci-potrebuji-vedet-kdy-ji-smeji-9659629"
+      }
+    ]
   }
 ]

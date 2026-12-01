@@ -1,5 +1,28 @@
 [
   {
+    "id": "aneta-bernardova",
+    "name": "Aneta Bernardová",
+    "description": "Právnička a lektorka etiky umělé inteligence. V Reparátu vysvětlovala, proč mají školy žákům předem říct, k čemu smějí nástroje používat.",
+    "portraitNote": {
+      "text": "Autorkou fotografie u vydání je Kateřina Cibulka. Licence k převzetí portrétu zatím není doložena.",
+      "label": "Fotografie u rozhovoru ČRo",
+      "url": "https://plus.rozhlas.cz/zakazat-umelou-inteligenci-ve-skole-nepomuze-zaci-potrebuji-vedet-kdy-ji-smeji-9659629"
+    },
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "show": "Reparát",
+        "topic": "Pravidla pro používání umělé inteligence při výuce",
+        "url": "https://plus.rozhlas.cz/zakazat-umelou-inteligenci-ve-skole-nepomuze-zaci-potrebuji-vedet-kdy-ji-smeji-9659629",
+        "institution": "e2b",
+        "affiliationRole": "Vedení provozu",
+        "economic": "Bernardová doporučuje, aby přístup k nástrojům zajistila škola i dětem, jejichž rodiče placenou verzi nepořídí. Rozpočtový dopad ani změnu celkových výdajů nevyčísluje.",
+        "cultural": "Navrhuje společná pravidla pro školy kvůli rozdílům mezi regiony. Toto doporučení samo neurčuje její postoj k občanským právům.",
+        "roleNote": "ČRo uvádí zaměstnání v E2B. Doporučení pro školy vyslovila jako právnička a lektorka, zastupování firmy doloženo není."
+      }
+    ]
+  },
+  {
     "id": "anna-abramchuk",
     "name": "Anna Abramchuk",
     "description": "Spoluzakladatelka Asociace MOST UA-CZ. V pořadu s ní vedla rozhovor Oleksandra Simochko.",
@@ -359,6 +382,28 @@
         "roleNote": "V době rozhovoru vedl redakci Tanečních aktualit. O psychologii výkonu hovořil jako odborník z vlastní praxe.",
         "economic": "Rozhovor o motivaci sportovců a tanečníků nedokládá Bartošův postoj k financování sportu nebo kultury.",
         "cultural": "Doporučení pracovat se sebekritikou se týká duševní pohody. Nedává podklad pro hodnocení jeho postoje k občanským svobodám."
+      }
+    ]
+  },
+  {
+    "id": "karel-klatovsky",
+    "name": "Karel Klatovský",
+    "description": "Autor příručky pro využití umělé inteligence ve školství. V Reparátu popsal, jak může učitel používat AI při přípravě výuky.",
+    "portraitNote": {
+      "text": "Autorkou fotografie u vydání je Kateřina Cibulka. Licence k převzetí portrétu zatím není doložena.",
+      "label": "Fotografie u rozhovoru ČRo",
+      "url": "https://plus.rozhlas.cz/zakazat-umelou-inteligenci-ve-skole-nepomuze-zaci-potrebuji-vedet-kdy-ji-smeji-9659629"
+    },
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "show": "Reparát",
+        "topic": "Pravidla pro používání umělé inteligence při výuce",
+        "url": "https://plus.rozhlas.cz/zakazat-umelou-inteligenci-ve-skole-nepomuze-zaci-potrebuji-vedet-kdy-ji-smeji-9659629",
+        "institution": "microsoft",
+        "affiliationRole": "Manažer vzdělávacích programů",
+        "economic": "Mluví o úspoře administrativní práce učitelů. Text neuvádí návrh na změnu rozpočtu škol ani daní.",
+        "cultural": "Doporučuje schválené nástroje, které se neučí z vložených školních materiálů. Doporučení k bezpečnosti výuky nestačí pro zařazení na kulturní ose."
       }
     ]
   },
@@ -733,6 +778,35 @@
         "economic": "Vysvětluje fungování bank a plateb. Rozhovor o formě peněz neurčuje cílovou výši veřejných výdajů.",
         "cultural": "Přisuzuje význam anonymitě hotovosti, její zakotvení v ústavě však nepovažuje za nutné. Tento dílčí názor nestačí na celkové kulturní skóre.",
         "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/cc923c12-81c8-3d1e-b0fe-5d0f500bb9cf"
+      }
+    ]
+  },
+  {
+    "id": "pavel-vana",
+    "name": "Pavel Váňa",
+    "description": "Částicový fyzik. V Žárovkách vysvětloval, co lze ze srážek jader zjistit o počátcích vesmíru.",
+    "portraitNote": {
+      "text": "Fotografii pořídila Kateřina Dvořáková pro Český rozhlas. Oprávnění k převzetí snímku zatím chybí.",
+      "label": "Fotografie u rozhovoru ČRo",
+      "url": "https://dvojka.rozhlas.cz/o-tom-jak-se-rodi-vedci-i-zkoumani-pocatku-vesmiru-zarovky-s-pavlem-vanou-9652792"
+    },
+    "appearances": [
+      {
+        "date": "2026-10-31",
+        "show": "Žárovky",
+        "topic": "Výzkum raného vesmíru a práce částicového fyzika",
+        "url": "https://dvojka.rozhlas.cz/o-tom-jak-se-rodi-vedci-i-zkoumani-pocatku-vesmiru-zarovky-s-pavlem-vanou-9652792",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/939ac911-d16a-3f5d-96f6-5a14d08c42b3",
+        "institution": "univerzita-karlova",
+        "workplace": "Matematicko-fyzikální fakulta UK",
+        "affiliationRole": "Studium",
+        "roleNote": "CERN je v rozhovoru místem experimentu. Váňa popisuje vlastní práci, ČRo jej nepředstavuje jako mluvčího CERN ani univerzity.",
+        "professionalSource": {
+          "label": "Rozhovor na Matfyz.cz o experimentu ATLAS",
+          "url": "https://www.matfyz.cz/clanky/zacinajici-fyzik-veda-je-vzrusujici-cesta"
+        },
+        "economic": "Na příkladech webu a lékařské diagnostiky vysvětluje přínos základního výzkumu. Výši veřejných výdajů na výzkum nenavrhuje.",
+        "cultural": "Popularizace částicové fyziky v tomto vydání nedokládá stanovisko k občanským právům ani společenským normám."
       }
     ]
   },

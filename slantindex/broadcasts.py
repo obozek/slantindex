@@ -210,7 +210,7 @@ def observed_broadcasts(directory, first, last):
             if "creditSource" in record:
                 credit_url = urlsplit(record["creditSource"])
                 require(credit_url.scheme == "https" and credit_url.netloc in (
-                    "radiozurnal.rozhlas.cz", "plus.rozhlas.cz", "www.irozhlas.cz", "www.mujrozhlas.cz"
+                    "radiozurnal.rozhlas.cz", "dvojka.rozhlas.cz", "plus.rozhlas.cz", "www.irozhlas.cz", "www.mujrozhlas.cz"
                 ), "Invalid broadcaster credit source")
                 meta["creditSource"] = record["creditSource"]
             orgs = meta["organizations"]
