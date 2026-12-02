@@ -487,6 +487,8 @@ class ResearchWindowTests(unittest.TestCase):
         self.assertIn("tři programově doložené reprízy", appearance["roleNote"])
         self.assertIn("nestačí ke skóre", appearance["economic"])
         self.assertIn("kulturní skóre ČSOB +1 se na ni nepoužije", appearance["cultural"])
+        self.assertEqual(appearance["culturalEvidence"]["author"], "Václav Pešička")
+        self.assertEqual(decisions[0]["author"], "Václav Pešička")
         self.assertIn("Oprávnění", profile["portraitNote"]["text"])
 
         affiliations = json.loads((source / "guest-affiliations.json").read_text())
