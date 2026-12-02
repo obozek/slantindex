@@ -95,7 +95,7 @@ def main():
                     panel = page.locator("#economic-bin--1")
                     expect(panel).to_have_js_property("open", True)
                     panel.locator('a[href^="/vysilani/"]').first.click()
-                    page.get_by_role("link",name="Podklad pro skóre").first.click()
+                    page.get_by_role("link",name="Podklad posouzení").first.click()
                     page.get_by_role("link",name="Otevřít původní doklad").click()
                     assert page.url.endswith("/metodika/#doklad-model")
                 if mode == "observed" and data.get("researchWindow"):
