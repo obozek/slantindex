@@ -1537,6 +1537,37 @@
     ]
   },
   {
+    "id": "praha-sobe",
+    "name": "Praha sobě",
+    "kind": "Pražská městská politická strana",
+    "description": "Praha sobě je městská politická strana působící v Praze. Její předseda Adam Scheinherr vystoupil v Interview Plus jako nastupující náměstek primátora pro dopravu.",
+    "about": "https://prahasobe.cz/",
+    "finding": "V programu pro komunální volby 2026 strana navrhla investovat nahromaděné městské rezervy do dopravní infrastruktury, škol a výstavby městských bytů.",
+    "publication": "https://prahasobe.cz/praha-sobe-volebni-program-2026.pdf",
+    "example": {
+      "date": "2026-11-25",
+      "show": "Interview Plus",
+      "topic": "Doprava v Praze",
+      "url": "https://plus.rozhlas.cz/praha-neni-dimenzovana-pro-takove-mnozstvi-aut-s-novymi-projekty-ma-pomoci-stat-9658860"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-09-16",
+        "reason": "Program navrhuje uvolnit 175 miliard korun městských rezerv pro dopravní infrastrukturu, nové školy a rozsáhlou výstavbu městských bytů. Jde o omezené zvýšení investic a přerozdělování na úrovni města.",
+        "document": "Program Praha sobě pro komunální volby 2026, oddíl Dluhy – hospodaření a rozpočet",
+        "url": "https://prahasobe.cz/praha-sobe-volebni-program-2026.pdf#page=2"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-09-16",
+        "reason": "Program požaduje bezbariérovou veřejnou dopravu a cílenou pomoc dětem ze sociálně slabších rodin. Tyto návrhy samy neurčují obecný postoj strany k rozsahu osobních práv, osobní volby nebo tradičních pravidel; kulturní skóre proto zůstává bez dostatečného podkladu.",
+        "document": "Program Praha sobě pro komunální volby 2026, oddíly o dostupnosti a sociálních službách",
+        "url": "https://prahasobe.cz/praha-sobe-volebni-program-2026.pdf#page=2"
+      }
+    ]
+  },
+  {
     "id": "kdh",
     "name": "KDH",
     "kind": "Slovenské politické hnutí",

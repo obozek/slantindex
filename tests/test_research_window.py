@@ -342,6 +342,42 @@ class ResearchWindowTests(unittest.TestCase):
         self.assertIn("se z jmenovatele kulturní osy neodečítá", appearance["cultural"])
         self.assertIn("oprávnění k jejímu převzetí", profile["portraitNote"]["text"])
 
+    def test_scheinherr_applies_praha_sobe_economic_score_and_excludes_culture(self):
+        source = ROOT / "data/research"
+        recording = "https://www.mujrozhlas.cz/rapi/view/episode/6c185866-20db-339e-9f8b-07d05b0fa3d1"
+        broadcasts = json.loads(
+            (source / "broadcasts" / "2026-10-29_2026-11-27.json").read_text())
+        episode = next(item for item in broadcasts if item["source"] == recording)
+        self.assertEqual(episode["organizations"], ["Praha sobě"])
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]],
+                         [(21383735, False), (21383759, True), (21383811, True)])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        decisions = sorted((item for item in reviewed["appearances"]
+                            if item["recording"] == recording), key=lambda item: item["axis"])
+        self.assertEqual([(item["axis"], item["status"], item["assessment"])
+                          for item in decisions],
+                         [("cultural", "excluded", None),
+                          ("economic", "relevant", "praha-sobe-economic-2026")])
+        economic = next(item for item in reviewed["assessments"]
+                        if item["id"] == "praha-sobe-economic-2026")
+        cultural = next(item for item in reviewed["assessments"]
+                        if item["id"] == "praha-sobe-cultural-insufficient-2026")
+        self.assertEqual((economic["organization"], economic["score"], economic["decision"]),
+                         ("Praha sobě", 1, "approved"))
+        self.assertEqual((cultural["score"], cultural["status"]), (None, "insufficient"))
+
+        profiles = json.loads((source / "public-guest-profiles.json").read_text())
+        profile = next(item for item in profiles if item["name"] == "Adam Scheinherr")
+        appearance = profile["appearances"][0]
+        self.assertEqual(appearance["institution"], "praha-sobe")
+        self.assertIn("nejde o osobní skóre", appearance["economic"])
+        self.assertIn("dvě reprízy", appearance["roleNote"])
+
+        images = json.loads((source / "profile-images.json").read_text())
+        self.assertEqual(images["adam-scheinherr"]["license"], "CC BY 4.0")
+        self.assertEqual(images["praha-sobe"]["license"], "Public domain")
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.

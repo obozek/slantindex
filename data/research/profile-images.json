@@ -1,4 +1,11 @@
 {
+  "adam-scheinherr": {
+    "source": "https://commons.wikimedia.org/wiki/File:Adam_Scheinherr_2024-07.jpg",
+    "credit": "Pankrach",
+    "license": "CC BY 4.0",
+    "image": "/profily/adam-scheinherr.jpg",
+    "alt": "Adam Scheinherr v roce 2024"
+  },
   "ano": {
     "source": "https://commons.wikimedia.org/wiki/File:ANO_Logo.svg",
     "credit": "ANO",
@@ -292,6 +299,13 @@
     "image": "/profily/petr-just.webp",
     "original": true,
     "alt": "Petr Just při besedě v roce 2023"
+  },
+  "praha-sobe": {
+    "source": "https://commons.wikimedia.org/wiki/File:PRAHA_SOB%C4%9A_Logo.svg",
+    "credit": "Pražská městská strana Praha sobě",
+    "license": "Public domain",
+    "image": "/profily/praha-sobe.svg",
+    "alt": "Logo Praha sobě"
   },
   "petr-mach": {
     "source": "https://commons.wikimedia.org/wiki/File:Petr_Mach.jpg",

@@ -1,5 +1,42 @@
 [
   {
+    "id": "adam-scheinherr",
+    "name": "Adam Scheinherr",
+    "description": "Předseda Praha sobě a pražský náměstek pro dopravu. V Interview Plus mluvil o dopravních stavbách, jejich financování a kapacitě pražské silniční sítě.",
+    "appearances": [
+      {
+        "date": "2026-11-25",
+        "show": "Interview Plus",
+        "topic": "Doprava v Praze",
+        "url": "https://plus.rozhlas.cz/praha-neni-dimenzovana-pro-takove-mnozstvi-aut-s-novymi-projekty-ma-pomoci-stat-9658860",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/6c185866-20db-339e-9f8b-07d05b0fa3d1",
+        "institution": "praha-sobe",
+        "affiliationRole": "Předseda a náměstek primátora pro dopravu",
+        "roleNote": "ČRo uvádí Adama Scheinherra jako jediného hosta vydání a jako předsedu Praha sobě. Petr Vizina a ert jsou podepsaní jako autoři článku, nikoli jako hosté. Program obsahuje jeden první termín a dvě reprízy.",
+        "professionalSource": {
+          "label": "Profil předsedy na webu Praha sobě",
+          "url": "https://prahasobe.cz/"
+        },
+        "economic": "Scheinherr prosazuje financování velkých dopravních staveb také ve spolupráci se státem a odmítá dlouhé spoření před zahájením investic. Pro výpočet platí schválené ekonomické skóre Praha sobě +1; nejde o osobní skóre Scheinherra.",
+        "economicEvidence": {
+          "author": "Adam Scheinherr",
+          "date": "2026-11-25",
+          "locator": "Oddíl Poučení z minulosti",
+          "quote": "Takže si na ně musíme šetřit, což je nesystémové a nedává to finanční smysl.",
+          "url": "https://plus.rozhlas.cz/praha-neni-dimenzovana-pro-takove-mnozstvi-aut-s-novymi-projekty-ma-pomoci-stat-9658860"
+        },
+        "cultural": "Rozhovor se týká dopravy, investic a financování staveb. Nedokládá postoj k osobním svobodám, rovným právům ani tradičním společenským pravidlům, proto je účast na kulturní ose doloženě mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Adam Scheinherr",
+          "date": "2026-11-25",
+          "locator": "Oddíl Poučení z minulosti",
+          "quote": "Když si financujete dům, tak využíváte hypotéku.",
+          "url": "https://plus.rozhlas.cz/praha-neni-dimenzovana-pro-takove-mnozstvi-aut-s-novymi-projekty-ma-pomoci-stat-9658860"
+        }
+      }
+    ]
+  },
+  {
     "id": "ales-belohradsky",
     "name": "Aleš Bělohradský",
     "description": "Analytik Centra veřejných financí se zaměřením na státní rozpočet. V Ranním Plus hodnotil návrh na rok 2027 a možnosti konsolidace.",
