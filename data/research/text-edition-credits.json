@@ -411,5 +411,14 @@
       "ntu"
     ],
     "bylineSource": "https://plus.rozhlas.cz/neplatici-alimentu-znovu-za-mrize-odstrasi-mini-neuplne-rodiny-vezeni-nepomaha-9646107"
+  },
+  "https://plus.rozhlas.cz/je-ai-pro-lidstvo-bezpecna-ano-ale-venujme-se-rizikum-zni-z-microsoftu-holy-9640855": {
+    "presenter": "Lucie Vopálenská",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/09/04/plus.json",
+    "byline": [
+      "Lucie Vopálenská",
+      "aha"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/je-ai-pro-lidstvo-bezpecna-ano-ale-venujme-se-rizikum-zni-z-microsoftu-holy-9640855"
   }
 }

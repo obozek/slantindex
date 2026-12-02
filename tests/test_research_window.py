@@ -689,6 +689,68 @@ class ResearchWindowTests(unittest.TestCase):
         profile_source = (ROOT / "site/src/lib/profiles.ts").read_text()
         self.assertNotIn(".filter(a => a.exactSlotUnknown", profile_source)
 
+    def test_september_ai_safety_repeat_excludes_both_axes_without_inventing_scores(self):
+        source = ROOT / "data/research"
+        recording = "https://www.mujrozhlas.cz/pro-proti/vyhubi-nas-umela-inteligence"
+        episode = json.loads((source / "broadcasts" / "2026-09-28.json").read_text())[0]
+        self.assertEqual((episode["date"], episode["source"]), ("2026-09-04", recording))
+        self.assertEqual(episode["guestCredits"], [
+            {"name": "Dalibor Kačmář",
+             "capacity": ("ředitel pro technologie a bezpečnost české a slovenské "
+                          "pobočky Microsoftu")},
+            {"name": "Josef Holý",
+             "capacity": "odborník na AI a spoluautor projektu Kanárci v síti"},
+        ])
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]], [
+            (21256569, False), (21256599, True), (21256633, True),
+            (21256653, True), (21259083, True),
+        ])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] == recording]
+        self.assertEqual(len(decisions), 4)
+        self.assertEqual({(item["person"], item["axis"], item["status"],
+                           item["assessment"]) for item in decisions}, {
+            ("Dalibor Kačmář", "economic", "excluded", None),
+            ("Dalibor Kačmář", "cultural", "excluded", None),
+            ("Josef Holý", "economic", "excluded", None),
+            ("Josef Holý", "cultural", "excluded", None),
+        })
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in decisions}, {("equal-share", 2)})
+        for item in decisions:
+            self.assertEqual(item["source"], item["scopeSource"])
+            self.assertTrue(item["quote"].strip() and item["reason"].strip())
+        holy = next(item for item in decisions if item["person"] == "Josef Holý")
+        self.assertEqual((holy["capacity"], holy["organization"]), ("independent", None))
+
+        profiles = json.loads((source / "public-guest-profiles.json").read_text())
+        kacmar = next(item for item in profiles if item["id"] == "dalibor-kacmar")
+        holy_profile = next(item for item in profiles if item["id"] == "josef-holy")
+        self.assertEqual(kacmar["appearances"][0]["institution"],
+                         "microsoft-cesko-a-slovensko")
+        self.assertIsNone(holy_profile["appearances"][0]["institution"])
+        self.assertIn("nepřenáší", holy_profile["appearances"][0]["roleNote"])
+        self.assertIn("čtyři reprízy", kacmar["appearances"][0]["roleNote"])
+
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        self.assertEqual({(item["guest"], item["institution"], item["role"])
+                          for item in affiliations if item["guest"] in {
+                              "dalibor-kacmar", "josef-holy"}}, {
+            ("dalibor-kacmar", "microsoft-cesko-a-slovensko",
+             "Ředitel pro technologie a bezpečnost"),
+            ("josef-holy", "kanarci-v-siti", "Spoluautor projektu"),
+        })
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        edition = episode["creditSource"]
+        self.assertEqual(credits[edition]["presenter"], "Lucie Vopálenská")
+
+        images = json.loads((source / "profile-images.json").read_text())
+        for key in ("dalibor-kacmar", "josef-holy", "microsoft-cesko-a-slovensko",
+                    "kanarci-v-siti"):
+            self.assertNotIn(key, images)
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.

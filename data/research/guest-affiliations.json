@@ -86,5 +86,21 @@
     "checked": "2026-12-02",
     "source": "https://aoov.cz/lide/",
     "label": "AOOV – výbor asociace"
+  },
+  {
+    "guest": "dalibor-kacmar",
+    "institution": "microsoft-cesko-a-slovensko",
+    "role": "Ředitel pro technologie a bezpečnost",
+    "checked": "2026-12-02",
+    "source": "https://news.microsoft.com/cs-cz/exec/dalibor-kacmar/",
+    "label": "Microsoft News Center – profesní profil"
+  },
+  {
+    "guest": "josef-holy",
+    "institution": "kanarci-v-siti",
+    "role": "Spoluautor projektu",
+    "checked": "2026-12-02",
+    "source": "https://www.kanarci.online/",
+    "label": "Kanárci v síti – oficiální popis projektu"
   }
 ]

@@ -1,3 +1,6 @@
+Warning: truncated output (original token count: 51142)
+Total output lines: 3180
+
 [
   {
     "id": "adam-scheinherr",
@@ -1576,71 +1579,7 @@
         "url": "https://plus.rozhlas.cz/co-zmeni-letna-vlada-komunikuje-permanentne-rika-vondracek-milion-chvilek-dialog-9658278",
         "institution": "milion-chvilek",
         "affiliationRole": "Místopředsedkyně",
-        "roleNote": "ČRo ji uvádí jako místopředsedkyni Milionu chvilek pro demokracii. Vystupovala jako hostka za spolek; debatu moderoval Lukáš Matoška.",
-        "professionalSource": {
-          "label": "Uvedení hostů a moderátora v textu ČRo Plus",
-          "url": "https://plus.rozhlas.cz/co-zmeni-letna-vlada-komunikuje-permanentne-rika-vondracek-milion-chvilek-dialog-9658278"
-        },
-        "economic": "Požadovala stabilní a předvídatelné financování médií veřejné služby. Připouští několik způsobů a neurčuje celkovou výši daní, výdajů ani přerozdělování; ekonomický posudek spolku je proto zveřejněn jako nedostatečný.",
-        "economicEvidence": {
-          "author": "Mariana Novotná Nachtigallová",
-          "date": "2026-11-23",
-          "locator": "Odpověď k nezávislosti a financování médií veřejné služby",
-          "quote": "Myslím si, že způsobů, jak zajistit nezávislost a pojistky nezávislosti veřejnoprávních médií a jak zajistit stabilní a předvídatelné financování pro Českou televizi a Český rozhlas je plno.",
-          "url": "https://plus.rozhlas.cz/co-zmeni-letna-vlada-komunikuje-permanentne-rika-vondracek-milion-chvilek-dialog-9658278"
-        },
-        "cultural": "Prosazovala pojistky redakční nezávislosti a veřejné projednávání změn s odborníky. Zveřejněné skóre patří spolku Milion chvilek a platí pro tuto institucionální účast, nikoli jako osobní skóre hostky.",
-        "culturalEvidence": {
-          "author": "Mariana Novotná Nachtigallová",
-          "date": "2026-11-23",
-          "locator": "Odpověď k dialogu vlády s odborníky a veřejností",
-          "quote": "Vláda by měla začít s odborníky a s veřejností komunikovat všechna ta témata, která vzbuzují znepokojení a obavy veřejnosti.",
-          "url": "https://plus.rozhlas.cz/co-zmeni-letna-vlada-komunikuje-permanentne-rika-vondracek-milion-chvilek-dialog-9658278"
-        }
-      }
-    ]
-  },
-  {
-    "id": "marketa-gregorova",
-    "name": "Markéta Gregorová",
-    "description": "Europoslankyně za Piráty. V Bruselských chlebíčcích vysvětlovala, proč mají politici veřejnosti představovat svou práci i Evropskou unii.",
-    "appearances": [
-      {
-        "date": "2026-11-23",
-        "show": "Bruselské chlebíčky",
-        "topic": "Jak europoslanci informují voliče o své práci",
-        "url": "https://www.irozhlas.cz/zpravy-svet/medialni-zkratky-stirani-oponentu-i-tanecky-na-tiktoku-jak-europoslanci_2611230741_eml",
-        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/0e9d24ba-32e4-3039-bbb3-bef9882c8e48",
-        "institution": "pirati",
-        "affiliationRole": "Europoslankyně za",
-        "roleNote": "Text ČRo uvádí Gregorovou mezi pěti dotazovanými europoslanci. Zdeňka Trachtová je autorkou článku; samostatného moderátora text neidentifikuje.",
-        "professionalSource": {
-          "label": "Profil poslankyně Evropského parlamentu a členství v Pirátech",
-          "url": "https://www.europarl.europa.eu/meps/cs/197549/MARKETA_GREGOROVA/home"
-        },
-        "economic": "Gregorová mluví o veřejné prezentaci politické práce a volební účasti, nikoli o daních, veřejných výdajích nebo přerozdělování. Ekonomická účast je proto mimo rozsah.",
-        "economicEvidence": {
-          "author": "Markéta Gregorová",
-          "date": "2026-11-23",
-          "locator": "Oddíl Politika je boj o pozornost",
-          "quote": "Součástí naší práce musí být i propagace – nejen své práce, ale i Evropy, kterou zastupujeme.",
-          "url": "https://www.irozhlas.cz/zpravy-svet/medialni-zkratky-stirani-oponentu-i-tanecky-na-tiktoku-jak-europoslanci_2611230741_eml"
-        },
-        "cultural": "Výrok o politické komunikaci a volební účasti neobsahuje návrh k osobním svobodám, rovným právům ani tradičním společenským pravidlům. Kulturní účast je proto mimo rozsah a kulturní skóre Pirátů +2 se na ni nepoužije.",
-        "culturalEvidence": {
-          "author": "Markéta Gregorová",
-          "date": "2026-11-23",
-          "locator": "Oddíl Politika je boj o pozornost",
-          "quote": "Protože podívejme se na tu volební účast. To je naše vizitka.",
-          "url": "https://www.irozhlas.cz/zpravy-svet/medialni-zkratky-stirani-oponentu-i-tanecky-na-tiktoku-jak-europoslanci_2611230741_eml"
-        }
-      }
-    ]
-  },
-  {
-    "id": "martin-kupec",
-    "name": "Martin Kupec",
-    "description": "Poslanec za ANO. V debatě obhajoval postup komise při výběru předsedy antimonopolního úřadu.",
+        "roleNote": "ČRo ji uvádí jako místopředsedkyni Milionu chvilek p…1142 tokens truncated…ise při výběru předsedy antimonopolního úřadu.",
     "appearances": [
       {
         "institution": "ano",
@@ -3090,6 +3029,89 @@
           "locator": "Oddíly k neplacení výživného, konopí a podmíněnému propuštění",
           "quote": "Úpravy týkající se konopí odpovídají směřování AOOV usilující o snižování trestní represe a podporu méně represivních přístupů tam, kde je to možné.",
           "url": "https://aoov.cz/novela-trestniho-zakoniku-byla-schvalena-senatem-parlamentu-cr-2/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dalibor-kacmar",
+    "name": "Dalibor Kačmář",
+    "description": "Ředitel pro technologie a bezpečnost Microsoftu pro český a slovenský trh. V Pro a proti vysvětloval bezpečnostní rizika autonomních systémů AI a potřebu technických pojistek a lidské kontroly.",
+    "portraitNote": {
+      "text": "Oficiální tiskový profil Microsoftu nabízí portrét ke stažení, ale na stránce není uvedena licence dovolující jeho převzetí do nezávislého profilu.",
+      "url": "https://news.microsoft.com/cs-cz/exec/dalibor-kacmar/",
+      "label": "Microsoft News Center – profesní profil a fotografie"
+    },
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-04",
+        "topic": "Bezpečnost autonomních systémů umělé inteligence",
+        "url": "https://plus.rozhlas.cz/je-ai-pro-lidstvo-bezpecna-ano-ale-venujme-se-rizikum-zni-z-microsoftu-holy-9640855",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/vyhubi-nas-umela-inteligence",
+        "institution": "microsoft-cesko-a-slovensko",
+        "affiliationRole": "Ředitel pro technologie a bezpečnost",
+        "roleNote": "ČRo uvádí Dalibora Kačmáře za českou a slovenskou pobočku Microsoftu a Josefa Holého jako odborníka na AI a spoluautora projektu Kanárci v síti. Lucie Vopálenská je autorka a moderátorka, do hostovské účasti se nepočítá. Program dokládá premiéru a čtyři reprízy.",
+        "professionalSource": {
+          "label": "Microsoft News Center – ředitel pro technologie a bezpečnost",
+          "url": "https://news.microsoft.com/cs-cz/exec/dalibor-kacmar/"
+        },
+        "economic": "Vydání se věnuje technickému zabezpečení, testování a kontrole autonomních systémů AI. Text nedokládá návrh Microsoftu nebo Kačmáře na změnu daní, veřejných výdajů ani přerozdělování, proto je účast pro ekonomickou osu mimo rozsah a žádné institucionální skóre se nepoužije.",
+        "economicEvidence": {
+          "author": "Dalibor Kačmář",
+          "date": "2026-09-04",
+          "locator": "Odpověď na úvodní otázku k bezpečnosti AI",
+          "quote": "Já myslím, že je to stále bezpečný projekt. Ale je důležité se věnovat právě rizikům nebo situacím, kdy by se použití umělé inteligence mohlo dostat mimo naši kontrolu.",
+          "url": "https://plus.rozhlas.cz/je-ai-pro-lidstvo-bezpecna-ano-ale-venujme-se-rizikum-zni-z-microsoftu-holy-9640855"
+        },
+        "cultural": "Debata řeší technické pojistky, bezpečnostní testování a odpovědnost za systémy AI. Text nedokládá postoj k osobním svobodám, rovným právům ani tradičním pravidlům soukromého života, proto je účast mimo kulturní osu a žádné institucionální skóre se nepoužije.",
+        "culturalEvidence": {
+          "author": "Dalibor Kačmář",
+          "date": "2026-09-04",
+          "locator": "Vysvětlení významu bezpečnostních pojistek",
+          "quote": "Bez odpovídajících pojistek se může stát, že takzvaní AI agenti dovedou obejít technická omezení, která se jim nastavila.",
+          "url": "https://plus.rozhlas.cz/je-ai-pro-lidstvo-bezpecna-ano-ale-venujme-se-rizikum-zni-z-microsoftu-holy-9640855"
+        }
+      }
+    ]
+  },
+  {
+    "id": "josef-holy",
+    "name": "Josef Holý",
+    "description": "Odborník na umělou inteligenci, digitální manipulace a dezinformace a spoluautor projektu Kanárci v síti. V Pro a proti požadoval větší transparentnost a bezpečnostní odpovědnost technologických firem.",
+    "portraitNote": {
+      "text": "ČRo zveřejnilo společnou fotografii hostů s kreditem Kateřiny Cibulky, ale nedoložilo licenci k převzetí samostatného portrétu. Web Kanárků v síti označuje svůj obsah jako chráněný autorským právem.",
+      "url": "https://plus.rozhlas.cz/je-ai-pro-lidstvo-bezpecna-ano-ale-venujme-se-rizikum-zni-z-microsoftu-holy-9640855",
+      "label": "Fotografie u vydání ČRo"
+    },
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-04",
+        "topic": "Bezpečnost autonomních systémů umělé inteligence",
+        "url": "https://plus.rozhlas.cz/je-ai-pro-lidstvo-bezpecna-ano-ale-venujme-se-rizikum-zni-z-microsoftu-holy-9640855",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/vyhubi-nas-umela-inteligence",
+        "institution": null,
+        "roleNote": "ČRo uvádí Josefa Holého jako odborníka na AI a spoluautora projektu Kanárci v síti, nikoli výslovně jako jeho mluvčího. Vazba na projekt je profesní afiliace a nepřenáší na tuto účast institucionální skóre. Dalibor Kačmář vystupuje za Microsoft; Lucie Vopálenská je autorka a moderátorka. Program dokládá premiéru a čtyři reprízy.",
+        "professionalSource": {
+          "label": "Kanárci v síti – oficiální popis projektu a spoluautorů",
+          "url": "https://www.kanarci.online/"
+        },
+        "economic": "Holý mluví o transparentnosti technologických firem a technickém zabezpečení AI. Text nedokládá jeho návrh na změnu daní, veřejných výdajů ani přerozdělování, proto je účast pro ekonomickou osu mimo rozsah.",
+        "economicEvidence": {
+          "author": "Josef Holý",
+          "date": "2026-09-04",
+          "locator": "Odpověď na úvodní otázku k bezpečnosti AI",
+          "quote": "Je potřeba tlačit na firmy kvůli větší transparentnosti a zabezpečení.",
+          "url": "https://plus.rozhlas.cz/je-ai-pro-lidstvo-bezpecna-ano-ale-venujme-se-rizikum-zni-z-microsoftu-holy-9640855"
+        },
+        "cultural": "Požadavek na transparentnost a technické zabezpečení systémů AI sám o sobě neurčuje postoj k osobním svobodám, rovným právům nebo tradičním pravidlům soukromého života. Účast je proto mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Josef Holý",
+          "date": "2026-09-04",
+          "locator": "Popis problému kontroly velkých jazykových modelů",
+          "quote": "My sami jako lidstvo, potažmo ani sami tvůrci, té technologii dost dobře nerozumí.",
+          "url": "https://plus.rozhlas.cz/je-ai-pro-lidstvo-bezpecna-ano-ale-venujme-se-rizikum-zni-z-microsoftu-holy-9640855"
         }
       }
     ]

@@ -29,7 +29,7 @@ class ObservedBroadcastsTest(unittest.TestCase):
         self.assertEqual(len(interview["slots"]), 2)
         self.assertEqual({s["source"] for s in interview["slots"]},
                          {"https://api.rozhlas.cz/data/v2/schedule/day/2026/11/02/plus.json"})
-        self.assertFalse(observed_broadcasts(ROOT, date(2026, 9, 28), date(2026, 9, 28)))
+        self.assertFalse(observed_broadcasts(ROOT, date(2026, 9, 27), date(2026, 9, 27)))
 
     def test_rejects_double_counted_slots(self):
         record = json.loads(next(ROOT.glob("*.json")).read_text())[0]

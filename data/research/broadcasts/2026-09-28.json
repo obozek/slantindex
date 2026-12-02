@@ -1,0 +1,54 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-09-04",
+    "topic": "Bezpečnost autonomních systémů umělé inteligence",
+    "source": "https://www.mujrozhlas.cz/pro-proti/vyhubi-nas-umela-inteligence",
+    "organizations": [
+      "Microsoft Česko a Slovensko"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/je-ai-pro-lidstvo-bezpecna-ano-ale-venujme-se-rizikum-zni-z-microsoftu-holy-9640855",
+    "guestCredits": [
+      {
+        "name": "Dalibor Kačmář",
+        "capacity": "ředitel pro technologie a bezpečnost české a slovenské pobočky Microsoftu"
+      },
+      {
+        "name": "Josef Holý",
+        "capacity": "odborník na AI a spoluautor projektu Kanárci v síti"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21256569,
+        "start": "2026-09-04T09:35:13+02:00",
+        "end": "2026-09-04T09:59:23+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21256599,
+        "start": "2026-09-04T14:34:17+02:00",
+        "end": "2026-09-04T14:58:27+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21256633,
+        "start": "2026-09-04T22:34:44+02:00",
+        "end": "2026-09-04T22:58:54+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21256653,
+        "start": "2026-09-05T03:33:35+02:00",
+        "end": "2026-09-05T03:57:45+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21259083,
+        "start": "2026-09-28T09:33:30+02:00",
+        "end": "2026-09-28T09:57:40+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]

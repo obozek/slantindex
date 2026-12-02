@@ -1738,5 +1738,67 @@
         "url": "https://aoov.cz/novela-trestniho-zakoniku-byla-schvalena-senatem-parlamentu-cr-2/"
       }
     ]
+  },
+  {
+    "id": "microsoft-cesko-a-slovensko",
+    "name": "Microsoft Česko a Slovensko",
+    "kind": "Technologická společnost",
+    "description": "České a slovenské zastoupení společnosti Microsoft. V Pro a proti je zastupoval ředitel pro technologie a bezpečnost Dalibor Kačmář.",
+    "about": "https://news.microsoft.com/cs-cz/predstavitele/",
+    "finding": "Oficiální text Microsoftu k debatě podporuje technické pojistky, bezpečnostní testování, průběžný dohled a možnost lidského zásahu u systémů AI. Tento postoj neurčuje skóre na ekonomické ani kulturní ose SlantIndexu.",
+    "publication": "https://news.microsoft.com/source/emea/2026/09/bezpecna-ai-neznamena-mene-inovaci-znamena-inovace-s-jasnymi-pravidly-a-lidskou-kontrolou/?lang=cs",
+    "example": {
+      "date": "2026-09-04",
+      "show": "Pro a proti",
+      "topic": "Bezpečnost autonomních systémů umělé inteligence",
+      "url": "https://plus.rozhlas.cz/je-ai-pro-lidstvo-bezpecna-ano-ale-venujme-se-rizikum-zni-z-microsoftu-holy-9640855"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-09-16",
+        "reason": "Oficiální text řeší zabezpečení, testování a odpovědnost při vývoji AI. Neobsahuje návrh na změnu celkových daní, veřejných výdajů ani přerozdělování, proto ekonomické skóre chybí a účast z 4. září je mimo rozsah osy.",
+        "document": "Bezpečná AI neznamená méně inovací, oddíly o testování a lidské kontrole",
+        "url": "https://news.microsoft.com/source/emea/2026/09/bezpecna-ai-neznamena-mene-inovaci-znamena-inovace-s-jasnymi-pravidly-a-lidskou-kontrolou/?lang=cs"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-09-16",
+        "reason": "Technické pojistky a lidská kontrola AI neurčují postoj společnosti k osobním svobodám, rovným právům ani tradičním pravidlům soukromého života. Kulturní skóre proto chybí a účast z 4. září je mimo rozsah osy.",
+        "document": "Bezpečná AI neznamená méně inovací, oddíly o odpovědnosti lidí a organizací",
+        "url": "https://news.microsoft.com/source/emea/2026/09/bezpecna-ai-neznamena-mene-inovaci-znamena-inovace-s-jasnymi-pravidly-a-lidskou-kontrolou/?lang=cs"
+      }
+    ]
+  },
+  {
+    "id": "kanarci-v-siti",
+    "name": "Kanárci v síti",
+    "kind": "Podcast a analytický projekt",
+    "description": "Projekt Alex Alvarové a Josefa Holého zaměřený na dezinformace, digitální propagandu a umělou inteligenci. ČRo uvedlo Josefa Holého jako odborníka a spoluautora projektu, nikoli výslovně jako jeho mluvčího.",
+    "about": "https://www.kanarci.online/",
+    "finding": "Oficiální web dokládá Holého spoluautorství a tematické zaměření projektu. Jeho účast v Pro a proti byla vedena jako odborné vystoupení; proto se z ní na projekt nepřenáší skóre.",
+    "publication": "https://www.kanarci.online/",
+    "example": {
+      "date": "2026-09-04",
+      "show": "Pro a proti",
+      "topic": "Bezpečnost autonomních systémů umělé inteligence",
+      "url": "https://plus.rozhlas.cz/je-ai-pro-lidstvo-bezpecna-ano-ale-venujme-se-rizikum-zni-z-microsoftu-holy-9640855"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-09-04",
+        "reason": "Holého požadavek na transparentnost a zabezpečení technologických firem neurčuje návrh projektu na změnu celkových daní, veřejných výdajů ani přerozdělování. Ekonomické skóre proto chybí a účast je mimo rozsah osy.",
+        "document": "Pro a proti, odpověď Josefa Holého k bezpečnosti AI",
+        "url": "https://plus.rozhlas.cz/je-ai-pro-lidstvo-bezpecna-ano-ale-venujme-se-rizikum-zni-z-microsoftu-holy-9640855"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-09-04",
+        "reason": "Debata o bezpečnostních zásadách AI nedokládá postoj projektu k osobním svobodám, rovným právům ani tradičním pravidlům soukromého života. Kulturní skóre proto chybí a účast je mimo rozsah osy.",
+        "document": "Pro a proti, popis tématu a odpovědi Josefa Holého",
+        "url": "https://plus.rozhlas.cz/je-ai-pro-lidstvo-bezpecna-ano-ale-venujme-se-rizikum-zni-z-microsoftu-holy-9640855"
+      }
+    ]
   }
 ]
