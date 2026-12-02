@@ -276,7 +276,23 @@
       "show": "Pro a proti",
       "topic": "Rozlišení samostatné výdělečné činnosti a závislé práce",
       "url": "https://plus.rozhlas.cz/osvc-nebo-zamestnanec-podnikatele-vitaji-upresneni-je-legalizace-svarcystemu-9646425"
-    }
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "reason": "Hospodářská komora dlouhodobě označuje odvodové zatížení práce za vysoké a požaduje jeho systémové snížení. Schválené institucionální skóre −1 platí od 23. června 2025; nejde o osobní skóre Jaroslavy Rezlerové.",
+        "document": "Hospodářská komora ČR, předvolební debata o trhu práce",
+        "date": "2025-06-23",
+        "url": "https://www.komora.cz/blog/aktuality/volby-2025-predvolebni-debata-hospodarske-komory-na-tema-trh-prace/"
+      },
+      {
+        "axis": "cultural",
+        "reason": "Doložená účast řeší definici závislé práce, nelegální zaměstnávání a právní jistotu OSVČ. Text neobsahuje postoj komory k osobním svobodám, rovným právům ani tradičním pravidlům soukromého života, proto se pro kulturní osu nepoužije skóre.",
+        "document": "ČRo Plus, Pro a proti",
+        "date": "2026-09-30",
+        "url": "https://plus.rozhlas.cz/osvc-nebo-zamestnanec-podnikatele-vitaji-upresneni-je-legalizace-svarcystemu-9646425"
+      }
+    ]
   },
   {
     "id": "kdu-csl",

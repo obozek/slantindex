@@ -2853,6 +2853,48 @@
     ]
   },
   {
+    "id": "jaroslava-rezlerova",
+    "name": "Jaroslava Rezlerová",
+    "description": "Viceprezidentka Hospodářské komory ČR. V Pro a proti podporovala upřesnění definice závislé práce, které má podle komory lépe rozlišit zaměstnání od samostatné výdělečné činnosti.",
+    "portraitNote": {
+      "text": "ČRo zveřejnil společnou fotografii hostů s kreditem Kateřina Cibulka. Oprávnění k převzetí portrétu Jaroslavy Rezlerové do profilu ale není doloženo.",
+      "url": "https://plus.rozhlas.cz/osvc-nebo-zamestnanec-podnikatele-vitaji-upresneni-je-legalizace-svarcystemu-9646425",
+      "label": "Fotografie u vydání ČRo"
+    },
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-30",
+        "topic": "Práce na živnost a švarcsystém",
+        "url": "https://plus.rozhlas.cz/osvc-nebo-zamestnanec-podnikatele-vitaji-upresneni-je-legalizace-svarcystemu-9646425",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/prace-na-zivnost-nebo-zamestnani",
+        "institution": "hospodarska-komora-cr",
+        "affiliationRole": "Viceprezidentka",
+        "roleNote": "ČRo uvádí Jaroslavu Rezlerovou jako hostku a viceprezidentku Hospodářské komory. Druhým hostem je předseda ČMKOS Josef Středula; Lukáš Matoška je autor a moderátor, do hostovské účasti se nepočítá. V uzavřeném okně je doložena jedna repríza.",
+        "professionalSource": {
+          "label": "Hospodářská komora ČR: viceprezidentka",
+          "url": "https://www.komora.cz/o-nas/vedeni-hkcr/"
+        },
+        "economic": "Debata o vymezení zaměstnání, odvodech a rozsahu samostatné výdělečné činnosti je pro ekonomickou osu relevantní. Pro výpočet platí schválené ekonomické skóre Hospodářské komory −1; nejde o osobní skóre Jaroslavy Rezlerové ani o hodnocení jediného výroku.",
+        "economicEvidence": {
+          "author": "Jaroslava Rezlerová",
+          "date": "2026-09-30",
+          "locator": "Odpověď na úvodní otázku k definici závislé práce",
+          "quote": "Je to upřesnění toho, co už v zákoně je.",
+          "url": "https://plus.rozhlas.cz/osvc-nebo-zamestnanec-podnikatele-vitaji-upresneni-je-legalizace-svarcystemu-9646425"
+        },
+        "cultural": "Vydání se týká pracovněprávního vymezení zaměstnání, nelegální práce a švarcsystému. Text nedokládá Rezlerové ani institucionální postoj k osobním svobodám, rovným právům nebo tradičním pravidlům soukromého života, proto je účast pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Lukáš Matoška",
+          "date": "2026-09-30",
+          "locator": "Závěrečná otázka anotace vydání",
+          "quote": "Přinese nová definice větší právní jistotu, nebo připraví část pracovníků o ochranu?",
+          "url": "https://plus.rozhlas.cz/osvc-nebo-zamestnanec-podnikatele-vitaji-upresneni-je-legalizace-svarcystemu-9646425"
+        }
+      }
+    ]
+  },
+  {
     "id": "josef-stredula",
     "name": "Josef Středula",
     "description": "Předseda Českomoravské konfederace odborových svazů. V Pro a proti odmítal změnu definice závislé práce, která by podle odborů legalizovala velkou část švarcsystému.",

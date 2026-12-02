@@ -546,7 +546,8 @@ class ResearchWindowTests(unittest.TestCase):
 
         reviewed = json.loads((source / "reviewed-contributions.json").read_text())
         decisions = sorted((item for item in reviewed["appearances"]
-                            if item["recording"] == recording), key=lambda item: item["axis"])
+                            if item["recording"] == recording and
+                            item["person"] == "Josef Středula"), key=lambda item: item["axis"])
         self.assertEqual([(item["axis"], item["status"], item["assessment"])
                           for item in decisions],
                          [("cultural", "excluded", None),
@@ -579,6 +580,46 @@ class ResearchWindowTests(unittest.TestCase):
         for key in ("josef-stredula", "cmkos"):
             self.assertTrue((ROOT / "site/public" /
                              images[key]["image"].lstrip("/")).is_file())
+
+    def test_rezlerova_applies_chamber_score_and_exposes_missing_image_rights(self):
+        source = ROOT / "data/research"
+        recording = "https://www.mujrozhlas.cz/pro-proti/prace-na-zivnost-nebo-zamestnani"
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        decisions = sorted((item for item in reviewed["appearances"]
+                            if item["recording"] == recording and
+                            item["person"] == "Jaroslava Rezlerová"),
+                           key=lambda item: item["axis"])
+        self.assertEqual([(item["axis"], item["status"], item["assessment"])
+                          for item in decisions],
+                         [("cultural", "excluded", None),
+                          ("economic", "relevant", "hospodarska-komora-economic-2025")])
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in decisions}, {("equal-share", 2)})
+        self.assertEqual(decisions[0]["source"], decisions[0]["scopeSource"])
+        assessment = next(item for item in reviewed["assessments"]
+                          if item["id"] == "hospodarska-komora-economic-2025")
+        self.assertEqual((assessment["organization"], assessment["score"],
+                          assessment["decision"], assessment["since"]),
+                         ("Hospodářská komora ČR", -1, "approved", "2025-06-23"))
+        self.assertTrue(assessment["publishable"])
+
+        profiles = json.loads((source / "public-guest-profiles.json").read_text())
+        profile = next(item for item in profiles if item["id"] == "jaroslava-rezlerova")
+        appearance = profile["appearances"][0]
+        self.assertEqual(appearance["institution"], "hospodarska-komora-cr")
+        self.assertIn("Josef Středula", appearance["roleNote"])
+        self.assertIn("Lukáš Matoška", appearance["roleNote"])
+        self.assertIn("Hospodářské komory −1", appearance["economic"])
+        self.assertIn("mimo rozsah", appearance["cultural"])
+        self.assertIn("Oprávnění", profile["portraitNote"]["text"])
+
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        self.assertEqual([(item["institution"], item["role"]) for item in affiliations
+                          if item["guest"] == "jaroslava-rezlerova"],
+                         [("hospodarska-komora-cr", "Viceprezidentka")])
+        images = json.loads((source / "profile-images.json").read_text())
+        self.assertNotIn("jaroslava-rezlerova", images)
+        self.assertNotIn("hospodarska-komora-cr", images)
 
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
