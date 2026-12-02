@@ -271,6 +271,12 @@ def main():
                             page.locator(".schedule a").first.click()
                             expect(page.locator("li:target")).to_be_visible()
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+                    chamber = page.locator('a[href="/instituce/hospodarska-komora-cr/"]')
+                    if chamber.count():
+                        assert page.goto(base + "/instituce/hospodarska-komora-cr/").ok
+                        window_count = page.get_by_role("link", name=re.compile(r"^Aktuální 30denní okno"))
+                        expect(window_count).to_contain_text("spárované díly: 1 · termíny v programu: 1")
+                        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
                 monday = data.get("additionalSchedules", {}).get("2026-11-30", {})
                 if any(slot["id"] == 21384283 for slot in monday.get("airings", [])):
                     page.goto(base + "/den/2026-11-30/#termin-21384283")
