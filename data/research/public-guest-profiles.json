@@ -3009,5 +3009,89 @@
         }
       }
     ]
+  },
+  {
+    "id": "iveta-novotna",
+    "name": "Iveta Novotná",
+    "description": "Ředitelka Asociace neúplných rodin a projektu VašeVýživné.cz. V Pro a proti hájila obnovení trestnosti neplacení výživného jako odstrašení, odmítla však posílání neplatičů do vězení.",
+    "portraitNote": {
+      "text": "Oficiální stránka projektu zveřejňuje portrét Ivety Novotné, ale nedokládá licenci k jeho převzetí do profilu.",
+      "url": "https://www.vasevyzivne.cz/o-nas/",
+      "label": "Oficiální profesní profil"
+    },
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-29",
+        "topic": "Trestnost neplacení výživného",
+        "url": "https://plus.rozhlas.cz/neplatici-alimentu-znovu-za-mrize-odstrasi-mini-neuplne-rodiny-vezeni-nepomaha-9646107",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/neplatici-alimentu-znovu-za-mrize-odstrasi-mini-neuplne-rodiny-vezeni-nepomaha-zni-z",
+        "institution": "asociace-neuplnych-rodin",
+        "affiliationRole": "Ředitelka",
+        "roleNote": "ČRo uvádí Ivetu Novotnou a Janu Smiggels Kavkovou jako diskutující hostky. Lukáš Matoška je autor a moderátor, do hostovské účasti se nepočítá. Program dokládá první vysílání a dvě reprízy.",
+        "professionalSource": {
+          "label": "VašeVýživné.cz: ředitelka Asociace neúplných rodin",
+          "url": "https://www.vasevyzivne.cz/o-nas/"
+        },
+        "economic": "Asociace navrhuje rozšířit nárok na státní náhradní výživné také na doložené případy insolvence. Jde o omezené rozšíření přerozdělování v jedné dávce, proto se použije schválené ekonomické skóre instituce +1; nejde o osobní skóre Ivety Novotné.",
+        "economicEvidence": {
+          "author": "Asociace neúplných rodin a VašeVýživné.cz",
+          "date": "2026-09-14",
+          "locator": "Tisková zpráva, oddíl Co Asociace navrhuje, třetí bod",
+          "quote": "přiznání náhradního výživného i bez zahájené exekuce, pokud je insolvence druhého rodiče doložená",
+          "url": "https://www.vasevyzivne.cz/nahradni-vyzivne-insolvence-bez-pomoci/"
+        },
+        "cultural": "Novotná hájí obnovení trestnosti jako odstrašující pravidlo v jedné oblasti, zároveň výslovně odmítá vězení a navrhuje alternativní nebo domácí tresty. Pro výpočet platí omezené kulturní skóre Asociace neúplných rodin −1, nikoli osobní skóre hostky.",
+        "culturalEvidence": {
+          "author": "Iveta Novotná",
+          "date": "2026-09-29",
+          "locator": "Pro a proti, odpověď k odstrašujícímu účinku trestního postihu",
+          "quote": "Ano, co se týká prevence, je to tato možnost.",
+          "url": "https://plus.rozhlas.cz/neplatici-alimentu-znovu-za-mrize-odstrasi-mini-neuplne-rodiny-vezeni-nepomaha-9646107"
+        }
+      }
+    ]
+  },
+  {
+    "id": "jana-smiggels-kavkova",
+    "name": "Jana Smiggels Kavková",
+    "description": "Předsedkyně výboru Asociace organizací v oblasti vězeňství, politoložka a advokační expertka RUBIKON Centra. V Pro a proti odmítla obnovení kriminalizace neplacení výživného.",
+    "portraitNote": {
+      "text": "AOOV zveřejňuje oficiální portrét Jany Smiggels Kavkové, ale nedokládá licenci k jeho převzetí do profilu.",
+      "url": "https://aoov.cz/lide/",
+      "label": "AOOV: vedení asociace"
+    },
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-29",
+        "topic": "Trestnost neplacení výživného",
+        "url": "https://plus.rozhlas.cz/neplatici-alimentu-znovu-za-mrize-odstrasi-mini-neuplne-rodiny-vezeni-nepomaha-9646107",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/neplatici-alimentu-znovu-za-mrize-odstrasi-mini-neuplne-rodiny-vezeni-nepomaha-zni-z",
+        "institution": "asociace-organizaci-v-oblasti-vezenstvi",
+        "affiliationRole": "Předsedkyně výboru",
+        "roleNote": "ČRo uvádí Janu Smiggels Kavkovou a Ivetu Novotnou jako diskutující hostky. Lukáš Matoška je autor a moderátor, do hostovské účasti se nepočítá. Program dokládá první vysílání a dvě reprízy.",
+        "professionalSource": {
+          "label": "AOOV: předsedkyně výboru",
+          "url": "https://aoov.cz/lide/"
+        },
+        "economic": "AOOV uvádí možnou úsporu vězeňských výdajů při částečné dekriminalizaci, ale nedokládá celkový směr daní, veřejných výdajů ani přerozdělování. Ekonomický posudek instituce proto zůstává dokončený bez skóre; nejde o osobní hodnocení hostky.",
+        "economicEvidence": {
+          "author": "Asociace organizací v oblasti vězeňství",
+          "date": "2025-07-03",
+          "locator": "Oddíl Dílčí dekriminalizace neplacení výživného",
+          "quote": "přinést úsporu ve výši až 160 milionů korun ročně",
+          "url": "https://aoov.cz/novela-trestniho-zakoniku-byla-schvalena-senatem-parlamentu-cr-2/"
+        },
+        "cultural": "AOOV prosazovala méně represivní úpravy neplacení výživného, konopí a podmíněného propuštění. Pro kulturní osu se použije schválené institucionální skóre +2; nejde o osobní skóre Jany Smiggels Kavkové.",
+        "culturalEvidence": {
+          "author": "Asociace organizací v oblasti vězeňství",
+          "date": "2025-07-03",
+          "locator": "Oddíly k neplacení výživného, konopí a podmíněnému propuštění",
+          "quote": "Úpravy týkající se konopí odpovídají směřování AOOV usilující o snižování trestní represe a podporu méně represivních přístupů tam, kde je to možné.",
+          "url": "https://aoov.cz/novela-trestniho-zakoniku-byla-schvalena-senatem-parlamentu-cr-2/"
+        }
+      }
+    ]
   }
 ]

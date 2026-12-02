@@ -1,6 +1,7 @@
 import affiliationFacts from "../../../data/research/guest-affiliations.json";
 import pictures from "../../../data/research/profile-images.json";
 import guestProfiles from "../../../data/research/public-guest-profiles.json";
+import institutionProfiles from "../../../data/research/institutions.json";
 import {data} from "./data";
 import {dayPackets, pragueDay} from "./days";
 import {anchor, organizations} from "./broadcasts";
@@ -56,10 +57,7 @@ export const guests = data.mode === "observed" && !namedRelease
         const excerptBlock = excerpt && guestExcerptBlock(excerpt, appearance.excerptSlotId);
         return {...appearance, slots: appearanceSlots(appearance), excerpt, excerptBlock};
       })
-      .filter(a => a.exactSlotUnknown
-        ? dayPackets.some(day => day.date === a.date && day.entries?.some(slot => slot.title === a.show))
-        : (data.first <= a.date && a.date <= data.last) || a.slots.length > 0)
-    })).filter(guest => guest.appearances.length > 0)
+    }))
   : [];
 
 export const guestsByExcerpt = Map.groupBy(
@@ -67,7 +65,10 @@ export const guestsByExcerpt = Map.groupBy(
   row => row.source
 );
 
-const curated = new Map(data.institutions.map(profile => [profile.name, profile]));
+const publicInstitutionProfiles = data.mode === "observed" && !namedRelease
+  ? institutionProfiles
+  : data.institutions;
+const curated = new Map(publicInstitutionProfiles.map(profile => [profile.name, profile]));
 const broadcasts = new Map(organizations.map(org => [org.name, org]));
 const names = new Set([...curated.keys(), ...broadcasts.keys()]);
 export const institutions = Array.from(names, name => {

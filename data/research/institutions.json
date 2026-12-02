@@ -1676,5 +1676,67 @@
         "url": "https://kdh.sk/na-sviatok-slobody-si-vlada-vybrala-moskvu-vyzyvame-ju-aby-s-ruskom-nespolupracovala-kym-neukonci-vojnu/"
       }
     ]
+  },
+  {
+    "id": "asociace-neuplnych-rodin",
+    "name": "Asociace neúplných rodin",
+    "kind": "Spolek podporující neúplné rodiny",
+    "description": "Asociace neúplných rodin provozuje projekt VašeVýživné.cz, poskytuje poradenství a prosazuje změny v oblasti výživného. Ve vysílání ji zastupovala ředitelka Iveta Novotná.",
+    "about": "https://www.anr.cz/",
+    "finding": "Asociace navrhla rozšířit náhradní výživné na doložené případy insolvence a podpořila obnovení trestnosti neplacení výživného jako odstrašujícího nástroje bez automatického věznění.",
+    "publication": "https://www.vasevyzivne.cz/nahradni-vyzivne-insolvence-bez-pomoci/",
+    "example": {
+      "date": "2026-09-29",
+      "show": "Pro a proti",
+      "topic": "Trestnost neplacení výživného",
+      "url": "https://plus.rozhlas.cz/neplatici-alimentu-znovu-za-mrize-odstrasi-mini-neuplne-rodiny-vezeni-nepomaha-9646107"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-09-14",
+        "reason": "Asociace navrhuje omezeně rozšířit státní náhradní výživné na rodiny, které kvůli doložené insolvenci druhého rodiče nemohou zahájit exekuci. Jde o rozšíření jedné dávky, nikoli široký program změny daní a výdajů.",
+        "document": "Tisková zpráva Náhradní výživné a insolvence, oddíl Co Asociace navrhuje",
+        "url": "https://www.vasevyzivne.cz/nahradni-vyzivne-insolvence-bez-pomoci/"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-09-29",
+        "reason": "Ředitelka ve vysílání jménem asociace podpořila obnovení trestnosti neplacení výživného kvůli odstrašení, zároveň odmítla vězení a navrhla alternativní nebo domácí tresty. Jde o omezené zpřísnění v jedné oblasti.",
+        "document": "Pro a proti, odpovědi Ivety Novotné k prevenci a alternativním trestům",
+        "url": "https://plus.rozhlas.cz/neplatici-alimentu-znovu-za-mrize-odstrasi-mini-neuplne-rodiny-vezeni-nepomaha-9646107"
+      }
+    ]
+  },
+  {
+    "id": "asociace-organizaci-v-oblasti-vezenstvi",
+    "name": "Asociace organizací v oblasti vězeňství",
+    "kind": "Střešní odborná asociace",
+    "description": "AOOV sdružuje organizace působící v trestní justici a prosazuje nižší míru uvěznění, reintegraci a restorativní přístupy. Ve vysílání ji zastupovala předsedkyně výboru Jana Smiggels Kavková.",
+    "about": "https://aoov.cz/",
+    "finding": "AOOV se podílela na prosazení částečné dekriminalizace neplacení výživného a konopí, změn podmíněného propuštění a dalších méně represivních pravidel.",
+    "publication": "https://aoov.cz/novela-trestniho-zakoniku-byla-schvalena-senatem-parlamentu-cr-2/",
+    "example": {
+      "date": "2026-09-29",
+      "show": "Pro a proti",
+      "topic": "Trestnost neplacení výživného",
+      "url": "https://plus.rozhlas.cz/neplatici-alimentu-znovu-za-mrize-odstrasi-mini-neuplne-rodiny-vezeni-nepomaha-9646107"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2025-07-03",
+        "reason": "AOOV uvádí možnou roční úsporu vězeňských výdajů při částečné dekriminalizaci neplacení výživného. Úspora v jediném odvětví neurčuje celkový směr daní, výdajů ani přerozdělování, proto ekonomické skóre chybí.",
+        "document": "Novela trestního zákoníku, oddíl Dílčí dekriminalizace neplacení výživného",
+        "url": "https://aoov.cz/novela-trestniho-zakoniku-byla-schvalena-senatem-parlamentu-cr-2/"
+      },
+      {
+        "axis": "cultural",
+        "date": "2025-07-03",
+        "reason": "AOOV prosazovala omezení trestní represe v několika samostatných oblastech: opakované krádeže, neplacení výživného, držení a pěstování konopí, podmíněné propuštění a zacházení s mladistvými.",
+        "document": "Novela trestního zákoníku, přehled prosazených změn",
+        "url": "https://aoov.cz/novela-trestniho-zakoniku-byla-schvalena-senatem-parlamentu-cr-2/"
+      }
+    ]
   }
 ]

@@ -622,6 +622,73 @@ class ResearchWindowTests(unittest.TestCase):
         self.assertNotIn("jaroslava-rezlerova", images)
         self.assertNotIn("hospodarska-komora-cr", images)
 
+    def test_september_alimony_debate_preserves_roles_repeats_and_axis_reviews(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/pro-proti/"
+                     "neplatici-alimentu-znovu-za-mrize-odstrasi-mini-neuplne-"
+                     "rodiny-vezeni-nepomaha-zni-z")
+        episode = json.loads((source / "broadcasts" / "2026-09-29.json").read_text())[0]
+        self.assertEqual(episode["source"], recording)
+        self.assertEqual(episode["guestCredits"], [
+            {"name": "Iveta Novotná",
+             "capacity": "ředitelka Asociace neúplných rodin"},
+            {"name": "Jana Smiggels Kavková",
+             "capacity": ("předsedkyně výboru Asociace organizací "
+                          "v oblasti vězeňství")},
+        ])
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]],
+                         [(21259195, False), (21259259, True), (21259279, True)])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] == recording]
+        self.assertEqual(len(decisions), 4)
+        self.assertEqual({(item["person"], item["axis"], item["status"],
+                           item["assessment"]) for item in decisions}, {
+            ("Iveta Novotná", "economic", "relevant",
+             "asociace-neuplnych-rodin-economic-2026"),
+            ("Iveta Novotná", "cultural", "relevant",
+             "asociace-neuplnych-rodin-cultural-2026"),
+            ("Jana Smiggels Kavková", "economic", "relevant",
+             "aoov-economic-insufficient-2025"),
+            ("Jana Smiggels Kavková", "cultural", "relevant",
+             "aoov-cultural-2025"),
+        })
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in decisions}, {("equal-share", 2)})
+
+        assessments = {item["id"]: item for item in reviewed["assessments"]}
+        self.assertEqual((assessments["asociace-neuplnych-rodin-economic-2026"]["score"],
+                          assessments["asociace-neuplnych-rodin-cultural-2026"]["score"],
+                          assessments["aoov-cultural-2025"]["score"]), (1, -1, 2))
+        self.assertEqual((assessments["aoov-economic-insufficient-2025"]["score"],
+                          assessments["aoov-economic-insufficient-2025"]["status"]),
+                         (None, "insufficient"))
+
+        profiles = json.loads((source / "public-guest-profiles.json").read_text())
+        novotna = next(item for item in profiles if item["id"] == "iveta-novotna")
+        kavkova = next(item for item in profiles if item["id"] == "jana-smiggels-kavkova")
+        self.assertIn("Lukáš Matoška", novotna["appearances"][0]["roleNote"])
+        self.assertIn("dvě reprízy", kavkova["appearances"][0]["roleNote"])
+        self.assertIn("licenci", novotna["portraitNote"]["text"])
+
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        self.assertEqual({(item["guest"], item["institution"], item["role"])
+                          for item in affiliations if item["guest"] in {
+                              "iveta-novotna", "jana-smiggels-kavkova"}}, {
+            ("iveta-novotna", "asociace-neuplnych-rodin", "Ředitelka"),
+            ("jana-smiggels-kavkova",
+             "asociace-organizaci-v-oblasti-vezenstvi", "Předsedkyně výboru"),
+        })
+        images = json.loads((source / "profile-images.json").read_text())
+        for key in ("iveta-novotna", "jana-smiggels-kavkova",
+                    "asociace-neuplnych-rodin",
+                    "asociace-organizaci-v-oblasti-vezenstvi"):
+            self.assertNotIn(key, images)
+
+        profile_source = (ROOT / "site/src/lib/profiles.ts").read_text()
+        self.assertNotIn(".filter(a => a.exactSlotUnknown", profile_source)
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.

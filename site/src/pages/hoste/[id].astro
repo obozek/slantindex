@@ -5,6 +5,7 @@ import ProfileImage from "../../components/ProfileImage.astro";
 import Dial from "../../components/Dial.astro";
 import {guests, institutions, photos} from "../../lib/profiles";
 import {institutionAssessment as assessmentForSubject} from "../../lib/institutions";
+import {publicAssessments, publicDecisions} from "../../lib/reviews";
 import {signed, statuses} from "../../lib/data";
 import {pragueDay} from "../../lib/days";
 import {data,axes,axisName,dateText,timeText} from "../../lib/data";
@@ -20,15 +21,16 @@ const {person} = Astro.props;
 <GuestAffiliations guest={person.id}/></section>
 <section><h2>Doložená vystoupení</h2>{person.appearances.map(a => <article>
 <p class="kicker">{a.show} · {dateText(a.date)}</p><h3><a href={a.url}>{a.topic} ↗</a></h3>
+{(a.date < data.first || a.date > data.last) && a.slots.length === 0 && <p>Toto textově doložené historické vystoupení leží mimo aktuální výpočetní okno {dateText(data.first)}–{dateText(data.last)}. Do současných ukazatelů ani pokrytí se nezapočítává.</p>}
 {a.institution ? <p>{a.affiliationRole ? a.affiliationRole + ": " : a.workplace ? "Pracoviště v době vysílání: " : "ČRo uvádí hosta za "}<a href={"/instituce/"+a.institution+"/"}>{a.workplace ?? institutions.find(i=>i.id===a.institution)?.name}</a>.</p> : null}
 {a.otherAffiliation && <p>{a.otherAffiliation.role}: <a href={"/instituce/" + a.otherAffiliation.institution + "/"}>{institutions.find(i => i.id === a.otherAffiliation.institution)?.name}</a>.</p>}
 {a.excerpt && <p><a href={"/porady/#ukazka-" + encodeURIComponent(a.excerpt.source)}>Doložená část pořadu</a>{a.excerptBlock && <> · <a href={"/den/" + a.date + "/#cast-" + a.excerptBlock.id}>Začátek bloku podle programu: {timeText(a.excerptBlock.start)}</a></>}</p>}
 {a.exactSlotUnknown && <p><a href={"/den/" + a.date + "/#hoste-bez-casu"}>Denní program ČRo Plus</a> · přesný čas rozhovoru není ověřen.</p>}
-{data.researchWindow?.decisions?.filter(d=>d.person===person.name && d.source===a.url && d.assessment).map(d=>{
-  const review = data.researchWindow?.assessments?.[d.assessment!];
-  return review && <p>{axisName[d.axis]} · {review.status === "scored" ? "Započtené skóre" : "Dokončené posouzení"} zastoupené instituce: <a href={"/posudek/"+d.assessment+"/"}>{review.organization} · {review.score === null ? statuses[review.status] : signed(review.score)}</a>{d.creditMethod === "equal-share" && <> · odhad rovným dílem mezi {d.participantCount} hosty</>}</p>;
+{publicDecisions.filter(d=>d.person===person.name && d.source===a.url && d.assessment).map(d=>{
+  const review = publicAssessments[d.assessment!];
+  return review && <p>{axisName[d.axis]} · {review.status === "scored" ? "Započtené skóre" : "Dokončené posouzení"} zastoupené instituce: <a href={"/posudek/"+d.assessment+"/"}>{review.organization} · {review.score === null ? statuses[review.status] : signed(review.score)}</a>{d.creditMethod === "equal-share" && <> · metodický podíl rovným dílem mezi {d.participantCount} hosty, nikoli měření řeči</>}</p>;
 })}
-{data.researchWindow?.decisions?.filter(d=>d.person===person.name && d.source===a.url && !d.assessment).map(d=><p>{axisName[d.axis]} · Mimo rozsah osy. {d.reason} <a href={d.scopeSource ?? d.source}>Doklad k vyřazení</a></p>)}
+{publicDecisions.filter(d=>d.person===person.name && d.source===a.url && !d.assessment).map(d=><p>{axisName[d.axis]} · Mimo rozsah osy. {d.reason} <a href={d.scopeSource ?? d.source}>Doklad k vyřazení</a></p>)}
 {a.roleNote && <p>{a.roleNote}</p>}
 {a.professionalSource && <p><a href={a.professionalSource.url}>{a.professionalSource.label}</a></p>}
 {a.slots.length > 0 && <ul aria-label="Termíny v programu ČRo">{a.slots.map(slot =>

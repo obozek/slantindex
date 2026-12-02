@@ -401,5 +401,59 @@
     "additionalSources": [
       "https://www.darujspravne.cz/sbirka/csob-je-fer-a-podporuje-manzelstvi-pro-vsechny"
     ]
+  },
+  {
+    "organization": "Asociace neúplných rodin",
+    "axis": "economic",
+    "proposedScore": 1,
+    "decision": "pending",
+    "since": "2026-09-14",
+    "evidence": {
+      "author": "Asociace neúplných rodin a VašeVýživné.cz",
+      "date": "2026-09-14",
+      "locator": "Tisková zpráva, oddíl Co Asociace navrhuje, třetí bod",
+      "quote": "přiznání náhradního výživného i bez zahájené exekuce, pokud je insolvence druhého rodiče doložená",
+      "url": "https://www.vasevyzivne.cz/nahradni-vyzivne-insolvence-bez-pomoci/"
+    },
+    "reason": "Návrh rozšiřuje státem hrazenou dávku na úzkou skupinu rodin, kterým doložená insolvence brání splnit podmínku exekuce. Jde o omezené zvýšení přerozdělování v jedné dávce, ne o širokou změnu daní a výdajů.",
+    "additionalSources": [
+      "https://mpsv.gov.cz/up-cz/nahradni-vyzivne"
+    ]
+  },
+  {
+    "organization": "Asociace neúplných rodin",
+    "axis": "cultural",
+    "proposedScore": -1,
+    "decision": "pending",
+    "since": "2026-09-29",
+    "evidence": {
+      "author": "Iveta Novotná",
+      "date": "2026-09-29",
+      "locator": "Pro a proti, odpověď k odstrašujícímu účinku trestního postihu",
+      "quote": "Ano, co se týká prevence, je to tato možnost.",
+      "url": "https://plus.rozhlas.cz/neplatici-alimentu-znovu-za-mrize-odstrasi-mini-neuplne-rodiny-vezeni-nepomaha-9646107"
+    },
+    "reason": "Ředitelka jménem asociace podporuje obnovení trestnosti jako odstrašení v jedné oblasti. Současně odmítá vězení a požaduje alternativní nebo domácí tresty, takže podklad nestačí na široké zpřísnění −2.",
+    "additionalSources": [
+      "https://www.anr.cz/v-mediich/"
+    ]
+  },
+  {
+    "organization": "Asociace organizací v oblasti vězeňství",
+    "axis": "cultural",
+    "proposedScore": 2,
+    "decision": "pending",
+    "since": "2025-07-03",
+    "evidence": {
+      "author": "Asociace organizací v oblasti vězeňství",
+      "date": "2025-07-03",
+      "locator": "Oddíly k neplacení výživného, konopí a podmíněnému propuštění",
+      "quote": "Úpravy týkající se konopí odpovídají směřování AOOV usilující o snižování trestní represe a podporu méně represivních přístupů tam, kde je to možné.",
+      "url": "https://aoov.cz/novela-trestniho-zakoniku-byla-schvalena-senatem-parlamentu-cr-2/"
+    },
+    "reason": "AOOV doloženě prosazovala omezení trestní represe v několika samostatných oblastech, včetně neplacení výživného, konopí a podmíněného propuštění. Zachovala trestnost závažnějšího jednání a zákonné podmínky, což omezuje rozsah, ale nemění široký směr.",
+    "additionalSources": [
+      "https://aoov.cz/novela-trestnich-predpisu-castecna-dekriminalizace-neplaceni-vyzivneho/"
+    ]
   }
 ]

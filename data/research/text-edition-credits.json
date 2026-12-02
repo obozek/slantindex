@@ -402,5 +402,14 @@
     "bylineSource": "https://plus.rozhlas.cz/nerudova-unijni-rozpocet-je-neakceptovatelny-babis-svym-volicum-lhal-a-mohl-pro-9658608",
     "presenter": "Pavlína Nečásková",
     "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/24/plus.json"
+  },
+  "https://plus.rozhlas.cz/neplatici-alimentu-znovu-za-mrize-odstrasi-mini-neuplne-rodiny-vezeni-nepomaha-9646107": {
+    "presenter": "Lukáš Matoška",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/09/29/plus.json",
+    "byline": [
+      "Lukáš Matoška",
+      "ntu"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/neplatici-alimentu-znovu-za-mrize-odstrasi-mini-neuplne-rodiny-vezeni-nepomaha-9646107"
   }
 }

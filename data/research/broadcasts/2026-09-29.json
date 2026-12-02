@@ -1,0 +1,43 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-09-29",
+    "topic": "Trestnost neplacení výživného",
+    "source": "https://www.mujrozhlas.cz/pro-proti/neplatici-alimentu-znovu-za-mrize-odstrasi-mini-neuplne-rodiny-vezeni-nepomaha-zni-z",
+    "organizations": [
+      "Asociace neúplných rodin",
+      "Asociace organizací v oblasti vězeňství"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/neplatici-alimentu-znovu-za-mrize-odstrasi-mini-neuplne-rodiny-vezeni-nepomaha-9646107",
+    "guestCredits": [
+      {
+        "name": "Iveta Novotná",
+        "capacity": "ředitelka Asociace neúplných rodin"
+      },
+      {
+        "name": "Jana Smiggels Kavková",
+        "capacity": "předsedkyně výboru Asociace organizací v oblasti vězeňství"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21259195,
+        "start": "2026-09-29T09:36:01+02:00",
+        "end": "2026-09-29T10:00:00+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21259259,
+        "start": "2026-09-29T22:34:52+02:00",
+        "end": "2026-09-29T22:58:37+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21259279,
+        "start": "2026-09-30T03:33:40+02:00",
+        "end": "2026-09-30T03:57:25+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]

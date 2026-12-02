@@ -4,6 +4,7 @@ import Dashboard from "../components/Dashboard.astro";
 import Credits from "../components/Credits.astro";
 import {axes,axisName,airKinds,data,dateText,entityUrl,evidenceUrl,filters,name,number,roleNames,signed,statuses,timeText,viewUrl} from "../lib/data";
 import type {Credit,Point} from "../lib/data";
+import {publicAssessments, publicDecisions} from "../lib/reviews";
 
 export function getStaticPaths() {
   const paths=[];
@@ -18,7 +19,7 @@ export function getStaticPaths() {
   }
   for(const [kind,prefix] of [["assessment","posudek"],["episode","dil"],["airing","vysilani"]] as const)
     for(const id of Object.keys(data.records[kind])) paths.push({params:{route:prefix+"/"+id},props:{type:kind,id}});
-  for (const id of Object.keys(data.researchWindow?.assessments ?? {}))
+  for (const id of Object.keys(publicAssessments))
     paths.push({params:{route:"posudek/"+id},props:{type:"assessment",id}});
   return paths;
 }
@@ -26,7 +27,7 @@ const {type,slug,filter,id,point}=Astro.props;
 const rec=data.records;
 const air=type==="airing"?rec.airing[id]:null;
 const ep=air?rec.episode[air.episode]:type==="episode"?rec.episode[id]:null;
-const institutional = type==="assessment" ? data.researchWindow?.assessments?.[id] : undefined;
+const institutional = type==="assessment" ? publicAssessments[id] : undefined;
 const review=type==="assessment"?institutional ?? rec.assessment[id]:null;
 const windowPoint=point as Point|undefined;
 const title=review?"Podklad posouzení":ep?.title||"Podklady k bodu trendu";
@@ -58,7 +59,7 @@ return <article class="person" id={p}><h3><a href={entityUrl(p)}>{name(p)}</a></
 {review && <><p class="lead"><a href={institutional ? "/instituce/"+review.subject+"/" : entityUrl(review.subject)}>{institutional?.organization ?? name(review.subject)}</a> · {axisName[review.axis]} · {review.score===null?statuses[review.status]:signed(review.score)}</p>
 <p>{review.reason}</p><p>Platí od {dateText(review.since)}{review.until && " do "+dateText(review.until)+" (mimo tento den)"} · revize {review.revision} z {dateText(review.reviewedAt)}</p>
 {institutional && <><p>{institutional.counterevidence}</p><p>Automatické posouzení podle metodiky <a href={"https://github.com/obozek/slantindex/blob/"+institutional.ruleVersion+"/METHODOLOGY.md"}>{institutional.ruleVersion}</a>.</p>
-{data.researchWindow?.decisions?.filter(d=>d.assessment===id).map(d=><p>{d.person} · {dateText(d.date)} · {d.reason}{d.creditMethod === "equal-share" && <> Minuty jsou odhadnuty rovným dílem mezi {d.participantCount} hosty.</>}{" "}<a href={d.source}>Doklad ČRo</a></p>)}
+{publicDecisions.filter(d=>d.assessment===id).map(d=><p>{d.person} · {dateText(d.date)} · {d.reason}{d.creditMethod === "equal-share" && <> Podíl vydání je metodicky přidělen rovným dílem mezi {d.participantCount} hosty; nejde o měření řeči.</>}{" "}<a href={d.source}>Doklad ČRo</a></p>)}
 <a href="/opravy/">Navrhnout opravu</a></>}
 {review.evidence && <section><h2>Podklad hodnocení</h2><blockquote>{review.evidence.quote}</blockquote><p>{review.evidence.author} · {dateText(review.evidence.date)} · {review.evidence.locator}</p><a href={evidenceUrl(review.evidence.url)}>Otevřít původní doklad ↗</a></section>}</>}
 </Layout>}
