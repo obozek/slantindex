@@ -809,6 +809,33 @@
         "locator": "10 opatření ČMKOS v 1. etapě, bod 9; 2. etapa"
       },
       "evidenceHash": "f4531734e8030c6180401acca93939b3926d50a7f272b67e9a7e1bf1d500bc85"
+    },
+    {
+      "id": "paq-research-economic-2025",
+      "subject": "paq-research",
+      "organization": "PAQ Research",
+      "axis": "economic",
+      "score": 1,
+      "since": "2025-09-11",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "53a4df3",
+      "reviewedAt": "2026-12-02",
+      "reason": "PAQ Research se podílela na návrhu, podle něhož by celkový daňový výběr vzrostl o 73 mld. Kč vůči systému v roce 2024, přibližně o 1 % HDP. Reforma současně snižuje zatížení nízkopříjmových domácností. Kombinace podporuje zařazení +1.",
+      "counterevidence": "Reforma snižuje zdanění práce a zisků firem. Vyšší výběr ze spotřeby a majetku podle modelu tyto poklesy převáží. Jde o výpočet dopadů společného návrhu před jeho zavedením.",
+      "evidence": {
+        "author": "PAQ Research, Centrum veřejných financí a IDEA při CERGE-EI",
+        "date": "2025-09-11",
+        "locator": "Chytřejší daně, s. 50, oddíl 1.5.4",
+        "quote": "o 73 mld. Kč navíc vůči roku 2024",
+        "url": "https://chytrejsidane.cz/Studie_Chytrejsi_dane.pdf#page=51"
+      },
+      "evidenceHash": "b9d0a983bcaece23f9df59427d23f0edaa7a3918e588336ea728799878f311ea"
     }
   ],
   "appearances": [

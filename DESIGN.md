@@ -17,6 +17,8 @@ When the correction form launches, a Cloudflare Worker will validate and rate-li
 
 ## Editorial data and review
 
+The [profile and relevance specification](docs/profil-a-relevance.md) defines how to show a workplace, identify the subject of an assessment and decide whether an appearance belongs on an axis.
+
 Import the broadcaster’s programme from the ČRo API. Keep original identifiers, Prague dates and the source of each match. Maintain versioned editorial records for the episode credit, the capacity in which the guest appeared, axis relevance and the dated assessment of the identified person or organisation. A profile is a view of those records. The same records feed the station calculation and the downloadable evidence. The index describes selection of voices within contributions relevant to the particular axis.
 
 The initial writing interface is a batch of structured, versioned records imported transactionally into SQLite. A future authenticated editorial API or editor submits the same records to the same validator. Each write names the previous revision. Replaying a batch is idempotent and a stale edit returns a conflict. Reader correction requests enter the private intake queue. Keep personal contact information outside public Git history, snapshots and exports.

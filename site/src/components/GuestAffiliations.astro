@@ -7,13 +7,14 @@ const {guest, compact = false} = Astro.props;
 const groups = guestAffiliations.get(guest) ?? [];
 ---
 <div class:list={["affiliations", {compact}]}>
-{groups.map(({institution, roles}) => <div>
-  {compact && <span>{roles[0].role} · </span>}
-  <a class="institution" href={"/instituce/" + institution.id + "/"}>{institution.name}</a>
+{groups.map(({institution, roles, workplace}) => <div>
+  {workplace && <div class="workplace">{workplace}</div>}
+  {compact && !workplace && <span>{roles[0].role} · </span>}
+  {workplace && <span class="parent">Instituce · </span>}<a class="institution" href={"/instituce/" + institution.id + "/"}>{institution.name}</a>
   {!compact && <>
-    {roles.map(link => <p>{link.role} · <a href={link.source}>{link.label}</a>
+    {roles.map(link => <p>{link.workplace && link.workplace !== workplace && link.workplace !== institution.name ? link.workplace + " · " : ""}{link.role} · <a href={link.source}>{link.label}</a>
       <small> · {link.fromAppearance ? "vysíláno" : "ověřeno"} {dateText(link.date)}</small></p>)}
-    {axes.map(axis => {
+    {!workplace && axes.map(axis => {
       const review = institutionAssessment(institution.id, axis);
       return review && <p>{review[1].score === null ? "Posouzení instituce" : "Skóre instituce"} · {axisName[axis]} <a href={"/posudek/" + review[0] + "/"}>{review[1].score === null ? statuses[review[1].status] : signed(review[1].score)}</a></p>;
     })}
@@ -24,7 +25,8 @@ const groups = guestAffiliations.get(guest) ?? [];
 <style>
 .affiliations {display:grid;gap:.8rem}
 .affiliations p {margin:.2rem 0}
-.affiliations small,.compact {color:var(--muted)}
+.workplace {font-weight:600}
+.parent,.affiliations small,.compact {color:var(--muted)}
 .affiliations .institution {display:inline;min-height:0;padding:0;text-decoration:underline;text-underline-offset:.16em}
 .compact {gap:.25rem;font-size:.85rem;padding-bottom:.7rem}
 </style>

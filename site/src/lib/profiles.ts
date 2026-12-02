@@ -87,6 +87,7 @@ type Affiliation = {
   label: string;
   date: string;
   fromAppearance: boolean;
+  workplace?: string;
 };
 
 function affiliationsFor(guest: (typeof guests)[number]) {
@@ -104,17 +105,20 @@ function affiliationsFor(guest: (typeof guests)[number]) {
     const evidence = {source: a.url, label: a.show, date: a.date, fromAppearance: true};
     if (a.institution) {
       const role = a.affiliationRole ?? (a.workplace ? "Pracoviště" : "Zastoupení ve vysílání");
-      add(a.institution, {...evidence, role});
+      add(a.institution, {...evidence, role, workplace: a.workplace});
     }
     if (a.otherAffiliation) add(a.otherAffiliation.institution, {...evidence, role: a.otherAffiliation.role});
   }
   // Keep the latest dated credit for each distinct role in the overview.
   const groups = Map.groupBy(links, link => link.institution.id);
-  return Array.from(groups.values(), group => ({
-    institution: group[0].institution,
-    roles: group.filter((link, index) => group.findIndex(other =>
-      other.role === link.role && other.fromAppearance === link.fromAppearance) === index)
-  }));
+  return Array.from(groups.values(), group => {
+    const institution = group[0].institution;
+    const roles = group.filter((link, index) => group.findIndex(other =>
+      other.role === link.role && other.fromAppearance === link.fromAppearance &&
+      other.workplace === link.workplace) === index);
+    const workplace = roles.find(link => link.workplace && link.workplace !== institution.name)?.workplace;
+    return {institution, roles, workplace};
+  });
 }
 
 export const guestAffiliations = new Map(guests.map(guest => [guest.id, affiliationsFor(guest)]));

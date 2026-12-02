@@ -210,6 +210,13 @@ def main():
                                 "href", profile["verification"]["source"])
                             card.screenshot(path=str(args.screenshots / f"institution-{profile['id']}-{size}.png"))
                         expect(card.get_by_role("link", name=profile["example"]["topic"], exact=False)).to_have_attribute("href", profile["example"]["url"])
+                    assessments = (data.get("researchWindow") or {}).get("assessments", {})
+                    if "paq-research-economic-2025" in assessments:
+                        assert page.goto(base + "/instituce/").ok
+                        paq = page.locator("li#paq-research")
+                        paq.get_by_role("link", name="Ekonomická osa · +1", exact=True).click()
+                        source = assessments["paq-research-economic-2025"]["evidence"]["url"]
+                        expect(page.locator("main a[href=" + repr(source) + "]")).to_be_visible()
                 assert page.goto(base + "/hoste/").ok
                 if page.locator('a[href="/hoste/pavel-vana/"]').count():
                     query = page.get_by_role("searchbox", name="Vyhledat hosta")
@@ -219,6 +226,15 @@ def main():
                     expect(rows.first).to_contain_text("Pavel Váňa")
                     expect(rows.first.get_by_role("link", name="Univerzita Karlova")).to_be_visible()
                     query.fill("")
+                if page.locator('a[href="/hoste/daniela-kolenovska/"]').count():
+                    row = page.locator("#guest-list li").filter(has=page.get_by_role("link", name="Daniela Kolenovská"))
+                    workplace = "Institut mezinárodních studií Fakulty sociálních věd Univerzity Karlovy"
+                    expect(row).to_contain_text(workplace)
+                    row.get_by_role("link", name="Daniela Kolenovská").click()
+                    affiliation = page.get_by_role("region", name="Vazby na instituce")
+                    expect(affiliation).to_contain_text(workplace)
+                    expect(affiliation.get_by_role("link", name="Univerzita Karlova")).to_be_visible()
+                    assert page.goto(base + "/hoste/").ok
                 if page.locator(".profile-list img").count():
                     page.locator(".profile-list a").filter(has=page.locator("img")).first.click()
                     expect(page.locator(".profile-heading img")).to_be_visible()
