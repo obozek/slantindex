@@ -593,6 +593,33 @@
         "url": "https://prahasobe.cz/praha-sobe-volebni-program-2026.pdf#page=2"
       },
       "evidenceHash": "6535dc6249bd3cc22b21ec2843f602f2f51547afcae9c75997cf4dea79f4612d"
+    },
+    {
+      "id": "ods-cultural-2026",
+      "subject": "ods",
+      "organization": "ODS",
+      "axis": "cultural",
+      "score": 1,
+      "since": "2026-06-13",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "0993979",
+      "reviewedAt": "2026-12-02",
+      "reason": "ODS v programu ideové konference odmítla Chat Control a zákaz VPN a požadovala zachování svobody internetu. Jde o omezené rozšíření osobní volby a ochrany soukromí v jedné digitální oblasti.",
+      "counterevidence": "Podklad se týká digitální komunikace a neobsahuje široký návrh rovných práv nebo osobní volby ve více oblastech, proto nestačí na hodnotu +2. Starší veřejná debata uvnitř ODS o manželství stejnopohlavních párů nebyla jednotná, takže z ní nelze odvodit širší stranické skóre.",
+      "evidence": {
+        "author": "ODS, Ondřej Krutílek",
+        "date": "2026-06-13",
+        "locator": "Blok 6 — Evropské záležitosti, část Ondřej Krutílek, Digitální agenda",
+        "quote": "odpor proti Chat Control a zákazu VPN, důraz na vymáhání existujícího práva a zachování svobody internetu",
+        "url": "https://www.ods.cz/ideova-konference-2026/evropske-zalezitosti"
+      },
+      "evidenceHash": "cca6fcb28ad61a2d1a9d403e84eb14ecb6fbf82ca42ed612fc7d033b83df2a34"
     }
   ],
   "appearances": [
@@ -1872,6 +1899,26 @@
       "quote": "Když si financujete dům, tak využíváte hypotéku.",
       "reason": "Vydání se zabývá dopravní infrastrukturou, řízením staveb a jejich financováním. Text neřeší osobní svobody, rovná práva ani tradiční společenská pravidla, proto se všechny tři doložené programové termíny vyjímají z kulturní osy.",
       "author": "Adam Scheinherr",
+      "revision": 1,
+      "reviewedAt": "2026-12-02",
+      "ruleVersion": "0993979",
+      "origin": "automated"
+    },
+    {
+      "recording": "https://www.mujrozhlas.cz/rapi/view/episode/0c77686f-03ae-326d-87c7-e723b7f634d5",
+      "date": "2026-11-02",
+      "person": "Renáta Zajíčková",
+      "capacity": "politician",
+      "organization": "ODS",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "ods-cultural-2026",
+      "source": "https://plus.rozhlas.cz/mene-inkluze-jiny-pristup-deti-ve-studiu-nepoznamena-slibuji-motoriste-9653884",
+      "quote": "nemůžeme ho řešit tím, že omezíme svobodnou volbu našich občanů",
+      "reason": "Debata se výslovně týká svobodné volby rodičů při výběru pedagogicko-psychologické poradny, proto je pro kulturní osu relevantní. ČRo uvádí Renátu Zajíčkovou jako poslankyni ODS; použije se tehdy platný kulturní posudek ODS, nikoli osobní skóre citovaného výroku.",
+      "author": "Renáta Zajíčková",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
       "revision": 1,
       "reviewedAt": "2026-12-02",
       "ruleVersion": "0993979",

@@ -44,12 +44,12 @@ class PublicVerificationTests(unittest.TestCase):
         self.assertEqual(axes["economic"]["time"]["bins"]["-2"], 39 * 60)
         self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredMinutes"], 665)
         self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredGuests"], 14)
-        self.assertEqual(axes["cultural"]["time"]["bins"]["1"], 244.5 * 60)
+        self.assertEqual(axes["cultural"]["time"]["bins"]["1"], 282.5 * 60)
         self.assertEqual(axes["cultural"]["time"]["bins"]["-1"], 154 * 60)
         self.assertEqual(axes["cultural"]["time"]["bins"]["2"], 39 * 60)
         self.assertEqual(axes["cultural"]["time"]["bins"]["-2"], 50 * 60)
-        self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredMinutes"], 487.5)
-        self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredGuests"], 9)
+        self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredMinutes"], 525.5)
+        self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredGuests"], 10)
         kdu = data["researchWindow"]["assessments"]["kdu-csl-economic-insufficient-2026"]
         self.assertEqual((kdu["status"], kdu["score"]), ("insufficient", None))
         ods = next(d for d in data["researchWindow"]["decisions"] if d["person"] == "Renáta Zajíčková")
@@ -59,11 +59,11 @@ class PublicVerificationTests(unittest.TestCase):
         self.assertAlmostEqual(data["researchWindow"]["approved"]["economic"]["coverage"],
                                0.0548329998460828)
         self.assertAlmostEqual(data["researchWindow"]["approved"]["cultural"]["coverage"],
-                               0.040785650144179016)
+                               0.043964839283622714)
         self.assertAlmostEqual(data["researchWindow"]["approved"]["economic"]["missingMinutes"],
                                6611.64)
         self.assertAlmostEqual(data["researchWindow"]["approved"]["cultural"]["missingMinutes"],
-                               6684.14)
+                               6646.14)
         self.assertEqual(axes["economic"]["time"]["missing"]["insufficient"], 141 * 60)
         verify(data)
         referendum = next(d["recording"] for d in data["researchWindow"]["decisions"]
@@ -191,17 +191,20 @@ class PublicVerificationTests(unittest.TestCase):
                 row[0]: json.loads(row[1]) for row in db.execute(
                     """SELECT id, document FROM public_assessment
                        WHERE id IN ('motoriste-sobe-economic-2025',
-                                    'motoriste-sobe-cultural-2025')""")
+                                    'motoriste-sobe-cultural-2025',
+                                    'ods-cultural-2026')""")
             }
         self.assertEqual([(person, axis, linked, json.loads(document)["status"])
                           for person, axis, linked, document in rows],
                          [("Miroslav Krejčí", "cultural", "motoriste-sobe-cultural-2025", "relevant"),
                           ("Miroslav Krejčí", "economic", "motoriste-sobe-economic-2025", "relevant"),
+                          ("Renáta Zajíčková", "cultural", "ods-cultural-2026", "relevant"),
                           ("Renáta Zajíčková", "economic", "ods-economic-2026", "relevant")])
         self.assertEqual({key: (review["status"], review["score"])
                           for key, review in assessments.items()},
                          {"motoriste-sobe-economic-2025": ("scored", -1),
-                          "motoriste-sobe-cultural-2025": ("scored", -1)})
+                          "motoriste-sobe-cultural-2025": ("scored", -1),
+                          "ods-cultural-2026": ("scored", 1)})
         krnap = "https://www.mujrozhlas.cz/rapi/view/episode/f5f912dd-7a66-316f-9d4a-738f080323cf"
         with closing(sqlite3.connect(":memory:")) as db:
             populate(db, data)
