@@ -3323,5 +3323,79 @@
         }
       }
     ]
+  },
+  {
+    "id": "ivan-adamec",
+    "name": "Ivan Adamec",
+    "description": "Poslanec ODS a místopředseda hospodářského výboru. V Pro a proti odmítal cenové stropy u pohonných hmot a připustil snížení spotřební daně či DPH.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-21",
+        "topic": "Ceny pohonných hmot, spotřební daň a cenové stropy",
+        "url": "https://plus.rozhlas.cz/zkroti-vlada-ceny-benzinu-ted-je-jine-nez-na-jare-zni-z-ano-ods-regulace-9644450",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/zkroti-vlada-ceny-benzinu-ted-je-jine-nez-na-jare-zni-z-ano-ods-regulace-prosperitu",
+        "institution": "ods",
+        "affiliationRole": "Poslanec a místopředseda hospodářského výboru",
+        "roleNote": "ČRo uvádí Ivana Adamce jako hosta, poslance ODS a místopředsedu sněmovního hospodářského výboru. Roman Kubíček je druhý host. Lukáš Matoška je moderátor a autor, kma spoluautor textu. Program dokládá jednu premiéru a dvě reprízy.",
+        "professionalSource": {
+          "label": "Poslanecká sněmovna – seznam činností",
+          "url": "https://www.psp.cz/sqw/detail.sqw?id=5700"
+        },
+        "economic": "Debata se přímo týká spotřební daně, DPH, kontroly marží a cenových stropů, takže je pro ekonomickou osu relevantní. Použije se tehdy platné skóre ODS −1, nikoli osobní skóre Ivana Adamce.",
+        "economicEvidence": {
+          "author": "Ivan Adamec",
+          "date": "2026-09-21",
+          "locator": "Odpověď k možnostem státu snížit cenu pohonných hmot",
+          "quote": "To znamená, že může snížit spotřební daň. De facto tam má ještě určitou možnost operovat DPH.",
+          "url": "https://plus.rozhlas.cz/zkroti-vlada-ceny-benzinu-ted-je-jine-nez-na-jare-zni-z-ano-ods-regulace-9644450"
+        },
+        "cultural": "Vydání se věnuje cenám pohonných hmot, spotřební dani, DPH, maržím a cenovým stropům. Text nedokládá postoj ODS ani Adamce k osobním svobodám, rovným právům nebo tradičním pravidlům soukromého života, proto je účast pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Lukáš Matoška",
+          "date": "2026-09-21",
+          "locator": "Úvod vydání",
+          "quote": "Vláda v pondělí projednávala, jak by mohla zakročit proti vysokým cenám benzinu a nafty.",
+          "url": "https://plus.rozhlas.cz/zkroti-vlada-ceny-benzinu-ted-je-jine-nez-na-jare-zni-z-ano-ods-regulace-9644450"
+        }
+      }
+    ]
+  },
+  {
+    "id": "roman-kubicek",
+    "name": "Roman Kubíček",
+    "description": "Poslanec ANO a člen hospodářského výboru. V Pro a proti připouštěl snížení spotřební daně, kontrolu marží a diskusi o cenových stropech u pohonných hmot.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-21",
+        "topic": "Ceny pohonných hmot, spotřební daň a cenové stropy",
+        "url": "https://plus.rozhlas.cz/zkroti-vlada-ceny-benzinu-ted-je-jine-nez-na-jare-zni-z-ano-ods-regulace-9644450",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/zkroti-vlada-ceny-benzinu-ted-je-jine-nez-na-jare-zni-z-ano-ods-regulace-prosperitu",
+        "institution": "ano",
+        "affiliationRole": "Poslanec a člen hospodářského výboru",
+        "roleNote": "ČRo uvádí Romana Kubíčka jako hosta, poslance ANO a člena sněmovního hospodářského výboru. Ivan Adamec je druhý host. Lukáš Matoška je moderátor a autor, kma spoluautor textu. Program dokládá jednu premiéru a dvě reprízy.",
+        "professionalSource": {
+          "label": "Poslanecká sněmovna – seznam činností",
+          "url": "https://www.psp.cz/sqw/detail.sqw?id=6215"
+        },
+        "economic": "Debata se přímo týká spotřební daně, kontroly marží a cenových stropů, takže je pro ekonomickou osu relevantní. Použije se tehdy platné skóre ANO −1, nikoli osobní skóre Romana Kubíčka.",
+        "economicEvidence": {
+          "author": "Roman Kubíček",
+          "date": "2026-09-21",
+          "locator": "Odpověď k opatřením proti růstu cen pohonných hmot",
+          "quote": "Tím základem opatřením může být snížení spotřební daně a současně kontrola marží na čerpacích stanicích, zastropování ceny určitě bude k diskuzi.",
+          "url": "https://plus.rozhlas.cz/zkroti-vlada-ceny-benzinu-ted-je-jine-nez-na-jare-zni-z-ano-ods-regulace-9644450"
+        },
+        "cultural": "Vydání se věnuje cenám pohonných hmot, spotřební dani, maržím a cenovým stropům. Text nedokládá postoj ANO ani Kubíčka k osobním svobodám, rovným právům nebo tradičním pravidlům soukromého života, proto je účast pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Lukáš Matoška",
+          "date": "2026-09-21",
+          "locator": "Úvod vydání",
+          "quote": "Vláda v pondělí projednávala, jak by mohla zakročit proti vysokým cenám benzinu a nafty.",
+          "url": "https://plus.rozhlas.cz/zkroti-vlada-ceny-benzinu-ted-je-jine-nez-na-jare-zni-z-ano-ods-regulace-9644450"
+        }
+      }
+    ]
   }
 ]

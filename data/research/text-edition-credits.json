@@ -456,5 +456,14 @@
       "vpl"
     ],
     "bylineSource": "https://plus.rozhlas.cz/belohradsky-vznikne-novy-svetovy-rad-ted-se-mluvi-o-valce-ale-o-vse-bojovat-je-9644902"
+  },
+  "https://plus.rozhlas.cz/zkroti-vlada-ceny-benzinu-ted-je-jine-nez-na-jare-zni-z-ano-ods-regulace-9644450": {
+    "presenter": "Lukáš Matoška",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/09/21/plus.json",
+    "byline": [
+      "Lukáš Matoška",
+      "kma"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/zkroti-vlada-ceny-benzinu-ted-je-jine-nez-na-jare-zni-z-ano-ods-regulace-9644450"
   }
 }

@@ -126,5 +126,21 @@
     "checked": "2026-12-02",
     "source": "https://motoristesobe.cz/profil-boris-stastny",
     "label": "Motoristé sobě – profesní a politický profil"
+  },
+  {
+    "guest": "ivan-adamec",
+    "institution": "ods",
+    "role": "Poslanec a místopředseda hospodářského výboru",
+    "checked": "2026-12-02",
+    "source": "https://www.psp.cz/sqw/detail.sqw?id=5700",
+    "label": "Poslanecká sněmovna – seznam činností"
+  },
+  {
+    "guest": "roman-kubicek",
+    "institution": "ano",
+    "role": "Poslanec a člen hospodářského výboru",
+    "checked": "2026-12-02",
+    "source": "https://www.psp.cz/sqw/detail.sqw?id=6215",
+    "label": "Poslanecká sněmovna – seznam činností"
   }
 ]

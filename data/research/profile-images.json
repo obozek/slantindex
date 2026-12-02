@@ -465,5 +465,19 @@
     "license": "CC BY-SA 4.0",
     "image": "/profily/vaclav-belohradsky.webp",
     "alt": "Václav Bělohradský v Praze v roce 2016"
+  },
+  "ivan-adamec": {
+    "source": "https://commons.wikimedia.org/wiki/File:Ivan_Adamec.jpg",
+    "credit": "Občanská demokratická strana",
+    "license": "CC BY 2.0",
+    "image": "/profily/ivan-adamec.webp",
+    "alt": "Ivan Adamec"
+  },
+  "roman-kubicek": {
+    "source": "https://commons.wikimedia.org/wiki/File:Kubicek2014.jpg",
+    "credit": "OISV",
+    "license": "CC BY-SA 4.0",
+    "image": "/profily/roman-kubicek.webp",
+    "alt": "Roman Kubíček v roce 2014"
   }
 }
