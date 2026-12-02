@@ -342,6 +342,23 @@ class ResearchWindowTests(unittest.TestCase):
         self.assertIn("se z jmenovatele kulturní osy neodečítá", appearance["cultural"])
         self.assertIn("oprávnění k jejímu převzetí", profile["portraitNote"]["text"])
 
+    def test_kdu_economic_revision_is_consistent_across_guest_profiles(self):
+        source = ROOT / "data/research"
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        assessment = next(item for item in reviewed["assessments"]
+                          if item["id"] == "kdu-csl-economic-2025")
+        self.assertEqual((assessment["score"], assessment["status"], assessment["revision"]),
+                         (-1, "scored", 2))
+        self.assertEqual(assessment["evidence"]["author"], "KDU-ČSL")
+
+        profiles = json.loads((source / "public-guest-profiles.json").read_text())
+        for person in ("Marek Výborný", "Jan Grolich"):
+            profile = next(item for item in profiles if item["name"] == person)
+            appearance = next(item for item in profile["appearances"]
+                              if item["institution"] == "kdu-csl")
+            self.assertIn("KDU-ČSL −1", appearance["economic"])
+            self.assertIn("osobní skóre", appearance["economic"])
+
     def test_scheinherr_applies_praha_sobe_economic_score_and_excludes_culture(self):
         source = ROOT / "data/research"
         recording = "https://www.mujrozhlas.cz/rapi/view/episode/6c185866-20db-339e-9f8b-07d05b0fa3d1"
