@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 51142)
-Total output lines: 3180
-
 [
   {
     "id": "adam-scheinherr",
@@ -1579,7 +1576,71 @@ Total output lines: 3180
         "url": "https://plus.rozhlas.cz/co-zmeni-letna-vlada-komunikuje-permanentne-rika-vondracek-milion-chvilek-dialog-9658278",
         "institution": "milion-chvilek",
         "affiliationRole": "Místopředsedkyně",
-        "roleNote": "ČRo ji uvádí jako místopředsedkyni Milionu chvilek p…1142 tokens truncated…ise při výběru předsedy antimonopolního úřadu.",
+        "roleNote": "ČRo ji uvádí jako místopředsedkyni Milionu chvilek pro demokracii. Vystupovala jako hostka za spolek; debatu moderoval Lukáš Matoška.",
+        "professionalSource": {
+          "label": "Uvedení hostů a moderátora v textu ČRo Plus",
+          "url": "https://plus.rozhlas.cz/co-zmeni-letna-vlada-komunikuje-permanentne-rika-vondracek-milion-chvilek-dialog-9658278"
+        },
+        "economic": "Požadovala stabilní a předvídatelné financování médií veřejné služby. Připouští několik způsobů a neurčuje celkovou výši daní, výdajů ani přerozdělování; ekonomický posudek spolku je proto zveřejněn jako nedostatečný.",
+        "economicEvidence": {
+          "author": "Mariana Novotná Nachtigallová",
+          "date": "2026-11-23",
+          "locator": "Odpověď k nezávislosti a financování médií veřejné služby",
+          "quote": "Myslím si, že způsobů, jak zajistit nezávislost a pojistky nezávislosti veřejnoprávních médií a jak zajistit stabilní a předvídatelné financování pro Českou televizi a Český rozhlas je plno.",
+          "url": "https://plus.rozhlas.cz/co-zmeni-letna-vlada-komunikuje-permanentne-rika-vondracek-milion-chvilek-dialog-9658278"
+        },
+        "cultural": "Prosazovala pojistky redakční nezávislosti a veřejné projednávání změn s odborníky. Zveřejněné skóre patří spolku Milion chvilek a platí pro tuto institucionální účast, nikoli jako osobní skóre hostky.",
+        "culturalEvidence": {
+          "author": "Mariana Novotná Nachtigallová",
+          "date": "2026-11-23",
+          "locator": "Odpověď k dialogu vlády s odborníky a veřejností",
+          "quote": "Vláda by měla začít s odborníky a s veřejností komunikovat všechna ta témata, která vzbuzují znepokojení a obavy veřejnosti.",
+          "url": "https://plus.rozhlas.cz/co-zmeni-letna-vlada-komunikuje-permanentne-rika-vondracek-milion-chvilek-dialog-9658278"
+        }
+      }
+    ]
+  },
+  {
+    "id": "marketa-gregorova",
+    "name": "Markéta Gregorová",
+    "description": "Europoslankyně za Piráty. V Bruselských chlebíčcích vysvětlovala, proč mají politici veřejnosti představovat svou práci i Evropskou unii.",
+    "appearances": [
+      {
+        "date": "2026-11-23",
+        "show": "Bruselské chlebíčky",
+        "topic": "Jak europoslanci informují voliče o své práci",
+        "url": "https://www.irozhlas.cz/zpravy-svet/medialni-zkratky-stirani-oponentu-i-tanecky-na-tiktoku-jak-europoslanci_2611230741_eml",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/0e9d24ba-32e4-3039-bbb3-bef9882c8e48",
+        "institution": "pirati",
+        "affiliationRole": "Europoslankyně za",
+        "roleNote": "Text ČRo uvádí Gregorovou mezi pěti dotazovanými europoslanci. Zdeňka Trachtová je autorkou článku; samostatného moderátora text neidentifikuje.",
+        "professionalSource": {
+          "label": "Profil poslankyně Evropského parlamentu a členství v Pirátech",
+          "url": "https://www.europarl.europa.eu/meps/cs/197549/MARKETA_GREGOROVA/home"
+        },
+        "economic": "Gregorová mluví o veřejné prezentaci politické práce a volební účasti, nikoli o daních, veřejných výdajích nebo přerozdělování. Ekonomická účast je proto mimo rozsah.",
+        "economicEvidence": {
+          "author": "Markéta Gregorová",
+          "date": "2026-11-23",
+          "locator": "Oddíl Politika je boj o pozornost",
+          "quote": "Součástí naší práce musí být i propagace – nejen své práce, ale i Evropy, kterou zastupujeme.",
+          "url": "https://www.irozhlas.cz/zpravy-svet/medialni-zkratky-stirani-oponentu-i-tanecky-na-tiktoku-jak-europoslanci_2611230741_eml"
+        },
+        "cultural": "Výrok o politické komunikaci a volební účasti neobsahuje návrh k osobním svobodám, rovným právům ani tradičním společenským pravidlům. Kulturní účast je proto mimo rozsah a kulturní skóre Pirátů +2 se na ni nepoužije.",
+        "culturalEvidence": {
+          "author": "Markéta Gregorová",
+          "date": "2026-11-23",
+          "locator": "Oddíl Politika je boj o pozornost",
+          "quote": "Protože podívejme se na tu volební účast. To je naše vizitka.",
+          "url": "https://www.irozhlas.cz/zpravy-svet/medialni-zkratky-stirani-oponentu-i-tanecky-na-tiktoku-jak-europoslanci_2611230741_eml"
+        }
+      }
+    ]
+  },
+  {
+    "id": "martin-kupec",
+    "name": "Martin Kupec",
+    "description": "Poslanec za ANO. V debatě obhajoval postup komise při výběru předsedy antimonopolního úřadu.",
     "appearances": [
       {
         "institution": "ano",
