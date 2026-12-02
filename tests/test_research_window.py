@@ -71,6 +71,34 @@ class ResearchWindowTests(unittest.TestCase):
             self.assertEqual(sum(int(r["matched_recording"]) for r in rows), len(linked))
             self.assertEqual(ledger, linked)
 
+    def test_school_meals_roundtable_has_four_guests_and_axis_exclusions(self):
+        source = ROOT / "data/research"
+        recording = "https://www.mujrozhlas.cz/rapi/view/episode/5b7f5772-ca86-3456-aaca-36d289cda448"
+        broadcasts = json.loads((source / "broadcasts" / "2026-10-29_2026-11-27_extended.json").read_text())
+        episode = next(item for item in broadcasts if item["source"] == recording)
+        expected = {"Jana Berkovcová", "Michaela Šebelová", "Vlastimil Válek", "Miroslav Krejčí"}
+        self.assertEqual({credit["name"] for credit in episode["guestCredits"]}, expected)
+        self.assertEqual(len(episode["slots"]), 1)
+        self.assertFalse(episode["slots"][0]["repeat"])
+
+        reviews = json.loads((source / "reviewed-contributions.json").read_text())["appearances"]
+        decisions = [item for item in reviews if item["recording"] == recording]
+        self.assertEqual(len(decisions), 8)
+        self.assertEqual({item["person"] for item in decisions}, expected)
+        self.assertEqual({item["axis"] for item in decisions}, {"economic", "cultural"})
+        self.assertEqual({item["status"] for item in decisions}, {"excluded"})
+        self.assertEqual({item["assessment"] for item in decisions}, {None})
+        self.assertEqual({(item["creditMethod"], item["participantCount"]) for item in decisions},
+                         {("equal-share", 4)})
+        for item in decisions:
+            self.assertEqual(item["source"], item["scopeSource"])
+            self.assertTrue(item["quote"].strip() and item["reason"].strip())
+
+        profiles = json.loads((source / "public-guest-profiles.json").read_text())
+        represented = {profile["name"] for profile in profiles
+                       if any(appearance.get("archiveUrl") == recording for appearance in profile["appearances"])}
+        self.assertEqual(represented, expected)
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.

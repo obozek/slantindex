@@ -63,6 +63,15 @@
     "license": "CC BY-SA 4.0",
     "alt": "Jan Grolich v roce 2022"
   },
+  "jana-berkovcova": {
+    "source": "https://www.psp.cz/sqw/detail.sqw?id=6723&s=1",
+    "credit": "Foto: Kancelář Poslanecké sněmovny (autor u profilového snímku neuveden)",
+    "license": "Podmínky Fotobanky PSP",
+    "image": "/profily/jana-berkovcova.webp",
+    "retrievalSource": "https://www.bezservitek.cz/politika/osoby/jana-berkovcova",
+    "original": true,
+    "alt": "Oficiální portrét Jany Berkovcové"
+  },
   "josef-nerusil": {
     "source": "https://commons.wikimedia.org/wiki/File:Josef_Neru%C5%A1il,_2022.jpg",
     "credit": "Josef Nerušil",
@@ -279,6 +288,14 @@
     "source": "https://commons.wikimedia.org/wiki/File:V%C4%9Bra_Kov%C3%A1%C5%99ov%C3%A1_%28cropped%29.tif",
     "credit": "Zemanovav",
     "license": "CC BY-SA 4.0"
+  },
+  "vlastimil-valek": {
+    "source": "https://commons.wikimedia.org/wiki/File:Vlastimil-V%C3%A1lek2019b.jpg",
+    "credit": "Ben Skála (Benfoto)",
+    "license": "CC BY-SA 4.0",
+    "image": "/profily/vlastimil-valek.webp",
+    "original": true,
+    "alt": "Vlastimil Válek v roce 2019"
   },
   "vojtech-munzar": {
     "source": "https://commons.wikimedia.org/wiki/File:Vojtech_Munzar.jpg",

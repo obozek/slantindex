@@ -646,6 +646,43 @@
     }
   },
   {
+    "id": "jana-berkovcova",
+    "name": "Jana Berkovcová",
+    "description": "Poslankyně ANO a místopředsedkyně sněmovního výboru pro vědu, vzdělávání, mládež a sport. V Kulatém stole debatovala o pravidlech školního stravování.",
+    "appearances": [
+      {
+        "date": "2026-11-23",
+        "show": "Kulatý stůl",
+        "topic": "Pravidla školního stravování",
+        "url": "https://radiozurnal.rozhlas.cz/mely-skolni-jidelny-varit-podle-zavaznych-pravidel-poslechnete-si-debatu-u-9658481",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/5b7f5772-ca86-3456-aaca-36d289cda448",
+        "institution": "ano",
+        "affiliationRole": "Poslankyně",
+        "roleNote": "ČRo uvádí Berkovcovou mezi čtyřmi hosty Tomáše Pancíře a označuje ji zkratkou ANO. Pancíř je autor a moderátor vydání, nikoli host.",
+        "professionalSource": {
+          "label": "Mandát, klub ANO a funkce ve školském výboru podle Poslanecké sněmovny",
+          "url": "https://www.psp.cz/sqw/detail.sqw?id=6723&s=1"
+        },
+        "economic": "Vydání se ptá na pravidla skladby jídel, zdravou výživu a dietní omezení. Text nepřipisuje Berkovcové návrh na změnu daní, veřejných výdajů ani přerozdělování; účast je proto mimo ekonomickou osu.",
+        "economicEvidence": {
+          "author": "Tomáš Pancíř",
+          "date": "2026-11-23",
+          "locator": "Anotace vydání",
+          "quote": "Měl by stát určit závazná pravidla, jaká jídla mají nabízet školní jídelny",
+          "url": "https://radiozurnal.rozhlas.cz/mely-skolni-jidelny-varit-podle-zavaznych-pravidel-poslechnete-si-debatu-u-9658481"
+        },
+        "cultural": "Pravidla výživy a přístup k dietám či alergiím v anotaci nedokládají Berkovcové postoj k osobním svobodám, rovným právům ani tradičním společenským pravidlům; účast je proto mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Tomáš Pancíř",
+          "date": "2026-11-23",
+          "locator": "Anotace vydání",
+          "quote": "Jak mají školní jídelny přistupovat k žákům, kteří musí dodržovat dietu nebo mají na některé potraviny alergie?",
+          "url": "https://radiozurnal.rozhlas.cz/mely-skolni-jidelny-varit-podle-zavaznych-pravidel-poslechnete-si-debatu-u-9658481"
+        }
+      }
+    ]
+  },
+  {
     "id": "jana-hnykova",
     "name": "Jana Hnyková",
     "description": "Předsedkyně zdravotnických odborů. Vladimíru Krocovi popsala požadavek svazu na dofinancování sociálních služeb.",
@@ -1329,7 +1366,7 @@
   {
     "id": "michaela-sebelova",
     "name": "Michaela Šebelová",
-    "description": "Poslankyně za STAN. V pořadu mluvila o vedení sněmovních debat a odpovědnosti koalice.",
+    "description": "Poslankyně za STAN. V debatách ČRo mluvila o vedení sněmovních jednání a o pravidlech školního stravování.",
     "appearances": [
       {
         "institution": "stan",
@@ -1339,6 +1376,36 @@
         "url": "https://plus.rozhlas.cz/odpovednost-za-atmosferu-ve-snemovne-ma-koalice-tvrdi-sebelova-mala-zlepsit-muze-9657229",
         "economic": "Debata o pravidlech jednání Sněmovny nedokládá postoj k daním ani přerozdělování.",
         "cultural": "V tomto vydání není doložen postoj k osobním svobodám nebo společenským pravidlům ve smyslu kulturní osy."
+      },
+      {
+        "date": "2026-11-23",
+        "show": "Kulatý stůl",
+        "topic": "Pravidla školního stravování",
+        "url": "https://radiozurnal.rozhlas.cz/mely-skolni-jidelny-varit-podle-zavaznych-pravidel-poslechnete-si-debatu-u-9658481",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/5b7f5772-ca86-3456-aaca-36d289cda448",
+        "institution": "stan",
+        "affiliationRole": "Poslankyně",
+        "roleNote": "ČRo uvádí Šebelovou mezi čtyřmi hosty Tomáše Pancíře a označuje ji zkratkou STAN. Pancíř je autor a moderátor vydání, nikoli host.",
+        "professionalSource": {
+          "label": "Profil poslankyně na webu STAN",
+          "url": "https://www.starostove.cz/persons/michaela-sebelova"
+        },
+        "economic": "Vydání se ptá na pravidla skladby jídel, zdravou výživu a dietní omezení. Text nepřipisuje Šebelové návrh na změnu daní, veřejných výdajů ani přerozdělování; účast je proto mimo ekonomickou osu.",
+        "economicEvidence": {
+          "author": "Tomáš Pancíř",
+          "date": "2026-11-23",
+          "locator": "Anotace vydání",
+          "quote": "Měl by stát určit závazná pravidla, jaká jídla mají nabízet školní jídelny",
+          "url": "https://radiozurnal.rozhlas.cz/mely-skolni-jidelny-varit-podle-zavaznych-pravidel-poslechnete-si-debatu-u-9658481"
+        },
+        "cultural": "Pravidla výživy a přístup k dietám či alergiím v anotaci nedokládají Šebelové postoj k osobním svobodám, rovným právům ani tradičním společenským pravidlům; účast je proto mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Tomáš Pancíř",
+          "date": "2026-11-23",
+          "locator": "Anotace vydání",
+          "quote": "Jak mají školní jídelny přistupovat k žákům, kteří musí dodržovat dietu nebo mají na některé potraviny alergie?",
+          "url": "https://radiozurnal.rozhlas.cz/mely-skolni-jidelny-varit-podle-zavaznych-pravidel-poslechnete-si-debatu-u-9658481"
+        }
       }
     ]
   },
@@ -1513,7 +1580,7 @@
   {
     "id": "miroslav-krejci",
     "name": "Miroslav Krejčí",
-    "description": "Poslanec za Motoristy sobě, bývalý ředitel CERMATu a místopředseda sněmovního výboru pro vzdělávání. V Pro a proti obhajoval změny financování inkluze a spádovost pedagogicko-psychologických poraden.",
+    "description": "Poslanec za Motoristy sobě, bývalý ředitel CERMATu a místopředseda sněmovního výboru pro vzdělávání. V debatách ČRo mluvil o inkluzi, školských poradnách a školním stravování.",
     "appearances": [
       {
         "date": "2026-11-02",
@@ -1543,6 +1610,36 @@
           "date": "2026-11-02",
           "url": "https://plus.rozhlas.cz/mene-inkluze-jiny-pristup-deti-ve-studiu-nepoznamena-slibuji-motoriste-9653884",
           "locator": "Odpověď k zamýšlené spádovosti poraden"
+        }
+      },
+      {
+        "date": "2026-11-23",
+        "show": "Kulatý stůl",
+        "topic": "Pravidla školního stravování",
+        "url": "https://radiozurnal.rozhlas.cz/mely-skolni-jidelny-varit-podle-zavaznych-pravidel-poslechnete-si-debatu-u-9658481",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/5b7f5772-ca86-3456-aaca-36d289cda448",
+        "institution": "motoriste-sobe",
+        "affiliationRole": "Poslanec",
+        "roleNote": "ČRo uvádí Krejčího mezi čtyřmi hosty Tomáše Pancíře a označuje jej zkratkou AUTO pro Motoristy sobě. Pancíř je autor a moderátor vydání, nikoli host.",
+        "professionalSource": {
+          "label": "Mandát a členství v klubu Motoristé sobě podle Poslanecké sněmovny",
+          "url": "https://www.psp.cz/sqw/detail.sqw?id=7016&o=10&s=1"
+        },
+        "economic": "Vydání se ptá na pravidla skladby jídel, zdravou výživu a dietní omezení. Text nepřipisuje Krejčímu návrh na změnu daní, veřejných výdajů ani přerozdělování; účast je proto mimo ekonomickou osu.",
+        "economicEvidence": {
+          "author": "Tomáš Pancíř",
+          "date": "2026-11-23",
+          "locator": "Anotace vydání",
+          "quote": "Měl by stát určit závazná pravidla, jaká jídla mají nabízet školní jídelny",
+          "url": "https://radiozurnal.rozhlas.cz/mely-skolni-jidelny-varit-podle-zavaznych-pravidel-poslechnete-si-debatu-u-9658481"
+        },
+        "cultural": "Pravidla výživy a přístup k dietám či alergiím v anotaci nedokládají Krejčího postoj k osobním svobodám, rovným právům ani tradičním společenským pravidlům; účast je proto mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Tomáš Pancíř",
+          "date": "2026-11-23",
+          "locator": "Anotace vydání",
+          "quote": "Jak mají školní jídelny přistupovat k žákům, kteří musí dodržovat dietu nebo mají na některé potraviny alergie?",
+          "url": "https://radiozurnal.rozhlas.cz/mely-skolni-jidelny-varit-podle-zavaznych-pravidel-poslechnete-si-debatu-u-9658481"
         }
       }
     ]
@@ -2105,6 +2202,43 @@
           "url": "https://www.idnes.cz/zpravy/domaci/manzelstvi-osob-stejneho-pohlavi-partnerstvi-registrovane-partnerstvi.A230728_120644_domaci_kop",
           "date": "2023-07-28",
           "locator": "Odpověď poslankyně v anketě iDNES.cz"
+        }
+      }
+    ]
+  },
+  {
+    "id": "vlastimil-valek",
+    "name": "Vlastimil Válek",
+    "description": "Poslanec za TOP 09, lékař a místopředseda sněmovního výboru pro zdravotnictví. V Kulatém stole debatoval o pravidlech školního stravování.",
+    "appearances": [
+      {
+        "date": "2026-11-23",
+        "show": "Kulatý stůl",
+        "topic": "Pravidla školního stravování",
+        "url": "https://radiozurnal.rozhlas.cz/mely-skolni-jidelny-varit-podle-zavaznych-pravidel-poslechnete-si-debatu-u-9658481",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/5b7f5772-ca86-3456-aaca-36d289cda448",
+        "institution": "top-09",
+        "affiliationRole": "Poslanec",
+        "roleNote": "ČRo uvádí Válka mezi čtyřmi hosty Tomáše Pancíře a označuje jej zkratkou TOP 09. Pancíř je autor a moderátor vydání, nikoli host.",
+        "professionalSource": {
+          "label": "Mandát, nominace TOP 09, klub a funkce ve zdravotnickém výboru podle Poslanecké sněmovny",
+          "url": "https://www.psp.cz/sqw/detail.sqw?id=6482&s=1"
+        },
+        "economic": "Vydání se ptá na pravidla skladby jídel, zdravou výživu a dietní omezení. Text nepřipisuje Válkovi návrh na změnu daní, veřejných výdajů ani přerozdělování; účast je proto mimo ekonomickou osu.",
+        "economicEvidence": {
+          "author": "Tomáš Pancíř",
+          "date": "2026-11-23",
+          "locator": "Anotace vydání",
+          "quote": "Měl by stát určit závazná pravidla, jaká jídla mají nabízet školní jídelny",
+          "url": "https://radiozurnal.rozhlas.cz/mely-skolni-jidelny-varit-podle-zavaznych-pravidel-poslechnete-si-debatu-u-9658481"
+        },
+        "cultural": "Pravidla výživy a přístup k dietám či alergiím v anotaci nedokládají Válkův postoj k osobním svobodám, rovným právům ani tradičním společenským pravidlům; účast je proto mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Tomáš Pancíř",
+          "date": "2026-11-23",
+          "locator": "Anotace vydání",
+          "quote": "Jak mají školní jídelny přistupovat k žákům, kteří musí dodržovat dietu nebo mají na některé potraviny alergie?",
+          "url": "https://radiozurnal.rozhlas.cz/mely-skolni-jidelny-varit-podle-zavaznych-pravidel-poslechnete-si-debatu-u-9658481"
         }
       }
     ]
