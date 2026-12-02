@@ -216,6 +216,44 @@ class ResearchWindowTests(unittest.TestCase):
             self.assertEqual(pictures[key]["license"], "Podmínky Evropského parlamentu")
             self.assertTrue((ROOT / "site/public" / pictures[key]["image"].lstrip("/")).is_file())
 
+    def test_senate_leadership_repeat_applies_mup_cultural_score(self):
+        source = ROOT / "data/research"
+        recording = "https://www.mujrozhlas.cz/rapi/view/episode/49efab15-f32e-34ac-aedd-6c35a731c230"
+        broadcasts = json.loads((source / "broadcasts" / "2026-10-29_2026-11-27_extended.json").read_text())
+        episode = next(item for item in broadcasts if item["source"] == recording)
+        self.assertEqual(episode["guestCredits"], [{
+            "name": "Petr Just",
+            "capacity": "politolog Metropolitní univerzity Praha",
+        }])
+        self.assertEqual(episode["organizations"], ["Metropolitní univerzita Praha"])
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]],
+                         [(21383518, True), (21383572, True)])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        decisions = sorted((item for item in reviewed["appearances"]
+                            if item["recording"] == recording), key=lambda item: item["axis"])
+        self.assertEqual([(item["axis"], item["status"], item["assessment"])
+                          for item in decisions],
+                         [("cultural", "relevant", "metropolitni-univerzita-praha-cultural-2024"),
+                          ("economic", "excluded", None)])
+        assessment = next(item for item in reviewed["assessments"]
+                          if item["id"] == "metropolitni-univerzita-praha-cultural-2024")
+        self.assertEqual((assessment["organization"], assessment["score"], assessment["decision"]),
+                         ("Metropolitní univerzita Praha", 1, "approved"))
+        self.assertTrue(assessment["publishable"])
+
+        profiles = json.loads((source / "public-guest-profiles.json").read_text())
+        profile = next(item for item in profiles if item["name"] == "Petr Just")
+        appearance = next(item for item in profile["appearances"] if item["archiveUrl"] == recording)
+        self.assertEqual(appearance["institution"], "metropolitni-univerzita-praha")
+        self.assertIn("Zita Senková pořad moderuje", appearance["roleNote"])
+        self.assertIn("nejde o Justovo osobní skóre", appearance["cultural"])
+
+        pictures = json.loads((source / "profile-images.json").read_text())
+        for key in ("petr-just", "metropolitni-univerzita-praha"):
+            self.assertEqual(pictures[key]["license"], "CC BY-SA 4.0")
+            self.assertTrue((ROOT / "site/public" / pictures[key]["image"].lstrip("/")).is_file())
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.

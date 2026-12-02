@@ -2183,6 +2183,44 @@
     ]
   },
   {
+    "id": "petr-just",
+    "name": "Petr Just",
+    "description": "Politolog, vedoucí Katedry politologie a anglofonních studií a prorektor Metropolitní univerzity Praha. V pořadu Jak to vidí rozebíral nové vedení Senátu a zastoupení žen v jeho funkcích.",
+    "appearances": [
+      {
+        "date": "2026-11-23",
+        "show": "Jak to vidí...",
+        "topic": "Nové vedení Senátu a zastoupení žen",
+        "url": "https://dvojka.rozhlas.cz/politolog-petr-just-senat-si-zvolil-kontinuitu-grolich-kandidoval-do-vedeni-9658274",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/49efab15-f32e-34ac-aedd-6c35a731c230",
+        "institution": "metropolitni-univerzita-praha",
+        "affiliationRole": "Politolog z",
+        "workplace": "Katedra politologie a anglofonních studií Metropolitní univerzity Praha",
+        "roleNote": "ČRo uvádí Petra Justa jako jediného hosta a politologa Metropolitní univerzity Praha. Zita Senková pořad moderuje; zkratka krt je uvedena mezi autory textu, nikoli mezi hosty. Obě vysílání na Plus jsou v programu označena jako reprízy původního vydání Dvojky.",
+        "professionalSource": {
+          "label": "Vedoucí katedry a odborné zaměření podle Metropolitní univerzity Praha",
+          "url": "https://www.mup.cz/o-univerzite/katedry/katedra-politologie-a-anglofonnich-studii/"
+        },
+        "economic": "Vydání se zabývá vedením Senátu, stranickou strategií a politickou reprezentací. Text neřeší daně, veřejné výdaje ani přerozdělování; účast je proto mimo ekonomickou osu.",
+        "economicEvidence": {
+          "author": "Zita Senková, Petr Just, krt",
+          "date": "2026-11-23",
+          "locator": "Anotace vydání",
+          "quote": "V jaké formě jsou po komunálních a senátních volbách občanští demokraté? Postrádá jejich předseda Martin Kupka tah na branku?",
+          "url": "https://dvojka.rozhlas.cz/politolog-petr-just-senat-si-zvolil-kontinuitu-grolich-kandidoval-do-vedeni-9658274"
+        },
+        "cultural": "Rozhovor je relevantní pro kulturní osu, protože výslovně řeší rovné zastoupení žen ve vedení Senátu. Pro výpočet platí schválené kulturní skóre Metropolitní univerzity Praha +1; nejde o Justovo osobní skóre.",
+        "culturalEvidence": {
+          "author": "Petr Just",
+          "date": "2026-11-23",
+          "locator": "Oddíl Senát bez žen",
+          "quote": "V tomto funkčním období navíc není žádná žena v čele výboru. Odráží to skutečnost, že poslední volby celkově přinesly do Senátu minimum žen.",
+          "url": "https://dvojka.rozhlas.cz/politolog-petr-just-senat-si-zvolil-kontinuitu-grolich-kandidoval-do-vedeni-9658274"
+        }
+      }
+    ]
+  },
+  {
     "id": "petr-knap",
     "name": "Petr Knap",
     "description": "Strategický poradce v automobilovém průmyslu. V Hlavních zprávách mluvil o normě Euro 7 a cenách energií pro výrobce.",

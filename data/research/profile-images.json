@@ -228,6 +228,14 @@
     "original": true,
     "alt": "Logo Masarykovy univerzity"
   },
+  "metropolitni-univerzita-praha": {
+    "source": "https://commons.wikimedia.org/wiki/File:Metropolitn%C3%AD_univerzita_Praha_10_1.jpg",
+    "credit": "VitVit",
+    "license": "CC BY-SA 4.0",
+    "image": "/profily/metropolitni-univerzita-praha.webp",
+    "original": true,
+    "alt": "Budova Metropolitní univerzity Praha"
+  },
   "motoriste-sobe": {
     "source": "https://commons.wikimedia.org/wiki/File:Motorist%C3%A9_sob%C4%9B_logo.svg",
     "credit": "Motoristé sobě",
@@ -276,6 +284,14 @@
     "image": "/profily/petr-hlavacek.webp",
     "original": true,
     "alt": "Petr Hlaváček v roce 2022"
+  },
+  "petr-just": {
+    "source": "https://commons.wikimedia.org/wiki/File:Petr_Just_2023_beseda_MKP.jpg",
+    "credit": "ZSsen",
+    "license": "CC BY-SA 4.0",
+    "image": "/profily/petr-just.webp",
+    "original": true,
+    "alt": "Petr Just při besedě v roce 2023"
   },
   "petr-mach": {
     "source": "https://commons.wikimedia.org/wiki/File:Petr_Mach.jpg",
