@@ -338,6 +338,8 @@ class ResearchWindowTests(unittest.TestCase):
         appearance = profile["appearances"][0]
         self.assertEqual(appearance["institution"], "centrum-verejnych-financi")
         self.assertIn("nejde o osobní skóre", appearance["economic"])
+        self.assertIn("do výpočtu zatím nepřenášejí", appearance["economic"])
+        self.assertIn("se z jmenovatele kulturní osy neodečítá", appearance["cultural"])
         self.assertIn("oprávnění k jejímu převzetí", profile["portraitNote"]["text"])
 
     def test_organizational_proposals_reconcile_with_november_airtime(self):
