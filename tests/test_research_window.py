@@ -378,6 +378,51 @@ class ResearchWindowTests(unittest.TestCase):
         self.assertEqual(images["adam-scheinherr"]["license"], "CC BY 4.0")
         self.assertEqual(images["praha-sobe"]["license"], "Public domain")
 
+    def test_decroix_court_appeal_debate_is_documented_and_excluded_from_both_axes(self):
+        source = ROOT / "data/research"
+        recording = "https://www.mujrozhlas.cz/rapi/view/episode/d1ede21b-1325-3ab2-b75a-b805ae7c99fd"
+        broadcasts = json.loads(
+            (source / "broadcasts" / "2026-10-29_2026-11-27.json").read_text())
+        episode = next(item for item in broadcasts if item["source"] == recording)
+        self.assertEqual(episode["guestCredits"], [
+            {"name": "Eva Decroix",
+             "capacity": "poslankyně ODS a bývalá ministryně spravedlnosti"},
+            {"name": "Zdeněk Koudelka",
+             "capacity": "náměstek ministra spravedlnosti za Trikoloru"},
+        ])
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]],
+                         [(21381597, False), (21381627, True),
+                          (21381662, True), (21381682, True)])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        decisions = sorted((item for item in reviewed["appearances"]
+                            if item["recording"] == recording
+                            and item["person"] == "Eva Decroix"),
+                           key=lambda item: item["axis"])
+        self.assertEqual([(item["axis"], item["status"], item["assessment"])
+                          for item in decisions],
+                         [("cultural", "excluded", None),
+                          ("economic", "excluded", None)])
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in decisions}, {("equal-share", 2)})
+        for item in decisions:
+            self.assertEqual(item["source"], item["scopeSource"])
+            self.assertTrue(item["quote"].strip() and item["reason"].strip())
+
+        profiles = json.loads((source / "public-guest-profiles.json").read_text())
+        profile = next(item for item in profiles if item["id"] == "eva-decroix")
+        appearance = profile["appearances"][0]
+        self.assertEqual(appearance["institution"], "ods")
+        self.assertIn("tři programově doložené reprízy", appearance["roleNote"])
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        self.assertTrue(any(item["guest"] == "eva-decroix"
+                            and item["institution"] == "ods"
+                            for item in affiliations))
+        images = json.loads((source / "profile-images.json").read_text())
+        self.assertEqual(images["eva-decroix"]["license"], "CC BY 4.0")
+        self.assertTrue((ROOT / "site/public" /
+                         images["eva-decroix"]["image"].lstrip("/")).is_file())
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.

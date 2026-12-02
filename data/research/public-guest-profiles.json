@@ -421,6 +421,43 @@
     }
   },
   {
+    "id": "eva-decroix",
+    "name": "Eva Decroix",
+    "description": "Poslankyně ODS a bývalá ministryně spravedlnosti. V Pro a proti debatovala o pravomocích odvolacích soudů a podobě reformy trestního řízení.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-11-05",
+        "topic": "Pravomoci odvolacích soudů",
+        "url": "https://plus.rozhlas.cz/protiustavni-system-rika-o-fungovani-odvolacich-soudu-koudelka-novele-chybi-9654498",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/d1ede21b-1325-3ab2-b75a-b805ae7c99fd",
+        "institution": "ods",
+        "affiliationRole": "Poslankyně",
+        "professionalSource": {
+          "label": "ČRo: poslankyně ODS a bývalá ministryně spravedlnosti",
+          "url": "https://plus.rozhlas.cz/protiustavni-system-rika-o-fungovani-odvolacich-soudu-koudelka-novele-chybi-9654498"
+        },
+        "roleNote": "ČRo ji uvádí jako diskutující hostku za ODS; Zdeněk Koudelka vystupoval samostatně za Trikoloru. První vysílání následovaly tři programově doložené reprízy.",
+        "economic": "Vydání se týká procesních pravidel trestní justice, nikoli výše daní, veřejných výdajů nebo přerozdělování. Účast je proto pro ekonomickou osu doloženě mimo rozsah; osobní ekonomické skóre ani skóre ODS se na ni nepoužije.",
+        "economicEvidence": {
+          "quote": "Co mě spíše trápí je způsob, jakým k tomu ministerstvo spravedlnosti přistupuje",
+          "author": "Eva Decroix",
+          "date": "2026-11-05",
+          "locator": "Pro a proti, úvodní stanovisko k novele trestního řádu",
+          "url": "https://plus.rozhlas.cz/protiustavni-system-rika-o-fungovani-odvolacich-soudu-koudelka-novele-chybi-9654498"
+        },
+        "cultural": "Debata řeší pravomoci soudů a podobu opravného řízení. Text nedokládá návrh rozšířit či omezit osobní volbu, rovná práva nebo tradiční pravidla soukromého života, proto je účast mimo kulturní osu. Samostatný osobní kulturní posudek z tohoto vydání nelze vytvořit.",
+        "culturalEvidence": {
+          "quote": "Co mě spíše trápí je způsob, jakým k tomu ministerstvo spravedlnosti přistupuje",
+          "author": "Eva Decroix",
+          "date": "2026-11-05",
+          "locator": "Pro a proti, úvodní stanovisko k novele trestního řádu",
+          "url": "https://plus.rozhlas.cz/protiustavni-system-rika-o-fungovani-odvolacich-soudu-koudelka-novele-chybi-9654498"
+        }
+      }
+    ]
+  },
+  {
     "id": "filip-medelsky",
     "name": "Filip Medelský",
     "description": "Vedoucí oddělení komunikace Ministerstva dopravy. V Ranním Plus vystoupil k cestě ministra do Itálie a přípravě vysokorychlostní železnice.",
