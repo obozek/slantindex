@@ -403,6 +403,37 @@
     ]
   },
   {
+    "id": "trikolora",
+    "name": "Trikolora",
+    "kind": "Politická strana",
+    "description": "Trikolora je česká politická strana. Ve svém programu spojuje nízké daně a omezení veřejných výdajů s konzervativními návrhy v rodinné politice.",
+    "about": "https://volimtrikoloru.cz/",
+    "finding": "Program požaduje dlouhodobě snižovat výdaje státu, rušit některé daně a ústavně vymezit manželství jako svazek muže a ženy.",
+    "publication": "https://volimtrikoloru.cz/program/",
+    "example": {
+      "date": "2026-11-05",
+      "show": "Pro a proti",
+      "topic": "Pravomoci odvolacích soudů",
+      "url": "https://plus.rozhlas.cz/protiustavni-system-rika-o-fungovani-odvolacich-soudu-koudelka-novele-chybi-9654498"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2022-02-14",
+        "reason": "Program propojuje rušení některých daní s dlouhodobým radikálním snižováním výdajů státu. Důchody však zachovává jako výdajovou prioritu.",
+        "document": "Program Trikolory, oddíl Normální je pracovat, ne čerpat",
+        "url": "https://volimtrikoloru.cz/wp-content/uploads/2022/02/program-trikolora-2022.pdf"
+      },
+      {
+        "axis": "cultural",
+        "date": "2022-02-14",
+        "reason": "Strana navrhuje ústavně omezit manželství na svazek muže a ženy. Současně hájí svobodu projevu; podklad proto dokládá konzervativní posun v jedné právní oblasti, nikoli plošné omezení osobních svobod.",
+        "document": "Program Trikolory, oddíl Bráníme normální svět",
+        "url": "https://volimtrikoloru.cz/wp-content/uploads/2022/02/program-trikolora-2022.pdf"
+      }
+    ]
+  },
+  {
     "id": "ods",
     "name": "ODS",
     "kind": "Politická strana",

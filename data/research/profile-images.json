@@ -359,6 +359,13 @@
     "credit": "TOP 09",
     "license": "Public domain"
   },
+  "trikolora": {
+    "source": "https://commons.wikimedia.org/wiki/File:Tricolour_Citizens%27_Movement_logo.svg",
+    "credit": "Trikolóra hnutí občanů",
+    "license": "Public domain",
+    "image": "/profily/trikolora.svg",
+    "alt": "Logo politické strany Trikolora"
+  },
   "univerzita-hradec-kralove": {
     "source": "https://commons.wikimedia.org/wiki/File:Logo_UHK.png",
     "credit": "Jiří Toman",

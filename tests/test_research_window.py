@@ -378,7 +378,7 @@ class ResearchWindowTests(unittest.TestCase):
         self.assertEqual(images["adam-scheinherr"]["license"], "CC BY 4.0")
         self.assertEqual(images["praha-sobe"]["license"], "Public domain")
 
-    def test_decroix_court_appeal_debate_is_documented_and_excluded_from_both_axes(self):
+    def test_court_appeal_debate_profiles_both_guests_and_excludes_both_axes(self):
         source = ROOT / "data/research"
         recording = "https://www.mujrozhlas.cz/rapi/view/episode/d1ede21b-1325-3ab2-b75a-b805ae7c99fd"
         broadcasts = json.loads(
@@ -395,14 +395,14 @@ class ResearchWindowTests(unittest.TestCase):
                           (21381662, True), (21381682, True)])
 
         reviewed = json.loads((source / "reviewed-contributions.json").read_text())
-        decisions = sorted((item for item in reviewed["appearances"]
-                            if item["recording"] == recording
-                            and item["person"] == "Eva Decroix"),
-                           key=lambda item: item["axis"])
-        self.assertEqual([(item["axis"], item["status"], item["assessment"])
-                          for item in decisions],
-                         [("cultural", "excluded", None),
-                          ("economic", "excluded", None)])
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] == recording]
+        self.assertEqual(len(decisions), 4)
+        self.assertEqual({item["person"] for item in decisions},
+                         {"Eva Decroix", "Zdeněk Koudelka"})
+        self.assertEqual({item["axis"] for item in decisions}, {"economic", "cultural"})
+        self.assertEqual({(item["status"], item["assessment"]) for item in decisions},
+                         {("excluded", None)})
         self.assertEqual({(item["creditMethod"], item["participantCount"])
                           for item in decisions}, {("equal-share", 2)})
         for item in decisions:
@@ -410,18 +410,27 @@ class ResearchWindowTests(unittest.TestCase):
             self.assertTrue(item["quote"].strip() and item["reason"].strip())
 
         profiles = json.loads((source / "public-guest-profiles.json").read_text())
-        profile = next(item for item in profiles if item["id"] == "eva-decroix")
-        appearance = profile["appearances"][0]
-        self.assertEqual(appearance["institution"], "ods")
-        self.assertIn("tři programově doložené reprízy", appearance["roleNote"])
+        decroix = next(item for item in profiles if item["id"] == "eva-decroix")
+        koudelka = next(item for item in profiles if item["id"] == "zdenek-koudelka")
+        self.assertEqual(decroix["appearances"][0]["institution"], "ods")
+        self.assertEqual(koudelka["appearances"][0]["institution"], "trikolora")
+        self.assertIn("tři programově doložené reprízy",
+                      koudelka["appearances"][0]["roleNote"])
+        self.assertIn("Oprávnění", koudelka["portraitNote"]["text"])
         affiliations = json.loads((source / "guest-affiliations.json").read_text())
-        self.assertTrue(any(item["guest"] == "eva-decroix"
-                            and item["institution"] == "ods"
-                            for item in affiliations))
+        self.assertEqual({(item["guest"], item["institution"]) for item in affiliations
+                          if item["guest"] in {"eva-decroix", "zdenek-koudelka"}},
+                         {("eva-decroix", "ods"),
+                          ("zdenek-koudelka", "trikolora")})
+        assessments = {item["id"]: item for item in reviewed["assessments"]}
+        self.assertEqual((assessments["trikolora-economic-2022"]["score"],
+                          assessments["trikolora-cultural-2022"]["score"]), (-2, -1))
         images = json.loads((source / "profile-images.json").read_text())
         self.assertEqual(images["eva-decroix"]["license"], "CC BY 4.0")
-        self.assertTrue((ROOT / "site/public" /
-                         images["eva-decroix"]["image"].lstrip("/")).is_file())
+        self.assertEqual(images["trikolora"]["license"], "Public domain")
+        for key in ("eva-decroix", "trikolora"):
+            self.assertTrue((ROOT / "site/public" /
+                             images[key]["image"].lstrip("/")).is_file())
 
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity

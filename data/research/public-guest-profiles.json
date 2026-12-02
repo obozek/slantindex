@@ -2811,6 +2811,48 @@
     ]
   },
   {
+    "id": "zdenek-koudelka",
+    "name": "Zdeněk Koudelka",
+    "description": "Náměstek ministra spravedlnosti a politik Trikolory. V Pro a proti obhajoval změnu pravomocí odvolacích soudů.",
+    "portraitNote": {
+      "text": "ČRo uvádí u společné koláže kredit Petr Topič. Oprávnění k převzetí Koudelkova portrétu do profilu zatím není doloženo.",
+      "url": "https://plus.rozhlas.cz/protiustavni-system-rika-o-fungovani-odvolacich-soudu-koudelka-novele-chybi-9654498",
+      "label": "Fotografie u vydání ČRo"
+    },
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-11-05",
+        "topic": "Pravomoci odvolacích soudů",
+        "url": "https://plus.rozhlas.cz/protiustavni-system-rika-o-fungovani-odvolacich-soudu-koudelka-novele-chybi-9654498",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/d1ede21b-1325-3ab2-b75a-b805ae7c99fd",
+        "institution": "trikolora",
+        "affiliationRole": "Náměstek ministra spravedlnosti za",
+        "professionalSource": {
+          "label": "ČRo: náměstek ministra spravedlnosti za Trikoloru",
+          "url": "https://plus.rozhlas.cz/protiustavni-system-rika-o-fungovani-odvolacich-soudu-koudelka-novele-chybi-9654498"
+        },
+        "roleNote": "ČRo jej uvádí jako diskutujícího hosta za Trikoloru; Eva Decroix vystupovala samostatně za ODS. První vysílání následovaly tři programově doložené reprízy.",
+        "economic": "Vydání se týká procesních pravidel trestní justice, nikoli výše daní, veřejných výdajů nebo přerozdělování. Účast je proto pro ekonomickou osu mimo rozsah; schválené skóre Trikolory −2 se na ni nepoužije a nejde o Koudelkovo osobní skóre.",
+        "economicEvidence": {
+          "quote": "Hlavní je, že je to protiústavní systém.",
+          "author": "Zdeněk Koudelka",
+          "date": "2026-11-05",
+          "locator": "Pro a proti, odpověď k pravomocem odvolacích soudů",
+          "url": "https://plus.rozhlas.cz/protiustavni-system-rika-o-fungovani-odvolacich-soudu-koudelka-novele-chybi-9654498"
+        },
+        "cultural": "Koudelka hodnotí ústavnost procesního uspořádání soudů. Text nedokládá návrh rozšířit či omezit osobní volbu, rovná práva nebo tradiční pravidla soukromého života, proto je účast mimo kulturní osu; schválené skóre Trikolory −1 se na ni nepoužije.",
+        "culturalEvidence": {
+          "quote": "Hlavní je, že je to protiústavní systém.",
+          "author": "Zdeněk Koudelka",
+          "date": "2026-11-05",
+          "locator": "Pro a proti, odpověď k pravomocem odvolacích soudů",
+          "url": "https://plus.rozhlas.cz/protiustavni-system-rika-o-fungovani-odvolacich-soudu-koudelka-novele-chybi-9654498"
+        }
+      }
+    ]
+  },
+  {
     "id": "zdena-kasparova",
     "name": "Zdena Kašparová",
     "description": "Poslankyně za STAN a členka sněmovních výborů pro životní prostředí a vzdělávání. V Pro a proti hájila veřejnou diskusi o financování médií a legitimitu studentských protestů.",

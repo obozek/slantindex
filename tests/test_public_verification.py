@@ -54,16 +54,16 @@ class PublicVerificationTests(unittest.TestCase):
         self.assertEqual((kdu["status"], kdu["score"]), ("insufficient", None))
         ods = next(d for d in data["researchWindow"]["decisions"] if d["person"] == "Renáta Zajíčková")
         self.assertEqual((ods["creditMethod"], ods["participantCount"]), ("equal-share", 2))
-        self.assertEqual(axes["cultural"]["time"]["excluded"], 893 * 60)
-        self.assertEqual(axes["economic"]["time"]["excluded"], 665.5 * 60)
+        self.assertEqual(axes["cultural"]["time"]["excluded"], 945.5 * 60)
+        self.assertEqual(axes["economic"]["time"]["excluded"], 718 * 60)
         self.assertAlmostEqual(data["researchWindow"]["approved"]["economic"]["coverage"],
-                               0.05507139958648142)
+                               0.055311881380274035)
         self.assertAlmostEqual(data["researchWindow"]["approved"]["cultural"]["coverage"],
-                               0.0443544756802989)
+                               0.044551895257123636)
         self.assertAlmostEqual(data["researchWindow"]["approved"]["economic"]["missingMinutes"],
-                               6580.14)
+                               6548.64)
         self.assertAlmostEqual(data["researchWindow"]["approved"]["cultural"]["missingMinutes"],
-                               6583.14)
+                               6551.64)
         self.assertEqual(axes["economic"]["time"]["missing"]["insufficient"], 141 * 60)
         verify(data)
         referendum_decisions = [d for d in data["researchWindow"]["decisions"]
