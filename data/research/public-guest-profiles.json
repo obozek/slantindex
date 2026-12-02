@@ -1081,7 +1081,13 @@
           "locator": "Rozpočtové priority v rozhovoru pro CNN Prima News",
           "url": "https://www.ods.cz/clanek/26069-karel-haas-prioritou-rozpoctu-jsou-dopravni-stavby-a-obrana"
         },
-        "cultural": "Návrh obecného referenda odmítl. Uvedl, že v dosavadní praxi České republiky neviděl případ, kdy by tento způsob rozhodování byl nezbytný."
+        "cultural": "Návrh obecného referenda odmítl. Uvedl, že v dosavadní praxi České republiky neviděl případ, kdy by tento způsob rozhodování byl nezbytný.",
+        "culturalEvidence": {
+          "author": "Karel Haas",
+          "date": "2026-11-12",
+          "locator": "Pro a proti, část ODS: Návrh určitě nepodpoříme",
+          "url": "https://plus.rozhlas.cz/nevybavuji-si-kdy-cesko-potrebovalo-referendum-zni-z-ods-obohacuje-demokracii-9656069"
+        }
       }
     ]
   },

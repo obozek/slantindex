@@ -54,20 +54,23 @@ class PublicVerificationTests(unittest.TestCase):
         self.assertEqual((kdu["status"], kdu["score"]), ("insufficient", None))
         ods = next(d for d in data["researchWindow"]["decisions"] if d["person"] == "Renáta Zajíčková")
         self.assertEqual((ods["creditMethod"], ods["participantCount"]), ("equal-share", 2))
-        self.assertEqual(axes["cultural"]["time"]["excluded"], 788 * 60)
+        self.assertEqual(axes["cultural"]["time"]["excluded"], 840.5 * 60)
         self.assertEqual(axes["economic"]["time"]["excluded"], 613 * 60)
         self.assertAlmostEqual(data["researchWindow"]["approved"]["economic"]["coverage"],
                                0.0548329998460828)
         self.assertAlmostEqual(data["researchWindow"]["approved"]["cultural"]["coverage"],
-                               0.043964839283622714)
+                               0.04415879800676177)
         self.assertAlmostEqual(data["researchWindow"]["approved"]["economic"]["missingMinutes"],
                                6611.64)
         self.assertAlmostEqual(data["researchWindow"]["approved"]["cultural"]["missingMinutes"],
-                               6646.14)
+                               6614.64)
         self.assertEqual(axes["economic"]["time"]["missing"]["insufficient"], 141 * 60)
         verify(data)
-        referendum = next(d["recording"] for d in data["researchWindow"]["decisions"]
-                          if d["person"] == "Karel Haas" and d["axis"] == "economic")
+        referendum_decisions = [d for d in data["researchWindow"]["decisions"]
+                                if d["person"] == "Karel Haas"]
+        self.assertEqual([(d["axis"], d["status"]) for d in referendum_decisions],
+                         [("economic", "excluded"), ("cultural", "excluded")])
+        referendum = referendum_decisions[0]["recording"]
         with closing(sqlite3.connect(":memory:")) as db:
             populate(db, data)
             people = db.execute("""SELECT person FROM reviewed_appearance
