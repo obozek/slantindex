@@ -998,6 +998,33 @@
         "locator": "Přepis odpovědi k návratu daní před covid"
       },
       "evidenceHash": "013fef085b8cd52b09ca682131bd1165ff9934bb5ed5a43a06e87b7e535710eb"
+    },
+    {
+      "id": "svaz-obchodu-a-cestovniho-ruchu-cr-economic-2026",
+      "subject": "svaz-obchodu-a-cestovniho-ruchu-cr",
+      "organization": "Svaz obchodu a cestovního ruchu ČR",
+      "axis": "economic",
+      "score": -1,
+      "since": "2026-02-16",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "4eef082",
+      "reviewedAt": "2026-12-02",
+      "reason": "SOCR ČR ve svém oficiálním stanovisku požaduje nižší DPH na potraviny a upozorňuje i na vysokou sazbu u nealkoholických nápojů. Jde o omezené snížení daňového zatížení v jednom okruhu, které podle metodiky odpovídá −1.",
+      "counterevidence": "Svaz současně bere na vědomí napjaté veřejné finance a žádá cílenou podporu modernizace potravinářství. Podklad nedokládá široké snížení daní i veřejných výdajů, proto skóre není −2. Skóre patří SOCR ČR při institucionálním zastoupení, nikoli Tomáši Prouzovi osobně.",
+      "evidence": {
+        "author": "Svaz obchodu a cestovního ruchu ČR",
+        "date": "2026-02-16",
+        "url": "https://socr.cz/novinky/tz-socr-cr-klicem-k-levnym-potravinam-je-posileni-konkurence-a-modernizace-nikoliv-zakazy-a-regulace-trhu",
+        "quote": "Rozumíme samozřejmě napjaté situaci veřejných financí, ale u minulého snížení DPH na potraviny z 15 na 12 procent obchody prokázaly, že sníženou sazbu DPH vždy plně promítnou do cen.",
+        "locator": "Oddíl Nižší DPH na potraviny"
+      },
+      "evidenceHash": "17477c83036783139cc28ec3d79d18d82376258f1accb69acddeef3c4c6d299b"
     }
   ],
   "appearances": [
@@ -2723,6 +2750,43 @@
       "revision": 1,
       "reviewedAt": "2026-12-02",
       "ruleVersion": "5dff97a",
+      "origin": "automated"
+    },
+    {
+      "recording": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/obchodni-retezce-ceny-mleka-dotuji-rada-mlekaru-nevyuzila-supertucne",
+      "date": "2026-09-25",
+      "person": "Tomáš Prouza",
+      "capacity": "institution",
+      "organization": "Svaz obchodu a cestovního ruchu ČR",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "svaz-obchodu-a-cestovniho-ruchu-cr-economic-2026",
+      "source": "https://radiozurnal.rozhlas.cz/obchodni-retezce-ceny-mleka-dotuji-rada-mlekaru-nevyuzila-supertucne-ziskove-9645703",
+      "quote": "Jsou nějaké regulace v některých zemích, typicky ve Francii třeba. A pak, když se podíváte samozřejmě na cenovou hladinu i těch základních potravin, tak je prostě ve Francii výrazně vyšší, než je v Česku.",
+      "reason": "Prouza jako prezident SOCR ČR hodnotí zákaz podnákladových cen, cenovou regulaci a konkurenci na trhu s potravinami. Účast je pro ekonomickou osu relevantní a používá tehdy platný institucionální posudek svazu −1; nejde o Prouzovo osobní skóre.",
+      "author": "Tomáš Prouza",
+      "revision": 1,
+      "reviewedAt": "2026-12-02",
+      "ruleVersion": "4eef082",
+      "origin": "automated"
+    },
+    {
+      "recording": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/obchodni-retezce-ceny-mleka-dotuji-rada-mlekaru-nevyuzila-supertucne",
+      "date": "2026-09-25",
+      "person": "Tomáš Prouza",
+      "capacity": "institution",
+      "organization": "Svaz obchodu a cestovního ruchu ČR",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/obchodni-retezce-ceny-mleka-dotuji-rada-mlekaru-nevyuzila-supertucne-ziskove-9645703",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/obchodni-retezce-ceny-mleka-dotuji-rada-mlekaru-nevyuzila-supertucne-ziskove-9645703",
+      "quote": "Je správné prodávat potraviny levněji, než za kolik se dají vyrobit? A co by přinesl zákaz podnákladových cen, o které usiluje Potravinářská komora?",
+      "reason": "Vydání se věnuje cenám potravin, podnákladovým prodejům, konkurenci a regulaci trhu. Text nedokládá postoj svazu ani Prouzy k osobním svobodám, rovným právům nebo tradičním pravidlům soukromého života, proto se jeho podíl v obou doložených vysíláních vyjímá z kulturní osy.",
+      "author": "Tomáš Pancíř",
+      "revision": 1,
+      "reviewedAt": "2026-12-02",
+      "ruleVersion": "4eef082",
       "origin": "automated"
     }
   ]

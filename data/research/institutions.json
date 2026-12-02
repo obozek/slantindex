@@ -1831,5 +1831,36 @@
         "url": "https://plus.rozhlas.cz/investicni-rozpocet-jedina-opravdova-investice-na-pristi-rok-jsou-dukovany-9645237"
       }
     ]
+  },
+  {
+    "id": "svaz-obchodu-a-cestovniho-ruchu-cr",
+    "name": "Svaz obchodu a cestovního ruchu ČR",
+    "kind": "Zaměstnavatelský svaz",
+    "description": "Profesní svaz zastupující obchod, cestovní ruch a související služby. V rozhovoru Dvacet minut Radiožurnálu jej zastupoval prezident Tomáš Prouza.",
+    "about": "https://socr.cz/",
+    "finding": "SOCR ČR navrhl nižší DPH na potraviny a nealkoholické nápoje. Podle metodiky jde o omezené snížení daňového zatížení (−1); svaz současně žádá cílenou podporu modernizace a podklad nedokládá široké snížení daní i veřejných výdajů (−2).",
+    "publication": "https://socr.cz/novinky/tz-socr-cr-klicem-k-levnym-potravinam-je-posileni-konkurence-a-modernizace-nikoliv-zakazy-a-regulace-trhu",
+    "example": {
+      "date": "2026-09-25",
+      "show": "Dvacet minut Radiožurnálu",
+      "topic": "Ceny mléka, podnákladové prodeje a regulace trhu",
+      "url": "https://radiozurnal.rozhlas.cz/obchodni-retezce-ceny-mleka-dotuji-rada-mlekaru-nevyuzila-supertucne-ziskove-9645703"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-02-16",
+        "reason": "Svaz výslovně žádá nižší DPH na potraviny a poukazuje i na vysokou sazbu u nealkoholických nápojů. Jde o omezené snížení jedné části daňového zatížení odpovídající −1. Současný návrh cílené podpory modernizace a chybějící široký plán poklesu daní i výdajů vylučují −2.",
+        "document": "Tisková zpráva SOCR ČR, oddíl Nižší DPH na potraviny",
+        "url": "https://socr.cz/novinky/tz-socr-cr-klicem-k-levnym-potravinam-je-posileni-konkurence-a-modernizace-nikoliv-zakazy-a-regulace-trhu"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-09-25",
+        "reason": "Doložené vydání řeší ceny potravin, konkurenci, podnákladové prodeje a regulaci trhu. Neobsahuje návrh k osobním svobodám, rovným právům ani pravidlům soukromého života, proto kulturní skóre chybí a účast je mimo rozsah osy.",
+        "document": "Dvacet minut Radiožurnálu – text vydání o cenách mléka",
+        "url": "https://radiozurnal.rozhlas.cz/obchodni-retezce-ceny-mleka-dotuji-rada-mlekaru-nevyuzila-supertucne-ziskove-9645703"
+      }
+    ]
   }
 ]

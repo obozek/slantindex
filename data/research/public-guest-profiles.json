@@ -3213,5 +3213,42 @@
         }
       }
     ]
+  },
+  {
+    "id": "tomas-prouza",
+    "name": "Tomáš Prouza",
+    "description": "Prezident Svazu obchodu a cestovního ruchu ČR. V rozhovoru Dvacet minut Radiožurnálu zastupoval svaz v debatě o cenách mléka, podnákladových prodejích a regulaci maloobchodního trhu.",
+    "appearances": [
+      {
+        "show": "Dvacet minut Radiožurnálu",
+        "date": "2026-09-25",
+        "topic": "Ceny mléka, podnákladové prodeje a regulace trhu",
+        "url": "https://radiozurnal.rozhlas.cz/obchodni-retezce-ceny-mleka-dotuji-rada-mlekaru-nevyuzila-supertucne-ziskove-9645703",
+        "archiveUrl": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/obchodni-retezce-ceny-mleka-dotuji-rada-mlekaru-nevyuzila-supertucne",
+        "institution": "svaz-obchodu-a-cestovniho-ruchu-cr",
+        "affiliationRole": "Prezident",
+        "roleNote": "ČRo uvádí Tomáše Prouzu jako prezidenta Svazu obchodu a cestovního ruchu ČR a hosta rozhovoru. Tomáš Pancíř je autor a moderátor, nikoli host. Program ČRo Plus dokládá dvě převzatá vysílání a obě označuje jako reprízu; premiéra na Plus doložena není.",
+        "professionalSource": {
+          "label": "SOCR ČR – vedení svazu",
+          "url": "https://socr.cz/vedeni"
+        },
+        "economic": "Pro tuto účast se používá institucionální skóre Svazu obchodu a cestovního ruchu ČR −1, nikoli Prouzovo osobní skóre. Svaz v době účasti výslovně žádal nižší DPH na potraviny; jde o omezené snížení daňového zatížení v jednom okruhu, ne o široký program nižších daní a výdajů.",
+        "economicEvidence": {
+          "author": "Svaz obchodu a cestovního ruchu ČR",
+          "date": "2026-02-16",
+          "locator": "Oddíl Nižší DPH na potraviny",
+          "quote": "Rozumíme samozřejmě napjaté situaci veřejných financí, ale u minulého snížení DPH na potraviny z 15 na 12 procent obchody prokázaly, že sníženou sazbu DPH vždy plně promítnou do cen.",
+          "url": "https://socr.cz/novinky/tz-socr-cr-klicem-k-levnym-potravinam-je-posileni-konkurence-a-modernizace-nikoliv-zakazy-a-regulace-trhu"
+        },
+        "cultural": "Vydání se věnuje cenám potravin, podnákladovým prodejům, konkurenci a regulaci trhu. Text nedokládá postoj svazu ani Prouzy k osobním svobodám, rovným právům nebo tradičním pravidlům soukromého života, proto je účast pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Tomáš Pancíř",
+          "date": "2026-09-25",
+          "locator": "Úvod vydání",
+          "quote": "Je správné prodávat potraviny levněji, než za kolik se dají vyrobit? A co by přinesl zákaz podnákladových cen, o které usiluje Potravinářská komora?",
+          "url": "https://radiozurnal.rozhlas.cz/obchodni-retezce-ceny-mleka-dotuji-rada-mlekaru-nevyuzila-supertucne-ziskove-9645703"
+        }
+      }
+    ]
   }
 ]

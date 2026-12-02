@@ -429,5 +429,14 @@
       "esta"
     ],
     "bylineSource": "https://plus.rozhlas.cz/investicni-rozpocet-jedina-opravdova-investice-na-pristi-rok-jsou-dukovany-9645237"
+  },
+  "https://radiozurnal.rozhlas.cz/obchodni-retezce-ceny-mleka-dotuji-rada-mlekaru-nevyuzila-supertucne-ziskove-9645703": {
+    "presenter": "Tomáš Pancíř",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/09/25/plus.json",
+    "byline": [
+      "Tomáš Pancíř",
+      "jkh"
+    ],
+    "bylineSource": "https://radiozurnal.rozhlas.cz/obchodni-retezce-ceny-mleka-dotuji-rada-mlekaru-nevyuzila-supertucne-ziskove-9645703"
   }
 }

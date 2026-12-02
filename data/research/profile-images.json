@@ -436,5 +436,20 @@
     "image": "/profily/narodni-rozpoctova-rada.png",
     "retrievalSource": "https://www.rozpoctovarada.cz/ke-stazeni/logo-nrr/",
     "alt": "Logo Národní rozpočtové rady"
+  },
+  "tomas-prouza": {
+    "source": "https://commons.wikimedia.org/wiki/File:Tomas_Prouza.jpg",
+    "credit": "TomasP01",
+    "license": "CC BY-SA 3.0",
+    "image": "/profily/tomas-prouza.jpg",
+    "alt": "Tomáš Prouza"
+  },
+  "svaz-obchodu-a-cestovniho-ruchu-cr": {
+    "source": "https://socr.cz/pro-media",
+    "credit": "Svaz obchodu a cestovního ruchu ČR",
+    "license": "Oficiální mediální podklad SOCR ČR",
+    "image": "/profily/svaz-obchodu-a-cestovniho-ruchu-cr.png",
+    "retrievalSource": "https://mpo.gov.cz/assets/cz/podnikani/podnikatelska-rada/2018/12/4_b_PR_22_VTS_SOCR_Prouza.pdf#page=14",
+    "alt": "Logo Svazu obchodu a cestovního ruchu ČR"
   }
 }

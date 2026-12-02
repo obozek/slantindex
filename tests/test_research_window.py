@@ -817,6 +817,81 @@ class ResearchWindowTests(unittest.TestCase):
             self.assertTrue((ROOT / "site/public" /
                              images[key]["image"].lstrip("/")).is_file())
 
+    def test_september_milk_prices_repeat_applies_socr_score_and_excludes_cultural_axis(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/"
+                     "obchodni-retezce-ceny-mleka-dotuji-rada-mlekaru-nevyuzila-"
+                     "supertucne")
+        episode = json.loads((source / "broadcasts" / "2026-09-26.json").read_text())[0]
+        self.assertEqual((episode["date"], episode["source"]), ("2026-09-25", recording))
+        self.assertEqual(episode["organizations"],
+                         ["Svaz obchodu a cestovního ruchu ČR"])
+        self.assertEqual(episode["guestCredits"], [
+            {"name": "Tomáš Prouza",
+             "capacity": "prezident Svazu obchodu a cestovního ruchu ČR"}
+        ])
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]], [
+            (21258832, True), (21258859, True),
+        ])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        assessment = next(item for item in reviewed["assessments"]
+                          if item["id"] ==
+                          "svaz-obchodu-a-cestovniho-ruchu-cr-economic-2026")
+        self.assertEqual((assessment["subject"], assessment["axis"],
+                          assessment["score"], assessment["decision"],
+                          assessment["status"]),
+                         ("svaz-obchodu-a-cestovniho-ruchu-cr", "economic", -1,
+                          "approved", "scored"))
+        self.assertIn("snížení DPH", assessment["evidence"]["quote"])
+        self.assertIn("není −2", assessment["counterevidence"])
+        self.assertEqual(assessment["evidenceHash"],
+                         "17477c83036783139cc28ec3d79d18d82376258f1accb69acddeef3c4c6d299b")
+
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] == recording]
+        self.assertEqual({(item["axis"], item["status"], item["assessment"])
+                          for item in decisions}, {
+            ("economic", "relevant",
+             "svaz-obchodu-a-cestovniho-ruchu-cr-economic-2026"),
+            ("cultural", "excluded", None),
+        })
+        self.assertEqual({(item["capacity"], item["organization"])
+                          for item in decisions}, {
+            ("institution", "Svaz obchodu a cestovního ruchu ČR"),
+        })
+        for item in decisions:
+            self.assertNotIn("creditMethod", item)
+            self.assertNotIn("participantCount", item)
+        cultural = next(item for item in decisions if item["axis"] == "cultural")
+        self.assertEqual(cultural["source"], cultural["scopeSource"])
+        self.assertIn("obou doložených vysíláních", cultural["reason"])
+
+        profiles = json.loads((source / "public-guest-profiles.json").read_text())
+        profile = next(item for item in profiles if item["id"] == "tomas-prouza")
+        self.assertEqual(profile["appearances"][0]["institution"],
+                         "svaz-obchodu-a-cestovniho-ruchu-cr")
+        self.assertIn("nikoli Prouzovo osobní skóre",
+                      profile["appearances"][0]["economic"])
+        self.assertIn("obě označuje jako reprízu",
+                      profile["appearances"][0]["roleNote"])
+
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        affiliation = next(item for item in affiliations if item["guest"] ==
+                           "tomas-prouza")
+        self.assertEqual((affiliation["institution"], affiliation["role"]),
+                         ("svaz-obchodu-a-cestovniho-ruchu-cr", "Prezident"))
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        self.assertEqual(credits[episode["creditSource"]]["presenter"], "Tomáš Pancíř")
+
+        images = json.loads((source / "profile-images.json").read_text())
+        self.assertEqual(images["tomas-prouza"]["license"], "CC BY-SA 3.0")
+        self.assertEqual(images["svaz-obchodu-a-cestovniho-ruchu-cr"]["license"],
+                         "Oficiální mediální podklad SOCR ČR")
+        for key in ("tomas-prouza", "svaz-obchodu-a-cestovniho-ruchu-cr"):
+            self.assertTrue((ROOT / "site/public" /
+                             images[key]["image"].lstrip("/")).is_file())
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.
