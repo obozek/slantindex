@@ -33,6 +33,43 @@
     ]
   },
   {
+    "id": "alexandr-vondra",
+    "name": "Alexandr Vondra",
+    "description": "Europoslanec za ODS. V Bruselských chlebíčcích vysvětloval, proč je pro politickou práci důležitá pozornost médií a sociálních sítí.",
+    "appearances": [
+      {
+        "date": "2026-11-23",
+        "show": "Bruselské chlebíčky",
+        "topic": "Jak europoslanci informují voliče o své práci",
+        "url": "https://www.irozhlas.cz/zpravy-svet/medialni-zkratky-stirani-oponentu-i-tanecky-na-tiktoku-jak-europoslanci_2611230741_eml",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/0e9d24ba-32e4-3039-bbb3-bef9882c8e48",
+        "institution": "ods",
+        "affiliationRole": "Europoslanec za",
+        "roleNote": "Text ČRo uvádí Vondru mezi pěti dotazovanými europoslanci. Zdeňka Trachtová je autorkou článku; samostatného moderátora text neidentifikuje.",
+        "professionalSource": {
+          "label": "Profil poslance Evropského parlamentu a členství v ODS",
+          "url": "https://www.europarl.europa.eu/meps/cs/197537/ALEXANDR_VONDRA/home"
+        },
+        "economic": "Vondra mluví o politické komunikaci a boji o pozornost, nikoli o daních, veřejných výdajích nebo přerozdělování. Ekonomická účast je proto doloženě mimo rozsah.",
+        "economicEvidence": {
+          "author": "Alexandr Vondra",
+          "date": "2026-11-23",
+          "locator": "Oddíl Politika je boj o pozornost",
+          "quote": "Já nejsem prodavač Evropy, já jsem lawmaker, to je politická funkce.",
+          "url": "https://www.irozhlas.cz/zpravy-svet/medialni-zkratky-stirani-oponentu-i-tanecky-na-tiktoku-jak-europoslanci_2611230741_eml"
+        },
+        "cultural": "Debata o prezentaci práce europoslance neobsahuje Vondrovo stanovisko k osobním svobodám, rovným právům ani tradičním společenským pravidlům. Kulturní účast je proto mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Alexandr Vondra",
+          "date": "2026-11-23",
+          "locator": "Oddíl Politika je boj o pozornost",
+          "quote": "Já nejsem prodavač Evropy, já jsem lawmaker, to je politická funkce.",
+          "url": "https://www.irozhlas.cz/zpravy-svet/medialni-zkratky-stirani-oponentu-i-tanecky-na-tiktoku-jak-europoslanci_2611230741_eml"
+        }
+      }
+    ]
+  },
+  {
     "id": "aneta-bernardova",
     "name": "Aneta Bernardová",
     "description": "Právnička a lektorka etiky umělé inteligence. V Reparátu vysvětlovala, proč mají školy žákům předem říct, k čemu smějí nástroje používat.",
@@ -211,6 +248,36 @@
     "name": "Danuše Nerudová",
     "description": "Europoslankyně zvolená za STAN a členka rozpočtového výboru Evropského parlamentu. V Interview Plus hodnotila návrh víceletého rozpočtu Evropské unie.",
     "appearances": [
+      {
+        "date": "2026-11-23",
+        "show": "Bruselské chlebíčky",
+        "topic": "Jak europoslanci informují voliče o své práci",
+        "url": "https://www.irozhlas.cz/zpravy-svet/medialni-zkratky-stirani-oponentu-i-tanecky-na-tiktoku-jak-europoslanci_2611230741_eml",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/0e9d24ba-32e4-3039-bbb3-bef9882c8e48",
+        "institution": "stan",
+        "affiliationRole": "Europoslankyně za",
+        "roleNote": "Text ČRo uvádí Nerudovou mezi pěti dotazovanými europoslanci. Zdeňka Trachtová je autorkou článku; samostatného moderátora text neidentifikuje.",
+        "professionalSource": {
+          "label": "Profil poslankyně Evropského parlamentu a členství ve STAN",
+          "url": "https://www.europarl.europa.eu/meps/cs/256847/DANUSE_NERUDOVA/home"
+        },
+        "economic": "Nerudová hodnotí slabé české mediální pokrytí rozpočtu Evropské unie. Příspěvek je pro ekonomickou osu relevantní; pro výpočet platí tehdy účinné schválené skóre STAN +1, nikoli její osobní skóre.",
+        "economicEvidence": {
+          "author": "Danuše Nerudová",
+          "date": "2026-11-23",
+          "locator": "Oddíl Politika je boj o pozornost",
+          "quote": "Mě opravdu šokuje, že pokrytí evropského rozpočtu je v Česku extrémně slabé.",
+          "url": "https://www.irozhlas.cz/zpravy-svet/medialni-zkratky-stirani-oponentu-i-tanecky-na-tiktoku-jak-europoslanci_2611230741_eml"
+        },
+        "cultural": "Výrok o mediálním pokrytí evropského rozpočtu nedokládá stanovisko k osobním svobodám, rovným právům ani tradičním společenským pravidlům. Kulturní účast je proto mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Danuše Nerudová",
+          "date": "2026-11-23",
+          "locator": "Oddíl Politika je boj o pozornost",
+          "quote": "Mě opravdu šokuje, že pokrytí evropského rozpočtu je v Česku extrémně slabé.",
+          "url": "https://www.irozhlas.cz/zpravy-svet/medialni-zkratky-stirani-oponentu-i-tanecky-na-tiktoku-jak-europoslanci_2611230741_eml"
+        }
+      },
       {
         "date": "2026-11-24",
         "show": "Interview Plus",
@@ -946,6 +1013,36 @@
     "description": "Europoslankyně za ANO. V rozpočtové debatě vysvětlovala výhrady ke spojení půjčky Ukrajině s víceletým rozpočtem EU.",
     "appearances": [
       {
+        "date": "2026-11-23",
+        "show": "Bruselské chlebíčky",
+        "topic": "Jak europoslanci informují voliče o své práci",
+        "url": "https://www.irozhlas.cz/zpravy-svet/medialni-zkratky-stirani-oponentu-i-tanecky-na-tiktoku-jak-europoslanci_2611230741_eml",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/0e9d24ba-32e4-3039-bbb3-bef9882c8e48",
+        "institution": "ano",
+        "affiliationRole": "Europoslankyně za",
+        "roleNote": "Text ČRo uvádí Dostálovou mezi pěti dotazovanými europoslanci. Zdeňka Trachtová je autorkou článku; samostatného moderátora text neidentifikuje.",
+        "professionalSource": {
+          "label": "Profil poslankyně Evropského parlamentu a členství v ANO",
+          "url": "https://www.europarl.europa.eu/meps/cs/256853/KLARA_DOSTALOVA/home"
+        },
+        "economic": "Dostálová označuje rozpočet Evropské unie a budoucí pozici Česka jako čistého plátce za zásadní téma. Příspěvek je pro ekonomickou osu relevantní; pro výpočet platí tehdy účinné schválené skóre ANO −1, nikoli její osobní skóre.",
+        "economicEvidence": {
+          "author": "Klára Dostálová",
+          "date": "2026-11-23",
+          "locator": "Oddíl Politika je boj o pozornost",
+          "quote": "Všichni očekáváme, že po roce 2034 se staneme čistými plátci, takže bychom tomu měli věnovat víc pozornosti.",
+          "url": "https://www.irozhlas.cz/zpravy-svet/medialni-zkratky-stirani-oponentu-i-tanecky-na-tiktoku-jak-europoslanci_2611230741_eml"
+        },
+        "cultural": "Výrok o rozpočtu a budoucí pozici čistého plátce nedokládá stanovisko k osobním svobodám, rovným právům ani tradičním společenským pravidlům. Kulturní účast je proto mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Klára Dostálová",
+          "date": "2026-11-23",
+          "locator": "Oddíl Politika je boj o pozornost",
+          "quote": "Docela mě překvapuje, že se tomu mediální svět úplně nevěnuje.",
+          "url": "https://www.irozhlas.cz/zpravy-svet/medialni-zkratky-stirani-oponentu-i-tanecky-na-tiktoku-jak-europoslanci_2611230741_eml"
+        }
+      },
+      {
         "date": "2026-11-30",
         "show": "Pro a proti",
         "topic": "Půjčka Ukrajině a víceletý rozpočet Evropské unie",
@@ -1278,6 +1375,43 @@
           "locator": "Odpověď k dialogu vlády s odborníky a veřejností",
           "quote": "Vláda by měla začít s odborníky a s veřejností komunikovat všechna ta témata, která vzbuzují znepokojení a obavy veřejnosti.",
           "url": "https://plus.rozhlas.cz/co-zmeni-letna-vlada-komunikuje-permanentne-rika-vondracek-milion-chvilek-dialog-9658278"
+        }
+      }
+    ]
+  },
+  {
+    "id": "marketa-gregorova",
+    "name": "Markéta Gregorová",
+    "description": "Europoslankyně za Piráty. V Bruselských chlebíčcích vysvětlovala, proč mají politici veřejnosti představovat svou práci i Evropskou unii.",
+    "appearances": [
+      {
+        "date": "2026-11-23",
+        "show": "Bruselské chlebíčky",
+        "topic": "Jak europoslanci informují voliče o své práci",
+        "url": "https://www.irozhlas.cz/zpravy-svet/medialni-zkratky-stirani-oponentu-i-tanecky-na-tiktoku-jak-europoslanci_2611230741_eml",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/0e9d24ba-32e4-3039-bbb3-bef9882c8e48",
+        "institution": "pirati",
+        "affiliationRole": "Europoslankyně za",
+        "roleNote": "Text ČRo uvádí Gregorovou mezi pěti dotazovanými europoslanci. Zdeňka Trachtová je autorkou článku; samostatného moderátora text neidentifikuje.",
+        "professionalSource": {
+          "label": "Profil poslankyně Evropského parlamentu a členství v Pirátech",
+          "url": "https://www.europarl.europa.eu/meps/cs/197549/MARKETA_GREGOROVA/home"
+        },
+        "economic": "Gregorová mluví o veřejné prezentaci politické práce a volební účasti, nikoli o daních, veřejných výdajích nebo přerozdělování. Ekonomická účast je proto mimo rozsah.",
+        "economicEvidence": {
+          "author": "Markéta Gregorová",
+          "date": "2026-11-23",
+          "locator": "Oddíl Politika je boj o pozornost",
+          "quote": "Součástí naší práce musí být i propagace – nejen své práce, ale i Evropy, kterou zastupujeme.",
+          "url": "https://www.irozhlas.cz/zpravy-svet/medialni-zkratky-stirani-oponentu-i-tanecky-na-tiktoku-jak-europoslanci_2611230741_eml"
+        },
+        "cultural": "Výrok o politické komunikaci a volební účasti neobsahuje návrh k osobním svobodám, rovným právům ani tradičním společenským pravidlům. Kulturní účast je proto mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Markéta Gregorová",
+          "date": "2026-11-23",
+          "locator": "Oddíl Politika je boj o pozornost",
+          "quote": "Protože podívejme se na tu volební účast. To je naše vizitka.",
+          "url": "https://www.irozhlas.cz/zpravy-svet/medialni-zkratky-stirani-oponentu-i-tanecky-na-tiktoku-jak-europoslanci_2611230741_eml"
         }
       }
     ]
@@ -1678,6 +1812,42 @@
           "locator": "Přepis, odpověď k možným právním následkům záběrů",
           "quote": "Dalo by se spekulovat o trestných činech, jako je vyjadřování sympatií k hnutí směřujícímu k potlačení práv a svobod člověka",
           "url": "https://www.irozhlas.cz/zpravy-domov/box-hajlovani-a-trenink-na-bitky-expert-zkouma-skryte-zabery-z-neonacistickeho_2611230600_cen"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nikola-bartusek",
+    "name": "Nikola Bartůšek",
+    "description": "Nezávislá europoslankyně, zvolená v roce 2024 za Přísahu. V Bruselských chlebíčcích popisovala, jak převádí parlamentní práci do srozumitelného jazyka.",
+    "appearances": [
+      {
+        "date": "2026-11-23",
+        "show": "Bruselské chlebíčky",
+        "topic": "Jak europoslanci informují voliče o své práci",
+        "url": "https://www.irozhlas.cz/zpravy-svet/medialni-zkratky-stirani-oponentu-i-tanecky-na-tiktoku-jak-europoslanci_2611230741_eml",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/0e9d24ba-32e4-3039-bbb3-bef9882c8e48",
+        "institution": null,
+        "roleNote": "Text ČRo ji uvádí jako nezávislou europoslankyni zvolenou za Přísahu. Evidence Evropského parlamentu datuje její členství v Přísaze do 22. dubna 2026 a nezávislost od 23. dubna 2026; při tomto vydání tedy Přísahu nezastupovala. Zdeňka Trachtová je autorkou článku a samostatného moderátora text neidentifikuje.",
+        "professionalSource": {
+          "label": "Historie politické příslušnosti v Evropském parlamentu",
+          "url": "https://www.europarl.europa.eu/meps/cs/256852/NIKOLA_BARTUSEK/history/10"
+        },
+        "economic": "Bartůšek popisuje srozumitelnou komunikaci parlamentních postupů, nikoli daně, veřejné výdaje nebo přerozdělování. Ekonomická účast je proto mimo rozsah a žádné stranické skóre se nepoužije.",
+        "economicEvidence": {
+          "author": "Nikola Bartůšek",
+          "date": "2026-11-23",
+          "locator": "Oddíl Vysvětlovat srozumitelně",
+          "quote": "Vždy, když natáčím nějaké video a vysvětluji, co v Evropském parlamentu dělám, co jsme hlasovali, tak si představím, že pojedu k nám domů do Jižních Čech a tam to budu všem vysvětlovat.",
+          "url": "https://www.irozhlas.cz/zpravy-svet/medialni-zkratky-stirani-oponentu-i-tanecky-na-tiktoku-jak-europoslanci_2611230741_eml"
+        },
+        "cultural": "Popis srozumitelné komunikace nedokládá postoj k osobním svobodám, rovným právům ani tradičním společenským pravidlům. Kulturní účast je proto mimo rozsah a žádné stranické skóre se nepoužije.",
+        "culturalEvidence": {
+          "author": "Nikola Bartůšek",
+          "date": "2026-11-23",
+          "locator": "Oddíl Vysvětlovat srozumitelně",
+          "quote": "Pokud začnu omnibusovat, mluvit o zpravodajích, stínových zpravodajích a filech, tak tam asi moc nepochodím.",
+          "url": "https://www.irozhlas.cz/zpravy-svet/medialni-zkratky-stirani-oponentu-i-tanecky-na-tiktoku-jak-europoslanci_2611230741_eml"
         }
       }
     ]

@@ -39,11 +39,11 @@ class PublicVerificationTests(unittest.TestCase):
     def test_institution_decision_replays_from_published_guest_credits(self):
         data = deepcopy(self.observed)
         axes = data["views"]["prehled"]["filters"]["externi"]["summary"]["axes"]
-        self.assertEqual(axes["economic"]["time"]["bins"]["1"], 166 * 60)
-        self.assertEqual(axes["economic"]["time"]["bins"]["-1"], 375 * 60)
+        self.assertEqual(axes["economic"]["time"]["bins"]["1"], 170 * 60)
+        self.assertEqual(axes["economic"]["time"]["bins"]["-1"], 379 * 60)
         self.assertEqual(axes["economic"]["time"]["bins"]["-2"], 39 * 60)
-        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredMinutes"], 580)
-        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredGuests"], 12)
+        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredMinutes"], 588)
+        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredGuests"], 13)
         self.assertEqual(axes["cultural"]["time"]["bins"]["1"], 199.5 * 60)
         self.assertEqual(axes["cultural"]["time"]["bins"]["-1"], 77 * 60)
         self.assertEqual(axes["cultural"]["time"]["bins"]["2"], 39 * 60)
@@ -54,8 +54,8 @@ class PublicVerificationTests(unittest.TestCase):
         self.assertEqual((kdu["status"], kdu["score"]), ("insufficient", None))
         ods = next(d for d in data["researchWindow"]["decisions"] if d["person"] == "Renáta Zajíčková")
         self.assertEqual((ods["creditMethod"], ods["participantCount"]), ("equal-share", 2))
-        self.assertEqual(axes["cultural"]["time"]["excluded"], 540 * 60)
-        self.assertEqual(axes["economic"]["time"]["excluded"], 328 * 60)
+        self.assertEqual(axes["cultural"]["time"]["excluded"], 560 * 60)
+        self.assertEqual(axes["economic"]["time"]["excluded"], 340 * 60)
         self.assertEqual(axes["economic"]["time"]["missing"]["insufficient"], 141 * 60)
         verify(data)
         referendum = next(d["recording"] for d in data["researchWindow"]["decisions"]

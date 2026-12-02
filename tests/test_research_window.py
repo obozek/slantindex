@@ -170,6 +170,52 @@ class ResearchWindowTests(unittest.TestCase):
         for key in ("miroslav-mares", "masarykova-univerzita"):
             self.assertTrue((ROOT / "site/public" / pictures[key]["image"].lstrip("/")).is_file())
 
+    def test_eu_communication_roundtable_has_five_guests_and_axis_decisions(self):
+        source = ROOT / "data/research"
+        recording = "https://www.mujrozhlas.cz/rapi/view/episode/0e9d24ba-32e4-3039-bbb3-bef9882c8e48"
+        broadcasts = json.loads((source / "broadcasts" / "2026-10-29_2026-11-27_extended.json").read_text())
+        episode = next(item for item in broadcasts if item["source"] == recording)
+        expected = {"Markéta Gregorová", "Alexandr Vondra", "Klára Dostálová",
+                    "Danuše Nerudová", "Nikola Bartůšek"}
+        self.assertEqual({credit["name"] for credit in episode["guestCredits"]}, expected)
+        self.assertEqual(episode["organizations"], ["Piráti", "ODS", "ANO", "STAN"])
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]],
+                         [(21383506, False)])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        decisions = [item for item in reviewed["appearances"] if item["recording"] == recording]
+        self.assertEqual(len(decisions), 10)
+        self.assertEqual({item["person"] for item in decisions}, expected)
+        self.assertEqual({item["axis"] for item in decisions}, {"economic", "cultural"})
+        self.assertEqual(sum(item["status"] == "relevant" for item in decisions), 2)
+        self.assertEqual(sum(item["status"] == "excluded" for item in decisions), 8)
+        self.assertEqual({(item["creditMethod"], item["participantCount"]) for item in decisions},
+                         {("equal-share", 5)})
+        applied = {(item["person"], item["assessment"]) for item in decisions
+                   if item["status"] == "relevant"}
+        self.assertEqual(applied, {("Klára Dostálová", "ano-economic-2025"),
+                                   ("Danuše Nerudová", "stan-economic-2025")})
+        for item in decisions:
+            self.assertTrue(item["quote"].strip() and item["reason"].strip())
+            if item["status"] == "excluded":
+                self.assertEqual(item["source"], item["scopeSource"])
+
+        profiles = json.loads((source / "public-guest-profiles.json").read_text())
+        represented = {profile["name"] for profile in profiles
+                       if any(appearance.get("archiveUrl") == recording
+                              for appearance in profile["appearances"])}
+        self.assertEqual(represented, expected)
+        bartusek = next(profile for profile in profiles if profile["name"] == "Nikola Bartůšek")
+        appearance = next(item for item in bartusek["appearances"]
+                          if item.get("archiveUrl") == recording)
+        self.assertIsNone(appearance["institution"])
+        self.assertIn("nezávislost od 23. dubna 2026", appearance["roleNote"])
+
+        pictures = json.loads((source / "profile-images.json").read_text())
+        for key in ("alexandr-vondra", "marketa-gregorova", "nikola-bartusek"):
+            self.assertEqual(pictures[key]["license"], "Podmínky Evropského parlamentu")
+            self.assertTrue((ROOT / "site/public" / pictures[key]["image"].lstrip("/")).is_file())
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.
