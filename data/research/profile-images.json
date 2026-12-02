@@ -29,6 +29,13 @@
     "credit": "Jindřich Nosek (NoJin)",
     "license": "CC BY-SA 4.0"
   },
+  "cmkos": {
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_%C4%8CMKOS.svg",
+    "credit": "Vproch",
+    "license": "CC BY-SA 4.0",
+    "image": "/profily/cmkos.svg",
+    "alt": "Logo Českomoravské konfederace odborových svazů"
+  },
   "csob": {
     "source": "https://commons.wikimedia.org/wiki/File:%C4%8CSOB_logo.svg",
     "credit": "Československá obchodní banka, a. s.",
@@ -106,6 +113,13 @@
     "credit": "Josef Nerušil",
     "license": "CC BY-SA 4.0",
     "alt": "Josef Nerušil v roce 2022"
+  },
+  "josef-stredula": {
+    "source": "https://commons.wikimedia.org/wiki/File:Stredula.jpg",
+    "credit": "OISV",
+    "license": "CC BY-SA 4.0",
+    "image": "/profily/josef-stredula.webp",
+    "alt": "Josef Středula v roce 2015"
   },
   "karel-haas": {
     "credit": "Ondra.paleczech",

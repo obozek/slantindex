@@ -230,7 +230,23 @@
       "show": "Pro a proti",
       "topic": "Kdy jde o práci na živnost a kdy o zaměstnání",
       "url": "https://plus.rozhlas.cz/osvc-nebo-zamestnanec-podnikatele-vitaji-upresneni-je-legalizace-svarcystemu-9646425"
-    }
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "reason": "ČMKOS navrhuje obnovit několik daní, zvýšit sazbu daně z příjmů právnických osob o čtyři procentní body a rozšířit sociální pojištění. Schválené institucionální skóre +2 platí od 17. září 2026; nejde o osobní skóre Josefa Středuly.",
+        "date": "2026-09-17",
+        "document": "ČMKOS, návrh příjmových opatření pro rozpočet 2027",
+        "url": "https://www.cmkos.cz/24871/cmkos-snizit-schodek-rozpoctu-lze-o-150-miliard-i-bez-poskozovani-zamestnancu/"
+      },
+      {
+        "axis": "cultural",
+        "reason": "Doložená účast se týká vymezení zaměstnání, ochrany pracovníků a dopadů švarcsystému. Text nevyslovuje postoj ČMKOS k osobním svobodám, rovným právům ani tradičním pravidlům, takže pro kulturní osu není stanoveno skóre.",
+        "date": "2026-09-30",
+        "document": "ČRo Plus, Pro a proti",
+        "url": "https://plus.rozhlas.cz/osvc-nebo-zamestnanec-podnikatele-vitaji-upresneni-je-legalizace-svarcystemu-9646425"
+      }
+    ]
   },
   {
     "id": "globsec",

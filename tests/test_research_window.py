@@ -530,6 +530,56 @@ class ResearchWindowTests(unittest.TestCase):
         self.assertEqual(images["csob"]["license"], "Public domain")
         self.assertTrue((ROOT / "site/public" / images["csob"]["image"].lstrip("/")).is_file())
 
+    def test_stredula_applies_cmkos_economic_score_and_excludes_culture(self):
+        source = ROOT / "data/research"
+        recording = "https://www.mujrozhlas.cz/pro-proti/prace-na-zivnost-nebo-zamestnani"
+        broadcasts = json.loads(
+            (source / "broadcasts" / "2026-10-29_2026-11-27.json").read_text())
+        episode = next(item for item in broadcasts if item["source"] == recording)
+        self.assertEqual(episode["guestCredits"], [
+            {"name": "Josef Středula", "capacity": "předseda ČMKOS"},
+            {"name": "Jaroslava Rezlerová",
+             "capacity": "viceprezidentka Hospodářské komory ČR"},
+        ])
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]],
+                         [(21322196, True)])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        decisions = sorted((item for item in reviewed["appearances"]
+                            if item["recording"] == recording), key=lambda item: item["axis"])
+        self.assertEqual([(item["axis"], item["status"], item["assessment"])
+                          for item in decisions],
+                         [("cultural", "excluded", None),
+                          ("economic", "relevant", "cmkos-economic-2026")])
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in decisions}, {("equal-share", 2)})
+        self.assertEqual(decisions[0]["source"], decisions[0]["scopeSource"])
+        assessment = next(item for item in reviewed["assessments"]
+                          if item["id"] == "cmkos-economic-2026")
+        self.assertEqual((assessment["organization"], assessment["score"],
+                          assessment["decision"], assessment["since"]),
+                         ("ČMKOS", 2, "approved", "2026-09-17"))
+        self.assertTrue(assessment["publishable"])
+
+        profiles = json.loads((source / "public-guest-profiles.json").read_text())
+        profile = next(item for item in profiles if item["id"] == "josef-stredula")
+        appearance = profile["appearances"][0]
+        self.assertEqual(appearance["institution"], "cmkos")
+        self.assertIn("Jaroslava Rezlerová", appearance["roleNote"])
+        self.assertIn("Lukáš Matoška", appearance["roleNote"])
+        self.assertIn("ČMKOS +2", appearance["economic"])
+        self.assertIn("mimo rozsah", appearance["cultural"])
+
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        self.assertEqual([(item["institution"], item["role"]) for item in affiliations
+                          if item["guest"] == "josef-stredula"], [("cmkos", "Předseda")])
+        images = json.loads((source / "profile-images.json").read_text())
+        self.assertEqual(images["josef-stredula"]["license"], "CC BY-SA 4.0")
+        self.assertEqual(images["cmkos"]["license"], "CC BY-SA 4.0")
+        for key in ("josef-stredula", "cmkos"):
+            self.assertTrue((ROOT / "site/public" /
+                             images[key]["image"].lstrip("/")).is_file())
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.

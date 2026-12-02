@@ -2853,6 +2853,43 @@
     ]
   },
   {
+    "id": "josef-stredula",
+    "name": "Josef Středula",
+    "description": "Předseda Českomoravské konfederace odborových svazů. V Pro a proti odmítal změnu definice závislé práce, která by podle odborů legalizovala velkou část švarcsystému.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-30",
+        "topic": "Práce na živnost a švarcsystém",
+        "url": "https://plus.rozhlas.cz/osvc-nebo-zamestnanec-podnikatele-vitaji-upresneni-je-legalizace-svarcystemu-9646425",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/prace-na-zivnost-nebo-zamestnani",
+        "institution": "cmkos",
+        "affiliationRole": "Předseda",
+        "roleNote": "ČRo uvádí Josefa Středulu jako hosta a předsedu ČMKOS. Druhou hostkou je viceprezidentka Hospodářské komory Jaroslava Rezlerová; Lukáš Matoška je autor a moderátor, do hostovské účasti se nepočítá. V uzavřeném okně je doložena jedna repríza.",
+        "professionalSource": {
+          "label": "ČRo Plus: předseda ČMKOS",
+          "url": "https://plus.rozhlas.cz/osvc-nebo-zamestnanec-podnikatele-vitaji-upresneni-je-legalizace-svarcystemu-9646425"
+        },
+        "economic": "Debata o vymezení zaměstnání, odvodech a ochraně pracovníků je pro ekonomickou osu relevantní. Pro výpočet platí schválené ekonomické skóre ČMKOS +2; nejde o osobní skóre Josefa Středuly ani o hodnocení jediného výroku.",
+        "economicEvidence": {
+          "author": "Josef Středula",
+          "date": "2026-09-30",
+          "locator": "Odpověď na otázku, proč jsou odbory proti změně definice závislé práce",
+          "quote": "Cílem té směrnice není rozvolnit pravidla, ale naopak ochránit více ty, kteří pro ty platformy pracují.",
+          "url": "https://plus.rozhlas.cz/osvc-nebo-zamestnanec-podnikatele-vitaji-upresneni-je-legalizace-svarcystemu-9646425"
+        },
+        "cultural": "Vydání se týká pracovněprávního vymezení zaměstnání a švarcsystému. Text nedokládá Středulův ani institucionální postoj k osobním svobodám, rovným právům nebo tradičním pravidlům soukromého života, proto je účast pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Lukáš Matoška",
+          "date": "2026-09-30",
+          "locator": "Závěrečná otázka anotace vydání",
+          "quote": "Přinese nová definice větší právní jistotu, nebo připraví část pracovníků o ochranu?",
+          "url": "https://plus.rozhlas.cz/osvc-nebo-zamestnanec-podnikatele-vitaji-upresneni-je-legalizace-svarcystemu-9646425"
+        }
+      }
+    ]
+  },
+  {
     "id": "zdenek-koudelka",
     "name": "Zdeněk Koudelka",
     "description": "Náměstek ministra spravedlnosti a politik Trikolory. V Pro a proti obhajoval změnu pravomocí odvolacích soudů.",
