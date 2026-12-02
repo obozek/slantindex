@@ -675,7 +675,7 @@
   {
     "id": "jan-kalous",
     "name": "Jan Kalous",
-    "description": "Historik politické represe. V sérii Idealisté a ideologie přiblížil rozdílné životní dráhy někdejších komunistů.",
+    "description": "Historik Ústavu pro studium totalitních režimů zaměřený na politické represe. V sérii Idealisté a ideologie přiblížil rozdílné životní dráhy někdejších komunistů.",
     "appearances": [
       {
         "date": "2026-11-23",
@@ -684,13 +684,27 @@
         "url": "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/4",
         "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/657523bd-bda5-3c8a-95b5-0cddd02a15ad",
         "institution": null,
-        "roleNote": "ČRo uvádí účast v odborné roli historika. Zastupování instituce v tomto vydání není doloženo.",
+        "roleNote": "ČRo uvádí Jana Kalouse jako jediného odborného hosta („Účinkuje: historik Jan Kalous“). Ivana Chmel Denčevová pořad připravila, Michal Bureš jej režíroval a jmenovaní herci ztvárnili dramatizované role; nejde o další hosty. Vysílání 24. listopadu a 28. listopadu jsou podle programu reprízy premiéry z 23. listopadu. Zastupování ÚSTR v tomto vydání ČRo nedokládá.",
         "professionalSource": {
-          "label": "Odborný profil historika",
+          "label": "Současné zaměstnání v ÚSTR a odborné zaměření",
           "url": "https://www.ustrcr.cz/o-nas/organizacni-struktura/organizacni-struktura-odbory/odbor-vyzkumu-vzdelavani/oddeleni-vyzkumu-represe-1938-1989/phdr-jan-kalous-ph-d-1972/"
         },
-        "economic": "Hospodářský program hosta nelze určit z vyprávění o lidech, kteří se rozešli s komunistickou stranou.",
-        "cultural": "Přiblížení politických procesů a Charty 77 není vyjádřením hostova postoje ke konkrétní dnešní kulturní politice."
+        "economic": "Text vydání popisuje životní dráhy Marie Švermové, Františka Kriegla a Pavla Kohouta. Nepřipisuje Kalousovi návrh na změnu daní, veřejných výdajů ani přerozdělování; účast je proto mimo ekonomickou osu.",
+        "economicEvidence": {
+          "author": "Ivana Chmel Denčevová",
+          "date": "2026-11-23",
+          "url": "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/4",
+          "locator": "Závěrečné shrnutí dílu",
+          "quote": "Švermová, Kriegel i Kohout na základě osobních zkušeností ztratili o povaze a podobě komunistickém režimu své iluze."
+        },
+        "cultural": "Vydání se věnuje historickému pronásledování komunistickým režimem a Chartě 77. Text však nedokládá Kalousův vlastní postoj k dnešnímu návrhu v oblasti osobních svobod, rovných práv ani tradičních pravidel; účast je proto mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Ivana Chmel Denčevová",
+          "date": "2026-11-23",
+          "url": "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/4",
+          "locator": "Závěrečné shrnutí dílu",
+          "quote": "Švermová, Kriegel i Kohout na základě osobních zkušeností ztratili o povaze a podobě komunistickém režimu své iluze."
+        }
       },
       {
         "date": "2026-11-09",
@@ -699,17 +713,33 @@
         "url": "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/2",
         "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/24232220-86b2-37cd-be3b-53ce62db9f74",
         "institution": null,
-        "roleNote": "ČRo uvádí účast v odborné roli historika. Zastupování instituce v tomto vydání není doloženo.",
+        "roleNote": "ČRo uvádí Jana Kalouse jako jediného odborného hosta („Účinkuje: historik Jan Kalous“). Ivana Chmel Denčevová pořad připravila, Michal Bureš jej režíroval a jmenovaní herci ztvárnili dramatizované role; nejde o další hosty. Vysílání 10., 11. a 14. listopadu jsou podle programu reprízy premiéry z 9. listopadu. Zastupování ÚSTR v tomto vydání ČRo nedokládá.",
         "professionalSource": {
-          "label": "Odborný profil historika",
+          "label": "Současné zaměstnání v ÚSTR a odborné zaměření",
           "url": "https://www.ustrcr.cz/o-nas/organizacni-struktura/organizacni-struktura-odbory/odbor-vyzkumu-vzdelavani/oddeleni-vyzkumu-represe-1938-1989/phdr-jan-kalous-ph-d-1972/"
         },
-        "economic": "Kalous popisuje oddanost některých komunistů ideologii i po politických procesech. Vlastní daňový návrh zde nepředkládá.",
-        "cultural": "Výklad životních drah Husáka, Novomeského a Londona nedokládá souhlas historika s jejich postoji."
+        "economic": "Text vydání popisuje vztah Gustáva Husáka, Laca Novomeského a Artura Londona ke komunistické ideologii. Nepřipisuje Kalousovi návrh na změnu daní, veřejných výdajů ani přerozdělování; účast je proto mimo ekonomickou osu.",
+        "economicEvidence": {
+          "author": "Ivana Chmel Denčevová",
+          "date": "2026-11-09",
+          "url": "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/2",
+          "locator": "Závěrečné shrnutí dílu",
+          "quote": "Husák, Novomeský i London jsou důkazem toho, že ani prožitá příkoří a bezpráví nemusí znamenat rozchod s komunistickou stranou."
+        },
+        "cultural": "Historický výklad životních drah tří komunistů nedokládá Kalousův vlastní postoj k dnešnímu návrhu v oblasti osobních svobod, rovných práv ani tradičních pravidel; účast je proto mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Ivana Chmel Denčevová",
+          "date": "2026-11-09",
+          "url": "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/2",
+          "locator": "Závěrečné shrnutí dílu",
+          "quote": "Husák, Novomeský i London jsou důkazem toho, že ani prožitá příkoří a bezpráví nemusí znamenat rozchod s komunistickou stranou."
+        }
       }
     ],
     "portraitNote": {
-      "text": "Oprávnění k převzetí portrétu dosud není doloženo."
+      "text": "ČRo zveřejnil ověřitelný portrét Jana Kalouse od Evy Kézrové, ale stránka nedokládá licenci umožňující jeho převzetí. Obrázek proto není kopírován.",
+      "label": "Portrét Jana Kalouse na webu ČRo, foto Eva Kézrová",
+      "url": "https://plus.rozhlas.cz/den-s-vedcem-diky-digitalizaci-dokumentu-nemusi-historik-jan-kalous-travit-7625293"
     }
   },
   {

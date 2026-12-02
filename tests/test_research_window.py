@@ -254,6 +254,44 @@ class ResearchWindowTests(unittest.TestCase):
             self.assertEqual(pictures[key]["license"], "CC BY-SA 4.0")
             self.assertTrue((ROOT / "site/public" / pictures[key]["image"].lstrip("/")).is_file())
 
+    def test_historical_explainers_exclude_both_axes_without_institution_score(self):
+        source = ROOT / "data/research"
+        recordings = {
+            "https://www.mujrozhlas.cz/rapi/view/episode/24232220-86b2-37cd-be3b-53ce62db9f74":
+                [(21382062, False), (21382088, True), (21382191, True), (21382584, True)],
+            "https://www.mujrozhlas.cz/rapi/view/episode/657523bd-bda5-3c8a-95b5-0cddd02a15ad":
+                [(21383554, False), (21383580, True)],
+        }
+        broadcasts = json.loads(
+            (source / "broadcasts" / "2026-10-29_2026-11-27_extended.json").read_text())
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] in recordings]
+
+        self.assertEqual(len(decisions), 4)
+        self.assertEqual({item["person"] for item in decisions}, {"Jan Kalous"})
+        self.assertEqual({item["axis"] for item in decisions}, {"economic", "cultural"})
+        self.assertEqual({item["status"] for item in decisions}, {"excluded"})
+        self.assertEqual({item["assessment"] for item in decisions}, {None})
+        self.assertEqual({item["capacity"] for item in decisions}, {"independent"})
+        self.assertEqual({item["organization"] for item in decisions}, {None})
+        for recording, slots in recordings.items():
+            episode = next(item for item in broadcasts if item["source"] == recording)
+            self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]], slots)
+        for item in decisions:
+            self.assertEqual(item["source"], item["scopeSource"])
+            self.assertTrue(item["quote"].strip() and item["reason"].strip())
+
+        profiles = json.loads((source / "public-guest-profiles.json").read_text())
+        profile = next(item for item in profiles if item["name"] == "Jan Kalous")
+        self.assertEqual({appearance["archiveUrl"] for appearance in profile["appearances"]},
+                         set(recordings))
+        self.assertTrue(all(appearance["institution"] is None
+                            for appearance in profile["appearances"]))
+        self.assertTrue(all("nejde o další hosty" in appearance["roleNote"]
+                            for appearance in profile["appearances"]))
+        self.assertIn("není kopírován", profile["portraitNote"]["text"])
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.
