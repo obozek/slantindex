@@ -3250,5 +3250,42 @@
         }
       }
     ]
+  },
+  {
+    "id": "boris-stastny",
+    "name": "Boris Šťastný",
+    "description": "Lékař, ministr pro sport, prevenci a zdraví a předseda poslaneckého klubu Motoristů sobě. V Dvaceti minutách Radiožurnálu obhajoval návrh státního rozpočtu a popisoval plán rozšířit pravomoci Antidopingového výboru.",
+    "appearances": [
+      {
+        "show": "Dvacet minut Radiožurnálu",
+        "date": "2026-09-22",
+        "topic": "Státní rozpočet, důchody a pravomoci Antidopingového výboru",
+        "url": "https://radiozurnal.rozhlas.cz/rozpocet-je-sestaven-zodpovedne-v-pristim-roce-snizime-schodek-o-dalsich-20-9644904",
+        "archiveUrl": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/rozpocet-je-sestaven-zodpovedne-v-pristim-roce-snizime-schodek-o-dalsich",
+        "institution": "motoriste-sobe",
+        "affiliationRole": "Ministr pro sport, prevenci a zdraví a předseda poslaneckého klubu",
+        "roleNote": "ČRo uvádí Borise Šťastného jako jediného hosta, ministra a předsedu poslaneckého klubu Motoristů sobě. Tomáš Pancíř je autor a moderátor, nikoli host. Program ČRo Plus dokládá jednu premiéru a jednu reprízu.",
+        "professionalSource": {
+          "label": "Motoristé sobě – profesní a politický profil",
+          "url": "https://motoristesobe.cz/profil-boris-stastny"
+        },
+        "economic": "Rozhovor se přímo týká schodku, daní, výdajů a důchodů, takže je pro ekonomickou osu relevantní. Použije se tehdy platné skóre Motoristů sobě −1, nikoli osobní skóre Borise Šťastného.",
+        "economicEvidence": {
+          "author": "Boris Šťastný",
+          "date": "2026-09-22",
+          "locator": "Odpověď k navýšení důchodů a úsporám",
+          "quote": "Nemyslím si, že máme šetřit na důchodcích. Musíme šetřit na nesmyslných výdajích státu.",
+          "url": "https://radiozurnal.rozhlas.cz/rozpocet-je-sestaven-zodpovedne-v-pristim-roce-snizime-schodek-o-dalsich-20-9644904"
+        },
+        "cultural": "Vydání se věnuje státnímu rozpočtu, důchodům a pravomocem Antidopingového výboru ve sportu. Text nedokládá postoj k osobním svobodám, rovným právům ani tradičním pravidlům soukromého života, proto je účast pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Tomáš Pancíř",
+          "date": "2026-09-22",
+          "locator": "Závěrečné shrnutí témat vydání",
+          "quote": "Proč Motoristé sobě výrazněji neuspěli se svými návrhy v rámci jednání o státním rozpočtu? Proč má Antidopingový výbor řešit divácké násilí nebo manipulace s výsledky sportovních zápasů?",
+          "url": "https://radiozurnal.rozhlas.cz/rozpocet-je-sestaven-zodpovedne-v-pristim-roce-snizime-schodek-o-dalsich-20-9644904"
+        }
+      }
+    ]
   }
 ]

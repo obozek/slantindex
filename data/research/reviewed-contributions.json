@@ -2788,6 +2788,43 @@
       "reviewedAt": "2026-12-02",
       "ruleVersion": "4eef082",
       "origin": "automated"
+    },
+    {
+      "recording": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/rozpocet-je-sestaven-zodpovedne-v-pristim-roce-snizime-schodek-o-dalsich",
+      "date": "2026-09-22",
+      "person": "Boris Šťastný",
+      "capacity": "politician",
+      "organization": "Motoristé sobě",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "motoriste-sobe-economic-2025",
+      "source": "https://radiozurnal.rozhlas.cz/rozpocet-je-sestaven-zodpovedne-v-pristim-roce-snizime-schodek-o-dalsich-20-9644904",
+      "quote": "Nemyslím si, že máme šetřit na důchodcích. Musíme šetřit na nesmyslných výdajích státu.",
+      "reason": "Šťastný jako ministr a předseda poslaneckého klubu Motoristů sobě hodnotí schodek, příjmy, výdaje a navýšení důchodů. Účast je pro ekonomickou osu relevantní a používá tehdy platný posudek strany −1; nejde o jeho osobní skóre.",
+      "author": "Boris Šťastný",
+      "revision": 1,
+      "reviewedAt": "2026-12-02",
+      "ruleVersion": "2ae3232",
+      "origin": "automated"
+    },
+    {
+      "recording": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/rozpocet-je-sestaven-zodpovedne-v-pristim-roce-snizime-schodek-o-dalsich",
+      "date": "2026-09-22",
+      "person": "Boris Šťastný",
+      "capacity": "politician",
+      "organization": "Motoristé sobě",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/rozpocet-je-sestaven-zodpovedne-v-pristim-roce-snizime-schodek-o-dalsich-20-9644904",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/rozpocet-je-sestaven-zodpovedne-v-pristim-roce-snizime-schodek-o-dalsich-20-9644904",
+      "quote": "Proč Motoristé sobě výrazněji neuspěli se svými návrhy v rámci jednání o státním rozpočtu? Proč má Antidopingový výbor řešit divácké násilí nebo manipulace s výsledky sportovních zápasů?",
+      "reason": "Vydání se věnuje státnímu rozpočtu, důchodům a pravomocem Antidopingového výboru ve sportu. Text nedokládá postoj Motoristů sobě ani Šťastného k osobním svobodám, rovným právům nebo tradičním pravidlům soukromého života, proto se jeho podíl v premiéře a repríze vyjímá z kulturní osy.",
+      "author": "Tomáš Pancíř",
+      "revision": 1,
+      "reviewedAt": "2026-12-02",
+      "ruleVersion": "2ae3232",
+      "origin": "automated"
     }
   ]
 }

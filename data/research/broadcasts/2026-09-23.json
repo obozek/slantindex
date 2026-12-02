@@ -1,0 +1,32 @@
+[
+  {
+    "show": "Dvacet minut Radiožurnálu",
+    "date": "2026-09-22",
+    "topic": "Státní rozpočet, důchody a pravomoci Antidopingového výboru",
+    "source": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/rozpocet-je-sestaven-zodpovedne-v-pristim-roce-snizime-schodek-o-dalsich",
+    "organizations": [
+      "Motoristé sobě"
+    ],
+    "creditSource": "https://radiozurnal.rozhlas.cz/rozpocet-je-sestaven-zodpovedne-v-pristim-roce-snizime-schodek-o-dalsich-20-9644904",
+    "guestCredits": [
+      {
+        "name": "Boris Šťastný",
+        "capacity": "ministr pro sport, prevenci a zdraví, předseda poslaneckého klubu Motoristů sobě"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21258498,
+        "start": "2026-09-22T17:06:00+02:00",
+        "end": "2026-09-22T17:30:00+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21258525,
+        "start": "2026-09-23T00:10:16+02:00",
+        "end": "2026-09-23T00:34:02+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]

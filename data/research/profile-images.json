@@ -451,5 +451,12 @@
     "image": "/profily/svaz-obchodu-a-cestovniho-ruchu-cr.png",
     "retrievalSource": "https://mpo.gov.cz/assets/cz/podnikani/podnikatelska-rada/2018/12/4_b_PR_22_VTS_SOCR_Prouza.pdf#page=14",
     "alt": "Logo Svazu obchodu a cestovního ruchu ČR"
+  },
+  "boris-stastny": {
+    "source": "https://commons.wikimedia.org/wiki/File:Boris_Stastny.jpg",
+    "credit": "Borisstastny",
+    "license": "CC BY-SA 4.0",
+    "image": "/profily/boris-stastny.webp",
+    "alt": "Boris Šťastný v roce 2016"
   }
 }

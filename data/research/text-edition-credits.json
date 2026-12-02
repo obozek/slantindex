@@ -438,5 +438,14 @@
       "jkh"
     ],
     "bylineSource": "https://radiozurnal.rozhlas.cz/obchodni-retezce-ceny-mleka-dotuji-rada-mlekaru-nevyuzila-supertucne-ziskove-9645703"
+  },
+  "https://radiozurnal.rozhlas.cz/rozpocet-je-sestaven-zodpovedne-v-pristim-roce-snizime-schodek-o-dalsich-20-9644904": {
+    "presenter": "Tomáš Pancíř",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/09/22/plus.json",
+    "byline": [
+      "Tomáš Pancíř",
+      "krt"
+    ],
+    "bylineSource": "https://radiozurnal.rozhlas.cz/rozpocet-je-sestaven-zodpovedne-v-pristim-roce-snizime-schodek-o-dalsich-20-9644904"
   }
 }

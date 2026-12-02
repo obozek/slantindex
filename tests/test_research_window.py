@@ -892,6 +892,67 @@ class ResearchWindowTests(unittest.TestCase):
             self.assertTrue((ROOT / "site/public" /
                              images[key]["image"].lstrip("/")).is_file())
 
+    def test_september_budget_interview_applies_motoriste_score_and_excludes_cultural_axis(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/"
+                     "rozpocet-je-sestaven-zodpovedne-v-pristim-roce-snizime-"
+                     "schodek-o-dalsich")
+        episode = json.loads((source / "broadcasts" / "2026-09-23.json").read_text())[0]
+        self.assertEqual((episode["date"], episode["source"]),
+                         ("2026-09-22", recording))
+        self.assertEqual(episode["organizations"], ["Motoristé sobě"])
+        self.assertEqual(episode["guestCredits"], [{
+            "name": "Boris Šťastný",
+            "capacity": ("ministr pro sport, prevenci a zdraví, předseda "
+                         "poslaneckého klubu Motoristů sobě"),
+        }])
+        self.assertEqual([(slot["id"], slot["repeat"])
+                          for slot in episode["slots"]], [
+            (21258498, False), (21258525, True),
+        ])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] == recording]
+        self.assertEqual({(item["axis"], item["status"], item["assessment"])
+                          for item in decisions}, {
+            ("economic", "relevant", "motoriste-sobe-economic-2025"),
+            ("cultural", "excluded", None),
+        })
+        self.assertEqual({(item["capacity"], item["organization"])
+                          for item in decisions}, {
+            ("politician", "Motoristé sobě"),
+        })
+        for item in decisions:
+            self.assertNotIn("creditMethod", item)
+            self.assertNotIn("participantCount", item)
+        cultural = next(item for item in decisions if item["axis"] == "cultural")
+        self.assertEqual(cultural["source"], cultural["scopeSource"])
+        self.assertIn("premiéře a repríze", cultural["reason"])
+
+        profiles = json.loads((source / "public-guest-profiles.json").read_text())
+        profile = next(item for item in profiles if item["id"] == "boris-stastny")
+        appearance = profile["appearances"][0]
+        self.assertEqual(appearance["institution"], "motoriste-sobe")
+        self.assertIn("nikoli osobní skóre Borise Šťastného",
+                      appearance["economic"])
+        self.assertIn("jednu premiéru a jednu reprízu", appearance["roleNote"])
+
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        affiliation = next(item for item in affiliations
+                           if item["guest"] == "boris-stastny")
+        self.assertEqual(affiliation["institution"], "motoriste-sobe")
+        self.assertIn("Předseda poslaneckého klubu".lower(),
+                      affiliation["role"].lower())
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        self.assertEqual(credits[episode["creditSource"]]["presenter"],
+                         "Tomáš Pancíř")
+
+        images = json.loads((source / "profile-images.json").read_text())
+        self.assertEqual(images["boris-stastny"]["license"], "CC BY-SA 4.0")
+        self.assertTrue((ROOT / "site/public" /
+                         images["boris-stastny"]["image"].lstrip("/")).is_file())
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.
