@@ -1040,6 +1040,43 @@
       "reviewedAt": "2026-12-02",
       "ruleVersion": "0993979",
       "origin": "automated"
+    },
+    {
+      "recording": "https://www.mujrozhlas.cz/rapi/view/episode/f5f912dd-7a66-316f-9d4a-738f080323cf",
+      "date": "2026-11-20",
+      "person": "Igor Červený",
+      "capacity": "politician",
+      "organization": "Motoristé sobě",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "motoriste-sobe-economic-2025",
+      "source": "https://radiozurnal.rozhlas.cz/ministr-cerveny-do-personalii-krkonosskeho-narodniho-parku-nezasahuji-ani-mi-9657961",
+      "quote": "KRNAP za to už zkontrolované období s finanční správou dluží cca 26 milionů",
+      "reason": "Rozhovor výslovně řeší doměřenou DPH, penále a možný dopad na rozpočet veřejné organizace. ČRo uvádí Červeného jako ministra a poslance za Motoristy; pro ekonomickou osu se použije tehdy platný stranický posudek, nikoli osobní skóre.",
+      "author": "Igor Červený",
+      "revision": 1,
+      "reviewedAt": "2026-12-02",
+      "ruleVersion": "0993979",
+      "origin": "automated"
+    },
+    {
+      "recording": "https://www.mujrozhlas.cz/rapi/view/episode/f5f912dd-7a66-316f-9d4a-738f080323cf",
+      "date": "2026-11-20",
+      "person": "Igor Červený",
+      "capacity": "politician",
+      "organization": "Motoristé sobě",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/ministr-cerveny-do-personalii-krkonosskeho-narodniho-parku-nezasahuji-ani-mi-9657961",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/ministr-cerveny-do-personalii-krkonosskeho-narodniho-parku-nezasahuji-ani-mi-9657961",
+      "quote": "Já do personálií v KRNAPu nezasahuji. To mi nepřináleží ani legislativně, ani jsem to neudělal.",
+      "reason": "Rozhovor se týká klimatické politiky, personální odpovědnosti ve veřejné organizaci a účtování DPH. Neobsahuje postoj k osobním svobodám, rovným právům ani tradičním společenským pravidlům, proto do kulturní osy nepatří.",
+      "author": "Igor Červený",
+      "revision": 1,
+      "reviewedAt": "2026-12-02",
+      "ruleVersion": "0993979",
+      "origin": "automated"
     }
   ]
 }

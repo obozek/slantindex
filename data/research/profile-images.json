@@ -29,6 +29,14 @@
     "credit": "Pelz",
     "license": "CC BY-SA 3.0"
   },
+  "igor-cerveny": {
+    "source": "https://vlada.gov.cz/cz/vlada/clenove-vlady/igor-cerveny-225455/",
+    "credit": "Úřad vlády České republiky",
+    "license": "Volné využití pro média s uvedením zdroje",
+    "image": "/profily/igor-cerveny.webp",
+    "retrievalSource": "https://vlada.gov.cz/assets/vlada/clenove-vlady/Igor-Cerveny-do-textu.png",
+    "alt": "Oficiální portrét Igora Červeného"
+  },
   "ivan-bartos": {
     "source": "https://commons.wikimedia.org/wiki/File:Ivan_Barto%C5%A1_16_December_2021.jpg",
     "credit": "ZEWLAK 2021 / Česká pirátská strana",

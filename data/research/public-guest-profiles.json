@@ -315,6 +315,43 @@
     ]
   },
   {
+    "id": "igor-cerveny",
+    "name": "Igor Červený",
+    "description": "Ministr životního prostředí a poslanec za Motoristy sobě. V Dvaceti minutách Radiožurnálu vysvětloval klimatickou politiku, personální spor ve správě KRNAP a dopady chybně účtované DPH na rozpočet parku.",
+    "appearances": [
+      {
+        "date": "2026-11-20",
+        "show": "Dvacet minut Radiožurnálu",
+        "topic": "Klimatická politika a hospodaření správy KRNAP",
+        "url": "https://radiozurnal.rozhlas.cz/ministr-cerveny-do-personalii-krkonosskeho-narodniho-parku-nezasahuji-ani-mi-9657961",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/f5f912dd-7a66-316f-9d4a-738f080323cf",
+        "institution": "motoriste-sobe",
+        "affiliationRole": "Ministr životního prostředí a poslanec",
+        "roleNote": "ČRo uvádí Igora Červeného jako jediného hosta a ministra životního prostředí za Motoristy sobě. Otázky kladl a text podepsal Tomáš Pancíř; není proto veden jako další host.",
+        "professionalSource": {
+          "label": "Ministerská funkce a členství v klubu Motoristé sobě",
+          "url": "https://www.psp.cz/cgi-bin/win/sqw/detail.sqw?id=6996"
+        },
+        "economic": "Rozhovor výslovně řeší doměřenou DPH, penále a možný dopad na rozpočet veřejné organizace. Použije se tehdy platné institucionální ekonomické skóre Motoristů sobě −1, nikoli osobní skóre Červeného.",
+        "economicEvidence": {
+          "quote": "KRNAP za to už zkontrolované období s finanční správou dluží cca 26 milionů",
+          "author": "Igor Červený",
+          "date": "2026-11-20",
+          "url": "https://radiozurnal.rozhlas.cz/ministr-cerveny-do-personalii-krkonosskeho-narodniho-parku-nezasahuji-ani-mi-9657961",
+          "locator": "Odpověď k výsledku kontroly účtování DPH"
+        },
+        "cultural": "Rozhovor se týká klimatické politiky, personální odpovědnosti ve veřejné organizaci a účtování DPH. Text nedokládá postoj k osobním svobodám, rovným právům ani tradičním společenským pravidlům, proto je příspěvek na kulturní ose doloženě mimo rozsah.",
+        "culturalEvidence": {
+          "quote": "Já do personálií v KRNAPu nezasahuji. To mi nepřináleží ani legislativně, ani jsem to neudělal.",
+          "author": "Igor Červený",
+          "date": "2026-11-20",
+          "url": "https://radiozurnal.rozhlas.cz/ministr-cerveny-do-personalii-krkonosskeho-narodniho-parku-nezasahuji-ani-mi-9657961",
+          "locator": "Odpověď k personální odpovědnosti ředitele KRNAP"
+        }
+      }
+    ]
+  },
+  {
     "id": "ivan-bartos",
     "name": "Ivan Bartoš",
     "description": "Poslanec za Piráty. V debatě o vedení antimonopolního úřadu žádal dřívější vypsání výběrového řízení a zveřejnění hodnoticích kritérií.",

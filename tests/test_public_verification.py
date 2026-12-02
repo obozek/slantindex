@@ -40,10 +40,10 @@ class PublicVerificationTests(unittest.TestCase):
         data = deepcopy(self.observed)
         axes = data["views"]["prehled"]["filters"]["externi"]["summary"]["axes"]
         self.assertEqual(axes["economic"]["time"]["bins"]["1"], 116 * 60)
-        self.assertEqual(axes["economic"]["time"]["bins"]["-1"], 325 * 60)
+        self.assertEqual(axes["economic"]["time"]["bins"]["-1"], 375 * 60)
         self.assertEqual(axes["economic"]["time"]["bins"]["-2"], 39 * 60)
-        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredMinutes"], 480)
-        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredGuests"], 10)
+        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredMinutes"], 530)
+        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredGuests"], 11)
         self.assertEqual(axes["cultural"]["time"]["bins"]["1"], 130.5 * 60)
         self.assertEqual(axes["cultural"]["time"]["bins"]["-1"], 77 * 60)
         self.assertEqual(axes["cultural"]["time"]["bins"]["2"], 39 * 60)
@@ -54,7 +54,7 @@ class PublicVerificationTests(unittest.TestCase):
         self.assertEqual((kdu["status"], kdu["score"]), ("insufficient", None))
         ods = next(d for d in data["researchWindow"]["decisions"] if d["person"] == "Renáta Zajíčková")
         self.assertEqual((ods["creditMethod"], ods["participantCount"]), ("equal-share", 2))
-        self.assertEqual(axes["cultural"]["time"]["excluded"], 390 * 60)
+        self.assertEqual(axes["cultural"]["time"]["excluded"], 440 * 60)
         self.assertEqual(axes["economic"]["time"]["excluded"], 209 * 60)
         self.assertEqual(axes["economic"]["time"]["missing"]["insufficient"], 141 * 60)
         verify(data)
@@ -194,6 +194,15 @@ class PublicVerificationTests(unittest.TestCase):
                           for key, review in assessments.items()},
                          {"motoriste-sobe-economic-2025": ("scored", -1),
                           "motoriste-sobe-cultural-2025": ("scored", -1)})
+        krnap = "https://www.mujrozhlas.cz/rapi/view/episode/f5f912dd-7a66-316f-9d4a-738f080323cf"
+        with closing(sqlite3.connect(":memory:")) as db:
+            populate(db, data)
+            rows = db.execute("""SELECT person, axis, assessment, document FROM reviewed_appearance
+                                 WHERE recording = ? ORDER BY person, axis""", (krnap,)).fetchall()
+        self.assertEqual([(person, axis, linked, json.loads(document)["status"])
+                          for person, axis, linked, document in rows],
+                         [("Igor Červený", "cultural", None, "excluded"),
+                          ("Igor Červený", "economic", "motoriste-sobe-economic-2025", "relevant")])
         data["researchWindow"]["decisions"][0]["slots"].pop()
         with self.assertRaisesRegex(ValueError, "reviewed transmissions"):
             verify(data)
