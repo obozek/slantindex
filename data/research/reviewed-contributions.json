@@ -1025,6 +1025,33 @@
         "locator": "Oddíl Nižší DPH na potraviny"
       },
       "evidenceHash": "17477c83036783139cc28ec3d79d18d82376258f1accb69acddeef3c4c6d299b"
+    },
+    {
+      "id": "vaclav-belohradsky-economic-insufficient-2026",
+      "subject": "vaclav-belohradsky",
+      "organization": null,
+      "axis": "economic",
+      "score": null,
+      "since": "2026-09-23",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "e7f62a2",
+      "reviewedAt": "2026-12-02",
+      "reason": "Bělohradský odmítá cla jako neúčinný nástroj a vydání otevírá vztah kapitalismu a socialismu. Zveřejněný text ale neobsahuje jeho odpověď na tuto závěrečnou otázku a výrok o clech neurčuje celkový směr daní, veřejných výdajů ani přerozdělování, proto se ekonomické skóre nevytváří.",
+      "counterevidence": "Odmítnutí cel může svědčit pro otevřenější trh, celní politika však sama neurčuje celkovou míru zdanění nebo přerozdělování. Bez dalšího osobního podkladu nelze spolehlivě přiřadit ani nulové, ani záporné skóre.",
+      "evidence": {
+        "author": "Václav Bělohradský",
+        "date": "2026-09-23",
+        "url": "https://plus.rozhlas.cz/belohradsky-vznikne-novy-svetovy-rad-ted-se-mluvi-o-valce-ale-o-vse-bojovat-je-9644902",
+        "quote": "Využívání cel jako biče je naprosto komické, nikdy to nefungovalo a nebude to fungovat.",
+        "locator": "Závěr vydání, odpověď k clům a světovému trhu"
+      },
+      "evidenceHash": "de01f76e98323f277581fb2da101e928f022f563d31bb8bd0f18b56e2ad54d4f"
     }
   ],
   "appearances": [
@@ -2824,6 +2851,44 @@
       "revision": 1,
       "reviewedAt": "2026-12-02",
       "ruleVersion": "2ae3232",
+      "origin": "automated"
+    },
+    {
+      "recording": "https://www.mujrozhlas.cz/osobnost-plus/belohradsky-vznikne-novy-svetovy-rad-ted-se-mluvi-o-valce-ale-o-vse-bojovat-je-prilis",
+      "date": "2026-09-23",
+      "person": "Václav Bělohradský",
+      "subject": "vaclav-belohradsky",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "vaclav-belohradsky-economic-insufficient-2026",
+      "source": "https://plus.rozhlas.cz/belohradsky-vznikne-novy-svetovy-rad-ted-se-mluvi-o-valce-ale-o-vse-bojovat-je-9644902",
+      "quote": "Využívání cel jako biče je naprosto komické, nikdy to nefungovalo a nebude to fungovat.",
+      "reason": "Vydání se dotýká cel, světového trhu a vztahu kapitalismu a socialismu, proto je ekonomicky relevantní. Použije se osobní posudek Václava Bělohradského s výsledkem nedostatek podkladů; skóre se nevytváří.",
+      "author": "Václav Bělohradský",
+      "revision": 1,
+      "reviewedAt": "2026-12-02",
+      "ruleVersion": "e7f62a2",
+      "origin": "automated"
+    },
+    {
+      "recording": "https://www.mujrozhlas.cz/osobnost-plus/belohradsky-vznikne-novy-svetovy-rad-ted-se-mluvi-o-valce-ale-o-vse-bojovat-je-prilis",
+      "date": "2026-09-23",
+      "person": "Václav Bělohradský",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/belohradsky-vznikne-novy-svetovy-rad-ted-se-mluvi-o-valce-ale-o-vse-bojovat-je-9644902",
+      "scopeSource": "https://plus.rozhlas.cz/belohradsky-vznikne-novy-svetovy-rad-ted-se-mluvi-o-valce-ale-o-vse-bojovat-je-9644902",
+      "quote": "Byl to klubový statek – vítězové nad nacismem vytvořili klub a všechny konflikty spravovali oni mezi sebou.",
+      "reason": "Vydání se věnuje světovému řádu, mezinárodnímu právu, válce a mocenským vztahům mezi státy. Text nedokládá postoj k osobním svobodám, rovným právům ani tradičním pravidlům soukromého života, proto se všechna tři doložená vysílání vyjímají z kulturní osy.",
+      "author": "Václav Bělohradský",
+      "revision": 1,
+      "reviewedAt": "2026-12-02",
+      "ruleVersion": "e7f62a2",
       "origin": "automated"
     }
   ]

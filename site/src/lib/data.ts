@@ -35,8 +35,8 @@ export type Excerpt = {show:string; date:string; source:string; slotId:number; s
     kind:"interview"|"sequential_interview"|"joint_interview"|"correspondent_report";
     intro:[number,number];exit:[number,number];coreSeconds:number;aircheckWindows?:[number,number][];aircheck?:{url:string;sha256:string;slotId:number;start:string}}[]};
 type Coverage = {scoredMinutes:number; scoredGuests:number; firstAppearances:number; coverage:number|null; missingMinutes:number};
-type ReviewedPosition = Records["assessment"][string] & {organization:string; counterevidence:string; origin:string; ruleVersion:string};
-type ReviewedContribution = {scopeSource?:string; assessment?:string; axis:Axis; person:string; reason:string; source:string; quote:string; date:string; slots:number[]; recording:string; creditMethod?:"equal-share"; participantCount?:number};
+type ReviewedPosition = Records["assessment"][string] & {organization:string|null; counterevidence:string; origin:string; ruleVersion:string};
+type ReviewedContribution = {scopeSource?:string; assessment?:string; subject?:string; axis:Axis; person:string; reason:string; source:string; quote:string; date:string; slots:number[]; recording:string; creditMethod?:"equal-share"; participantCount?:number};
 type ResearchWindow = {assessments?:Record<string,ReviewedPosition>; decisions?:ReviewedContribution[];organizationMinutes:Record<string,number>;first:string; last:string; minutes:number; guests:number; airings:number; episodes:number;
   shows:Record<string,{minutes:number; guests:number; episodes:number; airings:number}>;
   approved:Record<Axis,Coverage>; includingProposals:Record<Axis,Coverage>};

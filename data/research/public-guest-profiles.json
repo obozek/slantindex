@@ -3287,5 +3287,41 @@
         }
       }
     ]
+  },
+  {
+    "id": "vaclav-belohradsky",
+    "name": "Václav Bělohradský",
+    "description": "Filozof a sociolog. V Osobnosti Plus rozebíral proměnu poválečného světového řádu, mezinárodní právo, mocenské kluby a limity cel jako nástroje hospodářské politiky.",
+    "appearances": [
+      {
+        "show": "Osobnost Plus",
+        "date": "2026-09-23",
+        "topic": "Světový řád, mezinárodní právo a mocenské kluby",
+        "url": "https://plus.rozhlas.cz/belohradsky-vznikne-novy-svetovy-rad-ted-se-mluvi-o-valce-ale-o-vse-bojovat-je-9644902",
+        "archiveUrl": "https://www.mujrozhlas.cz/osobnost-plus/belohradsky-vznikne-novy-svetovy-rad-ted-se-mluvi-o-valce-ale-o-vse-bojovat-je-prilis",
+        "institution": null,
+        "roleNote": "ČRo uvádí Václava Bělohradského jako jediného hosta a filozofa a sociologa, nikoli jako zástupce instituce. Barbora Tachecí je autorka a moderátorka, vpl je spoluautor textu. Program dokládá jednu premiéru a dvě reprízy.",
+        "professionalSource": {
+          "label": "Biografický slovník českých zemí – profesní profil",
+          "url": "https://biography.hiu.cas.cz/wiki/B%C4%9ALOHRADSK%C3%9D_V%C3%A1clav_1944"
+        },
+        "economic": "Rozhovor se dotýká cel, světového trhu a otázky vztahu kapitalismu a socialismu, takže ekonomická osa není mimo rozsah. Zveřejněný text však neobsahuje Bělohradského odpověď na otázku o nahrazení kapitalismu a výrok o neúčinnosti cel sám neurčuje celkový směr daní, veřejných výdajů ani přerozdělování. Posudek proto končí jako nedostatek podkladů bez skóre.",
+        "economicEvidence": {
+          "author": "Václav Bělohradský",
+          "date": "2026-09-23",
+          "locator": "Závěr vydání, odpověď k clům a světovému trhu",
+          "quote": "Využívání cel jako biče je naprosto komické, nikdy to nefungovalo a nebude to fungovat.",
+          "url": "https://plus.rozhlas.cz/belohradsky-vznikne-novy-svetovy-rad-ted-se-mluvi-o-valce-ale-o-vse-bojovat-je-9644902"
+        },
+        "cultural": "Vydání se věnuje světovému řádu, mezinárodnímu právu, válce a mocenským vztahům mezi státy. Text nedokládá postoj k osobním svobodám, rovným právům ani tradičním pravidlům soukromého života, proto je účast pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Václav Bělohradský",
+          "date": "2026-09-23",
+          "locator": "Úvodní popis poválečného mocenského uspořádání",
+          "quote": "Byl to klubový statek – vítězové nad nacismem vytvořili klub a všechny konflikty spravovali oni mezi sebou.",
+          "url": "https://plus.rozhlas.cz/belohradsky-vznikne-novy-svetovy-rad-ted-se-mluvi-o-valce-ale-o-vse-bojovat-je-9644902"
+        }
+      }
+    ]
   }
 ]

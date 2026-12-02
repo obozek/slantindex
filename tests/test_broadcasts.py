@@ -30,12 +30,20 @@ class ObservedBroadcastsTest(unittest.TestCase):
         self.assertEqual({s["source"] for s in interview["slots"]},
                          {"https://api.rozhlas.cz/data/v2/schedule/day/2026/11/02/plus.json"})
         historic = observed_broadcasts(ROOT, date(2026, 9, 23), date(2026, 9, 23))
-        self.assertEqual(len(historic), 1)
-        self.assertEqual((historic[0]["date"], historic[0]["listedGuestCount"],
-                          historic[0]["organizations"]),
+        self.assertEqual(len(historic), 2)
+        budget = next(item for item in historic if item["show"] == "Dvacet minut Radiožurnálu")
+        self.assertEqual((budget["date"], budget["listedGuestCount"],
+                          budget["organizations"]),
                          ("2026-09-22", 1, ["Motoristé sobě"]))
         self.assertEqual([(slot["id"], slot["repeat"])
-                          for slot in historic[0]["slots"]], [(21258525, True)])
+                          for slot in budget["slots"]], [(21258525, True)])
+        personality = next(item for item in historic if item["show"] == "Osobnost Plus")
+        self.assertEqual((personality["date"], personality["listedGuestCount"],
+                          personality["organizations"]), ("2026-09-23", 1, []))
+        self.assertEqual([(slot["id"], slot["repeat"])
+                          for slot in personality["slots"]], [
+            (21258572, False), (21258612, True),
+        ])
 
     def test_rejects_double_counted_slots(self):
         record = json.loads(next(ROOT.glob("*.json")).read_text())[0]

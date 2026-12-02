@@ -11,6 +11,7 @@ from slantindex.demo import demo_pack
 from slantindex.editorial import catalog, import_pack
 from slantindex.release import ROOT
 from slantindex.research_window import axis_totals, projected_rows
+from slantindex.reviewed_contributions import reviewed_window
 from slantindex.schedule import STATION, day_bounds
 
 
@@ -952,6 +953,81 @@ class ResearchWindowTests(unittest.TestCase):
         self.assertEqual(images["boris-stastny"]["license"], "CC BY-SA 4.0")
         self.assertTrue((ROOT / "site/public" /
                          images["boris-stastny"]["image"].lstrip("/")).is_file())
+
+    def test_belohradsky_personal_review_keeps_economic_axis_unscored(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/osobnost-plus/"
+                     "belohradsky-vznikne-novy-svetovy-rad-ted-se-mluvi-o-"
+                     "valce-ale-o-vse-bojovat-je-prilis")
+        episodes = json.loads((source / "broadcasts" / "2026-09-23.json").read_text())
+        episode = next(item for item in episodes if item["source"] == recording)
+        self.assertEqual((episode["date"], episode["organizations"]),
+                         ("2026-09-23", []))
+        self.assertEqual(episode["guestCredits"], [{
+            "name": "Václav Bělohradský",
+            "capacity": "filozof a sociolog",
+        }])
+        self.assertEqual([(slot["id"], slot["repeat"])
+                          for slot in episode["slots"]], [
+            (21258572, False), (21258612, True), (21258641, True),
+        ])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        assessment = next(item for item in reviewed["assessments"]
+                          if item["id"] == "vaclav-belohradsky-economic-insufficient-2026")
+        self.assertEqual((assessment["subject"], assessment["organization"],
+                          assessment["status"], assessment["score"]),
+                         ("vaclav-belohradsky", None, "insufficient", None))
+        self.assertTrue(assessment["publishable"])
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] == recording]
+        self.assertEqual({(item["axis"], item["status"], item["assessment"])
+                          for item in decisions}, {
+            ("economic", "relevant", assessment["id"]),
+            ("cultural", "excluded", None),
+        })
+        economic = next(item for item in decisions if item["axis"] == "economic")
+        self.assertEqual((economic["subject"], economic["capacity"],
+                          economic["organization"]),
+                         ("vaclav-belohradsky", "independent", None))
+        cultural = next(item for item in decisions if item["axis"] == "cultural")
+        self.assertEqual(cultural["source"], cultural["scopeSource"])
+        self.assertIn("všechna tři doložená vysílání", cultural["reason"])
+
+        profiles = json.loads((source / "public-guest-profiles.json").read_text())
+        profile = next(item for item in profiles if item["id"] == "vaclav-belohradsky")
+        appearance = profile["appearances"][0]
+        self.assertIsNone(appearance["institution"])
+        self.assertIn("nedostatek podkladů bez skóre", appearance["economic"])
+        self.assertIn("jednu premiéru a dvě reprízy", appearance["roleNote"])
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        self.assertEqual(credits[episode["creditSource"]]["presenter"],
+                         "Barbora Tachecí")
+
+        images = json.loads((source / "profile-images.json").read_text())
+        self.assertEqual(images["vaclav-belohradsky"]["license"], "CC BY-SA 4.0")
+        self.assertTrue((ROOT / "site/public" /
+                         images["vaclav-belohradsky"]["image"].lstrip("/")).is_file())
+
+        audit = {
+            "minutes": 10,
+            "approved": {axis: {} for axis in ("economic", "cultural")},
+        }
+        summary = {"axes": {axis: {"time": {}}
+                            for axis in ("economic", "cultural")}}
+        reviewed_window(source, audit, [episode], [{
+            "recording": recording,
+            "slotId": 21258572,
+            "externalGuests": 1,
+            "minutes": 10,
+        }], summary, True)
+        applied = next(item for item in audit["decisions"]
+                       if item["person"] == "Václav Bělohradský"
+                       and item["axis"] == "economic")
+        self.assertEqual(applied["slots"], [21258572])
+        self.assertEqual(summary["axes"]["economic"]["time"]["missing"],
+                         {"insufficient": 600})
+        self.assertEqual(summary["axes"]["cultural"]["time"]["excluded"], 600)
 
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity

@@ -65,14 +65,17 @@ def reviewed_window(directory, audit, broadcasts, timings, summary, complete):
             require(claim.get("assessment") is None, "Excluded contribution carries a score")
             applied = dict(score=None, status="excluded")
         else:
+            represented = (review and claim["capacity"] in ("politician", "institution")
+                           and claim["organization"] == review["organization"] in ep["organizations"])
+            personal = (review and claim["capacity"] == "independent" and claim["organization"] is None
+                        and review["organization"] is None and claim.get("subject") == review["subject"])
             require(claim["status"] == "relevant" and review and review["axis"] == axis
                     and review["since"] <= ep["date"] and (not review["until"] or ep["date"] < review["until"])
-                    and claim["capacity"] in ("politician", "institution")
-                    and claim["organization"] == review["organization"] in ep["organizations"],
-                    "Score does not apply to this appearance")
-            applied = dict(score=review["score"], status=review["status"])
+                    and (represented or personal), "Assessment does not apply to this appearance")
+            applied = dict(subject=review["subject"], assessment=review["id"],
+                           score=review["score"], status=review["status"])
         slots = {s["id"]: s for s in ep["slots"]}
-        require(set(claim) <= {"recording", "date", "person", "capacity", "organization", "axis", "status",
+        require(set(claim) <= {"recording", "date", "person", "subject", "capacity", "organization", "axis", "status",
                 "assessment", "source", "scopeSource", "quote", "reason", "author", "revision", "reviewedAt",
                 "ruleVersion", "origin", "creditMethod", "participantCount"}, "Unexpected public appearance fields")
         if "scopeSource" in claim:

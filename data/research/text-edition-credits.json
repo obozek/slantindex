@@ -447,5 +447,14 @@
       "krt"
     ],
     "bylineSource": "https://radiozurnal.rozhlas.cz/rozpocet-je-sestaven-zodpovedne-v-pristim-roce-snizime-schodek-o-dalsich-20-9644904"
+  },
+  "https://plus.rozhlas.cz/belohradsky-vznikne-novy-svetovy-rad-ted-se-mluvi-o-valce-ale-o-vse-bojovat-je-9644902": {
+    "presenter": "Barbora Tachecí",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/09/23/plus.json",
+    "byline": [
+      "Barbora Tachecí",
+      "vpl"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/belohradsky-vznikne-novy-svetovy-rad-ted-se-mluvi-o-valce-ale-o-vse-bojovat-je-9644902"
   }
 }

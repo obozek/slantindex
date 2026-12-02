@@ -458,5 +458,12 @@
     "license": "CC BY-SA 4.0",
     "image": "/profily/boris-stastny.webp",
     "alt": "Boris Šťastný v roce 2016"
+  },
+  "vaclav-belohradsky": {
+    "source": "https://commons.wikimedia.org/wiki/File:V%C3%A1clav_B%C4%9Blohradsk%C3%BD,_2016.jpg",
+    "credit": "Matouš Hruška",
+    "license": "CC BY-SA 4.0",
+    "image": "/profily/vaclav-belohradsky.webp",
+    "alt": "Václav Bělohradský v Praze v roce 2016"
   }
 }
