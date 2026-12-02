@@ -314,12 +314,20 @@ class ResearchWindowTests(unittest.TestCase):
         self.assertEqual((assessment["organization"], assessment["score"], assessment["decision"]),
                          ("KDH", -1, "approved"))
         self.assertTrue(assessment["publishable"])
+        economic_assessment = next(item for item in reviewed["assessments"]
+                                   if item["id"] == "kdh-economic-2026")
+        self.assertEqual((economic_assessment["organization"],
+                          economic_assessment["score"], economic_assessment["decision"]),
+                         ("KDH", -1, "approved"))
+        self.assertEqual(economic_assessment["since"], "2026-02-11")
 
         profiles = json.loads((source / "public-guest-profiles.json").read_text())
         profile = next(item for item in profiles if item["name"] == "František Mikloško")
         appearance = next(item for item in profile["appearances"]
                           if item["archiveUrl"] == recording)
         self.assertEqual(appearance["institution"], "kdh")
+        self.assertIn("ekonomické skóre KDH −1 se na tuto účast nepoužije",
+                      appearance["economic"])
         self.assertIn("nejde o osobní skóre", appearance["cultural"])
         self.assertIn("oprávněním k převzetí", profile["portraitNote"]["text"])
 

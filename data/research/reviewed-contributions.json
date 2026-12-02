@@ -541,6 +541,33 @@
       "evidenceHash": "60a7a83e358db54af1f970ffd977daa8d6f791e5336fda696efdbc458c2889b5"
     },
     {
+      "id": "kdh-economic-2026",
+      "subject": "kdh",
+      "organization": "KDH",
+      "axis": "economic",
+      "score": -1,
+      "since": "2026-02-11",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "0993979",
+      "reviewedAt": "2026-12-02",
+      "reason": "KDH požaduje návrat k rovné dani z příjmu, zrušení transakční daně a snížení odvodů zaměstnavatelů. Výpadek chce částečně krýt desetiprocentním snížením počtu úředníků a provozních výdajů ministerstev, prodejem přebytečného majetku a lepším výběrem DPH. Jde o omezené snížení celkového zdanění a veřejných výdajů.",
+      "counterevidence": "Stejný plán zvyšuje odvod z hazardních her a KDH současně navrhuje sociální podporu částečných úvazků, pečujících a hypotečních úroků. Zdroj nevyčísluje celkovou rozpočtovou bilanci ani nedokládá plošné omezení sociálního přerozdělování, proto nestačí na hodnotu −2.",
+      "evidence": {
+        "author": "Kresťanskodemokratické hnutie, Jozef Hajko",
+        "date": "2026-02-11",
+        "locator": "Návrhy ekonomického experta KDH na konsolidaci na straně státu",
+        "quote": "Presadzujeme návrat k rovnej dani z príjmu, zrušenie škodlivej transakčnej dane a zníženie odvodov pre zamestnávateľov.",
+        "url": "https://kdh.sk/vyplatna-paska-neklame-vlada-znizuje-ludom-platy-kdh-ma-riesenia/"
+      },
+      "evidenceHash": "909aa692265eca7134ef9cd364bc36568f44a560604b51b5528e0d6558a01597"
+    },
+    {
       "id": "praha-sobe-economic-2026",
       "subject": "praha-sobe",
       "organization": "Praha sobě",
