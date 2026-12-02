@@ -132,6 +132,44 @@ class ResearchWindowTests(unittest.TestCase):
         self.assertEqual(portrait["license"], "CC BY-SA 4.0")
         self.assertTrue((ROOT / "site/public" / portrait["image"].lstrip("/")).is_file())
 
+    def test_extremism_interview_applies_muni_cultural_score(self):
+        source = ROOT / "data/research"
+        recording = "https://www.mujrozhlas.cz/rapi/view/episode/a80bef9a-196c-39e4-bc6a-4d9932557120"
+        broadcasts = json.loads((source / "broadcasts" / "2026-10-29_2026-11-27_extended.json").read_text())
+        episode = next(item for item in broadcasts if item["source"] == recording)
+        self.assertEqual(episode["guestCredits"], [{
+            "name": "Miroslav Mareš",
+            "capacity": "odborník na extremismus z Fakulty sociálních studií Masarykovy univerzity",
+        }])
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]],
+                         [(21383500, False), (21383550, True), (21383569, True)])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        decisions = sorted((item for item in reviewed["appearances"]
+                            if item["recording"] == recording), key=lambda item: item["axis"])
+        self.assertEqual([(item["axis"], item["status"], item["assessment"])
+                          for item in decisions],
+                         [("cultural", "relevant", "masarykova-univerzita-cultural-2026"),
+                          ("economic", "excluded", None)])
+        assessment = next(item for item in reviewed["assessments"]
+                          if item["id"] == "masarykova-univerzita-cultural-2026")
+        self.assertEqual((assessment["organization"], assessment["score"], assessment["decision"]),
+                         ("Masarykova univerzita", 1, "approved"))
+        self.assertTrue(assessment["publishable"])
+
+        profiles = json.loads((source / "public-guest-profiles.json").read_text())
+        profile = next(item for item in profiles if item["name"] == "Miroslav Mareš")
+        appearance = next(item for item in profile["appearances"] if item["archiveUrl"] == recording)
+        self.assertEqual(appearance["institution"], "masarykova-univerzita")
+        self.assertIn("nikoli jako hosté", appearance["roleNote"])
+        self.assertIn("nejde o Marešovo osobní skóre", appearance["cultural"])
+
+        pictures = json.loads((source / "profile-images.json").read_text())
+        self.assertEqual(pictures["miroslav-mares"]["license"], "CC BY 2.5")
+        self.assertEqual(pictures["masarykova-univerzita"]["license"], "Public domain")
+        for key in ("miroslav-mares", "masarykova-univerzita"):
+            self.assertTrue((ROOT / "site/public" / pictures[key]["image"].lstrip("/")).is_file())
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.

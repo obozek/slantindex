@@ -1645,6 +1645,44 @@
     ]
   },
   {
+    "id": "miroslav-mares",
+    "name": "Miroslav Mareš",
+    "description": "Politolog a profesor Fakulty sociálních studií Masarykovy univerzity, který se zabývá extremismem, terorismem a bezpečnostní politikou. Ve Vinohradské 12 vysvětloval fungování českého Active Clubu.",
+    "appearances": [
+      {
+        "date": "2026-11-23",
+        "show": "Vinohradská 12",
+        "topic": "Investigace neonacistického Active Clubu v Praze",
+        "url": "https://www.irozhlas.cz/zpravy-domov/box-hajlovani-a-trenink-na-bitky-expert-zkouma-skryte-zabery-z-neonacistickeho_2611230600_cen",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/a80bef9a-196c-39e4-bc6a-4d9932557120",
+        "institution": "masarykova-univerzita",
+        "affiliationRole": "Odborník z",
+        "workplace": "Fakulta sociálních studií Masarykovy univerzity",
+        "roleNote": "ČRo uvádí Miroslava Mareše jako jediného hosta a odborníka na extremismus z FSS MUNI. Matěj Skalický je moderátor; Kristýna Vašíčková, Tea Veseláková, Mikuláš Převrátil, Klára Wenkeová, Martin Hůla a Johann Foss jsou uvedeni v redakčních a produkčních rolích, nikoli jako hosté.",
+        "professionalSource": {
+          "label": "Pracoviště, funkce a odborné zaměření podle FSS MUNI",
+          "url": "https://www.fss.muni.cz/o-nas/zamestnanci-fakulty/922/zivotopis"
+        },
+        "economic": "Celé vydání se zabývá násilným extremismem a možnými trestnými činy. Neřeší daně, veřejné výdaje ani přerozdělování; účast je proto mimo ekonomickou osu.",
+        "economicEvidence": {
+          "author": "Matěj Skalický",
+          "date": "2026-11-23",
+          "locator": "Anotace vydání",
+          "quote": "Perou se v ringu, hajlují na přednáškách. Neonacistický klub rváčů v Praze.",
+          "url": "https://www.irozhlas.cz/zpravy-domov/box-hajlovani-a-trenink-na-bitky-expert-zkouma-skryte-zabery-z-neonacistickeho_2611230600_cen"
+        },
+        "cultural": "Rozhovor je relevantní pro kulturní osu, protože rozebírá potlačování práv a svobod a rasovou nenávist. Pro výpočet platí schválené kulturní skóre Masarykovy univerzity +1; nejde o Marešovo osobní skóre.",
+        "culturalEvidence": {
+          "author": "Miroslav Mareš",
+          "date": "2026-11-23",
+          "locator": "Přepis, odpověď k možným právním následkům záběrů",
+          "quote": "Dalo by se spekulovat o trestných činech, jako je vyjadřování sympatií k hnutí směřujícímu k potlačení práv a svobod člověka",
+          "url": "https://www.irozhlas.cz/zpravy-domov/box-hajlovani-a-trenink-na-bitky-expert-zkouma-skryte-zabery-z-neonacistickeho_2611230600_cen"
+        }
+      }
+    ]
+  },
+  {
     "id": "oleksij-reznikov",
     "name": "Oleksij Reznikov",
     "description": "Bývalý ukrajinský ministr obrany. V Interview Plus mluvil o bezpečnostních zárukách pro Ukrajinu a o podmínkách pro konání voleb za války.",
