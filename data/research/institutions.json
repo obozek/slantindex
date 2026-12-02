@@ -1893,5 +1893,36 @@
         "url": "https://plus.rozhlas.cz/jsme-v-ere-jakou-jsme-od-roku-1945-nezazili-k-miru-je-treba-rusko-donutit-rika-9644460"
       }
     ]
+  },
+  {
+    "id": "compas-charity",
+    "name": "COMPAS Charity",
+    "kind": "Britská komunitní nezisková organizace",
+    "description": "Komunitní organizace z Peterborough podporující migranty a Romy prostřednictvím poradenství, vzdělávání a integračních programů. Petr Torák je jejím ředitelem a spoluzakladatelem.",
+    "about": "https://www.compas.org.uk/",
+    "finding": "Výroční zpráva organizace dokládá širokou podporu sociálního začlenění lidí vyloučených kvůli etnickému původu, náboženství či přesvědčení a jejich účasti ve společnosti; institucionální kulturní skóre je proto +2 od 31. 3. 2024. Ekonomický směr daní a přerozdělování podklad neurčuje. V Leonardu Plus byl Petr Torák uveden profesní funkcí, nikoli jako mluvčí COMPAS, takže se institucionální skóre na jeho účast nepřenáší. Logo se nezveřejňuje, dokud nebude doložena licence k jeho dalšímu užití.",
+    "publication": "https://register-of-charities.charitycommission.gov.uk/en/charity-search?_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_objectiveId=A15860290&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_mvcRenderCommandName=%2Ffull-print&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=5101827&p_p_cacheability=cacheLevelPage&p_p_id=uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=%2Faccounts-resource&p_p_state=maximized#page=4",
+    "example": {
+      "date": "2026-09-20",
+      "show": "Leonardo Plus",
+      "topic": "Začleňování Romů ve vzdělávání, bydlení a veřejném životě",
+      "url": "https://plus.rozhlas.cz/i-me-meli-dat-rodice-do-zvlastni-skoly-protoze-jsem-rom-rika-petr-torak-pomaha-9643814"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2024-03-31",
+        "reason": "Výroční zpráva popisuje poradenství, podporu migrantů a pomoc v bydlení, zaměstnání, vzdělávání a sociálních dávkách. Neobsahuje však návrh celkového směru daní, veřejných výdajů ani přerozdělování, proto ekonomický posudek končí jako nedostatek podkladů bez skóre.",
+        "document": "COMPAS Charity – výroční zpráva 2023/2024, s. 4 a 6",
+        "url": "https://register-of-charities.charitycommission.gov.uk/en/charity-search?_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_objectiveId=A15860290&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_mvcRenderCommandName=%2Ffull-print&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=5101827&p_p_cacheability=cacheLevelPage&p_p_id=uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=%2Faccounts-resource&p_p_state=maximized#page=4"
+      },
+      {
+        "axis": "cultural",
+        "date": "2024-03-31",
+        "reason": "Výroční zpráva stanoví jako cíl sociální začlenění lidí vyloučených kvůli etnickému původu, náboženství či přesvědčení a jejich plnější účast ve společnosti. Jde o široké rozšíření rovného zacházení napříč komunitní účastí, vzděláváním a přístupem ke službám, což odpovídá +2.",
+        "document": "COMPAS Charity – výroční zpráva 2023/2024, s. 4, Objectives of COMPAS Charity",
+        "url": "https://register-of-charities.charitycommission.gov.uk/en/charity-search?_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_objectiveId=A15860290&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_mvcRenderCommandName=%2Ffull-print&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=5101827&p_p_cacheability=cacheLevelPage&p_p_id=uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=%2Faccounts-resource&p_p_state=maximized#page=4"
+      }
+    ]
   }
 ]

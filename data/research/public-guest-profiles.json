@@ -3470,5 +3470,42 @@
         }
       }
     ]
+  },
+  {
+    "id": "petr-torak",
+    "name": "Petr Torák",
+    "description": "Český honorární konzul v Peterborough, bývalý britský policista a ředitel COMPAS Charity. V Leonardu Plus mluvil o začleňování Romů ve vzdělávání, bydlení a veřejném životě.",
+    "appearances": [
+      {
+        "show": "Leonardo Plus",
+        "date": "2026-09-20",
+        "topic": "Začleňování Romů ve vzdělávání, bydlení a veřejném životě",
+        "url": "https://plus.rozhlas.cz/i-me-meli-dat-rodice-do-zvlastni-skoly-protoze-jsem-rom-rika-petr-torak-pomaha-9643814",
+        "archiveUrl": "https://www.mujrozhlas.cz/leonardo-plus/i-me-meli-dat-rodice-do-zvlastni-skoly-protoze-jsem-rom-rika-petr-torak-pomaha-romum",
+        "institution": "compas-charity",
+        "affiliationRole": "Ředitel a spoluzakladatel",
+        "roleNote": "ČRo uvádí Petra Toráka jako jediného hosta, českého honorárního konzula a ředitele britské nevládní organizace COMPAS. Jde o doloženou profesní vazbu; program ho neuvádí jako mluvčího organizace, proto se institucionální skóre na účast nepřenáší. Martina Mašková je moderátorka a autorka, jud spoluautor textu; nejsou hosty. Oficiální program dokládá jednu premiéru a jednu reprízu.",
+        "professionalSource": {
+          "label": "COMPAS Charity – vedení organizace",
+          "url": "https://www.compas.org.uk/meet-the-team/"
+        },
+        "economic": "Vydání se věnuje začleňování Romů, segregaci ve vzdělávání, zkušenostem s bydlením a komunitní práci. Text neobsahuje Torákův návrh celkového směru daní, veřejných výdajů ani přerozdělování, proto je účast pro ekonomickou osu mimo rozsah.",
+        "economicEvidence": {
+          "author": "Martina Mašková",
+          "date": "2026-09-20",
+          "locator": "Oddíl Školství a bydlení",
+          "quote": "V Česku je podle něj klíčovým problémem segregované vzdělávání, které vylučuje romské žáky a žákyně z mainstreamových škol.",
+          "url": "https://plus.rozhlas.cz/i-me-meli-dat-rodice-do-zvlastni-skoly-protoze-jsem-rom-rika-petr-torak-pomaha-9643814"
+        },
+        "cultural": "Torák výslovně podporuje začleňování Romů a odmítá další segregaci. Text konkrétně dokládá rovné začlenění romských dětí do běžného vzdělávání, což odpovídá osobnímu kulturnímu skóre +1. Podklad neobsahuje široký legislativní program rovných práv ve více oblastech, proto se nepoužije +2.",
+        "culturalEvidence": {
+          "author": "Petr Torák",
+          "date": "2026-09-20",
+          "locator": "Úvod a závěr vydání, postoj k začleňování Romů",
+          "quote": "Pokud Romové nebudou začlenění a bude se vytvářet ještě větší segregace, bude to mít obrovský vliv na to, jak je bude vnímat většinová společnost.",
+          "url": "https://plus.rozhlas.cz/i-me-meli-dat-rodice-do-zvlastni-skoly-protoze-jsem-rom-rika-petr-torak-pomaha-9643814"
+        }
+      }
+    ]
   }
 ]

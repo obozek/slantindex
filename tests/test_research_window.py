@@ -1198,6 +1198,88 @@ class ResearchWindowTests(unittest.TestCase):
         self.assertTrue((ROOT / "site/public" /
                          images["leiden-university"]["image"].lstrip("/")).is_file())
 
+    def test_september_torak_profile_keeps_affiliation_separate_from_personal_score(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/leonardo-plus/"
+                     "i-me-meli-dat-rodice-do-zvlastni-skoly-protoze-jsem-rom-"
+                     "rika-petr-torak-pomaha-romum")
+        episodes = json.loads((source / "broadcasts" / "2026-09-20.json").read_text())
+        episode = next(item for item in episodes if item["source"] == recording)
+        self.assertEqual((episode["date"], episode["organizations"]),
+                         ("2026-09-20", []))
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]],
+                         [(21258247, False), (21258289, True)])
+        self.assertEqual([(item["name"], item["capacity"])
+                          for item in episode["guestCredits"]], [
+            ("Petr Torák",
+             "český honorární konzul a ředitel britské nevládní organizace COMPAS"),
+        ])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        assessments = {item["id"]: item for item in reviewed["assessments"]}
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] == recording]
+        self.assertEqual({(item["axis"], item["status"], item["assessment"])
+                          for item in decisions}, {
+            ("economic", "excluded", None),
+            ("cultural", "relevant", "petr-torak-cultural-2026"),
+        })
+        self.assertTrue(all(item["capacity"] == "independent" and
+                            item["organization"] is None for item in decisions))
+        self.assertEqual((assessments["petr-torak-cultural-2026"]["subject"],
+                          assessments["petr-torak-cultural-2026"]["status"],
+                          assessments["petr-torak-cultural-2026"]["score"]),
+                         ("petr-torak", "scored", 1))
+        self.assertEqual((assessments["compas-charity-economic-insufficient-2024"]
+                          ["status"],
+                          assessments["compas-charity-economic-insufficient-2024"]
+                          ["score"]), ("insufficient", None))
+        self.assertEqual((assessments["compas-charity-cultural-2024"]["status"],
+                          assessments["compas-charity-cultural-2024"]["score"]),
+                         ("scored", 2))
+
+        profiles = {item["id"]: item for item in
+                    json.loads((source / "public-guest-profiles.json").read_text())}
+        appearance = profiles["petr-torak"]["appearances"][0]
+        self.assertEqual(appearance["institution"], "compas-charity")
+        self.assertIn("jednu premiéru a jednu reprízu", appearance["roleNote"])
+        self.assertIn("institucionální skóre na účast nepřenáší",
+                      appearance["roleNote"])
+
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        affiliation = next(item for item in affiliations
+                           if item["guest"] == "petr-torak")
+        self.assertEqual(affiliation["institution"], "compas-charity")
+        institutions = {item["id"]: item for item in
+                        json.loads((source / "institutions.json").read_text())}
+        compas = institutions["compas-charity"]
+        self.assertEqual({item["axis"] for item in compas["axisNotes"]},
+                         {"economic", "cultural"})
+        self.assertIn("Logo se nezveřejňuje", compas["finding"])
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        self.assertEqual(credits[episode["creditSource"]]["presenter"],
+                         "Martina Mašková")
+        images = json.loads((source / "profile-images.json").read_text())
+        self.assertEqual(images["petr-torak"]["license"], "CC BY-SA 4.0")
+        self.assertTrue((ROOT / "site/public" /
+                         images["petr-torak"]["image"].lstrip("/")).is_file())
+
+        audit = {
+            "minutes": 10,
+            "approved": {axis: {} for axis in ("economic", "cultural")},
+        }
+        summary = {"axes": {axis: {"time": {}}
+                            for axis in ("economic", "cultural")}}
+        reviewed_window(source, audit, [episode], [{
+            "recording": recording,
+            "slotId": 21258247,
+            "externalGuests": 1,
+            "minutes": 10,
+        }], summary, True)
+        self.assertEqual(summary["axes"]["economic"]["time"]["excluded"], 600)
+        self.assertEqual(summary["axes"]["cultural"]["time"]["bins"][1], 600)
+        self.assertEqual(summary["axes"]["cultural"]["time"]["coverage"], 1)
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.

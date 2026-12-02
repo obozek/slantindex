@@ -500,5 +500,12 @@
     "license": "CC BY-SA 3.0",
     "image": "/profily/leiden-university.svg",
     "alt": "Logo Univerzity v Leidenu"
+  },
+  "petr-torak": {
+    "source": "https://commons.wikimedia.org/wiki/File:Petr_Torak_(2020).jpg",
+    "credit": "Natalie Vinova",
+    "license": "CC BY-SA 4.0",
+    "image": "/profily/petr-torak.webp",
+    "alt": "Petr Torák v roce 2020"
   }
 }

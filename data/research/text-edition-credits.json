@@ -483,5 +483,14 @@
       "ert"
     ],
     "bylineSource": "https://plus.rozhlas.cz/jsme-v-ere-jakou-jsme-od-roku-1945-nezazili-k-miru-je-treba-rusko-donutit-rika-9644460"
+  },
+  "https://plus.rozhlas.cz/i-me-meli-dat-rodice-do-zvlastni-skoly-protoze-jsem-rom-rika-petr-torak-pomaha-9643814": {
+    "presenter": "Martina Mašková",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/09/20/plus.json",
+    "byline": [
+      "Martina Mašková",
+      "jud"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/i-me-meli-dat-rodice-do-zvlastni-skoly-protoze-jsem-rom-rika-petr-torak-pomaha-9643814"
   }
 }
