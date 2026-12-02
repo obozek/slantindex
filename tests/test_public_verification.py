@@ -45,25 +45,25 @@ class PublicVerificationTests(unittest.TestCase):
         self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredMinutes"], 588)
         self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredGuests"], 13)
         self.assertEqual(axes["cultural"]["time"]["bins"]["1"], 244.5 * 60)
-        self.assertEqual(axes["cultural"]["time"]["bins"]["-1"], 77 * 60)
+        self.assertEqual(axes["cultural"]["time"]["bins"]["-1"], 154 * 60)
         self.assertEqual(axes["cultural"]["time"]["bins"]["2"], 39 * 60)
         self.assertEqual(axes["cultural"]["time"]["bins"]["-2"], 50 * 60)
-        self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredMinutes"], 410.5)
-        self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredGuests"], 8)
+        self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredMinutes"], 487.5)
+        self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredGuests"], 9)
         kdu = data["researchWindow"]["assessments"]["kdu-csl-economic-insufficient-2026"]
         self.assertEqual((kdu["status"], kdu["score"]), ("insufficient", None))
         ods = next(d for d in data["researchWindow"]["decisions"] if d["person"] == "Renáta Zajíčková")
         self.assertEqual((ods["creditMethod"], ods["participantCount"]), ("equal-share", 2))
         self.assertEqual(axes["cultural"]["time"]["excluded"], 711 * 60)
-        self.assertEqual(axes["economic"]["time"]["excluded"], 536 * 60)
+        self.assertEqual(axes["economic"]["time"]["excluded"], 613 * 60)
         self.assertAlmostEqual(data["researchWindow"]["approved"]["economic"]["coverage"],
-                               0.04817802928918288)
+                               0.04848391565337848)
         self.assertAlmostEqual(data["researchWindow"]["approved"]["cultural"]["coverage"],
-                               0.03412378218414373)
+                               0.04052458907373951)
         self.assertAlmostEqual(data["researchWindow"]["approved"]["economic"]["missingMinutes"],
-                               6734.84)
+                               6688.64)
         self.assertAlmostEqual(data["researchWindow"]["approved"]["cultural"]["missingMinutes"],
-                               6807.34)
+                               6730.34)
         self.assertEqual(axes["economic"]["time"]["missing"]["insufficient"], 141 * 60)
         verify(data)
         referendum = next(d["recording"] for d in data["researchWindow"]["decisions"]

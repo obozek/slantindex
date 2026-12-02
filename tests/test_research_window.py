@@ -292,6 +292,54 @@ class ResearchWindowTests(unittest.TestCase):
                             for appearance in profile["appearances"]))
         self.assertIn("není kopírován", profile["portraitNote"]["text"])
 
+    def test_miklosko_applies_kdh_cultural_score_and_excludes_economics(self):
+        source = ROOT / "data/research"
+        recording = "https://www.mujrozhlas.cz/rapi/view/episode/32007455-864d-3adc-ac79-9639653ad69d"
+        broadcasts = json.loads(
+            (source / "broadcasts" / "2026-10-29_2026-11-27.json").read_text())
+        episode = next(item for item in broadcasts if item["source"] == recording)
+        self.assertEqual(episode["organizations"], ["KDH"])
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]],
+                         [(21382876, False), (21382900, True), (21382954, True)])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        decisions = sorted((item for item in reviewed["appearances"]
+                            if item["recording"] == recording), key=lambda item: item["axis"])
+        self.assertEqual([(item["axis"], item["status"], item["assessment"])
+                          for item in decisions],
+                         [("cultural", "relevant", "kdh-cultural-2026"),
+                          ("economic", "excluded", None)])
+        assessment = next(item for item in reviewed["assessments"]
+                          if item["id"] == "kdh-cultural-2026")
+        self.assertEqual((assessment["organization"], assessment["score"], assessment["decision"]),
+                         ("KDH", -1, "approved"))
+        self.assertTrue(assessment["publishable"])
+
+        profiles = json.loads((source / "public-guest-profiles.json").read_text())
+        profile = next(item for item in profiles if item["name"] == "František Mikloško")
+        appearance = next(item for item in profile["appearances"]
+                          if item["archiveUrl"] == recording)
+        self.assertEqual(appearance["institution"], "kdh")
+        self.assertIn("nejde o osobní skóre", appearance["cultural"])
+        self.assertIn("oprávněním k převzetí", profile["portraitNote"]["text"])
+
+    def test_centre_score_and_holub_profile_do_not_invent_guest_minutes(self):
+        source = ROOT / "data/research"
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        assessment = next(item for item in reviewed["assessments"]
+                          if item["id"] == "centrum-verejnych-financi-economic-2025")
+        self.assertEqual((assessment["organization"], assessment["score"], assessment["decision"]),
+                         ("Centrum veřejných financí", 1, "approved"))
+        self.assertFalse(any(item["person"] == "Tomáš Holub"
+                             for item in reviewed["appearances"]))
+
+        profiles = json.loads((source / "public-guest-profiles.json").read_text())
+        profile = next(item for item in profiles if item["name"] == "Tomáš Holub")
+        appearance = profile["appearances"][0]
+        self.assertEqual(appearance["institution"], "centrum-verejnych-financi")
+        self.assertIn("nejde o osobní skóre", appearance["economic"])
+        self.assertIn("oprávnění k jejímu převzetí", profile["portraitNote"]["text"])
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.
