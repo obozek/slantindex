@@ -609,6 +609,7 @@ class ResearchWindowTests(unittest.TestCase):
         self.assertEqual(appearance["institution"], "hospodarska-komora-cr")
         self.assertIn("Josef Středula", appearance["roleNote"])
         self.assertIn("Lukáš Matoška", appearance["roleNote"])
+        self.assertIn("tři reprízy", appearance["roleNote"])
         self.assertIn("Hospodářské komory −1", appearance["economic"])
         self.assertIn("mimo rozsah", appearance["cultural"])
         self.assertIn("Oprávnění", profile["portraitNote"]["text"])
