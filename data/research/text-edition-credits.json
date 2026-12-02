@@ -465,5 +465,23 @@
       "kma"
     ],
     "bylineSource": "https://plus.rozhlas.cz/zkroti-vlada-ceny-benzinu-ted-je-jine-nez-na-jare-zni-z-ano-ods-regulace-9644450"
+  },
+  "https://plus.rozhlas.cz/stredova-politika-uz-neoslovuje-lide-hledaji-komu-dat-sanci-rika-fischer-o-9644487": {
+    "presenter": "Barbora Tachecí",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/09/21/plus.json",
+    "byline": [
+      "Barbora Tachecí",
+      "aha"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/stredova-politika-uz-neoslovuje-lide-hledaji-komu-dat-sanci-rika-fischer-o-9644487"
+  },
+  "https://plus.rozhlas.cz/jsme-v-ere-jakou-jsme-od-roku-1945-nezazili-k-miru-je-treba-rusko-donutit-rika-9644460": {
+    "presenter": "Viktor Daněk",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/09/21/plus.json",
+    "byline": [
+      "Viktor Daněk",
+      "ert"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/jsme-v-ere-jakou-jsme-od-roku-1945-nezazili-k-miru-je-treba-rusko-donutit-rika-9644460"
   }
 }

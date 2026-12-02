@@ -1862,5 +1862,36 @@
         "url": "https://radiozurnal.rozhlas.cz/obchodni-retezce-ceny-mleka-dotuji-rada-mlekaru-nevyuzila-supertucne-ziskove-9645703"
       }
     ]
+  },
+  {
+    "id": "leiden-university",
+    "name": "Univerzita v Leidenu",
+    "kind": "Veřejná výzkumná univerzita",
+    "description": "Nizozemská veřejná univerzita založená v Leidenu. Frans Osinga na jejím Institute of Security and Global Affairs působí jako profesor válečných studií.",
+    "about": "https://www.universiteitleiden.nl/en/about-us",
+    "finding": "ČRo i profesní životopis dokládají Osingovo působení na univerzitě, nikoli vystoupení jménem univerzity. Jeho osobní výroky se proto na instituci nepřenášejí a institucionální skóre z této účasti nevzniká.",
+    "publication": "https://www.universiteitleiden.nl/binaries/content/assets/governance-and-global-affairs/isga/cv-prof-osinga-isga.pdf#page=1",
+    "example": {
+      "date": "2026-09-21",
+      "show": "Interview Plus",
+      "topic": "Ruská agrese, evropská obrana a podpora Ukrajiny",
+      "url": "https://plus.rozhlas.cz/jsme-v-ere-jakou-jsme-od-roku-1945-nezazili-k-miru-je-treba-rusko-donutit-rika-9644460"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-09-21",
+        "reason": "Osinga ve vysílání požaduje robustnější podporu Ukrajiny, ale ČRo ho uvádí jako vojenského experta a profesora, ne jako mluvčího Univerzity v Leidenu. Osobní výrok se proto na univerzitu nepřenáší a z této účasti nelze určit její směr daní, výdajů ani přerozdělování.",
+        "document": "Interview Plus – profesní příslušnost hosta a odpověď k podpoře Ukrajiny",
+        "url": "https://plus.rozhlas.cz/jsme-v-ere-jakou-jsme-od-roku-1945-nezazili-k-miru-je-treba-rusko-donutit-rika-9644460"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-09-21",
+        "reason": "Doložené vydání řeší válku, NATO, evropskou obranu a odstrašení a Osinga v něm nezastupuje univerzitu. Neobsahuje institucionální návrh k osobním svobodám, rovným právům ani pravidlům soukromého života, proto kulturní skóre chybí.",
+        "document": "Interview Plus – text vydání o ruské agresi a evropské obraně",
+        "url": "https://plus.rozhlas.cz/jsme-v-ere-jakou-jsme-od-roku-1945-nezazili-k-miru-je-treba-rusko-donutit-rika-9644460"
+      }
+    ]
   }
 ]

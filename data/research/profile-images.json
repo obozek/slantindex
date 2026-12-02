@@ -479,5 +479,26 @@
     "license": "CC BY-SA 4.0",
     "image": "/profily/roman-kubicek.webp",
     "alt": "Roman Kubíček v roce 2014"
+  },
+  "petr-fischer": {
+    "source": "https://commons.wikimedia.org/wiki/File:Petr_Fischer_2022_beseda_MKP.jpg",
+    "credit": "ZSsen",
+    "license": "CC BY-SA 4.0",
+    "image": "/profily/petr-fischer.webp",
+    "alt": "Petr Fischer při veřejné debatě v roce 2022"
+  },
+  "frans-osinga": {
+    "source": "https://commons.wikimedia.org/wiki/File:Minister-hennis-en-commodore-osinga.jpg",
+    "credit": "Ministerie van Defensie",
+    "license": "CC0 1.0",
+    "image": "/profily/frans-osinga.webp",
+    "alt": "Frans Osinga v roce 2013"
+  },
+  "leiden-university": {
+    "source": "https://commons.wikimedia.org/wiki/File:UniversiteitLeidenLogo.svg",
+    "credit": "Leiden University",
+    "license": "CC BY-SA 3.0",
+    "image": "/profily/leiden-university.svg",
+    "alt": "Logo Univerzity v Leidenu"
   }
 }

@@ -3397,5 +3397,78 @@
         }
       }
     ]
+  },
+  {
+    "id": "petr-fischer",
+    "name": "Petr Fischer",
+    "description": "Filozof, publicista a znalec Německa. V Osobnosti Plus analyzoval německé zemské volby, tlak na vedení CDU a slábnutí tradičního politického středu.",
+    "appearances": [
+      {
+        "show": "Osobnost Plus",
+        "date": "2026-09-21",
+        "topic": "Německé zemské volby, CDU a oslabování politického středu",
+        "url": "https://plus.rozhlas.cz/stredova-politika-uz-neoslovuje-lide-hledaji-komu-dat-sanci-rika-fischer-o-9644487",
+        "archiveUrl": "https://www.mujrozhlas.cz/osobnost-plus/stredova-politika-uz-neoslovuje-lide-hledaji-komu-dat-sanci-rika-fischer-o-volbach-v",
+        "institution": null,
+        "roleNote": "ČRo uvádí Petra Fischera jako jediného hosta, znalce Německa, publicistu a filozofa. Barbora Tachecí je moderátorka a autorka, aha spoluautor textu; nejsou hosty. Program dokládá jednu premiéru a dvě reprízy.",
+        "professionalSource": {
+          "label": "Český rozhlas – profesní profil Petra Fischera",
+          "url": "https://temata.rozhlas.cz/petr-fischer-5000643"
+        },
+        "economic": "Vydání hodnotí sociální opatření a reformní kurz německé vlády, takže ekonomická osa není mimo rozsah. Fischer však vystupuje jako analytik voleb a zveřejněný text nedokládá jeho vlastní návrh celkového směru daní, veřejných výdajů ani přerozdělování. Posudek proto končí jako nedostatek podkladů bez skóre.",
+        "economicEvidence": {
+          "author": "Petr Fischer",
+          "date": "2026-09-21",
+          "locator": "Oddíl Celostátní nespokojenost, hodnocení reformního kurzu CDU",
+          "quote": "Ten kurz ale není významný z hlediska dlouhodobé pravicové politiky, kterou by Merz chtěl prosazovat. Jsou to takové, jak se v Česku říká, parametrické změny.",
+          "url": "https://plus.rozhlas.cz/stredova-politika-uz-neoslovuje-lide-hledaji-komu-dat-sanci-rika-fischer-o-9644487"
+        },
+        "cultural": "Vydání analyzuje volby, CDU, SPD, sociální situaci a oslabování politického středu. Text nedokládá Fischerův postoj k osobním svobodám, rovným právům ani tradičním pravidlům soukromého života, proto je účast pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Petr Fischer",
+          "date": "2026-09-21",
+          "locator": "Závěrečné shrnutí proměny stranického středu",
+          "quote": "Radikální postoje jsou evidentně cestou, jak upozornit na to, že ti, co byli uprostřed v širokém středu, ať už sociální demokraté nebo křesťanští demokraté, na tom nejsou dobře.",
+          "url": "https://plus.rozhlas.cz/stredova-politika-uz-neoslovuje-lide-hledaji-komu-dat-sanci-rika-fischer-o-9644487"
+        }
+      }
+    ]
+  },
+  {
+    "id": "frans-osinga",
+    "name": "Frans Osinga",
+    "description": "Nizozemský vojenský expert, bývalý pilot F-16 a profesor válečných studií na Univerzitě v Leidenu. V Interview Plus hodnotil ruskou agresi, evropskou obranu a podporu Ukrajiny.",
+    "appearances": [
+      {
+        "show": "Interview Plus",
+        "date": "2026-09-21",
+        "topic": "Ruská agrese, evropská obrana a podpora Ukrajiny",
+        "url": "https://plus.rozhlas.cz/jsme-v-ere-jakou-jsme-od-roku-1945-nezazili-k-miru-je-treba-rusko-donutit-rika-9644460",
+        "archiveUrl": "https://www.mujrozhlas.cz/interview-plus/jsme-v-ere-jakou-jsme-od-roku-1945-nezazili-k-miru-je-treba-rusko-donutit-rika",
+        "institution": "leiden-university",
+        "affiliationRole": "Profesor válečných studií",
+        "roleNote": "ČRo uvádí Franse Osingu jako jediného hosta, vojenského experta a profesora válečných studií na Univerzitě v Leidenu. Jde o doloženou profesní příslušnost, nikoli o vystoupení jménem univerzity, takže se institucionální skóre nepřenáší. Viktor Daněk je moderátor a autor, ert spoluautor textu; nejsou hosty. Program dokládá jednu premiéru a dvě reprízy.",
+        "professionalSource": {
+          "label": "Univerzita v Leidenu – profesní životopis Franse Osingy",
+          "url": "https://www.universiteitleiden.nl/binaries/content/assets/governance-and-global-affairs/isga/cv-prof-osinga-isga.pdf#page=1"
+        },
+        "economic": "Osinga požaduje robustnější podporu Ukrajiny a zvažuje bezletovou zónu, tedy veřejně financovaný bezpečnostní závazek. Ekonomická osa proto není mimo rozsah, ale úzký obranný návrh neurčuje jeho celkový směr daní, veřejných výdajů ani přerozdělování. Posudek končí jako nedostatek podkladů bez skóre.",
+        "economicEvidence": {
+          "author": "Frans Osinga",
+          "date": "2026-09-21",
+          "locator": "Odpověď k evropské reakci na ruskou eskalaci",
+          "quote": "Proto bychom měli Ukrajinu podporovat robustněji, možnost vytvoření bezletové zóny je stále na stole.",
+          "url": "https://plus.rozhlas.cz/jsme-v-ere-jakou-jsme-od-roku-1945-nezazili-k-miru-je-treba-rusko-donutit-rika-9644460"
+        },
+        "cultural": "Vydání se věnuje ruské agresi, bezpečnosti Evropy, NATO, podpoře Ukrajiny a odstrašení. Text nedokládá Osingův postoj k osobním svobodám, rovným právům ani tradičním pravidlům soukromého života, proto je účast pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Frans Osinga",
+          "date": "2026-09-21",
+          "locator": "Úvodní hodnocení bezpečnostní situace",
+          "quote": "Něco se skutečně děje. Ocitli jsme se v éře, jakou jsme nezažili od roku 1945, Rusko stupňuje agresivitu.",
+          "url": "https://plus.rozhlas.cz/jsme-v-ere-jakou-jsme-od-roku-1945-nezazili-k-miru-je-treba-rusko-donutit-rika-9644460"
+        }
+      }
+    ]
   }
 ]

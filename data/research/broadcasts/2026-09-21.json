@@ -39,5 +39,73 @@
         "repeat": true
       }
     ]
+  },
+  {
+    "show": "Osobnost Plus",
+    "date": "2026-09-21",
+    "topic": "Německé zemské volby, CDU a oslabování politického středu",
+    "source": "https://www.mujrozhlas.cz/osobnost-plus/stredova-politika-uz-neoslovuje-lide-hledaji-komu-dat-sanci-rika-fischer-o-volbach-v",
+    "organizations": [],
+    "creditSource": "https://plus.rozhlas.cz/stredova-politika-uz-neoslovuje-lide-hledaji-komu-dat-sanci-rika-fischer-o-9644487",
+    "guestCredits": [
+      {
+        "name": "Petr Fischer",
+        "capacity": "znalec Německa, publicista a filozof"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21258349,
+        "start": "2026-09-21T10:34:00+02:00",
+        "end": "2026-09-21T11:00:00+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21258389,
+        "start": "2026-09-21T17:33:55+02:00",
+        "end": "2026-09-21T17:59:55+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21258419,
+        "start": "2026-09-22T01:33:46+02:00",
+        "end": "2026-09-22T01:59:46+02:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Interview Plus",
+    "date": "2026-09-21",
+    "topic": "Ruská agrese, evropská obrana a podpora Ukrajiny",
+    "source": "https://www.mujrozhlas.cz/interview-plus/jsme-v-ere-jakou-jsme-od-roku-1945-nezazili-k-miru-je-treba-rusko-donutit-rika",
+    "organizations": [],
+    "creditSource": "https://plus.rozhlas.cz/jsme-v-ere-jakou-jsme-od-roku-1945-nezazili-k-miru-je-treba-rusko-donutit-rika-9644460",
+    "guestCredits": [
+      {
+        "name": "Frans Osinga",
+        "capacity": "vojenský expert a profesor válečných studií na Univerzitě v Leidenu"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21258355,
+        "start": "2026-09-21T11:34:02+02:00",
+        "end": "2026-09-21T11:59:46+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21258379,
+        "start": "2026-09-21T15:33:32+02:00",
+        "end": "2026-09-21T15:59:26+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21258431,
+        "start": "2026-09-22T05:05:34+02:00",
+        "end": "2026-09-22T05:31:28+02:00",
+        "repeat": true
+      }
+    ]
   }
 ]

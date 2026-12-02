@@ -1114,6 +1114,90 @@ class ResearchWindowTests(unittest.TestCase):
         self.assertEqual(summary["axes"]["economic"]["time"]["coverage"], 1)
         self.assertEqual(summary["axes"]["cultural"]["time"]["excluded"], 1200)
 
+    def test_september_fischer_and_osinga_profiles_publish_insufficient_and_excluded_axes(self):
+        source = ROOT / "data/research"
+        episodes = json.loads((source / "broadcasts" / "2026-09-21.json").read_text())
+        expected = {
+            "Petr Fischer": {
+                "recording": ("https://www.mujrozhlas.cz/osobnost-plus/"
+                              "stredova-politika-uz-neoslovuje-lide-hledaji-komu-dat-"
+                              "sanci-rika-fischer-o-volbach-v"),
+                "subject": "petr-fischer",
+                "assessment": "petr-fischer-economic-insufficient-2026",
+                "slots": [(21258349, False), (21258389, True), (21258419, True)],
+                "presenter": "Barbora Tachecí",
+            },
+            "Frans Osinga": {
+                "recording": ("https://www.mujrozhlas.cz/interview-plus/"
+                              "jsme-v-ere-jakou-jsme-od-roku-1945-nezazili-k-miru-je-"
+                              "treba-rusko-donutit-rika"),
+                "subject": "frans-osinga",
+                "assessment": "frans-osinga-economic-insufficient-2026",
+                "slots": [(21258355, False), (21258379, True), (21258431, True)],
+                "presenter": "Viktor Daněk",
+            },
+        }
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        assessments = {item["id"]: item for item in reviewed["assessments"]}
+        profiles = {item["id"]: item for item in
+                    json.loads((source / "public-guest-profiles.json").read_text())}
+        images = json.loads((source / "profile-images.json").read_text())
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+
+        for person, item in expected.items():
+            episode = next(ep for ep in episodes if ep["source"] == item["recording"])
+            self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]],
+                             item["slots"])
+            self.assertEqual(episode["organizations"], [])
+            decisions = [claim for claim in reviewed["appearances"]
+                         if claim["recording"] == item["recording"]]
+            self.assertEqual({(claim["axis"], claim["status"], claim["assessment"])
+                              for claim in decisions}, {
+                ("economic", "relevant", item["assessment"]),
+                ("cultural", "excluded", None),
+            })
+            self.assertTrue(all(claim["capacity"] == "independent" and
+                                claim["organization"] is None for claim in decisions))
+            self.assertEqual((assessments[item["assessment"]]["subject"],
+                              assessments[item["assessment"]]["status"],
+                              assessments[item["assessment"]]["score"]),
+                             (item["subject"], "insufficient", None))
+            appearance = profiles[item["subject"]]["appearances"][0]
+            self.assertIn("jednu premiéru a dvě reprízy", appearance["roleNote"])
+            self.assertIn("nedostatek podkladů bez skóre", appearance["economic"])
+            self.assertEqual(credits[episode["creditSource"]]["presenter"],
+                             item["presenter"])
+            self.assertTrue((ROOT / "site/public" /
+                             images[item["subject"]]["image"].lstrip("/")).is_file())
+
+            audit = {
+                "minutes": 10,
+                "approved": {axis: {} for axis in ("economic", "cultural")},
+            }
+            summary = {"axes": {axis: {"time": {}}
+                                for axis in ("economic", "cultural")}}
+            reviewed_window(source, audit, [episode], [{
+                "recording": item["recording"],
+                "slotId": item["slots"][0][0],
+                "externalGuests": 1,
+                "minutes": 10,
+            }], summary, True)
+            self.assertEqual(summary["axes"]["economic"]["time"]["missing"],
+                             {"insufficient": 600})
+            self.assertEqual(summary["axes"]["cultural"]["time"]["excluded"], 600)
+
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        osinga = next(item for item in affiliations if item["guest"] == "frans-osinga")
+        self.assertEqual(osinga["institution"], "leiden-university")
+        institutions = {item["id"]: item for item in
+                        json.loads((source / "institutions.json").read_text())}
+        self.assertEqual({item["axis"] for item in
+                          institutions["leiden-university"]["axisNotes"]},
+                         {"economic", "cultural"})
+        self.assertEqual(images["leiden-university"]["license"], "CC BY-SA 3.0")
+        self.assertTrue((ROOT / "site/public" /
+                         images["leiden-university"]["image"].lstrip("/")).is_file())
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.
