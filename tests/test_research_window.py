@@ -331,6 +331,30 @@ class ResearchWindowTests(unittest.TestCase):
         self.assertIn("nejde o osobní skóre", appearance["cultural"])
         self.assertIn("oprávněním k převzetí", profile["portraitNote"]["text"])
 
+    def test_pirati_cultural_score_does_not_override_excluded_appearances(self):
+        source = ROOT / "data/research"
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        assessment = next(item for item in reviewed["assessments"]
+                          if item["id"] == "pirati-cultural-2025")
+        self.assertEqual((assessment["organization"], assessment["score"],
+                          assessment["decision"], assessment["since"]),
+                         ("Piráti", 2, "approved", "2025-09-02"))
+        self.assertTrue(assessment["publishable"])
+
+        names = {"Ivan Bartoš", "Markéta Gregorová"}
+        decisions = [item for item in reviewed["appearances"]
+                     if item["person"] in names and item["axis"] == "cultural"]
+        self.assertEqual({(item["person"], item["status"], item["assessment"])
+                          for item in decisions},
+                         {(name, "excluded", None) for name in names})
+
+        profiles = json.loads((source / "public-guest-profiles.json").read_text())
+        for name in names:
+            profile = next(item for item in profiles if item["name"] == name)
+            cultural = profile["appearances"][0]["cultural"].lower()
+            self.assertIn("kulturní skóre pirátů +2 se", cultural)
+            self.assertIn("nepoužije", cultural)
+
     def test_centre_score_and_holub_profile_do_not_invent_guest_minutes(self):
         source = ROOT / "data/research"
         reviewed = json.loads((source / "reviewed-contributions.json").read_text())

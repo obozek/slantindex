@@ -755,6 +755,33 @@
         "url": "https://www.vodafone.cz/nejen-pro-media/tiskove-zpravy/firmy-v-cele-s-vodafonem-vyzvaly-premiera-fialu-k-/"
       },
       "evidenceHash": "c0711e74d80ba9160bde1b3f68c96c336e978b49d3e9f1a2660a0fbd6071a340"
+    },
+    {
+      "id": "pirati-cultural-2025",
+      "subject": "pirati",
+      "organization": "Piráti",
+      "axis": "cultural",
+      "score": 2,
+      "since": "2025-09-02",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "0993979",
+      "reviewedAt": "2026-12-02",
+      "reason": "Piráti v jednom vládním plánu navrhují stejné manželství pro gay a lesbické páry a regulovaný trh s konopím. Jde o rozšíření rovných práv a osobní volby ve dvou odlišných oblastech, proto podklad odpovídá hodnotě +2.",
+      "counterevidence": "Trh s konopím má zůstat regulovaný a zdaněný a plán současně požaduje přísnější postih prodeje dětem. Nejde tedy o odstranění všech omezení; tyto pojistky ale nemění široký směr doložený dvěma samostatnými návrhy. Skóre patří straně, nikoli automaticky Ivanu Bartošovi nebo Markétě Gregorové.",
+      "evidence": {
+        "author": "Česká pirátská strana",
+        "date": "2025-09-02",
+        "url": "https://www.pirati.cz/documents/511/Pl%C3%A1n_Pir%C3%A1t%C5%AF_prvn%C3%ADch_100_dn%C5%AF_vl%C3%A1dy.pdf#page=2",
+        "quote": "Stát tak konečně uzná lásku gay a lesbických párů a jejich svazkům dá stejná práva jako heterosexuálům. Navrhneme zákon o regulovaném trhu s konopím.",
+        "locator": "Plán prvních 100 dnů vlády, body 8 a 10, s. 2"
+      },
+      "evidenceHash": "97f8e92cae29e98b25e78db2d813fa2f61d3999e89a8cd4e75271e99e4e37935"
     }
   ],
   "appearances": [
