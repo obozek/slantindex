@@ -796,7 +796,23 @@
       "show": "Řečí peněz",
       "topic": "Dostupnost bydlení a růst životních nákladů v Evropě",
       "url": "https://plus.rozhlas.cz/evropane-protestuji-proti-drahote-a-bydleni-ekonom-rostou-nerovnosti-nejen-v-9656044"
-    }
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "reason": "Hlavní ekonom ČSOB Jan Bureš požaduje postupné snížení francouzského strukturálního deficitu, ale neurčuje, zda se má konsolidovat vyššími daněmi, nižšími výdaji nebo jiným mixem. Podklad proto nestačí k ekonomickému skóre banky.",
+        "date": "2026-11-12",
+        "document": "ČRo Plus, rozhovor s Janem Burešem",
+        "url": "https://plus.rozhlas.cz/evropane-protestuji-proti-drahote-a-bydleni-ekonom-rostou-nerovnosti-nejen-v-9656044"
+      },
+      {
+        "axis": "cultural",
+        "reason": "ČSOB se připojila k výzvě firem za přijetí rovného manželství. Jde o rozšíření rovných práv v jedné oblasti rodinného práva, proto je schválené institucionální skóre +1; nejde o osobní skóre Jana Bureše.",
+        "date": "2023-09-06",
+        "document": "Vodafone, výzva firem a seznam signatářů",
+        "url": "https://www.vodafone.cz/nejen-pro-media/tiskove-zpravy/firmy-v-cele-s-vodafonem-vyzvaly-premiera-fialu-k-/"
+      }
+    ]
   },
   {
     "id": "denik-n",

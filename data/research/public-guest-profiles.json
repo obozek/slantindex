@@ -777,6 +777,48 @@
     ]
   },
   {
+    "id": "jan-bures",
+    "name": "Jan Bureš",
+    "description": "Hlavní ekonom ČSOB. V Řečí peněz rozebíral evropské životní náklady, dostupnost bydlení, majetkovou nerovnost a udržitelnost veřejných financí.",
+    "portraitNote": {
+      "text": "ČRo u fotografie z vydání uvádí kredit Kateřina Cibulka, Český rozhlas Plus. Oprávnění k převzetí portrétu do profilu zatím není doloženo.",
+      "url": "https://plus.rozhlas.cz/evropane-protestuji-proti-drahote-a-bydleni-ekonom-rostou-nerovnosti-nejen-v-9656044",
+      "label": "Fotografie u vydání ČRo"
+    },
+    "appearances": [
+      {
+        "date": "2026-11-12",
+        "show": "Řečí peněz",
+        "topic": "Náklady na bydlení a životní úroveň v Evropě",
+        "url": "https://plus.rozhlas.cz/evropane-protestuji-proti-drahote-a-bydleni-ekonom-rostou-nerovnosti-nejen-v-9656044",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/2375bf48-eceb-3861-a50c-33c5fde85ede",
+        "institution": "csob",
+        "affiliationRole": "Hlavní ekonom",
+        "professionalSource": {
+          "label": "ČSOB – servis pro média, hlavní ekonom",
+          "url": "https://www.csob.cz/csob/servis-pro-media"
+        },
+        "roleNote": "ČRo uvádí Jana Bureše jako hlavního ekonoma skupiny ČSOB a jediného hosta rozhovoru. Václav Pešička je autor a moderátor, nikoli další host. První vysílání následovaly tři programově doložené reprízy.",
+        "economic": "Bureš požaduje postupné snížení francouzského strukturálního deficitu, ale neříká, zda má být dosaženo vyššími daněmi, nižšími výdaji nebo jiným mixem. Ekonomická účast je relevantní, avšak podklad nestačí ke skóre ČSOB ani k osobnímu skóre Jana Bureše.",
+        "economicEvidence": {
+          "author": "Jan Bureš",
+          "date": "2026-11-12",
+          "locator": "Pasáž o strukturálním deficitu Francie",
+          "quote": "Strukturální deficity veřejných financí očištěné od aktuálního ekonomického počasí se v horizontu následujících tří let pohybují ze současných zhruba pěti procent někam pod tři procenta.",
+          "url": "https://plus.rozhlas.cz/evropane-protestuji-proti-drahote-a-bydleni-ekonom-rostou-nerovnosti-nejen-v-9656044"
+        },
+        "cultural": "Vydání se věnuje životním nákladům, bydlení, veřejným financím a ekonomické nerovnosti. Kulturní účast je proto doloženě mimo rozsah; institucionální kulturní skóre ČSOB +1 se na ni nepoužije a nejde o Burešův osobní postoj.",
+        "culturalEvidence": {
+          "author": "Václav Pešička, esta",
+          "date": "2026-11-12",
+          "locator": "Úvod a témata rozhovoru",
+          "quote": "Protesty spojuje frustrace zejména mladších lidí z životních nákladů spojených s vyššími cenami energií a pak zejména s náklady spojenými s bydlením.",
+          "url": "https://plus.rozhlas.cz/evropane-protestuji-proti-drahote-a-bydleni-ekonom-rostou-nerovnosti-nejen-v-9656044"
+        }
+      }
+    ]
+  },
+  {
     "id": "jan-jires",
     "name": "Jan Jireš",
     "description": "Bezpečnostní analytik Centra transatlantických vztahů při CEVRO Univerzitě. Před návratem na univerzitu působil na Ministerstvu obrany.",

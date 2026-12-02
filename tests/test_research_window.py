@@ -449,6 +449,53 @@ class ResearchWindowTests(unittest.TestCase):
             self.assertTrue((ROOT / "site/public" /
                              images[key]["image"].lstrip("/")).is_file())
 
+    def test_jan_bures_has_csob_credit_and_axis_specific_decisions(self):
+        source = ROOT / "data/research"
+        recording = "https://www.mujrozhlas.cz/rapi/view/episode/2375bf48-eceb-3861-a50c-33c5fde85ede"
+        broadcasts = json.loads(
+            (source / "broadcasts" / "2026-10-29_2026-11-27_extended.json").read_text())
+        episode = next(item for item in broadcasts if item["source"] == recording)
+        self.assertEqual(episode["guestCredits"], [
+            {"name": "Jan Bureš", "capacity": "hlavní ekonom ČSOB"}
+        ])
+        self.assertEqual(episode["creditSource"],
+                         "https://plus.rozhlas.cz/evropane-protestuji-proti-drahote-a-bydleni-ekonom-rostou-nerovnosti-nejen-v-9656044")
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]],
+                         [(21382352, False), (21382402, True),
+                          (21382592, True), (21382619, True)])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        decisions = sorted((item for item in reviewed["appearances"]
+                            if item["recording"] == recording), key=lambda item: item["axis"])
+        self.assertEqual([(item["axis"], item["status"], item["assessment"])
+                          for item in decisions],
+                         [("cultural", "excluded", None),
+                          ("economic", "relevant", "csob-economic-insufficient-2026")])
+        self.assertEqual(decisions[0]["source"], decisions[0]["scopeSource"])
+        assessments = {item["id"]: item for item in reviewed["assessments"]}
+        self.assertEqual((assessments["csob-economic-insufficient-2026"]["score"],
+                          assessments["csob-economic-insufficient-2026"]["status"]),
+                         (None, "insufficient"))
+        self.assertEqual((assessments["csob-cultural-2023"]["score"],
+                          assessments["csob-cultural-2023"]["status"]),
+                         (1, "scored"))
+
+        profiles = json.loads((source / "public-guest-profiles.json").read_text())
+        profile = next(item for item in profiles if item["id"] == "jan-bures")
+        appearance = profile["appearances"][0]
+        self.assertEqual(appearance["institution"], "csob")
+        self.assertIn("tři programově doložené reprízy", appearance["roleNote"])
+        self.assertIn("nestačí ke skóre", appearance["economic"])
+        self.assertIn("kulturní skóre ČSOB +1 se na ni nepoužije", appearance["cultural"])
+        self.assertIn("Oprávnění", profile["portraitNote"]["text"])
+
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        self.assertEqual([(item["institution"], item["role"]) for item in affiliations
+                          if item["guest"] == "jan-bures"], [("csob", "Hlavní ekonom")])
+        images = json.loads((source / "profile-images.json").read_text())
+        self.assertEqual(images["csob"]["license"], "Public domain")
+        self.assertTrue((ROOT / "site/public" / images["csob"]["image"].lstrip("/")).is_file())
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.
