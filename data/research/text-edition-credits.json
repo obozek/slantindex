@@ -420,5 +420,14 @@
       "aha"
     ],
     "bylineSource": "https://plus.rozhlas.cz/je-ai-pro-lidstvo-bezpecna-ano-ale-venujme-se-rizikum-zni-z-microsoftu-holy-9640855"
+  },
+  "https://plus.rozhlas.cz/investicni-rozpocet-jedina-opravdova-investice-na-pristi-rok-jsou-dukovany-9645237": {
+    "presenter": "Václav Pešička",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/09/24/plus.json",
+    "byline": [
+      "Václav Pešička",
+      "esta"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/investicni-rozpocet-jedina-opravdova-investice-na-pristi-rok-jsou-dukovany-9645237"
   }
 }

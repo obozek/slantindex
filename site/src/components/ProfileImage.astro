@@ -15,11 +15,14 @@ const licenses: Record<string, string> = {
   "CC0": "https://creativecommons.org/publicdomain/zero/1.0/",
 };
 const license = photo && licenses[photo.license];
-const derivedLabel = photo && !photo.original && photo.image?.endsWith(".svg")
+const renderedImage = photo?.image ?? `/profily/${id}.webp`;
+const derivedLabel = !photo || photo.original || renderedImage.endsWith(".svg")
   ? null
-  : logo || photo?.license === "Podmínky Evropského parlamentu"
-    ? "převod do WebP"
-    : "výřez";
+  : renderedImage.endsWith(".webp")
+    ? logo || photo.license === "Podmínky Evropského parlamentu"
+      ? "převod do WebP"
+      : "výřez a převod do WebP"
+    : logo ? null : "výřez";
 ---
 {photo && <figure class:list={["profile-image",{logo, full:photo.original || photo.license === "Podmínky Evropského parlamentu"}]}>
   <img src={photo.image ?? "/profily/"+id+".webp"} alt={photo.alt ?? (logo ? "Logo " : "Portrét · ")+name} width="180" height="180"/>

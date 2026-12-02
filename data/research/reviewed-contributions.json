@@ -971,6 +971,33 @@
         "locator": "Oddíl Dílčí dekriminalizace neplacení výživného"
       },
       "evidenceHash": "8a803f8095f36c8b2d21c32fe95fe967bbd7cc337b6456fa693469bd461c9bb6"
+    },
+    {
+      "id": "narodni-rozpoctova-rada-economic-2026",
+      "subject": "narodni-rozpoctova-rada",
+      "organization": "Národní rozpočtová rada",
+      "axis": "economic",
+      "score": 1,
+      "since": "2026-05-19",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "5dff97a",
+      "reviewedAt": "2026-12-02",
+      "reason": "Předseda Národní rozpočtové rady na jejím oficiálním webu navrhl návrat zdanění fyzických osob a rozpočtového určení daní do stavu před covidem. Jde o omezené zvýšení celkového zdanění, které podle metodiky odpovídá +1.",
+      "counterevidence": "Hampl současně připouští úpravu výdajů a podklad neobsahuje návrh na široké zvýšení daní i přerozdělování. Skóre proto není +2 a patří radě při institucionálním zastoupení, nikoli Hamplovi osobně.",
+      "evidence": {
+        "author": "Mojmír Hampl",
+        "date": "2026-05-19",
+        "url": "https://www.rozpoctovarada.cz/cro-plus-podcast-penize-a-vliv-hostem-m-hampl-stacilo-by-vratit-dane-do-stavu-pred-covidem-a-velka-cast-verejnych-financi-je-vyresena/",
+        "quote": "Museli bychom se vrátit z hlediska zdanění, v oblasti zdanění fyzických osob a v oblasti rozpočtového určení daní, před covid. A podstatná část problému by byla vyřešena.",
+        "locator": "Přepis odpovědi k návratu daní před covid"
+      },
+      "evidenceHash": "013fef085b8cd52b09ca682131bd1165ff9934bb5ed5a43a06e87b7e535710eb"
     }
   ],
   "appearances": [
@@ -2659,6 +2686,43 @@
       "revision": 1,
       "reviewedAt": "2026-12-02",
       "ruleVersion": "70cb93c",
+      "origin": "automated"
+    },
+    {
+      "recording": "https://www.mujrozhlas.cz/reci-penez/investicni-rozpocet-jedina-opravdova-investice-na-pristi-rok-jsou-dukovany-varuje-ekonom",
+      "date": "2026-09-24",
+      "person": "Mojmír Hampl",
+      "capacity": "institution",
+      "organization": "Národní rozpočtová rada",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "narodni-rozpoctova-rada-economic-2026",
+      "source": "https://plus.rozhlas.cz/investicni-rozpocet-jedina-opravdova-investice-na-pristi-rok-jsou-dukovany-9645237",
+      "quote": "I nás, kteří jsme ty diskuse sledovali, mírně překvapilo, jak moc je rozpočet expanzivní. V moderní historii České republiky to v nekrizových časech nemá srovnání.",
+      "reason": "Hampl jako předseda rady hodnotí návrh státního rozpočtu, deficit, investice a růst dluhu. Účast je pro ekonomickou osu relevantní a používá tehdy platný institucionální posudek rady +1; nejde o jeho osobní skóre.",
+      "author": "Mojmír Hampl",
+      "revision": 1,
+      "reviewedAt": "2026-12-02",
+      "ruleVersion": "5dff97a",
+      "origin": "automated"
+    },
+    {
+      "recording": "https://www.mujrozhlas.cz/reci-penez/investicni-rozpocet-jedina-opravdova-investice-na-pristi-rok-jsou-dukovany-varuje-ekonom",
+      "date": "2026-09-24",
+      "person": "Mojmír Hampl",
+      "capacity": "institution",
+      "organization": "Národní rozpočtová rada",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/investicni-rozpocet-jedina-opravdova-investice-na-pristi-rok-jsou-dukovany-9645237",
+      "scopeSource": "https://plus.rozhlas.cz/investicni-rozpocet-jedina-opravdova-investice-na-pristi-rok-jsou-dukovany-9645237",
+      "quote": "Všechny prostředky, které si stát půjčí, zvýší dluhovou kvótu. To, že nebudou vidět v hotovostním saldu, nic nemění na tom, že veřejný dluh bude narůstat.",
+      "reason": "Vydání se věnuje státnímu rozpočtu, deficitu, dluhu a investicím. Text nedokládá postoj rady ani Hampla k osobním svobodám, rovným právům nebo tradičním pravidlům soukromého života, proto se jeho podíl ve všech čtyřech doložených vysíláních vyjímá z kulturní osy.",
+      "author": "Mojmír Hampl",
+      "revision": 1,
+      "reviewedAt": "2026-12-02",
+      "ruleVersion": "5dff97a",
       "origin": "automated"
     }
   ]

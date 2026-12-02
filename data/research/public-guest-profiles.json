@@ -3176,5 +3176,42 @@
         }
       }
     ]
+  },
+  {
+    "id": "mojmir-hampl",
+    "name": "Mojmír Hampl",
+    "description": "Ekonom a předseda Národní rozpočtové rady. V Řečí peněz vystupoval za radu k návrhu státního rozpočtu, růstu dluhu a skutečnému rozsahu investičních výdajů.",
+    "appearances": [
+      {
+        "show": "Řečí peněz",
+        "date": "2026-09-24",
+        "topic": "Návrh státního rozpočtu na rok 2027 a růst veřejného dluhu",
+        "url": "https://plus.rozhlas.cz/investicni-rozpocet-jedina-opravdova-investice-na-pristi-rok-jsou-dukovany-9645237",
+        "archiveUrl": "https://www.mujrozhlas.cz/reci-penez/investicni-rozpocet-jedina-opravdova-investice-na-pristi-rok-jsou-dukovany-varuje-ekonom",
+        "institution": "narodni-rozpoctova-rada",
+        "affiliationRole": "Předseda",
+        "roleNote": "ČRo uvádí Mojmíra Hampla jako předsedu Národní rozpočtové rady a rada rozhovor převzala na svůj web. Václav Pešička je autor a moderátor, nikoli host. Program dokládá jednu premiéru a tři reprízy.",
+        "professionalSource": {
+          "label": "Národní rozpočtová rada – členové a funkční období",
+          "url": "https://www.rozpoctovarada.cz/nrr/clenove-nrr/"
+        },
+        "economic": "Pro tuto účast se používá institucionální skóre Národní rozpočtové rady +1, nikoli Hamplovo osobní skóre. Rada na svém webu zveřejnila jeho návrh vrátit vybrané daně do stavu před covidem; jde o omezené zvýšení celkového zdanění, ne o široké zvýšení daní i přerozdělování.",
+        "economicEvidence": {
+          "author": "Mojmír Hampl",
+          "date": "2026-05-19",
+          "locator": "Přepis odpovědi k návratu daní před covid",
+          "quote": "Museli bychom se vrátit z hlediska zdanění, v oblasti zdanění fyzických osob a v oblasti rozpočtového určení daní, před covid. A podstatná část problému by byla vyřešena.",
+          "url": "https://www.rozpoctovarada.cz/cro-plus-podcast-penize-a-vliv-hostem-m-hampl-stacilo-by-vratit-dane-do-stavu-pred-covidem-a-velka-cast-verejnych-financi-je-vyresena/"
+        },
+        "cultural": "Vydání se věnuje státnímu rozpočtu, deficitu, dluhu a investicím. Text nedokládá postoj rady ani Hampla k osobním svobodám, rovným právům nebo tradičním pravidlům soukromého života, proto je účast pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Mojmír Hampl",
+          "date": "2026-09-24",
+          "locator": "Odpověď k dopadu rozpočtových půjček na veřejný dluh",
+          "quote": "Všechny prostředky, které si stát půjčí, zvýší dluhovou kvótu. To, že nebudou vidět v hotovostním saldu, nic nemění na tom, že veřejný dluh bude narůstat.",
+          "url": "https://plus.rozhlas.cz/investicni-rozpocet-jedina-opravdova-investice-na-pristi-rok-jsou-dukovany-9645237"
+        }
+      }
+    ]
   }
 ]

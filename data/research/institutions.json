@@ -1800,5 +1800,36 @@
         "url": "https://plus.rozhlas.cz/je-ai-pro-lidstvo-bezpecna-ano-ale-venujme-se-rizikum-zni-z-microsoftu-holy-9640855"
       }
     ]
+  },
+  {
+    "id": "narodni-rozpoctova-rada",
+    "name": "Národní rozpočtová rada",
+    "kind": "Nezávislý odborný orgán",
+    "description": "Nezávislý orgán zřízený zákonem k hodnocení rozpočtových pravidel, dluhu a dlouhodobé udržitelnosti veřejných financí. V Řečí peněz ji zastupoval předseda Mojmír Hampl.",
+    "about": "https://www.rozpoctovarada.cz/nrr/o-nrr/",
+    "finding": "Rada zveřejnila Hamplův návrh vrátit zdanění fyzických osob a rozpočtové určení daní do stavu před covidem. Podle metodiky jde o omezené zvýšení celkového zdanění (+1); podklad neprokazuje široké zvýšení daní i přerozdělování (+2).",
+    "publication": "https://www.rozpoctovarada.cz/cro-plus-podcast-penize-a-vliv-hostem-m-hampl-stacilo-by-vratit-dane-do-stavu-pred-covidem-a-velka-cast-verejnych-financi-je-vyresena/",
+    "example": {
+      "date": "2026-09-24",
+      "show": "Řečí peněz",
+      "topic": "Návrh státního rozpočtu na rok 2027 a růst veřejného dluhu",
+      "url": "https://plus.rozhlas.cz/investicni-rozpocet-jedina-opravdova-investice-na-pristi-rok-jsou-dukovany-9645237"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-05-19",
+        "reason": "Předseda rady na jejím oficiálním webu navrhl návrat zdanění fyzických osob a rozpočtového určení daní do stavu před covidem. Jde o omezené zvýšení celkového zdanění odpovídající +1. Současně mluví o úpravě výdajů a nedokládá široké zvýšení daní i přerozdělování, proto se nepoužije +2.",
+        "document": "ČRo Plus / Peníze a vliv – přepis odpovědi Mojmíra Hampla zveřejněný NRR",
+        "url": "https://www.rozpoctovarada.cz/cro-plus-podcast-penize-a-vliv-hostem-m-hampl-stacilo-by-vratit-dane-do-stavu-pred-covidem-a-velka-cast-verejnych-financi-je-vyresena/"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-09-24",
+        "reason": "Doložené vydání řeší rozpočet, deficit, investice a růst veřejného dluhu. Neobsahuje návrh k osobním svobodám, rovným právům ani pravidlům soukromého života, proto kulturní skóre chybí a účast je mimo rozsah osy.",
+        "document": "Řečí peněz – text vydání o návrhu státního rozpočtu",
+        "url": "https://plus.rozhlas.cz/investicni-rozpocet-jedina-opravdova-investice-na-pristi-rok-jsou-dukovany-9645237"
+      }
+    ]
   }
 ]

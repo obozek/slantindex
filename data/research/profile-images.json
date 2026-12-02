@@ -421,5 +421,20 @@
     "credit": "Ondřej Chalupa",
     "license": "CC BY-SA 4.0",
     "alt": "Zdena Kašparová"
+  },
+  "mojmir-hampl": {
+    "source": "https://commons.wikimedia.org/wiki/File:Mojm%C3%ADr_Hampl.jpg",
+    "credit": "Draceane",
+    "license": "CC BY-SA 4.0",
+    "image": "/profily/mojmir-hampl.jpg",
+    "alt": "Mojmír Hampl během přednášky v roce 2015"
+  },
+  "narodni-rozpoctova-rada": {
+    "source": "https://www.rozpoctovarada.cz/kontakty/",
+    "credit": "Národní rozpočtová rada",
+    "license": "Oficiální mediální podklad NRR",
+    "image": "/profily/narodni-rozpoctova-rada.png",
+    "retrievalSource": "https://www.rozpoctovarada.cz/ke-stazeni/logo-nrr/",
+    "alt": "Logo Národní rozpočtové rady"
   }
 }

@@ -1,0 +1,44 @@
+[
+  {
+    "show": "Řečí peněz",
+    "date": "2026-09-24",
+    "topic": "Návrh státního rozpočtu na rok 2027 a růst veřejného dluhu",
+    "source": "https://www.mujrozhlas.cz/reci-penez/investicni-rozpocet-jedina-opravdova-investice-na-pristi-rok-jsou-dukovany-varuje-ekonom",
+    "organizations": [
+      "Národní rozpočtová rada"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/investicni-rozpocet-jedina-opravdova-investice-na-pristi-rok-jsou-dukovany-9645237",
+    "guestCredits": [
+      {
+        "name": "Mojmír Hampl",
+        "capacity": "předseda Národní rozpočtové rady"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21258686,
+        "start": "2026-09-24T11:05:02+02:00",
+        "end": "2026-09-24T11:29:56+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21258735,
+        "start": "2026-09-24T20:34:03+02:00",
+        "end": "2026-09-24T20:58:57+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21258924,
+        "start": "2026-09-26T16:33:51+02:00",
+        "end": "2026-09-26T16:58:45+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21258951,
+        "start": "2026-09-27T00:34:34+02:00",
+        "end": "2026-09-27T00:59:28+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]

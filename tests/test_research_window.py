@@ -751,6 +751,72 @@ class ResearchWindowTests(unittest.TestCase):
                     "kanarci-v-siti"):
             self.assertNotIn(key, images)
 
+    def test_september_budget_repeat_applies_nrr_score_and_excludes_cultural_axis(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/reci-penez/"
+                     "investicni-rozpocet-jedina-opravdova-investice-na-pristi-rok-jsou-"
+                     "dukovany-varuje-ekonom")
+        episode = json.loads((source / "broadcasts" / "2026-09-27.json").read_text())[0]
+        self.assertEqual((episode["date"], episode["source"]), ("2026-09-24", recording))
+        self.assertEqual(episode["organizations"], ["Národní rozpočtová rada"])
+        self.assertEqual(episode["guestCredits"], [
+            {"name": "Mojmír Hampl", "capacity": "předseda Národní rozpočtové rady"}
+        ])
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]], [
+            (21258686, False), (21258735, True), (21258924, True), (21258951, True),
+        ])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        assessment = next(item for item in reviewed["assessments"]
+                          if item["id"] == "narodni-rozpoctova-rada-economic-2026")
+        self.assertEqual((assessment["subject"], assessment["axis"], assessment["score"],
+                          assessment["decision"], assessment["status"]),
+                         ("narodni-rozpoctova-rada", "economic", 1,
+                          "approved", "scored"))
+        self.assertIn("před covid", assessment["evidence"]["quote"])
+        self.assertIn("není +2", assessment["counterevidence"])
+
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] == recording]
+        self.assertEqual({(item["axis"], item["status"], item["assessment"])
+                          for item in decisions}, {
+            ("economic", "relevant", "narodni-rozpoctova-rada-economic-2026"),
+            ("cultural", "excluded", None),
+        })
+        self.assertEqual({(item["capacity"], item["organization"])
+                          for item in decisions}, {
+            ("institution", "Národní rozpočtová rada"),
+        })
+        for item in decisions:
+            self.assertNotIn("creditMethod", item)
+            self.assertNotIn("participantCount", item)
+        cultural = next(item for item in decisions if item["axis"] == "cultural")
+        self.assertEqual(cultural["source"], cultural["scopeSource"])
+        self.assertIn("čtyřech doložených vysíláních", cultural["reason"])
+
+        profiles = json.loads((source / "public-guest-profiles.json").read_text())
+        profile = next(item for item in profiles if item["id"] == "mojmir-hampl")
+        self.assertEqual(profile["appearances"][0]["institution"],
+                         "narodni-rozpoctova-rada")
+        self.assertIn("nikoli Hamplovo osobní skóre",
+                      profile["appearances"][0]["economic"])
+        self.assertIn("tři reprízy", profile["appearances"][0]["roleNote"])
+
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        affiliation = next(item for item in affiliations if item["guest"] == "mojmir-hampl")
+        self.assertEqual((affiliation["institution"], affiliation["role"]),
+                         ("narodni-rozpoctova-rada", "Předseda"))
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        self.assertEqual(credits[episode["creditSource"]]["presenter"], "Václav Pešička")
+
+        images = json.loads((source / "profile-images.json").read_text())
+        self.assertEqual(images["mojmir-hampl"]["license"], "CC BY-SA 4.0")
+        self.assertEqual(images["narodni-rozpoctova-rada"]["license"],
+                         "Oficiální mediální podklad NRR")
+        for key in ("mojmir-hampl", "narodni-rozpoctova-rada"):
+            self.assertTrue((ROOT / "site/public" /
+                             images[key]["image"].lstrip("/")).is_file())
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.
