@@ -99,6 +99,39 @@ class ResearchWindowTests(unittest.TestCase):
                        if any(appearance.get("archiveUrl") == recording for appearance in profile["appearances"])}
         self.assertEqual(represented, expected)
 
+    def test_prague_toll_interview_applies_stan_economic_score(self):
+        source = ROOT / "data/research"
+        recording = "https://www.mujrozhlas.cz/rapi/view/episode/64b00e0e-74fe-39ee-92fe-42b361b4b450"
+        broadcasts = json.loads((source / "broadcasts" / "2026-10-29_2026-11-27_extended.json").read_text())
+        episode = next(item for item in broadcasts if item["source"] == recording)
+        self.assertEqual(episode["guestCredits"], [
+            {"name": "Petr Hlaváček", "capacity": "nastupující primátor Prahy za STAN"}
+        ])
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]],
+                         [(21383541, False), (21383568, True)])
+
+        reviews = json.loads((source / "reviewed-contributions.json").read_text())["appearances"]
+        decisions = sorted((item for item in reviews if item["recording"] == recording),
+                           key=lambda item: item["axis"])
+        self.assertEqual([(item["axis"], item["status"], item["assessment"])
+                          for item in decisions],
+                         [("cultural", "excluded", None),
+                          ("economic", "relevant", "stan-economic-2025")])
+        self.assertNotIn("creditMethod", decisions[0])
+        self.assertNotIn("participantCount", decisions[0])
+        self.assertEqual(decisions[0]["source"], decisions[0]["scopeSource"])
+
+        profiles = json.loads((source / "public-guest-profiles.json").read_text())
+        profile = next(item for item in profiles if item["name"] == "Petr Hlaváček")
+        appearance = next(item for item in profile["appearances"] if item["archiveUrl"] == recording)
+        self.assertEqual(appearance["institution"], "stan")
+        self.assertIn("nikoli host", appearance["roleNote"])
+
+        pictures = json.loads((source / "profile-images.json").read_text())
+        portrait = pictures["petr-hlavacek"]
+        self.assertEqual(portrait["license"], "CC BY-SA 4.0")
+        self.assertTrue((ROOT / "site/public" / portrait["image"].lstrip("/")).is_file())
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.

@@ -39,11 +39,11 @@ class PublicVerificationTests(unittest.TestCase):
     def test_institution_decision_replays_from_published_guest_credits(self):
         data = deepcopy(self.observed)
         axes = data["views"]["prehled"]["filters"]["externi"]["summary"]["axes"]
-        self.assertEqual(axes["economic"]["time"]["bins"]["1"], 116 * 60)
+        self.assertEqual(axes["economic"]["time"]["bins"]["1"], 166 * 60)
         self.assertEqual(axes["economic"]["time"]["bins"]["-1"], 375 * 60)
         self.assertEqual(axes["economic"]["time"]["bins"]["-2"], 39 * 60)
-        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredMinutes"], 530)
-        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredGuests"], 11)
+        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredMinutes"], 580)
+        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredGuests"], 12)
         self.assertEqual(axes["cultural"]["time"]["bins"]["1"], 130.5 * 60)
         self.assertEqual(axes["cultural"]["time"]["bins"]["-1"], 77 * 60)
         self.assertEqual(axes["cultural"]["time"]["bins"]["2"], 39 * 60)
@@ -54,7 +54,7 @@ class PublicVerificationTests(unittest.TestCase):
         self.assertEqual((kdu["status"], kdu["score"]), ("insufficient", None))
         ods = next(d for d in data["researchWindow"]["decisions"] if d["person"] == "Renáta Zajíčková")
         self.assertEqual((ods["creditMethod"], ods["participantCount"]), ("equal-share", 2))
-        self.assertEqual(axes["cultural"]["time"]["excluded"], 490 * 60)
+        self.assertEqual(axes["cultural"]["time"]["excluded"], 540 * 60)
         self.assertEqual(axes["economic"]["time"]["excluded"], 259 * 60)
         self.assertEqual(axes["economic"]["time"]["missing"]["insufficient"], 141 * 60)
         verify(data)

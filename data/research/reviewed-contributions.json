@@ -1245,6 +1245,43 @@
       "reviewedAt": "2026-12-02",
       "ruleVersion": "0993979",
       "origin": "automated"
+    },
+    {
+      "recording": "https://www.mujrozhlas.cz/rapi/view/episode/64b00e0e-74fe-39ee-92fe-42b361b4b450",
+      "date": "2026-11-23",
+      "person": "Petr Hlaváček",
+      "capacity": "politician",
+      "organization": "STAN",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "stan-economic-2025",
+      "source": "https://radiozurnal.rozhlas.cz/myto-v-praze-mestu-pribyva-10-tisic-obyvatel-rocne-bude-potreba-moderovat-9658466",
+      "quote": "Praha dneska dotuje veřejnou dopravu zhruba 25 miliardami, navýšení ceny je adekvátní inflaci od doby zlevnění.",
+      "reason": "Rozhovor výslovně řeší výši městské dotace MHD, zvýšení jízdného, parkovného a zavedení mýta. ČRo uvádí Hlaváčka jako nastupujícího primátora za STAN; pro ekonomickou osu se použije tehdy platný posudek hnutí, nikoli jeho osobní skóre.",
+      "author": "Petr Hlaváček",
+      "revision": 1,
+      "reviewedAt": "2026-12-02",
+      "ruleVersion": "0993979",
+      "origin": "automated"
+    },
+    {
+      "recording": "https://www.mujrozhlas.cz/rapi/view/episode/64b00e0e-74fe-39ee-92fe-42b361b4b450",
+      "date": "2026-11-23",
+      "person": "Petr Hlaváček",
+      "capacity": "politician",
+      "organization": "STAN",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/myto-v-praze-mestu-pribyva-10-tisic-obyvatel-rocne-bude-potreba-moderovat-9658466",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/myto-v-praze-mestu-pribyva-10-tisic-obyvatel-rocne-bude-potreba-moderovat-9658466",
+      "quote": "Jak chce nové vedení hlavního města navýšit kapacity středních škol? Má v plánu vypsat výběrové řízení na šéfa městské firmy Pražské služby? A bude zdražovat MHD?",
+      "reason": "Celé vydání se týká městské dopravy, parkovného, brownfieldů, školských kapacit a správy městských firem. Text nedokládá postoj k osobním svobodám, rovným právům ani tradičním společenským pravidlům, proto tato účast do kulturní osy nepatří.",
+      "author": "Vladimír Kroc, krt",
+      "revision": 1,
+      "reviewedAt": "2026-12-02",
+      "ruleVersion": "0993979",
+      "origin": "automated"
     }
   ]
 }

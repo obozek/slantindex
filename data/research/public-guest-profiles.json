@@ -1938,6 +1938,43 @@
     }
   },
   {
+    "id": "petr-hlavacek",
+    "name": "Petr Hlaváček",
+    "description": "Primátor hlavního města Prahy za STAN, architekt a urbanista. V Dvaceti minutách Radiožurnálu vysvětloval návrh městského mýta, změny parkovného a zdražení MHD.",
+    "appearances": [
+      {
+        "date": "2026-11-23",
+        "show": "Dvacet minut Radiožurnálu",
+        "topic": "Mýtné a regulace dopravy v Praze",
+        "url": "https://radiozurnal.rozhlas.cz/myto-v-praze-mestu-pribyva-10-tisic-obyvatel-rocne-bude-potreba-moderovat-9658466",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/64b00e0e-74fe-39ee-92fe-42b361b4b450",
+        "institution": "stan",
+        "affiliationRole": "Primátor Prahy za",
+        "roleNote": "ČRo uvádí Petra Hlaváčka jako jediného hosta a nastupujícího primátora za STAN. Vladimír Kroc je autor a moderátor vydání, nikoli host.",
+        "professionalSource": {
+          "label": "Profil primátora a jeho funkce na webu STAN",
+          "url": "https://www.starostove.cz/persons/petr-hlavacek"
+        },
+        "economic": "Hlaváček popisuje zvýšení jízdného, výši městské dotace veřejné dopravě a cenovou regulaci vjezdu a parkování. Pro výpočet platí schválené ekonomické skóre STAN +1; nejde o jeho osobní skóre.",
+        "economicEvidence": {
+          "author": "Petr Hlaváček",
+          "date": "2026-11-23",
+          "locator": "Oddíl Mýto v Praze?, odpověď ke zdražení MHD",
+          "quote": "Praha dneska dotuje veřejnou dopravu zhruba 25 miliardami, navýšení ceny je adekvátní inflaci od doby zlevnění.",
+          "url": "https://radiozurnal.rozhlas.cz/myto-v-praze-mestu-pribyva-10-tisic-obyvatel-rocne-bude-potreba-moderovat-9658466"
+        },
+        "cultural": "Rozhovor se týká městské dopravy, parkovného, brownfieldů, školských kapacit a správy městských firem. Text nedokládá Hlaváčkův postoj k osobním svobodám, rovným právům ani tradičním společenským pravidlům; účast je proto mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Vladimír Kroc, krt",
+          "date": "2026-11-23",
+          "locator": "Anotace vydání",
+          "quote": "Jak chce nové vedení hlavního města navýšit kapacity středních škol? Má v plánu vypsat výběrové řízení na šéfa městské firmy Pražské služby? A bude zdražovat MHD?",
+          "url": "https://radiozurnal.rozhlas.cz/myto-v-praze-mestu-pribyva-10-tisic-obyvatel-rocne-bude-potreba-moderovat-9658466"
+        }
+      }
+    ]
+  },
+  {
     "id": "petr-knap",
     "name": "Petr Knap",
     "description": "Strategický poradce v automobilovém průmyslu. V Hlavních zprávách mluvil o normě Euro 7 a cenách energií pro výrobce.",

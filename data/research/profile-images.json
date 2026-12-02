@@ -229,6 +229,14 @@
     "credit": "Aktron / Wikimedia Commons",
     "license": "CC BY-SA 4.0"
   },
+  "petr-hlavacek": {
+    "source": "https://commons.wikimedia.org/wiki/File:Petr_Hlav%C3%A1%C4%8Dek_2022.jpg",
+    "credit": "David Sedlecký",
+    "license": "CC BY-SA 4.0",
+    "image": "/profily/petr-hlavacek.webp",
+    "original": true,
+    "alt": "Petr Hlaváček v roce 2022"
+  },
   "petr-mach": {
     "source": "https://commons.wikimedia.org/wiki/File:Petr_Mach.jpg",
     "license": "CC BY 3.0",
