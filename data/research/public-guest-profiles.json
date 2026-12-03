@@ -3616,5 +3616,84 @@
         }
       }
     ]
+  },
+  {
+    "id": "jorg-nurnberger",
+    "name": "Jörg Nürnberger",
+    "description": "Německý právník a bývalý poslanec Bundestagu za SPD. V Pro a proti podmínil případný zákaz AfD splněním ústavních kritérií a dostatkem důkazů.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-18",
+        "topic": "Ústavní zákaz AfD a politická soutěž v Německu",
+        "url": "https://plus.rozhlas.cz/vetsinu-kriterii-pro-zakaz-afd-splnuje-rika-nurnberger-schuster-tak-silnou-9643945",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/vetsinu-kriterii-pro-zakaz-afd-splnuje-rika-nurnberger-schuster-tak-silnou-stranu-zakazat",
+        "institution": "spd-deutschland",
+        "affiliationRole": "Bývalý poslanec Bundestagu za SPD (2021–2025)",
+        "roleNote": "ČRo uvádí Jörga Nürnbergera jako hosta a bývalého poslance sociální demokracie v Bundestagu. Robert Schuster je druhý host. Lucie Vopálenská je moderátorka a autorka, aha spoluautor textu. Bývalý mandát dokládá politickou příslušnost, nikoli zastupování SPD v tomto vydání; používá se proto osobní posudek. Program dokládá jednu premiéru a dvě reprízy.",
+        "professionalSource": {
+          "label": "Německý Bundestag – archivovaný profil poslance",
+          "url": "https://www.bundestag.de/webarchiv/abgeordnete/biografien20/N/nuernberger_joerg-860288"
+        },
+        "economic": "Vydání se věnuje ústavním podmínkám zákazu politické strany, politické soutěži a demokratickým rizikům. Text nedokládá Nürnbergerův návrh celkového směru daní, veřejných výdajů ani přerozdělování, proto je jeho podíl pro ekonomickou osu mimo rozsah.",
+        "economicEvidence": {
+          "author": "Jörg Nürnberger",
+          "date": "2026-09-18",
+          "locator": "Odpověď k podmínkám návrhu na zákaz AfD",
+          "quote": "Právě proto by se mělo velice pečlivě zvažovat, v jakém okamžiku a na jakém základě, podle jakých materiálů podat návrh na ústavní soud.",
+          "url": "https://plus.rozhlas.cz/vetsinu-kriterii-pro-zakaz-afd-splnuje-rika-nurnberger-schuster-tak-silnou-9643945"
+        },
+        "cultural": "Nürnberger připouští zákaz strany jen po splnění ústavních kritérií, při dostatku důkazů a po rozhodnutí ústavního soudu. Současně varuje před politickými následky neúspěšného návrhu. Jde o doloženou střední pozici mezi volnou politickou soutěží a jejím omezením, proto osobní kulturní skóre činí 0. Podklad nedokládá obecné omezování politických práv pro −1 ani rozšíření práv pro +1.",
+        "culturalEvidence": {
+          "author": "Jörg Nürnberger",
+          "date": "2026-09-18",
+          "locator": "Úvodní odpověď a závěr k ústavním kritériím zákazu",
+          "quote": "Pokud jsou dané všechny předpoklady, které stanoví ústava a příslušný zákon, jsou dané i potřebné důkazy, aby byla možnost přesvědčit ústavní soud, aby řízení vedlo k pozitivnímu konci neboli k zákazu, tak já se domnívám, že je to dokonce povinnost těch orgánů, které mohou zahájit řízení, s tím začít.",
+          "url": "https://plus.rozhlas.cz/vetsinu-kriterii-pro-zakaz-afd-splnuje-rika-nurnberger-schuster-tak-silnou-9643945"
+        }
+      }
+    ]
+  },
+  {
+    "id": "robert-schuster",
+    "name": "Robert Schuster",
+    "description": "Germanista, novinář a editor deníku Právo. V Pro a proti odmítl zákaz AfD kvůli dopadům na politickou soutěž a její voliče, ale ponechal rozhodnutí na ústavním soudu.",
+    "portraitNote": {
+      "text": "ČRo zveřejnil fotografii hosta, ale oprávnění k jejímu převzetí není doloženo; profil proto fotografii nekopíruje.",
+      "url": "https://www.mujrozhlas.cz/pro-proti/vetsinu-kriterii-pro-zakaz-afd-splnuje-rika-nurnberger-schuster-tak-silnou-stranu-zakazat",
+      "label": "ČRo – stránka vydání s fotografickým kreditem"
+    },
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-18",
+        "topic": "Ústavní zákaz AfD a politická soutěž v Německu",
+        "url": "https://plus.rozhlas.cz/vetsinu-kriterii-pro-zakaz-afd-splnuje-rika-nurnberger-schuster-tak-silnou-9643945",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/vetsinu-kriterii-pro-zakaz-afd-splnuje-rika-nurnberger-schuster-tak-silnou-stranu-zakazat",
+        "institution": "pravo",
+        "affiliationRole": "Editor deníku Právo",
+        "roleNote": "ČRo uvádí Roberta Schustera jako hosta, germanistu a editora deníku Právo. Jörg Nürnberger je druhý host. Lucie Vopálenská je moderátorka a autorka, aha spoluautor textu. Profesní titul dokládá příslušnost k redakci, nikoli vystoupení jménem deníku; používá se proto osobní posudek. Program dokládá jednu premiéru a dvě reprízy.",
+        "professionalSource": {
+          "label": "MDR – profesní profil Roberta Schustera",
+          "url": "https://www.mdr.de/nachrichten/welt/osteuropa/ostblogger/autor-robert-schuster-100.html"
+        },
+        "economic": "Vydání se věnuje zákazu politické strany, politické soutěži a důvěře v ústavní soud. Text nedokládá Schusterův návrh celkového směru daní, veřejných výdajů ani přerozdělování, proto je jeho podíl pro ekonomickou osu mimo rozsah.",
+        "economicEvidence": {
+          "author": "Robert Schuster",
+          "date": "2026-09-18",
+          "locator": "Odpověď k dopadům zákazu na politický systém",
+          "quote": "Zákaz této nebo jakékoliv strany považuji za nukleární opci, krajní postup, jako kdybyste použili atomovou bombu s nedozírnými následky pro politický systém země.",
+          "url": "https://plus.rozhlas.cz/vetsinu-kriterii-pro-zakaz-afd-splnuje-rika-nurnberger-schuster-tak-silnou-9643945"
+        },
+        "cultural": "Schuster odmítá zákaz kvůli vyloučení milionů voličů z politického diskurzu, současně však připouští podání návrhu a podrobné posouzení ústavním soudem. Hájí existující politickou soutěž bez návrhu rozšířit či obecně omezit práva, proto osobní kulturní skóre činí 0. Podklad nedokládá široké rozšíření práv pro +1 ani tradiční omezení pro −1.",
+        "culturalEvidence": {
+          "author": "Robert Schuster",
+          "date": "2026-09-18",
+          "locator": "Oddíl Je dost důkazů?, dopad zákazu na voliče",
+          "quote": "Zároveň se budou cítit vyloučeni z jakéhokoliv politického diskurzu. To je to, co jsem naznačoval – u nás po roce 1945, to ještě nevládli komunisté, byla část společnosti vyloučena z politického diskurzu. Ten diskurz se tím zúžil.",
+          "url": "https://plus.rozhlas.cz/vetsinu-kriterii-pro-zakaz-afd-splnuje-rika-nurnberger-schuster-tak-silnou-9643945"
+        }
+      }
+    ]
   }
 ]

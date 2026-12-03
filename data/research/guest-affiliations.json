@@ -182,5 +182,21 @@
     "checked": "2026-12-03",
     "source": "https://fph.vse.cz/aktuality/novy-dil-podcastu-ze-zivota-fph-s-janem-bittnerem/",
     "label": "Fakulta podnikohospodářská VŠE – profesní profil"
+  },
+  {
+    "guest": "jorg-nurnberger",
+    "institution": "spd-deutschland",
+    "role": "Bývalý poslanec Bundestagu za SPD (2021–2025)",
+    "checked": "2026-12-03",
+    "source": "https://www.bundestag.de/webarchiv/abgeordnete/biografien20/N/nuernberger_joerg-860288",
+    "label": "Německý Bundestag – archivovaný profil poslance"
+  },
+  {
+    "guest": "robert-schuster",
+    "institution": "pravo",
+    "role": "Editor deníku Právo",
+    "checked": "2026-12-03",
+    "source": "https://plus.rozhlas.cz/vetsinu-kriterii-pro-zakaz-afd-splnuje-rika-nurnberger-schuster-tak-silnou-9643945",
+    "label": "ČRo Plus – představení hosta v Pro a proti"
   }
 ]

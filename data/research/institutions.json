@@ -1955,5 +1955,67 @@
         "url": "https://plus.rozhlas.cz/bittner-ridime-stat-jako-jzd-hlavne-jadro-zbrane-dalnice-stat-ma-ale-pecovat-o-9643620"
       }
     ]
+  },
+  {
+    "id": "spd-deutschland",
+    "name": "Sozialdemokratische Partei Deutschlands (SPD)",
+    "kind": "Německá politická strana",
+    "description": "Německá sociálnědemokratická strana. Jörg Nürnberger za ni zasedal v Bundestagu v období 2021–2025; vydání Pro a proti jej představuje jako bývalého poslance, ne jako mluvčího strany.",
+    "about": "https://www.spd.de/ueber-uns",
+    "finding": "Oficiální profil strany uvádí svobodu, spravedlnost a solidaritu jako její základní hodnoty. Tyto obecné hodnoty samy neurčují směr celkových daní ani konkrétní rozšíření či omezení práv. V doloženém vydání proto platí osobní posudek hosta, ne institucionální skóre SPD.",
+    "publication": "https://www.spd.de/grundsatzprogramm",
+    "example": {
+      "date": "2026-09-18",
+      "show": "Pro a proti",
+      "topic": "Ústavní zákaz AfD a politická soutěž v Německu",
+      "url": "https://plus.rozhlas.cz/vetsinu-kriterii-pro-zakaz-afd-splnuje-rika-nurnberger-schuster-tak-silnou-9643945"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-09-18",
+        "reason": "Oficiální přehled hodnot SPD neobsahuje vyčíslený návrh celkového směru daní, veřejných výdajů ani přerozdělování. Nürnberger navíc v debatě vystupuje jako bývalý poslanec, nikoli za stranu, proto ekonomické skóre instituce chybí a nepřenáší se.",
+        "document": "SPD.de – O nás; ČRo Plus – představení hosta",
+        "url": "https://www.spd.de/ueber-uns"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-09-18",
+        "reason": "Obecná zmínka o svobodě, spravedlnosti a solidaritě nestačí k určení kulturního skóre bez konkrétního návrhu práv či závazných pravidel. V debatě SPD nikdo nezastupuje; používá se osobní posudek Nürnbergera.",
+        "document": "SPD.de – O nás; ČRo Plus – představení hosta",
+        "url": "https://www.spd.de/ueber-uns"
+      }
+    ]
+  },
+  {
+    "id": "pravo",
+    "name": "Právo",
+    "kind": "Český deník",
+    "description": "Český deník vydávaný společností Borgis. Věnuje se domácímu i zahraničnímu zpravodajství, ekonomice, kultuře, sportu, komentářům a analýzám.",
+    "about": "https://www.pravo.cz/o-nas/",
+    "finding": "ČRo uvádí Roberta Schustera jako editora deníku, nikoli jako jeho mluvčího. Veřejný popis redakce neobsahuje institucionální návrh k celkovým daním ani konkrétní politiku osobních práv. Institucionální skóre proto na žádné ose nevzniká. Logo se nezveřejňuje, dokud nebude doloženo oprávnění k jeho převzetí.",
+    "publication": "https://www.novinky.cz/p/tiraz",
+    "example": {
+      "date": "2026-09-18",
+      "show": "Pro a proti",
+      "topic": "Ústavní zákaz AfD a politická soutěž v Německu",
+      "url": "https://plus.rozhlas.cz/vetsinu-kriterii-pro-zakaz-afd-splnuje-rika-nurnberger-schuster-tak-silnou-9643945"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-09-18",
+        "reason": "Veřejný popis deníku vymezuje redakční oblasti, ale neobsahuje návrh celkového směru daní, veřejných výdajů ani přerozdělování. Profesní titul hosta navíc nedokládá zastupování redakce, proto ekonomické skóre chybí.",
+        "document": "Deník Právo – O nás; ČRo Plus – představení hosta",
+        "url": "https://www.pravo.cz/o-nas/"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-09-18",
+        "reason": "Veřejný popis deníku neobsahuje institucionální návrh rozšířit či omezit konkrétní právo, osobní volbu nebo závazné pravidlo. Schuster vystupuje osobně, proto kulturní skóre redakce chybí.",
+        "document": "Deník Právo – O nás; ČRo Plus – představení hosta",
+        "url": "https://www.pravo.cz/o-nas/"
+      }
+    ]
   }
 ]

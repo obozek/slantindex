@@ -1377,6 +1377,82 @@ class ResearchWindowTests(unittest.TestCase):
                                2 / 3)
         self.assertEqual(summary["axes"]["cultural"]["time"]["excluded"], 1800)
 
+    def test_september_afd_debate_scores_personal_middle_positions(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/pro-proti/"
+                     "vetsinu-kriterii-pro-zakaz-afd-splnuje-rika-nurnberger-"
+                     "schuster-tak-silnou-stranu-zakazat")
+        episode = json.loads((source / "broadcasts" / "2026-09-18.json").read_text())[0]
+        self.assertEqual((episode["date"], episode["organizations"]),
+                         ("2026-09-18", []))
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]], [
+            (21258049, False), (21258079, True), (21258113, True),
+        ])
+        self.assertEqual([item["name"] for item in episode["guestCredits"]], [
+            "Jörg Nürnberger", "Robert Schuster",
+        ])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        assessments = {item["id"]: item for item in reviewed["assessments"]}
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] == recording]
+        self.assertEqual({(item["person"], item["axis"], item["status"],
+                           item["assessment"]) for item in decisions}, {
+            ("Jörg Nürnberger", "economic", "excluded", None),
+            ("Jörg Nürnberger", "cultural", "relevant",
+             "jorg-nurnberger-cultural-2026"),
+            ("Robert Schuster", "economic", "excluded", None),
+            ("Robert Schuster", "cultural", "relevant",
+             "robert-schuster-cultural-2026"),
+        })
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in decisions}, {("equal-share", 2)})
+        self.assertTrue(all(item["capacity"] == "independent" and
+                            item["organization"] is None for item in decisions))
+        for assessment_id in ("jorg-nurnberger-cultural-2026",
+                              "robert-schuster-cultural-2026"):
+            assessment = assessments[assessment_id]
+            self.assertEqual((assessment["status"], assessment["score"],
+                              assessment["decision"], assessment["publishable"]),
+                             ("scored", 0, "approved", True))
+            self.assertIn("ústav", assessment["counterevidence"].lower())
+        self.assertEqual(assessments["jorg-nurnberger-cultural-2026"]
+                         ["evidenceHash"],
+                         "06249d7d9a136669c3ea169cb33e8c6bbcb6e91f75fdece84e402148d9a5e1eb")
+        self.assertEqual(assessments["robert-schuster-cultural-2026"]
+                         ["evidenceHash"],
+                         "0a68da4b7de0f4aa00e7d3b327242a6e3aadcd59602cdb2dfef4c15c156ebc28")
+
+        profiles = {item["id"]: item for item in
+                    json.loads((source / "public-guest-profiles.json").read_text())}
+        for key in ("jorg-nurnberger", "robert-schuster"):
+            appearance = next(item for item in profiles[key]["appearances"]
+                              if item.get("archiveUrl") == recording)
+            self.assertIn("nikoli", appearance["roleNote"])
+        self.assertIn("oprávnění", profiles["robert-schuster"]["portraitNote"]["text"])
+
+        institutions = {item["id"]: item for item in
+                        json.loads((source / "institutions.json").read_text())}
+        self.assertEqual({item["axis"] for item in
+                          institutions["spd-deutschland"]["axisNotes"]},
+                         {"economic", "cultural"})
+        self.assertEqual({item["axis"] for item in
+                          institutions["pravo"]["axisNotes"]},
+                         {"economic", "cultural"})
+        self.assertIn("Logo se nezveřejňuje", institutions["pravo"]["finding"])
+
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        self.assertEqual(credits[episode["creditSource"]]["presenter"],
+                         "Lucie Vopálenská")
+        self.assertEqual(credits[episode["creditSource"]]["byline"],
+                         ["Lucie Vopálenská", "aha"])
+        images = json.loads((source / "profile-images.json").read_text())
+        self.assertEqual(images["jorg-nurnberger"]["license"], "CC BY 4.0")
+        self.assertEqual(images["spd-deutschland"]["license"], "Public domain")
+        for key in ("jorg-nurnberger", "spd-deutschland"):
+            self.assertTrue((ROOT / "site/public" /
+                             images[key]["image"].lstrip("/")).is_file())
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.

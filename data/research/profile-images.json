@@ -514,5 +514,19 @@
     "license": "CC BY-SA 4.0",
     "image": "/profily/apolena-rychlikova.webp",
     "alt": "Apolena Rychlíková v roce 2023"
+  },
+  "jorg-nurnberger": {
+    "source": "https://commons.wikimedia.org/wiki/File:J%C3%B6rg_N%C3%BCrnberger_(2021).jpg",
+    "credit": "photothek.net",
+    "license": "CC BY 4.0",
+    "image": "/profily/jorg-nurnberger.webp",
+    "alt": "Jörg Nürnberger v roce 2021"
+  },
+  "spd-deutschland": {
+    "source": "https://commons.wikimedia.org/wiki/File:Sozialdemokratische_Partei_Deutschlands%2C_Logo_um_2000.svg",
+    "credit": "Sozialdemokratische Partei Deutschlands",
+    "license": "Public domain",
+    "image": "/profily/spd-deutschland.svg",
+    "alt": "Logo německé SPD"
   }
 }

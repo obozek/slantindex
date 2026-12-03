@@ -501,5 +501,14 @@
       "ert"
     ],
     "bylineSource": "https://plus.rozhlas.cz/bittner-ridime-stat-jako-jzd-hlavne-jadro-zbrane-dalnice-stat-ma-ale-pecovat-o-9643620"
+  },
+  "https://plus.rozhlas.cz/vetsinu-kriterii-pro-zakaz-afd-splnuje-rika-nurnberger-schuster-tak-silnou-9643945": {
+    "presenter": "Lucie Vopálenská",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/09/18/plus.json",
+    "byline": [
+      "Lucie Vopálenská",
+      "aha"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/vetsinu-kriterii-pro-zakaz-afd-splnuje-rika-nurnberger-schuster-tak-silnou-9643945"
   }
 }
