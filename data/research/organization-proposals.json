@@ -455,5 +455,22 @@
     "additionalSources": [
       "https://aoov.cz/novela-trestnich-predpisu-castecna-dekriminalizace-neplaceni-vyzivneho/"
     ]
+  },
+  {
+    "organization": "ČMKOS",
+    "axis": "economic",
+    "proposedScore": 1,
+    "decision": "pending",
+    "since": "2026-08-31",
+    "until": "2026-09-17",
+    "evidence": {
+      "author": "Českomoravská konfederace odborových svazů",
+      "date": "2026-08-31",
+      "locator": "Oddíl Snížení osobního příplatku, odpověď k dopadu reformy",
+      "quote": "Nesouhlasíme s tím, aby byl zaměstnanci osobní příplatek odebrán nad rámec toho, co bude znamenat navýšení tarifu.",
+      "url": "https://plus.rozhlas.cz/bez-skrtu-reforma-platu-stala-100-miliard-zni-od-podnikatelu-odbory-jde-o-9639793"
+    },
+    "reason": "ČMKOS podporuje zvýšení tarifů ve veřejné sféře a odmítá vytvořit úsporu odebráním osobních příplatků nad výši tarifního navýšení. Jde o omezený návrh vyšších veřejných mzdových výdajů v jedné oblasti; od 17. září jej nahrazuje širší návrh ČMKOS +2.",
+    "additionalSources": []
   }
 ]

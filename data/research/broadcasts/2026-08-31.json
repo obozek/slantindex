@@ -1,0 +1,43 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-08-31",
+    "topic": "Reforma platových tabulek ve veřejné sféře",
+    "source": "https://www.mujrozhlas.cz/pro-proti/bez-skrtu-reforma-platu-stala-100-miliard-zni-od-podnikatelu-odbory-jde-o-zaminku-k",
+    "organizations": [
+      "Konfederace zaměstnavatelských a podnikatelských svazů ČR",
+      "ČMKOS"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/bez-skrtu-reforma-platu-stala-100-miliard-zni-od-podnikatelu-odbory-jde-o-9639793",
+    "guestCredits": [
+      {
+        "name": "Jiří Horecký",
+        "capacity": "prezident Konfederace zaměstnavatelských a podnikatelských svazů ČR"
+      },
+      {
+        "name": "Josef Středula",
+        "capacity": "předseda ČMKOS"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21201041,
+        "start": "2026-08-31T09:36:02+02:00",
+        "end": "2026-08-31T10:00:00+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21201105,
+        "start": "2026-08-31T22:35:16+02:00",
+        "end": "2026-08-31T22:59:12+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21256207,
+        "start": "2026-09-01T03:33:01+02:00",
+        "end": "2026-09-01T03:56:57+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]

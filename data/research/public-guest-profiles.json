@@ -3054,7 +3054,7 @@
   {
     "id": "josef-stredula",
     "name": "Josef Středula",
-    "description": "Předseda Českomoravské konfederace odborových svazů. V Pro a proti odmítal změnu definice závislé práce, která by podle odborů legalizovala velkou část švarcsystému.",
+    "description": "Předseda Českomoravské konfederace odborových svazů. V Pro a proti hájil růst tarifů a ochranu osobních příplatků a později odmítal rozvolnění definice závislé práce.",
     "appearances": [
       {
         "show": "Pro a proti",
@@ -3084,6 +3084,37 @@
           "locator": "Závěrečná otázka anotace vydání",
           "quote": "Přinese nová definice větší právní jistotu, nebo připraví část pracovníků o ochranu?",
           "url": "https://plus.rozhlas.cz/osvc-nebo-zamestnanec-podnikatele-vitaji-upresneni-je-legalizace-svarcystemu-9646425"
+        }
+      }
+      ,
+      {
+        "show": "Pro a proti",
+        "date": "2026-08-31",
+        "topic": "Reforma platových tabulek ve veřejné sféře",
+        "url": "https://plus.rozhlas.cz/bez-skrtu-reforma-platu-stala-100-miliard-zni-od-podnikatelu-odbory-jde-o-9639793",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/bez-skrtu-reforma-platu-stala-100-miliard-zni-od-podnikatelu-odbory-jde-o-zaminku-k",
+        "institution": "cmkos",
+        "affiliationRole": "Předseda",
+        "roleNote": "ČRo uvádí jako hosty předsedu ČMKOS Josefa Středulu a prezidenta KZPS Jiřího Horeckého. Lukáš Matoška je moderátor a spolu s redakční značkou ntu autor textu, nikoli host. Program dokládá jednu premiéru a dvě reprízy.",
+        "professionalSource": {
+          "label": "ČRo Plus: předseda ČMKOS",
+          "url": "https://plus.rozhlas.cz/bez-skrtu-reforma-platu-stala-100-miliard-zni-od-podnikatelu-odbory-jde-o-9639793"
+        },
+        "economic": "Středula za ČMKOS podporuje zvýšení tarifů a odmítá odebrání osobního příplatku nad výši tarifního navýšení. Pro toto vydání platí historický institucionální posudek ČMKOS +1; nejde o osobní skóre Josefa Středuly. Od 17. září jej nahrazuje novější posudek +2.",
+        "economicEvidence": {
+          "author": "Josef Středula",
+          "date": "2026-08-31",
+          "locator": "Oddíl Snížení osobního příplatku, odpověď k dopadu reformy",
+          "quote": "Nesouhlasíme s tím, aby byl zaměstnanci osobní příplatek odebrán nad rámec toho, co bude znamenat navýšení tarifu.",
+          "url": "https://plus.rozhlas.cz/bez-skrtu-reforma-platu-stala-100-miliard-zni-od-podnikatelu-odbory-jde-o-9639793"
+        },
+        "cultural": "Vydání se týká tarifů, osobních příplatků a veřejných financí. Text nedokládá Středulův ani institucionální návrh měnit osobní volbu, rovná práva nebo tradiční pravidla soukromého života, proto je účast pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Lukáš Matoška",
+          "date": "2026-08-31",
+          "locator": "Závěrečná otázka článku",
+          "quote": "Má stát na reformu platů dost peněz? A jak se jejich zvyšování promítne do soukromé sféry?",
+          "url": "https://plus.rozhlas.cz/bez-skrtu-reforma-platu-stala-100-miliard-zni-od-podnikatelu-odbory-jde-o-9639793"
         }
       }
     ]
@@ -4595,6 +4626,43 @@
           "locator": "Odpověď k povaze navržené změny pravomocí",
           "quote": "Není to z mého pohledu zásah nebo změna Ústavy. Do Ústavy se nezasahuje.",
           "url": "https://plus.rozhlas.cz/omezit-pravomoci-prezidenta-je-protiustavni-tvrdi-nemcova-vondracek-vychazime-ze-9640084"
+        }
+      }
+    ]
+  },
+  {
+    "id": "jiri-horecky",
+    "name": "Jiří Horecký",
+    "description": "Prezident Konfederace zaměstnavatelských a podnikatelských svazů ČR. V Pro a proti podpořil reformu platových tabulek, ale zdůraznil její rozpočtové limity.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-08-31",
+        "topic": "Reforma platových tabulek ve veřejné sféře",
+        "url": "https://plus.rozhlas.cz/bez-skrtu-reforma-platu-stala-100-miliard-zni-od-podnikatelu-odbory-jde-o-9639793",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/bez-skrtu-reforma-platu-stala-100-miliard-zni-od-podnikatelu-odbory-jde-o-zaminku-k",
+        "institution": "kzps",
+        "affiliationRole": "Prezident",
+        "roleNote": "ČRo uvádí jako hosty prezidenta KZPS Jiřího Horeckého a předsedu ČMKOS Josefa Středulu. Lukáš Matoška je moderátor a spolu s redakční značkou ntu autor textu, nikoli host. Program dokládá jednu premiéru a dvě reprízy.",
+        "professionalSource": {
+          "label": "KZPS ČR – orgány konfederace",
+          "url": "https://kzps.cz/organy-kzps-cr/"
+        },
+        "economic": "Horecký za KZPS podporuje reformu a růst většiny platů, ale odmítá variantu s odhadem 100 miliard Kč. Protože sám uvádí, že celkové dopady nejsou známy, je účast ekonomicky relevantní, avšak schválený institucionální posudek zůstává bez číselného skóre.",
+        "economicEvidence": {
+          "author": "Jiří Horecký",
+          "date": "2026-08-31",
+          "locator": "Oddíl Snížení osobního příplatku, odpověď k rozpočtovým dopadům",
+          "quote": "Byť nemáme celkové dopady, tak máme dopady jednotlivých návrhů, o kterých jsme jednali.",
+          "url": "https://plus.rozhlas.cz/bez-skrtu-reforma-platu-stala-100-miliard-zni-od-podnikatelu-odbory-jde-o-9639793"
+        },
+        "cultural": "Vydání se týká tarifů, osobních příplatků a veřejných financí. Text nedokládá Horeckého ani institucionální návrh měnit osobní volbu, rovná práva nebo tradiční pravidla soukromého života, proto je účast pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Lukáš Matoška",
+          "date": "2026-08-31",
+          "locator": "Závěrečná otázka článku",
+          "quote": "Má stát na reformu platů dost peněz? A jak se jejich zvyšování promítne do soukromé sféry?",
+          "url": "https://plus.rozhlas.cz/bez-skrtu-reforma-platu-stala-100-miliard-zni-od-podnikatelu-odbory-jde-o-9639793"
         }
       }
     ]

@@ -234,6 +234,13 @@
     "axisNotes": [
       {
         "axis": "economic",
+        "reason": "Předseda ČMKOS podporoval zvýšení tarifů ve veřejné sféře a odmítl odebrání osobního příplatku nad výši tarifního navýšení. Schválené historické skóre +1 platí od 31. srpna do 16. září 2026; jde o postoj instituce, nikoli osobní skóre Josefa Středuly.",
+        "date": "2026-08-31",
+        "document": "ČRo Plus, Pro a proti – reforma platových tabulek",
+        "url": "https://plus.rozhlas.cz/bez-skrtu-reforma-platu-stala-100-miliard-zni-od-podnikatelu-odbory-jde-o-9639793"
+      },
+      {
+        "axis": "economic",
         "reason": "ČMKOS navrhuje obnovit několik daní, zvýšit sazbu daně z příjmů právnických osob o čtyři procentní body a rozšířit sociální pojištění. Schválené institucionální skóre +2 platí od 17. září 2026; nejde o osobní skóre Josefa Středuly.",
         "date": "2026-09-17",
         "document": "ČMKOS, návrh příjmových opatření pro rozpočet 2027",
@@ -2155,6 +2162,37 @@
         "reason": "Profesní profil a vydání neobsahují institucionální návrh fakulty rozšířit či omezit osobní práva, volbu nebo tradiční pravidla. Frankové osobní právní kritika se na fakultu nepřenáší.",
         "document": "Právnická fakulta UK – profil Martiny Frankové; ČRo Plus – Pro a proti",
         "url": "https://plus.rozhlas.cz/stavebni-novela-je-prinos-ale-siri-se-kolem-ni-myty-rika-zmocnenkyne-pravnicka-9642143"
+      }
+    ]
+  },
+  {
+    "id": "kzps",
+    "name": "Konfederace zaměstnavatelských a podnikatelských svazů ČR",
+    "kind": "Zaměstnavatelská konfederace",
+    "description": "KZPS ČR sdružuje zaměstnavatelské a podnikatelské svazy a zastupuje jejich zájmy v sociálním dialogu na národní i evropské úrovni.",
+    "about": "https://kzps.cz/organy-kzps-cr/",
+    "finding": "V debatě o platových tabulkách prezident KZPS podpořil reformu a růst většiny platů, ale požadoval zachovat možnost započíst osobní příplatky kvůli rozpočtovým dopadům.",
+    "publication": "https://plus.rozhlas.cz/bez-skrtu-reforma-platu-stala-100-miliard-zni-od-podnikatelu-odbory-jde-o-9639793",
+    "example": {
+      "date": "2026-08-31",
+      "show": "Pro a proti",
+      "topic": "Reforma platových tabulek ve veřejné sféře",
+      "url": "https://plus.rozhlas.cz/bez-skrtu-reforma-platu-stala-100-miliard-zni-od-podnikatelu-odbory-jde-o-9639793"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-08-31",
+        "reason": "KZPS podporuje reformu a zvýšení většiny platů, současně odmítá variantu s odhadem 100 miliard Kč a upozorňuje, že celkové dopady nezná. Směr čisté změny celkových výdajů proto z podkladu nelze spolehlivě určit a schválený posudek zůstává bez skóre.",
+        "document": "ČRo Plus, Pro a proti – reforma platových tabulek",
+        "url": "https://plus.rozhlas.cz/bez-skrtu-reforma-platu-stala-100-miliard-zni-od-podnikatelu-odbory-jde-o-9639793"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-08-31",
+        "reason": "Doložená účast řeší platy, osobní příplatky a veřejné finance. Neobsahuje návrh KZPS měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, takže kulturní skóre nevzniká.",
+        "document": "ČRo Plus, Pro a proti – reforma platových tabulek",
+        "url": "https://plus.rozhlas.cz/bez-skrtu-reforma-platu-stala-100-miliard-zni-od-podnikatelu-odbory-jde-o-9639793"
       }
     ]
   }

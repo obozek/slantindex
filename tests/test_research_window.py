@@ -2146,6 +2146,69 @@ class ResearchWindowTests(unittest.TestCase):
             self.assertTrue((ROOT / "site/public" /
                              images[key]["image"].lstrip("/")).is_file())
 
+    def test_august_pay_table_debate_scores_cmkos_and_marks_kzps_uncertain(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/pro-proti/"
+                     "bez-skrtu-reforma-platu-stala-100-miliard-zni-od-"
+                     "podnikatelu-odbory-jde-o-zaminku-k")
+        episode = json.loads((source / "broadcasts" / "2026-08-31.json").read_text())[0]
+        self.assertEqual((episode["date"], episode["organizations"]),
+                         ("2026-08-31", [
+                             "Konfederace zaměstnavatelských a podnikatelských svazů ČR",
+                             "ČMKOS",
+                         ]))
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]], [
+            (21201041, False), (21201105, True), (21256207, True),
+        ])
+        self.assertEqual([item["name"] for item in episode["guestCredits"]],
+                         ["Jiří Horecký", "Josef Středula"])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        assessments = {item["id"]: item for item in reviewed["assessments"]}
+        self.assertEqual((assessments["cmkos-economic-2026-08"]["score"],
+                          assessments["cmkos-economic-2026-08"]["until"]),
+                         (1, "2026-09-17"))
+        self.assertEqual((assessments["kzps-economic-insufficient-2026"]["score"],
+                          assessments["kzps-economic-insufficient-2026"]["status"]),
+                         (None, "insufficient"))
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] == recording]
+        self.assertEqual({(item["person"], item["axis"], item["status"],
+                           item["assessment"]) for item in decisions}, {
+            ("Jiří Horecký", "economic", "relevant",
+             "kzps-economic-insufficient-2026"),
+            ("Jiří Horecký", "cultural", "excluded", None),
+            ("Josef Středula", "economic", "relevant", "cmkos-economic-2026-08"),
+            ("Josef Středula", "cultural", "excluded", None),
+        })
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in decisions}, {("equal-share", 2)})
+
+        profiles = {item["id"]: item for item in
+                    json.loads((source / "public-guest-profiles.json").read_text())}
+        horecky = profiles["jiri-horecky"]["appearances"][0]
+        stredula = next(item for item in profiles["josef-stredula"]["appearances"]
+                        if item["date"] == "2026-08-31")
+        self.assertEqual((horecky["institution"], stredula["institution"]),
+                         ("kzps", "cmkos"))
+        self.assertIn("bez číselného skóre", horecky["economic"])
+        self.assertIn("historický institucionální posudek", stredula["economic"])
+
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        self.assertIn(("jiri-horecky", "kzps"),
+                      {(item["guest"], item["institution"]) for item in affiliations})
+        institutions = {item["id"]: item for item in
+                        json.loads((source / "institutions.json").read_text())}
+        self.assertIn("kzps", institutions)
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        self.assertEqual(credits[episode["creditSource"]]["presenter"], "Lukáš Matoška")
+        self.assertEqual(credits[episode["creditSource"]]["byline"],
+                         ["Lukáš Matoška", "ntu"])
+        images = json.loads((source / "profile-images.json").read_text())
+        for key in ("jiri-horecky", "kzps"):
+            self.assertTrue((ROOT / "site/public" /
+                             images[key]["image"].lstrip("/")).is_file())
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.

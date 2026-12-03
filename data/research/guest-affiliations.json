@@ -366,5 +366,13 @@
     "checked": "2026-12-03",
     "source": "https://www.psp.cz/sqw/detail.sqw?id=6165&s=1",
     "label": "Poslanecká sněmovna – mandát, volební strana a klub Radka Vondráčka"
+  },
+  {
+    "guest": "jiri-horecky",
+    "institution": "kzps",
+    "role": "Prezident",
+    "checked": "2026-12-03",
+    "source": "https://kzps.cz/organy-kzps-cr/",
+    "label": "KZPS ČR – orgány konfederace"
   }
 ]

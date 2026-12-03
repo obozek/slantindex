@@ -626,5 +626,14 @@
       "dci"
     ],
     "bylineSource": "https://plus.rozhlas.cz/omezit-pravomoci-prezidenta-je-protiustavni-tvrdi-nemcova-vondracek-vychazime-ze-9640084"
+  },
+  "https://plus.rozhlas.cz/bez-skrtu-reforma-platu-stala-100-miliard-zni-od-podnikatelu-odbory-jde-o-9639793": {
+    "presenter": "Lukáš Matoška",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/31/plus.json",
+    "byline": [
+      "Lukáš Matoška",
+      "ntu"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/bez-skrtu-reforma-platu-stala-100-miliard-zni-od-podnikatelu-odbory-jde-o-9639793"
   }
 }

@@ -687,5 +687,21 @@
     "license": "CC BY 2.0",
     "image": "/profily/radek-vondracek.webp",
     "alt": "Portrét poslance Radka Vondráčka"
+  },
+  "jiri-horecky": {
+    "source": "https://kzps.cz/fotogalerie-k-medialnimu-vyuziti-napriklad-fota-prezidenta-apod/",
+    "credit": "Fly Studio Tábor / KZPS ČR",
+    "license": "Oficiální fotografie určená k mediálnímu využití",
+    "image": "/profily/jiri-horecky.webp",
+    "retrievalSource": "https://kzps.cz/wp-content/uploads/2024/08/horecky_jiri.jpg",
+    "alt": "Oficiální portrét prezidenta KZPS ČR Jiřího Horeckého"
+  },
+  "kzps": {
+    "source": "https://kzps.cz/loga-a-graficky-manual/",
+    "credit": "Konfederace zaměstnavatelských a podnikatelských svazů ČR",
+    "license": "Oficiální logo a grafický manuál KZPS ČR",
+    "image": "/profily/kzps.svg",
+    "retrievalSource": "https://kzps.cz/wp-content/uploads/2024/07/KZPS-logo-1.svg",
+    "alt": "Logo Konfederace zaměstnavatelských a podnikatelských svazů ČR"
   }
 }
