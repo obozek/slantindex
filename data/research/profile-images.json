@@ -558,5 +558,30 @@
     "license": "CC0",
     "image": "/profily/stan.svg",
     "alt": "Logo hnutí STAN"
+  },
+  "martin-panek": {
+    "source": "https://inlist.cz/o-nas/",
+    "credit": "Institut liberálních studií",
+    "license": "CC BY-SA 4.0",
+    "image": "/profily/martin-panek.webp",
+    "retrievalSource": "https://inlist.cz/wp-content/uploads/2024/10/6yP_2Zs-_400x400.jpg",
+    "original": true,
+    "alt": "Oficiální portrét Martina Pánka"
+  },
+  "institut-liberalnich-studii": {
+    "source": "https://commons.wikimedia.org/wiki/File:Institut_liber%C3%A1ln%C3%ADch_studi%C3%AD_(logo).png",
+    "credit": "Iva Nitkulinec",
+    "license": "CC BY-SA 4.0",
+    "image": "/profily/institut-liberalnich-studii.png",
+    "original": true,
+    "alt": "Logo Institutu liberálních studií"
+  },
+  "clovek-v-tisni": {
+    "source": "https://commons.wikimedia.org/wiki/File:People_inneed_logo.png",
+    "credit": "Studio Marvil",
+    "license": "Public domain",
+    "image": "/profily/clovek-v-tisni.png",
+    "original": true,
+    "alt": "Logo organizace Člověk v tísni"
   }
 }

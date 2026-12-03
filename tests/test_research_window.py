@@ -1565,6 +1565,70 @@ class ResearchWindowTests(unittest.TestCase):
         self.assertEqual(images["karel-haas"]["license"], "CC BY-SA 4.0")
         self.assertEqual(images["tatana-mala"]["license"], "CC BY-SA 4.0")
 
+    def test_september_unemployment_support_debate_scores_people_and_excludes_cultural(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/pro-proti/"
+                     "mela-se-snizit-podpora-v-nezamestnanosti")
+        episode = json.loads((source / "broadcasts" / "2026-09-14.json").read_text())[0]
+        self.assertEqual((episode["date"], episode["organizations"]),
+                         ("2026-09-14", ["Institut liberálních studií",
+                                         "Člověk v tísni"]))
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]], [
+            (21257603, False), (21257667, True), (21257687, True),
+        ])
+        self.assertEqual([item["name"] for item in episode["guestCredits"]],
+                         ["Martin Pánek", "Daniel Hůle"])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] == recording]
+        self.assertEqual({(item["person"], item["axis"], item["status"],
+                           item["assessment"]) for item in decisions}, {
+            ("Martin Pánek", "economic", "relevant", "martin-panek-economic-2026"),
+            ("Martin Pánek", "cultural", "excluded", None),
+            ("Daniel Hůle", "economic", "relevant", "daniel-hule-economic-2026"),
+            ("Daniel Hůle", "cultural", "excluded", None),
+        })
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in decisions}, {("equal-share", 2)})
+        assessments = {item["id"]: item for item in reviewed["assessments"]}
+        self.assertEqual((assessments["martin-panek-economic-2026"]["subject"],
+                          assessments["martin-panek-economic-2026"]["score"],
+                          assessments["martin-panek-economic-2026"]["status"]),
+                         ("martin-panek", -1, "scored"))
+        self.assertEqual((assessments["daniel-hule-economic-2026"]["subject"],
+                          assessments["daniel-hule-economic-2026"]["score"],
+                          assessments["daniel-hule-economic-2026"]["status"]),
+                         ("daniel-hule", 1, "scored"))
+        self.assertEqual(assessments["martin-panek-economic-2026"]["evidenceHash"],
+                         "53500a83fa70a7b488ee3299c7bcf7407a7a0db08acae0f26f900c5485f90e35")
+        self.assertEqual(assessments["daniel-hule-economic-2026"]["evidenceHash"],
+                         "2c77d2dbce0f829ec552b92ad1f5dc1743a89773738b69b67797df634ef98672")
+
+        profiles = {item["id"]: item for item in
+                    json.loads((source / "public-guest-profiles.json").read_text())}
+        self.assertEqual(profiles["martin-panek"]["appearances"][0]["institution"],
+                         "institut-liberalnich-studii")
+        self.assertEqual(profiles["daniel-hule"]["appearances"][0]["institution"],
+                         "clovek-v-tisni")
+        self.assertIn("nepřebíráme", profiles["daniel-hule"]["portraitNote"]["text"])
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        self.assertTrue({("martin-panek", "institut-liberalnich-studii"),
+                         ("daniel-hule", "clovek-v-tisni")} <=
+                        {(item["guest"], item["institution"]) for item in affiliations})
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        self.assertEqual(credits[episode["creditSource"]]["presenter"], "Lukáš Matoška")
+        self.assertEqual(credits[episode["creditSource"]]["byline"],
+                         ["Lukáš Matoška", "esta"])
+        images = json.loads((source / "profile-images.json").read_text())
+        self.assertEqual(images["martin-panek"]["license"], "CC BY-SA 4.0")
+        self.assertEqual(images["institut-liberalnich-studii"]["license"],
+                         "CC BY-SA 4.0")
+        self.assertEqual(images["clovek-v-tisni"]["license"], "Public domain")
+        for key in ("martin-panek", "institut-liberalnich-studii", "clovek-v-tisni"):
+            self.assertTrue((ROOT / "site/public" /
+                             images[key]["image"].lstrip("/")).is_file())
+
     def test_september_eu_debate_applies_stan_score_and_keeps_dostal_uncertain(self):
         source = ROOT / "data/research"
         recording = ("https://www.mujrozhlas.cz/pro-proti/"

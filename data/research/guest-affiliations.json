@@ -230,5 +230,21 @@
     "checked": "2026-12-03",
     "source": "https://plus.rozhlas.cz/se-da-pozadat-o-prezkum-detskeho-certifikatu-navrhuje-haas-mala-nedokazu-si-9643167",
     "label": "ČRo Plus – představení hostky v Pro a proti 15. září 2026"
+  },
+  {
+    "guest": "martin-panek",
+    "institution": "institut-liberalnich-studii",
+    "role": "Ředitel",
+    "checked": "2026-12-03",
+    "source": "https://inlist.cz/o-nas/",
+    "label": "Institut liberálních studií – vedení institutu"
+  },
+  {
+    "guest": "daniel-hule",
+    "institution": "clovek-v-tisni",
+    "role": "Vedoucí programu dluhového poradenství",
+    "checked": "2026-12-03",
+    "source": "https://www.clovekvtisni.cz/kontakty/socialni-prace-v-cr-37",
+    "label": "Člověk v tísni – vedení programu dluhového poradenství"
   }
 ]

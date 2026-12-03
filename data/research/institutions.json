@@ -574,17 +574,33 @@
   {
     "id": "clovek-v-tisni",
     "name": "Člověk v tísni",
-    "kind": "Humanitární organizace",
-    "description": "Člověk v tísni se s místními partnery podílí na humanitární pomoci. Na Ukrajině pomáhá domácnostem zasaženým válkou.",
+    "kind": "Humanitární a sociální organizace",
+    "description": "Člověk v tísni poskytuje humanitární pomoc a v Česku provozuje sociální a dluhové poradenství. Daniel Hůle v organizaci vede program dluhového poradenství.",
     "about": "https://www.clovekvtisni.cz/",
-    "finding": "V říjnu 2026 organizace popsala přípravy na zimu na Ukrajině. Dodávala palivo, pomáhala s jeho nákupem a zajišťovala opravy poškozených domů a vytápění.",
+    "finding": "V říjnu 2026 organizace popsala přípravy na zimu na Ukrajině: dodávky paliva, pomoc s jeho nákupem a opravy poškozených domů a vytápění. Daniel Hůle v Pro a proti formuloval vlastní stanovisko k podpoře v nezaměstnanosti; osobní skóre +1 se na instituci automaticky nepřenáší.",
     "publication": "https://www.clovekvtisni.cz/ukrajinu-ceka-dalsi-valecna-zima-pomahame-rodinam-zajistit-teplo-opravujeme-domy-i-vytapeni-13804gp",
     "example": {
       "date": "2026-11-05",
       "show": "Hovory",
       "topic": "Humanitární pomoc na Ukrajině před zimou",
       "url": "https://plus.rozhlas.cz/regionalni-sef-cloveka-v-tisni-ukrajina-je-stale-odhodlana-branit-co-ma-9654522"
-    }
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-09-14",
+        "reason": "Daniel Hůle v debatě hájí vlastní omezený postoj k jedné dávce. ČRo ani profesní stránka jej neoznačují za schválenou institucionální pozici Člověka v tísni, proto organizaci nevzniká ekonomické skóre.",
+        "document": "ČRo Plus – Pro a proti; Člověk v tísni – vedení programu",
+        "url": "https://plus.rozhlas.cz/nizsi-podpora-motivuje-k-hledani-prace-rika-panek-trh-prace-ma-sezonni-charakter-9642954"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-09-14",
+        "reason": "Vydání se zabývá dávkou, zdaněním práce a rozpočtovými dopady. Neobsahuje institucionální návrh Člověka v tísni k osobním právům, rovnosti ani tradičním pravidlům, proto kulturní skóre chybí.",
+        "document": "ČRo Plus – Pro a proti",
+        "url": "https://plus.rozhlas.cz/nizsi-podpora-motivuje-k-hledani-prace-rika-panek-trh-prace-ma-sezonni-charakter-9642954"
+      }
+    ]
   },
   {
     "id": "cvut",
@@ -2015,6 +2031,37 @@
         "reason": "Veřejný popis deníku neobsahuje institucionální návrh rozšířit či omezit konkrétní právo, osobní volbu nebo závazné pravidlo. Schuster vystupuje osobně, proto kulturní skóre redakce chybí.",
         "document": "Deník Právo – O nás; ČRo Plus – představení hosta",
         "url": "https://www.pravo.cz/o-nas/"
+      }
+    ]
+  },
+  {
+    "id": "institut-liberalnich-studii",
+    "name": "Institut liberálních studií",
+    "kind": "Think-tank",
+    "description": "Institut liberálních studií se věnuje klasickému liberalismu, svobodnému trhu, malému státu a osobní svobodě. Jeho ředitelem je Martin Pánek.",
+    "about": "https://inlist.cz/o-nas/",
+    "finding": "Veřejné hodnotové vymezení institutu není konkrétním návrhem se stanovenou šíří a časovou platností. Pánkův postoj k podpoře v nezaměstnanosti proto dostává osobní skóre −1, nikoli automatické institucionální skóre.",
+    "publication": "https://inlist.cz/o-nas/",
+    "example": {
+      "date": "2026-09-14",
+      "show": "Pro a proti",
+      "topic": "Výše podpory v nezaměstnanosti a motivace k hledání práce",
+      "url": "https://plus.rozhlas.cz/nizsi-podpora-motivuje-k-hledani-prace-rika-panek-trh-prace-ma-sezonni-charakter-9642954"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-09-14",
+        "reason": "Institut se obecně hlásí ke svobodnému trhu a malému státu, ale tento popis neurčuje konkrétní návrh ani šíři změny daní, výdajů či přerozdělování. Pánkův výrok je hodnocen osobně; institucionální skóre zůstává bez dostatečného podkladu.",
+        "document": "Institut liberálních studií – O nás; ČRo Plus – Pro a proti",
+        "url": "https://inlist.cz/o-nas/"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-09-14",
+        "reason": "Obecná zmínka o osobní svobodě bez konkrétního návrhu rozšířit nebo omezit právo nestačí pro kulturní skóre. Samotné vydání kulturní otázku neřeší.",
+        "document": "Institut liberálních studií – O nás; ČRo Plus – Pro a proti",
+        "url": "https://inlist.cz/o-nas/"
       }
     ]
   }

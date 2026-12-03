@@ -1,0 +1,43 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-09-14",
+    "topic": "Výše podpory v nezaměstnanosti a motivace k hledání práce",
+    "source": "https://www.mujrozhlas.cz/pro-proti/mela-se-snizit-podpora-v-nezamestnanosti",
+    "organizations": [
+      "Institut liberálních studií",
+      "Člověk v tísni"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/nizsi-podpora-motivuje-k-hledani-prace-rika-panek-trh-prace-ma-sezonni-charakter-9642954",
+    "guestCredits": [
+      {
+        "name": "Martin Pánek",
+        "capacity": "ředitel Institutu liberálních studií"
+      },
+      {
+        "name": "Daniel Hůle",
+        "capacity": "expert na sociální problematiku z organizace Člověk v tísni"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21257603,
+        "start": "2026-09-14T09:36:01+02:00",
+        "end": "2026-09-14T10:00:00+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21257667,
+        "start": "2026-09-14T22:34:50+02:00",
+        "end": "2026-09-14T22:58:43+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21257687,
+        "start": "2026-09-15T03:33:50+02:00",
+        "end": "2026-09-15T03:57:43+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]

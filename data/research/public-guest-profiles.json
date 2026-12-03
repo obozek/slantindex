@@ -3895,5 +3895,84 @@
         }
       }
     ]
+  },
+  {
+    "id": "daniel-hule",
+    "name": "Daniel Hůle",
+    "description": "Vedoucí programu dluhového poradenství organizace Člověk v tísni a odborník na sociální politiku. V Pro a proti odmítl snížení podpory po šesti měsících nezaměstnanosti a hájil vyšší počáteční podporu pro zranitelné skupiny.",
+    "portraitNote": {
+      "text": "Oficiální kontaktní stránka ověřuje totožnost a podobu Daniela Hůleho, ale neuvádí oprávnění k dalšímu užití fotografie; snímek proto nepřebíráme.",
+      "url": "https://www.clovekvtisni.cz/kontakty/socialni-prace-v-cr-37",
+      "label": "Člověk v tísni – oficiální kontakt a fotografie"
+    },
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-14",
+        "topic": "Výše podpory v nezaměstnanosti a motivace k hledání práce",
+        "url": "https://plus.rozhlas.cz/nizsi-podpora-motivuje-k-hledani-prace-rika-panek-trh-prace-ma-sezonni-charakter-9642954",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/mela-se-snizit-podpora-v-nezamestnanosti",
+        "institution": "clovek-v-tisni",
+        "affiliationRole": "Vedoucí programu dluhového poradenství",
+        "roleNote": "ČRo uvádí jako hosty Daniela Hůleho a Martina Pánka. Lukáš Matoška je moderátor a spolu s redakční značkou esta autor textu, nikoli host. Program dokládá jeden první termín a dvě reprízy. Hůleho ekonomické skóre je osobní a nepřenáší se automaticky na Člověka v tísni.",
+        "professionalSource": {
+          "label": "Člověk v tísni – vedení programu dluhového poradenství",
+          "url": "https://www.clovekvtisni.cz/kontakty/socialni-prace-v-cr-37"
+        },
+        "economic": "Hůle hájí vyšší počáteční podporu v nezaměstnanosti a odmítá její snížení po šesti měsících u obtížně zaměstnatelných lidí. Jde o jeho vlastní omezený návrh zachovat vyšší přerozdělování v jedné dávce; použije se schválené osobní skóre +1, nikoli skóre Člověka v tísni.",
+        "economicEvidence": {
+          "author": "Daniel Hůle",
+          "date": "2026-09-14",
+          "locator": "Oddíl Chybí důvěra v systém",
+          "quote": "To, že po šesti měsících podpora zásadně klesne, je podle mě správná motivace. Ale pak by neměla být nižší, než je nyní.",
+          "url": "https://plus.rozhlas.cz/nizsi-podpora-motivuje-k-hledani-prace-rika-panek-trh-prace-ma-sezonni-charakter-9642954"
+        },
+        "cultural": "Debata se týká podpory v nezaměstnanosti, zdanění práce, sociálních dávek a dopadů na rozpočet. Nedokládá Hůleho návrh měnit osobní práva, rovnost ani tradiční společenská pravidla; jeho podíl je proto doloženě mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Lukáš Matoška",
+          "date": "2026-09-14",
+          "locator": "Úvod a otázka vydání",
+          "quote": "Měla by se snížit podpora v nezaměstnanosti?",
+          "url": "https://plus.rozhlas.cz/nizsi-podpora-motivuje-k-hledani-prace-rika-panek-trh-prace-ma-sezonni-charakter-9642954"
+        }
+      }
+    ]
+  },
+  {
+    "id": "martin-panek",
+    "name": "Martin Pánek",
+    "description": "Ředitel Institutu liberálních studií. V Pro a proti podpořil kratší a nižší podporu v nezaměstnanosti jako motivaci k hledání práce a současně kritizoval vysoké zdanění práce.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-14",
+        "topic": "Výše podpory v nezaměstnanosti a motivace k hledání práce",
+        "url": "https://plus.rozhlas.cz/nizsi-podpora-motivuje-k-hledani-prace-rika-panek-trh-prace-ma-sezonni-charakter-9642954",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/mela-se-snizit-podpora-v-nezamestnanosti",
+        "institution": "institut-liberalnich-studii",
+        "affiliationRole": "Ředitel",
+        "roleNote": "ČRo uvádí jako hosty Martina Pánka a Daniela Hůleho. Lukáš Matoška je moderátor a spolu s redakční značkou esta autor textu, nikoli host. Program dokládá jeden první termín a dvě reprízy. Pánkovo ekonomické skóre je osobní a nepřenáší se automaticky na Institut liberálních studií.",
+        "professionalSource": {
+          "label": "Institut liberálních studií – vedení institutu",
+          "url": "https://inlist.cz/o-nas/"
+        },
+        "economic": "Pánek podporuje omezené snížení jedné sociální dávky a nižší zdanění práce. Jde o jeho vlastní omezený návrh nižších daní a přerozdělování; použije se schválené osobní skóre −1, nikoli institucionální skóre.",
+        "economicEvidence": {
+          "author": "Martin Pánek",
+          "date": "2026-09-14",
+          "locator": "Oddíl Pánek: Příliš zdaněná práce",
+          "quote": "Obecně menší a kratší podpora motivuje lidi najít si práci.",
+          "url": "https://plus.rozhlas.cz/nizsi-podpora-motivuje-k-hledani-prace-rika-panek-trh-prace-ma-sezonni-charakter-9642954"
+        },
+        "cultural": "Debata se týká podpory v nezaměstnanosti, zdanění práce, sociálních dávek a dopadů na rozpočet. Nedokládá Pánkův návrh měnit osobní práva, rovnost ani tradiční společenská pravidla; jeho podíl je proto doloženě mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Lukáš Matoška",
+          "date": "2026-09-14",
+          "locator": "Úvod a otázka vydání",
+          "quote": "Měla by se snížit podpora v nezaměstnanosti?",
+          "url": "https://plus.rozhlas.cz/nizsi-podpora-motivuje-k-hledani-prace-rika-panek-trh-prace-ma-sezonni-charakter-9642954"
+        }
+      }
+    ]
   }
 ]
