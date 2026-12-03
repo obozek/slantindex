@@ -528,5 +528,14 @@
       "dci"
     ],
     "bylineSource": "https://plus.rozhlas.cz/skrtejme-na-inkluzi-ale-ne-bezhlave-rika-krejci-hoffmannova-optimalizovat-ano-9643437"
+  },
+  "https://plus.rozhlas.cz/se-da-pozadat-o-prezkum-detskeho-certifikatu-navrhuje-haas-mala-nedokazu-si-9643167": {
+    "presenter": "Lukáš Matoška",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/09/15/plus.json",
+    "byline": [
+      "Lukáš Matoška",
+      "kma"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/se-da-pozadat-o-prezkum-detskeho-certifikatu-navrhuje-haas-mala-nedokazu-si-9643167"
   }
 }

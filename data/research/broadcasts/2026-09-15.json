@@ -1,0 +1,43 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-09-15",
+    "topic": "Dětský certifikát, stoletá evidence a možnost soudního přezkumu",
+    "source": "https://www.mujrozhlas.cz/pro-proti/se-da-pozadat-o-prezkum-detskeho-certifikatu-navrhuje-haas-mala-nedokazu-si-predstavit",
+    "organizations": [
+      "ODS",
+      "ANO"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/se-da-pozadat-o-prezkum-detskeho-certifikatu-navrhuje-haas-mala-nedokazu-si-9643167",
+    "guestCredits": [
+      {
+        "name": "Karel Haas",
+        "capacity": "místopředseda ODS, stínový ministr sportu, prevence a zdraví a poslanec"
+      },
+      {
+        "name": "Taťána Malá",
+        "capacity": "vládní zmocněnkyně pro lidská práva a předsedkyně poslanců ANO"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21257715,
+        "start": "2026-09-15T09:35:32+02:00",
+        "end": "2026-09-15T09:59:24+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21257779,
+        "start": "2026-09-15T22:34:36+02:00",
+        "end": "2026-09-15T22:58:28+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21257799,
+        "start": "2026-09-16T03:33:44+02:00",
+        "end": "2026-09-16T03:57:36+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]

@@ -1207,8 +1207,38 @@
   {
     "id": "karel-haas",
     "name": "Karel Haas",
-    "description": "Poslanec ODS a v době debaty místopředseda ústavně-právního výboru Sněmovny. V Pro a proti vysvětloval výhrady k zavedení celostátního obecného referenda.",
+    "description": "Poslanec a místopředseda ODS. V Pro a proti prosazoval přísný soudní přezkum stoletého zákazu práce s dětmi u úzce vymezených trestných činů nespáchaných na dítěti.",
     "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-15",
+        "topic": "Dětský certifikát, stoletá evidence a možnost soudního přezkumu",
+        "url": "https://plus.rozhlas.cz/se-da-pozadat-o-prezkum-detskeho-certifikatu-navrhuje-haas-mala-nedokazu-si-9643167",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/se-da-pozadat-o-prezkum-detskeho-certifikatu-navrhuje-haas-mala-nedokazu-si-predstavit",
+        "institution": "ods",
+        "affiliationRole": "Místopředseda strany, stínový ministr sportu, prevence a zdraví a poslanec",
+        "roleNote": "ČRo uvádí Haase a Taťánu Malou jako dva hosty. Lukáš Matoška je moderátor a spolu s redakční značkou kma autor textu, nikoli host. Program dokládá jeden první termín a dvě reprízy.",
+        "professionalSource": {
+          "label": "Funkce a příslušnost podle představení hosta ČRo Plus",
+          "url": "https://plus.rozhlas.cz/se-da-pozadat-o-prezkum-detskeho-certifikatu-navrhuje-haas-mala-nedokazu-si-9643167"
+        },
+        "economic": "Debata se týká právních podmínek práce s dětmi a soudního přezkumu. Haas nenavrhuje změnu daní, veřejných výdajů ani přerozdělování; jeho účast je proto doloženě mimo ekonomickou osu.",
+        "economicEvidence": {
+          "author": "Karel Haas",
+          "date": "2026-09-15",
+          "locator": "Oddíl Haas: Jsme civilizovaný stát",
+          "quote": "A tento nepoměr k té stoleté lhůtě, myslím, není odpovídající právnímu státu.",
+          "url": "https://plus.rozhlas.cz/se-da-pozadat-o-prezkum-detskeho-certifikatu-navrhuje-haas-mala-nedokazu-si-9643167"
+        },
+        "cultural": "Haas navrhuje přísný přezkum doživotního zákazu u úzce vymezeného trestného činu, který nebyl spáchán na dítěti. Jde o jeho vlastní omezený návrh rozšířit individuální posouzení; použije se schválené osobní skóre +1, nikoli automaticky skóre ODS.",
+        "culturalEvidence": {
+          "author": "Karel Haas",
+          "date": "2026-09-15",
+          "locator": "Oddíl Haas: Jsme civilizovaný stát",
+          "quote": "A tento nepoměr k té stoleté lhůtě, myslím, není odpovídající právnímu státu.",
+          "url": "https://plus.rozhlas.cz/se-da-pozadat-o-prezkum-detskeho-certifikatu-navrhuje-haas-mala-nedokazu-si-9643167"
+        }
+      },
       {
         "show": "Pro a proti",
         "date": "2026-11-12",
@@ -2736,8 +2766,38 @@
   {
     "id": "tatana-mala",
     "name": "Taťána Malá",
-    "description": "Poslankyně za ANO. V pořadu mluvila o vztazích mezi koalicí a opozicí ve Sněmovně.",
+    "description": "Poslankyně ANO a v době debaty vládní zmocněnkyně pro lidská práva. V Pro a proti hájila stoletou evidenci v dětském certifikátu bez možnosti přezkumu.",
     "appearances": [
+      {
+        "institution": "ano",
+        "date": "2026-09-15",
+        "show": "Pro a proti",
+        "topic": "Dětský certifikát, stoletá evidence a možnost soudního přezkumu",
+        "url": "https://plus.rozhlas.cz/se-da-pozadat-o-prezkum-detskeho-certifikatu-navrhuje-haas-mala-nedokazu-si-9643167",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/se-da-pozadat-o-prezkum-detskeho-certifikatu-navrhuje-haas-mala-nedokazu-si-predstavit",
+        "affiliationRole": "Vládní zmocněnkyně pro lidská práva a předsedkyně poslaneckého klubu",
+        "roleNote": "ČRo uvádí Malou a Karla Haase jako dva hosty. Lukáš Matoška je moderátor a spolu s redakční značkou kma autor textu, nikoli host. Program dokládá jeden první termín a dvě reprízy.",
+        "professionalSource": {
+          "label": "Funkce a příslušnost podle představení hostky ČRo Plus",
+          "url": "https://plus.rozhlas.cz/se-da-pozadat-o-prezkum-detskeho-certifikatu-navrhuje-haas-mala-nedokazu-si-9643167"
+        },
+        "economic": "Debata se týká právních podmínek práce s dětmi a ochranné evidence. Malá nenavrhuje změnu daní, veřejných výdajů ani přerozdělování; její účast je proto doloženě mimo ekonomickou osu.",
+        "economicEvidence": {
+          "author": "Taťána Malá",
+          "date": "2026-09-15",
+          "locator": "Oddíl Stoletý zákaz?",
+          "quote": "Já jsem přesvědčená o tom, že stoletá evidence je naprosto v pořádku.",
+          "url": "https://plus.rozhlas.cz/se-da-pozadat-o-prezkum-detskeho-certifikatu-navrhuje-haas-mala-nedokazu-si-9643167"
+        },
+        "cultural": "Malá hájí stoletou překážku práce s dětmi bez individuálního přezkumu i pro závažné trestné činy nespáchané na dítěti. Jde o její vlastní úzce vymezený návrh omezující individuální volbu; použije se schválené osobní skóre −1, nikoli automaticky skóre ANO.",
+        "culturalEvidence": {
+          "author": "Taťána Malá",
+          "date": "2026-09-15",
+          "locator": "Oddíl Stoletý zákaz?",
+          "quote": "Já jsem přesvědčená o tom, že stoletá evidence je naprosto v pořádku, protože si neumím lidsky ani politicky představit nést zodpovědnost za to, že ti lidé znovu dětem ublíží, anebo že spáchají trestný čin na dětech.",
+          "url": "https://plus.rozhlas.cz/se-da-pozadat-o-prezkum-detskeho-certifikatu-navrhuje-haas-mala-nedokazu-si-9643167"
+        }
+      },
       {
         "institution": "ano",
         "date": "2026-11-18",

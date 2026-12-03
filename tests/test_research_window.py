@@ -1508,6 +1508,63 @@ class ResearchWindowTests(unittest.TestCase):
         self.assertTrue((ROOT / "site/public" /
                          images["andrea-hoffmannova"]["image"].lstrip("/")).is_file())
 
+    def test_september_child_certificate_debate_scores_cultural_and_excludes_economic(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/pro-proti/"
+                     "se-da-pozadat-o-prezkum-detskeho-certifikatu-navrhuje-haas-"
+                     "mala-nedokazu-si-predstavit")
+        episode = json.loads((source / "broadcasts" / "2026-09-15.json").read_text())[0]
+        self.assertEqual((episode["date"], episode["organizations"]),
+                         ("2026-09-15", ["ODS", "ANO"]))
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]], [
+            (21257715, False), (21257779, True), (21257799, True),
+        ])
+        self.assertEqual([item["name"] for item in episode["guestCredits"]],
+                         ["Karel Haas", "Taťána Malá"])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] == recording]
+        self.assertEqual({(item["person"], item["axis"], item["status"],
+                           item["assessment"]) for item in decisions}, {
+            ("Karel Haas", "economic", "excluded", None),
+            ("Karel Haas", "cultural", "relevant", "karel-haas-cultural-2026"),
+            ("Taťána Malá", "economic", "excluded", None),
+            ("Taťána Malá", "cultural", "relevant", "tatana-mala-cultural-2026"),
+        })
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in decisions}, {("equal-share", 2)})
+        assessments = {item["id"]: item for item in reviewed["assessments"]}
+        self.assertEqual((assessments["karel-haas-cultural-2026"]["subject"],
+                          assessments["karel-haas-cultural-2026"]["organization"],
+                          assessments["karel-haas-cultural-2026"]["score"]),
+                         ("karel-haas", "ODS", 1))
+        self.assertEqual((assessments["tatana-mala-cultural-2026"]["subject"],
+                          assessments["tatana-mala-cultural-2026"]["organization"],
+                          assessments["tatana-mala-cultural-2026"]["score"]),
+                         ("tatana-mala", "ANO", -1))
+        self.assertEqual(assessments["karel-haas-cultural-2026"]["evidenceHash"],
+                         "9310466ae697a430a356fdcdc33ef979c05a970b46e69901f2ae7a5d5adcbe20")
+        self.assertEqual(assessments["tatana-mala-cultural-2026"]["evidenceHash"],
+                         "70b9082dda996e965415f0043387af57416786954ddfa690c1631da4dde2a762")
+
+        profiles = {item["id"]: item for item in
+                    json.loads((source / "public-guest-profiles.json").read_text())}
+        for key in ("karel-haas", "tatana-mala"):
+            appearance = next(item for item in profiles[key]["appearances"]
+                              if item.get("archiveUrl") == recording)
+            self.assertIn("osobní skóre", appearance["cultural"])
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        self.assertTrue({("karel-haas", "ods"), ("tatana-mala", "ano")} <=
+                        {(item["guest"], item["institution"]) for item in affiliations})
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        self.assertEqual(credits[episode["creditSource"]]["presenter"], "Lukáš Matoška")
+        self.assertEqual(credits[episode["creditSource"]]["byline"],
+                         ["Lukáš Matoška", "kma"])
+        images = json.loads((source / "profile-images.json").read_text())
+        self.assertEqual(images["karel-haas"]["license"], "CC BY-SA 4.0")
+        self.assertEqual(images["tatana-mala"]["license"], "CC BY-SA 4.0")
+
     def test_september_eu_debate_applies_stan_score_and_keeps_dostal_uncertain(self):
         source = ROOT / "data/research"
         recording = ("https://www.mujrozhlas.cz/pro-proti/"

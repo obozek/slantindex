@@ -214,5 +214,21 @@
     "checked": "2026-12-03",
     "source": "https://www.psp.cz/sqw/detail.sqw?id=6905&s=1",
     "label": "Poslanecká sněmovna – mandát a členství v klubu Pirátů"
+  },
+  {
+    "guest": "karel-haas",
+    "institution": "ods",
+    "role": "Místopředseda strany, stínový ministr sportu, prevence a zdraví a poslanec",
+    "checked": "2026-12-03",
+    "source": "https://plus.rozhlas.cz/se-da-pozadat-o-prezkum-detskeho-certifikatu-navrhuje-haas-mala-nedokazu-si-9643167",
+    "label": "ČRo Plus – představení hosta v Pro a proti 15. září 2026"
+  },
+  {
+    "guest": "tatana-mala",
+    "institution": "ano",
+    "role": "Vládní zmocněnkyně pro lidská práva a předsedkyně poslaneckého klubu",
+    "checked": "2026-12-03",
+    "source": "https://plus.rozhlas.cz/se-da-pozadat-o-prezkum-detskeho-certifikatu-navrhuje-haas-mala-nedokazu-si-9643167",
+    "label": "ČRo Plus – představení hostky v Pro a proti 15. září 2026"
   }
 ]
