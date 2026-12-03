@@ -908,6 +908,37 @@
     }
   },
   {
+    "id": "cerge-ei",
+    "name": "CERGE-EI",
+    "kind": "Ekonomické výzkumné a vzdělávací pracoviště",
+    "description": "Společné pracoviště Univerzity Karlovy a Národohospodářského ústavu Akademie věd ČR zaměřené na ekonomický výzkum a doktorské vzdělávání. ČRo je u Jana Švejnara uvedlo jako profesní příslušnost, nikoli jako zastoupenou instituci.",
+    "about": "https://cerge-ei.cz/about-us",
+    "finding": "Oficiální profil CERGE-EI dokládá, že Jan Švejnar působí jako hostující profesor a od roku 1991 předsedá výkonnému a dozorčímu výboru. Vydání Pro a proti však jeho osobní rozpočtový postoj nepřipisuje instituci, proto CERGE-EI nemá z této účasti institucionální skóre.",
+    "publication": "https://cerge-ei.cz/people/jan-svejnar",
+    "example": {
+      "date": "2026-09-03",
+      "show": "Pro a proti",
+      "topic": "Schodek státního rozpočtu, veřejné investice a ekonomický růst",
+      "url": "https://plus.rozhlas.cz/vlada-ma-podporit-rust-souhlasi-s-vydaji-v-rozpoctu-ekonom-svejnar-musil-9640593"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-09-03",
+        "reason": "ČRo uvádí Jana Švejnara jako ekonoma z CERGE-EI, ale neříká, že mluví jménem pracoviště. Jeho návrh zvýšit produktivní veřejné investice se proto hodnotí jako osobní postoj a nepřenáší se na CERGE-EI.",
+        "document": "Pro a proti – uvedení hosta a odpověď k investicím",
+        "url": "https://plus.rozhlas.cz/vlada-ma-podporit-rust-souhlasi-s-vydaji-v-rozpoctu-ekonom-svejnar-musil-9640593"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-09-03",
+        "reason": "Vydání se týká rozpočtu, deficitu, veřejných investic a hospodářského růstu. Nedokládá stanovisko CERGE-EI k osobním svobodám, rovným právům ani tradičním pravidlům soukromého života.",
+        "document": "Pro a proti – text vydání o návrhu státního rozpočtu",
+        "url": "https://plus.rozhlas.cz/vlada-ma-podporit-rust-souhlasi-s-vydaji-v-rozpoctu-ekonom-svejnar-musil-9640593"
+      }
+    ]
+  },
+  {
     "id": "respekt",
     "name": "Respekt",
     "kind": "Zpravodajský týdeník",

@@ -431,6 +431,20 @@
     "license": "CC BY-SA 4.0",
     "alt": "Zdena Kašparová"
   },
+  "jan-svejnar": {
+    "source": "https://commons.wikimedia.org/wiki/File:Jan_%C5%A0vejnar_cropped.jpg",
+    "credit": "Knihkupectví Neoluxor",
+    "license": "CC BY-SA 3.0",
+    "image": "/profily/jan-svejnar.jpg",
+    "alt": "Jan Švejnar v roce 2008"
+  },
+  "kolumbijska-univerzita": {
+    "source": "https://commons.wikimedia.org/wiki/File:Columbia_University_1754.svg",
+    "credit": "Columbia University",
+    "license": "Public domain – jednoduché textové logo",
+    "image": "/profily/kolumbijska-univerzita.svg",
+    "alt": "Textové logo Kolumbijské univerzity"
+  },
   "mojmir-hampl": {
     "source": "https://commons.wikimedia.org/wiki/File:Mojm%C3%ADr_Hampl.jpg",
     "credit": "Draceane",

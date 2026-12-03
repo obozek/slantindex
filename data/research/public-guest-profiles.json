@@ -4375,5 +4375,88 @@
         }
       }
     ]
+  },
+  {
+    "id": "jan-svejnar",
+    "name": "Jan Švejnar",
+    "description": "Ekonom a profesor na Kolumbijské univerzitě, hostující profesor a dlouholetý předseda výkonného a dozorčího výboru CERGE-EI. V Pro a proti hájil vyšší objem produktivních veřejných investic na podporu růstu.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-03",
+        "topic": "Schodek státního rozpočtu, veřejné investice a ekonomický růst",
+        "url": "https://plus.rozhlas.cz/vlada-ma-podporit-rust-souhlasi-s-vydaji-v-rozpoctu-ekonom-svejnar-musil-9640593",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/vlada-ma-podporit-rust-souhlasi-s-vydaji-v-rozpoctu-ekonom-svejnar-musil-investice",
+        "institution": "kolumbijska-univerzita",
+        "affiliationRole": "Profesor",
+        "otherAffiliation": {
+          "institution": "cerge-ei",
+          "role": "Hostující profesor a předseda výkonného a dozorčího výboru"
+        },
+        "roleNote": "ČRo uvádí Jana Švejnara jako ekonoma z Kolumbijské univerzity a CERGE-EI, nikoli jako mluvčího těchto institucí. Jeho ekonomické skóre je proto osobní a na pracoviště se nepřenáší. Petr Musil je druhý host, Lukáš Matoška moderátor a spolu s redakční značkou vpl autor textu. Program dokládá jednu premiéru a tři reprízy.",
+        "professionalSource": {
+          "label": "CERGE-EI – profesní profil Jana Švejnara",
+          "url": "https://cerge-ei.cz/people/jan-svejnar"
+        },
+        "economic": "Švejnar výslovně požaduje vyšší objem veřejných investic, ovšem omezuje jej na produktivní projekty s vysokou návratností. Jde o osobní návrh omezeného zvýšení veřejných výdajů, proto se použije osobní ekonomické skóre +1; podklad nedokládá široké zvýšení daní i přerozdělování odpovídající +2.",
+        "economicEvidence": {
+          "author": "Jan Švejnar",
+          "date": "2026-09-03",
+          "locator": "Odpověď k investičnímu rozsahu návrhu rozpočtu",
+          "quote": "Já bych byl ještě pro větší míru investic. Ale efektivních investic, to znamená velmi produktivních investic.",
+          "url": "https://plus.rozhlas.cz/vlada-ma-podporit-rust-souhlasi-s-vydaji-v-rozpoctu-ekonom-svejnar-musil-9640593"
+        },
+        "cultural": "Vydání se věnuje státnímu rozpočtu, deficitu, veřejným investicím a hospodářskému růstu. Nedokládá Švejnarův postoj k osobním svobodám, rovným právům ani tradičním pravidlům soukromého života, proto je jeho příspěvek pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Jan Švejnar",
+          "date": "2026-09-03",
+          "locator": "Odpověď k investicím do dopravy, vědy a vzdělávání",
+          "quote": "To, co půjde na dopravu, je důležité. Věda, výzkum, kvalitní vzdělávání a špičkové, ve všem je potřeba jít do excelence, projekty s vysokou návratností.",
+          "url": "https://plus.rozhlas.cz/vlada-ma-podporit-rust-souhlasi-s-vydaji-v-rozpoctu-ekonom-svejnar-musil-9640593"
+        }
+      }
+    ]
+  },
+  {
+    "id": "petr-musil",
+    "name": "Petr Musil",
+    "description": "Ekonom a člen Národní rozpočtové rady ve funkčním období 2022–2028. V Pro a proti odmítl zvýšení schodku a další přesun zdrojů ze soukromého do veřejného sektoru.",
+    "portraitNote": {
+      "text": "ČRo zveřejnilo společnou fotografii hostů s kreditem Kateřiny Cibulky a NRR publikuje Musilovu podobiznu, ale ani jeden zdroj nedokládá licenci k převzetí samostatného portrétu. Snímek proto nepřebíráme.",
+      "url": "https://www.mujrozhlas.cz/pro-proti/vlada-ma-podporit-rust-souhlasi-s-vydaji-v-rozpoctu-ekonom-svejnar-musil-investice",
+      "label": "ČRo – vydání s fotografií a uvedenou autorkou"
+    },
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-03",
+        "topic": "Schodek státního rozpočtu, veřejné investice a ekonomický růst",
+        "url": "https://plus.rozhlas.cz/vlada-ma-podporit-rust-souhlasi-s-vydaji-v-rozpoctu-ekonom-svejnar-musil-9640593",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/vlada-ma-podporit-rust-souhlasi-s-vydaji-v-rozpoctu-ekonom-svejnar-musil-investice",
+        "institution": "narodni-rozpoctova-rada",
+        "affiliationRole": "Člen",
+        "roleNote": "ČRo uvádí Petra Musila jako člena Národní rozpočtové rady, ale nevydává jeho odpovědi za stanovisko rady. Členství je doložená profesní příslušnost; pro tuto účast se používá Musilovo osobní skóre, nikoli institucionální posudek NRR. Jan Švejnar je druhý host, Lukáš Matoška moderátor a spolu s redakční značkou vpl autor textu. Program dokládá jednu premiéru a tři reprízy.",
+        "professionalSource": {
+          "label": "Národní rozpočtová rada – členové a funkční období",
+          "url": "https://www.rozpoctovarada.cz/nrr/clenove-nrr/"
+        },
+        "economic": "Musil odmítá zvýšení schodku a další přesouvání lidských a kapitálových zdrojů ze soukromého do veřejného sektoru. Jde o osobní návrh omezeného snížení veřejných výdajů proti vládnímu návrhu, proto se použije osobní ekonomické skóre −1. Nevyzývá k širokému snížení daní, výdajů i přerozdělování, takže podklad nestačí pro −2.",
+        "economicEvidence": {
+          "author": "Petr Musil",
+          "date": "2026-09-03",
+          "locator": "Oddíl Investice do infrastruktury, odpověď k fiskálnímu impulzu",
+          "quote": "Nepotřebujeme do té ekonomiky nalévat víc peněz a přetahovat lidské i kapitálové zdroje ze soukromého sektoru do veřejného sektoru, protože to se mimo jiné projeví tím, že když se budeme všichni soustředit na výstavbu dálnic, železnic a silnic, tak o to méně budeme mít výstavbu třeba bytů.",
+          "url": "https://plus.rozhlas.cz/vlada-ma-podporit-rust-souhlasi-s-vydaji-v-rozpoctu-ekonom-svejnar-musil-9640593"
+        },
+        "cultural": "Vydání se věnuje státnímu rozpočtu, deficitu, veřejným investicím a hospodářskému růstu. Nedokládá Musilův postoj k osobním svobodám, rovným právům ani tradičním pravidlům soukromého života, proto je jeho příspěvek pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Petr Musil",
+          "date": "2026-09-03",
+          "locator": "Odpověď k podílu investic a zvýšení schodku",
+          "quote": "Takzvané investice na celkových výdajích zaujímají nějakých 11 procent, což není nijak výrazně jiné, než bylo v minulých letech. Není důvod, aby se zvyšoval schodek.",
+          "url": "https://plus.rozhlas.cz/vlada-ma-podporit-rust-souhlasi-s-vydaji-v-rozpoctu-ekonom-svejnar-musil-9640593"
+        }
+      }
+    ]
   }
 ]

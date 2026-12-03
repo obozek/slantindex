@@ -318,5 +318,29 @@
     "checked": "2026-12-03",
     "source": "https://www.psp.cz/sqw/detail.sqw?id=6205",
     "label": "Poslanecká sněmovna – mandát a vedení klubu KDU-ČSL Mariana Jurečky"
+  },
+  {
+    "guest": "jan-svejnar",
+    "institution": "kolumbijska-univerzita",
+    "role": "Profesor ekonomie a mezinárodních vztahů",
+    "checked": "2026-12-03",
+    "source": "https://econ.columbia.edu/econpeople/jan-svejnar/",
+    "label": "Kolumbijská univerzita – profesní profil Jana Švejnara"
+  },
+  {
+    "guest": "jan-svejnar",
+    "institution": "cerge-ei",
+    "role": "Hostující profesor a předseda výkonného a dozorčího výboru",
+    "checked": "2026-12-03",
+    "source": "https://cerge-ei.cz/people/jan-svejnar",
+    "label": "CERGE-EI – profesní profil Jana Švejnara"
+  },
+  {
+    "guest": "petr-musil",
+    "institution": "narodni-rozpoctova-rada",
+    "role": "Člen rady ve funkčním období 2022–2028",
+    "checked": "2026-12-03",
+    "source": "https://www.rozpoctovarada.cz/nrr/clenove-nrr/",
+    "label": "Národní rozpočtová rada – členové a funkční období"
   }
 ]

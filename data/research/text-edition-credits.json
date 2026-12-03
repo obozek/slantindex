@@ -599,5 +599,14 @@
       "aha"
     ],
     "bylineSource": "https://plus.rozhlas.cz/cistky-ci-kvalitnejsi-urady-hrozi-rychlejsi-vyhazovani-rika-jurecka-ozanova-9641396"
+  },
+  "https://plus.rozhlas.cz/vlada-ma-podporit-rust-souhlasi-s-vydaji-v-rozpoctu-ekonom-svejnar-musil-9640593": {
+    "presenter": "Lukáš Matoška",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/09/03/plus.json",
+    "byline": [
+      "Lukáš Matoška",
+      "vpl"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/vlada-ma-podporit-rust-souhlasi-s-vydaji-v-rozpoctu-ekonom-svejnar-musil-9640593"
   }
 }

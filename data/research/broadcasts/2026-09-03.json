@@ -1,0 +1,46 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-09-03",
+    "topic": "Schodek státního rozpočtu, veřejné investice a ekonomický růst",
+    "source": "https://www.mujrozhlas.cz/pro-proti/vlada-ma-podporit-rust-souhlasi-s-vydaji-v-rozpoctu-ekonom-svejnar-musil-investice",
+    "organizations": [],
+    "creditSource": "https://plus.rozhlas.cz/vlada-ma-podporit-rust-souhlasi-s-vydaji-v-rozpoctu-ekonom-svejnar-musil-9640593",
+    "guestCredits": [
+      {
+        "name": "Jan Švejnar",
+        "capacity": "ekonom z Kolumbijské univerzity a institutu CERGE-EI"
+      },
+      {
+        "name": "Petr Musil",
+        "capacity": "člen Národní rozpočtové rady"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21256457,
+        "start": "2026-09-03T09:33:20+02:00",
+        "end": "2026-09-03T09:59:24+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21256487,
+        "start": "2026-09-03T14:33:43+02:00",
+        "end": "2026-09-03T14:59:47+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21256521,
+        "start": "2026-09-03T22:35:16+02:00",
+        "end": "2026-09-03T22:58:25+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21256541,
+        "start": "2026-09-04T03:33:55+02:00",
+        "end": "2026-09-04T03:59:59+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]
