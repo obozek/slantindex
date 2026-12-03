@@ -37,6 +37,43 @@
     ]
   },
   {
+    "id": "andrea-hoffmannova",
+    "name": "Andrea Hoffmannová",
+    "description": "Pirátská poslankyně a členka sněmovního výboru pro vzdělávání. V Pro a proti odmítla úspory na školní inkluzi a požadovala plné financování odborných pozic ve školách.",
+    "appearances": [
+      {
+        "date": "2026-09-16",
+        "show": "Pro a proti",
+        "topic": "Financování školní inkluze a podpůrných profesí",
+        "url": "https://plus.rozhlas.cz/skrtejme-na-inkluzi-ale-ne-bezhlave-rika-krejci-hoffmannova-optimalizovat-ano-9643437",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/b37f6aa0-dc81-3251-bc83-4dc56c43802a",
+        "institution": "pirati",
+        "affiliationRole": "Poslankyně",
+        "roleNote": "ČRo uvádí jako hosty poslankyni Andreu Hoffmannovou za Piráty a poslance Miroslava Krejčího za Motoristy. Lukáš Matoška je moderátor a spolu s redakční značkou dci autor textu, nikoli host. Vydání má jeden první termín a tři reprízy.",
+        "professionalSource": {
+          "label": "Mandát a členství v poslaneckém klubu Pirátů",
+          "url": "https://www.psp.cz/sqw/detail.sqw?id=6905&s=1"
+        },
+        "economic": "Hoffmannová označuje inkluzi za podfinancovanou a požaduje stoprocentní financování důležitých odborných pozic. Jde o její vlastní, omezený návrh vyšších veřejných výdajů v jedné oblasti; použije se schválené osobní skóre +1.",
+        "economicEvidence": {
+          "author": "Andrea Hoffmannová",
+          "date": "2026-09-16",
+          "locator": "Odpověď k možným úsporám na inkluzi",
+          "quote": "Já bych byla ráda, abychom dali školám a pedagogům podmínky k tomu, ať můžou dělat kvalitní práci, ať stoprocentně financujeme odborné pozice, které jsou důležité.",
+          "url": "https://plus.rozhlas.cz/skrtejme-na-inkluzi-ale-ne-bezhlave-rika-krejci-hoffmannova-optimalizovat-ano-9643437"
+        },
+        "cultural": "Debata řeší financování, počet asistentů, stabilitu a kvalitu služeb. Text neobsahuje návrh změny osobních práv, rovnosti ani tradičních společenských pravidel; účast je proto doloženě mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Lukáš Matoška",
+          "date": "2026-09-16",
+          "locator": "Závěrečná anotace vydání",
+          "quote": "Je asistentů pedagoga dostatek, nebo nedostatek? A je potřeba posílit speciální školy?",
+          "url": "https://plus.rozhlas.cz/skrtejme-na-inkluzi-ale-ne-bezhlave-rika-krejci-hoffmannova-optimalizovat-ano-9643437"
+        }
+      }
+    ]
+  },
+  {
     "id": "ales-belohradsky",
     "name": "Aleš Bělohradský",
     "description": "Analytik Centra veřejných financí se zaměřením na státní rozpočet. V Ranním Plus hodnotil návrh na rok 2027 a možnosti konsolidace.",
@@ -1967,6 +2004,36 @@
     "name": "Miroslav Krejčí",
     "description": "Poslanec za Motoristy sobě, bývalý ředitel CERMATu a místopředseda sněmovního výboru pro vzdělávání. V debatách ČRo mluvil o inkluzi, školských poradnách a školním stravování.",
     "appearances": [
+      {
+        "date": "2026-09-16",
+        "show": "Pro a proti",
+        "topic": "Financování školní inkluze a podpůrných profesí",
+        "url": "https://plus.rozhlas.cz/skrtejme-na-inkluzi-ale-ne-bezhlave-rika-krejci-hoffmannova-optimalizovat-ano-9643437",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/b37f6aa0-dc81-3251-bc83-4dc56c43802a",
+        "institution": "motoriste-sobe",
+        "affiliationRole": "Poslanec",
+        "roleNote": "ČRo uvádí jako hosty poslance Miroslava Krejčího za Motoristy a poslankyni Andreu Hoffmannovou za Piráty. Lukáš Matoška je moderátor a spolu s redakční značkou dci autor textu, nikoli host. Vydání má jeden první termín a tři reprízy.",
+        "professionalSource": {
+          "label": "Mandát a členství v poslaneckém klubu Motoristé sobě",
+          "url": "https://www.psp.cz/sqw/detail.sqw?id=7016&o=10&s=1"
+        },
+        "economic": "Krejčí chce snížit vynakládané prostředky při zachování nebo zvýšení služeb. ČRo jej představuje jako poslance za Motoristy, proto se použije tehdy platné schválené ekonomické skóre Motoristů sobě −1, nikoli osobní skóre Krejčího.",
+        "economicEvidence": {
+          "author": "Miroslav Krejčí",
+          "date": "2026-09-16",
+          "locator": "Úvodní odpověď k cíli změn inkluze",
+          "quote": "My chceme snížit množství prostředků, které se vynakládají, a zároveň zachovat – nebo pokud možno, ještě zvýšit – služby.",
+          "url": "https://plus.rozhlas.cz/skrtejme-na-inkluzi-ale-ne-bezhlave-rika-krejci-hoffmannova-optimalizovat-ano-9643437"
+        },
+        "cultural": "Debata řeší financování, efektivitu a kvalitu podpory ve školách. Text nepřipisuje Krejčímu návrh změny osobních práv, rovnosti ani tradičních společenských pravidel; účast je proto doloženě mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Lukáš Matoška",
+          "date": "2026-09-16",
+          "locator": "Závěrečná anotace vydání",
+          "quote": "Je asistentů pedagoga dostatek, nebo nedostatek? A je potřeba posílit speciální školy?",
+          "url": "https://plus.rozhlas.cz/skrtejme-na-inkluzi-ale-ne-bezhlave-rika-krejci-hoffmannova-optimalizovat-ano-9643437"
+        }
+      },
       {
         "date": "2026-11-02",
         "show": "Pro a proti",

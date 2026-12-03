@@ -1453,6 +1453,61 @@ class ResearchWindowTests(unittest.TestCase):
             self.assertTrue((ROOT / "site/public" /
                              images[key]["image"].lstrip("/")).is_file())
 
+    def test_september_inclusion_debate_scores_economic_and_excludes_cultural(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/rapi/view/episode/"
+                     "b37f6aa0-dc81-3251-bc83-4dc56c43802a")
+        episode = json.loads((source / "broadcasts" / "2026-09-16.json").read_text())[0]
+        self.assertEqual((episode["date"], episode["organizations"]),
+                         ("2026-09-16", ["Piráti", "Motoristé sobě"]))
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]], [
+            (21257826, False), (21257856, True), (21257889, True),
+            (21257909, True),
+        ])
+        self.assertEqual([item["name"] for item in episode["guestCredits"]],
+                         ["Andrea Hoffmannová", "Miroslav Krejčí"])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] == recording]
+        self.assertEqual({(item["person"], item["axis"], item["status"],
+                           item["assessment"]) for item in decisions}, {
+            ("Andrea Hoffmannová", "economic", "relevant",
+             "andrea-hoffmannova-economic-2026"),
+            ("Andrea Hoffmannová", "cultural", "excluded", None),
+            ("Miroslav Krejčí", "economic", "relevant",
+             "motoriste-sobe-economic-2025"),
+            ("Miroslav Krejčí", "cultural", "excluded", None),
+        })
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in decisions}, {("equal-share", 2)})
+        assessments = {item["id"]: item for item in reviewed["assessments"]}
+        andrea = assessments["andrea-hoffmannova-economic-2026"]
+        self.assertEqual((andrea["subject"], andrea["organization"],
+                          andrea["score"], andrea["status"]),
+                         ("andrea-hoffmannova", "Piráti", 1, "scored"))
+        self.assertEqual(andrea["evidenceHash"],
+                         "07c7de49e0b62624bfe1c834b55033227db7963e6c34a3f7dc27b22d792f327f")
+
+        profiles = {item["id"]: item for item in
+                    json.loads((source / "public-guest-profiles.json").read_text())}
+        self.assertEqual(profiles["andrea-hoffmannova"]["appearances"][0]["institution"],
+                         "pirati")
+        krejci = next(item for item in profiles["miroslav-krejci"]["appearances"]
+                      if item.get("archiveUrl") == recording)
+        self.assertEqual(krejci["institution"], "motoriste-sobe")
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        self.assertIn(("andrea-hoffmannova", "pirati"),
+                      {(item["guest"], item["institution"]) for item in affiliations})
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        self.assertEqual(credits[episode["creditSource"]]["presenter"], "Lukáš Matoška")
+        self.assertEqual(credits[episode["creditSource"]]["byline"],
+                         ["Lukáš Matoška", "dci"])
+        images = json.loads((source / "profile-images.json").read_text())
+        self.assertEqual(images["andrea-hoffmannova"]["license"], "CC BY-SA 4.0")
+        self.assertTrue((ROOT / "site/public" /
+                         images["andrea-hoffmannova"]["image"].lstrip("/")).is_file())
+
     def test_september_eu_debate_applies_stan_score_and_keeps_dostal_uncertain(self):
         source = ROOT / "data/research"
         recording = ("https://www.mujrozhlas.cz/pro-proti/"

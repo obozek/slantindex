@@ -519,5 +519,14 @@
       "ntu"
     ],
     "bylineSource": "https://plus.rozhlas.cz/von-der-leyenova-ukazala-jasnou-vizi-chvali-farsky-dostal-jeji-hospodarske-9643674"
+  },
+  "https://plus.rozhlas.cz/skrtejme-na-inkluzi-ale-ne-bezhlave-rika-krejci-hoffmannova-optimalizovat-ano-9643437": {
+    "presenter": "Lukáš Matoška",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/09/16/plus.json",
+    "byline": [
+      "Lukáš Matoška",
+      "dci"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/skrtejme-na-inkluzi-ale-ne-bezhlave-rika-krejci-hoffmannova-optimalizovat-ano-9643437"
   }
 }

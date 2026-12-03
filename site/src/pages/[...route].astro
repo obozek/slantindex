@@ -5,7 +5,7 @@ import Credits from "../components/Credits.astro";
 import {axes,axisName,airKinds,data,dateText,entityUrl,evidenceUrl,filters,name,number,roleNames,signed,statuses,timeText,viewUrl} from "../lib/data";
 import type {Credit,Point} from "../lib/data";
 import {publicAssessments, publicDecisions} from "../lib/reviews";
-import {guests} from "../lib/profiles";
+import {guests, institutions} from "../lib/profiles";
 
 export function getStaticPaths() {
   const paths=[];
@@ -30,8 +30,10 @@ const air=type==="airing"?rec.airing[id]:null;
 const ep=air?rec.episode[air.episode]:type==="episode"?rec.episode[id]:null;
 const institutional = type==="assessment" ? publicAssessments[id] : undefined;
 const review=type==="assessment"?institutional ?? rec.assessment[id]:null;
-const reviewGuest=review && institutional && !institutional.organization
+const reviewGuest=review && institutional
   ? guests.find(guest=>guest.id===review.subject) : undefined;
+const reviewOrganization=institutional?.organization
+  ? institutions.find(item=>item.name===institutional.organization) : undefined;
 const reviewOwner=reviewGuest?.name ?? institutional?.organization ?? (review ? name(review.subject) : "");
 const reviewOwnerUrl=reviewGuest ? "/hoste/"+reviewGuest.id+"/"
   : institutional ? "/instituce/"+review!.subject+"/" : review ? entityUrl(review.subject) : "";
@@ -63,6 +65,7 @@ return <article class="person" id={p}><h3><a href={entityUrl(p)}>{name(p)}</a></
 {axes.map(axis=>{const e=app.exclusions?.[axis]; return e && <p>{axisName[axis]} · Mimo rozsah osy · {e.reason} <a href={evidenceUrl(e.source)}>{e.author} · {dateText(e.date)}</a> · <q>{e.quote}</q></p>;})}
 <blockquote>{app.passage}</blockquote><a href={evidenceUrl(app.source)}>Doklad o účasti ↗</a></article>})}</>}
 {review && <><p class="lead"><a href={reviewOwnerUrl}>{reviewOwner}</a> · {axisName[review.axis]} · {review.score===null?statuses[review.status]:signed(review.score)}</p>
+{reviewGuest && reviewOrganization && <p>Skóre patří osobě. V posuzované účasti zastupovala <a href={"/instituce/"+reviewOrganization.id+"/"}>{reviewOrganization.name}</a>; nejde o skóre této instituce.</p>}
 <p>{review.reason}</p><p>Platí od {dateText(review.since)}{review.until && " do "+dateText(review.until)+" (mimo tento den)"} · revize {review.revision} z {dateText(review.reviewedAt)}</p>
 {institutional && <><p>{institutional.counterevidence}</p><p>Automatické posouzení podle metodiky <a href={"https://github.com/obozek/slantindex/blob/"+institutional.ruleVersion+"/METHODOLOGY.md"}>{institutional.ruleVersion}</a>.</p>
 {publicDecisions.filter(d=>d.assessment===id).map(d=><p>{d.person} · {dateText(d.date)} · {d.reason}{d.creditMethod === "equal-share" && <> Podíl vydání je metodicky přidělen rovným dílem mezi {d.participantCount} hosty; nejde o měření řeči.</>}{" "}<a href={d.source}>Doklad ČRo</a></p>)}
