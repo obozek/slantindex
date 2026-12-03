@@ -502,5 +502,29 @@
     "checked": "2026-12-03",
     "source": "https://www.psp.cz/sqw/detail.sqw?id=346&s=1",
     "label": "Poslanecká sněmovna – funkce Petra Bendla"
+  },
+  {
+    "guest": "jana-murova",
+    "institution": "ano",
+    "role": "Poslankyně zvolená za ANO 2011 a členka poslaneckého klubu ANO 2011",
+    "checked": "2026-12-03",
+    "source": "https://www.psp.cz/sqw/detail.sqw?id=7025",
+    "label": "Poslanecká sněmovna – mandát a členství Jany Murové v klubu ANO"
+  },
+  {
+    "guest": "lucie-sedmihradska",
+    "institution": "stan",
+    "role": "Poslankyně zvolená za STAN a členka poslaneckého klubu STAN",
+    "checked": "2026-12-03",
+    "source": "https://www.psp.cz/sqw/text/detail.sqw?id=7042",
+    "label": "Poslanecká sněmovna – mandát a členství Lucie Sedmihradské v klubu STAN"
+  },
+  {
+    "guest": "lucie-sedmihradska",
+    "institution": "vysoka-skola-ekonomicka-v-praze",
+    "role": "Docentka působící na VŠE v Praze",
+    "checked": "2026-12-03",
+    "source": "https://www.starostove.cz/persons/lucie-sedmihradska",
+    "label": "STAN – profesní profil Lucie Sedmihradské"
   }
 ]

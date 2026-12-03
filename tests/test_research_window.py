@@ -1,4 +1,5 @@
 from copy import deepcopy
+from collections import Counter
 from datetime import date
 import csv
 import json
@@ -2604,6 +2605,83 @@ class ResearchWindowTests(unittest.TestCase):
         self.assertEqual(images["petr-bendl"]["license"], "CC BY 2.0")
         self.assertTrue((ROOT / "site/public" /
                          images["petr-bendl"]["image"].lstrip("/")).is_file())
+
+    def test_august_budget_rules_debate_applies_personal_and_party_scores(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/pro-proti/"
+                     "jaka-budou-pravidla-pro-rozpocet")
+        episode = json.loads((source / "broadcasts" /
+                              "2026-08-24.json").read_text())[0]
+        self.assertEqual((episode["date"], episode["organizations"]),
+                         ("2026-08-24", ["ANO", "STAN"]))
+        self.assertEqual([(slot["id"], slot["repeat"])
+                          for slot in episode["slots"]], [
+            (21200301, False), (21200365, True), (21200385, True),
+        ])
+        self.assertEqual([item["name"] for item in episode["guestCredits"]],
+                         ["Jana Murová", "Lucie Sedmihradská"])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        assessment = next(item for item in reviewed["assessments"]
+                          if item["id"] == "jana-murova-economic-2026")
+        self.assertEqual((assessment["subject"], assessment["organization"],
+                          assessment["axis"], assessment["score"],
+                          assessment["status"]),
+                         ("jana-murova", "ANO", "economic", 1, "scored"))
+        self.assertEqual(assessment["evidenceHash"],
+                         "e48fc32d6abaf20354e191fb169b80948802dec7ec2e1cd4886fc01d40e026d1")
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] == recording]
+        self.assertEqual({(item["person"], item["axis"], item["status"],
+                           item["assessment"]) for item in decisions}, {
+            ("Jana Murová", "economic", "relevant",
+             "jana-murova-economic-2026"),
+            ("Jana Murová", "cultural", "excluded", None),
+            ("Lucie Sedmihradská", "economic", "relevant",
+             "stan-economic-2025"),
+            ("Lucie Sedmihradská", "cultural", "excluded", None),
+        })
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in decisions}, {("equal-share", 2)})
+        self.assertTrue(all(item["quote"].strip() and item["reason"].strip()
+                            for item in decisions))
+
+        profiles = {item["id"]: item for item in
+                    json.loads((source / "public-guest-profiles.json").read_text())}
+        murova = next(item for item in profiles["jana-murova"]["appearances"]
+                      if item["date"] == "2026-08-24")
+        sedmihradska = profiles["lucie-sedmihradska"]["appearances"][0]
+        self.assertEqual((murova["institution"],
+                          sedmihradska["institution"]), ("ano", "stan"))
+        self.assertIn("dvě reprízy", sedmihradska["roleNote"])
+        self.assertEqual(sedmihradska["otherAffiliation"]["institution"],
+                         "vysoka-skola-ekonomicka-v-praze")
+
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        pairs = {(item["guest"], item["institution"]) for item in affiliations}
+        self.assertTrue({("jana-murova", "ano"),
+                         ("lucie-sedmihradska", "stan"),
+                         ("lucie-sedmihradska",
+                          "vysoka-skola-ekonomicka-v-praze")} <= pairs)
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        self.assertEqual(credits[episode["creditSource"]]["presenter"],
+                         "Lukáš Matoška")
+        self.assertEqual(credits[episode["creditSource"]]["byline"],
+                         ["Lukáš Matoška", "esta"])
+
+        duplicate_keys = []
+        def detect_duplicates(pairs):
+            duplicate_keys.extend(key for key, count in
+                                  Counter(key for key, _ in pairs).items()
+                                  if count > 1)
+            return dict(pairs)
+        images = json.loads((source / "profile-images.json").read_text(),
+                            object_pairs_hook=detect_duplicates)
+        self.assertEqual(duplicate_keys, [])
+        self.assertEqual(images["lucie-sedmihradska"]["license"],
+                         "CC BY-SA 4.0")
+        self.assertTrue((ROOT / "site/public" /
+                         images["lucie-sedmihradska"]["image"].lstrip("/")).is_file())
 
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity

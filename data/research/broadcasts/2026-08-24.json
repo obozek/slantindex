@@ -1,0 +1,43 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-08-24",
+    "topic": "Novela rozpočtových pravidel a uvolnění výdajových rámců",
+    "source": "https://www.mujrozhlas.cz/pro-proti/jaka-budou-pravidla-pro-rozpocet",
+    "organizations": [
+      "ANO",
+      "STAN"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/bezuzdne-zadluzovani-nova-pravidla-nezpusobi-ujistuje-ano-starostove-znici-9638471",
+    "guestCredits": [
+      {
+        "name": "Jana Murová",
+        "capacity": "vládní poslankyně za ANO a členka sněmovního rozpočtového výboru"
+      },
+      {
+        "name": "Lucie Sedmihradská",
+        "capacity": "poslankyně za STAN a členka sněmovního rozpočtového výboru"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21200301,
+        "start": "2026-08-24T09:34:48+02:00",
+        "end": "2026-08-24T09:58:55+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21200365,
+        "start": "2026-08-24T22:33:33+02:00",
+        "end": "2026-08-24T22:57:40+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21200385,
+        "start": "2026-08-25T03:33:21+02:00",
+        "end": "2026-08-25T03:57:28+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]

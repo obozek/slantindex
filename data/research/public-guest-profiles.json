@@ -1093,7 +1093,7 @@
   {
     "id": "jana-murova",
     "name": "Jana Murová",
-    "description": "Poslankyně za ANO ve sněmovním rozpočtovém výboru. V Kulatém stole debatovali jeho členové o rozpočtu na rok 2027.",
+    "description": "Poslankyně za ANO a členka sněmovního rozpočtového výboru. V Pro a proti hájila uvolnění rozpočtových pravidel a veřejné investice.",
     "appearances": [
       {
         "show": "Kulatý stůl",
@@ -1111,6 +1111,36 @@
           "locator": "ČT24 o návrhu rozpočtu na rok 2027"
         },
         "cultural": "Text ČRo uvádí otázky k daním a výdajům. Osobní postoj k občanským právům nebo společenským normám v tomto vydání nedokládá."
+      },
+      {
+        "show": "Pro a proti",
+        "date": "2026-08-24",
+        "topic": "Novela rozpočtových pravidel a uvolnění výdajových rámců",
+        "url": "https://plus.rozhlas.cz/bezuzdne-zadluzovani-nova-pravidla-nezpusobi-ujistuje-ano-starostove-znici-9638471",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/jaka-budou-pravidla-pro-rozpocet",
+        "institution": "ano",
+        "affiliationRole": "Poslankyně a členka sněmovního rozpočtového výboru",
+        "roleNote": "ČRo uvádí Janu Murovou jako vládní poslankyni ANO a Lucii Sedmihradskou jako poslankyni STAN; obě byly členkami rozpočtového výboru. Lukáš Matoška je moderátor a spolu s redakční značkou esta autor textu, nikoli host. Program dokládá jednu premiéru a dvě reprízy. Pro ekonomickou osu se používá Murové doložené osobní skóre +1, nikoli širší skóre ANO −1.",
+        "professionalSource": {
+          "label": "Poslanecká sněmovna – mandát a členství Jany Murové v klubu ANO",
+          "url": "https://www.psp.cz/sqw/detail.sqw?id=7025"
+        },
+        "economic": "Murová odmítá skokové snížení výdajů, prosazuje uvolnění pravidel a výdaje na dopravní infrastrukturu, energetiku a začínající firmy. Jde o její vlastní omezený návrh vyšších veřejných výdajů, proto odpovídá osobnímu ekonomickému skóre +1; nepřenáší se na ANO.",
+        "economicEvidence": {
+          "author": "Jana Murová",
+          "date": "2026-08-24",
+          "locator": "Úvodní odpověď k důvodu změny rozpočtových pravidel",
+          "quote": "Jestliže jsme v roce 2026 na deficitu 310 miliard, není možné skokově snížit výdaje na 150 miliard korun a zároveň tím neparalyzovat služby pro občany.",
+          "url": "https://plus.rozhlas.cz/bezuzdne-zadluzovani-nova-pravidla-nezpusobi-ujistuje-ano-starostove-znici-9638471"
+        },
+        "cultural": "Murové příspěvek řeší rozpočtová pravidla, veřejné výdaje a investice. Text nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je účast doloženě mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Jana Murová",
+          "date": "2026-08-24",
+          "locator": "Odpověď k investicím a hospodářskému růstu",
+          "quote": "Je třeba investovat do oboru s vysokým multiplikačním efektem, kde se to vrátí v daních, tedy do start-upů, do dopravní infrastruktury, do energetiky.",
+          "url": "https://plus.rozhlas.cz/bezuzdne-zadluzovani-nova-pravidla-nezpusobi-ujistuje-ano-starostove-znici-9638471"
+        }
       }
     ],
     "portraitNote": {
@@ -5071,6 +5101,47 @@
           "locator": "Úvodní odpověď k vlastnickému právu",
           "quote": "Předkupní právo je v podstatě zásah do práv vlastnických, které říká, že je někdo povinen tomu, kdo si u něj pronajímá půdu, nabídnout tuto půdu, pokud ji bude prodávat.",
           "url": "https://plus.rozhlas.cz/na-urodne-pude-se-stavi-sklady-haji-ano-predkupni-pravo-zemedelcu-ods-podana-9638709"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lucie-sedmihradska",
+    "name": "Lucie Sedmihradská",
+    "description": "Poslankyně STAN, členka sněmovního rozpočtového výboru a docentka veřejných financí na VŠE. V Pro a proti odmítla zrušení fiskálních omezení vlády.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-08-24",
+        "topic": "Novela rozpočtových pravidel a uvolnění výdajových rámců",
+        "url": "https://plus.rozhlas.cz/bezuzdne-zadluzovani-nova-pravidla-nezpusobi-ujistuje-ano-starostove-znici-9638471",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/jaka-budou-pravidla-pro-rozpocet",
+        "institution": "stan",
+        "affiliationRole": "Poslankyně a členka sněmovního rozpočtového výboru",
+        "otherAffiliation": {
+          "institution": "vysoka-skola-ekonomicka-v-praze",
+          "role": "Docentka veřejných financí"
+        },
+        "roleNote": "ČRo uvádí Lucii Sedmihradskou jako poslankyni STAN a Janu Murovou jako vládní poslankyni ANO; obě byly členkami rozpočtového výboru. Lukáš Matoška je moderátor a spolu s redakční značkou esta autor textu, nikoli host. Program dokládá jednu premiéru a dvě reprízy. Sedmihradské námitka k fiskální expanzi sama neurčuje celkový osobní směr daní a přerozdělování, proto se podle metodiky použije tehdy platný posudek STAN +1.",
+        "professionalSource": {
+          "label": "Poslanecká sněmovna – mandát a členství Lucie Sedmihradské v klubu STAN",
+          "url": "https://www.psp.cz/sqw/text/detail.sqw?id=7042"
+        },
+        "economic": "Sedmihradská odmítá intenzivní fiskální expanzi v době konjunktury a požaduje zachovat účinná rozpočtová omezení. Výrok je ekonomicky relevantní, ale nevyčísluje osobní celkový návrh daní, výdajů ani přerozdělování; pro výpočet proto platí schválené ekonomické skóre STAN +1, nikoli osobní skóre této námitky.",
+        "economicEvidence": {
+          "author": "Lucie Sedmihradská",
+          "date": "2026-08-24",
+          "locator": "Závěrečná odpověď k fiskální expanzi v době konjunktury",
+          "quote": "Jsme na ekonomickém vrcholu a prostor pro další stimulaci růstu je omezený.",
+          "url": "https://plus.rozhlas.cz/bezuzdne-zadluzovani-nova-pravidla-nezpusobi-ujistuje-ano-starostove-znici-9638471"
+        },
+        "cultural": "Sedmihradské příspěvek řeší zadlužování, fiskální pravidla a dělbu rozpočtových pravomocí. Text nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je účast doloženě mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Lucie Sedmihradská",
+          "date": "2026-08-24",
+          "locator": "Odpověď k účelu fiskálních pravidel a výdajovým rámcům",
+          "quote": "Fiskální pravidla stanoví výdajové rámce, do kterých se musí rozpočet vejít.",
+          "url": "https://plus.rozhlas.cz/bezuzdne-zadluzovani-nova-pravidla-nezpusobi-ujistuje-ano-starostove-znici-9638471"
         }
       }
     ]

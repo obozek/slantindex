@@ -369,11 +369,6 @@
     "credit": "Autor neuveden",
     "license": "Public domain"
   },
-  "stan": {
-    "source": "https://commons.wikimedia.org/wiki/File:Logo_STAROSTOV%C3%89.svg",
-    "credit": "Bruex",
-    "license": "CC0"
-  },
   "svobodni": {
     "source": "https://commons.wikimedia.org/wiki/File:Svobodn%C3%AD_logo_vertical.svg",
     "credit": "Sparta.nek",
@@ -565,6 +560,15 @@
     "license": "European Parliament legal notice",
     "image": "/profily/ondrej-dostal.webp",
     "alt": "Oficiální portrét europoslance Ondřeje Dostála"
+  },
+  "lucie-sedmihradska": {
+    "source": "https://commons.wikimedia.org/wiki/File:Lucie_Sedmihradsk%C3%A1.jpg",
+    "credit": "Ondřej Chalupa",
+    "license": "CC BY-SA 4.0",
+    "image": "/profily/lucie-sedmihradska.webp",
+    "retrievalSource": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Lucie_Sedmihradsk%C3%A1.jpg",
+    "original": true,
+    "alt": "Oficiální portrét Lucie Sedmihradské"
   },
   "stan": {
     "source": "https://commons.wikimedia.org/wiki/File:Logo_STAROSTOV%C3%89.svg",
