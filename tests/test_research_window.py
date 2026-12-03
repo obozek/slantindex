@@ -2546,6 +2546,65 @@ class ResearchWindowTests(unittest.TestCase):
         self.assertTrue((ROOT / "site/public" /
                          images["martin-netolicky"]["image"].lstrip("/")).is_file())
 
+    def test_august_farmland_debate_publishes_sourced_axis_exclusions(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/pro-proti/"
+                     "na-urodne-pude-se-stavi-sklady-haji-ano-predkupni-"
+                     "pravo-zemedelcu-ods-podana-ruka")
+        episode = json.loads((source / "broadcasts" /
+                              "2026-08-25.json").read_text())[0]
+        self.assertEqual((episode["date"], episode["organizations"]),
+                         ("2026-08-25", ["ANO", "ODS"]))
+        self.assertEqual([(slot["id"], slot["repeat"])
+                          for slot in episode["slots"]], [
+            (21200413, False), (21200477, True), (21200497, True),
+        ])
+        self.assertEqual([item["name"] for item in episode["guestCredits"]],
+                         ["Monika Oborná", "Petr Bendl"])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] == recording]
+        self.assertEqual({(item["person"], item["axis"], item["status"],
+                           item["assessment"]) for item in decisions}, {
+            ("Monika Oborná", "economic", "excluded", None),
+            ("Monika Oborná", "cultural", "excluded", None),
+            ("Petr Bendl", "economic", "excluded", None),
+            ("Petr Bendl", "cultural", "excluded", None),
+        })
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in decisions}, {("equal-share", 2)})
+        self.assertTrue(all(item["scopeSource"] == item["source"]
+                            for item in decisions))
+        self.assertTrue(all(item["quote"].strip() and item["reason"].strip()
+                            for item in decisions))
+
+        profiles = {item["id"]: item for item in
+                    json.loads((source / "public-guest-profiles.json").read_text())}
+        oborna = profiles["monika-oborna"]
+        bendl = profiles["petr-bendl"]
+        self.assertEqual((oborna["appearances"][0]["institution"],
+                          bendl["appearances"][0]["institution"]),
+                         ("ano", "ods"))
+        self.assertIn("dvě reprízy", oborna["appearances"][0]["roleNote"])
+        self.assertIn("portraitNote", oborna)
+
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        pairs = {(item["guest"], item["institution"]) for item in affiliations}
+        self.assertTrue({("monika-oborna", "ano"),
+                         ("petr-bendl", "ods")} <= pairs)
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        self.assertEqual(credits[episode["creditSource"]]["presenter"],
+                         "Lukáš Matoška")
+        self.assertEqual(credits[episode["creditSource"]]["byline"],
+                         ["Lukáš Matoška", "jud"])
+
+        images = json.loads((source / "profile-images.json").read_text())
+        self.assertNotIn("monika-oborna", images)
+        self.assertEqual(images["petr-bendl"]["license"], "CC BY 2.0")
+        self.assertTrue((ROOT / "site/public" /
+                         images["petr-bendl"]["image"].lstrip("/")).is_file())
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.

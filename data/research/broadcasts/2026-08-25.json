@@ -1,0 +1,43 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-08-25",
+    "topic": "Předkupní právo aktivních zemědělců na zemědělskou půdu",
+    "source": "https://www.mujrozhlas.cz/pro-proti/na-urodne-pude-se-stavi-sklady-haji-ano-predkupni-pravo-zemedelcu-ods-podana-ruka",
+    "organizations": [
+      "ANO",
+      "ODS"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/na-urodne-pude-se-stavi-sklady-haji-ano-predkupni-pravo-zemedelcu-ods-podana-9638709",
+    "guestCredits": [
+      {
+        "name": "Monika Oborná",
+        "capacity": "předsedkyně sněmovního zemědělského výboru za ANO"
+      },
+      {
+        "name": "Petr Bendl",
+        "capacity": "místopředseda sněmovního zemědělského výboru a bývalý ministr zemědělství za ODS"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21200413,
+        "start": "2026-08-25T09:36:01+02:00",
+        "end": "2026-08-25T10:00:00+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21200477,
+        "start": "2026-08-25T22:34:20+02:00",
+        "end": "2026-08-25T22:57:49+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21200497,
+        "start": "2026-08-26T03:33:34+02:00",
+        "end": "2026-08-26T03:57:03+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]

@@ -737,5 +737,13 @@
     "retrievalSource": "https://upload.wikimedia.org/wikipedia/commons/2/20/Hejtman_Pardubick%C3%A9ho_kraje_Martin_Netolick%C3%BD.jpg",
     "original": true,
     "alt": "Martin Netolický jako hejtman Pardubického kraje"
+  },
+  "petr-bendl": {
+    "source": "https://commons.wikimedia.org/wiki/File:Petr_Bendl_(cropped).jpg",
+    "credit": "Občanská demokratická strana; ořez Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "image": "/profily/petr-bendl.jpg",
+    "retrievalSource": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Petr_Bendl_(cropped).jpg",
+    "alt": "Portrét Petra Bendla"
   }
 }

@@ -4995,5 +4995,84 @@
         }
       }
     ]
+  },
+  {
+    "id": "monika-oborna",
+    "name": "Monika Oborná",
+    "description": "Poslankyně klubu ANO 2011 a předsedkyně sněmovního zemědělského výboru. V Pro a proti hájila potřebu zákonné ochrany prodeje zemědělské půdy, konkrétní podobu návrhu ale ponechala otevřenou.",
+    "portraitNote": {
+      "text": "Poslanecká sněmovna zveřejňuje oficiální portrét, ale její podmínky vyžadují uvést autora snímku. U dohledané kopie autor uveden nebyl, profil proto fotografii nepřebírá.",
+      "url": "https://www.psp.cz/sqw/hp.sqw?k=1506",
+      "label": "Poslanecká sněmovna – podmínky užití fotografií"
+    },
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-08-25",
+        "topic": "Předkupní právo aktivních zemědělců na zemědělskou půdu",
+        "url": "https://plus.rozhlas.cz/na-urodne-pude-se-stavi-sklady-haji-ano-predkupni-pravo-zemedelcu-ods-podana-9638709",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/na-urodne-pude-se-stavi-sklady-haji-ano-predkupni-pravo-zemedelcu-ods-podana-ruka",
+        "institution": "ano",
+        "affiliationRole": "Poslankyně klubu ANO 2011 a předsedkyně zemědělského výboru",
+        "roleNote": "ČRo uvádí Moniku Obornou jako předsedkyni zemědělského výboru za ANO a Petra Bendla jako druhého hosta. Lukáš Matoška je moderátor a spolu s redakční značkou jud autor textu, nikoli host. Program dokládá jednu premiéru a dvě reprízy. Obě osy jsou doloženě mimo rozsah; žádné osobní ani stranické skóre se na účast nepoužívá.",
+        "professionalSource": {
+          "label": "Poslanecká sněmovna – funkce Moniky Oborné",
+          "url": "https://www.psp.cz/sqw/detail.sqw?id=6475"
+        },
+        "economic": "Oborná prosazuje zákonnou ochranu prodeje zemědělské půdy, zvažuje předkupní právo nebo oznamovací povinnost a upozorňuje, že konkrétní návrh dosud není hotový. Text nedokládá její ani stranický návrh měnit celkovou daňovou zátěž, veřejné výdaje nebo přerozdělování, proto je účast doloženě mimo ekonomickou osu.",
+        "economicEvidence": {
+          "author": "Monika Oborná",
+          "date": "2026-08-25",
+          "locator": "Oddíl Více variant",
+          "quote": "Variant, jak chránit prodej zemědělské půdy, může být samozřejmě několik. Předkupní právo je jedním z nich.",
+          "url": "https://plus.rozhlas.cz/na-urodne-pude-se-stavi-sklady-haji-ano-predkupni-pravo-zemedelcu-ods-podana-9638709"
+        },
+        "cultural": "Návrh upravuje převod zemědělské půdy a ochranu vlastnictví v hospodářské oblasti. Text nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je účast doloženě mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Monika Oborná",
+          "date": "2026-08-25",
+          "locator": "Úvodní odpověď k důvodům zákonné ochrany",
+          "quote": "Jedním z těch hlavních důvodů je, že chceme zachovat zemědělskou půdu v České republice pro zemědělství.",
+          "url": "https://plus.rozhlas.cz/na-urodne-pude-se-stavi-sklady-haji-ano-predkupni-pravo-zemedelcu-ods-podana-9638709"
+        }
+      }
+    ]
+  },
+  {
+    "id": "petr-bendl",
+    "name": "Petr Bendl",
+    "description": "Poslanec klubu ODS, místopředseda sněmovního zemědělského výboru a bývalý ministr zemědělství. V Pro a proti odmítl předkupní právo jako zásah do vlastnických práv, který by podle něj zvýhodnil největší nájemce půdy.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-08-25",
+        "topic": "Předkupní právo aktivních zemědělců na zemědělskou půdu",
+        "url": "https://plus.rozhlas.cz/na-urodne-pude-se-stavi-sklady-haji-ano-predkupni-pravo-zemedelcu-ods-podana-9638709",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/na-urodne-pude-se-stavi-sklady-haji-ano-predkupni-pravo-zemedelcu-ods-podana-ruka",
+        "institution": "ods",
+        "affiliationRole": "Poslanec klubu ODS a místopředseda zemědělského výboru",
+        "roleNote": "ČRo uvádí Petra Bendla jako místopředsedu zemědělského výboru a bývalého ministra zemědělství za ODS; Monika Oborná je druhá hostka. Lukáš Matoška je moderátor a spolu s redakční značkou jud autor textu. Program dokládá jednu premiéru a dvě reprízy. Obě osy jsou doloženě mimo rozsah; žádné osobní ani stranické skóre se na účast nepoužívá.",
+        "professionalSource": {
+          "label": "Poslanecká sněmovna – funkce Petra Bendla",
+          "url": "https://www.psp.cz/sqw/detail.sqw?id=346&s=1"
+        },
+        "economic": "Bendl odmítá zákonné předkupní právo a tvrdí, že by zvýhodnilo největší nájemce půdy na úkor malých a středních zemědělců. Text nedokládá jeho ani stranický návrh měnit celkovou daňovou zátěž, veřejné výdaje nebo přerozdělování, proto je účast doloženě mimo ekonomickou osu.",
+        "economicEvidence": {
+          "author": "Petr Bendl",
+          "date": "2026-08-25",
+          "locator": "Závěrečná odpověď k dopadu předkupního práva",
+          "quote": "Jsem přesvědčený o tom, že stávající legislativa, co se této věci týče, je dostatečná. Že se máme bavit o jiném způsobu, jak pomoci malým a středním zemědělcům, protože toto je namířené přesně proti nim.",
+          "url": "https://plus.rozhlas.cz/na-urodne-pude-se-stavi-sklady-haji-ano-predkupni-pravo-zemedelcu-ods-podana-9638709"
+        },
+        "cultural": "Bendl hodnotí vlastnické právo a regulaci převodu zemědělské půdy v hospodářské oblasti. Text nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je účast doloženě mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Petr Bendl",
+          "date": "2026-08-25",
+          "locator": "Úvodní odpověď k vlastnickému právu",
+          "quote": "Předkupní právo je v podstatě zásah do práv vlastnických, které říká, že je někdo povinen tomu, kdo si u něj pronajímá půdu, nabídnout tuto půdu, pokud ji bude prodávat.",
+          "url": "https://plus.rozhlas.cz/na-urodne-pude-se-stavi-sklady-haji-ano-predkupni-pravo-zemedelcu-ods-podana-9638709"
+        }
+      }
+    ]
   }
 ]

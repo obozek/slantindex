@@ -486,5 +486,21 @@
     "checked": "2026-12-03",
     "source": "https://www.3pk.cz/martin-netolicky",
     "label": "3PK – profil Martina Netolického"
+  },
+  {
+    "guest": "monika-oborna",
+    "institution": "ano",
+    "role": "Poslankyně klubu ANO 2011 a předsedkyně zemědělského výboru",
+    "checked": "2026-12-03",
+    "source": "https://www.psp.cz/sqw/detail.sqw?id=6475",
+    "label": "Poslanecká sněmovna – funkce Moniky Oborné"
+  },
+  {
+    "guest": "petr-bendl",
+    "institution": "ods",
+    "role": "Poslanec klubu ODS a místopředseda zemědělského výboru",
+    "checked": "2026-12-03",
+    "source": "https://www.psp.cz/sqw/detail.sqw?id=346&s=1",
+    "label": "Poslanecká sněmovna – funkce Petra Bendla"
   }
 ]
