@@ -1,0 +1,49 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-09-10",
+    "topic": "Novela stavebního zákona a ochrana veřejných zájmů",
+    "source": "https://www.mujrozhlas.cz/pro-proti/stavebni-novela-je-prinos-ale-siri-se-kolem-ni-myty-rika-zmocnenkyne-pravnicka-kritika-ma",
+    "organizations": [
+      "Ministerstvo pro místní rozvoj",
+      "Právnická fakulta Univerzity Karlovy"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/stavebni-novela-je-prinos-ale-siri-se-kolem-ni-myty-rika-zmocnenkyne-pravnicka-9642143",
+    "guestCredits": [
+      {
+        "name": "Hana Landová",
+        "capacity": "vládní zmocněnkyně pro implementaci stavebního práva"
+      },
+      {
+        "name": "Martina Franková",
+        "capacity": "právnička z Právnické fakulty Univerzity Karlovy"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21257197,
+        "start": "2026-09-10T09:36:02+02:00",
+        "end": "2026-09-10T10:00:00+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21257227,
+        "start": "2026-09-10T14:36:01+02:00",
+        "end": "2026-09-10T14:59:55+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21257261,
+        "start": "2026-09-10T22:34:56+02:00",
+        "end": "2026-09-10T22:58:50+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21257281,
+        "start": "2026-09-11T03:33:06+02:00",
+        "end": "2026-09-11T03:57:00+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]

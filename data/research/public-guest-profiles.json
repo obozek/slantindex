@@ -4064,5 +4064,89 @@
         }
       }
     ]
+  },
+  {
+    "id": "hana-landova",
+    "name": "Hana Landová",
+    "description": "Vládní zmocněnkyně pro implementaci stavebního práva a zaměstnankyně Ministerstva pro místní rozvoj. V Pro a proti obhajovala novelu jako zrychlení a sjednocení stavebního řízení.",
+    "portraitNote": {
+      "text": "Oficiální stránka stavebního zákona ověřuje totožnost a podobu Hany Landové, ale neuvádí oprávnění k dalšímu užití fotografie; snímek proto nepřebíráme.",
+      "url": "https://stavebnizakon.gov.cz/transformace-stavebni-spravy/vladni-zmocnenkyne/",
+      "label": "Oficiální profil vládní zmocněnkyně a fotografie"
+    },
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-10",
+        "topic": "Novela stavebního zákona a ochrana veřejných zájmů",
+        "url": "https://plus.rozhlas.cz/stavebni-novela-je-prinos-ale-siri-se-kolem-ni-myty-rika-zmocnenkyne-pravnicka-9642143",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/stavebni-novela-je-prinos-ale-siri-se-kolem-ni-myty-rika-zmocnenkyne-pravnicka-kritika-ma",
+        "institution": "ministerstvo-pro-mistni-rozvoj",
+        "affiliationRole": "Vládní zmocněnkyně pro implementaci stavebního práva",
+        "roleNote": "ČRo uvádí jako hostky Hanu Landovou a Martinu Frankovou. Lukáš Matoška je moderátor a spolu s redakční značkou esta autor textu, nikoli host. Program dokládá jednu premiéru a tři reprízy. Oficiální profil uvádí, že Landová jako zaměstnankyně MMR komunikuje vládní postoje ke stavebnímu právu.",
+        "professionalSource": {
+          "label": "MMR – postavení a působnost vládní zmocněnkyně",
+          "url": "https://www.mmr.gov.cz/cs/ministerstvo/stavebni-pravo/stavebni-zakon-2026/vladni-zmocnenkyne-pro-stavebni-zakon-2026"
+        },
+        "economic": "Vydání se omezuje na postup stavebního řízení, regulatorní zátěž, dostupnost bydlení a veřejné zájmy. Landová nenavrhuje změnu celkové daňové zátěže ani přerozdělování; její podíl je proto doloženě mimo ekonomickou osu.",
+        "economicEvidence": {
+          "author": "Lukáš Matoška",
+          "date": "2026-09-10",
+          "locator": "Úvodní otázka vydání",
+          "quote": "Byla kritika na adresu novely stavebního zákona odůvodněná? Nebo je dobře, že poslanci ve středu novelu schválili?",
+          "url": "https://plus.rozhlas.cz/stavebni-novela-je-prinos-ale-siri-se-kolem-ni-myty-rika-zmocnenkyne-pravnicka-9642143"
+        },
+        "cultural": "Debata se týká povolování staveb, působnosti úřadů, veřejných zájmů a ochrany životního prostředí. Neřeší osobní volbu, rovnost ani tradiční společenská pravidla; Landové podíl je proto doloženě mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Lukáš Matoška",
+          "date": "2026-09-10",
+          "locator": "Otázka k ochraně životního prostředí",
+          "quote": "Další kritika, která na adresu schválené novely zaznívala je, že zjednodušuje stavební řízení na úkor ochrany životního prostředí.",
+          "url": "https://plus.rozhlas.cz/stavebni-novela-je-prinos-ale-siri-se-kolem-ni-myty-rika-zmocnenkyne-pravnicka-9642143"
+        }
+      }
+    ]
+  },
+  {
+    "id": "martina-frankova",
+    "name": "Martina Franková",
+    "description": "Právnička působící na Katedře práva životního prostředí Právnické fakulty Univerzity Karlovy. V Pro a proti kritizovala netransparentní přijetí stavební novely a oslabení ochrany veřejných zájmů.",
+    "portraitNote": {
+      "text": "Oficiální profil Právnické fakulty UK ověřuje totožnost a podobu Martiny Frankové, ale neuvádí oprávnění k dalšímu užití fotografie; snímek proto nepřebíráme.",
+      "url": "https://www.prf.cuni.cz/detail-cloveka/9008/1404044682?order=rok&page=1&search=&sort=asc",
+      "label": "Právnická fakulta UK – oficiální profil a fotografie"
+    },
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-10",
+        "topic": "Novela stavebního zákona a ochrana veřejných zájmů",
+        "url": "https://plus.rozhlas.cz/stavebni-novela-je-prinos-ale-siri-se-kolem-ni-myty-rika-zmocnenkyne-pravnicka-9642143",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/stavebni-novela-je-prinos-ale-siri-se-kolem-ni-myty-rika-zmocnenkyne-pravnicka-kritika-ma",
+        "institution": "pravnicka-fakulta-uk",
+        "affiliationRole": "Právnička z",
+        "roleNote": "ČRo uvádí jako hostky Martinu Frankovou a Hanu Landovou. Lukáš Matoška je moderátor a spolu s redakční značkou esta autor textu, nikoli host. Program dokládá jednu premiéru a tři reprízy. Fakulta je doložené pracoviště Frankové, ale text neříká, že by ve vydání zastupovala institucionální stanovisko fakulty.",
+        "professionalSource": {
+          "label": "Právnická fakulta UK – profil Martiny Frankové",
+          "url": "https://www.prf.cuni.cz/detail-cloveka/9008/1404044682?order=rok&page=1&search=&sort=asc"
+        },
+        "economic": "Franková hodnotí proces přijetí novely, ochranu veřejných zájmů a pravidla povolování staveb. Nenavrhuje změnu celkové daňové zátěže ani přerozdělování; její podíl je proto doloženě mimo ekonomickou osu.",
+        "economicEvidence": {
+          "author": "Lukáš Matoška",
+          "date": "2026-09-10",
+          "locator": "Úvodní otázka vydání",
+          "quote": "Byla kritika na adresu novely stavebního zákona odůvodněná? Nebo je dobře, že poslanci ve středu novelu schválili?",
+          "url": "https://plus.rozhlas.cz/stavebni-novela-je-prinos-ale-siri-se-kolem-ni-myty-rika-zmocnenkyne-pravnicka-9642143"
+        },
+        "cultural": "Debata se týká povolování staveb, působnosti úřadů, veřejných zájmů a ochrany životního prostředí. Neřeší osobní volbu, rovnost ani tradiční společenská pravidla; Frankové podíl je proto doloženě mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Lukáš Matoška",
+          "date": "2026-09-10",
+          "locator": "Otázka k ochraně životního prostředí",
+          "quote": "Další kritika, která na adresu schválené novely zaznívala je, že zjednodušuje stavební řízení na úkor ochrany životního prostředí.",
+          "url": "https://plus.rozhlas.cz/stavebni-novela-je-prinos-ale-siri-se-kolem-ni-myty-rika-zmocnenkyne-pravnicka-9642143"
+        }
+      }
+    ]
   }
 ]

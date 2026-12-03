@@ -262,5 +262,21 @@
     "checked": "2026-12-03",
     "source": "https://www.europarl.europa.eu/meps/cs/197552/VERONIKA_VRECIONOVA/home",
     "label": "Evropský parlament – profil Veroniky Vrecionové a národní strana"
+  },
+  {
+    "guest": "hana-landova",
+    "institution": "ministerstvo-pro-mistni-rozvoj",
+    "role": "Vládní zmocněnkyně pro implementaci stavebního práva, zaměstnankyně MMR",
+    "checked": "2026-12-03",
+    "source": "https://www.mmr.gov.cz/cs/ministerstvo/stavebni-pravo/stavebni-zakon-2026/vladni-zmocnenkyne-pro-stavebni-zakon-2026",
+    "label": "MMR – postavení a působnost vládní zmocněnkyně"
+  },
+  {
+    "guest": "martina-frankova",
+    "institution": "pravnicka-fakulta-uk",
+    "role": "Odborná asistentka Katedry práva životního prostředí",
+    "checked": "2026-12-03",
+    "source": "https://www.prf.cuni.cz/detail-cloveka/9008/1404044682?order=rok&page=1&search=&sort=asc",
+    "label": "Právnická fakulta UK – profil Martiny Frankové"
   }
 ]

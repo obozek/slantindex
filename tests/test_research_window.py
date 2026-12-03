@@ -1629,6 +1629,69 @@ class ResearchWindowTests(unittest.TestCase):
             self.assertTrue((ROOT / "site/public" /
                              images[key]["image"].lstrip("/")).is_file())
 
+    def test_september_building_law_debate_is_excluded_from_both_axes(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/pro-proti/"
+                     "stavebni-novela-je-prinos-ale-siri-se-kolem-ni-myty-"
+                     "rika-zmocnenkyne-pravnicka-kritika-ma")
+        episode = json.loads((source / "broadcasts" / "2026-09-10.json").read_text())[0]
+        self.assertEqual((episode["date"], episode["organizations"]),
+                         ("2026-09-10", ["Ministerstvo pro místní rozvoj",
+                                         "Právnická fakulta Univerzity Karlovy"]))
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]], [
+            (21257197, False), (21257227, True), (21257261, True),
+            (21257281, True),
+        ])
+        self.assertEqual([item["name"] for item in episode["guestCredits"]],
+                         ["Hana Landová", "Martina Franková"])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] == recording]
+        self.assertEqual({(item["person"], item["axis"], item["status"],
+                           item["assessment"]) for item in decisions}, {
+            ("Hana Landová", "economic", "excluded", None),
+            ("Hana Landová", "cultural", "excluded", None),
+            ("Martina Franková", "economic", "excluded", None),
+            ("Martina Franková", "cultural", "excluded", None),
+        })
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in decisions}, {("equal-share", 2)})
+        self.assertTrue(all(item.get("scopeSource") == item["source"]
+                            for item in decisions))
+
+        profiles = {item["id"]: item for item in
+                    json.loads((source / "public-guest-profiles.json").read_text())}
+        for key, institution in (("hana-landova", "ministerstvo-pro-mistni-rozvoj"),
+                                 ("martina-frankova", "pravnicka-fakulta-uk")):
+            self.assertEqual(profiles[key]["appearances"][0]["institution"], institution)
+            self.assertIn("nepřebíráme", profiles[key]["portraitNote"]["text"])
+            self.assertIn("mimo ekonomickou osu",
+                          profiles[key]["appearances"][0]["economic"])
+            self.assertIn("mimo kulturní osu",
+                          profiles[key]["appearances"][0]["cultural"])
+
+        institutions = {item["id"]: item for item in
+                        json.loads((source / "institutions.json").read_text())}
+        self.assertIn("ministerstvo-pro-mistni-rozvoj", institutions)
+        self.assertIn("pravnicka-fakulta-uk", institutions)
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        self.assertTrue({("hana-landova", "ministerstvo-pro-mistni-rozvoj"),
+                         ("martina-frankova", "pravnicka-fakulta-uk")} <=
+                        {(item["guest"], item["institution"])
+                         for item in affiliations})
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        self.assertEqual(credits[episode["creditSource"]]["presenter"], "Lukáš Matoška")
+        self.assertEqual(credits[episode["creditSource"]]["byline"],
+                         ["Lukáš Matoška", "esta"])
+        images = json.loads((source / "profile-images.json").read_text())
+        self.assertEqual(images["pravnicka-fakulta-uk"]["license"], "CC BY-SA 4.0")
+        self.assertEqual(images["ministerstvo-pro-mistni-rozvoj"]["license"],
+                         "Official logo – external-use rules")
+        for key in ("pravnicka-fakulta-uk", "ministerstvo-pro-mistni-rozvoj"):
+            self.assertTrue((ROOT / "site/public" /
+                             images[key]["image"].lstrip("/")).is_file())
+
     def test_september_agrofert_subsidy_debate_applies_party_scores_and_excludes_cultural(self):
         source = ROOT / "data/research"
         recording = ("https://www.mujrozhlas.cz/pro-proti/"

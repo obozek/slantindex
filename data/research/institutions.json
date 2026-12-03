@@ -2064,5 +2064,67 @@
         "url": "https://inlist.cz/o-nas/"
       }
     ]
+  },
+  {
+    "id": "ministerstvo-pro-mistni-rozvoj",
+    "name": "Ministerstvo pro místní rozvoj",
+    "kind": "Ústřední orgán státní správy",
+    "description": "Ministerstvo odpovídá mimo jiné za regionální politiku, bydlení, územní plánování a stavební řád. Vládní zmocněnkyně Hana Landová je jeho zaměstnankyní a komunikuje vládní postoje ke stavebnímu právu.",
+    "about": "https://www.mmr.gov.cz/cs/ministerstvo/stavebni-pravo/stavebni-zakon-2026/vladni-zmocnenkyne-pro-stavebni-zakon-2026",
+    "finding": "Oficiální popis funkce dokládá snahu zrychlit povolování a snížit regulatorní zátěž, nikoli změnu celkové daňové zátěže, přerozdělování ani osobních práv. Institucionální skóre proto na žádné ose nevzniká.",
+    "publication": "https://www.mmr.gov.cz/cs/ministerstvo/stavebni-pravo/stavebni-zakon-2026/vladni-zmocnenkyne-pro-stavebni-zakon-2026",
+    "example": {
+      "date": "2026-09-10",
+      "show": "Pro a proti",
+      "topic": "Novela stavebního zákona a ochrana veřejných zájmů",
+      "url": "https://plus.rozhlas.cz/stavebni-novela-je-prinos-ale-siri-se-kolem-ni-myty-rika-zmocnenkyne-pravnicka-9642143"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-09-10",
+        "reason": "Snižování administrativní a regulatorní zátěže ve stavebním řízení samo neurčuje změnu celkových daní, veřejných výdajů ani přerozdělování. Text vydání ani oficiální popis funkce proto nestačí pro ekonomické skóre MMR.",
+        "document": "MMR – postavení vládní zmocněnkyně; ČRo Plus – Pro a proti",
+        "url": "https://www.mmr.gov.cz/cs/ministerstvo/stavebni-pravo/stavebni-zakon-2026/vladni-zmocnenkyne-pro-stavebni-zakon-2026"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-09-10",
+        "reason": "Stavební proces, územní rozvoj a ochrana životního prostředí nejsou samy návrhem rozšířit či omezit osobní právo, osobní volbu nebo tradiční společenské pravidlo. Kulturní skóre MMR proto chybí.",
+        "document": "MMR – postavení vládní zmocněnkyně; ČRo Plus – Pro a proti",
+        "url": "https://plus.rozhlas.cz/stavebni-novela-je-prinos-ale-siri-se-kolem-ni-myty-rika-zmocnenkyne-pravnicka-9642143"
+      }
+    ]
+  },
+  {
+    "id": "pravnicka-fakulta-uk",
+    "name": "Právnická fakulta Univerzity Karlovy",
+    "kind": "Vysokoškolská fakulta",
+    "description": "Právnická fakulta Univerzity Karlovy zajišťuje právnické vzdělávání a výzkum. Martina Franková působí na Katedře práva životního prostředí a zabývá se také stavebním a pozemkovým právem.",
+    "about": "https://www.prf.cuni.cz/detail-cloveka/9008/1404044682?order=rok&page=1&search=&sort=asc",
+    "finding": "ČRo uvádí fakultu jako pracoviště Martiny Frankové, nikoli jako zastoupenou instituci. Její kritika novely je osobním odborným stanoviskem a nepřenáší se na fakultu. Veřejný profil neobsahuje institucionální návrh pro žádnou osu.",
+    "publication": "https://www.prf.cuni.cz/detail-cloveka/9008/1404044682?order=rok&page=1&search=&sort=asc",
+    "example": {
+      "date": "2026-09-10",
+      "show": "Pro a proti",
+      "topic": "Novela stavebního zákona a ochrana veřejných zájmů",
+      "url": "https://plus.rozhlas.cz/stavebni-novela-je-prinos-ale-siri-se-kolem-ni-myty-rika-zmocnenkyne-pravnicka-9642143"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-09-10",
+        "reason": "Profesní profil dokládá odbornou afiliaci, nikoli postoj fakulty k celkovým daním, výdajům nebo přerozdělování. Franková ve vydání fakultu výslovně nezastupuje, proto ekonomické skóre instituce nevzniká.",
+        "document": "Právnická fakulta UK – profil Martiny Frankové; ČRo Plus – představení hostky",
+        "url": "https://www.prf.cuni.cz/detail-cloveka/9008/1404044682?order=rok&page=1&search=&sort=asc"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-09-10",
+        "reason": "Profesní profil a vydání neobsahují institucionální návrh fakulty rozšířit či omezit osobní práva, volbu nebo tradiční pravidla. Frankové osobní právní kritika se na fakultu nepřenáší.",
+        "document": "Právnická fakulta UK – profil Martiny Frankové; ČRo Plus – Pro a proti",
+        "url": "https://plus.rozhlas.cz/stavebni-novela-je-prinos-ale-siri-se-kolem-ni-myty-rika-zmocnenkyne-pravnicka-9642143"
+      }
+    ]
   }
 ]

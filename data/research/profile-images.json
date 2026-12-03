@@ -597,5 +597,22 @@
     "license": "European Parliament legal notice",
     "image": "/profily/veronika-vrecionova.webp",
     "alt": "Oficiální portrét europoslankyně Veroniky Vrecionové"
+  },
+  "ministerstvo-pro-mistni-rozvoj": {
+    "source": "https://mmr.gov.cz/cs/pro-media/loga-mmr",
+    "credit": "Ministerstvo pro místní rozvoj",
+    "license": "Official logo – external-use rules",
+    "image": "/profily/ministerstvo-pro-mistni-rozvoj.png",
+    "retrievalSource": "https://mmr.gov.cz/MMR/media/MMR-MMR/JVS/logo.png",
+    "original": true,
+    "alt": "Logo Ministerstva pro místní rozvoj"
+  },
+  "pravnicka-fakulta-uk": {
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_Pr%C3%A1vnick%C3%A9_fakulty_Univerzity_Karlovy.png",
+    "credit": "Martin Cvrgy",
+    "license": "CC BY-SA 4.0",
+    "image": "/profily/pravnicka-fakulta-uk.png",
+    "original": true,
+    "alt": "Logo Právnické fakulty Univerzity Karlovy"
   }
 }

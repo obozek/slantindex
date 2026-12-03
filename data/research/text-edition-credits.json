@@ -563,5 +563,14 @@
       "Vladimír Kroc"
     ],
     "bylineSource": "https://radiozurnal.rozhlas.cz/upravy-podpory-v-nezamestnanosti-zmeny-financovani-verejnopravnich-medii-svoboda-9659034"
+  },
+  "https://plus.rozhlas.cz/stavebni-novela-je-prinos-ale-siri-se-kolem-ni-myty-rika-zmocnenkyne-pravnicka-9642143": {
+    "presenter": "Lukáš Matoška",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/09/10/plus.json",
+    "byline": [
+      "Lukáš Matoška",
+      "esta"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/stavebni-novela-je-prinos-ale-siri-se-kolem-ni-myty-rika-zmocnenkyne-pravnicka-9642143"
   }
 }
