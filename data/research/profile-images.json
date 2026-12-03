@@ -728,5 +728,14 @@
     "image": "/profily/tomas-petricek.webp",
     "retrievalSource": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Tom%C3%A1%C5%A1_Pet%C5%99%C3%AD%C4%8Dek_(49553937436)_(cropped).jpg",
     "alt": "Portrét Tomáše Petříčka"
+  },
+  "martin-netolicky": {
+    "source": "https://commons.wikimedia.org/wiki/File:Hejtman_Pardubick%C3%A9ho_kraje_Martin_Netolick%C3%BD.jpg",
+    "credit": "DominikBartak",
+    "license": "CC BY-SA 4.0",
+    "image": "/profily/martin-netolicky.webp",
+    "retrievalSource": "https://upload.wikimedia.org/wikipedia/commons/2/20/Hejtman_Pardubick%C3%A9ho_kraje_Martin_Netolick%C3%BD.jpg",
+    "original": true,
+    "alt": "Martin Netolický jako hejtman Pardubického kraje"
   }
 }

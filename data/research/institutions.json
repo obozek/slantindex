@@ -2364,5 +2364,129 @@
         "url": "https://plus.rozhlas.cz/usa-a-kanada-se-pretahuji-kdo-si-ukroji-vetsi-dil-kolace-kazda-dohoda-ale-bude-9639067"
       }
     ]
+  },
+  {
+    "id": "asociace-kraju-cr",
+    "name": "Asociace krajů ČR",
+    "kind": "Zájmové sdružení krajů",
+    "description": "Asociace krajů České republiky zastupuje společné zájmy samosprávných krajů. Její radu vede zlínský hejtman Radim Holiš.",
+    "about": "https://www.asociacekraju.cz/clenove-rady-akcr",
+    "finding": "ČRo uvádí Radima Holiše jako předsedu Asociace krajů a hejtmana Zlínského kraje. Jeho návrh otevřít rozpočtové určení daní je číselně hodnocen jako osobní postoj při doložené účasti, nikoli automaticky jako obecný program asociace. Samostatný institucionální posudek proto nevzniká. Oficiální web nabízí logo, ale na dohledané stránce neuvádí licenci k jeho převzetí; soubor proto nepřebíráme.",
+    "publication": "https://plus.rozhlas.cz/kraje-nedostanou-penize-na-opravy-silnic-holis-je-nemile-netolicky-musime-vazit-9638909",
+    "example": {
+      "date": "2026-08-26",
+      "show": "Pro a proti",
+      "topic": "Financování oprav krajských silnic druhé a třetí třídy",
+      "url": "https://plus.rozhlas.cz/kraje-nedostanou-penize-na-opravy-silnic-holis-je-nemile-netolicky-musime-vazit-9638909"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-08-26",
+        "reason": "Předseda asociace Radim Holiš žádá otevřít rozpočtové určení daní a zahrnout silnice mezi jeho parametry. ČRo ale nedokládá schválené stanovisko asociace ani čistý dopad na celkové daně a přerozdělování; jeho osobní skóre +1 se proto na asociaci nepřenáší.",
+        "document": "ČRo Plus, Pro a proti – financování krajských silnic",
+        "url": "https://plus.rozhlas.cz/kraje-nedostanou-penize-na-opravy-silnic-holis-je-nemile-netolicky-musime-vazit-9638909"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-08-26",
+        "reason": "Vydání se omezuje na veřejné finance, dopravní infrastrukturu a priority krajů. Nedokládá návrh asociace měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života; kulturní skóre nevzniká.",
+        "document": "ČRo Plus, Pro a proti – financování krajských silnic",
+        "url": "https://plus.rozhlas.cz/kraje-nedostanou-penize-na-opravy-silnic-holis-je-nemile-netolicky-musime-vazit-9638909"
+      }
+    ]
+  },
+  {
+    "id": "zlinsky-kraj",
+    "name": "Zlínský kraj",
+    "kind": "Vyšší územní samosprávný celek",
+    "description": "Zlínský kraj je veřejnoprávní územní samospráva. Jeho hejtmanem je Radim Holiš, který ve vydání popsal dopad omezení státního příspěvku na krajské silnice.",
+    "about": "https://zlinskykraj.cz/index.php?ro=14177",
+    "finding": "Oficiální krajský profil potvrzuje funkci Radima Holiše. Ve vydání mluví o rozpočtu Zlínského kraje i za kraje obecně, jeho číselné skóre je však osobní a bez samostatného krajského usnesení se na Zlínský kraj nepřenáší. Znak ani logo nepřebíráme, protože dohledaný oficiální profil neuvádí licenci k dalšímu užití.",
+    "publication": "https://plus.rozhlas.cz/kraje-nedostanou-penize-na-opravy-silnic-holis-je-nemile-netolicky-musime-vazit-9638909",
+    "example": {
+      "date": "2026-08-26",
+      "show": "Pro a proti",
+      "topic": "Financování oprav krajských silnic druhé a třetí třídy",
+      "url": "https://plus.rozhlas.cz/kraje-nedostanou-penize-na-opravy-silnic-holis-je-nemile-netolicky-musime-vazit-9638909"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-08-26",
+        "reason": "Holiš uvádí, že výpadek příspěvku omezí počet oprav a že Zlínský kraj potřebuje vyváženější financování. Podklad ale není rozhodnutím kraje a neurčuje jeho celkovou daňovou či výdajovou politiku, takže institucionální skóre nevzniká.",
+        "document": "ČRo Plus, Pro a proti – financování krajských silnic",
+        "url": "https://plus.rozhlas.cz/kraje-nedostanou-penize-na-opravy-silnic-holis-je-nemile-netolicky-musime-vazit-9638909"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-08-26",
+        "reason": "Text nedokládá stanovisko Zlínského kraje k osobní volbě, rovným právům ani tradičním společenským pravidlům, takže kulturní skóre nevzniká.",
+        "document": "ČRo Plus, Pro a proti – financování krajských silnic",
+        "url": "https://plus.rozhlas.cz/kraje-nedostanou-penize-na-opravy-silnic-holis-je-nemile-netolicky-musime-vazit-9638909"
+      }
+    ]
+  },
+  {
+    "id": "pardubicky-kraj",
+    "name": "Pardubický kraj",
+    "kind": "Vyšší územní samosprávný celek",
+    "description": "Pardubický kraj je veřejnoprávní územní samospráva. Jeho hejtman Martin Netolický odpovídá také za finance a hospodaření kraje.",
+    "about": "https://www.pardubickykraj.cz/rada_",
+    "finding": "Oficiální stránka rady potvrzuje Netolického funkci a gesci financí. Ve vydání hájí pokračování státní podpory krajských silnic, ale osobní ekonomické skóre se bez samostatného rozhodnutí rady nepřenáší na Pardubický kraj. Znak ani logo nepřebíráme, protože dohledaná oficiální stránka neuvádí licenci k dalšímu užití.",
+    "publication": "https://plus.rozhlas.cz/kraje-nedostanou-penize-na-opravy-silnic-holis-je-nemile-netolicky-musime-vazit-9638909",
+    "example": {
+      "date": "2026-08-26",
+      "show": "Pro a proti",
+      "topic": "Financování oprav krajských silnic druhé a třetí třídy",
+      "url": "https://plus.rozhlas.cz/kraje-nedostanou-penize-na-opravy-silnic-holis-je-nemile-netolicky-musime-vazit-9638909"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-08-26",
+        "reason": "Netolický hájí státní příspěvek na rekonstrukce a upozorňuje na budoucí výpadek evropského financování. Text ale nedokládá rozhodnutí kraje ani celkový dopad na daně a přerozdělování, proto se osobní skóre +1 na kraj nepřenáší.",
+        "document": "ČRo Plus, Pro a proti – financování krajských silnic",
+        "url": "https://plus.rozhlas.cz/kraje-nedostanou-penize-na-opravy-silnic-holis-je-nemile-netolicky-musime-vazit-9638909"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-08-26",
+        "reason": "Text nedokládá stanovisko Pardubického kraje k osobní volbě, rovným právům ani tradičním společenským pravidlům, takže kulturní skóre nevzniká.",
+        "document": "ČRo Plus, Pro a proti – financování krajských silnic",
+        "url": "https://plus.rozhlas.cz/kraje-nedostanou-penize-na-opravy-silnic-holis-je-nemile-netolicky-musime-vazit-9638909"
+      }
+    ]
+  },
+  {
+    "id": "3pk",
+    "name": "3PK",
+    "kind": "Regionální politické hnutí",
+    "description": "3PK je regionální politické hnutí působící v Pardubickém kraji. Martin Netolický za něj vykonává funkci hejtmana.",
+    "about": "https://www.3pk.cz/martin-netolicky",
+    "finding": "ČRo uvádí Martina Netolického jako hejtmana za 3PK. Jeho obhajoba omezeného státního příspěvku je hodnocena osobním skóre +1; bez programového nebo orgánem schváleného podkladu se toto skóre nepřenáší na celé hnutí. Oficiální web používá logo, ale na dohledané stránce neuvádí licenci k jeho převzetí, proto jej nepřebíráme.",
+    "publication": "https://plus.rozhlas.cz/kraje-nedostanou-penize-na-opravy-silnic-holis-je-nemile-netolicky-musime-vazit-9638909",
+    "example": {
+      "date": "2026-08-26",
+      "show": "Pro a proti",
+      "topic": "Financování oprav krajských silnic druhé a třetí třídy",
+      "url": "https://plus.rozhlas.cz/kraje-nedostanou-penize-na-opravy-silnic-holis-je-nemile-netolicky-musime-vazit-9638909"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-08-26",
+        "reason": "Netolický hájí pokračování omezeného státního příspěvku na krajské silnice. Jde o jeho doložený osobní postoj při účasti; podklad neprokazuje obecný hospodářský program 3PK, a proto institucionální skóre nevzniká.",
+        "document": "ČRo Plus, Pro a proti – financování krajských silnic",
+        "url": "https://plus.rozhlas.cz/kraje-nedostanou-penize-na-opravy-silnic-holis-je-nemile-netolicky-musime-vazit-9638909"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-08-26",
+        "reason": "Vydání neobsahuje návrh 3PK měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života; kulturní skóre nevzniká.",
+        "document": "ČRo Plus, Pro a proti – financování krajských silnic",
+        "url": "https://plus.rozhlas.cz/kraje-nedostanou-penize-na-opravy-silnic-holis-je-nemile-netolicky-musime-vazit-9638909"
+      }
+    ]
   }
 ]

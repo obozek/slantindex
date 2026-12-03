@@ -4908,5 +4908,92 @@
         }
       }
     ]
+  },
+  {
+    "id": "radim-holis",
+    "name": "Radim Holiš",
+    "description": "Předseda Asociace krajů České republiky, hejtman Zlínského kraje a člen hnutí ANO. V Pro a proti žádal otevřít rozpočtové určení daní tak, aby zohlednilo krajské silnice.",
+    "portraitNote": {
+      "text": "ČRo i Zlínský kraj zveřejňují Radimovu podobiznu, ale dohledané stránky nedokládají licenci k jejímu převzetí. Profil proto fotografii nepřebírá.",
+      "url": "https://zlinskykraj.cz/index.php?ro=14177",
+      "label": "Zlínský kraj – oficiální profil Radima Holiše"
+    },
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-08-26",
+        "topic": "Financování oprav krajských silnic druhé a třetí třídy",
+        "url": "https://plus.rozhlas.cz/kraje-nedostanou-penize-na-opravy-silnic-holis-je-nemile-netolicky-musime-vazit-9638909",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/kraje-nedostanou-penize-na-opravy-silnic-holis-je-nemile-netolicky-musime-vazit-priority",
+        "institution": "asociace-kraju-cr",
+        "affiliationRole": "Předseda Asociace krajů České republiky a hejtman Zlínského kraje",
+        "otherAffiliation": {
+          "institution": "ano",
+          "role": "Člen hnutí ANO"
+        },
+        "roleNote": "ČRo uvádí Radima Holiše jako předsedu Asociace krajů, hejtmana Zlínského kraje a politika ANO; Martin Netolický je druhý host. Lukáš Matoška je moderátor a spolu s redakční značkou jud autor textu, nikoli host. Program dokládá jednu premiéru a tři reprízy. Ekonomické skóre +1 patří Holišovu konkrétnímu osobnímu návrhu a nepřenáší se na ANO, asociaci ani Zlínský kraj.",
+        "professionalSource": {
+          "label": "Asociace krajů ČR – členové rady a předseda",
+          "url": "https://www.asociacekraju.cz/clenove-rady-akcr"
+        },
+        "economic": "Holiš žádá, aby vláda otevřela rozpočtové určení daní a zahrnula krajské silnice mezi jeho parametry. Jde o osobní návrh omezeného posílení veřejného financování jedné oblasti, proto odpovídá ekonomickému skóre +1. Podklad nedokládá plošné zvýšení daní a přerozdělování pro +2 ani obecný program ANO či asociace.",
+        "economicEvidence": {
+          "author": "Radim Holiš",
+          "date": "2026-08-26",
+          "locator": "Závěrečná odpověď k rozpočtovému určení daní",
+          "quote": "Hlavní cíl je, aby nás tato vláda pustila do diskuse k RUDu (rozpočtovému určení daní), který by toto měl už konečně řešit, protože silnice jsou tam jeden z velkých parametrů.",
+          "url": "https://plus.rozhlas.cz/kraje-nedostanou-penize-na-opravy-silnic-holis-je-nemile-netolicky-musime-vazit-9638909"
+        },
+        "cultural": "Vydání se věnuje státnímu příspěvku, rozpočtovému určení daní a opravám silnic. Nedokládá Holišův návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je jeho příspěvek pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Radim Holiš",
+          "date": "2026-08-26",
+          "locator": "Odpověď k dopadu výpadku státního příspěvku",
+          "quote": "Budeme to muset zvládnout, ale je to samozřejmě nemilé. Počítali jsme s tím, že těch silnic opravíme víc.",
+          "url": "https://plus.rozhlas.cz/kraje-nedostanou-penize-na-opravy-silnic-holis-je-nemile-netolicky-musime-vazit-9638909"
+        }
+      }
+    ]
+  },
+  {
+    "id": "martin-netolicky",
+    "name": "Martin Netolický",
+    "description": "Hejtman Pardubického kraje odpovědný za finance a hospodaření, zvolený za regionální hnutí 3PK. V Pro a proti hájil omezený státní příspěvek na rekonstrukce krajských silnic.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-08-26",
+        "topic": "Financování oprav krajských silnic druhé a třetí třídy",
+        "url": "https://plus.rozhlas.cz/kraje-nedostanou-penize-na-opravy-silnic-holis-je-nemile-netolicky-musime-vazit-9638909",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/kraje-nedostanou-penize-na-opravy-silnic-holis-je-nemile-netolicky-musime-vazit-priority",
+        "institution": "pardubicky-kraj",
+        "affiliationRole": "Hejtman odpovědný za finance a hospodaření kraje",
+        "otherAffiliation": {
+          "institution": "3pk",
+          "role": "Hejtman zvolený za 3PK"
+        },
+        "roleNote": "ČRo uvádí Martina Netolického jako hejtmana Pardubického kraje za 3PK a Radima Holiše jako druhého hosta. Lukáš Matoška je moderátor a spolu s redakční značkou jud autor textu. Program dokládá jednu premiéru a tři reprízy. Ekonomické skóre +1 patří Netolického konkrétnímu osobnímu postoji a nepřenáší se na 3PK ani Pardubický kraj.",
+        "professionalSource": {
+          "label": "Pardubický kraj – rada kraje a gesce Martina Netolického",
+          "url": "https://www.pardubickykraj.cz/rada_/"
+        },
+        "economic": "Netolický hájí státní příspěvek v řádu dvou až šesti miliard korun ročně na rekonstrukce krajských silnic a upozorňuje na dlouhodobé podinvestování. Jde o osobní návrh omezeného zvýšení či zachování veřejných výdajů v jedné oblasti, proto odpovídá ekonomickému skóre +1; neobsahuje široký daňový a přerozdělovací program pro +2.",
+        "economicEvidence": {
+          "author": "Martin Netolický",
+          "date": "2026-08-26",
+          "locator": "Úvodní odpověď k dosavadnímu státnímu příspěvku",
+          "quote": "Příspěvek státu pro kraje byl založen právě na tom, že v rozmezí dvou až šesti miliard korun ročně, to vždycky záleželo na možnostech Státního fondu dopravní infrastruktury.",
+          "url": "https://plus.rozhlas.cz/kraje-nedostanou-penize-na-opravy-silnic-holis-je-nemile-netolicky-musime-vazit-9638909"
+        },
+        "cultural": "Netolický řeší veřejné investice, rozpočtové priority krajů a stav silnic. Text nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je jeho příspěvek pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Martin Netolický",
+          "date": "2026-08-26",
+          "locator": "Odpověď k budoucím rozpočtovým prioritám krajů",
+          "quote": "Opravdu pak budeme muset vážit, zda opravit někde nemocnici, postavit nový pavilon a vytvářet zdravotnictví 21. století, anebo jestli budeme opravovat silnice.",
+          "url": "https://plus.rozhlas.cz/kraje-nedostanou-penize-na-opravy-silnic-holis-je-nemile-netolicky-musime-vazit-9638909"
+        }
+      }
+    ]
   }
 ]

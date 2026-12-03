@@ -446,5 +446,45 @@
     "checked": "2026-12-03",
     "source": "https://bulletins.nyu.edu/nyu/faculty-information/",
     "label": "New York University – seznam akademických pracovníků"
+  },
+  {
+    "guest": "radim-holis",
+    "institution": "asociace-kraju-cr",
+    "role": "Předseda rady Asociace krajů České republiky",
+    "checked": "2026-12-03",
+    "source": "https://www.asociacekraju.cz/clenove-rady-akcr",
+    "label": "Asociace krajů ČR – členové rady a předseda Radim Holiš"
+  },
+  {
+    "guest": "radim-holis",
+    "institution": "zlinsky-kraj",
+    "role": "Hejtman Zlínského kraje",
+    "checked": "2026-12-03",
+    "source": "https://zlinskykraj.cz/index.php?ro=14177",
+    "label": "Zlínský kraj – profil hejtmana Radima Holiše"
+  },
+  {
+    "guest": "radim-holis",
+    "institution": "ano",
+    "role": "Člen hnutí ANO; ve vydání uveden jako hejtman za ANO",
+    "checked": "2026-12-03",
+    "source": "https://zlinskykraj.cz/index.php?ro=14177",
+    "label": "Zlínský kraj – profesní profil a členství Radima Holiše v ANO"
+  },
+  {
+    "guest": "martin-netolicky",
+    "institution": "pardubicky-kraj",
+    "role": "Hejtman Pardubického kraje odpovědný za finance a hospodaření kraje",
+    "checked": "2026-12-03",
+    "source": "https://www.pardubickykraj.cz/rada_",
+    "label": "Pardubický kraj – rada kraje a gesce Martina Netolického"
+  },
+  {
+    "guest": "martin-netolicky",
+    "institution": "3pk",
+    "role": "Hejtman zvolený za 3PK",
+    "checked": "2026-12-03",
+    "source": "https://www.3pk.cz/martin-netolicky",
+    "label": "3PK – profil Martina Netolického"
   }
 ]

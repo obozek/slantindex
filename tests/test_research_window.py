@@ -2468,6 +2468,84 @@ class ResearchWindowTests(unittest.TestCase):
         self.assertNotIn("jaroslav-borovicka", images)
         self.assertNotIn("new-york-university", images)
 
+    def test_august_road_funding_debate_scores_personal_positions(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/pro-proti/"
+                     "kraje-nedostanou-penize-na-opravy-silnic-holis-je-"
+                     "nemile-netolicky-musime-vazit-priority")
+        episode = json.loads((source / "broadcasts" /
+                              "2026-08-26.json").read_text())[0]
+        self.assertEqual((episode["date"], episode["organizations"]),
+                         ("2026-08-26", ["ANO", "3PK",
+                                           "Asociace krajů ČR",
+                                           "Zlínský kraj", "Pardubický kraj"]))
+        self.assertEqual([(slot["id"], slot["repeat"])
+                          for slot in episode["slots"]], [
+            (21200524, False), (21200554, True), (21200587, True),
+            (21200607, True),
+        ])
+        self.assertEqual([item["name"] for item in episode["guestCredits"]],
+                         ["Radim Holiš", "Martin Netolický"])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        assessments = {item["id"]: item for item in reviewed["assessments"]}
+        self.assertEqual((assessments["radim-holis-economic-2026"]["score"],
+                          assessments["martin-netolicky-economic-2026"]["score"]),
+                         (1, 1))
+        self.assertEqual((assessments["radim-holis-economic-2026"]["organization"],
+                          assessments["martin-netolicky-economic-2026"]["organization"]),
+                         ("ANO", "3PK"))
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] == recording]
+        self.assertEqual({(item["person"], item["axis"], item["status"],
+                           item["assessment"]) for item in decisions}, {
+            ("Radim Holiš", "economic", "relevant", "radim-holis-economic-2026"),
+            ("Radim Holiš", "cultural", "excluded", None),
+            ("Martin Netolický", "economic", "relevant",
+             "martin-netolicky-economic-2026"),
+            ("Martin Netolický", "cultural", "excluded", None),
+        })
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in decisions}, {("equal-share", 2)})
+        self.assertTrue(all(item.get("scopeSource") == item["source"]
+                            for item in decisions if item["status"] == "excluded"))
+
+        profiles = {item["id"]: item for item in
+                    json.loads((source / "public-guest-profiles.json").read_text())}
+        holis = profiles["radim-holis"]
+        netolicky = profiles["martin-netolicky"]
+        self.assertEqual((holis["appearances"][0]["institution"],
+                          netolicky["appearances"][0]["institution"]),
+                         ("asociace-kraju-cr", "pardubicky-kraj"))
+        self.assertIn("tři reprízy", holis["appearances"][0]["roleNote"])
+        self.assertIn("portraitNote", holis)
+
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        pairs = {(item["guest"], item["institution"]) for item in affiliations}
+        self.assertTrue({
+            ("radim-holis", "asociace-kraju-cr"),
+            ("radim-holis", "zlinsky-kraj"),
+            ("radim-holis", "ano"),
+            ("martin-netolicky", "pardubicky-kraj"),
+            ("martin-netolicky", "3pk"),
+        } <= pairs)
+        institutions = {item["id"]: item for item in
+                        json.loads((source / "institutions.json").read_text())}
+        self.assertTrue({"asociace-kraju-cr", "zlinsky-kraj",
+                         "pardubicky-kraj", "3pk"} <= set(institutions))
+        self.assertIn("nepřenáší", institutions["3pk"]["finding"])
+
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        self.assertEqual(credits[episode["creditSource"]]["presenter"],
+                         "Lukáš Matoška")
+        self.assertEqual(credits[episode["creditSource"]]["byline"],
+                         ["Lukáš Matoška", "jud"])
+        images = json.loads((source / "profile-images.json").read_text())
+        self.assertNotIn("radim-holis", images)
+        self.assertEqual(images["martin-netolicky"]["license"], "CC BY-SA 4.0")
+        self.assertTrue((ROOT / "site/public" /
+                         images["martin-netolicky"]["image"].lstrip("/")).is_file())
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.
