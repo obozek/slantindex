@@ -1,0 +1,116 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-08-18",
+    "topic": "Plavební stupeň u Děčína, lodní doprava a ochrana Labského kaňonu",
+    "source": "https://www.mujrozhlas.cz/pro-proti/decinsky-jez-ministr-cerveny-si-slibuje-lodni-dopravu-i-vodni-elektrarnu-skalsky-naprosty",
+    "organizations": [
+      "Motoristé sobě",
+      "Arnika"
+    ],
+    "creditSource": "https://www.irozhlas.cz/zpravy-domov/novy-jez-u-decina-pomohl-zadrzet-vodu-rekl-cerveny-podle-skalskeho-nesmysl-jde_2608182300_vdv",
+    "guestCredits": [
+      {
+        "name": "Igor Červený",
+        "capacity": "ministr životního prostředí za Motoristy sobě"
+      },
+      {
+        "name": "Martin Skalský",
+        "capacity": "vedoucí Centra pro podporu občanů a člen výkonné rady Arniky"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21199673,
+        "start": "2026-08-18T09:36:01+02:00",
+        "end": "2026-08-18T10:00:00+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21199737,
+        "start": "2026-08-18T22:34:34+02:00",
+        "end": "2026-08-18T22:58:26+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21199757,
+        "start": "2026-08-19T03:33:39+02:00",
+        "end": "2026-08-19T03:57:31+02:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Interview Plus",
+    "date": "2026-08-18",
+    "topic": "Komunikace klimatické změny, adaptace a dekarbonizace",
+    "source": "https://www.mujrozhlas.cz/interview-plus/zakazat-koureni-trvalo-60-let-takze-s-klimatem-zacneme-neco-delat-kolem-roku-2040",
+    "organizations": [
+      "Klimatomluva"
+    ],
+    "creditSource": "https://www.irozhlas.cz/zpravy-domov/zakazat-koureni-trvalo-60-let-takze-s-klimatem-zacneme-neco-delat-kolem-roku_2608190010_elev",
+    "guestCredits": [
+      {
+        "name": "Daniel Kortus",
+        "capacity": "vědec a zakladatel platformy Klimatomluva"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21199685,
+        "start": "2026-08-18T11:33:54+02:00",
+        "end": "2026-08-18T11:59:00+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21199709,
+        "start": "2026-08-18T15:33:37+02:00",
+        "end": "2026-08-18T15:59:35+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21199761,
+        "start": "2026-08-19T06:03:54+02:00",
+        "end": "2026-08-19T06:29:52+02:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Dvacet minut Radiožurnálu",
+    "date": "2026-08-18",
+    "topic": "Státní financování oprav krajských silnic",
+    "source": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/nula-od-statu-na-opravy-silnic-je-fatalni-rocne-do-nich-davame-sest",
+    "organizations": [
+      "STAN",
+      "Středočeský kraj"
+    ],
+    "creditSource": "https://www.irozhlas.cz/zpravy-domov/nula-od-statu-na-opravy-silnic-je-fatalni-rocne-do-nich-davame-sest-miliard-rika_2608182028_elev",
+    "guestCredits": [
+      {
+        "name": "Petra Pecková",
+        "capacity": "hejtmanka Středočeského kraje za STAN"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21199716,
+        "start": "2026-08-18T17:05:53+02:00",
+        "end": "2026-08-18T17:29:45+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21199743,
+        "start": "2026-08-19T00:10:07+02:00",
+        "end": "2026-08-19T00:33:59+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21199766,
+        "start": "2026-08-19T04:05:46+02:00",
+        "end": "2026-08-19T04:29:38+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]

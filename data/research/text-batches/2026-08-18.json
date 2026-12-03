@@ -1,0 +1,604 @@
+{
+  "date": "2026-08-18",
+  "guestProfiles": [
+    {
+      "id": "martin-skalsky",
+      "name": "Martin Skalský",
+      "description": "Vedoucí Centra pro podporu občanů a člen výkonné rady ekologické organizace Arnika. V Pro a proti odmítl stavbu děčínského plavebního stupně jako dopravně neúčelnou a škodlivou pro Labský kaňon.",
+      "appearances": [
+        {
+          "date": "2026-08-18",
+          "show": "Pro a proti",
+          "topic": "Plavební stupeň u Děčína, lodní doprava a ochrana Labského kaňonu",
+          "url": "https://www.mujrozhlas.cz/pro-proti/decinsky-jez-ministr-cerveny-si-slibuje-lodni-dopravu-i-vodni-elektrarnu-skalsky-naprosty",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/decinsky-jez-ministr-cerveny-si-slibuje-lodni-dopravu-i-vodni-elektrarnu-skalsky-naprosty",
+          "institution": "arnika",
+          "affiliationRole": "Vedoucí Centra pro podporu občanů a člen výkonné rady",
+          "roleNote": "ČRo uvádí Skalského jako hosta z organizace Arnika a výslovně se ptá na postoj organizace. Vydání mělo jednu premiéru a dvě reprízy. Lukáš Matoška byl moderátor a autor textu, nikoli další host.",
+          "professionalSource": {
+            "label": "Arnika – vedení Centra pro podporu občanů a členství ve výkonné radě",
+            "url": "https://arnika.org/o-nas/lide"
+          },
+          "economic": "Skalský označuje děčínský jez za neefektivní maření veřejných prostředků. Debata je pro ekonomickou osu relevantní, ale z odmítnutí jednoho projektu nelze bez dalšího podkladu určit jeho postoj k celkové úrovni veřejných výdajů nebo přerozdělování. Posudek proto zůstává jako nedostatek podkladů, nikoli nula nebo záporné skóre.",
+          "economicEvidence": {
+            "author": "Martin Skalský za Arniku",
+            "date": "2026-08-18",
+            "locator": "Závěr odpovědi k dopravní účelnosti jezu",
+            "quote": "Německo od toho v podstatě ustupuje právě proto, že v Labi je čím dál méně vody, a vnímá to jako naprosto neefektivní maření veřejných prostředků.",
+            "url": "https://www.irozhlas.cz/zpravy-domov/novy-jez-u-decina-pomohl-zadrzet-vodu-rekl-cerveny-podle-skalskeho-nesmysl-jde_2608182300_vdv"
+          },
+          "cultural": "Debata se omezuje na dopravu, veřejnou investici, sucho a ochranu přírody. Nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je Skalského příspěvek na kulturní ose mimo rozsah.",
+          "culturalEvidence": {
+            "author": "Martin Skalský za Arniku",
+            "date": "2026-08-18",
+            "locator": "Odpověď k dopadům stavby na Labský kaňon",
+            "quote": "Z hlediska ochrany přírody je to naprostý nesmysl a žádná kompenzační opatření tam ani není možné v dostatečné míře navrhnout.",
+            "url": "https://www.irozhlas.cz/zpravy-domov/novy-jez-u-decina-pomohl-zadrzet-vodu-rekl-cerveny-podle-skalskeho-nesmysl-jde_2608182300_vdv"
+          }
+        }
+      ]
+    },
+    {
+      "id": "daniel-kortus",
+      "name": "Daniel Kortus",
+      "description": "Chemik, výzkumník a zakladatel popularizační platformy Klimatomluva. V Interview Plus vysvětloval adaptaci na klimatickou změnu, dekarbonizaci a limity veřejné komunikace vědy.",
+      "appearances": [
+        {
+          "date": "2026-08-18",
+          "show": "Interview Plus",
+          "topic": "Komunikace klimatické změny, adaptace a dekarbonizace",
+          "url": "https://www.mujrozhlas.cz/interview-plus/zakazat-koureni-trvalo-60-let-takze-s-klimatem-zacneme-neco-delat-kolem-roku-2040",
+          "archiveUrl": "https://www.mujrozhlas.cz/interview-plus/zakazat-koureni-trvalo-60-let-takze-s-klimatem-zacneme-neco-delat-kolem-roku-2040",
+          "institution": "klimatomluva",
+          "affiliationRole": "Zakladatel platformy",
+          "roleNote": "Oficiální program ČRo Plus uvádí Kortuse jako jediného hosta premiéry 18. srpna; webový text vyšel po půlnoci 19. srpna. Vydání mělo jednu premiéru a dvě reprízy. Petr Vizina byl moderátor a autor textu, nikoli další host.",
+          "professionalSource": {
+            "label": "ČRo – vědec a zakladatel platformy Klimatomluva",
+            "url": "https://www.irozhlas.cz/zpravy-domov/zakazat-koureni-trvalo-60-let-takze-s-klimatem-zacneme-neco-delat-kolem-roku_2608190010_elev"
+          },
+          "economic": "Kortus popisuje vědecký stav poznání, adaptaci, dekarbonizaci a nové technologie. Publikovaný text neobsahuje jeho návrh změnit daně, celkovou úroveň veřejných výdajů nebo přerozdělování, proto je příspěvek na ekonomické ose mimo rozsah.",
+          "economicEvidence": {
+            "author": "Daniel Kortus",
+            "date": "2026-08-18",
+            "locator": "Oddíl o adaptaci a mitigaci",
+            "quote": "Nutná opatření dělí do dvou kategorií: adaptace neboli přizpůsobování se a mitigace, tedy dlouhodobé řešení například ve formě dekarbonizace.",
+            "url": "https://www.irozhlas.cz/zpravy-domov/zakazat-koureni-trvalo-60-let-takze-s-klimatem-zacneme-neco-delat-kolem-roku_2608190010_elev"
+          },
+          "cultural": "Přirovnání klimatické politiky k někdejšímu zákazu kouření ilustruje prodlevu mezi vědeckým poznáním a politickou reakcí. Není návrhem na změnu pravidel kouření ani jiného práva, proto příspěvek nedokládá postoj na kulturní ose a je mimo její rozsah.",
+          "culturalEvidence": {
+            "author": "Daniel Kortus",
+            "date": "2026-08-18",
+            "locator": "Závěrečné přirovnání klimatické politiky k regulaci kouření",
+            "quote": "Kdyby se to samé uplatňovalo u klimatické krize, tak s tím začneme něco dělat kolem roku 2040.",
+            "url": "https://www.irozhlas.cz/zpravy-domov/zakazat-koureni-trvalo-60-let-takze-s-klimatem-zacneme-neco-delat-kolem-roku_2608190010_elev"
+          }
+        }
+      ]
+    },
+    {
+      "id": "petra-peckova",
+      "name": "Petra Pecková",
+      "description": "Hejtmanka Středočeského kraje a členka předsednictva STAN. V Dvaceti minutách Radiožurnálu požadovala pokračování státní podpory oprav silnic druhých a třetích tříd.",
+      "appearances": [
+        {
+          "date": "2026-08-18",
+          "show": "Dvacet minut Radiožurnálu",
+          "topic": "Státní financování oprav krajských silnic",
+          "url": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/nula-od-statu-na-opravy-silnic-je-fatalni-rocne-do-nich-davame-sest",
+          "archiveUrl": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/nula-od-statu-na-opravy-silnic-je-fatalni-rocne-do-nich-davame-sest",
+          "institution": "stredocesky-kraj",
+          "affiliationRole": "Hejtmanka Středočeského kraje a členka předsednictva STAN",
+          "roleNote": "ČRo uvádí Peckovou jako jedinou hostku a hejtmanku za STAN. Vydání mělo jednu premiéru a dvě reprízy. Vladimír Kroc byl moderátor a autor textu, nikoli další host. Ekonomický posudek patří osobně Peckové; její úřad a členství ve STAN jsou evidovány odděleně.",
+          "professionalSource": {
+            "label": "STAN – profil hejtmanky a členky předsednictva",
+            "url": "https://www.starostove.cz/persons/petra-peckova"
+          },
+          "economic": "Pecková požaduje zachovat státní příspěvek krajům na opravy silnic a uvádí obvyklý objem kolem čtyř miliard korun ročně. Jde o omezené zvýšení veřejných výdajů v jedné oblasti, proto platí její schválené osobní ekonomické skóre +1; nejde o obecné skóre STAN ani Středočeského kraje.",
+          "economicEvidence": {
+            "author": "Petra Pecková",
+            "date": "2026-08-18",
+            "locator": "Odpověď k dosavadní státní podpoře oprav krajských silnic",
+            "quote": "Všechny kraje dostaly kolem čtyř miliard ročně.",
+            "url": "https://www.irozhlas.cz/zpravy-domov/nula-od-statu-na-opravy-silnic-je-fatalni-rocne-do-nich-davame-sest-miliard-rika_2608182028_elev"
+          },
+          "cultural": "Rozhovor se omezuje na rozpočty krajů, dopravní infrastrukturu, rezervy a rozdělení daňových příjmů. Nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je příspěvek na kulturní ose mimo rozsah.",
+          "culturalEvidence": {
+            "author": "Petra Pecková",
+            "date": "2026-08-18",
+            "locator": "Odpověď k využití krajských rozpočtových rezerv",
+            "quote": "Pokud jde konkrétně o Středočeský kraj, tak na účtech opravdu nemáme žádné volné úspory.",
+            "url": "https://www.irozhlas.cz/zpravy-domov/nula-od-statu-na-opravy-silnic-je-fatalni-rocne-do-nich-davame-sest-miliard-rika_2608182028_elev"
+          }
+        }
+      ]
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "igor-cerveny",
+      "description": "Ministr životního prostředí a poslanec za Motoristy sobě. V debatách ČRo obhajoval děčínský plavební stupeň a vysvětloval klimatickou politiku i hospodaření správy KRNAP.",
+      "appearances": [
+        {
+          "date": "2026-08-18",
+          "show": "Pro a proti",
+          "topic": "Plavební stupeň u Děčína, lodní doprava a ochrana Labského kaňonu",
+          "url": "https://www.mujrozhlas.cz/pro-proti/decinsky-jez-ministr-cerveny-si-slibuje-lodni-dopravu-i-vodni-elektrarnu-skalsky-naprosty",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/decinsky-jez-ministr-cerveny-si-slibuje-lodni-dopravu-i-vodni-elektrarnu-skalsky-naprosty",
+          "institution": "motoriste-sobe",
+          "affiliationRole": "Ministr životního prostředí za Motoristy sobě",
+          "roleNote": "ČRo uvádí Červeného jako hosta a ministra za Motoristy sobě. Vydání mělo jednu premiéru a dvě reprízy. Lukáš Matoška byl moderátor a autor textu, nikoli další host.",
+          "professionalSource": {
+            "label": "Poslanecká sněmovna – ministerská funkce a klub Motoristé sobě",
+            "url": "https://www.psp.cz/cgi-bin/win/sqw/detail.sqw?id=6996"
+          },
+          "economic": "Červený obhajuje realizaci konkrétního veřejného infrastrukturního projektu kvůli dopravě, energetice a zadržování vody. Jde o omezené zvýšení veřejných investic v jedné oblasti, proto pro tuto a pozdější relevantní účasti platí jeho schválené osobní ekonomické skóre +1; nejde o skóre Motoristů sobě.",
+          "economicEvidence": {
+            "author": "Igor Červený",
+            "date": "2026-08-18",
+            "locator": "Odpověď na otázku po přínosech děčínského jezu",
+            "quote": "Pak je to vodní elektrárna. Bavíme se často o obnovitelných zdrojích, a právě ta jezová varianta by v sobě mohla mít malou vodní elektrárnu.",
+            "url": "https://www.irozhlas.cz/zpravy-domov/novy-jez-u-decina-pomohl-zadrzet-vodu-rekl-cerveny-podle-skalskeho-nesmysl-jde_2608182300_vdv"
+          },
+          "cultural": "Debata se týká dopravy, veřejné investice, energetiky, sucha a ochrany přírody. Nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je Červeného příspěvek na kulturní ose mimo rozsah.",
+          "culturalEvidence": {
+            "author": "Igor Červený",
+            "date": "2026-08-18",
+            "locator": "Odpověď na otázku po přínosech děčínského jezu",
+            "quote": "Jaké má přínosy? Za prvé, lodní doprava.",
+            "url": "https://www.irozhlas.cz/zpravy-domov/novy-jez-u-decina-pomohl-zadrzet-vodu-rekl-cerveny-podle-skalskeho-nesmysl-jde_2608182300_vdv"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "arnika",
+      "name": "Arnika",
+      "kind": "Ekologická nezisková organizace",
+      "description": "Arnika je česká nezisková organizace zaměřená na ochranu životního prostředí, toxické látky a zapojování veřejnosti do rozhodování.",
+      "about": "https://arnika.org/kontakt",
+      "finding": "ČRo uvádí Martina Skalského jako zástupce Arniky a klade mu otázku k výslovnému postoji organizace proti děčínskému jezu. Odmítnutí jednoho projektu jako neefektivního maření veřejných prostředků nedokládá celkový směr daní nebo přerozdělování, proto ekonomické skóre instituce zůstává nedostatečně podložené. Logo nezveřejňujeme, protože dohledaný oficiální web neuvádí licenci k jeho převzetí.",
+      "publication": "https://arnika.org/o-nas/lide",
+      "example": {
+        "date": "2026-08-18",
+        "show": "Pro a proti",
+        "topic": "Plavební stupeň u Děčína, lodní doprava a ochrana Labského kaňonu",
+        "url": "https://www.mujrozhlas.cz/pro-proti/decinsky-jez-ministr-cerveny-si-slibuje-lodni-dopravu-i-vodni-elektrarnu-skalsky-naprosty"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-08-18",
+          "reason": "Skalský za Arniku označuje děčínský jez za neefektivní maření veřejných prostředků. Příspěvek je ekonomicky relevantní, ale odmítnutí jediné stavby bez návrhu celkové změny výdajů nebo přerozdělování nestačí pro institucionální skóre.",
+          "document": "ČRo, Pro a proti – debata Igora Červeného a Martina Skalského",
+          "url": "https://www.irozhlas.cz/zpravy-domov/novy-jez-u-decina-pomohl-zadrzet-vodu-rekl-cerveny-podle-skalskeho-nesmysl-jde_2608182300_vdv"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-08-18",
+          "reason": "Debata se týká dopravy, veřejné investice, sucha a ochrany přírody. Nedokládá návrh Arniky měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je účast na kulturní ose mimo rozsah.",
+          "document": "ČRo, Pro a proti – debata Igora Červeného a Martina Skalského",
+          "url": "https://www.irozhlas.cz/zpravy-domov/novy-jez-u-decina-pomohl-zadrzet-vodu-rekl-cerveny-podle-skalskeho-nesmysl-jde_2608182300_vdv"
+        }
+      ]
+    },
+    {
+      "id": "klimatomluva",
+      "name": "Klimatomluva",
+      "kind": "Popularizační platforma",
+      "description": "Klimatomluva je projekt Daniela Kortuse, který srozumitelně vysvětluje vědecké poznatky o změně klimatu a vyvrací související mýty a dezinformace.",
+      "about": "https://www.irozhlas.cz/zpravy-domov/zakazat-koureni-trvalo-60-let-takze-s-klimatem-zacneme-neco-delat-kolem-roku_2608190010_elev",
+      "finding": "Kortus je zakladatelem a veřejnou tváří projektu, ale publikovaný rozhovor obsahuje jeho odborný výklad, nikoli samostatně schválené stanovisko právně či organizačně oddělené instituce. Osobní a institucionální posouzení proto nepřeléváme. Logo nezveřejňujeme, protože dohledané zdroje nedokládají licenci k jeho převzetí.",
+      "publication": "https://www.nadacepartnerstvi.cz/cena-josefa-vavrouska/osobnosti/daniel-kortus",
+      "example": {
+        "date": "2026-08-18",
+        "show": "Interview Plus",
+        "topic": "Komunikace klimatické změny, adaptace a dekarbonizace",
+        "url": "https://www.mujrozhlas.cz/interview-plus/zakazat-koureni-trvalo-60-let-takze-s-klimatem-zacneme-neco-delat-kolem-roku-2040"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-08-18",
+          "reason": "Publikovaný text vysvětluje adaptaci, dekarbonizaci a nové technologie, ale neobsahuje návrh platformy měnit daně, celkové veřejné výdaje nebo přerozdělování. Ekonomická osa je pro tuto účast mimo rozsah.",
+          "document": "ČRo, Interview Plus – rozhovor s Danielem Kortusem",
+          "url": "https://www.irozhlas.cz/zpravy-domov/zakazat-koureni-trvalo-60-let-takze-s-klimatem-zacneme-neco-delat-kolem-roku_2608190010_elev"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-08-18",
+          "reason": "Rozhovor neposuzuje osobní volbu, rovná práva ani závazná pravidla soukromého života. Přirovnání k historické regulaci kouření není návrhem měnit právo v této oblasti, proto je účast mimo kulturní osu.",
+          "document": "ČRo, Interview Plus – rozhovor s Danielem Kortusem",
+          "url": "https://www.irozhlas.cz/zpravy-domov/zakazat-koureni-trvalo-60-let-takze-s-klimatem-zacneme-neco-delat-kolem-roku_2608190010_elev"
+        }
+      ]
+    },
+    {
+      "id": "stredocesky-kraj",
+      "name": "Středočeský kraj",
+      "kind": "Vyšší územní samosprávný celek",
+      "description": "Středočeský kraj spravuje regionální silnice, školy, sociální služby a další veřejné služby pro obyvatele nejlidnatějšího českého kraje.",
+      "about": "https://kr-stredocesky.cz/",
+      "finding": "Petra Pecková vystoupila jako hejtmanka a požadovala pokračování státní podpory oprav krajských silnic. Schválené ekonomické +1 patří jejímu doloženému osobnímu postoji političky a nepřenáší se automaticky na instituci. Logo přebíráme z Wikimedia Commons jako jednoduché textové logo ve veřejné doméně.",
+      "publication": "https://www.irozhlas.cz/zpravy-domov/nula-od-statu-na-opravy-silnic-je-fatalni-rocne-do-nich-davame-sest-miliard-rika_2608182028_elev",
+      "example": {
+        "date": "2026-08-18",
+        "show": "Dvacet minut Radiožurnálu",
+        "topic": "Státní financování oprav krajských silnic",
+        "url": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/nula-od-statu-na-opravy-silnic-je-fatalni-rocne-do-nich-davame-sest"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-08-18",
+          "reason": "Hejtmanka požaduje zachovat státní příspěvek krajům na opravy silnic. Posudek +1 je veden u Petry Peckové jako političky; bez samostatného rozhodnutí orgánu kraje jej nepřipisujeme celé instituci.",
+          "document": "ČRo, Dvacet minut Radiožurnálu – rozhovor s Petrou Peckovou",
+          "url": "https://www.irozhlas.cz/zpravy-domov/nula-od-statu-na-opravy-silnic-je-fatalni-rocne-do-nich-davame-sest-miliard-rika_2608182028_elev"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-08-18",
+          "reason": "Rozhovor se omezuje na financování silnic, krajské rezervy a rozdělení daňových příjmů. Nedokládá návrh kraje měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je účast mimo kulturní osu.",
+          "document": "ČRo, Dvacet minut Radiožurnálu – rozhovor s Petrou Peckovou",
+          "url": "https://www.irozhlas.cz/zpravy-domov/nula-od-statu-na-opravy-silnic-je-fatalni-rocne-do-nich-davame-sest-miliard-rika_2608182028_elev"
+        }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "igor-cerveny",
+      "institution": "motoriste-sobe",
+      "role": "Ministr životního prostředí a poslanec klubu Motoristé sobě",
+      "checked": "2026-12-03",
+      "source": "https://www.psp.cz/cgi-bin/win/sqw/detail.sqw?id=6996",
+      "label": "Poslanecká sněmovna – funkce a členství Igora Červeného v klubu"
+    },
+    {
+      "guest": "martin-skalsky",
+      "institution": "arnika",
+      "role": "Vedoucí Centra pro podporu občanů a člen výkonné rady",
+      "checked": "2026-12-03",
+      "source": "https://arnika.org/o-nas/lide",
+      "label": "Arnika – lidé a vedení organizace"
+    },
+    {
+      "guest": "daniel-kortus",
+      "institution": "klimatomluva",
+      "role": "Zakladatel projektu Klimatomluva",
+      "checked": "2026-12-03",
+      "source": "https://www.irozhlas.cz/zpravy-domov/zakazat-koureni-trvalo-60-let-takze-s-klimatem-zacneme-neco-delat-kolem-roku_2608190010_elev",
+      "label": "ČRo – představení Daniela Kortuse a Klimatomluvy"
+    },
+    {
+      "guest": "petra-peckova",
+      "institution": "stan",
+      "role": "Hejtmanka Středočeského kraje a členka předsednictva STAN",
+      "checked": "2026-12-03",
+      "source": "https://www.starostove.cz/persons/petra-peckova",
+      "label": "STAN – politický a profesní profil Petry Peckové"
+    },
+    {
+      "guest": "petra-peckova",
+      "institution": "stredocesky-kraj",
+      "role": "Hejtmanka",
+      "checked": "2026-12-03",
+      "source": "https://www.starostove.cz/persons/petra-peckova",
+      "label": "STAN – profil hejtmanky Středočeského kraje"
+    }
+  ],
+  "images": {
+    "martin-skalsky": {
+      "source": "https://commons.wikimedia.org/wiki/File:Martin_Skalsky_Mangystau.jpg",
+      "credit": "Jindřich Petrlík",
+      "license": "CC BY-SA 4.0",
+      "image": "/profily/martin-skalsky.jpg",
+      "retrievalSource": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Martin_Skalsky_Mangystau.jpg?width=500",
+      "alt": "Martin Skalský při pracovní cestě v Kazachstánu"
+    },
+    "daniel-kortus": {
+      "source": "https://commons.wikimedia.org/wiki/File:Daniel_Kortus_(Letn%C3%A1,_2026-11-15).jpg",
+      "credit": "Skot",
+      "license": "CC BY-SA 4.0",
+      "image": "/profily/daniel-kortus.jpg",
+      "retrievalSource": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Daniel_Kortus_%28Letn%C3%A1%2C_2026-11-15%29.jpg?width=500",
+      "alt": "Daniel Kortus na pražské Letné v listopadu 2026"
+    },
+    "petra-peckova": {
+      "source": "https://commons.wikimedia.org/wiki/File:Petra_Peckov%C3%A1_2023.jpg",
+      "credit": "David Sedlecký",
+      "license": "CC BY 4.0",
+      "image": "/profily/petra-peckova.jpg",
+      "retrievalSource": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Petra_Peckov%C3%A1_2023.jpg?width=500",
+      "alt": "Petra Pecková v roce 2023"
+    },
+    "stredocesky-kraj": {
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_St%C5%99edo%C4%8Desk%C3%BD_kraj.svg",
+      "credit": "Michal Kopecký",
+      "license": "Public domain – jednoduché textové logo",
+      "image": "/profily/stredocesky-kraj.svg",
+      "retrievalSource": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Logo_St%C5%99edo%C4%8Desk%C3%BD_kraj.svg",
+      "alt": "Logo Středočeského kraje"
+    }
+  },
+  "assessments": [
+    {
+      "id": "igor-cerveny-economic-2026-08",
+      "subject": "igor-cerveny",
+      "organization": null,
+      "axis": "economic",
+      "score": 1,
+      "since": "2026-08-18",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "7623b94",
+      "reviewedAt": "2026-12-03",
+      "reason": "Červený obhajuje realizaci konkrétního veřejného infrastrukturního projektu kvůli lodní dopravě, obnovitelné energetice, zadržování vody a strategické dopravě. Jde o omezené zvýšení veřejných investic v jedné oblasti, které podle metodiky odpovídá osobnímu ekonomickému skóre +1.",
+      "counterevidence": "Červený v citovaném textu nevyčísluje cenu projektu ani zdroj financování a současně je členem Motoristů sobě, jejichž obecný program má ekonomické skóre −1. Konkrétní podporu veřejné investice ale vyjadřuje osobně a jednoznačně. Podklad nedokládá široké zvýšení daní a přerozdělování pro +2 a osobní skóre se nepřenáší na stranu.",
+      "evidence": {
+        "author": "Igor Červený",
+        "date": "2026-08-18",
+        "locator": "Odpověď na otázku po přínosech děčínského jezu",
+        "quote": "Pak je to vodní elektrárna. Bavíme se často o obnovitelných zdrojích, a právě ta jezová varianta by v sobě mohla mít malou vodní elektrárnu.",
+        "url": "https://www.irozhlas.cz/zpravy-domov/novy-jez-u-decina-pomohl-zadrzet-vodu-rekl-cerveny-podle-skalskeho-nesmysl-jde_2608182300_vdv"
+      },
+      "evidenceHash": "dd05ba168815e1c03d81c3cc981bc7fa0d83674e0b2d47aefa42ec5c4836803f"
+    },
+    {
+      "id": "petra-peckova-economic-2026-08",
+      "subject": "petra-peckova",
+      "organization": null,
+      "axis": "economic",
+      "score": 1,
+      "since": "2026-08-18",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "7623b94",
+      "reviewedAt": "2026-12-03",
+      "reason": "Pecková požaduje zachovat státní příspěvek krajům na opravy silnic druhých a třetích tříd a uvádí dosavadní objem kolem čtyř miliard korun ročně. Jde o omezené zvýšení veřejných výdajů v jedné oblasti, které podle metodiky odpovídá osobnímu ekonomickému skóre +1.",
+      "counterevidence": "Pecková nechce plošné zvýšení daní ani všech veřejných výdajů; žádá pokračování konkrétního transferu a upozorňuje, že bez něj kraj přesune peníze ze škol či nemocnic. Podklad proto nestačí pro +2. Osobní skóre se automaticky nepřenáší na STAN ani Středočeský kraj.",
+      "evidence": {
+        "author": "Petra Pecková",
+        "date": "2026-08-18",
+        "locator": "Odpověď k dosavadní státní podpoře oprav krajských silnic",
+        "quote": "Všechny kraje dostaly kolem čtyř miliard ročně.",
+        "url": "https://www.irozhlas.cz/zpravy-domov/nula-od-statu-na-opravy-silnic-je-fatalni-rocne-do-nich-davame-sest-miliard-rika_2608182028_elev"
+      },
+      "evidenceHash": "c03b64beda73993310f1562812da099a07de1765f4f40d389c702e524c95014d"
+    },
+    {
+      "id": "arnika-economic-insufficient-2026-08",
+      "subject": "arnika",
+      "organization": "Arnika",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-08-18",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "7623b94",
+      "reviewedAt": "2026-12-03",
+      "reason": "Arnika prostřednictvím Martina Skalského odmítá děčínský jez jako neefektivní maření veřejných prostředků. Výrok činí příspěvek ekonomicky relevantním, ale neříká, zda má být ušetřená částka odebrána z rozpočtu, přesunuta na jiná opatření nebo nahrazena jiným výdajem. Směr celkových výdajů a přerozdělování proto nelze spolehlivě určit.",
+      "counterevidence": "Odmítnutí konkrétní stavby by samo o sobě mohlo působit jako omezené snížení výdajů, hlavní argument je však neúčelnost a ochrana přírody. Bez návrhu celkového rozpočtového řešení by skóre −1 zaměnilo kritiku jedné investice za obecný postoj k přerozdělování; +1 ani 0 podklad rovněž nedokládá.",
+      "evidence": {
+        "author": "Martin Skalský za Arniku",
+        "date": "2026-08-18",
+        "locator": "Závěr odpovědi k dopravní účelnosti jezu",
+        "quote": "Německo od toho v podstatě ustupuje právě proto, že v Labi je čím dál méně vody, a vnímá to jako naprosto neefektivní maření veřejných prostředků.",
+        "url": "https://www.irozhlas.cz/zpravy-domov/novy-jez-u-decina-pomohl-zadrzet-vodu-rekl-cerveny-podle-skalskeho-nesmysl-jde_2608182300_vdv"
+      },
+      "evidenceHash": "bd6ef1126702fb86659abfe41cd713fe2bff5878e9666b67d895a1244f7db615"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/decinsky-jez-ministr-cerveny-si-slibuje-lodni-dopravu-i-vodni-elektrarnu-skalsky-naprosty",
+      "date": "2026-08-18",
+      "person": "Igor Červený",
+      "subject": "igor-cerveny",
+      "capacity": "politician",
+      "organization": "Motoristé sobě",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "igor-cerveny-economic-2026-08",
+      "source": "https://www.irozhlas.cz/zpravy-domov/novy-jez-u-decina-pomohl-zadrzet-vodu-rekl-cerveny-podle-skalskeho-nesmysl-jde_2608182300_vdv",
+      "quote": "Pak je to vodní elektrárna. Bavíme se často o obnovitelných zdrojích, a právě ta jezová varianta by v sobě mohla mít malou vodní elektrárnu.",
+      "reason": "Červený obhajuje realizaci konkrétního veřejného infrastrukturního projektu. Na jeho rovný podíl v premiéře a dvou reprízách se použije osobní ekonomický posudek +1, nikoli ekonomické skóre Motoristů sobě.",
+      "author": "Igor Červený",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-03",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/decinsky-jez-ministr-cerveny-si-slibuje-lodni-dopravu-i-vodni-elektrarnu-skalsky-naprosty",
+      "date": "2026-08-18",
+      "person": "Igor Červený",
+      "subject": "igor-cerveny",
+      "capacity": "politician",
+      "organization": "Motoristé sobě",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zpravy-domov/novy-jez-u-decina-pomohl-zadrzet-vodu-rekl-cerveny-podle-skalskeho-nesmysl-jde_2608182300_vdv",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/novy-jez-u-decina-pomohl-zadrzet-vodu-rekl-cerveny-podle-skalskeho-nesmysl-jde_2608182300_vdv",
+      "quote": "Jaké má přínosy? Za prvé, lodní doprava.",
+      "reason": "Červený řeší dopravu, veřejnou investici, energetiku, sucho a strategickou logistiku. Nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto se jeho rovný podíl v premiéře a dvou reprízách vyjímá z kulturní osy i jejího jmenovatele pokrytí.",
+      "author": "Igor Červený",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-03",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/decinsky-jez-ministr-cerveny-si-slibuje-lodni-dopravu-i-vodni-elektrarnu-skalsky-naprosty",
+      "date": "2026-08-18",
+      "person": "Martin Skalský",
+      "subject": "arnika",
+      "capacity": "institution",
+      "organization": "Arnika",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "arnika-economic-insufficient-2026-08",
+      "source": "https://www.irozhlas.cz/zpravy-domov/novy-jez-u-decina-pomohl-zadrzet-vodu-rekl-cerveny-podle-skalskeho-nesmysl-jde_2608182300_vdv",
+      "quote": "Německo od toho v podstatě ustupuje právě proto, že v Labi je čím dál méně vody, a vnímá to jako naprosto neefektivní maření veřejných prostředků.",
+      "reason": "Skalský mluví za Arniku a odmítá konkrétní veřejnou investici jako neefektivní. Ekonomická relevance je doložena, ale posudek zůstává bez čísla, protože výrok neurčuje směr celkových výdajů nebo přerozdělování.",
+      "author": "Martin Skalský za Arniku",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-03",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/decinsky-jez-ministr-cerveny-si-slibuje-lodni-dopravu-i-vodni-elektrarnu-skalsky-naprosty",
+      "date": "2026-08-18",
+      "person": "Martin Skalský",
+      "subject": "arnika",
+      "capacity": "institution",
+      "organization": "Arnika",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zpravy-domov/novy-jez-u-decina-pomohl-zadrzet-vodu-rekl-cerveny-podle-skalskeho-nesmysl-jde_2608182300_vdv",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/novy-jez-u-decina-pomohl-zadrzet-vodu-rekl-cerveny-podle-skalskeho-nesmysl-jde_2608182300_vdv",
+      "quote": "Z hlediska ochrany přírody je to naprostý nesmysl a žádná kompenzační opatření tam ani není možné v dostatečné míře navrhnout.",
+      "reason": "Skalský řeší dopravu, veřejnou investici, sucho a ochranu přírody. Nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto se jeho rovný podíl v premiéře a dvou reprízách vyjímá z kulturní osy i jejího jmenovatele pokrytí.",
+      "author": "Martin Skalský za Arniku",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-03",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/interview-plus/zakazat-koureni-trvalo-60-let-takze-s-klimatem-zacneme-neco-delat-kolem-roku-2040",
+      "date": "2026-08-18",
+      "person": "Daniel Kortus",
+      "subject": "daniel-kortus",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zpravy-domov/zakazat-koureni-trvalo-60-let-takze-s-klimatem-zacneme-neco-delat-kolem-roku_2608190010_elev",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/zakazat-koureni-trvalo-60-let-takze-s-klimatem-zacneme-neco-delat-kolem-roku_2608190010_elev",
+      "quote": "Nutná opatření dělí do dvou kategorií: adaptace neboli přizpůsobování se a mitigace, tedy dlouhodobé řešení například ve formě dekarbonizace.",
+      "reason": "Kortus vysvětluje vědecký stav poznání, adaptaci, dekarbonizaci a nové technologie. Text nedokládá jeho návrh měnit daně, celkové veřejné výdaje nebo přerozdělování, proto se příspěvek ve všech třech doložených vysíláních vyjímá z ekonomické osy i jejího jmenovatele pokrytí.",
+      "author": "Daniel Kortus",
+      "revision": 1,
+      "reviewedAt": "2026-12-03",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/interview-plus/zakazat-koureni-trvalo-60-let-takze-s-klimatem-zacneme-neco-delat-kolem-roku-2040",
+      "date": "2026-08-18",
+      "person": "Daniel Kortus",
+      "subject": "daniel-kortus",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zpravy-domov/zakazat-koureni-trvalo-60-let-takze-s-klimatem-zacneme-neco-delat-kolem-roku_2608190010_elev",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/zakazat-koureni-trvalo-60-let-takze-s-klimatem-zacneme-neco-delat-kolem-roku_2608190010_elev",
+      "quote": "Kdyby se to samé uplatňovalo u klimatické krize, tak s tím začneme něco dělat kolem roku 2040.",
+      "reason": "Kortusovo přirovnání k historické regulaci kouření ilustruje prodlevu mezi vědeckým poznáním a politickou reakcí, není návrhem měnit právo v této oblasti. Příspěvek nedokládá postoj k osobní volbě, rovným právům ani tradičním pravidlům, proto se ve všech třech vysíláních vyjímá z kulturní osy i jejího jmenovatele pokrytí.",
+      "author": "Daniel Kortus",
+      "revision": 1,
+      "reviewedAt": "2026-12-03",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/nula-od-statu-na-opravy-silnic-je-fatalni-rocne-do-nich-davame-sest",
+      "date": "2026-08-18",
+      "person": "Petra Pecková",
+      "subject": "petra-peckova",
+      "capacity": "politician",
+      "organization": "STAN",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "petra-peckova-economic-2026-08",
+      "source": "https://www.irozhlas.cz/zpravy-domov/nula-od-statu-na-opravy-silnic-je-fatalni-rocne-do-nich-davame-sest-miliard-rika_2608182028_elev",
+      "quote": "Všechny kraje dostaly kolem čtyř miliard ročně.",
+      "reason": "Pecková požaduje zachovat státní příspěvek krajům na opravy silnic. Na všechna tři doložená vysílání se použije její osobní ekonomický posudek +1, nikoli obecné skóre STAN ani Středočeského kraje.",
+      "author": "Petra Pecková",
+      "revision": 1,
+      "reviewedAt": "2026-12-03",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/nula-od-statu-na-opravy-silnic-je-fatalni-rocne-do-nich-davame-sest",
+      "date": "2026-08-18",
+      "person": "Petra Pecková",
+      "subject": "petra-peckova",
+      "capacity": "politician",
+      "organization": "STAN",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zpravy-domov/nula-od-statu-na-opravy-silnic-je-fatalni-rocne-do-nich-davame-sest-miliard-rika_2608182028_elev",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/nula-od-statu-na-opravy-silnic-je-fatalni-rocne-do-nich-davame-sest-miliard-rika_2608182028_elev",
+      "quote": "Pokud jde konkrétně o Středočeský kraj, tak na účtech opravdu nemáme žádné volné úspory.",
+      "reason": "Rozhovor se omezuje na rozpočty krajů, dopravní infrastrukturu, rezervy a rozdělení daňových příjmů. Nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto se příspěvek ve všech třech vysíláních vyjímá z kulturní osy i jejího jmenovatele pokrytí.",
+      "author": "Petra Pecková",
+      "revision": 1,
+      "reviewedAt": "2026-12-03",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
+    }
+  ],
+  "credits": {
+    "https://www.irozhlas.cz/zpravy-domov/novy-jez-u-decina-pomohl-zadrzet-vodu-rekl-cerveny-podle-skalskeho-nesmysl-jde_2608182300_vdv": {
+      "presenter": "Lukáš Matoška",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/18/plus.json",
+      "byline": [
+        "Lukáš Matoška",
+        "jud"
+      ],
+      "bylineSource": "https://www.irozhlas.cz/zpravy-domov/novy-jez-u-decina-pomohl-zadrzet-vodu-rekl-cerveny-podle-skalskeho-nesmysl-jde_2608182300_vdv"
+    },
+    "https://www.irozhlas.cz/zpravy-domov/zakazat-koureni-trvalo-60-let-takze-s-klimatem-zacneme-neco-delat-kolem-roku_2608190010_elev": {
+      "presenter": "Petr Vizina",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/18/plus.json",
+      "byline": [
+        "Petr Vizina",
+        "ert"
+      ],
+      "bylineSource": "https://www.irozhlas.cz/zpravy-domov/zakazat-koureni-trvalo-60-let-takze-s-klimatem-zacneme-neco-delat-kolem-roku_2608190010_elev"
+    },
+    "https://www.irozhlas.cz/zpravy-domov/nula-od-statu-na-opravy-silnic-je-fatalni-rocne-do-nich-davame-sest-miliard-rika_2608182028_elev": {
+      "presenter": "Vladimír Kroc",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/18/plus.json",
+      "byline": [
+        "Vladimír Kroc",
+        "krt"
+      ],
+      "bylineSource": "https://www.irozhlas.cz/zpravy-domov/nula-od-statu-na-opravy-silnic-je-fatalni-rocne-do-nich-davame-sest-miliard-rika_2608182028_elev"
+    }
+  }
+}

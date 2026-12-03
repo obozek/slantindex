@@ -20,6 +20,7 @@ from .demo import demo_pack
 from .editorial import AXES, FILTERS, catalog, import_pack, require
 from .schedule_evidence import additional_schedules, reviewed_schedules
 from .schedule import PRAGUE, STATION, covered_seconds, day_bounds, source_url, timestamp
+from .text_batches import text_batches
 
 ROOT = Path(__file__).resolve().parents[1]
 RESEARCH = ROOT / "data/research"
@@ -72,7 +73,10 @@ def public_research_window(raw):
 
 def institutions(research_dir, last_document_day):
     profiles = []
-    for item in json.loads((research_dir / "institutions.json").read_text()):
+    items = json.loads((research_dir / "institutions.json").read_text())
+    for batch in text_batches(research_dir):
+        items.extend(batch.get("institutions", []))
+    for item in items:
         profile = {field: item[field] for field in ("id", "name", "kind", "description", "about", "finding", "publication")}
         profile["example"] = {field: item["example"][field] for field in ("date", "show", "topic", "url")}
         if "logoRules" in item:

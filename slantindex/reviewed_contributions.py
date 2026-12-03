@@ -7,6 +7,7 @@ import json
 
 from .axis_scoring import public_measure
 from .editorial import AXES, require, source
+from .text_batches import text_batches
 
 
 def reviewed_window(directory, audit, broadcasts, timings, summary, complete):
@@ -14,6 +15,12 @@ def reviewed_window(directory, audit, broadcasts, timings, summary, complete):
     if not path.exists():
         return
     bundle = json.loads(path.read_text())
+    for batch in text_batches(directory):
+        bundle["assessments"].extend(batch.get("assessments", []))
+        for claim in batch.get("reviewedAppearances", []):
+            bundle["appearances"].append({**{key: value for key, value in claim.items()
+                                              if key != "edition"},
+                                           "recording": claim["edition"]})
     episodes = {ep["source"]: ep for ep in broadcasts}
     reviews = {}
     for review in bundle["assessments"]:

@@ -2,12 +2,31 @@ import affiliationFacts from "../../../data/research/guest-affiliations.json";
 import pictures from "../../../data/research/profile-images.json";
 import guestProfiles from "../../../data/research/public-guest-profiles.json";
 import institutionProfiles from "../../../data/research/institutions.json";
+import augustEighteenth from "../../../data/research/text-batches/2026-08-18.json";
 import {data} from "./data";
 import {dayPackets, pragueDay} from "./days";
 import {anchor, organizations} from "./broadcasts";
 
-export const photos: Record<string, {source:string; credit:string; license:string; alt?:string; image?:string; original?:boolean; retrievalSource?:string}> = pictures;
-type Appearance = (typeof guestProfiles)[number]["appearances"][number];
+const profilePatches = new Map(augustEighteenth.guestProfilePatches.map(patch => [patch.id, patch]));
+const editorialGuestProfiles = [
+  ...guestProfiles.map(guest => {
+    const patch = profilePatches.get(guest.id);
+    return patch ? {...guest, description: patch.description,
+      appearances: [...guest.appearances, ...patch.appearances]} : guest;
+  }),
+  ...augustEighteenth.guestProfiles,
+] as unknown as typeof guestProfiles;
+const editorialInstitutionProfiles = [
+  ...institutionProfiles,
+  ...augustEighteenth.institutions,
+] as unknown as typeof institutionProfiles;
+const editorialAffiliationFacts = [
+  ...affiliationFacts,
+  ...augustEighteenth.affiliations,
+] as unknown as typeof affiliationFacts;
+
+export const photos: Record<string, {source:string; credit:string; license:string; alt?:string; image?:string; original?:boolean; retrievalSource?:string}> = {...pictures, ...augustEighteenth.images};
+type Appearance = (typeof editorialGuestProfiles)[number]["appearances"][number];
 const airings = dayPackets.flatMap(day => day.airings);
 const byRecording = Map.groupBy(airings, airing => airing.recording);
 
@@ -50,7 +69,7 @@ function guestExcerptBlock(clip: (typeof data.excerpts)[number], reviewedId?: nu
 const excerptBySource = new Map(data.excerpts.map(clip => [clip.source, clip]));
 const namedRelease = Object.keys(data.records.entity).length > 0;
 export const guests = data.mode === "observed" && !namedRelease
-  ? guestProfiles.map(guest => ({...guest, appearances: guest.appearances
+  ? editorialGuestProfiles.map(guest => ({...guest, appearances: guest.appearances
       .map(appearance => {
         const clip = excerptBySource.get(appearance.url);
         const excerpt = clip?.show === appearance.show && clip.date === appearance.date ? clip : undefined;
@@ -66,7 +85,7 @@ export const guestsByExcerpt = Map.groupBy(
 );
 
 const publicInstitutionProfiles = data.mode === "observed" && !namedRelease
-  ? institutionProfiles
+  ? editorialInstitutionProfiles
   : data.institutions;
 const curated = new Map(publicInstitutionProfiles.map(profile => [profile.name, profile]));
 const broadcasts = new Map(organizations.map(org => [org.name, org]));
@@ -98,7 +117,7 @@ function affiliationsFor(guest: (typeof guests)[number]) {
     if (!institution) throw new Error("Missing institution profile: " + id);
     links.push({institution, ...detail});
   }
-  for (const fact of affiliationFacts.filter(row => row.guest === guest.id)) {
+  for (const fact of editorialAffiliationFacts.filter(row => row.guest === guest.id)) {
     add(fact.institution, {role: fact.role, date: fact.checked, source: fact.source,
       label: fact.label, fromAppearance: false});
   }

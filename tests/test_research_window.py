@@ -3026,3 +3026,89 @@ class ResearchWindowTests(unittest.TestCase):
         credits = json.loads((source / "text-edition-credits.json").read_text())
         self.assertEqual(credits[debate["creditSource"]]["presenter"],
                          "Lukáš Matoška")
+
+    def test_august_eighteenth_profiles_scores_and_schedule_are_traceable(self):
+        source = ROOT / "data/research"
+        episodes = json.loads((source / "broadcasts" / "2026-08-18.json").read_text())
+        self.assertEqual([episode["show"] for episode in episodes], [
+            "Pro a proti", "Interview Plus", "Dvacet minut Radiožurnálu",
+        ])
+        self.assertEqual([[slot["id"] for slot in episode["slots"]]
+                          for episode in episodes], [
+            [21199673, 21199737, 21199757],
+            [21199685, 21199709, 21199761],
+            [21199716, 21199743, 21199766],
+        ])
+        self.assertEqual([item["name"] for item in episodes[1]["guestCredits"]],
+                         ["Daniel Kortus"])
+
+        batch = json.loads((source / "text-batches" / "2026-08-18.json").read_text())
+        assessments = {item["id"]: item for item in batch["assessments"]}
+        expected = {
+            "igor-cerveny-economic-2026-08":
+                ("igor-cerveny", "economic", 1, None, "scored"),
+            "petra-peckova-economic-2026-08":
+                ("petra-peckova", "economic", 1, None, "scored"),
+            "arnika-economic-insufficient-2026-08":
+                ("arnika", "economic", None, "Arnika", "insufficient"),
+        }
+        for assessment_id, values in expected.items():
+            assessment = assessments[assessment_id]
+            self.assertEqual((assessment["subject"], assessment["axis"],
+                              assessment["score"], assessment["organization"],
+                              assessment["status"]), values)
+            self.assertEqual((assessment["decision"], assessment["publishable"]),
+                             ("approved", True))
+            digest = hashlib.sha256(json.dumps(
+                assessment["evidence"], ensure_ascii=False, sort_keys=True,
+                separators=(",", ":")).encode()).hexdigest()
+            self.assertEqual(assessment["evidenceHash"], digest)
+
+        decisions = batch["reviewedAppearances"]
+        self.assertEqual(len(decisions), 8)
+        self.assertEqual(sum(item["status"] == "excluded" for item in decisions), 5)
+        self.assertEqual(sum(item["status"] == "relevant" for item in decisions), 3)
+        self.assertEqual({item["assessment"] for item in decisions
+                          if item["status"] == "relevant"}, set(expected))
+
+        debate_decisions = [item for item in decisions
+                            if item["edition"] == episodes[0]["source"]]
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in debate_decisions}, {("equal-share", 2)})
+
+        profiles = {item["id"]: item for item in batch["guestProfiles"]}
+        self.assertTrue({"martin-skalsky", "daniel-kortus", "petra-peckova"}
+                        .issubset(profiles))
+        self.assertIn("nedostatek podkladů", profiles["martin-skalsky"]
+                      ["appearances"][0]["economic"])
+        self.assertIn("osobní ekonomické skóre +1", profiles["petra-peckova"]
+                      ["appearances"][0]["economic"])
+
+        images = batch["images"]
+        for profile_id in ("martin-skalsky", "daniel-kortus", "petra-peckova",
+                           "stredocesky-kraj"):
+            self.assertTrue((ROOT / "site/public" /
+                             images[profile_id]["image"].lstrip("/")).is_file())
+        self.assertNotIn("arnika", images)
+        self.assertNotIn("klimatomluva", images)
+
+        institutions = {item["id"]: item for item in batch["institutions"]}
+        self.assertTrue({"arnika", "klimatomluva", "stredocesky-kraj"}
+                        .issubset(institutions))
+        self.assertIn("Logo nezveřejňujeme", institutions["arnika"]["finding"])
+        self.assertIn("veřejné doméně", institutions["stredocesky-kraj"]["finding"])
+
+        affiliations = {(item["guest"], item["institution"])
+                        for item in batch["affiliations"]}
+        self.assertTrue({
+            ("igor-cerveny", "motoriste-sobe"),
+            ("martin-skalsky", "arnika"),
+            ("daniel-kortus", "klimatomluva"),
+            ("petra-peckova", "stan"),
+            ("petra-peckova", "stredocesky-kraj"),
+        }.issubset(affiliations))
+
+        credits = batch["credits"]
+        self.assertEqual([credits[episode["creditSource"]]["presenter"]
+                          for episode in episodes],
+                         ["Lukáš Matoška", "Petr Vizina", "Vladimír Kroc"])
