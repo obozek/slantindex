@@ -4524,5 +4524,79 @@
         }
       }
     ]
+  },
+  {
+    "id": "miroslava-nemcova",
+    "name": "Miroslava Němcová",
+    "description": "Senátorka za ODS a bývalá předsedkyně Poslanecké sněmovny. V Pro a proti odmítala zákonný návrh měnící rozdělení pravomocí mezi prezidentem a ministrem zahraničí jako nepřípustný zásah do ústavního rámce.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-01",
+        "topic": "Pravomoc prezidenta pověřovat a odvolávat vedoucí stálých misí",
+        "url": "https://plus.rozhlas.cz/omezit-pravomoci-prezidenta-je-protiustavni-tvrdi-nemcova-vondracek-vychazime-ze-9640084",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/omezit-pravomoci-prezidenta-je-protiustavni-tvrdi-nemcova-vondracek-vychazime-ze",
+        "institution": "ods",
+        "affiliationRole": "Senátorka za",
+        "roleNote": "ČRo uvádí jako hosty senátorku Miroslavu Němcovou za ODS a poslance a místopředsedu hnutí ANO Radka Vondráčka. Lukáš Matoška je moderátor a spolu s redakční značkou dci autor textu, nikoli host. Program dokládá jednu premiéru a dvě reprízy. Vydání je na obou osách doloženě nerelevantní, takže se stranické skóre ODS nepoužije.",
+        "professionalSource": {
+          "label": "Senát Parlamentu ČR – profil Miroslavy Němcové",
+          "url": "https://www.senat.cz/senatori/index.php?O=15&ke_dni=13.06.2026&lng=cz&par_3=342"
+        },
+        "economic": "Němcová posuzuje ústavnost navrženého rozdělení pravomocí prezidenta a ministra zahraničí. Text nedokládá návrh měnit celkovou daňovou zátěž, veřejné výdaje ani přerozdělování, proto je její příspěvek pro ekonomickou osu mimo rozsah.",
+        "economicEvidence": {
+          "author": "Miroslava Němcová",
+          "date": "2026-09-01",
+          "locator": "Odpověď k ústavnosti navržené změny pravomocí",
+          "quote": "Opravovat nebo měnit běžným zákonem Ústavu je nepřípustné.",
+          "url": "https://plus.rozhlas.cz/omezit-pravomoci-prezidenta-je-protiustavni-tvrdi-nemcova-vondracek-vychazime-ze-9640084"
+        },
+        "cultural": "Němcová hájí ústavní rozdělení zahraničněpolitických pravomocí. Text nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je její příspěvek pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Miroslava Němcová",
+          "date": "2026-09-01",
+          "locator": "Odpověď k ústavnosti navržené změny pravomocí",
+          "quote": "Opravovat nebo měnit běžným zákonem Ústavu je nepřípustné.",
+          "url": "https://plus.rozhlas.cz/omezit-pravomoci-prezidenta-je-protiustavni-tvrdi-nemcova-vondracek-vychazime-ze-9640084"
+        }
+      }
+    ]
+  },
+  {
+    "id": "radek-vondracek",
+    "name": "Radek Vondráček",
+    "description": "Poslanec za ANO 2011, místopředseda poslaneckého klubu a bývalý předseda Poslanecké sněmovny. V Pro a proti obhajoval zákonný návrh rozdělující pravomoci prezidenta a ministra zahraničí jako upřesnění ústavních zvyklostí.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-01",
+        "topic": "Pravomoc prezidenta pověřovat a odvolávat vedoucí stálých misí",
+        "url": "https://plus.rozhlas.cz/omezit-pravomoci-prezidenta-je-protiustavni-tvrdi-nemcova-vondracek-vychazime-ze-9640084",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/omezit-pravomoci-prezidenta-je-protiustavni-tvrdi-nemcova-vondracek-vychazime-ze",
+        "institution": "ano",
+        "affiliationRole": "Poslanec za",
+        "roleNote": "ČRo uvádí jako hosty poslance a místopředsedu hnutí ANO Radka Vondráčka a senátorku Miroslavu Němcovou za ODS. Lukáš Matoška je moderátor a spolu s redakční značkou dci autor textu, nikoli host. Program dokládá jednu premiéru a dvě reprízy. Vydání je na obou osách doloženě nerelevantní, takže se stranické skóre ANO nepoužije.",
+        "professionalSource": {
+          "label": "Poslanecká sněmovna – profil Radka Vondráčka",
+          "url": "https://www.psp.cz/sqw/detail.sqw?id=6165&s=1"
+        },
+        "economic": "Vondráček vysvětluje návrh jako zákonné upřesnění pravomocí bez změny Ústavy. Text nedokládá návrh měnit celkovou daňovou zátěž, veřejné výdaje ani přerozdělování, proto je jeho příspěvek pro ekonomickou osu mimo rozsah.",
+        "economicEvidence": {
+          "author": "Radek Vondráček",
+          "date": "2026-09-01",
+          "locator": "Odpověď k povaze navržené změny pravomocí",
+          "quote": "Není to z mého pohledu zásah nebo změna Ústavy. Do Ústavy se nezasahuje.",
+          "url": "https://plus.rozhlas.cz/omezit-pravomoci-prezidenta-je-protiustavni-tvrdi-nemcova-vondracek-vychazime-ze-9640084"
+        },
+        "cultural": "Vondráček řeší ústavní zvyklosti a rozdělení zahraničněpolitických pravomocí. Text nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je jeho příspěvek pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Radek Vondráček",
+          "date": "2026-09-01",
+          "locator": "Odpověď k povaze navržené změny pravomocí",
+          "quote": "Není to z mého pohledu zásah nebo změna Ústavy. Do Ústavy se nezasahuje.",
+          "url": "https://plus.rozhlas.cz/omezit-pravomoci-prezidenta-je-protiustavni-tvrdi-nemcova-vondracek-vychazime-ze-9640084"
+        }
+      }
+    ]
   }
 ]

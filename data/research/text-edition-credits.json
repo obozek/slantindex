@@ -617,5 +617,14 @@
       "jud"
     ],
     "bylineSource": "https://plus.rozhlas.cz/island-odmitl-nevyhody-evropske-regulace-mini-dostal-niedermayer-ukazuje-9640349"
+  },
+  "https://plus.rozhlas.cz/omezit-pravomoci-prezidenta-je-protiustavni-tvrdi-nemcova-vondracek-vychazime-ze-9640084": {
+    "presenter": "Lukáš Matoška",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/09/01/plus.json",
+    "byline": [
+      "Lukáš Matoška",
+      "dci"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/omezit-pravomoci-prezidenta-je-protiustavni-tvrdi-nemcova-vondracek-vychazime-ze-9640084"
   }
 }

@@ -673,5 +673,19 @@
     "image": "/profily/ludek-niedermayer.jpg",
     "original": true,
     "alt": "Portrét europoslance Luďka Niedermayera"
+  },
+  "miroslava-nemcova": {
+    "source": "https://commons.wikimedia.org/wiki/File:Miroslava_N%C4%9Bmcov%C3%A1_ofici%C3%A1ln%C3%AD_2020.jpg",
+    "credit": "Martin Vlček, Kancelář Senátu",
+    "license": "CC BY-SA 3.0",
+    "image": "/profily/miroslava-nemcova.webp",
+    "alt": "Oficiální portrét senátorky Miroslavy Němcové z roku 2020"
+  },
+  "radek-vondracek": {
+    "source": "https://commons.wikimedia.org/wiki/File:Radek_Vondr%C3%A1%C4%8Dek_(cropped).jpg",
+    "credit": "Sejm RP",
+    "license": "CC BY 2.0",
+    "image": "/profily/radek-vondracek.webp",
+    "alt": "Portrét poslance Radka Vondráčka"
   }
 }

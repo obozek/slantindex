@@ -350,5 +350,21 @@
     "checked": "2026-12-03",
     "source": "https://www.europarl.europa.eu/meps/cs/124701/LUDEK_NIEDERMAYER/home",
     "label": "Evropský parlament – mandát a národní strana Luďka Niedermayera"
+  },
+  {
+    "guest": "miroslava-nemcova",
+    "institution": "ods",
+    "role": "Senátorka za ODS ve volebním období 2020–2026",
+    "checked": "2026-12-03",
+    "source": "https://www.senat.cz/senatori/index.php?O=15&ke_dni=13.06.2026&lng=cz&par_3=342",
+    "label": "Senát Parlamentu ČR – mandát a politická příslušnost Miroslavy Němcové"
+  },
+  {
+    "guest": "radek-vondracek",
+    "institution": "ano",
+    "role": "Poslanec za ANO 2011 a místopředseda poslaneckého klubu",
+    "checked": "2026-12-03",
+    "source": "https://www.psp.cz/sqw/detail.sqw?id=6165&s=1",
+    "label": "Poslanecká sněmovna – mandát, volební strana a klub Radka Vondráčka"
   }
 ]
