@@ -2683,6 +2683,69 @@ class ResearchWindowTests(unittest.TestCase):
         self.assertTrue((ROOT / "site/public" /
                          images["lucie-sedmihradska"]["image"].lstrip("/")).is_file())
 
+    def test_august_crisis_preparedness_publishes_guests_repeats_and_exclusions(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/chyba-systemu/"
+                     "hasic-uhlik-odolny-obcan-odolna-spolecnost-odolny-"
+                     "stat-tak-se-zvladaji-krize-ve")
+        episode = json.loads((source / "broadcasts" /
+                              "2026-08-22.json").read_text())[0]
+        self.assertEqual((episode["date"], episode["organizations"]),
+                         ("2026-08-22", ["Hasičský záchranný sbor ČR"]))
+        self.assertEqual([(slot["id"], slot["repeat"])
+                          for slot in episode["slots"]], [
+            (21200119, False), (21200226, True), (21200258, True),
+            (21200277, True),
+        ])
+        self.assertEqual([item["name"] for item in episode["guestCredits"]],
+                         ["Apolena Rychlíková", "David Klimeš", "Dušan Uhlík"])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] == recording]
+        self.assertEqual({(item["person"], item["axis"], item["status"],
+                           item["assessment"]) for item in decisions}, {
+            ("Apolena Rychlíková", "economic", "excluded", None),
+            ("Apolena Rychlíková", "cultural", "excluded", None),
+            ("David Klimeš", "economic", "excluded", None),
+            ("David Klimeš", "cultural", "excluded", None),
+            ("Dušan Uhlík", "economic", "excluded", None),
+            ("Dušan Uhlík", "cultural", "excluded", None),
+        })
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in decisions}, {("equal-share", 3)})
+        self.assertTrue(all(item["scopeSource"].startswith("https://")
+                            and item["quote"].strip() and item["reason"].strip()
+                            for item in decisions))
+
+        profiles = {item["id"]: item for item in
+                    json.loads((source / "public-guest-profiles.json").read_text())}
+        for profile_id in ("apolena-rychlikova", "david-klimes", "dusan-uhlik"):
+            appearance = next(item for item in profiles[profile_id]["appearances"]
+                              if item["date"] == "2026-08-22")
+            self.assertIn("tři reprízy", appearance["roleNote"])
+            self.assertIn("economicEvidence", appearance)
+            self.assertIn("culturalEvidence", appearance)
+        self.assertIn("oprávnění", profiles["dusan-uhlik"]["portraitNote"]["text"])
+
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        pairs = {(item["guest"], item["institution"]) for item in affiliations}
+        self.assertIn(("dusan-uhlik", "hasicsky-zachranny-sbor-cr"), pairs)
+        institutions = {item["id"]: item for item in
+                        json.loads((source / "institutions.json").read_text())}
+        self.assertIn("hasicsky-zachranny-sbor-cr", institutions)
+        self.assertIn("oddělen", institutions["hasicsky-zachranny-sbor-cr"]["finding"])
+
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        self.assertEqual(credits[episode["creditSource"]]["presenter"], "Petr Vizina")
+        self.assertEqual(credits[episode["creditSource"]]["byline"],
+                         ["Petr Vizina", "ert"])
+        images = json.loads((source / "profile-images.json").read_text())
+        self.assertIn("manuálu vizuální identity",
+                      images["hasicsky-zachranny-sbor-cr"]["license"])
+        self.assertTrue((ROOT / "site/public" /
+                         images["hasicsky-zachranny-sbor-cr"]["image"].lstrip("/")).is_file())
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.

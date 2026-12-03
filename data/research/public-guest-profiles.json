@@ -462,6 +462,36 @@
           "quote": "Na plakátech pořád musíte mít nižší daně a pak vám tleskají, když jim odpustíte 20 miliard na složenkách za poplatky OZE.",
           "url": "https://plus.rozhlas.cz/bittner-ridime-stat-jako-jzd-hlavne-jadro-zbrane-dalnice-stat-ma-ale-pecovat-o-9643620"
         }
+      },
+      {
+        "date": "2026-08-22",
+        "show": "Chyba systému",
+        "url": "https://plus.rozhlas.cz/hasic-uhlik-odolny-obcan-odolna-spolecnost-odolny-stat-tak-se-zvladaji-krize-ve-9637454",
+        "archiveUrl": "https://www.mujrozhlas.cz/chyba-systemu/hasic-uhlik-odolny-obcan-odolna-spolecnost-odolny-stat-tak-se-zvladaji-krize-ve",
+        "topic": "Připravenost občanů, společnosti a státu na krizové situace",
+        "institution": "univerzita-karlova",
+        "affiliationRole": "Vysokoškolský pedagog",
+        "roleNote": "ČRo uvádí Davida Klimeše jako jednoho ze tří hostů; Apolena Rychlíková a Dušan Uhlík jsou další hosté, Petr Vizina moderátor a spoluautor textu a ert druhý autor. Klimeš vystupuje osobně jako komentátor, nikoli jako mluvčí Univerzity Karlovy. Program dokládá jednu premiéru a tři reprízy.",
+        "professionalSource": {
+          "label": "Profesní životopis Davida Klimeše",
+          "url": "https://davidklimes.cz/o-mne"
+        },
+        "economic": "Klimeš popisuje psychologickou připravenost člověka na krizovou situaci. Text nedokládá jeho návrh měnit celkové daně, veřejné výdaje nebo přerozdělování, proto je jeho příspěvek pro ekonomickou osu mimo rozsah.",
+        "economicEvidence": {
+          "author": "David Klimeš",
+          "date": "2026-08-22",
+          "locator": "Oddíl o psychologické připravenosti",
+          "quote": "Důležitý je i psychologický rozměr – když to člověk nemá osahané, tak prostě není připraven.",
+          "url": "https://www.irozhlas.cz/zpravy-domov/zvladani-krizi-hasic-uhlik_2608221852_elev"
+        },
+        "cultural": "Výrok se týká nácviku a osobní připravenosti na krize, nikoli osobních svobod, rovných práv nebo tradičních pravidel soukromého života. Klimešův příspěvek je proto pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "David Klimeš",
+          "date": "2026-08-22",
+          "locator": "Oddíl o psychologické připravenosti",
+          "quote": "Důležitý je i psychologický rozměr – když to člověk nemá osahané, tak prostě není připraven.",
+          "url": "https://www.irozhlas.cz/zpravy-domov/zvladani-krizi-hasic-uhlik_2608221852_elev"
+        }
       }
     ]
   },
@@ -486,6 +516,48 @@
       "url": "https://www.mujrozhlas.cz/osobnost-plus/kazde-zvire-ma-osobnost-vombat-trucuje-i-dva-mesice-luskoun-je-nachylny-na-rymy-rika",
       "label": "Portrét a autorský kredit ČRo"
     }
+  },
+  {
+    "id": "dusan-uhlik",
+    "name": "Dušan Uhlík",
+    "description": "Ředitel odboru ochrany obyvatelstva a krizového řízení generálního ředitelství Hasičského záchranného sboru ČR. V Chybě systému vysvětloval, jak se mají občané, společnost a stát připravovat na krizové situace.",
+    "portraitNote": {
+      "text": "ČRo zveřejnil fotografii Kateřiny Cibulkové, ale oprávnění k jejímu převzetí na tento profil není doloženo. Profil proto portrét nezveřejňuje.",
+      "url": "https://www.irozhlas.cz/zpravy-domov/zvladani-krizi-hasic-uhlik_2608221852_elev",
+      "label": "ČRo – fotografie a autorský kredit"
+    },
+    "appearances": [
+      {
+        "date": "2026-08-22",
+        "show": "Chyba systému",
+        "url": "https://plus.rozhlas.cz/hasic-uhlik-odolny-obcan-odolna-spolecnost-odolny-stat-tak-se-zvladaji-krize-ve-9637454",
+        "archiveUrl": "https://www.mujrozhlas.cz/chyba-systemu/hasic-uhlik-odolny-obcan-odolna-spolecnost-odolny-stat-tak-se-zvladaji-krize-ve",
+        "topic": "Připravenost občanů, společnosti a státu na krizové situace",
+        "institution": "hasicsky-zachranny-sbor-cr",
+        "affiliationRole": "Ředitel odboru ochrany obyvatelstva a krizového řízení generálního ředitelství",
+        "roleNote": "ČRo uvádí Dušana Uhlíka jako jednoho ze tří hostů a ředitele odboru HZS ČR; Apolena Rychlíková a David Klimeš jsou další hosté, Petr Vizina moderátor a spoluautor textu a ert druhý autor. Uhlík mluví z odborné funkce, článek však nedokládá schválené stanovisko HZS ČR k oběma osám, proto se osobní a institucionální posudek oddělují. Program dokládá jednu premiéru a tři reprízy.",
+        "professionalSource": {
+          "label": "Future Forces Forum – profesní profil Dušana Uhlíka",
+          "url": "https://futureforcesforum.cz/official-guests/detail/11901_uhlik?lang=cs"
+        },
+        "economic": "Uhlík vysvětluje limity záchranného systému, civilní ochranu a praktickou přípravu domácností. Text nedokládá jeho návrh měnit celkové daně, veřejné výdaje nebo přerozdělování, proto je příspěvek pro ekonomickou osu mimo rozsah.",
+        "economicEvidence": {
+          "author": "Dušan Uhlík",
+          "date": "2026-08-22",
+          "locator": "Úvod vydání, kapacita záchranného systému",
+          "quote": "Máme robustní záchranný systém, který toho hodně zvládne. Ale nemůže být všude a vždycky.",
+          "url": "https://www.irozhlas.cz/zpravy-domov/zvladani-krizi-hasic-uhlik_2608221852_elev"
+        },
+        "cultural": "Uhlík požaduje dlouhodobou připravenost občanů, společnosti a státu na krize. Výrok se netýká osobní volby, rovných práv ani tradičních pravidel soukromého života, proto je příspěvek pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Dušan Uhlík",
+          "date": "2026-08-22",
+          "locator": "Závěr vydání, dlouhodobá odolnost",
+          "quote": "Odolný občan, odolná společnost, odolný stát – dohromady to dává potenciál fungovat v jakékoliv krizi, ať válečné nebo živelní, a společně ji zvládnout.",
+          "url": "https://plus.rozhlas.cz/hasic-uhlik-odolny-obcan-odolna-spolecnost-odolny-stat-tak-se-zvladaji-krize-ve-9637454"
+        }
+      }
+    ]
   },
   {
     "id": "eva-decroix",
@@ -3759,6 +3831,36 @@
           "locator": "Oddíl Mikroškrty nic neřeší, téma investic a sociálních dopadů",
           "quote": "To může vést k sociálním propadům a zabetonování třídních problémů.",
           "url": "https://plus.rozhlas.cz/bittner-ridime-stat-jako-jzd-hlavne-jadro-zbrane-dalnice-stat-ma-ale-pecovat-o-9643620"
+        }
+      },
+      {
+        "date": "2026-08-22",
+        "show": "Chyba systému",
+        "url": "https://plus.rozhlas.cz/hasic-uhlik-odolny-obcan-odolna-spolecnost-odolny-stat-tak-se-zvladaji-krize-ve-9637454",
+        "archiveUrl": "https://www.mujrozhlas.cz/chyba-systemu/hasic-uhlik-odolny-obcan-odolna-spolecnost-odolny-stat-tak-se-zvladaji-krize-ve",
+        "topic": "Krizová komunikace státu a ochrana lidí při vedrech",
+        "institution": "page-not-found",
+        "affiliationRole": "Šéfredaktorka",
+        "roleNote": "ČRo uvádí Apolenu Rychlíkovou jako jednu ze tří hostů; David Klimeš a Dušan Uhlík jsou další hosté, Petr Vizina moderátor a spoluautor textu a ert druhý autor. Rychlíková vystupuje osobně jako novinářka, nikoli jako mluvčí Page Not Found. Program dokládá jednu premiéru a tři reprízy.",
+        "professionalSource": {
+          "label": "Page Not Found – tiráž",
+          "url": "https://pagenotfound.cz/tiraz"
+        },
+        "economic": "Rychlíková požaduje srozumitelnou krizovou komunikaci a praktickou podporu lidem při extrémních vedrech. Text nedokládá její návrh měnit celkové daně, veřejné výdaje nebo přerozdělování, proto je příspěvek pro ekonomickou osu mimo rozsah.",
+        "economicEvidence": {
+          "author": "Apolena Rychlíková",
+          "date": "2026-08-22",
+          "locator": "Oddíl o komunikaci během vlny veder",
+          "quote": "Je třeba jasně formulovat, co máme dělat, když je třeba tři dny po sobě přes 40 stupňů Celsia.",
+          "url": "https://plus.rozhlas.cz/hasic-uhlik-odolny-obcan-odolna-spolecnost-odolny-stat-tak-se-zvladaji-krize-ve-9637454"
+        },
+        "cultural": "Požadavek na krizové instrukce při vedrech nedokládá postoj k osobním svobodám, rovným právům ani tradičním pravidlům soukromého života. Rychlíkové příspěvek je proto pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Apolena Rychlíková",
+          "date": "2026-08-22",
+          "locator": "Oddíl o komunikaci během vlny veder",
+          "quote": "Je třeba jasně formulovat, co máme dělat, když je třeba tři dny po sobě přes 40 stupňů Celsia.",
+          "url": "https://plus.rozhlas.cz/hasic-uhlik-odolny-obcan-odolna-spolecnost-odolny-stat-tak-se-zvladaji-krize-ve-9637454"
         }
       }
     ]

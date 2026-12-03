@@ -2488,5 +2488,36 @@
         "url": "https://plus.rozhlas.cz/kraje-nedostanou-penize-na-opravy-silnic-holis-je-nemile-netolicky-musime-vazit-9638909"
       }
     ]
+  },
+  {
+    "id": "hasicsky-zachranny-sbor-cr",
+    "name": "Hasičský záchranný sbor ČR",
+    "kind": "Bezpečnostní sbor České republiky",
+    "description": "Hasičský záchranný sbor České republiky chrání životy, zdraví, majetek a životní prostředí při požárech, mimořádných událostech a krizových situacích. Dušan Uhlík vede na generálním ředitelství odbor ochrany obyvatelstva a krizového řízení.",
+    "about": "https://archiv.hzscr.gov.cz/clanek/hasicsky-zachranny-sbor-cr.aspx",
+    "finding": "ČRo uvádí Dušana Uhlíka jako ředitele odboru HZS ČR a hosta debaty o krizové připravenosti. Vyjadřuje se z odborné funkce, článek však nedokládá schválenou institucionální pozici k celkovým daním, přerozdělování, osobním svobodám ani rovným právům. Jeho osobní příspěvek je proto od institucionálního hodnocení oddělen a číselné skóre HZS ČR nevzniká. Zveřejněný znak je převzat z oficiální stránky vizuální identity v původním souboru a podle tamního manuálu.",
+    "publication": "https://plus.rozhlas.cz/hasic-uhlik-odolny-obcan-odolna-spolecnost-odolny-stat-tak-se-zvladaji-krize-ve-9637454",
+    "example": {
+      "date": "2026-08-22",
+      "show": "Chyba systému",
+      "topic": "Připravenost občanů, společnosti a státu na krizové situace",
+      "url": "https://plus.rozhlas.cz/hasic-uhlik-odolny-obcan-odolna-spolecnost-odolny-stat-tak-se-zvladaji-krize-ve-9637454"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-08-22",
+        "reason": "Uhlík popisuje kapacitu záchranného systému, civilní ochranu a praktickou přípravu domácností. Text nedokládá schválený návrh HZS ČR měnit celkovou daňovou zátěž, veřejné výdaje nebo přerozdělování, proto ekonomické skóre instituce nevzniká.",
+        "document": "ČRo Plus, Chyba systému – připravenost na krize",
+        "url": "https://plus.rozhlas.cz/hasic-uhlik-odolny-obcan-odolna-spolecnost-odolny-stat-tak-se-zvladaji-krize-ve-9637454"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-08-22",
+        "reason": "Vydání se věnuje krizové komunikaci, civilní ochraně a praktické odolnosti. Nedokládá stanovisko HZS ČR k osobní volbě, rovným právům ani tradičním pravidlům soukromého života, proto kulturní skóre instituce nevzniká.",
+        "document": "ČRo Plus, Chyba systému – připravenost na krize",
+        "url": "https://plus.rozhlas.cz/hasic-uhlik-odolny-obcan-odolna-spolecnost-odolny-stat-tak-se-zvladaji-krize-ve-9637454"
+      }
+    ]
   }
 ]

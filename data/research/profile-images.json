@@ -749,5 +749,14 @@
     "image": "/profily/petr-bendl.jpg",
     "retrievalSource": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Petr_Bendl_(cropped).jpg",
     "alt": "Portrét Petra Bendla"
+  },
+  "hasicsky-zachranny-sbor-cr": {
+    "source": "https://hzscr.gov.cz/vizualni-identita-hzs-cr",
+    "credit": "Hasičský záchranný sbor České republiky",
+    "license": "Oficiální znak; původní soubor a užití podle manuálu vizuální identity HZS ČR",
+    "image": "/profily/hasicsky-zachranny-sbor-cr.png",
+    "retrievalSource": "https://hzscr.gov.cz/images/hzscrrgbsmall?disposition=attachment",
+    "original": true,
+    "alt": "Znak Hasičského záchranného sboru České republiky"
   }
 }

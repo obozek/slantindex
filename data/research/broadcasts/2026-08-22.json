@@ -1,0 +1,52 @@
+[
+  {
+    "show": "Chyba systému",
+    "date": "2026-08-22",
+    "topic": "Připravenost občanů, společnosti a státu na krizové situace",
+    "source": "https://www.mujrozhlas.cz/chyba-systemu/hasic-uhlik-odolny-obcan-odolna-spolecnost-odolny-stat-tak-se-zvladaji-krize-ve",
+    "organizations": [
+      "Hasičský záchranný sbor ČR"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/hasic-uhlik-odolny-obcan-odolna-spolecnost-odolny-stat-tak-se-zvladaji-krize-ve-9637454",
+    "guestCredits": [
+      {
+        "name": "Apolena Rychlíková",
+        "capacity": "novinářka"
+      },
+      {
+        "name": "David Klimeš",
+        "capacity": "komentátor"
+      },
+      {
+        "name": "Dušan Uhlík",
+        "capacity": "ředitel odboru ochrany obyvatelstva a krizového řízení generálního ředitelství HZS ČR"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21200119,
+        "start": "2026-08-22T11:06:20+02:00",
+        "end": "2026-08-22T11:59:56+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21200226,
+        "start": "2026-08-23T15:33:39+02:00",
+        "end": "2026-08-23T15:56:12+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21200258,
+        "start": "2026-08-24T00:09:54+02:00",
+        "end": "2026-08-24T00:32:29+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21200277,
+        "start": "2026-08-24T06:07:22+02:00",
+        "end": "2026-08-24T06:29:57+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]
