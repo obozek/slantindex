@@ -1,0 +1,42 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-09-17",
+    "topic": "Nezávislost, konkurenceschopnost a demokratické směřování Evropské unie",
+    "source": "https://www.mujrozhlas.cz/pro-proti/co-zduraznila-ursula-von-der-leyenova-ve-svem-projevu-o-stavu-unie",
+    "organizations": [
+      "STAN"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/von-der-leyenova-ukazala-jasnou-vizi-chvali-farsky-dostal-jeji-hospodarske-9643674",
+    "guestCredits": [
+      {
+        "name": "Jan Farský",
+        "capacity": "europoslanec za STAN"
+      },
+      {
+        "name": "Ondřej Dostál",
+        "capacity": "nezařazený europoslanec"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21257937,
+        "start": "2026-09-17T09:36:02+02:00",
+        "end": "2026-09-17T10:00:00+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21257967,
+        "start": "2026-09-17T14:36:13+02:00",
+        "end": "2026-09-17T14:59:55+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21258001,
+        "start": "2026-09-17T22:34:47+02:00",
+        "end": "2026-09-17T22:58:29+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]

@@ -528,5 +528,26 @@
     "license": "Public domain",
     "image": "/profily/spd-deutschland.svg",
     "alt": "Logo německé SPD"
+  },
+  "jan-farsky": {
+    "source": "https://commons.wikimedia.org/wiki/File:Member_of_the_European_Parliament_Jan_Farsk%C3%BD.jpg",
+    "credit": "© European Union 2024 – Source: European Parliament",
+    "license": "European Parliament legal notice",
+    "image": "/profily/jan-farsky.webp",
+    "alt": "Oficiální portrét europoslance Jana Farského"
+  },
+  "ondrej-dostal": {
+    "source": "https://commons.wikimedia.org/wiki/File:1718282814243_20240612_DOSTAL_Ondrej_CZ_001.jpg",
+    "credit": "© European Union 2024 – Source: European Parliament",
+    "license": "European Parliament legal notice",
+    "image": "/profily/ondrej-dostal.webp",
+    "alt": "Oficiální portrét europoslance Ondřeje Dostála"
+  },
+  "stan": {
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_STAROSTOV%C3%89.svg",
+    "credit": "Bruex",
+    "license": "CC0",
+    "image": "/profily/stan.svg",
+    "alt": "Logo hnutí STAN"
   }
 }

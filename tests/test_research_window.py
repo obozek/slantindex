@@ -1453,6 +1453,56 @@ class ResearchWindowTests(unittest.TestCase):
             self.assertTrue((ROOT / "site/public" /
                              images[key]["image"].lstrip("/")).is_file())
 
+    def test_september_eu_debate_applies_stan_score_and_keeps_dostal_uncertain(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/pro-proti/"
+                     "co-zduraznila-ursula-von-der-leyenova-ve-svem-projevu-o-stavu-unie")
+        episode = json.loads((source / "broadcasts" / "2026-09-17.json").read_text())[0]
+        self.assertEqual((episode["date"], episode["organizations"]),
+                         ("2026-09-17", ["STAN"]))
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]], [
+            (21257937, False), (21257967, True), (21258001, True),
+        ])
+        self.assertEqual([item["name"] for item in episode["guestCredits"]],
+                         ["Jan Farský", "Ondřej Dostál"])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] == recording]
+        self.assertEqual({(item["person"], item["axis"], item["status"],
+                           item["assessment"]) for item in decisions}, {
+            ("Jan Farský", "economic", "excluded", None),
+            ("Jan Farský", "cultural", "relevant", "stan-cultural-2025"),
+            ("Ondřej Dostál", "economic", "excluded", None),
+            ("Ondřej Dostál", "cultural", "relevant",
+             "ondrej-dostal-cultural-insufficient-2026"),
+        })
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in decisions}, {("equal-share", 2)})
+        assessments = {item["id"]: item for item in reviewed["assessments"]}
+        self.assertEqual((assessments["stan-cultural-2025"]["score"],
+                          assessments["stan-cultural-2025"]["status"]), (2, "scored"))
+        self.assertEqual((assessments["ondrej-dostal-cultural-insufficient-2026"]
+                          ["score"],
+                          assessments["ondrej-dostal-cultural-insufficient-2026"]
+                          ["status"]), (None, "insufficient"))
+
+        profiles = {item["id"]: item for item in
+                    json.loads((source / "public-guest-profiles.json").read_text())}
+        self.assertEqual(profiles["jan-farsky"]["appearances"][0]["institution"], "stan")
+        self.assertNotIn("institution", profiles["ondrej-dostal"]["appearances"][0])
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        self.assertIn(("jan-farsky", "stan"),
+                      {(item["guest"], item["institution"]) for item in affiliations})
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        self.assertEqual(credits[episode["creditSource"]]["presenter"], "Lukáš Matoška")
+        self.assertEqual(credits[episode["creditSource"]]["byline"],
+                         ["Lukáš Matoška", "ntu"])
+        images = json.loads((source / "profile-images.json").read_text())
+        for key in ("jan-farsky", "ondrej-dostal", "stan"):
+            self.assertTrue((ROOT / "site/public" /
+                             images[key]["image"].lstrip("/")).is_file())
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.

@@ -510,5 +510,14 @@
       "aha"
     ],
     "bylineSource": "https://plus.rozhlas.cz/vetsinu-kriterii-pro-zakaz-afd-splnuje-rika-nurnberger-schuster-tak-silnou-9643945"
+  },
+  "https://plus.rozhlas.cz/von-der-leyenova-ukazala-jasnou-vizi-chvali-farsky-dostal-jeji-hospodarske-9643674": {
+    "presenter": "Lukáš Matoška",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/09/17/plus.json",
+    "byline": [
+      "Lukáš Matoška",
+      "ntu"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/von-der-leyenova-ukazala-jasnou-vizi-chvali-farsky-dostal-jeji-hospodarske-9643674"
   }
 }

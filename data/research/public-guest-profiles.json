@@ -3695,5 +3695,78 @@
         }
       }
     ]
+  },
+  {
+    "id": "jan-farsky",
+    "name": "Jan Farský",
+    "description": "Český europoslanec za STAN. V Pro a proti hodnotil plán Evropské komise na posílení evropské konkurenceschopnosti, energetické odolnosti a ochrany demokracie.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-17",
+        "topic": "Nezávislost, konkurenceschopnost a demokratické směřování Evropské unie",
+        "url": "https://plus.rozhlas.cz/von-der-leyenova-ukazala-jasnou-vizi-chvali-farsky-dostal-jeji-hospodarske-9643674",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/co-zduraznila-ursula-von-der-leyenova-ve-svem-projevu-o-stavu-unie",
+        "institution": "stan",
+        "affiliationRole": "Europoslanec za STAN",
+        "roleNote": "ČRo uvádí Jana Farského jako europoslance za STAN a Ondřeje Dostála jako nezařazeného europoslance. Lukáš Matoška je moderátor a autor textu, ntu spoluautor. U kulturní osy se proto použije tehdy platný schválený posudek STAN, nikoli osobní skóre Farského. Program dokládá jednu premiéru a dvě reprízy.",
+        "professionalSource": {
+          "label": "Evropský parlament – profil Jana Farského",
+          "url": "https://www.europarl.europa.eu/meps/en/256840/JAN_FARSKY/home"
+        },
+        "economic": "Text řeší konkurenceschopnost, energie a diverzifikaci obchodních partnerství, ale Farský v něm nenavrhuje celkovou výši daní, veřejných výdajů ani přerozdělování. Jeho podíl je proto pro ekonomickou osu mimo rozsah; ekonomické skóre STAN se na tuto účast nepoužije.",
+        "economicEvidence": {
+          "author": "Jan Farský",
+          "date": "2026-09-17",
+          "locator": "Oddíl Vztahy s Čínou, návrh diverzifikovat obchodní partnerství",
+          "quote": "Dlouhodobou strategií, která se pro Evropu naplňuje, je proto cíl uzavřít co nejvíce partnerství po celém světě, aby žádné z nich nebylo výhradní a abychom nebyli vydíratelní.",
+          "url": "https://plus.rozhlas.cz/von-der-leyenova-ukazala-jasnou-vizi-chvali-farsky-dostal-jeji-hospodarske-9643674"
+        },
+        "cultural": "Farský kladně hodnotí směr projevu, který výslovně zahrnuje ochranu demokracie a vnitřní bezpečnost včetně sociálních sítí. Příspěvek je proto kulturně relevantní. ČRo jej uvádí jako europoslance za STAN; podle metodiky se použije schválené kulturní skóre hnutí +2, založené na programu rozšiřujícím rovná práva a osobní volbu.",
+        "culturalEvidence": {
+          "author": "Jan Farský",
+          "date": "2026-09-17",
+          "locator": "Úvodní hodnocení projevu o stavu Unie",
+          "quote": "Základní linkou projevu bylo udržení bezpečnosti a posílení konkurenceschopnosti Evropy. To se prolínalo jejími přístupy k obranyschopnosti, k zajištění zdrojů, k rozšíření partnerství, přes energetiku až po témata klimatická a oblast vnitřní bezpečnosti, kam patří například sociální sítě.",
+          "url": "https://plus.rozhlas.cz/von-der-leyenova-ukazala-jasnou-vizi-chvali-farsky-dostal-jeji-hospodarske-9643674"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ondrej-dostal",
+    "name": "Ondřej Dostál",
+    "description": "Český nezařazený europoslanec a právník. V Pro a proti kritizoval výsledky evropské energetické a klimatické politiky a prosazování evropských hodnot vůči obchodním partnerům.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-17",
+        "topic": "Nezávislost, konkurenceschopnost a demokratické směřování Evropské unie",
+        "url": "https://plus.rozhlas.cz/von-der-leyenova-ukazala-jasnou-vizi-chvali-farsky-dostal-jeji-hospodarske-9643674",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/co-zduraznila-ursula-von-der-leyenova-ve-svem-projevu-o-stavu-unie",
+        "affiliationRole": "Nezařazený europoslanec",
+        "roleNote": "ČRo uvádí Ondřeje Dostála jako nezařazeného europoslance a Jana Farského jako europoslance za STAN. Lukáš Matoška je moderátor a autor textu, ntu spoluautor. Dostál v tomto vydání nezastupuje stranu; kulturní posudek je proto osobní a zůstává bez číselného skóre. Program dokládá jednu premiéru a dvě reprízy.",
+        "professionalSource": {
+          "label": "Evropský parlament – profil Ondřeje Dostála",
+          "url": "https://www.europarl.europa.eu/meps/cs/256851/ONDREJ_DOSTAL/home"
+        },
+        "economic": "Dostál kritizuje ceny energií, odklon od uhlí a dopady klimatické politiky na průmysl. Text ale neobsahuje návrh celkové výše daní, veřejných výdajů ani přerozdělování, proto je jeho podíl pro ekonomickou osu mimo rozsah.",
+        "economicEvidence": {
+          "author": "Ondřej Dostál",
+          "date": "2026-09-17",
+          "locator": "Oddíl k energetice a dopadům klimatické politiky na průmysl",
+          "quote": "Ustupujeme od uhlí, máme drahý plyn, a přitom to nemáme čím nahradit. To jsou faktory, které v konečném důsledku táhnou dolů evropský průmysl včetně toho českého.",
+          "url": "https://plus.rozhlas.cz/von-der-leyenova-ukazala-jasnou-vizi-chvali-farsky-dostal-jeji-hospodarske-9643674"
+        },
+        "cultural": "Dostál odmítá vnucování evropských hodnot a způsobu života obchodním partnerům, takže příspěvek je kulturně relevantní. Výrok se ale týká vnějších vztahů a neurčuje jeho postoj k rozšíření či omezení osobních práv nebo tradičních pravidel v Česku; osobní číselné skóre proto zůstává nedoložené.",
+        "culturalEvidence": {
+          "author": "Ondřej Dostál",
+          "date": "2026-09-17",
+          "locator": "Oddíl Vztahy s Čínou, výhrada k prosazování hodnot vůči obchodním partnerům",
+          "quote": "Na druhou stranu zde stále máme nedostatky, protože partnerům vnucujeme naše hodnoty a náš způsob života, což obchod kazí a ty lidi to uráží.",
+          "url": "https://plus.rozhlas.cz/von-der-leyenova-ukazala-jasnou-vizi-chvali-farsky-dostal-jeji-hospodarske-9643674"
+        }
+      }
+    ]
   }
 ]
