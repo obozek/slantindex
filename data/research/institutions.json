@@ -2612,5 +2612,67 @@
         "url": "https://plus.rozhlas.cz/jednodenni-pust-cloveku-prospeje-doporucuje-expert-na-lecbu-obezity-fried-a-9582164"
       }
     ]
+  },
+  {
+    "id": "blizkovychodni-podcast-marka-cejky",
+    "name": "Blízkovýchodní podcast Marka Čejky",
+    "kind": "Autorský publicistický podcast",
+    "description": "Český autorský podcast politologa Marka Čejky o politice, kultuře, náboženství a cestování na Blízkém východě.",
+    "about": "https://blizky-vychod.blogspot.com/2026/05/sledujte-blizkovychodni-podcast.html",
+    "finding": "ČRo uvádí Marka Čejku jako politologa a autora Blízkovýchodního podcastu. Stránka vydání však obsahuje jen redakční shrnutí tématu izraelské osady, nikoli výrok připsaný Čejkovi ani schválené stanovisko podcastu. Osobní a institucionální posouzení proto zůstávají oddělená a bez skóre. Logo nezveřejňujeme, protože dohledané zdroje nedokládají licenci k jeho převzetí.",
+    "publication": "https://radiozurnal.rozhlas.cz/unikatni-nahravka-z-prvnich-hodin-okupace-vystavba-osady-na-zapadnim-brehu-9638084",
+    "example": {
+      "date": "2026-08-21",
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "topic": "Výstavba izraelské osady na Západním břehu Jordánu",
+      "url": "https://radiozurnal.rozhlas.cz/unikatni-nahravka-z-prvnich-hodin-okupace-vystavba-osady-na-zapadnim-brehu-9638084"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-08-21",
+        "reason": "Redakční anotace se ptá na výstavbu osady a mezinárodní tlak. Neobsahuje výrok ani návrh Blízkovýchodního podcastu k celkové daňové zátěži, veřejným výdajům nebo přerozdělování; ekonomické skóre instituce proto nelze určit ani příspěvek doloženě vyřadit.",
+        "document": "Radiožurnál – anotace a seznam hostů polední publicistiky",
+        "url": "https://radiozurnal.rozhlas.cz/unikatni-nahravka-z-prvnich-hodin-okupace-vystavba-osady-na-zapadnim-brehu-9638084"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-08-21",
+        "reason": "Anotace neuvádí žádný výrok připsaný podcastu k osobní volbě, rovným právům nebo závazným pravidlům soukromého života. Kulturní skóre ani doložené vyřazení proto nevzniká.",
+        "document": "Radiožurnál – anotace a seznam hostů polední publicistiky",
+        "url": "https://radiozurnal.rozhlas.cz/unikatni-nahravka-z-prvnich-hodin-okupace-vystavba-osady-na-zapadnim-brehu-9638084"
+      }
+    ]
+  },
+  {
+    "id": "plicni-klinika-fn-hradec-kralove",
+    "name": "Plicní klinika Fakultní nemocnice Hradec Králové",
+    "kind": "Fakultní zdravotnické pracoviště",
+    "description": "Plicní klinika Fakultní nemocnice Hradec Králové a Lékařské fakulty UK v Hradci Králové se věnuje pneumologické péči, výuce a výzkumu. Jejím přednostou je Vladimír Koblížek.",
+    "about": "https://is.cuni.cz/webapps/whois2/org/1216066939576916/",
+    "finding": "Oficiální univerzitní adresář potvrzuje, že Vladimír Koblížek je přednostou Plicní kliniky. ČRo jej takto uvádí i ve vydání o vlivu vapování, ale zveřejněná stránka neobsahuje jeho citovaný výrok ani schválené stanovisko kliniky. Osobní a institucionální posouzení proto zůstávají oddělená a bez skóre. Logo nezveřejňujeme, protože dohledaný zdroj nedokládá licenci k jeho převzetí.",
+    "publication": "https://radiozurnal.rozhlas.cz/unikatni-nahravka-z-prvnich-hodin-okupace-vystavba-osady-na-zapadnim-brehu-9638084",
+    "example": {
+      "date": "2026-08-21",
+      "show": "Hlavní zprávy – rozhovory a komentáře",
+      "topic": "Vliv vapování na plíce dětí a mladistvých",
+      "url": "https://radiozurnal.rozhlas.cz/unikatni-nahravka-z-prvnich-hodin-okupace-vystavba-osady-na-zapadnim-brehu-9638084"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-08-21",
+        "reason": "Anotace uvádí zdravotní téma vapování, ale žádný výrok kliniky k daním, veřejným výdajům nebo přerozdělování. Ekonomické skóre instituce proto nelze určit ani příspěvek doloženě vyřadit.",
+        "document": "Radiožurnál – anotace a seznam hostů polední publicistiky",
+        "url": "https://radiozurnal.rozhlas.cz/unikatni-nahravka-z-prvnich-hodin-okupace-vystavba-osady-na-zapadnim-brehu-9638084"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-08-21",
+        "reason": "Zveřejněná anotace neobsahuje výrok kliniky k osobní volbě, rovným právům nebo tradičním pravidlům soukromého života. Kulturní skóre ani doložené vyřazení proto nevzniká.",
+        "document": "Radiožurnál – anotace a seznam hostů polední publicistiky",
+        "url": "https://radiozurnal.rozhlas.cz/unikatni-nahravka-z-prvnich-hodin-okupace-vystavba-osady-na-zapadnim-brehu-9638084"
+      }
+    ]
   }
 ]

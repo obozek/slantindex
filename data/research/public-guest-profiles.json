@@ -5363,5 +5363,135 @@
         }
       }
     ]
+  },
+  {
+    "id": "petr-markovsky",
+    "name": "Petr Markovský",
+    "description": "Zvukový technik archivu Českého rozhlasu, který se podílí na digitalizaci historických zvukových záznamů. V Hlavních zprávách byl hostem k nově nalezené nahrávce z prvních hodin okupace v srpnu 1968.",
+    "portraitNote": {
+      "text": "ČRo u souhrnného vydání používá agenturní fotografii pietního aktu a v článku o digitalizaci fotografie archivních nosičů, nikoli samostatný portrét Petra Markovského s doloženou licencí k převzetí. Profil proto fotografii nezveřejňuje.",
+      "url": "https://www.irozhlas.cz/veda-technologie/historie/zub-casu-a-loterie-s-uzaviraci-drazkou-jak-se-digitalizuji-80-let-stare-zvukove_2605021011_elev",
+      "label": "iROZHLAS – digitalizace archivních zvukových záznamů"
+    },
+    "appearances": [
+      {
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "date": "2026-08-21",
+        "topic": "Nově nalezená nahrávka z prvních hodin okupace 21. srpna 1968",
+        "url": "https://radiozurnal.rozhlas.cz/unikatni-nahravka-z-prvnich-hodin-okupace-vystavba-osady-na-zapadnim-brehu-9638084",
+        "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/unikatni-nahravka-z-prvnich-hodin-okupace-vystavba-osady-na",
+        "institution": "cesky-rozhlas",
+        "affiliationRole": "Zvukový technik archivu Českého rozhlasu",
+        "roleNote": "ČRo uvádí Petra Markovského mezi třemi hosty a výslovně jej spojuje s archivem Českého rozhlasu. Vladimír Kroc je moderátor a spolu s redakční značkou vpl autor textu, nikoli host. Program dokládá jednu premiéru a žádnou reprízu. Souhrnná stránka neobsahuje výrok připsaný Markovskému, takže nelze schválit skóre ani doložené vyřazení na žádné ose; stanovisko se nepřenáší ani na Český rozhlas.",
+        "professionalSource": {
+          "label": "iROZHLAS – Petr Markovský při digitalizaci archivních záznamů",
+          "url": "https://www.irozhlas.cz/veda-technologie/historie/zub-casu-a-loterie-s-uzaviraci-drazkou-jak-se-digitalizuji-80-let-stare-zvukove_2605021011_elev"
+        },
+        "economic": "Dostupný text potvrzuje Markovského účast a téma historické nahrávky, ale necituje jeho vlastní příspěvek. Ekonomické skóre proto nelze určit ani příspěvek doloženě vyřadit.",
+        "economicEvidence": {
+          "author": "Vladimír Kroc a vpl",
+          "date": "2026-08-21",
+          "locator": "Úvodní redakční anotace; chybí výrok připsaný hostovi",
+          "quote": "Jak vznikla dosud neznámá nahrávka zachycující boje před Československým rozhlasem v prvních hodinách okupace 21. srpna 1968?",
+          "url": "https://radiozurnal.rozhlas.cz/unikatni-nahravka-z-prvnich-hodin-okupace-vystavba-osady-na-zapadnim-brehu-9638084"
+        },
+        "cultural": "Redakční anotace popisuje historické téma, nikoli Markovského postoj k osobní volbě, rovným právům nebo závazným pravidlům soukromého života. Bez hostova textového výroku nelze kulturní skóre určit ani příspěvek doloženě vyřadit.",
+        "culturalEvidence": {
+          "author": "Vladimír Kroc a vpl",
+          "date": "2026-08-21",
+          "locator": "Úvodní redakční anotace; chybí výrok připsaný hostovi",
+          "quote": "Jak vznikla dosud neznámá nahrávka zachycující boje před Československým rozhlasem v prvních hodinách okupace 21. srpna 1968?",
+          "url": "https://radiozurnal.rozhlas.cz/unikatni-nahravka-z-prvnich-hodin-okupace-vystavba-osady-na-zapadnim-brehu-9638084"
+        }
+      }
+    ]
+  },
+  {
+    "id": "marek-cejka",
+    "name": "Marek Čejka",
+    "description": "Politolog zaměřený na Blízký východ, autor Blízkovýchodního podcastu a vyučující Fakulty sociálních studií Masarykovy univerzity. V Hlavních zprávách byl hostem k plánované izraelské osadě na Západním břehu Jordánu.",
+    "portraitNote": {
+      "text": "Profesní profil Masarykovy univerzity dokládá Čejkovu totožnost a odborné působení, ale dohledaná stránka neuvádí licenci ani jiné oprávnění k dalšímu převzetí portrétu. Profil proto fotografii nezveřejňuje.",
+      "url": "https://www.fss.muni.cz/o-nas/zamestnanci-fakulty/15933-marek-cejka",
+      "label": "Fakulta sociálních studií MU – profil Marka Čejky"
+    },
+    "appearances": [
+      {
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "date": "2026-08-21",
+        "topic": "Výstavba izraelské osady na Západním břehu Jordánu",
+        "url": "https://radiozurnal.rozhlas.cz/unikatni-nahravka-z-prvnich-hodin-okupace-vystavba-osady-na-zapadnim-brehu-9638084",
+        "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/unikatni-nahravka-z-prvnich-hodin-okupace-vystavba-osady-na",
+        "institution": "blizkovychodni-podcast-marka-cejky",
+        "affiliationRole": "Autor Blízkovýchodního podcastu",
+        "otherAffiliation": {
+          "institution": "masarykova-univerzita",
+          "role": "Vyučující na Fakultě sociálních studií Masarykovy univerzity"
+        },
+        "roleNote": "ČRo uvádí Marka Čejku mezi třemi hosty jako politologa a autora Blízkovýchodního podcastu. Vladimír Kroc je moderátor a spolu s redakční značkou vpl autor textu, nikoli host. Program dokládá jednu premiéru a žádnou reprízu. Redakční anotace neobsahuje Čejkův výrok, takže nelze schválit osobní ani institucionální skóre a nelze ani doloženě vyřadit jeho příspěvek z některé osy.",
+        "professionalSource": {
+          "label": "Fakulta sociálních studií MU – profesní profil Marka Čejky",
+          "url": "https://www.fss.muni.cz/o-nas/zamestnanci-fakulty/15933-marek-cejka"
+        },
+        "economic": "Dostupná anotace spojuje vydání s izraelskou osadou a mezinárodním tlakem, ale nepřipisuje Čejkovi žádný konkrétní výrok. Ekonomické skóre proto nelze určit ani příspěvek doloženě vyřadit.",
+        "economicEvidence": {
+          "author": "Vladimír Kroc a vpl",
+          "date": "2026-08-21",
+          "locator": "Redakční otázka k izraelské osadě; chybí výrok připsaný hostovi",
+          "quote": "Ustoupí Izraelci mezinárodnímu tlaku, nebo skutečně vystaví na Západním břehu osadnický projekt, který by odstřihl východní Jeruzalém od zbytku palestinského území?",
+          "url": "https://radiozurnal.rozhlas.cz/unikatni-nahravka-z-prvnich-hodin-okupace-vystavba-osady-na-zapadnim-brehu-9638084"
+        },
+        "cultural": "Redakční otázka sama nedokládá Čejkův postoj k osobní volbě, rovným právům nebo závazným pravidlům soukromého života. Bez hostova textového výroku nelze kulturní skóre určit ani příspěvek doloženě vyřadit.",
+        "culturalEvidence": {
+          "author": "Vladimír Kroc a vpl",
+          "date": "2026-08-21",
+          "locator": "Redakční otázka k izraelské osadě; chybí výrok připsaný hostovi",
+          "quote": "Ustoupí Izraelci mezinárodnímu tlaku, nebo skutečně vystaví na Západním břehu osadnický projekt, který by odstřihl východní Jeruzalém od zbytku palestinského území?",
+          "url": "https://radiozurnal.rozhlas.cz/unikatni-nahravka-z-prvnich-hodin-okupace-vystavba-osady-na-zapadnim-brehu-9638084"
+        }
+      }
+    ]
+  },
+  {
+    "id": "vladimir-koblizek",
+    "name": "Vladimír Koblížek",
+    "description": "Pneumolog a přednosta Plicní kliniky Fakultní nemocnice Hradec Králové a Lékařské fakulty UK v Hradci Králové. V Hlavních zprávách byl hostem k dopadům vapování na plíce dětí a mladistvých.",
+    "portraitNote": {
+      "text": "Oficiální univerzitní profil dokládá Koblížkovu totožnost a funkci, ale dohledaná stránka neposkytuje portrét s doloženou licencí k dalšímu převzetí. Profil proto fotografii nezveřejňuje.",
+      "url": "https://is.cuni.cz/webapps/whois2/osoba/1871138725714782/?lang=cs",
+      "label": "Univerzita Karlova – profesní profil Vladimíra Koblížka"
+    },
+    "appearances": [
+      {
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "date": "2026-08-21",
+        "topic": "Vliv vapování na plíce dětí a mladistvých",
+        "url": "https://radiozurnal.rozhlas.cz/unikatni-nahravka-z-prvnich-hodin-okupace-vystavba-osady-na-zapadnim-brehu-9638084",
+        "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/unikatni-nahravka-z-prvnich-hodin-okupace-vystavba-osady-na",
+        "institution": "plicni-klinika-fn-hradec-kralove",
+        "affiliationRole": "Přednosta Plicní kliniky Fakultní nemocnice Hradec Králové",
+        "roleNote": "ČRo uvádí Vladimíra Koblížka mezi třemi hosty jako přednostu plicní kliniky Fakultní nemocnice Hradec Králové. Vladimír Kroc je moderátor a spolu s redakční značkou vpl autor textu, nikoli host. Program dokládá jednu premiéru a žádnou reprízu. Souhrnná stránka neobsahuje Koblížkův výrok, takže nelze schválit osobní ani institucionální skóre a nelze ani doloženě vyřadit jeho příspěvek z některé osy.",
+        "professionalSource": {
+          "label": "Univerzita Karlova – vedení Plicní kliniky v Hradci Králové",
+          "url": "https://is.cuni.cz/webapps/whois2/org/1216066939576916/"
+        },
+        "economic": "Anotace potvrzuje zdravotní téma vapování, ale nepřipisuje Koblížkovi žádný konkrétní výrok. Ekonomické skóre proto nelze určit ani příspěvek doloženě vyřadit.",
+        "economicEvidence": {
+          "author": "Vladimír Kroc a vpl",
+          "date": "2026-08-21",
+          "locator": "Redakční otázka k vapování; chybí výrok připsaný hostovi",
+          "quote": "A jak moc vapování poškozuje plíce dětem a mladistvým?",
+          "url": "https://radiozurnal.rozhlas.cz/unikatni-nahravka-z-prvnich-hodin-okupace-vystavba-osady-na-zapadnim-brehu-9638084"
+        },
+        "cultural": "Redakční otázka nedokládá Koblížkův postoj k osobní volbě, rovným právům nebo závazným pravidlům soukromého života. Bez hostova textového výroku nelze kulturní skóre určit ani příspěvek doloženě vyřadit.",
+        "culturalEvidence": {
+          "author": "Vladimír Kroc a vpl",
+          "date": "2026-08-21",
+          "locator": "Redakční otázka k vapování; chybí výrok připsaný hostovi",
+          "quote": "A jak moc vapování poškozuje plíce dětem a mladistvým?",
+          "url": "https://radiozurnal.rozhlas.cz/unikatni-nahravka-z-prvnich-hodin-okupace-vystavba-osady-na-zapadnim-brehu-9638084"
+        }
+      }
+    ]
   }
 ]

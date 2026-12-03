@@ -16,7 +16,7 @@ const groups = guestAffiliations.get(guest) ?? [];
       <small> · {link.fromAppearance ? "vysíláno" : "ověřeno"} {dateText(link.date)}</small></p>)}
     {!workplace && axes.map(axis => {
       const review = institutionAssessment(institution.id, axis);
-      return review && <p>{review[1].score === null ? "Posouzení instituce" : "Skóre instituce"} · {axisName[axis]} <a href={"/posudek/" + review[0] + "/"}>{review[1].score === null ? statuses[review[1].status] : signed(review[1].score)}</a></p>;
+      return review && <p>{review[1].score === null ? "Posouzení instituce (ne hosta)" : "Skóre instituce (ne hosta)"} · {axisName[axis]} <a href={"/posudek/" + review[0] + "/"}>{review[1].score === null ? statuses[review[1].status] : signed(review[1].score)}</a></p>;
     })}
   </>}
 </div>)}

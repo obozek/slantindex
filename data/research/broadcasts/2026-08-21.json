@@ -1,0 +1,36 @@
+[
+  {
+    "show": "Hlavní zprávy – rozhovory a komentáře",
+    "date": "2026-08-21",
+    "topic": "Nahrávka okupace, izraelská osada na Západním břehu a zdravotní dopady vapování",
+    "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/unikatni-nahravka-z-prvnich-hodin-okupace-vystavba-osady-na",
+    "organizations": [
+      "Český rozhlas",
+      "Blízkovýchodní podcast Marka Čejky",
+      "Plicní klinika Fakultní nemocnice Hradec Králové"
+    ],
+    "creditSource": "https://radiozurnal.rozhlas.cz/unikatni-nahravka-z-prvnich-hodin-okupace-vystavba-osady-na-zapadnim-brehu-9638084",
+    "guestCredits": [
+      {
+        "name": "Petr Markovský",
+        "capacity": "zvukový technik archivu Českého rozhlasu"
+      },
+      {
+        "name": "Marek Čejka",
+        "capacity": "politolog a autor Blízkovýchodního podcastu"
+      },
+      {
+        "name": "Vladimír Koblížek",
+        "capacity": "přednosta Plicní kliniky Fakultní nemocnice Hradec Králové"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21200022,
+        "start": "2026-08-21T12:10:00+02:00",
+        "end": "2026-08-21T12:30:00+02:00",
+        "repeat": false
+      }
+    ]
+  }
+]

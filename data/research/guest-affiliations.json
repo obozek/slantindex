@@ -558,5 +558,37 @@
     "checked": "2026-12-03",
     "source": "https://www.obklinika.cz/chirurgove",
     "label": "OB Klinika – profesní profil Martina Frieda"
+  },
+  {
+    "guest": "petr-markovsky",
+    "institution": "cesky-rozhlas",
+    "role": "Zvukový technik archivu Českého rozhlasu",
+    "checked": "2026-12-03",
+    "source": "https://www.irozhlas.cz/veda-technologie/historie/zub-casu-a-loterie-s-uzaviraci-drazkou-jak-se-digitalizuji-80-let-stare-zvukove_2605021011_elev",
+    "label": "iROZHLAS – Petr Markovský při digitalizaci archivních záznamů"
+  },
+  {
+    "guest": "marek-cejka",
+    "institution": "blizkovychodni-podcast-marka-cejky",
+    "role": "Autor Blízkovýchodního podcastu",
+    "checked": "2026-12-03",
+    "source": "https://blizky-vychod.blogspot.com/2026/05/sledujte-blizkovychodni-podcast.html",
+    "label": "Blízkovýchodní stránky Marka Čejky – přehled podcastu"
+  },
+  {
+    "guest": "marek-cejka",
+    "institution": "masarykova-univerzita",
+    "role": "Vyučující na Fakultě sociálních studií Masarykovy univerzity",
+    "checked": "2026-12-03",
+    "source": "https://www.fss.muni.cz/o-nas/zamestnanci-fakulty/15933-marek-cejka",
+    "label": "Fakulta sociálních studií MU – profesní profil Marka Čejky"
+  },
+  {
+    "guest": "vladimir-koblizek",
+    "institution": "plicni-klinika-fn-hradec-kralove",
+    "role": "Přednosta Plicní kliniky Fakultní nemocnice Hradec Králové",
+    "checked": "2026-12-03",
+    "source": "https://is.cuni.cz/webapps/whois2/org/1216066939576916/",
+    "label": "Univerzita Karlova – vedení Plicní kliniky v Hradci Králové"
   }
 ]

@@ -2818,6 +2818,63 @@ class ResearchWindowTests(unittest.TestCase):
             self.assertTrue((ROOT / "site/public" /
                              images[profile_id]["image"].lstrip("/")).is_file())
 
+    def test_august_news_profiles_publish_text_roles_without_unsupported_reviews(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-"
+                     "komentare/unikatni-nahravka-z-prvnich-hodin-okupace-"
+                     "vystavba-osady-na")
+        episode = json.loads((source / "broadcasts" /
+                              "2026-08-21.json").read_text())[0]
+        self.assertEqual((episode["date"], episode["show"]),
+                         ("2026-08-21",
+                          "Hlavní zprávy – rozhovory a komentáře"))
+        self.assertEqual([item["name"] for item in episode["guestCredits"]],
+                         ["Petr Markovský", "Marek Čejka",
+                          "Vladimír Koblížek"])
+        self.assertEqual([(slot["id"], slot["repeat"])
+                          for slot in episode["slots"]], [(21200022, False)])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        self.assertEqual([item for item in reviewed["appearances"]
+                          if item["recording"] == recording], [])
+
+        profiles = {item["id"]: item for item in
+                    json.loads((source / "public-guest-profiles.json").read_text())}
+        for profile_id in ("petr-markovsky", "marek-cejka",
+                           "vladimir-koblizek"):
+            appearance = profiles[profile_id]["appearances"][0]
+            self.assertIn("jednu premiéru a žádnou reprízu",
+                          appearance["roleNote"])
+            self.assertIn("nelze", appearance["economic"])
+            self.assertIn("nelze", appearance["cultural"])
+            self.assertEqual(appearance["economicEvidence"]["author"],
+                             "Vladimír Kroc a vpl")
+            self.assertEqual(appearance["culturalEvidence"]["author"],
+                             "Vladimír Kroc a vpl")
+            self.assertIn("licenc", profiles[profile_id]["portraitNote"]["text"])
+
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        pairs = {(item["guest"], item["institution"]) for item in affiliations}
+        self.assertTrue({
+            ("petr-markovsky", "cesky-rozhlas"),
+            ("marek-cejka", "blizkovychodni-podcast-marka-cejky"),
+            ("marek-cejka", "masarykova-univerzita"),
+            ("vladimir-koblizek", "plicni-klinika-fn-hradec-kralove"),
+        }.issubset(pairs))
+        institutions = {item["id"]: item for item in
+                        json.loads((source / "institutions.json").read_text())}
+        for institution_id in ("blizkovychodni-podcast-marka-cejky",
+                               "plicni-klinika-fn-hradec-kralove"):
+            self.assertIn("Logo nezveřejňujeme",
+                          institutions[institution_id]["finding"])
+            self.assertNotIn(institution_id,
+                             json.loads((source / "profile-images.json").read_text()))
+
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        source_credits = credits[episode["creditSource"]]
+        self.assertEqual(source_credits["presenter"], "Vladimír Kroc")
+        self.assertEqual(source_credits["byline"], ["Vladimír Kroc", "vpl"])
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.
