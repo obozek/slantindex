@@ -2038,6 +2038,60 @@ class ResearchWindowTests(unittest.TestCase):
         self.assertNotIn("petr-musil", images)
         self.assertNotIn("cerge-ei", images)
 
+    def test_september_iceland_debate_excludes_both_axes_and_publishes_guest(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/pro-proti/"
+                     "island-odmitl-nevyhody-evropske-regulace-mini-dostal-"
+                     "niedermayer-ukazuje-nesmirne-kratkou")
+        episode = json.loads((source / "broadcasts" / "2026-09-02.json").read_text())[0]
+        self.assertEqual((episode["date"], episode["organizations"]),
+                         ("2026-09-02", ["TOP 09"]))
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]], [
+            (21256346, False), (21256376, True), (21256409, True),
+            (21256429, True),
+        ])
+        self.assertEqual([item["name"] for item in episode["guestCredits"]],
+                         ["Luděk Niedermayer", "Ondřej Dostál"])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] == recording]
+        self.assertEqual({(item["person"], item["axis"], item["status"],
+                           item["assessment"]) for item in decisions}, {
+            ("Luděk Niedermayer", "economic", "excluded", None),
+            ("Luděk Niedermayer", "cultural", "excluded", None),
+            ("Ondřej Dostál", "economic", "excluded", None),
+            ("Ondřej Dostál", "cultural", "excluded", None),
+        })
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in decisions}, {("equal-share", 2)})
+        self.assertTrue(all(item.get("scopeSource") == item["source"]
+                            for item in decisions))
+
+        profiles = {item["id"]: item for item in
+                    json.loads((source / "public-guest-profiles.json").read_text())}
+        niedermayer = profiles["ludek-niedermayer"]["appearances"][0]
+        dostal = next(item for item in profiles["ondrej-dostal"]["appearances"]
+                      if item["date"] == "2026-09-02")
+        self.assertEqual(niedermayer["institution"], "top-09")
+        self.assertNotIn("institution", dostal)
+        self.assertIn("nepoužijí", niedermayer["roleNote"])
+        self.assertIn("tři reprízy", dostal["roleNote"])
+
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        self.assertIn(("ludek-niedermayer", "top-09"),
+                      {(item["guest"], item["institution"])
+                       for item in affiliations})
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        self.assertEqual(credits[episode["creditSource"]]["presenter"],
+                         "Lukáš Matoška")
+        self.assertEqual(credits[episode["creditSource"]]["byline"],
+                         ["Lukáš Matoška", "jud"])
+        images = json.loads((source / "profile-images.json").read_text())
+        self.assertEqual(images["ludek-niedermayer"]["license"], "CC BY 2.0")
+        self.assertTrue((ROOT / "site/public" /
+                         images["ludek-niedermayer"]["image"].lstrip("/")).is_file())
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.

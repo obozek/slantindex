@@ -608,5 +608,14 @@
       "vpl"
     ],
     "bylineSource": "https://plus.rozhlas.cz/vlada-ma-podporit-rust-souhlasi-s-vydaji-v-rozpoctu-ekonom-svejnar-musil-9640593"
+  },
+  "https://plus.rozhlas.cz/island-odmitl-nevyhody-evropske-regulace-mini-dostal-niedermayer-ukazuje-9640349": {
+    "presenter": "Lukáš Matoška",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/09/02/plus.json",
+    "byline": [
+      "Lukáš Matoška",
+      "jud"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/island-odmitl-nevyhody-evropske-regulace-mini-dostal-niedermayer-ukazuje-9640349"
   }
 }

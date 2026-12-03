@@ -1,0 +1,48 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-09-02",
+    "topic": "Atraktivita členství v Evropské unii po islandském referendu",
+    "source": "https://www.mujrozhlas.cz/pro-proti/island-odmitl-nevyhody-evropske-regulace-mini-dostal-niedermayer-ukazuje-nesmirne-kratkou",
+    "organizations": [
+      "TOP 09"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/island-odmitl-nevyhody-evropske-regulace-mini-dostal-niedermayer-ukazuje-9640349",
+    "guestCredits": [
+      {
+        "name": "Luděk Niedermayer",
+        "capacity": "europoslanec za TOP 09"
+      },
+      {
+        "name": "Ondřej Dostál",
+        "capacity": "nezařazený europoslanec"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21256346,
+        "start": "2026-09-02T09:35:56+02:00",
+        "end": "2026-09-02T10:00:00+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21256376,
+        "start": "2026-09-02T14:35:13+02:00",
+        "end": "2026-09-02T14:59:02+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21256409,
+        "start": "2026-09-02T22:34:56+02:00",
+        "end": "2026-09-02T22:58:45+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21256429,
+        "start": "2026-09-03T03:33:37+02:00",
+        "end": "2026-09-03T03:57:26+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]

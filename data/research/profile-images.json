@@ -665,5 +665,13 @@
     "license": "CC BY-SA 4.0",
     "image": "/profily/marian-jurecka.webp",
     "alt": "Portrét Mariana Jurečky z roku 2021"
+  },
+  "ludek-niedermayer": {
+    "source": "https://commons.wikimedia.org/wiki/File:Lud%C4%9Bk_Niedermayer.jpg",
+    "credit": "European Parliament",
+    "license": "CC BY 2.0",
+    "image": "/profily/ludek-niedermayer.jpg",
+    "original": true,
+    "alt": "Portrét europoslance Luďka Niedermayera"
   }
 }

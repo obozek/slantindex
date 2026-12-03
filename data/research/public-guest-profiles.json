@@ -3893,6 +3893,35 @@
           "quote": "Na druhou stranu zde stále máme nedostatky, protože partnerům vnucujeme naše hodnoty a náš způsob života, což obchod kazí a ty lidi to uráží.",
           "url": "https://plus.rozhlas.cz/von-der-leyenova-ukazala-jasnou-vizi-chvali-farsky-dostal-jeji-hospodarske-9643674"
         }
+      },
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-02",
+        "topic": "Atraktivita členství v Evropské unii po islandském referendu",
+        "url": "https://plus.rozhlas.cz/island-odmitl-nevyhody-evropske-regulace-mini-dostal-niedermayer-ukazuje-9640349",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/island-odmitl-nevyhody-evropske-regulace-mini-dostal-niedermayer-ukazuje-nesmirne-kratkou",
+        "affiliationRole": "Nezařazený europoslanec",
+        "roleNote": "ČRo uvádí jako hosty nezařazeného europoslance Ondřeje Dostála a europoslance Luďka Niedermayera za TOP 09. Lukáš Matoška je moderátor a spolu s redakční značkou jud autor textu, nikoli host. Program dokládá jednu premiéru a tři reprízy. Vydání je na obou osách doloženě nerelevantní; Dostál zde nezastupuje stranu ani jinou instituci.",
+        "professionalSource": {
+          "label": "Evropský parlament – profil Ondřeje Dostála",
+          "url": "https://www.europarl.europa.eu/meps/cs/256851/ONDREJ_DOSTAL/home"
+        },
+        "economic": "Dostál porovnává unijní regulaci, příspěvky do rozpočtů, obchodní režimy a měnové uspořádání. Nenavrhuje ale změnu celkové daňové zátěže, veřejných výdajů ani přerozdělování, proto je jeho příspěvek pro ekonomickou osu mimo rozsah.",
+        "economicEvidence": {
+          "author": "Ondřej Dostál",
+          "date": "2026-09-02",
+          "locator": "Úvodní odpověď k výhodám a nevýhodám členství v EU",
+          "quote": "Island si ponechal výhody, ale odmítl nevýhody evropské regulace a omezení, příspěvky do většiny rozpočtů a podobně.",
+          "url": "https://plus.rozhlas.cz/island-odmitl-nevyhody-evropske-regulace-mini-dostal-niedermayer-ukazuje-9640349"
+        },
+        "cultural": "Dostál hájí státní kontrolu nad rybolovem, obchodními vztahy a měnovým uspořádáním. Text nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je jeho příspěvek pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Ondřej Dostál",
+          "date": "2026-09-02",
+          "locator": "Odpověď k islandské kontrole rybolovu",
+          "quote": "Island má klíčovou oblast, což je rybolov, a v této oblasti si chce podržet co největší kontrolu, dá se říct suverenitu.",
+          "url": "https://plus.rozhlas.cz/island-odmitl-nevyhody-evropske-regulace-mini-dostal-niedermayer-ukazuje-9640349"
+        }
       }
     ]
   },
@@ -4455,6 +4484,43 @@
           "locator": "Odpověď k podílu investic a zvýšení schodku",
           "quote": "Takzvané investice na celkových výdajích zaujímají nějakých 11 procent, což není nijak výrazně jiné, než bylo v minulých letech. Není důvod, aby se zvyšoval schodek.",
           "url": "https://plus.rozhlas.cz/vlada-ma-podporit-rust-souhlasi-s-vydaji-v-rozpoctu-ekonom-svejnar-musil-9640593"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ludek-niedermayer",
+    "name": "Luděk Niedermayer",
+    "description": "Ekonom, bývalý viceguvernér České národní banky a europoslanec za TOP 09. V Pro a proti vysvětloval těsné odmítnutí přístupových rozhovorů na Islandu jeho specifickou ekonomikou a připomínal přínos jednotného trhu i měnové stability.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-02",
+        "topic": "Atraktivita členství v Evropské unii po islandském referendu",
+        "url": "https://plus.rozhlas.cz/island-odmitl-nevyhody-evropske-regulace-mini-dostal-niedermayer-ukazuje-9640349",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/island-odmitl-nevyhody-evropske-regulace-mini-dostal-niedermayer-ukazuje-nesmirne-kratkou",
+        "institution": "top-09",
+        "affiliationRole": "Europoslanec za",
+        "roleNote": "ČRo uvádí jako hosty europoslance Luďka Niedermayera za TOP 09 a nezařazeného europoslance Ondřeje Dostála. Lukáš Matoška je moderátor a spolu s redakční značkou jud autor textu, nikoli host. Program dokládá jednu premiéru a tři reprízy. Vydání je na obou osách doloženě nerelevantní, takže se stranická skóre TOP 09 nepoužijí.",
+        "professionalSource": {
+          "label": "Evropský parlament – profil Luďka Niedermayera",
+          "url": "https://www.europarl.europa.eu/meps/cs/124701/LUDEK_NIEDERMAYER/home"
+        },
+        "economic": "Niedermayer popisuje propojení Islandu s jednotným trhem a měnová rizika, ale nenavrhuje změnu celkové daňové zátěže, veřejných výdajů ani přerozdělování. Jeho příspěvek je proto pro ekonomickou osu mimo rozsah.",
+        "economicEvidence": {
+          "author": "Luděk Niedermayer",
+          "date": "2026-09-02",
+          "locator": "Úvodní odpověď k propojení Islandu s Evropskou unií",
+          "quote": "Island je velmi speciální ekonomika. Patří mezi nejbohatší a zároveň nejdražší země na světě, zároveň je velmi silně propojena s Evropskou unií.",
+          "url": "https://plus.rozhlas.cz/island-odmitl-nevyhody-evropske-regulace-mini-dostal-niedermayer-ukazuje-9640349"
+        },
+        "cultural": "Niedermayer hodnotí evropskou integraci, rybolov, velikost islandské ekonomiky a přijetí eura. Text nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je jeho příspěvek pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Luděk Niedermayer",
+          "date": "2026-09-02",
+          "locator": "Odpověď k významu jednotného trhu pro islandskou ekonomiku",
+          "quote": "Mám pocit, že samotná účast na společném jednotném trhu, který znamená, že ta pravidla země musí pasivně přejímat, výrazným způsobem formuje podobu ekonomiky.",
+          "url": "https://plus.rozhlas.cz/island-odmitl-nevyhody-evropske-regulace-mini-dostal-niedermayer-ukazuje-9640349"
         }
       }
     ]
