@@ -761,5 +761,32 @@
       "opa"
     ],
     "bylineSource": "https://radiozurnal.rozhlas.cz/se-415-miliony-vystacime-protoze-musime-premier-uznal-ze-je-malo-rika-helena-9637909"
+  },
+  "https://www.irozhlas.cz/zpravy-domov/do-vezeni-ve-13-prumerna-hranice-mini-vesecka-advokatka-trestame-deti-kterym_2608200010_elev": {
+    "presenter": "Lukáš Matoška",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/19/plus.json",
+    "byline": [
+      "Lukáš Matoška",
+      "jud"
+    ],
+    "bylineSource": "https://www.irozhlas.cz/zpravy-domov/do-vezeni-ve-13-prumerna-hranice-mini-vesecka-advokatka-trestame-deti-kterym_2608200010_elev"
+  },
+  "https://www.irozhlas.cz/zpravy-svet/prochazkova-kreml-se-boji-protivalecneho-jabloka-vetsina-rusu-neni-proti_2608192014_jar": {
+    "presenter": "Petr Vizina",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/19/plus.json",
+    "byline": [
+      "Petr Vizina",
+      "ert"
+    ],
+    "bylineSource": "https://www.irozhlas.cz/zpravy-svet/prochazkova-kreml-se-boji-protivalecneho-jabloka-vetsina-rusu-neni-proti_2608192014_jar"
+  },
+  "https://radiozurnal.rozhlas.cz/handrkovani-o-valorizaci-platu-je-nedustojne-chceme-aby-rostly-s-minimalni-mzdou-9637691": {
+    "presenter": "Vladimír Kroc",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/19/plus.json",
+    "byline": [
+      "Vladimír Kroc",
+      "opa"
+    ],
+    "bylineSource": "https://radiozurnal.rozhlas.cz/handrkovani-o-valorizaci-platu-je-nedustojne-chceme-aby-rostly-s-minimalni-mzdou-9637691"
   }
 }

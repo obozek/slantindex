@@ -490,5 +490,23 @@
     "additionalSources": [
       "https://www.asociace.org/prvni-den-pod-zdravotnictvim-adiktologicke-sluzby-cekaji-na-zaruky-pravidla-a-odpovedne-vedeni/"
     ]
+  },
+  {
+    "organization": "Odborový svaz státních orgánů a organizací",
+    "axis": "economic",
+    "proposedScore": 1,
+    "decision": "pending",
+    "since": "2026-08-19",
+    "evidence": {
+      "author": "Pavel Bednář za Odborový svaz státních orgánů a organizací",
+      "date": "2026-08-19",
+      "locator": "Odpovědi k automatické valorizaci a požadavkům odborů",
+      "quote": "My chceme, aby navyšování pokrylo inflaci, která se pohybuje kolem dvou procent, plus nějaká procenta navíc.",
+      "url": "https://radiozurnal.rozhlas.cz/handrkovani-o-valorizaci-platu-je-nedustojne-chceme-aby-rostly-s-minimalni-mzdou-9637691"
+    },
+    "reason": "Předseda svazu mluví v množném čísle za odbory a žádá automatickou valorizaci, pokrytí inflace a zvýšení nejnižších tarifů. Jde o omezené zvýšení veřejných mzdových výdajů v jedné oblasti, nikoli o široký daňový nebo výdajový program.",
+    "additionalSources": [
+      "https://www.ossoo.cz/odbory-daly-zelenou-reforme-platu-bednar-ted-musime-vyjednat-skutecne-zvyseni-pro-vsechny/"
+    ]
   }
 ]

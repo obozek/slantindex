@@ -1,0 +1,118 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-08-19",
+    "topic": "Snížení věku trestní odpovědnosti na třináct let",
+    "source": "https://www.mujrozhlas.cz/pro-proti/do-vezeni-ve-13-prumerna-hranice-mini-vesecka-advokatka-trestame-deti-kterym-neumime",
+    "organizations": [
+      "Motoristé sobě"
+    ],
+    "creditSource": "https://www.irozhlas.cz/zpravy-domov/do-vezeni-ve-13-prumerna-hranice-mini-vesecka-advokatka-trestame-deti-kterym_2608200010_elev",
+    "guestCredits": [
+      {
+        "name": "Renata Vesecká",
+        "capacity": "předsedkyně sněmovního ústavně-právního výboru, nestranička za Motoristy sobě"
+      },
+      {
+        "name": "Petra Naskosová",
+        "capacity": "advokátka a členka podsekce pro právní pomoc poškozeným České advokátní komory"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21199784,
+        "start": "2026-08-19T09:35:52+02:00",
+        "end": "2026-08-19T10:00:00+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21199814,
+        "start": "2026-08-19T14:34:56+02:00",
+        "end": "2026-08-19T14:58:57+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21199847,
+        "start": "2026-08-19T22:35:02+02:00",
+        "end": "2026-08-19T22:59:03+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21199867,
+        "start": "2026-08-20T03:33:41+02:00",
+        "end": "2026-08-20T03:57:42+02:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Interview Plus",
+    "date": "2026-08-19",
+    "topic": "Ruská opoziční strana Jabloko a uvěznění Lva Šlosberga",
+    "source": "https://www.mujrozhlas.cz/interview-plus/prochazkova-kreml-se-boji-protivalecneho-jabloka-vetsina-rusu-neni-proti-putinovi",
+    "organizations": [],
+    "creditSource": "https://www.irozhlas.cz/zpravy-svet/prochazkova-kreml-se-boji-protivalecneho-jabloka-vetsina-rusu-neni-proti_2608192014_jar",
+    "guestCredits": [
+      {
+        "name": "Petra Procházková",
+        "capacity": "reportérka Deníku N"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21199796,
+        "start": "2026-08-19T11:33:49+02:00",
+        "end": "2026-08-19T11:59:00+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21199820,
+        "start": "2026-08-19T15:34:42+02:00",
+        "end": "2026-08-19T15:59:28+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21199871,
+        "start": "2026-08-20T06:05:09+02:00",
+        "end": "2026-08-20T06:29:55+02:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Dvacet minut Radiožurnálu",
+    "date": "2026-08-19",
+    "topic": "Valorizace platů ve veřejné sféře a reforma platových tabulek",
+    "source": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/handrkovani-o-valorizaci-platu-je-nedustojne-chceme-aby-rostly-s",
+    "organizations": [
+      "Odborový svaz státních orgánů a organizací"
+    ],
+    "creditSource": "https://radiozurnal.rozhlas.cz/handrkovani-o-valorizaci-platu-je-nedustojne-chceme-aby-rostly-s-minimalni-mzdou-9637691",
+    "guestCredits": [
+      {
+        "name": "Pavel Bednář",
+        "capacity": "předseda Odborového svazu státních orgánů a organizací"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21199827,
+        "start": "2026-08-19T17:06:43+02:00",
+        "end": "2026-08-19T17:29:55+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21199853,
+        "start": "2026-08-20T00:10:32+02:00",
+        "end": "2026-08-20T00:33:44+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21199876,
+        "start": "2026-08-20T04:05:43+02:00",
+        "end": "2026-08-20T04:28:55+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]

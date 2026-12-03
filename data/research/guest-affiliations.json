@@ -614,5 +614,37 @@
     "checked": "2026-12-03",
     "source": "https://www.irozhlas.cz/zpravy-domov/stavebni-zakon-nikoho-nezvyhodnuje-veri-v-ano-lidovci-mame-pravni-analyzy-pro_2608201945_elev",
     "label": "ČRo – role Josefa Bazaly v debatě 20. srpna 2026"
+  },
+  {
+    "guest": "renata-vesecka",
+    "institution": "motoriste-sobe",
+    "role": "Poslankyně a členka poslaneckého klubu Motoristé sobě, předsedkyně ústavně-právního výboru",
+    "checked": "2026-12-03",
+    "source": "https://public.psp.cz/sqw/detail.sqw?id=7054&s=1",
+    "label": "Poslanecká sněmovna – seznam činností Renaty Vesecké"
+  },
+  {
+    "guest": "petra-naskosova",
+    "institution": "ceska-advokatni-komora",
+    "role": "Advokátka a členka podsekce pro právní pomoc poškozeným",
+    "checked": "2026-12-03",
+    "source": "https://www.cak.cz/sekce-pro-pravo-soukrome",
+    "label": "Česká advokátní komora – členové podsekce pro právní pomoc poškozeným"
+  },
+  {
+    "guest": "petra-prochazkova",
+    "institution": "denik-n",
+    "role": "Reportérka a redaktorka Deníku N",
+    "checked": "2026-12-03",
+    "source": "https://denikn.cz/autor/petra-prochazkova/",
+    "label": "Deník N – autorský profil Petry Procházkové"
+  },
+  {
+    "guest": "pavel-bednar",
+    "institution": "odborovy-svaz-statnich-organu-a-organizaci",
+    "role": "Předseda odborového svazu",
+    "checked": "2026-12-03",
+    "source": "https://www.ossoo.cz/nasi-lide/",
+    "label": "OSSOO – vedení odborového svazu"
   }
 ]

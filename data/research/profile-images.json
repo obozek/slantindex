@@ -776,5 +776,21 @@
     "retrievalSource": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Jaroslav_Sebek_portrait_(2022).jpg",
     "original": true,
     "alt": "Portrét historika Jaroslava Šebka"
+  },
+  "renata-vesecka": {
+    "source": "https://commons.wikimedia.org/wiki/File:Sv%C4%9Bt_knihy_2009_-_Renata_Veseck%C3%A1.jpg",
+    "credit": "Matěj Baťha",
+    "license": "CC BY-SA 3.0",
+    "image": "/profily/renata-vesecka.jpg",
+    "retrievalSource": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Sv%C4%9Bt_knihy_2009_-_Renata_Veseck%C3%A1.jpg?width=500",
+    "alt": "Renata Vesecká na veletrhu Svět knihy v roce 2009"
+  },
+  "petra-prochazkova": {
+    "source": "https://commons.wikimedia.org/wiki/File:Petra_Proch%C3%A1zkov%C3%A1_(2024).jpg",
+    "credit": "Jindřich Nosek (NoJin)",
+    "license": "CC BY 4.0",
+    "image": "/profily/petra-prochazkova.jpg",
+    "retrievalSource": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Petra_Proch%C3%A1zkov%C3%A1_%282024%29.jpg?width=500",
+    "alt": "Portrét novinářky Petry Procházkové z roku 2024"
   }
 }
