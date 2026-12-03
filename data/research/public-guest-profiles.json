@@ -4148,5 +4148,79 @@
         }
       }
     ]
+  },
+  {
+    "id": "antonin-stanek",
+    "name": "Antonín Staněk",
+    "description": "Europoslanec a bývalý ministr kultury. ČRo jej ve vydání Pro a proti označilo jako europoslance za Motoristy, zatímco dobový profil Evropského parlamentu uváděl jako národní stranu Přísahu; toto rozlišení proto zůstává otevřené.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-09",
+        "topic": "Reakce Evropské unie na glorifikaci Ratka Mladiće v Srbsku",
+        "url": "https://plus.rozhlas.cz/pohreb-mladice-mela-evropa-vic-odsoudit-mini-kolar-stanek-meli-bychom-tu-zemi-9641884",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/pohreb-mladice-mela-evropa-vic-odsoudit-mini-kolar-stanek-meli-bychom-tu-zemi-trochu",
+        "institution": "motoriste-sobe",
+        "affiliationRole": "ČRo jej v tomto vydání uvádí jako europoslance za",
+        "roleNote": "ČRo uvádí jako hosty Antonína Staňka a Ondřeje Koláře. Lucie Vopálenská je moderátorka a spolu s redakční značkou aha autorka textu, nikoli host. Program dokládá jednu premiéru a tři reprízy. ČRo Staňka označuje jako europoslance za Motoristy, ale dobový profil Evropského parlamentu uváděl Přísahu; vztah je proto nejistý a žádné stranické skóre se na účast nepřenáší.",
+        "professionalSource": {
+          "label": "Evropský parlament – profil Antonína Staňka",
+          "url": "https://www.europarl.europa.eu/meps/cs/272024/ANTONIN_STANEK/home"
+        },
+        "economic": "Vydání se týká reakce Evropské unie na glorifikaci odsouzeného válečného zločince a podmínek přístupových rozhovorů se Srbskem. Staněk nenavrhuje změnu celkové daňové zátěže ani přerozdělování; jeho podíl je proto doloženě mimo ekonomickou osu.",
+        "economicEvidence": {
+          "author": "Lucie Vopálenská",
+          "date": "2026-09-09",
+          "locator": "Úvodní otázka vydání",
+          "quote": "Pane Koláři, měly by se přístupové rozhovory s Bělehradem přerušit kvůli glorifikaci masového válečného vraha, anebo by Evropa měla umět i takové lapsy týkající se historie ustát a hledět raději do budoucnosti?",
+          "url": "https://plus.rozhlas.cz/pohreb-mladice-mela-evropa-vic-odsoudit-mini-kolar-stanek-meli-bychom-tu-zemi-9641884"
+        },
+        "cultural": "Debata řeší zahraniční politiku a podmínky vstupu Srbska do Evropské unie, nikoli změnu osobní volby, rovnosti nebo tradičních společenských pravidel; Staňkův podíl je proto doloženě mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Lucie Vopálenská",
+          "date": "2026-09-09",
+          "locator": "Úvodní otázka vydání",
+          "quote": "Pane Koláři, měly by se přístupové rozhovory s Bělehradem přerušit kvůli glorifikaci masového válečného vraha, anebo by Evropa měla umět i takové lapsy týkající se historie ustát a hledět raději do budoucnosti?",
+          "url": "https://plus.rozhlas.cz/pohreb-mladice-mela-evropa-vic-odsoudit-mini-kolar-stanek-meli-bychom-tu-zemi-9641884"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ondrej-kolar",
+    "name": "Ondřej Kolář",
+    "description": "Europoslanec za TOP 09. V Pro a proti požadoval důraznější evropskou reakci na glorifikaci odsouzeného válečného zločince v Srbsku.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-09",
+        "topic": "Reakce Evropské unie na glorifikaci Ratka Mladiće v Srbsku",
+        "url": "https://plus.rozhlas.cz/pohreb-mladice-mela-evropa-vic-odsoudit-mini-kolar-stanek-meli-bychom-tu-zemi-9641884",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/pohreb-mladice-mela-evropa-vic-odsoudit-mini-kolar-stanek-meli-bychom-tu-zemi-trochu",
+        "institution": "top-09",
+        "affiliationRole": "Europoslanec za",
+        "roleNote": "ČRo uvádí jako hosty Ondřeje Koláře a Antonína Staňka. Lucie Vopálenská je moderátorka a spolu s redakční značkou aha autorka textu, nikoli host. Program dokládá jednu premiéru a tři reprízy. Kolářovo členství v TOP 09 dokládá Evropský parlament; vydání je však na obou osách nerelevantní, takže se stranické skóre nepoužije.",
+        "professionalSource": {
+          "label": "Evropský parlament – historie mandátu Ondřeje Koláře",
+          "url": "https://www.europarl.europa.eu/meps/cs/256846/ONDREJ_KOLAR/history/10"
+        },
+        "economic": "Vydání se týká reakce Evropské unie na glorifikaci odsouzeného válečného zločince a podmínek přístupových rozhovorů se Srbskem. Kolář nenavrhuje změnu celkové daňové zátěže ani přerozdělování; jeho podíl je proto doloženě mimo ekonomickou osu.",
+        "economicEvidence": {
+          "author": "Lucie Vopálenská",
+          "date": "2026-09-09",
+          "locator": "Úvodní otázka vydání",
+          "quote": "Pane Koláři, měly by se přístupové rozhovory s Bělehradem přerušit kvůli glorifikaci masového válečného vraha, anebo by Evropa měla umět i takové lapsy týkající se historie ustát a hledět raději do budoucnosti?",
+          "url": "https://plus.rozhlas.cz/pohreb-mladice-mela-evropa-vic-odsoudit-mini-kolar-stanek-meli-bychom-tu-zemi-9641884"
+        },
+        "cultural": "Debata řeší zahraniční politiku a podmínky vstupu Srbska do Evropské unie, nikoli změnu osobní volby, rovnosti nebo tradičních společenských pravidel; Kolářův podíl je proto doloženě mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Lucie Vopálenská",
+          "date": "2026-09-09",
+          "locator": "Úvodní otázka vydání",
+          "quote": "Pane Koláři, měly by se přístupové rozhovory s Bělehradem přerušit kvůli glorifikaci masového válečného vraha, anebo by Evropa měla umět i takové lapsy týkající se historie ustát a hledět raději do budoucnosti?",
+          "url": "https://plus.rozhlas.cz/pohreb-mladice-mela-evropa-vic-odsoudit-mini-kolar-stanek-meli-bychom-tu-zemi-9641884"
+        }
+      }
+    ]
   }
 ]

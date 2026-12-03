@@ -572,5 +572,14 @@
       "esta"
     ],
     "bylineSource": "https://plus.rozhlas.cz/stavebni-novela-je-prinos-ale-siri-se-kolem-ni-myty-rika-zmocnenkyne-pravnicka-9642143"
+  },
+  "https://plus.rozhlas.cz/pohreb-mladice-mela-evropa-vic-odsoudit-mini-kolar-stanek-meli-bychom-tu-zemi-9641884": {
+    "presenter": "Lucie Vopálenská",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/09/09/plus.json",
+    "byline": [
+      "Lucie Vopálenská",
+      "aha"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/pohreb-mladice-mela-evropa-vic-odsoudit-mini-kolar-stanek-meli-bychom-tu-zemi-9641884"
   }
 }

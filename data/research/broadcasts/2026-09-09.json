@@ -1,0 +1,49 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-09-09",
+    "topic": "Reakce Evropské unie na glorifikaci Ratka Mladiće v Srbsku",
+    "source": "https://www.mujrozhlas.cz/pro-proti/pohreb-mladice-mela-evropa-vic-odsoudit-mini-kolar-stanek-meli-bychom-tu-zemi-trochu",
+    "organizations": [
+      "Motoristé sobě",
+      "TOP 09"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/pohreb-mladice-mela-evropa-vic-odsoudit-mini-kolar-stanek-meli-bychom-tu-zemi-9641884",
+    "guestCredits": [
+      {
+        "name": "Antonín Staněk",
+        "capacity": "europoslanec z frakce Patrioti pro Evropu, v textu označený jako Motoristé"
+      },
+      {
+        "name": "Ondřej Kolář",
+        "capacity": "europoslanec za TOP 09 z lidovecké frakce"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21257086,
+        "start": "2026-09-09T09:36:02+02:00",
+        "end": "2026-09-09T10:00:00+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21257116,
+        "start": "2026-09-09T14:35:56+02:00",
+        "end": "2026-09-09T14:59:56+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21257149,
+        "start": "2026-09-09T22:35:04+02:00",
+        "end": "2026-09-09T22:59:04+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21257169,
+        "start": "2026-09-10T03:33:43+02:00",
+        "end": "2026-09-10T03:57:43+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]

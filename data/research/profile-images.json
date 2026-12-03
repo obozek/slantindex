@@ -614,5 +614,19 @@
     "image": "/profily/pravnicka-fakulta-uk.png",
     "original": true,
     "alt": "Logo Právnické fakulty Univerzity Karlovy"
+  },
+  "antonin-stanek": {
+    "source": "https://commons.wikimedia.org/wiki/File:Prim%C3%A1tor_Stan%C4%9Bk.JPG",
+    "credit": "Jan Kameníček",
+    "license": "CC BY-SA 4.0",
+    "image": "/profily/antonin-stanek.webp",
+    "alt": "Antonín Staněk v roce 2014"
+  },
+  "ondrej-kolar": {
+    "source": "https://commons.wikimedia.org/wiki/File:Ond%C5%99ej_Kol%C3%A1%C5%99_2019.jpg",
+    "credit": "David Sedlecký",
+    "license": "CC BY-SA 4.0",
+    "image": "/profily/ondrej-kolar.webp",
+    "alt": "Ondřej Kolář v roce 2019"
   }
 }

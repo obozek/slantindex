@@ -1692,6 +1692,62 @@ class ResearchWindowTests(unittest.TestCase):
             self.assertTrue((ROOT / "site/public" /
                              images[key]["image"].lstrip("/")).is_file())
 
+    def test_september_serbia_debate_excludes_both_axes_and_publishes_affiliation_conflict(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/pro-proti/"
+                     "pohreb-mladice-mela-evropa-vic-odsoudit-mini-kolar-"
+                     "stanek-meli-bychom-tu-zemi-trochu")
+        episode = json.loads((source / "broadcasts" / "2026-09-09.json").read_text())[0]
+        self.assertEqual((episode["date"], episode["organizations"]),
+                         ("2026-09-09", ["Motoristé sobě", "TOP 09"]))
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]], [
+            (21257086, False), (21257116, True), (21257149, True),
+            (21257169, True),
+        ])
+        self.assertEqual([item["name"] for item in episode["guestCredits"]],
+                         ["Antonín Staněk", "Ondřej Kolář"])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] == recording]
+        self.assertEqual({(item["person"], item["axis"], item["status"],
+                           item["assessment"]) for item in decisions}, {
+            ("Antonín Staněk", "economic", "excluded", None),
+            ("Antonín Staněk", "cultural", "excluded", None),
+            ("Ondřej Kolář", "economic", "excluded", None),
+            ("Ondřej Kolář", "cultural", "excluded", None),
+        })
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in decisions}, {("equal-share", 2)})
+        self.assertTrue(all(item.get("scopeSource") == item["source"]
+                            for item in decisions))
+
+        profiles = {item["id"]: item for item in
+                    json.loads((source / "public-guest-profiles.json").read_text())}
+        stanek = profiles["antonin-stanek"]["appearances"][0]
+        kolar = profiles["ondrej-kolar"]["appearances"][0]
+        self.assertEqual(stanek["institution"], "motoriste-sobe")
+        self.assertIn("Přísahu", stanek["roleNote"])
+        self.assertIn("žádné stranické skóre", stanek["roleNote"])
+        self.assertEqual(kolar["institution"], "top-09")
+        self.assertIn("stranické skóre nepoužije", kolar["roleNote"])
+
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        self.assertNotIn("antonin-stanek", {item["guest"] for item in affiliations})
+        self.assertIn(("ondrej-kolar", "top-09"),
+                      {(item["guest"], item["institution"])
+                       for item in affiliations})
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        self.assertEqual(credits[episode["creditSource"]]["presenter"],
+                         "Lucie Vopálenská")
+        self.assertEqual(credits[episode["creditSource"]]["byline"],
+                         ["Lucie Vopálenská", "aha"])
+        images = json.loads((source / "profile-images.json").read_text())
+        for key in ("antonin-stanek", "ondrej-kolar"):
+            self.assertEqual(images[key]["license"], "CC BY-SA 4.0")
+            self.assertTrue((ROOT / "site/public" /
+                             images[key]["image"].lstrip("/")).is_file())
+
     def test_september_agrofert_subsidy_debate_applies_party_scores_and_excludes_cultural(self):
         source = ROOT / "data/research"
         recording = ("https://www.mujrozhlas.cz/pro-proti/"
