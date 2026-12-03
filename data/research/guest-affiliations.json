@@ -430,5 +430,21 @@
     "checked": "2026-12-03",
     "source": "https://usermap.cvut.cz/profile/400ebb9a-f92e-450f-9ca0-02e76bc04223",
     "label": "ČVUT – univerzitní profil Kateřiny Eklové"
+  },
+  {
+    "guest": "jaroslav-borovicka",
+    "institution": "cerge-ei",
+    "role": "Člen vědecké rady, výkonného a dozorčího výboru a správní rady",
+    "checked": "2026-12-03",
+    "source": "https://www.cerge-ei.cz/governance/executive-and-supervisory-committee",
+    "label": "CERGE-EI – výkonný a dozorčí výbor"
+  },
+  {
+    "guest": "jaroslav-borovicka",
+    "institution": "new-york-university",
+    "role": "Docent na katedře ekonomie",
+    "checked": "2026-12-03",
+    "source": "https://bulletins.nyu.edu/nyu/faculty-information/",
+    "label": "New York University – seznam akademických pracovníků"
   }
 ]

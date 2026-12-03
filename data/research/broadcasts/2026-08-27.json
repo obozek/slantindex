@@ -82,5 +82,42 @@
         "repeat": true
       }
     ]
+  },
+  {
+    "show": "Interview Plus",
+    "date": "2026-08-27",
+    "topic": "Obchodní spor Spojených států a Kanady",
+    "source": "https://www.mujrozhlas.cz/interview-plus/usa-kanada-se-pretahuji-kdo-si-ukroji-vetsi-dil-kolace-kazda-dohoda-ale-bude-horsi",
+    "organizations": [
+      "CERGE-EI",
+      "New York University"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/usa-a-kanada-se-pretahuji-kdo-si-ukroji-vetsi-dil-kolace-kazda-dohoda-ale-bude-9639067",
+    "guestCredits": [
+      {
+        "name": "Jaroslav Borovička",
+        "capacity": "ekonom z CERGE-EI a docent ekonomie na New York University"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21200647,
+        "start": "2026-08-27T11:33:46+02:00",
+        "end": "2026-08-27T11:58:43+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21200671,
+        "start": "2026-08-27T15:34:00+02:00",
+        "end": "2026-08-27T15:58:57+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21200723,
+        "start": "2026-08-28T06:09:06+02:00",
+        "end": "2026-08-28T06:34:03+02:00",
+        "repeat": true
+      }
+    ]
   }
 ]

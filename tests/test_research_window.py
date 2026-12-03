@@ -2407,6 +2407,67 @@ class ResearchWindowTests(unittest.TestCase):
         self.assertNotIn("katerina-eklova", images)
         self.assertNotIn("rethink-architecture", images)
 
+    def test_august_canada_trade_interview_excludes_both_axes(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/interview-plus/"
+                     "usa-kanada-se-pretahuji-kdo-si-ukroji-vetsi-dil-"
+                     "kolace-kazda-dohoda-ale-bude-horsi")
+        episodes = json.loads((source / "broadcasts" /
+                               "2026-08-27.json").read_text())
+        episode = next(item for item in episodes
+                       if item["show"] == "Interview Plus")
+        self.assertEqual((episode["date"], episode["organizations"]),
+                         ("2026-08-27", ["CERGE-EI",
+                                         "New York University"]))
+        self.assertEqual([(slot["id"], slot["repeat"])
+                          for slot in episode["slots"]], [
+            (21200647, False), (21200671, True), (21200723, True),
+        ])
+        self.assertEqual([item["name"] for item in episode["guestCredits"]],
+                         ["Jaroslav Borovička"])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] == recording]
+        self.assertEqual({(item["axis"], item["status"], item["assessment"])
+                          for item in decisions}, {
+            ("economic", "excluded", None),
+            ("cultural", "excluded", None),
+        })
+        self.assertEqual({(item["subject"], item["creditMethod"],
+                           item["participantCount"]) for item in decisions},
+                         {("jaroslav-borovicka", "full-interview", 1)})
+        self.assertTrue(all(item.get("scopeSource") == item["source"]
+                            for item in decisions))
+
+        profiles = {item["id"]: item for item in
+                    json.loads((source / "public-guest-profiles.json").read_text())}
+        profile = profiles["jaroslav-borovicka"]
+        appearance = profile["appearances"][0]
+        self.assertEqual(appearance["institution"], "cerge-ei")
+        self.assertIn("dvě reprízy", appearance["roleNote"])
+        self.assertIn("nepřebírá", profile["portraitNote"]["text"])
+
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        pairs = {(item["guest"], item["institution"])
+                 for item in affiliations}
+        self.assertTrue({("jaroslav-borovicka", "cerge-ei"),
+                         ("jaroslav-borovicka", "new-york-university")} <= pairs)
+        institutions = {item["id"]: item for item in
+                        json.loads((source / "institutions.json").read_text())}
+        self.assertIn("new-york-university", institutions)
+        self.assertIn("nepřenáší",
+                      institutions["new-york-university"]["finding"])
+
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        self.assertEqual(credits[episode["creditSource"]]["presenter"],
+                         "Pavlína Nečásková")
+        self.assertEqual(credits[episode["creditSource"]]["byline"],
+                         ["Pavlína Nečásková", "ert"])
+        images = json.loads((source / "profile-images.json").read_text())
+        self.assertNotIn("jaroslav-borovicka", images)
+        self.assertNotIn("new-york-university", images)
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.

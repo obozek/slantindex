@@ -918,10 +918,10 @@
     "id": "cerge-ei",
     "name": "CERGE-EI",
     "kind": "Ekonomické výzkumné a vzdělávací pracoviště",
-    "description": "Společné pracoviště Univerzity Karlovy a Národohospodářského ústavu Akademie věd ČR zaměřené na ekonomický výzkum a doktorské vzdělávání. ČRo je u Jana Švejnara uvedlo jako profesní příslušnost, nikoli jako zastoupenou instituci.",
+    "description": "Společné pracoviště Univerzity Karlovy a Národohospodářského ústavu Akademie věd ČR zaměřené na ekonomický výzkum a doktorské vzdělávání. ČRo je u Jana Švejnara a Jaroslava Borovičky uvedlo jako profesní příslušnost.",
     "about": "https://cerge-ei.cz/about-us",
-    "finding": "Oficiální profil CERGE-EI dokládá, že Jan Švejnar působí jako hostující profesor a od roku 1991 předsedá výkonnému a dozorčímu výboru. Vydání Pro a proti však jeho osobní rozpočtový postoj nepřipisuje instituci, proto CERGE-EI nemá z této účasti institucionální skóre.",
-    "publication": "https://cerge-ei.cz/people/jan-svejnar",
+    "finding": "Oficiální zdroje CERGE-EI dokládají vazbu Jana Švejnara i členství Jaroslava Borovičky ve vědecké radě, výkonném a dozorčím výboru a správní radě. ČRo Borovičku uvádí jako ekonoma z CERGE-EI, ale doložený rozhovor pouze analyzuje obchodní spor USA a Kanady a neobsahuje stanovisko instituce na projektových osách. Z této účasti proto institucionální skóre nevzniká.",
+    "publication": "https://www.cerge-ei.cz/governance/executive-and-supervisory-committee",
     "example": {
       "date": "2026-09-03",
       "show": "Pro a proti",
@@ -942,6 +942,20 @@
         "reason": "Vydání se týká rozpočtu, deficitu, veřejných investic a hospodářského růstu. Nedokládá stanovisko CERGE-EI k osobním svobodám, rovným právům ani tradičním pravidlům soukromého života.",
         "document": "Pro a proti – text vydání o návrhu státního rozpočtu",
         "url": "https://plus.rozhlas.cz/vlada-ma-podporit-rust-souhlasi-s-vydaji-v-rozpoctu-ekonom-svejnar-musil-9640593"
+      },
+      {
+        "axis": "economic",
+        "date": "2026-08-27",
+        "reason": "Borovička vysvětluje cla jako nástroj obchodního vyjednávání USA a Kanady. Text nedokládá návrh CERGE-EI měnit celkovou daňovou zátěž, veřejné výdaje nebo přerozdělování, proto z tohoto vydání ekonomické skóre instituce nevzniká.",
+        "document": "Interview Plus – obchodní spor USA a Kanady",
+        "url": "https://plus.rozhlas.cz/usa-a-kanada-se-pretahuji-kdo-si-ukroji-vetsi-dil-kolace-kazda-dohoda-ale-bude-9639067"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-08-27",
+        "reason": "Rozhovor se omezuje na cla, obchodní vyjednávání a politickou podporu vlád v USA a Kanadě. Nedokládá stanovisko CERGE-EI k osobní volbě, rovným právům ani závazným pravidlům soukromého života.",
+        "document": "Interview Plus – obchodní spor USA a Kanady",
+        "url": "https://plus.rozhlas.cz/usa-a-kanada-se-pretahuji-kdo-si-ukroji-vetsi-dil-kolace-kazda-dohoda-ale-bude-9639067"
       }
     ]
   },
@@ -2317,6 +2331,37 @@
         "reason": "Doložená účast řeší stavební řešení a tepelný komfort. Neobsahuje návrh Rethink Architecture měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života; kulturní skóre instituce proto nevzniká.",
         "document": "ČRo Plus, Osobnost Plus – adaptace budov na extrémní horko",
         "url": "https://plus.rozhlas.cz/nejdriv-stineni-pak-klimatizace-ta-urcite-patri-do-nemocnic-nebo-domovu-pro-9639145"
+      }
+    ]
+  },
+  {
+    "id": "new-york-university",
+    "name": "New York University",
+    "kind": "Americká soukromá výzkumná univerzita",
+    "description": "New York University je výzkumná univerzita se sídlem v New Yorku a kampusy v Abú Zabí a Šanghaji. Jaroslav Borovička působí jako docent na její katedře ekonomie.",
+    "about": "https://bulletins.nyu.edu/nyu/about/",
+    "finding": "Oficiální seznam akademických pracovníků NYU potvrzuje Borovičkovu funkci docenta ekonomie. ČRo jeho působení na univerzitě uvádí jako profesní kontext; v konkrétním vydání jej představuje především jako ekonoma z CERGE-EI. Analýza americko-kanadského obchodního sporu se proto nepřenáší na NYU a institucionální skóre nevzniká.",
+    "publication": "https://bulletins.nyu.edu/nyu/faculty-information/",
+    "example": {
+      "date": "2026-08-27",
+      "show": "Interview Plus",
+      "topic": "Obchodní spor Spojených států a Kanady",
+      "url": "https://plus.rozhlas.cz/usa-a-kanada-se-pretahuji-kdo-si-ukroji-vetsi-dil-kolace-kazda-dohoda-ale-bude-9639067"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-08-27",
+        "reason": "ČRo uvádí NYU jako Borovičkovo pracoviště, nikoli jako zastoupeného autora stanoviska. Rozhovor navíc nedokládá návrh univerzity měnit celkové daně, veřejné výdaje nebo přerozdělování; ekonomické skóre instituce proto nevzniká.",
+        "document": "ČRo Plus, Interview Plus – obchodní spor USA a Kanady",
+        "url": "https://plus.rozhlas.cz/usa-a-kanada-se-pretahuji-kdo-si-ukroji-vetsi-dil-kolace-kazda-dohoda-ale-bude-9639067"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-08-27",
+        "reason": "Doložená účast řeší cla a mezinárodní obchod. Neobsahuje návrh NYU měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života; kulturní skóre instituce proto nevzniká.",
+        "document": "ČRo Plus, Interview Plus – obchodní spor USA a Kanady",
+        "url": "https://plus.rozhlas.cz/usa-a-kanada-se-pretahuji-kdo-si-ukroji-vetsi-dil-kolace-kazda-dohoda-ale-bude-9639067"
       }
     ]
   }

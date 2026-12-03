@@ -662,5 +662,14 @@
       "esta"
     ],
     "bylineSource": "https://plus.rozhlas.cz/nejdriv-stineni-pak-klimatizace-ta-urcite-patri-do-nemocnic-nebo-domovu-pro-9639145"
+  },
+  "https://plus.rozhlas.cz/usa-a-kanada-se-pretahuji-kdo-si-ukroji-vetsi-dil-kolace-kazda-dohoda-ale-bude-9639067": {
+    "presenter": "Pavlína Nečásková",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/27/plus.json",
+    "byline": [
+      "Pavlína Nečásková",
+      "ert"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/usa-a-kanada-se-pretahuji-kdo-si-ukroji-vetsi-dil-kolace-kazda-dohoda-ale-bude-9639067"
   }
 }

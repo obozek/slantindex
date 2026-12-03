@@ -4866,5 +4866,47 @@
         }
       }
     ]
+  },
+  {
+    "id": "jaroslav-borovicka",
+    "name": "Jaroslav Borovička",
+    "description": "Český makroekonom a docent ekonomie na New York University, člen orgánů CERGE-EI. V Interview Plus vysvětloval motivy a možné dopady obchodního sporu Spojených států a Kanady.",
+    "portraitNote": {
+      "text": "Dostupné profesní profily dokládají Borovičkovu totožnost a funkce, ale nenabízejí portrét s ověřeným oprávněním k převzetí. ČRo u vydání používá agenturní fotografii Donalda Trumpa, nikoli hosta. Profil proto fotografii nepřebírá.",
+      "url": "https://www.borovicka.org/",
+      "label": "Profesní profil Jaroslava Borovičky"
+    },
+    "appearances": [
+      {
+        "show": "Interview Plus",
+        "date": "2026-08-27",
+        "topic": "Obchodní spor Spojených států a Kanady",
+        "url": "https://plus.rozhlas.cz/usa-a-kanada-se-pretahuji-kdo-si-ukroji-vetsi-dil-kolace-kazda-dohoda-ale-bude-9639067",
+        "archiveUrl": "https://www.mujrozhlas.cz/interview-plus/usa-kanada-se-pretahuji-kdo-si-ukroji-vetsi-dil-kolace-kazda-dohoda-ale-bude-horsi",
+        "institution": "cerge-ei",
+        "affiliationRole": "Člen orgánů CERGE-EI; docent na katedře ekonomie New York University",
+        "roleNote": "ČRo uvádí Jaroslava Borovičku jako jediného hosta a ekonoma z CERGE-EI, který přednáší na New York University. Pavlína Nečásková je moderátorka a spolu s redakční značkou ert autorka textu, nikoli hostka. Program dokládá jednu premiéru a dvě reprízy. Profesní zdroje potvrzují členství v orgánech CERGE-EI a zaměstnání na NYU; rozhovor ale nedokládá stanovisko NYU a pro obě projektové osy je mimo rozsah.",
+        "professionalSource": {
+          "label": "CERGE-EI – výkonný a dozorčí výbor Jaroslava Borovičky",
+          "url": "https://www.cerge-ei.cz/governance/executive-and-supervisory-committee"
+        },
+        "economic": "Rozhovor analyzuje odvetná cla a vyjednávání v obchodním sporu USA a Kanady. Nedokládá návrh Jaroslava Borovičky, CERGE-EI ani NYU měnit celkovou daňovou zátěž, veřejné výdaje nebo přerozdělování, proto je účast doloženě mimo ekonomickou osu.",
+        "economicEvidence": {
+          "author": "Jaroslav Borovička",
+          "date": "2026-08-27",
+          "locator": "Úvodní vysvětlení účelu odvetných cel",
+          "quote": "Cla nejsou zamýšlena jako trvalá, ale aby protistranu zabolela na citlivých místech, například tam, kde je Trumpova voličská základna.",
+          "url": "https://plus.rozhlas.cz/usa-a-kanada-se-pretahuji-kdo-si-ukroji-vetsi-dil-kolace-kazda-dohoda-ale-bude-9639067"
+        },
+        "cultural": "Rozhovor se omezuje na cla, obchodní vyjednávání, kanadskou identitu a podporu vlád. Nedokládá návrh měnit osobní volbu, rovná práva ani závazná pravidla soukromého života, proto je účast doloženě mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Jaroslav Borovička",
+          "date": "2026-08-27",
+          "locator": "Oddíl Buy Canadian",
+          "quote": "Kanadská veřejnost se ale semkla za svou vládou a přijala výzvu nakupovat domácí zboží.",
+          "url": "https://plus.rozhlas.cz/usa-a-kanada-se-pretahuji-kdo-si-ukroji-vetsi-dil-kolace-kazda-dohoda-ale-bude-9639067"
+        }
+      }
+    ]
   }
 ]
