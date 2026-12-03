@@ -32,6 +32,6 @@ const participants = guestsAtInstitution(item.id);
 {participants.length > 0 && <section><h2>Hosté s doloženou vazbou</h2>
 {participants.map(person=><p><a href={"/hoste/"+person.id+"/"}>{person.name}</a></p>)}</section>}
 <section><h2>Ve vysílání</h2>{profile && <p>{profile.example.show} · {dateText(profile.example.date)}<br/><a href={profile.example.url}>{profile.example.topic} ↗</a></p>}
-{broadcasts && <a href={"/porady/#org-"+anchor(item.name)}>Aktuální 30denní okno · spárované díly: {broadcasts.episodes.length} · termíny v programu: {broadcasts.slots}</a>}
+{broadcasts && <a href={"/porady/#org-"+anchor(item.name)}>Přehled doložených vysílání · díly: {broadcasts.episodes.length} · termíny v programu: {broadcasts.slots}</a>}
 {profile?.verification && <p>{profile.verification.text} <a href={profile.verification.source}>Porovnání a zdrojové nahrávky ↗</a></p>}
 </section></div></Layout>

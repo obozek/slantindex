@@ -26,13 +26,15 @@ const {person} = Astro.props;
 {a.otherAffiliation && <p>{a.otherAffiliation.role}: <a href={"/instituce/" + a.otherAffiliation.institution + "/"}>{institutions.find(i => i.id === a.otherAffiliation.institution)?.name}</a>.</p>}
 {a.excerpt && <p><a href={"/porady/#ukazka-" + encodeURIComponent(a.excerpt.source)}>Doložená část pořadu</a>{a.excerptBlock && <> · <a href={"/den/" + a.date + "/#cast-" + a.excerptBlock.id}>Začátek bloku podle programu: {timeText(a.excerptBlock.start)}</a></>}</p>}
 {a.exactSlotUnknown && <p><a href={"/den/" + a.date + "/#hoste-bez-casu"}>Denní program ČRo Plus</a> · přesný čas rozhovoru není ověřen.</p>}
-{publicDecisions.filter(d=>d.person===person.name && d.source===a.url && d.assessment).map(d=>{
+{publicDecisions.filter(d=>d.person===person.name &&
+  (d.recording===a.archiveUrl || d.source===a.url || d.scopeSource===a.url) && d.assessment).map(d=>{
   const review = publicAssessments[d.assessment!];
   const owner = review.subject === person.id ? `osoby ${person.name}`
     : review.organization ? `zastoupené instituce ${review.organization}` : `osoby ${person.name}`;
   return review && <p>{axisName[d.axis]} · {review.status === "scored" ? "Započtené skóre" : "Dokončené posouzení"} {owner}: <a href={"/posudek/"+d.assessment+"/"}>{review.score === null ? statuses[review.status] : signed(review.score)}</a>{d.creditMethod === "equal-share" && <> · metodický podíl rovným dílem mezi {d.participantCount} hosty, nikoli měření řeči</>}</p>;
 })}
-{publicDecisions.filter(d=>d.person===person.name && d.source===a.url && !d.assessment).map(d=><p>{axisName[d.axis]} · Mimo rozsah osy. {d.reason} <a href={d.scopeSource ?? d.source}>Doklad k vyřazení</a></p>)}
+{publicDecisions.filter(d=>d.person===person.name &&
+  (d.recording===a.archiveUrl || d.source===a.url || d.scopeSource===a.url) && !d.assessment).map(d=><p>{axisName[d.axis]} · Mimo rozsah osy. {d.reason} <a href={d.scopeSource ?? d.source}>Doklad k vyřazení</a></p>)}
 {a.roleNote && <p>{a.roleNote}</p>}
 {a.professionalSource && <p><a href={a.professionalSource.url}>{a.professionalSource.label}</a></p>}
 {a.slots.length > 0 && <ul aria-label="Termíny v programu ČRo">{a.slots.map(slot =>
