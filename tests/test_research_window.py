@@ -2209,6 +2209,74 @@ class ResearchWindowTests(unittest.TestCase):
             self.assertTrue((ROOT / "site/public" /
                              images[key]["image"].lstrip("/")).is_file())
 
+    def test_august_cat_castration_debate_applies_personal_and_party_scores(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/pro-proti/"
+                     "kastrace-toulavych-kocek-potrebujeme-rychle-reseni-"
+                     "tvrdi-safrankova-z-spd-obce-je")
+        episode = json.loads((source / "broadcasts" / "2026-08-28.json").read_text())[0]
+        self.assertEqual((episode["date"], episode["organizations"]),
+                         ("2026-08-28", ["SPD", "STAN"]))
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]], [
+            (21200747, False), (21200777, True), (21200811, True),
+            (21200831, True),
+        ])
+        self.assertEqual([item["name"] for item in episode["guestCredits"]],
+                         ["Lucie Šafránková", "Tomáš Dubský"])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        assessments = {item["id"]: item for item in reviewed["assessments"]}
+        personal = assessments["lucie-safrankova-economic-2026"]
+        self.assertEqual((personal["subject"], personal["organization"],
+                          personal["score"], personal["status"]),
+                         ("lucie-safrankova", "SPD", 1, "scored"))
+        self.assertEqual(personal["evidenceHash"],
+                         "d6586cd3c428e2ea5605b3c35ce1cc989708e97f46bcaee3bf3481ef50ee3edb")
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] == recording]
+        self.assertEqual({(item["person"], item["axis"], item["status"],
+                           item["assessment"]) for item in decisions}, {
+            ("Lucie Šafránková", "economic", "relevant",
+             "lucie-safrankova-economic-2026"),
+            ("Lucie Šafránková", "cultural", "excluded", None),
+            ("Tomáš Dubský", "economic", "relevant", "stan-economic-2025"),
+            ("Tomáš Dubský", "cultural", "excluded", None),
+        })
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in decisions}, {("equal-share", 2)})
+
+        profiles = {item["id"]: item for item in
+                    json.loads((source / "public-guest-profiles.json").read_text())}
+        safrankova = profiles["lucie-safrankova"]["appearances"][0]
+        dubsky = profiles["tomas-dubsky"]["appearances"][0]
+        self.assertEqual((safrankova["institution"], dubsky["institution"]),
+                         ("spd", "stan"))
+        self.assertIn("osobní skóre +1", safrankova["economic"])
+        self.assertIn("skóre STAN +1", dubsky["economic"])
+        self.assertIn("tři reprízy", dubsky["roleNote"])
+
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        pairs = {(item["guest"], item["institution"]) for item in affiliations}
+        self.assertTrue({("lucie-safrankova", "spd"),
+                         ("tomas-dubsky", "stan"),
+                         ("tomas-dubsky", "smscr")} <= pairs)
+        institutions = {item["id"]: item for item in
+                        json.loads((source / "institutions.json").read_text())}
+        self.assertIn("smscr", institutions)
+        self.assertIn("nevzniká číselné institucionální skóre",
+                      institutions["smscr"]["finding"])
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        self.assertEqual(credits[episode["creditSource"]]["presenter"],
+                         "Lucie Vopálenská")
+        self.assertEqual(credits[episode["creditSource"]]["byline"],
+                         ["Lucie Vopálenská", "esta"])
+        images = json.loads((source / "profile-images.json").read_text())
+        self.assertIn("publicistické užití", images["lucie-safrankova"]["license"])
+        self.assertIn("mediálním balíčku", images["smscr"]["license"])
+        for key in ("lucie-safrankova", "smscr"):
+            self.assertTrue((ROOT / "site/public" /
+                             images[key]["image"].lstrip("/")).is_file())
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.

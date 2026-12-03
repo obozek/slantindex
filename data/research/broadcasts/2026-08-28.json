@@ -1,0 +1,49 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-08-28",
+    "topic": "Povinnosti obcí při kastraci toulavých koček",
+    "source": "https://www.mujrozhlas.cz/pro-proti/kastrace-toulavych-kocek-potrebujeme-rychle-reseni-tvrdi-safrankova-z-spd-obce-je",
+    "organizations": [
+      "SPD",
+      "STAN"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/kastrace-toulavych-kocek-potrebujeme-rychle-reseni-tvrdi-safrankova-z-spd-obce-9639075",
+    "guestCredits": [
+      {
+        "name": "Lucie Šafránková",
+        "capacity": "spoluautorka návrhu a poslankyně SPD"
+      },
+      {
+        "name": "Tomáš Dubský",
+        "capacity": "poslanec STAN a první místopředseda Sdružení místních samospráv ČR"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21200747,
+        "start": "2026-08-28T09:35:36+02:00",
+        "end": "2026-08-28T09:59:25+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21200777,
+        "start": "2026-08-28T14:35:06+02:00",
+        "end": "2026-08-28T14:58:55+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21200811,
+        "start": "2026-08-28T22:34:36+02:00",
+        "end": "2026-08-28T22:58:25+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21200831,
+        "start": "2026-08-29T03:33:58+02:00",
+        "end": "2026-08-29T03:57:47+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]

@@ -703,5 +703,22 @@
     "image": "/profily/kzps.svg",
     "retrievalSource": "https://kzps.cz/wp-content/uploads/2024/07/KZPS-logo-1.svg",
     "alt": "Logo Konfederace zaměstnavatelských a podnikatelských svazů ČR"
+  },
+  "lucie-safrankova": {
+    "source": "https://www.psp.cz/sqw/detail.sqw?id=6479",
+    "credit": "Foto: Kancelář Poslanecké sněmovny (autor u profilového snímku neuveden)",
+    "license": "Podmínky Fotobanky PSP – publicistické užití",
+    "image": "/profily/lucie-safrankova.webp",
+    "retrievalSource": "https://www.bezservitek.cz/politika/osoby/lucie-safrankova",
+    "original": true,
+    "alt": "Oficiální portrét poslankyně Lucie Šafránkové"
+  },
+  "smscr": {
+    "source": "https://www.smscr.cz/media-a-sms-cr/logo-sms-cr/",
+    "credit": "Sdružení místních samospráv ČR",
+    "license": "Oficiální logo zveřejněné v mediálním balíčku SMS ČR",
+    "image": "/profily/smscr.webp",
+    "retrievalSource": "https://www.smscr.cz/e_download.php?file=data%2Fkontakty%2Fsubjekty%2Fpoznamkacs5_1.png&original=barevnost.png",
+    "alt": "Logo Sdružení místních samospráv ČR"
   }
 }

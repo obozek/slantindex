@@ -2195,5 +2195,36 @@
         "url": "https://plus.rozhlas.cz/bez-skrtu-reforma-platu-stala-100-miliard-zni-od-podnikatelu-odbory-jde-o-9639793"
       }
     ]
+  },
+  {
+    "id": "smscr",
+    "name": "Sdružení místních samospráv ČR",
+    "kind": "Spolek obcí a měst",
+    "description": "Sdružení místních samospráv ČR je nevládní a nepolitická organizace, která zastupuje zájmy obcí a měst, připomínkuje legislativu a prosazuje spravedlivé rozdělení veřejných příjmů mezi samosprávy.",
+    "about": "https://www.smscr.cz/o-sms-cr/",
+    "finding": "První místopředseda Tomáš Dubský ve vydání odmítl plošně uloženou povinnost obcí a navrhl podporu, osvětu či dotační program. Text ale neurčuje celkový směr daní, veřejných výdajů ani přerozdělování SMS ČR, proto nevzniká číselné institucionální skóre. Jeho účast se jako u politika počítá podle doložené stranické příslušnosti ke STAN, nikoli podle SMS ČR.",
+    "publication": "https://plus.rozhlas.cz/kastrace-toulavych-kocek-potrebujeme-rychle-reseni-tvrdi-safrankova-z-spd-obce-9639075",
+    "example": {
+      "date": "2026-08-28",
+      "show": "Pro a proti",
+      "topic": "Povinnosti obcí při kastraci toulavých koček",
+      "url": "https://plus.rozhlas.cz/kastrace-toulavych-kocek-potrebujeme-rychle-reseni-tvrdi-safrankova-z-spd-obce-9639075"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-08-28",
+        "reason": "Dubský jménem SMS ČR odmítá bez konzultace uloženou plošnou povinnost obcí a připouští podporu, osvětu nebo dotační program. Z podkladu nelze určit čistý dopad na celkové veřejné výdaje ani obecný postoj sdružení k daním a přerozdělování; číselné skóre by bylo vymyšlené.",
+        "document": "ČRo Plus, Pro a proti – povinnosti obcí při kastraci toulavých koček",
+        "url": "https://plus.rozhlas.cz/kastrace-toulavych-kocek-potrebujeme-rychle-reseni-tvrdi-safrankova-z-spd-obce-9639075"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-08-28",
+        "reason": "Vydání řeší ochranu zvířat, pravomoci a praktické povinnosti samospráv. Nedokládá návrh SMS ČR měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, takže kulturní skóre nevzniká.",
+        "document": "ČRo Plus, Pro a proti – povinnosti obcí při kastraci toulavých koček",
+        "url": "https://plus.rozhlas.cz/kastrace-toulavych-kocek-potrebujeme-rychle-reseni-tvrdi-safrankova-z-spd-obce-9639075"
+      }
+    ]
   }
 ]

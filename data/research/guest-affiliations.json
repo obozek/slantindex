@@ -374,5 +374,29 @@
     "checked": "2026-12-03",
     "source": "https://kzps.cz/organy-kzps-cr/",
     "label": "KZPS ČR – orgány konfederace"
+  },
+  {
+    "guest": "lucie-safrankova",
+    "institution": "spd",
+    "role": "Poslankyně zvolená za SPD a členka poslaneckého klubu SPD",
+    "checked": "2026-12-03",
+    "source": "https://www.psp.cz/sqw/detail.sqw?id=6479",
+    "label": "Poslanecká sněmovna – mandát a politická příslušnost Lucie Šafránkové"
+  },
+  {
+    "guest": "tomas-dubsky",
+    "institution": "stan",
+    "role": "Poslanec za STAN",
+    "checked": "2026-12-03",
+    "source": "https://plus.rozhlas.cz/kastrace-toulavych-kocek-potrebujeme-rychle-reseni-tvrdi-safrankova-z-spd-obce-9639075",
+    "label": "ČRo Plus – představení Tomáše Dubského jako poslance STAN"
+  },
+  {
+    "guest": "tomas-dubsky",
+    "institution": "smscr",
+    "role": "První místopředseda",
+    "checked": "2026-12-03",
+    "source": "https://www.smscr.cz/kontakty/osoba-tomas-dubsky-49.html",
+    "label": "Sdružení místních samospráv ČR – vedení a profil Tomáše Dubského"
   }
 ]

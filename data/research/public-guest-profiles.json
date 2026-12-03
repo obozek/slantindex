@@ -4666,5 +4666,84 @@
         }
       }
     ]
+  },
+  {
+    "id": "lucie-safrankova",
+    "name": "Lucie Šafránková",
+    "description": "Poslankyně SPD a spoluautorka návrhu změn ochrany zvířat. V Pro a proti obhajovala povinnost obcí zajistit a hradit kastrace toulavých koček.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-08-28",
+        "topic": "Povinnosti obcí při kastraci toulavých koček",
+        "url": "https://plus.rozhlas.cz/kastrace-toulavych-kocek-potrebujeme-rychle-reseni-tvrdi-safrankova-z-spd-obce-9639075",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/kastrace-toulavych-kocek-potrebujeme-rychle-reseni-tvrdi-safrankova-z-spd-obce-je",
+        "institution": "spd",
+        "affiliationRole": "Poslankyně",
+        "roleNote": "ČRo uvádí jako hosty spoluautorku návrhu a poslankyni SPD Lucii Šafránkovou a poslance STAN a prvního místopředsedu SMS ČR Tomáše Dubského. Lucie Vopálenská je moderátorka a spolu s redakční značkou esta autorka textu, nikoli hostka. Program dokládá jednu premiéru a tři reprízy. Pro ekonomickou osu se používá doložené osobní skóre Šafránkové, nikoli širší skóre SPD.",
+        "professionalSource": {
+          "label": "Poslanecká sněmovna – mandát Lucie Šafránkové",
+          "url": "https://www.psp.cz/sqw/detail.sqw?id=6479"
+        },
+        "economic": "Šafránková prosazuje, aby obce zajišťovaly a platily kastrace toulavých koček. Jde o její vlastní, omezený návrh vyšších veřejných výdajů v jedné oblasti; použije se schválené osobní skóre +1, nikoli ekonomické skóre SPD −1.",
+        "economicEvidence": {
+          "author": "Lucie Šafránková",
+          "date": "2026-08-28",
+          "locator": "Úvodní odpověď k povinnosti obcí a oddíl k nákladům nečinnosti",
+          "quote": "Pokud nebudeme dělat nic, tak se dostaneme do situace, kdy to bude nákladnější. A to nechceme.",
+          "url": "https://plus.rozhlas.cz/kastrace-toulavych-kocek-potrebujeme-rychle-reseni-tvrdi-safrankova-z-spd-obce-9639075"
+        },
+        "cultural": "Návrh řeší ochranu zvířat a odpovědnost obcí. Text nedokládá Šafránkové návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je účast doloženě mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Lucie Šafránková",
+          "date": "2026-08-28",
+          "locator": "Úvodní odpověď k důvodům kastrací",
+          "quote": "Za mě je to nutné i z hlediska toho, že zvíře, které nemá veterinární ošetření či kvalitní krmivo, se na ulici stává týraným a dále se nekontrolovaně množí.",
+          "url": "https://plus.rozhlas.cz/kastrace-toulavych-kocek-potrebujeme-rychle-reseni-tvrdi-safrankova-z-spd-obce-9639075"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tomas-dubsky",
+    "name": "Tomáš Dubský",
+    "description": "Poslanec STAN, starosta obce Vysočina a první místopředseda Sdružení místních samospráv ČR. V Pro a proti odmítl plošně uloženou povinnost obcí a žádal postupné a konzultované řešení.",
+    "portraitNote": {
+      "text": "SMS ČR zveřejňuje oficiální profesní fotografii Tomáše Dubského, ale podmínky jejího převzetí nejsou doložené. Profil ji proto nepřebírá.",
+      "url": "https://www.smscr.cz/kontakty/osoba-tomas-dubsky-49.html",
+      "label": "Oficiální profil Tomáše Dubského na SMS ČR"
+    },
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-08-28",
+        "topic": "Povinnosti obcí při kastraci toulavých koček",
+        "url": "https://plus.rozhlas.cz/kastrace-toulavych-kocek-potrebujeme-rychle-reseni-tvrdi-safrankova-z-spd-obce-9639075",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/kastrace-toulavych-kocek-potrebujeme-rychle-reseni-tvrdi-safrankova-z-spd-obce-je",
+        "institution": "stan",
+        "affiliationRole": "Poslanec; první místopředseda SMS ČR",
+        "roleNote": "ČRo uvádí Dubského jako poslance STAN ze Sdružení místních samospráv; SMS ČR dokládá funkci prvního místopředsedy. Lucie Šafránková je druhá hostka, Lucie Vopálenská moderátorka a spolu s redakční značkou esta autorka textu. Program dokládá jednu premiéru a tři reprízy. Jeho osobní výhrada k plošné povinnosti sama nestačí na osobní ekonomické skóre, takže se podle metodiky použije tehdy platný posudek STAN.",
+        "professionalSource": {
+          "label": "SMS ČR – profil prvního místopředsedy Tomáše Dubského",
+          "url": "https://www.smscr.cz/kontakty/osoba-tomas-dubsky-49.html"
+        },
+        "economic": "Dubský odmítá bez konzultace uloženou povinnost obcí a navrhuje podporu, osvětu či dotační program. Příspěvek je ekonomicky relevantní, ale neurčuje jeho celkový osobní postoj k daním, výdajům a přerozdělování; pro výpočet proto platí schválené ekonomické skóre STAN +1. To se může lišit od směru jeho jednotlivé námitky a není skórem SMS ČR.",
+        "economicEvidence": {
+          "author": "Tomáš Dubský",
+          "date": "2026-08-28",
+          "locator": "Oddíl Posun postupnými kroky, návrh alternativy k plošné povinnosti",
+          "quote": "Obce to řešit umí. Spíš by to mělo jít cestou podpory, osvěty, případně dotačního programu – ne z důvodu financí, ale aby stát a kraje ukázaly, že to opravdu řešit chtějí.",
+          "url": "https://plus.rozhlas.cz/kastrace-toulavych-kocek-potrebujeme-rychle-reseni-tvrdi-safrankova-z-spd-obce-9639075"
+        },
+        "cultural": "Vydání se týká ochrany zvířat, konzultace se samosprávami a praktického provedení povinnosti. Text nedokládá Dubského ani SMS ČR návrh měnit osobní volbu, rovná práva nebo tradiční pravidla soukromého života, proto je účast doloženě mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Tomáš Dubský",
+          "date": "2026-08-28",
+          "locator": "Závěrečná odpověď k partnerství státu a samospráv",
+          "quote": "Pojďme brát samosprávu jako našeho partnera, ne jako našeho protihráče.",
+          "url": "https://plus.rozhlas.cz/kastrace-toulavych-kocek-potrebujeme-rychle-reseni-tvrdi-safrankova-z-spd-obce-9639075"
+        }
+      }
+    ]
   }
 ]
