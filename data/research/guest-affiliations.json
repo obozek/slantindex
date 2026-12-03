@@ -534,5 +534,29 @@
     "checked": "2026-12-03",
     "source": "https://futureforcesforum.cz/official-guests/detail/11901_uhlik?lang=cs",
     "label": "Future Forces Forum – profesní profil Dušana Uhlíka"
+  },
+  {
+    "guest": "zdenek-vojtisek",
+    "institution": "husitska-teologicka-fakulta-uk",
+    "role": "Docent na Katedře religionistiky Husitské teologické fakulty Univerzity Karlovy",
+    "checked": "2026-12-03",
+    "source": "https://htf.cuni.cz/htf-282.html",
+    "label": "Husitská teologická fakulta UK – odborný profil Zdeňka Vojtíška"
+  },
+  {
+    "guest": "jaroslav-sebek",
+    "institution": "historicky-ustav-av-cr",
+    "role": "Vedoucí vědecký pracovník Oddělení moderních transnacionálních a intelektuálních dějin",
+    "checked": "2026-12-03",
+    "source": "https://www.hiu.cas.cz/seznam-pracovniku/63",
+    "label": "Historický ústav AV ČR – odborný profil Jaroslava Šebka"
+  },
+  {
+    "guest": "martin-fried",
+    "institution": "ob-klinika",
+    "role": "Přednosta OB Kliniky",
+    "checked": "2026-12-03",
+    "source": "https://www.obklinika.cz/chirurgove",
+    "label": "OB Klinika – profesní profil Martina Frieda"
   }
 ]

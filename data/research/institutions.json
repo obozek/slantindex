@@ -2519,5 +2519,98 @@
         "url": "https://plus.rozhlas.cz/hasic-uhlik-odolny-obcan-odolna-spolecnost-odolny-stat-tak-se-zvladaji-krize-ve-9637454"
       }
     ]
+  },
+  {
+    "id": "husitska-teologicka-fakulta-uk",
+    "name": "Husitská teologická fakulta Univerzity Karlovy",
+    "kind": "Veřejná vysoká škola – fakulta",
+    "description": "Husitská teologická fakulta je součástí Univerzity Karlovy. Na její Katedře religionistiky působí Zdeněk Vojtíšek.",
+    "about": "https://htf.cuni.cz/htf-282.html",
+    "finding": "Oficiální fakultní profil potvrzuje Vojtíškovu příslušnost ke Katedře religionistiky. ČRo jej ale uvádí pouze jako religionistu, nikoli jako zástupce fakulty, a text nedokládá schválené stanovisko HTF UK; osobní analýza se proto na instituci nepřenáší. Logo nezveřejňujeme, protože dohledaný zdroj nedokládá licenci k jeho převzetí.",
+    "publication": "https://plus.rozhlas.cz/instituce-dalajlamy-nebo-debata-o-vztahu-lefebvristu-s-vatikanem-poslouchejte-9638103",
+    "example": {
+      "date": "2026-08-23",
+      "show": "Vertikála",
+      "topic": "Vztah Kněžského bratrstva svatého Pia X. k Vatikánu",
+      "url": "https://plus.rozhlas.cz/instituce-dalajlamy-nebo-debata-o-vztahu-lefebvristu-s-vatikanem-poslouchejte-9638103"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-08-23",
+        "reason": "Vydání analyzuje konflikt náboženského bratrstva s Vatikánem. Nedokládá návrh HTF UK měnit celkovou daňovou zátěž, veřejné výdaje nebo přerozdělování, proto ekonomické skóre instituce nevzniká.",
+        "document": "ČRo Plus, Vertikála – vztah lefébvristů a Vatikánu",
+        "url": "https://plus.rozhlas.cz/instituce-dalajlamy-nebo-debata-o-vztahu-lefebvristu-s-vatikanem-poslouchejte-9638103"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-08-23",
+        "reason": "Vojtíšek popisuje konzervativní náboženský proud, ale text nedokládá návrh fakulty měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života. Kulturní skóre instituce nevzniká.",
+        "document": "ČRo Plus, Vertikála – vztah lefébvristů a Vatikánu",
+        "url": "https://plus.rozhlas.cz/instituce-dalajlamy-nebo-debata-o-vztahu-lefebvristu-s-vatikanem-poslouchejte-9638103"
+      }
+    ]
+  },
+  {
+    "id": "historicky-ustav-av-cr",
+    "name": "Historický ústav Akademie věd ČR",
+    "kind": "Veřejná výzkumná instituce",
+    "description": "Historický ústav AV ČR uskutečňuje základní výzkum českých, československých a obecných dějin. Jaroslav Šebek v něm působí jako vedoucí vědecký pracovník.",
+    "about": "https://www.hiu.cas.cz/o-nas",
+    "finding": "Oficiální profil potvrzuje Šebkovo zaměstnání a odborné zaměření na politické, sociální a církevní dějiny. ČRo jej uvádí jako historika, nikoli jako zástupce ústavu, a jeho popis současného katolicismu není schváleným institucionálním stanoviskem. Logo nezveřejňujeme: ústav sice nabízí soubory ke stažení, ale dohledaná stránka neuvádí podmínky dalšího užití.",
+    "publication": "https://plus.rozhlas.cz/instituce-dalajlamy-nebo-debata-o-vztahu-lefebvristu-s-vatikanem-poslouchejte-9638103",
+    "example": {
+      "date": "2026-08-23",
+      "show": "Vertikála",
+      "topic": "Vztah Kněžského bratrstva svatého Pia X. k Vatikánu",
+      "url": "https://plus.rozhlas.cz/instituce-dalajlamy-nebo-debata-o-vztahu-lefebvristu-s-vatikanem-poslouchejte-9638103"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-08-23",
+        "reason": "Šebek analyzuje vliv konzervativních proudů v katolicismu. Text nedokládá návrh Historického ústavu měnit daně, veřejné výdaje nebo přerozdělování, proto ekonomické skóre instituce nevzniká.",
+        "document": "ČRo Plus, Vertikála – vztah lefébvristů a Vatikánu",
+        "url": "https://plus.rozhlas.cz/instituce-dalajlamy-nebo-debata-o-vztahu-lefebvristu-s-vatikanem-poslouchejte-9638103"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-08-23",
+        "reason": "Šebkova historická analýza není návrhem ústavu měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života. Kulturní skóre instituce nevzniká.",
+        "document": "ČRo Plus, Vertikála – vztah lefébvristů a Vatikánu",
+        "url": "https://plus.rozhlas.cz/instituce-dalajlamy-nebo-debata-o-vztahu-lefebvristu-s-vatikanem-poslouchejte-9638103"
+      }
+    ]
+  },
+  {
+    "id": "ob-klinika",
+    "name": "OB Klinika",
+    "kind": "Soukromé zdravotnické zařízení",
+    "description": "OB Klinika je pražské pracoviště zaměřené na léčbu obezity a souvisejících onemocnění. Martin Fried je jejím přednostou a věnuje se bariatrické chirurgii.",
+    "about": "https://www.obklinika.cz/chirurgove",
+    "finding": "Oficiální stránka potvrzuje, že Martin Fried je od roku 2009 přednostou OB Kliniky. ČRo jej však uvádí jako chirurga a odborníka na léčbu obezity, nikoli jako mluvčího kliniky; zdravotní doporučení se proto nepřenáší na institucionální skóre. Logo nezveřejňujeme, protože dohledaná stránka neuvádí licenci k jeho převzetí.",
+    "publication": "https://plus.rozhlas.cz/jednodenni-pust-cloveku-prospeje-doporucuje-expert-na-lecbu-obezity-fried-a-9582164",
+    "example": {
+      "date": "2026-08-23",
+      "show": "Leonardo Plus",
+      "topic": "Jednodenní půst a léčba obezity",
+      "url": "https://plus.rozhlas.cz/jednodenni-pust-cloveku-prospeje-doporucuje-expert-na-lecbu-obezity-fried-a-9582164"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-08-23",
+        "reason": "Vydání se věnuje medicínským účinkům půstu, léků a bariatrické léčby. Nedokládá návrh OB Kliniky měnit daně, veřejné výdaje nebo přerozdělování, proto ekonomické skóre instituce nevzniká.",
+        "document": "ČRo Plus, Leonardo Plus – jednodenní půst a léčba obezity",
+        "url": "https://plus.rozhlas.cz/jednodenni-pust-cloveku-prospeje-doporucuje-expert-na-lecbu-obezity-fried-a-9582164"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-08-23",
+        "reason": "Zdravotní doporučení nedokládá stanovisko kliniky k osobní volbě, rovným právům ani tradičním pravidlům soukromého života. Kulturní skóre instituce nevzniká.",
+        "document": "ČRo Plus, Leonardo Plus – jednodenní půst a léčba obezity",
+        "url": "https://plus.rozhlas.cz/jednodenni-pust-cloveku-prospeje-doporucuje-expert-na-lecbu-obezity-fried-a-9582164"
+      }
+    ]
   }
 ]

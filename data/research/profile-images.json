@@ -758,5 +758,23 @@
     "retrievalSource": "https://hzscr.gov.cz/images/hzscrrgbsmall?disposition=attachment",
     "original": true,
     "alt": "Znak Hasičského záchranného sboru České republiky"
+  },
+  "zdenek-vojtisek": {
+    "source": "https://commons.wikimedia.org/wiki/File:Religionista_Zden%C4%9Bk_Vojt%C3%AD%C5%A1ek.jpg",
+    "credit": "The Epoch Times ČR (Velká Epocha)",
+    "license": "CC BY-SA 3.0",
+    "image": "/profily/zdenek-vojtisek.jpg",
+    "retrievalSource": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Religionista_Zden%C4%9Bk_Vojt%C3%AD%C5%A1ek.jpg",
+    "original": true,
+    "alt": "Portrét religionisty Zdeňka Vojtíška"
+  },
+  "jaroslav-sebek": {
+    "source": "https://commons.wikimedia.org/wiki/File:Jaroslav_Sebek_portrait_(2022).jpg",
+    "credit": "Jana Plavec, Divize vnějších vztahů SSČ AV ČR",
+    "license": "CC BY-SA 3.0",
+    "image": "/profily/jaroslav-sebek.jpg",
+    "retrievalSource": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Jaroslav_Sebek_portrait_(2022).jpg",
+    "original": true,
+    "alt": "Portrét historika Jaroslava Šebka"
   }
 }

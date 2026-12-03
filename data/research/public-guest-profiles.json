@@ -5247,5 +5247,121 @@
         }
       }
     ]
+  },
+  {
+    "id": "zdenek-vojtisek",
+    "name": "Zdeněk Vojtíšek",
+    "description": "Religionista a docent na Husitské teologické fakultě Univerzity Karlovy. Ve Vertikále analyzoval postavení Kněžského bratrstva svatého Pia X. a jeho konflikt s Vatikánem.",
+    "appearances": [
+      {
+        "show": "Vertikála",
+        "date": "2026-08-23",
+        "topic": "Vztah Kněžského bratrstva svatého Pia X. k Vatikánu",
+        "url": "https://plus.rozhlas.cz/instituce-dalajlamy-nebo-debata-o-vztahu-lefebvristu-s-vatikanem-poslouchejte-9638103",
+        "archiveUrl": "https://www.mujrozhlas.cz/vertikala/proc-se-vztah-lefebvristu-k-vatikanu-dostal-do-slepe-ulicky-debatuji-historik",
+        "institution": "husitska-teologicka-fakulta-uk",
+        "affiliationRole": "Docent na Katedře religionistiky Husitské teologické fakulty Univerzity Karlovy",
+        "roleNote": "ČRo uvádí Zdeňka Vojtíška jako religionistu a Jaroslava Šebka jako historika; oba jsou hosté debaty. Eva Hůlková je moderátorka a spolu s Naděždou Hávovou autorka společného textu, nikoli hostka. Program dokládá jednu premiéru a jednu reprízu. Profesní příslušnost k HTF UK potvrzuje fakultní profil, ČRo jej ale nepředstavuje jako zástupce fakulty a žádné skóre se na ni nepřenáší.",
+        "professionalSource": {
+          "label": "Husitská teologická fakulta UK – odborný profil Zdeňka Vojtíška",
+          "url": "https://htf.cuni.cz/htf-282.html"
+        },
+        "economic": "Vojtíšek popisuje růstový potenciál náboženského bratrstva a nespokojenost části věřících se současným světem. Text nedokládá jeho ani fakultní návrh měnit celkovou daňovou zátěž, veřejné výdaje nebo přerozdělování, proto je příspěvek doloženě mimo ekonomickou osu.",
+        "economicEvidence": {
+          "author": "Zdeněk Vojtíšek",
+          "date": "2026-08-23",
+          "locator": "Oddíl Exkomunikace lefébvristů",
+          "quote": "Bratrstvo má silný růstový potenciál.",
+          "url": "https://plus.rozhlas.cz/instituce-dalajlamy-nebo-debata-o-vztahu-lefebvristu-s-vatikanem-poslouchejte-9638103"
+        },
+        "cultural": "Vojtíšek analyticky popisuje konzervativní náboženský proud a jeho možný růst. V textu neprosazuje změnu osobní volby, rovných práv ani závazných pravidel soukromého života, proto je příspěvek doloženě mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Zdeněk Vojtíšek",
+          "date": "2026-08-23",
+          "locator": "Oddíl Exkomunikace lefébvristů",
+          "quote": "Konzervativní křídlo v širším smyslu se otřese, ale vzestupu lefébvristů to nezabrání.",
+          "url": "https://plus.rozhlas.cz/instituce-dalajlamy-nebo-debata-o-vztahu-lefebvristu-s-vatikanem-poslouchejte-9638103"
+        }
+      }
+    ]
+  },
+  {
+    "id": "jaroslav-sebek",
+    "name": "Jaroslav Šebek",
+    "description": "Historik Historického ústavu Akademie věd ČR zaměřený mimo jiné na politické a církevní dějiny. Ve Vertikále analyzoval postavení lefébvristů a konzervativních proudů v katolicismu.",
+    "appearances": [
+      {
+        "show": "Vertikála",
+        "date": "2026-08-23",
+        "topic": "Vztah Kněžského bratrstva svatého Pia X. k Vatikánu",
+        "url": "https://plus.rozhlas.cz/instituce-dalajlamy-nebo-debata-o-vztahu-lefebvristu-s-vatikanem-poslouchejte-9638103",
+        "archiveUrl": "https://www.mujrozhlas.cz/vertikala/proc-se-vztah-lefebvristu-k-vatikanu-dostal-do-slepe-ulicky-debatuji-historik",
+        "institution": "historicky-ustav-av-cr",
+        "affiliationRole": "Vedoucí vědecký pracovník Historického ústavu AV ČR",
+        "roleNote": "ČRo uvádí Jaroslava Šebka jako historika a Zdeňka Vojtíška jako religionistu; oba jsou hosté debaty. Eva Hůlková je moderátorka a spolu s Naděždou Hávovou autorka společného textu, nikoli hostka. Program dokládá jednu premiéru a jednu reprízu. Pracovní poměr k Historickému ústavu AV ČR potvrzuje oficiální profil, ČRo jej ale nepředstavuje jako zástupce ústavu a žádné skóre se na něj nepřenáší.",
+        "professionalSource": {
+          "label": "Historický ústav AV ČR – odborný profil Jaroslava Šebka",
+          "url": "https://www.hiu.cas.cz/seznam-pracovniku/63"
+        },
+        "economic": "Šebek popisuje vliv a sílu konzervativních proudů v katolicismu. Text nedokládá jeho ani institucionální návrh měnit celkovou daňovou zátěž, veřejné výdaje nebo přerozdělování, proto je příspěvek doloženě mimo ekonomickou osu.",
+        "economicEvidence": {
+          "author": "Jaroslav Šebek",
+          "date": "2026-08-23",
+          "locator": "Oddíl Exkomunikace lefébvristů",
+          "quote": "Bratrstvo sv. Pia X. není sice početné, ale z hlediska vlivu je namístě opatrnost.",
+          "url": "https://plus.rozhlas.cz/instituce-dalajlamy-nebo-debata-o-vztahu-lefebvristu-s-vatikanem-poslouchejte-9638103"
+        },
+        "cultural": "Šebek konstatuje renesanci konzervativních principů v současném katolicismu. Jde o historickou analýzu, nikoli návrh měnit osobní volbu, rovná práva nebo závazná pravidla soukromého života; příspěvek je proto doloženě mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Jaroslav Šebek",
+          "date": "2026-08-23",
+          "locator": "Oddíl Exkomunikace lefébvristů",
+          "quote": "Současný katolicismus prožívá renesanci konzervativních principů.",
+          "url": "https://plus.rozhlas.cz/instituce-dalajlamy-nebo-debata-o-vztahu-lefebvristu-s-vatikanem-poslouchejte-9638103"
+        }
+      }
+    ]
+  },
+  {
+    "id": "martin-fried",
+    "name": "Martin Fried",
+    "description": "Chirurg a odborník na bariatrickou léčbu, přednosta OB Kliniky. V repríze Leonarda Plus vysvětloval zdravotní účinky jednodenního půstu a možnosti léčby obezity.",
+    "portraitNote": {
+      "text": "ČRo zveřejnil fotografii Kateřiny Cibulkové, ale dohledaná stránka nedokládá oprávnění k jejímu převzetí. Profil proto portrét nezveřejňuje.",
+      "url": "https://plus.rozhlas.cz/jednodenni-pust-cloveku-prospeje-doporucuje-expert-na-lecbu-obezity-fried-a-9582164",
+      "label": "ČRo Plus – Leonardo Plus s Martinem Friedem"
+    },
+    "appearances": [
+      {
+        "show": "Leonardo Plus",
+        "date": "2026-08-23",
+        "topic": "Jednodenní půst a léčba obezity",
+        "url": "https://plus.rozhlas.cz/jednodenni-pust-cloveku-prospeje-doporucuje-expert-na-lecbu-obezity-fried-a-9582164",
+        "archiveUrl": "https://www.mujrozhlas.cz/leonardo-plus/jednodenni-pust-cloveku-prospeje-doporucuje-expert-na-lecbu-obezity-fried-chvali-i",
+        "institution": "ob-klinika",
+        "affiliationRole": "Přednosta OB Kliniky",
+        "roleNote": "ČRo uvádí Martina Frieda jako jediného hosta, chirurga a odborníka na léčbu obezity. Martina Mašková je moderátorka a spolu s redakční značkou jud autorka textu, nikoli hostka. Článek je datován 14. prosince 2025 a srpnový program dokládá tři reprízy tohoto vydání; žádná z nich není vedena jako nová premiéra. Profesní příslušnost k OB Klinice potvrzuje její oficiální profil, vydání ale nedokládá institucionální stanovisko.",
+        "professionalSource": {
+          "label": "OB Klinika – profesní profil Martina Frieda",
+          "url": "https://www.obklinika.cz/chirurgove"
+        },
+        "economic": "Fried vysvětluje zdravotní účinky půstu, léků a bariatrické léčby. Text nedokládá jeho ani klinický návrh měnit celkovou daňovou zátěž, veřejné výdaje nebo přerozdělování, proto je příspěvek doloženě mimo ekonomickou osu.",
+        "economicEvidence": {
+          "author": "Martin Fried",
+          "date": "2025-12-14",
+          "locator": "Úvodní doporučení jednodenního půstu",
+          "quote": "Jednodenní půsty jsou pro zdravého člověka bez rizika a lze je podstoupit vcelku snadno.",
+          "url": "https://plus.rozhlas.cz/jednodenni-pust-cloveku-prospeje-doporucuje-expert-na-lecbu-obezity-fried-a-9582164"
+        },
+        "cultural": "Rozhovor se omezuje na medicínu, stravovací návyky a léčbu obezity. Nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je příspěvek doloženě mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Martin Fried",
+          "date": "2025-12-14",
+          "locator": "Úvodní doporučení jednodenního půstu",
+          "quote": "Vícedenní půsty bych ale doporučoval jen pod lékařským dohledem nebo na lékařské doporučení.",
+          "url": "https://plus.rozhlas.cz/jednodenni-pust-cloveku-prospeje-doporucuje-expert-na-lecbu-obezity-fried-a-9582164"
+        }
+      }
+    ]
   }
 ]

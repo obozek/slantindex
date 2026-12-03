@@ -707,5 +707,23 @@
       "ert"
     ],
     "bylineSource": "https://www.irozhlas.cz/zpravy-domov/zvladani-krizi-hasic-uhlik_2608221852_elev"
+  },
+  "https://plus.rozhlas.cz/instituce-dalajlamy-nebo-debata-o-vztahu-lefebvristu-s-vatikanem-poslouchejte-9638103": {
+    "presenter": "Eva Hůlková",
+    "presenterSource": "https://plus.rozhlas.cz/instituce-dalajlamy-nebo-debata-o-vztahu-lefebvristu-s-vatikanem-poslouchejte-9638103",
+    "byline": [
+      "Naděžda Hávová",
+      "Eva Hůlková"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/instituce-dalajlamy-nebo-debata-o-vztahu-lefebvristu-s-vatikanem-poslouchejte-9638103"
+  },
+  "https://plus.rozhlas.cz/jednodenni-pust-cloveku-prospeje-doporucuje-expert-na-lecbu-obezity-fried-a-9582164": {
+    "presenter": "Martina Mašková",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2025/12/14/plus.json",
+    "byline": [
+      "Martina Mašková",
+      "jud"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/jednodenni-pust-cloveku-prospeje-doporucuje-expert-na-lecbu-obezity-fried-a-9582164"
   }
 }

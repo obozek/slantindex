@@ -2746,6 +2746,78 @@ class ResearchWindowTests(unittest.TestCase):
         self.assertTrue((ROOT / "site/public" /
                          images["hasicsky-zachranny-sbor-cr"]["image"].lstrip("/")).is_file())
 
+    def test_august_religion_and_medicine_publish_text_guests_and_exclusions(self):
+        source = ROOT / "data/research"
+        episodes = json.loads((source / "broadcasts" /
+                               "2026-08-23.json").read_text())
+        vertikala, leonardo = episodes
+        self.assertEqual([item["name"] for item in vertikala["guestCredits"]],
+                         ["Zdeněk Vojtíšek", "Jaroslav Šebek"])
+        self.assertEqual([(slot["id"], slot["repeat"])
+                          for slot in vertikala["slots"]], [
+            (21200199, False), (21200263, True),
+        ])
+        self.assertEqual([item["name"] for item in leonardo["guestCredits"]],
+                         ["Martin Fried"])
+        self.assertTrue(all(slot["repeat"] for slot in leonardo["slots"]))
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        recordings = {vertikala["source"], leonardo["source"]}
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] in recordings]
+        self.assertEqual({(item["person"], item["axis"], item["status"],
+                           item["assessment"]) for item in decisions}, {
+            ("Zdeněk Vojtíšek", "economic", "excluded", None),
+            ("Zdeněk Vojtíšek", "cultural", "excluded", None),
+            ("Jaroslav Šebek", "economic", "excluded", None),
+            ("Jaroslav Šebek", "cultural", "excluded", None),
+            ("Martin Fried", "economic", "excluded", None),
+            ("Martin Fried", "cultural", "excluded", None),
+        })
+        vertikala_decisions = [item for item in decisions
+                               if item["recording"] == vertikala["source"]]
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in vertikala_decisions}, {("equal-share", 2)})
+        fried_decisions = [item for item in decisions
+                           if item["person"] == "Martin Fried"]
+        self.assertTrue(all("creditMethod" not in item and
+                            "participantCount" not in item
+                            for item in fried_decisions))
+
+        profiles = {item["id"]: item for item in
+                    json.loads((source / "public-guest-profiles.json").read_text())}
+        self.assertIn("jednu premiéru a jednu reprízu",
+                      profiles["zdenek-vojtisek"]["appearances"][0]["roleNote"])
+        self.assertIn("tři reprízy",
+                      profiles["martin-fried"]["appearances"][0]["roleNote"])
+        self.assertIn("oprávnění",
+                      profiles["martin-fried"]["portraitNote"]["text"])
+
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        pairs = {(item["guest"], item["institution"]) for item in affiliations}
+        self.assertTrue({
+            ("zdenek-vojtisek", "husitska-teologicka-fakulta-uk"),
+            ("jaroslav-sebek", "historicky-ustav-av-cr"),
+            ("martin-fried", "ob-klinika"),
+        }.issubset(pairs))
+        institutions = {item["id"]: item for item in
+                        json.loads((source / "institutions.json").read_text())}
+        for institution_id in ("husitska-teologicka-fakulta-uk",
+                               "historicky-ustav-av-cr", "ob-klinika"):
+            self.assertIn("Logo nezveřejňujeme",
+                          institutions[institution_id]["finding"])
+
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        self.assertEqual(credits[vertikala["creditSource"]]["presenter"],
+                         "Eva Hůlková")
+        self.assertEqual(credits[leonardo["creditSource"]]["presenter"],
+                         "Martina Mašková")
+        images = json.loads((source / "profile-images.json").read_text())
+        for profile_id in ("zdenek-vojtisek", "jaroslav-sebek"):
+            self.assertEqual(images[profile_id]["license"], "CC BY-SA 3.0")
+            self.assertTrue((ROOT / "site/public" /
+                             images[profile_id]["image"].lstrip("/")).is_file())
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.

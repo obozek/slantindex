@@ -1,0 +1,68 @@
+[
+  {
+    "show": "Vertikála",
+    "date": "2026-08-23",
+    "topic": "Vztah Kněžského bratrstva svatého Pia X. k Vatikánu",
+    "source": "https://www.mujrozhlas.cz/vertikala/proc-se-vztah-lefebvristu-k-vatikanu-dostal-do-slepe-ulicky-debatuji-historik",
+    "organizations": [],
+    "creditSource": "https://plus.rozhlas.cz/instituce-dalajlamy-nebo-debata-o-vztahu-lefebvristu-s-vatikanem-poslouchejte-9638103",
+    "guestCredits": [
+      {
+        "name": "Zdeněk Vojtíšek",
+        "capacity": "religionista"
+      },
+      {
+        "name": "Jaroslav Šebek",
+        "capacity": "historik"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21200199,
+        "start": "2026-08-23T08:33:34+02:00",
+        "end": "2026-08-23T08:59:23+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21200263,
+        "start": "2026-08-24T01:33:31+02:00",
+        "end": "2026-08-24T01:59:20+02:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Leonardo Plus",
+    "date": "2026-08-23",
+    "topic": "Jednodenní půst a léčba obezity",
+    "source": "https://www.mujrozhlas.cz/leonardo-plus/jednodenni-pust-cloveku-prospeje-doporucuje-expert-na-lecbu-obezity-fried-chvali-i",
+    "organizations": [],
+    "creditSource": "https://plus.rozhlas.cz/jednodenni-pust-cloveku-prospeje-doporucuje-expert-na-lecbu-obezity-fried-a-9582164",
+    "guestCredits": [
+      {
+        "name": "Martin Fried",
+        "capacity": "chirurg a odborník na léčbu obezity"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21200205,
+        "start": "2026-08-23T10:05:53+02:00",
+        "end": "2026-08-23T10:28:28+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21200247,
+        "start": "2026-08-23T21:06:02+02:00",
+        "end": "2026-08-23T21:28:37+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21200269,
+        "start": "2026-08-24T03:05:17+02:00",
+        "end": "2026-08-24T03:27:52+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]
