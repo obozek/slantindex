@@ -1280,6 +1280,103 @@ class ResearchWindowTests(unittest.TestCase):
         self.assertEqual(summary["axes"]["cultural"]["time"]["bins"][1], 600)
         self.assertEqual(summary["axes"]["cultural"]["time"]["coverage"], 1)
 
+    def test_september_budget_panel_scores_two_personal_positions_and_keeps_uncertainty(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/chyba-systemu/"
+                     "bittner-ridime-stat-jako-jzd-hlavne-jadro-zbrane-dalnice-"
+                     "stat-ma-ale-pecovat-o")
+        episode = json.loads((source / "broadcasts" / "2026-09-19.json").read_text())[0]
+        self.assertEqual((episode["date"], episode["organizations"]),
+                         ("2026-09-19", []))
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]],
+                         [(21258161, False), (21258268, True)])
+        self.assertEqual([item["name"] for item in episode["guestCredits"]], [
+            "Apolena Rychlíková", "David Klimeš", "Jan Bittner",
+        ])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        assessments = {item["id"]: item for item in reviewed["assessments"]}
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] == recording]
+        self.assertEqual(len(decisions), 6)
+        self.assertEqual({(item["person"], item["axis"], item["status"],
+                           item["assessment"]) for item in decisions}, {
+            ("Apolena Rychlíková", "economic", "relevant",
+             "apolena-rychlikova-economic-2026"),
+            ("Apolena Rychlíková", "cultural", "excluded", None),
+            ("David Klimeš", "economic", "relevant",
+             "david-klimes-economic-insufficient-2026"),
+            ("David Klimeš", "cultural", "excluded", None),
+            ("Jan Bittner", "economic", "relevant", "jan-bittner-economic-2026"),
+            ("Jan Bittner", "cultural", "excluded", None),
+        })
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in decisions}, {("equal-share", 3)})
+        self.assertTrue(all(item["capacity"] == "independent" and
+                            item["organization"] is None for item in decisions))
+        self.assertEqual((assessments["apolena-rychlikova-economic-2026"]["status"],
+                          assessments["apolena-rychlikova-economic-2026"]["score"]),
+                         ("scored", 1))
+        self.assertEqual((assessments["jan-bittner-economic-2026"]["status"],
+                          assessments["jan-bittner-economic-2026"]["score"]),
+                         ("scored", 1))
+        self.assertEqual((assessments["david-klimes-economic-insufficient-2026"]
+                          ["status"],
+                          assessments["david-klimes-economic-insufficient-2026"]
+                          ["score"]), ("insufficient", None))
+
+        profiles = {item["id"]: item for item in
+                    json.loads((source / "public-guest-profiles.json").read_text())}
+        for key in ("apolena-rychlikova", "david-klimes", "jan-bittner"):
+            appearance = next(item for item in profiles[key]["appearances"]
+                              if item.get("archiveUrl") == recording)
+            self.assertIn("institucion", appearance["roleNote"])
+        self.assertIn("doloženou licencí", profiles["jan-bittner"]["portraitNote"]["text"])
+
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        self.assertEqual({(item["guest"], item["institution"])
+                          for item in affiliations if item["guest"] in {
+                              "apolena-rychlikova", "david-klimes", "jan-bittner"}}, {
+            ("apolena-rychlikova", "page-not-found"),
+            ("david-klimes", "univerzita-karlova"),
+            ("jan-bittner", "vysoka-skola-ekonomicka-v-praze"),
+        })
+        institutions = {item["id"]: item for item in
+                        json.loads((source / "institutions.json").read_text())}
+        page_not_found = institutions["page-not-found"]
+        self.assertEqual({item["axis"] for item in page_not_found["axisNotes"]},
+                         {"economic", "cultural"})
+        self.assertIn("Logo se nezveřejňuje", page_not_found["finding"])
+
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        self.assertEqual(credits[episode["creditSource"]]["presenter"], "Jan Pokorný")
+        self.assertEqual(credits[episode["creditSource"]]["byline"],
+                         ["Jan Pokorný", "ert"])
+        images = json.loads((source / "profile-images.json").read_text())
+        self.assertEqual(images["apolena-rychlikova"]["license"], "CC BY-SA 4.0")
+        self.assertTrue((ROOT / "site/public" /
+                         images["apolena-rychlikova"]["image"].lstrip("/")).is_file())
+        self.assertNotIn("jan-bittner", images)
+
+        audit = {
+            "minutes": 30,
+            "approved": {axis: {} for axis in ("economic", "cultural")},
+        }
+        summary = {"axes": {axis: {"time": {}}
+                            for axis in ("economic", "cultural")}}
+        reviewed_window(source, audit, [episode], [{
+            "recording": recording,
+            "slotId": 21258161,
+            "externalGuests": 3,
+            "minutes": 30,
+        }], summary, True)
+        self.assertEqual(summary["axes"]["economic"]["time"]["bins"][1], 1200)
+        self.assertEqual(summary["axes"]["economic"]["time"]["missing"],
+                         {"insufficient": 600})
+        self.assertAlmostEqual(float(summary["axes"]["economic"]["time"]["coverage"]),
+                               2 / 3)
+        self.assertEqual(summary["axes"]["cultural"]["time"]["excluded"], 1800)
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.

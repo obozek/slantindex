@@ -1924,5 +1924,36 @@
         "url": "https://register-of-charities.charitycommission.gov.uk/en/charity-search?_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_objectiveId=A15860290&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_mvcRenderCommandName=%2Ffull-print&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=5101827&p_p_cacheability=cacheLevelPage&p_p_id=uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=%2Faccounts-resource&p_p_state=maximized#page=4"
       }
     ]
+  },
+  {
+    "id": "page-not-found",
+    "name": "Page Not Found",
+    "kind": "Česká mediální platforma",
+    "description": "Čtenářsky financované médium zaměřené na původní, komplexní a multimediální novinářský obsah. Tiráž uvádí Apolenu Rychlíkovou jako spolumajitelku vydavatelství a jednu ze dvou šéfredaktorů.",
+    "about": "https://pagenotfound.cz/tiraz",
+    "finding": "Tiráž dokládá vedení a vlastnickou vazbu Apoleny Rychlíkové. Ve vysílání Chyby systému ale vystupovala osobně, ne jako mluvčí média, takže se její ekonomické skóre na Page Not Found nepřenáší. Veřejný popis média neurčuje celkový směr daní, přerozdělování, osobních svobod ani rodinného práva; institucionální skóre proto na obou osách chybí. Logo se nezveřejňuje, dokud nebude doložena licence k jeho dalšímu užití.",
+    "publication": "https://pagenotfound.cz/tiraz",
+    "example": {
+      "date": "2026-09-19",
+      "show": "Chyba systému",
+      "topic": "Státní rozpočet, investice a sociální škrty",
+      "url": "https://plus.rozhlas.cz/bittner-ridime-stat-jako-jzd-hlavne-jadro-zbrane-dalnice-stat-ma-ale-pecovat-o-9643620"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-09-18",
+        "reason": "Rychlíková ve vydání kritizuje škrty a mluví jako samostatná hostka. ČRo ji označuje profesní funkcí, nikoli jako institucionální mluvčí. Tiráž a veřejný popis Page Not Found nedokládají návrh celkového směru daní, veřejných výdajů ani přerozdělování, proto ekonomické skóre média chybí.",
+        "document": "ČRo Plus – obsazení Chyby systému a Page Not Found – tiráž",
+        "url": "https://plus.rozhlas.cz/bittner-ridime-stat-jako-jzd-hlavne-jadro-zbrane-dalnice-stat-ma-ale-pecovat-o-9643620"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-09-18",
+        "reason": "Doložené vydání řeší rozpočet a investice a Rychlíková v něm Page Not Found nezastupuje. Tiráž ani popis média neobsahují institucionální návrh k osobním svobodám, rovným právům nebo tradičním pravidlům soukromého života, proto kulturní skóre chybí.",
+        "document": "ČRo Plus – text vydání o státním rozpočtu a Page Not Found – tiráž",
+        "url": "https://plus.rozhlas.cz/bittner-ridime-stat-jako-jzd-hlavne-jadro-zbrane-dalnice-stat-ma-ale-pecovat-o-9643620"
+      }
+    ]
   }
 ]

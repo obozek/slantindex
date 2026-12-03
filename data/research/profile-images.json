@@ -507,5 +507,12 @@
     "license": "CC BY-SA 4.0",
     "image": "/profily/petr-torak.webp",
     "alt": "Petr Torák v roce 2020"
+  },
+  "apolena-rychlikova": {
+    "source": "https://commons.wikimedia.org/wiki/File:Apolena_Rychl%C3%ADkov%C3%A1_(2023)_II.jpg",
+    "credit": "Jindřich Nosek (NoJin)",
+    "license": "CC BY-SA 4.0",
+    "image": "/profily/apolena-rychlikova.webp",
+    "alt": "Apolena Rychlíková v roce 2023"
   }
 }

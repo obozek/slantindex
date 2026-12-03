@@ -158,5 +158,29 @@
     "checked": "2026-12-03",
     "source": "https://www.compas.org.uk/meet-the-team/",
     "label": "COMPAS Charity – vedení organizace"
+  },
+  {
+    "guest": "apolena-rychlikova",
+    "institution": "page-not-found",
+    "role": "Šéfredaktorka",
+    "checked": "2026-12-03",
+    "source": "https://pagenotfound.cz/tiraz",
+    "label": "Page Not Found – tiráž"
+  },
+  {
+    "guest": "david-klimes",
+    "institution": "univerzita-karlova",
+    "role": "Vysokoškolský pedagog",
+    "checked": "2026-12-03",
+    "source": "https://davidklimes.cz/o-mne",
+    "label": "Profesní životopis Davida Klimeše"
+  },
+  {
+    "guest": "jan-bittner",
+    "institution": "vysoka-skola-ekonomicka-v-praze",
+    "role": "Odborný asistent na Katedře manažerské ekonomie",
+    "checked": "2026-12-03",
+    "source": "https://fph.vse.cz/aktuality/novy-dil-podcastu-ze-zivota-fph-s-janem-bittnerem/",
+    "label": "Fakulta podnikohospodářská VŠE – profesní profil"
   }
 ]

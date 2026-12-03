@@ -379,7 +379,7 @@
   {
     "id": "david-klimes",
     "name": "David Klimeš",
-    "description": "Komentátor a vysokoškolský pedagog. V Interview Plus hodnotil cestu české vlády do Izraele a roli opozice v české politice.",
+    "description": "Komentátor a vysokoškolský pedagog. V Interview Plus hodnotil českou zahraniční politiku a v Chybě systému rozebíral státní rozpočet, daně a mandatorní výdaje.",
     "appearances": [
       {
         "date": "2026-11-18",
@@ -395,6 +395,36 @@
         },
         "economic": "Klimeš upozornil, že podle schválené koncepce nebudou armádě do roku 2030 stačit peníze ani na některé její závazky. Z textu nelze určit, jak by potřebné výdaje financoval.",
         "cultural": "V parlamentní demokracii považuje za problém, když kritiku vlády nese hlavně občanská společnost a parlamentní opozice se málo ozývá. K právní úpravě protestů se v textu nevyjádřil."
+      },
+      {
+        "date": "2026-09-19",
+        "show": "Chyba systému",
+        "url": "https://plus.rozhlas.cz/bittner-ridime-stat-jako-jzd-hlavne-jadro-zbrane-dalnice-stat-ma-ale-pecovat-o-9643620",
+        "archiveUrl": "https://www.mujrozhlas.cz/chyba-systemu/bittner-ridime-stat-jako-jzd-hlavne-jadro-zbrane-dalnice-stat-ma-ale-pecovat-o",
+        "topic": "Státní rozpočet, daně, investice a mandatorní výdaje",
+        "institution": "univerzita-karlova",
+        "affiliationRole": "Vysokoškolský pedagog",
+        "roleNote": "ČRo uvádí Davida Klimeše jako jednoho ze tří hostů; Apolena Rychlíková a Jan Bittner jsou další hosté, Jan Pokorný moderátor a spoluautor textu a ert druhý autor. Klimeš vystupuje jako komentátor, nikoli jako mluvčí Univerzity Karlovy, takže se institucionální stanoviska školy nepoužijí. Program dokládá premiéru a jednu reprízu.",
+        "professionalSource": {
+          "label": "Profesní životopis Davida Klimeše",
+          "url": "https://davidklimes.cz/o-mne"
+        },
+        "economic": "Klimeš označuje zvýšení daní za klasické řešení dřívějších krizí a kritizuje dluhové financování odpuštěných poplatků. Formuluje ale hlavně popis ekonomického mainstreamu a politické neprůchodnosti a výslovně říká, že neví, jak z problému ven. Účast je ekonomicky relevantní, avšak podklad nestačí pro jeho osobní číselné skóre.",
+        "economicEvidence": {
+          "author": "David Klimeš",
+          "date": "2026-09-18",
+          "locator": "Oddíl Řídit stát jako JZD, závěr k daním a poplatkům OZE",
+          "quote": "Stát si na to ale musel půjčit 21 miliard a jednou to bude muset splatit, takže to jsou jen odložené daně.",
+          "url": "https://plus.rozhlas.cz/bittner-ridime-stat-jako-jzd-hlavne-jadro-zbrane-dalnice-stat-ma-ale-pecovat-o-9643620"
+        },
+        "cultural": "Vydání se věnuje státnímu rozpočtu, daním, investicím, dluhu a sociálním výdajům. Text nedokládá Klimešův postoj k osobním svobodám, rovným právům ani tradičním pravidlům soukromého života, proto je jeho podíl pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "David Klimeš",
+          "date": "2026-09-18",
+          "locator": "Oddíl Řídit stát jako JZD, hodnocení mandatorních výdajů a daní",
+          "quote": "Na plakátech pořád musíte mít nižší daně a pak vám tleskají, když jim odpustíte 20 miliard na složenkách za poplatky OZE.",
+          "url": "https://plus.rozhlas.cz/bittner-ridime-stat-jako-jzd-hlavne-jadro-zbrane-dalnice-stat-ma-ale-pecovat-o-9643620"
+        }
       }
     ]
   },
@@ -3504,6 +3534,85 @@
           "locator": "Úvod a závěr vydání, postoj k začleňování Romů",
           "quote": "Pokud Romové nebudou začlenění a bude se vytvářet ještě větší segregace, bude to mít obrovský vliv na to, jak je bude vnímat většinová společnost.",
           "url": "https://plus.rozhlas.cz/i-me-meli-dat-rodice-do-zvlastni-skoly-protoze-jsem-rom-rika-petr-torak-pomaha-9643814"
+        }
+      }
+    ]
+  },
+  {
+    "id": "apolena-rychlikova",
+    "name": "Apolena Rychlíková",
+    "description": "Novinářka, dokumentaristka a šéfredaktorka mediální platformy Page Not Found. V Chybě systému hodnotila investice, sociální škrty a jejich dopad na společenské nerovnosti.",
+    "appearances": [
+      {
+        "date": "2026-09-19",
+        "show": "Chyba systému",
+        "url": "https://plus.rozhlas.cz/bittner-ridime-stat-jako-jzd-hlavne-jadro-zbrane-dalnice-stat-ma-ale-pecovat-o-9643620",
+        "archiveUrl": "https://www.mujrozhlas.cz/chyba-systemu/bittner-ridime-stat-jako-jzd-hlavne-jadro-zbrane-dalnice-stat-ma-ale-pecovat-o",
+        "topic": "Státní rozpočet, investice a sociální škrty",
+        "institution": "page-not-found",
+        "affiliationRole": "Šéfredaktorka",
+        "roleNote": "ČRo uvádí Apolenu Rychlíkovou jako jednu ze tří hostů; David Klimeš a Jan Bittner jsou další hosté, Jan Pokorný moderátor a spoluautor textu a ert druhý autor. Profesní příslušnost k Page Not Found je doložena, ale ve vydání není uvedena jako mluvčí média, proto se případné institucionální skóre nepřenáší. Program dokládá premiéru a jednu reprízu.",
+        "professionalSource": {
+          "label": "Inspirační fórum – profesní profil Apoleny Rychlíkové",
+          "url": "https://www.inspiracniforum.cz/komunita/apolena-rychlikova"
+        },
+        "economic": "Rychlíková požaduje dlouhodobé investice do vědy, výzkumu, kvalitního vzdělávání a trhu práce a odmítá škrty v těchto i sociálních oblastech. Jde o omezené zvýšení nebo zachování veřejných investic a přerozdělování, proto osobní ekonomické skóre činí +1. Podklad nedokládá široké zvýšení celkových daní i výdajů pro +2.",
+        "economicEvidence": {
+          "author": "Apolena Rychlíková",
+          "date": "2026-09-18",
+          "locator": "Oddíl Mikroškrty nic neřeší, kritika škrtů v investicích a sociálních oblastech",
+          "quote": "V investicích do naší budoucnosti a konkurenceschopnosti se naopak škrtá, stejně jako v řadě sociálních oblastí.",
+          "url": "https://plus.rozhlas.cz/bittner-ridime-stat-jako-jzd-hlavne-jadro-zbrane-dalnice-stat-ma-ale-pecovat-o-9643620"
+        },
+        "cultural": "Vydání se věnuje rozpočtu, investicím, sociálním výdajům a hospodářské konkurenceschopnosti. Text nedokládá Rychlíkové postoj k osobním svobodám, rovným právům ani tradičním pravidlům soukromého života, proto je její podíl pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Apolena Rychlíková",
+          "date": "2026-09-18",
+          "locator": "Oddíl Mikroškrty nic neřeší, téma investic a sociálních dopadů",
+          "quote": "To může vést k sociálním propadům a zabetonování třídních problémů.",
+          "url": "https://plus.rozhlas.cz/bittner-ridime-stat-jako-jzd-hlavne-jadro-zbrane-dalnice-stat-ma-ale-pecovat-o-9643620"
+        }
+      }
+    ]
+  },
+  {
+    "id": "jan-bittner",
+    "name": "Jan Bittner",
+    "description": "Ekonom, odborný asistent na Fakultě podnikohospodářské VŠE, analytik trhu práce a spoluautor podcastu Škrty. V Chybě systému hodnotil státní investice, daně a sociální výdaje.",
+    "portraitNote": {
+      "text": "Použitelný portrét s doloženou licencí se nepodařilo ověřit; profil proto fotografii nezveřejňuje.",
+      "url": "https://fph.vse.cz/aktuality/novy-dil-podcastu-ze-zivota-fph-s-janem-bittnerem/",
+      "label": "VŠE – profesní profil Jana Bittnera"
+    },
+    "appearances": [
+      {
+        "date": "2026-09-19",
+        "show": "Chyba systému",
+        "url": "https://plus.rozhlas.cz/bittner-ridime-stat-jako-jzd-hlavne-jadro-zbrane-dalnice-stat-ma-ale-pecovat-o-9643620",
+        "archiveUrl": "https://www.mujrozhlas.cz/chyba-systemu/bittner-ridime-stat-jako-jzd-hlavne-jadro-zbrane-dalnice-stat-ma-ale-pecovat-o",
+        "topic": "Státní rozpočet, daně, investice a sociální smír",
+        "institution": "vysoka-skola-ekonomicka-v-praze",
+        "affiliationRole": "Odborný asistent na Fakultě podnikohospodářské",
+        "roleNote": "ČRo uvádí Jana Bittnera jako jednoho ze tří hostů a ekonoma, Apolena Rychlíková a David Klimeš jsou další hosté. Jan Pokorný je moderátor a spoluautor textu, ert druhý autor. Bittner ve vydání vystupuje osobně, ne jako mluvčí VŠE, proto se institucionální postoj školy nepoužije. Program dokládá premiéru a jednu reprízu.",
+        "professionalSource": {
+          "label": "Fakulta podnikohospodářská VŠE – profesní profil Jana Bittnera",
+          "url": "https://fph.vse.cz/aktuality/novy-dil-podcastu-ze-zivota-fph-s-janem-bittnerem/"
+        },
+        "economic": "Bittner odmítá další snižování daní, hájí péči o důchodce a lidi, kteří se sami neuživí, a požaduje investice nad rámec armády, jádra a dálnic. Jde o omezené zvýšení nebo zachování veřejných výdajů a přerozdělování, proto osobní ekonomické skóre činí +1. Text nedokládá široké zvýšení celkových daní i výdajů pro +2.",
+        "economicEvidence": {
+          "author": "Jan Bittner",
+          "date": "2026-09-18",
+          "locator": "Závěr vydání, mandatorní výdaje a kontinuální snižování daní",
+          "quote": "Ve chvíli, kdy vlády kontinuálně snižují daně, tak logicky narůstá podíl mandatorních výdajů.",
+          "url": "https://plus.rozhlas.cz/bittner-ridime-stat-jako-jzd-hlavne-jadro-zbrane-dalnice-stat-ma-ale-pecovat-o-9643620"
+        },
+        "cultural": "Vydání řeší rozpočet, daně, investice, dluh a sociální smír. Text nedokládá Bittnerův postoj k osobním svobodám, rovným právům ani tradičním pravidlům soukromého života, proto je jeho podíl pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Jan Bittner",
+          "date": "2026-09-18",
+          "locator": "Oddíl Mikroškrty nic neřeší, účel státu a veřejných výdajů",
+          "quote": "Stát má pečovat o bezpečnost a sociální smír.",
+          "url": "https://plus.rozhlas.cz/bittner-ridime-stat-jako-jzd-hlavne-jadro-zbrane-dalnice-stat-ma-ale-pecovat-o-9643620"
         }
       }
     ]

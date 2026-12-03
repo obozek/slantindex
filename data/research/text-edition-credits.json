@@ -492,5 +492,14 @@
       "jud"
     ],
     "bylineSource": "https://plus.rozhlas.cz/i-me-meli-dat-rodice-do-zvlastni-skoly-protoze-jsem-rom-rika-petr-torak-pomaha-9643814"
+  },
+  "https://plus.rozhlas.cz/bittner-ridime-stat-jako-jzd-hlavne-jadro-zbrane-dalnice-stat-ma-ale-pecovat-o-9643620": {
+    "presenter": "Jan Pokorný",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/09/19/plus.json",
+    "byline": [
+      "Jan Pokorný",
+      "ert"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/bittner-ridime-stat-jako-jzd-hlavne-jadro-zbrane-dalnice-stat-ma-ale-pecovat-o-9643620"
   }
 }
