@@ -583,5 +583,19 @@
     "image": "/profily/clovek-v-tisni.png",
     "original": true,
     "alt": "Logo organizace Člověk v tísni"
+  },
+  "ondrej-knotek": {
+    "source": "https://commons.wikimedia.org/wiki/File:1719236027058_20190606_KNOTEK_Ondrej_CZ_8.jpg",
+    "credit": "© European Union 2024 – Source: European Parliament",
+    "license": "European Parliament legal notice",
+    "image": "/profily/ondrej-knotek.webp",
+    "alt": "Oficiální portrét europoslance Ondřeje Knotka"
+  },
+  "veronika-vrecionova": {
+    "source": "https://commons.wikimedia.org/wiki/File:1718282894055_20240612_VRECIONOVA_Veronika_CZ_002.jpg",
+    "credit": "© European Union 2024 – Source: European Parliament",
+    "license": "European Parliament legal notice",
+    "image": "/profily/veronika-vrecionova.webp",
+    "alt": "Oficiální portrét europoslankyně Veroniky Vrecionové"
   }
 }

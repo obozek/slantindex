@@ -1,0 +1,49 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-09-11",
+    "topic": "Dotace pro Agrofert a střet zájmů premiéra",
+    "source": "https://www.mujrozhlas.cz/pro-proti/babis-ve-stretu-zajmu-zadny-armagedon-mini-knotek-vrecionova-nase-pozice-je-tim-velmi",
+    "organizations": [
+      "ANO",
+      "ODS"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/babis-ve-stretu-zajmu-zadny-armagedon-mini-knotek-vrecionova-nase-pozice-je-tim-9642375",
+    "guestCredits": [
+      {
+        "name": "Ondřej Knotek",
+        "capacity": "europoslanec za hnutí ANO"
+      },
+      {
+        "name": "Veronika Vrecionová",
+        "capacity": "europoslankyně za ODS"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21257309,
+        "start": "2026-09-11T09:35:25+02:00",
+        "end": "2026-09-11T09:59:26+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21257339,
+        "start": "2026-09-11T14:35:43+02:00",
+        "end": "2026-09-11T14:59:44+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21257373,
+        "start": "2026-09-11T22:34:20+02:00",
+        "end": "2026-09-11T22:58:21+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21257393,
+        "start": "2026-09-12T03:33:33+02:00",
+        "end": "2026-09-12T03:57:34+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]

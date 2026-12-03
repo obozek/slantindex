@@ -3974,5 +3974,95 @@
         }
       }
     ]
+  },
+  {
+    "id": "ondrej-knotek",
+    "name": "Ondřej Knotek",
+    "description": "Europoslanec za hnutí ANO a člen výborů Evropského parlamentu pro rozpočtovou kontrolu, životní prostředí, veřejné zdraví a průmysl. V Pro a proti hájil názor, že spor o dotace Agrofertu neoslabí českou pozici při vyjednávání rozpočtu Evropské unie.",
+    "appearances": [
+      {
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "date": "2026-11-25",
+        "topic": "Změny financování veřejnoprávních médií v Česku",
+        "url": "https://radiozurnal.rozhlas.cz/upravy-podpory-v-nezamestnanosti-zmeny-financovani-verejnopravnich-medii-svoboda-9659034",
+        "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/upravy-podpory-v-nezamestnanosti-zmeny-financovani",
+        "institution": "ano",
+        "affiliationRole": "Europoslanec za",
+        "roleNote": "Text ČRo uvádí Ondřeje Knotka jako jednoho ze tří hostů a téma jeho vstupu jako financování veřejnoprávních médií. Vladimír Kroc je moderátor a autor textu. Text neobsahuje Knotkův výrok, proto z něj nelze rozhodnout relevanci ani použít stranické skóre bez domýšlení obsahu.",
+        "professionalSource": {
+          "label": "Evropský parlament – profil Ondřeje Knotka",
+          "url": "https://www.europarl.europa.eu/meps/cs/197528/ONDREJ_KNOTEK/home"
+        },
+        "economic": "Účast a téma financování veřejnoprávních médií jsou doložené, ale text neuvádí Knotkův konkrétní výrok ani návrh. Ekonomická relevance a použitelné skóre proto zůstávají bez dostatečného textového podkladu.",
+        "cultural": "Text neuvádí Knotkův konkrétní výrok k právům, osobní volbě ani tradičním pravidlům. Kulturní relevance a skóre proto zůstávají bez dostatečného textového podkladu."
+      },
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-11",
+        "topic": "Dotace pro Agrofert a střet zájmů premiéra",
+        "url": "https://plus.rozhlas.cz/babis-ve-stretu-zajmu-zadny-armagedon-mini-knotek-vrecionova-nase-pozice-je-tim-9642375",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/babis-ve-stretu-zajmu-zadny-armagedon-mini-knotek-vrecionova-nase-pozice-je-tim-velmi",
+        "institution": "ano",
+        "affiliationRole": "Europoslanec za",
+        "roleNote": "ČRo uvádí Ondřeje Knotka jako europoslance za ANO a Veroniku Vrecionovou jako europoslankyni za ODS. Lukáš Matoška je moderátor a spolu s redakční značkou jud autor textu, nikoli host. Program dokládá jednu premiéru a tři reprízy. Pro ekonomickou osu se použije tehdy platný schválený posudek ANO, nikoli osobní skóre Knotka.",
+        "professionalSource": {
+          "label": "Evropský parlament – profil Ondřeje Knotka",
+          "url": "https://www.europarl.europa.eu/meps/cs/197528/ONDREJ_KNOTEK/home"
+        },
+        "economic": "Knotek hodnotí dopad zastavení evropského proplácení investičních dotací jedné skupině a českou pozici při vyjednávání rozpočtu Evropské unie. Příspěvek je ekonomicky relevantní; protože vystupuje za ANO, použije se schválené ekonomické skóre hnutí −1, nikoli osobní skóre.",
+        "economicEvidence": {
+          "author": "Ondřej Knotek",
+          "date": "2026-09-11",
+          "locator": "Úvodní odpověď k dopadu pozastavených dotací",
+          "quote": "Jediný, kdo to může pocítit, je jeden konkrétní koncern, který do té doby, než se to vyjasní a vyřeší, zkrátka nebude pobírat některé dotace, některé typy plateb.",
+          "url": "https://plus.rozhlas.cz/babis-ve-stretu-zajmu-zadny-armagedon-mini-knotek-vrecionova-nase-pozice-je-tim-9642375"
+        },
+        "cultural": "Debata se týká veřejných dotací, rozpočtu Evropské unie a pravidel střetu zájmů. Nedokládá Knotkův návrh měnit osobní práva, rovnost ani tradiční společenská pravidla; jeho podíl je proto doloženě mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Lukáš Matoška",
+          "date": "2026-09-11",
+          "locator": "Závěrečná otázka vydání",
+          "quote": "Má Česko respektovat výhrady Bruselu a platby do vyřešení sporu zastavit?",
+          "url": "https://plus.rozhlas.cz/babis-ve-stretu-zajmu-zadny-armagedon-mini-knotek-vrecionova-nase-pozice-je-tim-9642375"
+        }
+      }
+    ]
+  },
+  {
+    "id": "veronika-vrecionova",
+    "name": "Veronika Vrecionová",
+    "description": "Europoslankyně za ODS a předsedkyně Výboru pro zemědělství a rozvoj venkova Evropského parlamentu. V Pro a proti varovala, že spor o dotace Agrofertu oslabuje českou pozici při vyjednávání rozpočtu Evropské unie.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-11",
+        "topic": "Dotace pro Agrofert a střet zájmů premiéra",
+        "url": "https://plus.rozhlas.cz/babis-ve-stretu-zajmu-zadny-armagedon-mini-knotek-vrecionova-nase-pozice-je-tim-9642375",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/babis-ve-stretu-zajmu-zadny-armagedon-mini-knotek-vrecionova-nase-pozice-je-tim-velmi",
+        "institution": "ods",
+        "affiliationRole": "Europoslankyně za",
+        "roleNote": "ČRo uvádí Veroniku Vrecionovou jako europoslankyni za ODS a Ondřeje Knotka jako europoslance za ANO. Lukáš Matoška je moderátor a spolu s redakční značkou jud autor textu, nikoli host. Program dokládá jednu premiéru a tři reprízy. Pro ekonomickou osu se použije tehdy platný schválený posudek ODS, nikoli osobní skóre Vrecionové.",
+        "professionalSource": {
+          "label": "Evropský parlament – profil Veroniky Vrecionové",
+          "url": "https://www.europarl.europa.eu/meps/cs/197552/VERONIKA_VRECIONOVA/home"
+        },
+        "economic": "Vrecionová hodnotí další vyplácení veřejných dotací Agrofertu a dopad sporu na české vyjednávání o rozpočtu Evropské unie. Příspěvek je ekonomicky relevantní; protože vystupuje za ODS, použije se schválené ekonomické skóre strany −1, nikoli osobní skóre.",
+        "economicEvidence": {
+          "author": "Veronika Vrecionová",
+          "date": "2026-09-11",
+          "locator": "Závěrečná odpověď k pokračujícím platbám SZIF",
+          "quote": "Já vůbec nechápu, proč Státní zemědělský intervenční fond vyplácí dotace dál, protože tady potom hrozí ještě další dopady na českého daňového poplatníka.",
+          "url": "https://plus.rozhlas.cz/babis-ve-stretu-zajmu-zadny-armagedon-mini-knotek-vrecionova-nase-pozice-je-tim-9642375"
+        },
+        "cultural": "Debata se týká veřejných dotací, rozpočtu Evropské unie a pravidel střetu zájmů. Nedokládá Vrecionové návrh měnit osobní práva, rovnost ani tradiční společenská pravidla; její podíl je proto doloženě mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Lukáš Matoška",
+          "date": "2026-09-11",
+          "locator": "Závěrečná otázka vydání",
+          "quote": "Má Česko respektovat výhrady Bruselu a platby do vyřešení sporu zastavit?",
+          "url": "https://plus.rozhlas.cz/babis-ve-stretu-zajmu-zadny-armagedon-mini-knotek-vrecionova-nase-pozice-je-tim-9642375"
+        }
+      }
+    ]
   }
 ]

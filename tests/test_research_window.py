@@ -1629,6 +1629,67 @@ class ResearchWindowTests(unittest.TestCase):
             self.assertTrue((ROOT / "site/public" /
                              images[key]["image"].lstrip("/")).is_file())
 
+    def test_september_agrofert_subsidy_debate_applies_party_scores_and_excludes_cultural(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/pro-proti/"
+                     "babis-ve-stretu-zajmu-zadny-armagedon-mini-knotek-"
+                     "vrecionova-nase-pozice-je-tim-velmi")
+        episode = json.loads((source / "broadcasts" / "2026-09-11.json").read_text())[0]
+        self.assertEqual((episode["date"], episode["organizations"]),
+                         ("2026-09-11", ["ANO", "ODS"]))
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]], [
+            (21257309, False), (21257339, True), (21257373, True),
+            (21257393, True),
+        ])
+        self.assertEqual([item["name"] for item in episode["guestCredits"]],
+                         ["Ondřej Knotek", "Veronika Vrecionová"])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] == recording]
+        self.assertEqual({(item["person"], item["axis"], item["status"],
+                           item["assessment"]) for item in decisions}, {
+            ("Ondřej Knotek", "economic", "relevant", "ano-economic-2025"),
+            ("Ondřej Knotek", "cultural", "excluded", None),
+            ("Veronika Vrecionová", "economic", "relevant", "ods-economic-2026"),
+            ("Veronika Vrecionová", "cultural", "excluded", None),
+        })
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in decisions}, {("equal-share", 2)})
+
+        profiles = {item["id"]: item for item in
+                    json.loads((source / "public-guest-profiles.json").read_text())}
+        for key, institution in (("ondrej-knotek", "ano"),
+                                 ("veronika-vrecionova", "ods")):
+            historical = next(item for item in profiles[key]["appearances"]
+                              if item.get("archiveUrl") == recording)
+            self.assertEqual(historical["institution"], institution)
+            self.assertIn("schválené ekonomické skóre", historical["economic"])
+        current = next(item for item in profiles["ondrej-knotek"]["appearances"]
+                       if item["date"] == "2026-11-25")
+        self.assertIn("bez dostatečného textového podkladu", current["economic"])
+
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        self.assertTrue({("ondrej-knotek", "ano"),
+                         ("veronika-vrecionova", "ods")} <=
+                        {(item["guest"], item["institution"])
+                         for item in affiliations})
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        self.assertEqual(credits[episode["creditSource"]]["presenter"],
+                         "Lukáš Matoška")
+        self.assertEqual(credits[episode["creditSource"]]["byline"],
+                         ["Lukáš Matoška", "jud"])
+        current_source = ("https://radiozurnal.rozhlas.cz/"
+                          "upravy-podpory-v-nezamestnanosti-zmeny-financovani-"
+                          "verejnopravnich-medii-svoboda-9659034")
+        self.assertEqual(credits[current_source]["presenter"], "Vladimír Kroc")
+        images = json.loads((source / "profile-images.json").read_text())
+        for key in ("ondrej-knotek", "veronika-vrecionova"):
+            self.assertEqual(images[key]["license"],
+                             "European Parliament legal notice")
+            self.assertTrue((ROOT / "site/public" /
+                             images[key]["image"].lstrip("/")).is_file())
+
     def test_september_eu_debate_applies_stan_score_and_keeps_dostal_uncertain(self):
         source = ROOT / "data/research"
         recording = ("https://www.mujrozhlas.cz/pro-proti/"

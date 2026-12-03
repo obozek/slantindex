@@ -546,5 +546,22 @@
       "esta"
     ],
     "bylineSource": "https://plus.rozhlas.cz/nizsi-podpora-motivuje-k-hledani-prace-rika-panek-trh-prace-ma-sezonni-charakter-9642954"
+  },
+  "https://plus.rozhlas.cz/babis-ve-stretu-zajmu-zadny-armagedon-mini-knotek-vrecionova-nase-pozice-je-tim-9642375": {
+    "presenter": "Lukáš Matoška",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/09/11/plus.json",
+    "byline": [
+      "Lukáš Matoška",
+      "jud"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/babis-ve-stretu-zajmu-zadny-armagedon-mini-knotek-vrecionova-nase-pozice-je-tim-9642375"
+  },
+  "https://radiozurnal.rozhlas.cz/upravy-podpory-v-nezamestnanosti-zmeny-financovani-verejnopravnich-medii-svoboda-9659034": {
+    "presenter": "Vladimír Kroc",
+    "presenterSource": "https://radiozurnal.rozhlas.cz/upravy-podpory-v-nezamestnanosti-zmeny-financovani-verejnopravnich-medii-svoboda-9659034",
+    "byline": [
+      "Vladimír Kroc"
+    ],
+    "bylineSource": "https://radiozurnal.rozhlas.cz/upravy-podpory-v-nezamestnanosti-zmeny-financovani-verejnopravnich-medii-svoboda-9659034"
   }
 }
