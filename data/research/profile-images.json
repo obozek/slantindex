@@ -644,5 +644,12 @@
     "image": "/profily/jan-lipavsky.jpg",
     "original": true,
     "alt": "Jan Lipavský v roce 2022"
+  },
+  "marian-jurecka": {
+    "source": "https://commons.wikimedia.org/wiki/File:Marian_Jurecka_-_portrait.jpg",
+    "credit": "Stanmott",
+    "license": "CC BY-SA 4.0",
+    "image": "/profily/marian-jurecka.webp",
+    "alt": "Portrét Mariana Jurečky z roku 2021"
   }
 }

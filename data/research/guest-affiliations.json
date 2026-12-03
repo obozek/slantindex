@@ -302,5 +302,21 @@
     "checked": "2026-12-03",
     "source": "https://www.psp.cz/sqw/detail.sqw?id=6537&o=10",
     "label": "Poslanecká sněmovna – mandát a členství Jana Lipavského v klubu ODS"
+  },
+  {
+    "guest": "zuzana-ozanova",
+    "institution": "ano",
+    "role": "Poslankyně a členka Poslaneckého klubu ANO 2011",
+    "checked": "2026-12-03",
+    "source": "https://www.psp.cz/sqw/detail.sqw?id=6474&o=10",
+    "label": "Poslanecká sněmovna – mandát a členství Zuzany Ožanové v klubu ANO"
+  },
+  {
+    "guest": "marian-jurecka",
+    "institution": "kdu-csl",
+    "role": "Poslanec a předseda Poslaneckého klubu KDU-ČSL",
+    "checked": "2026-12-03",
+    "source": "https://www.psp.cz/sqw/detail.sqw?id=6205",
+    "label": "Poslanecká sněmovna – mandát a vedení klubu KDU-ČSL Mariana Jurečky"
   }
 ]

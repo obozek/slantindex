@@ -1748,6 +1748,59 @@ class ResearchWindowTests(unittest.TestCase):
             self.assertTrue((ROOT / "site/public" /
                              images[key]["image"].lstrip("/")).is_file())
 
+    def test_september_civil_service_debate_excludes_both_axes_and_publishes_guests(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/pro-proti/"
+                     "cistky-ci-kvalitnejsi-urady-hrozi-rychlejsi-"
+                     "vyhazovani-rika-jurecka-ozanova-pojistky")
+        episode = json.loads((source / "broadcasts" / "2026-09-07.json").read_text())[0]
+        self.assertEqual((episode["date"], episode["organizations"]),
+                         ("2026-09-07", ["ANO", "KDU-ČSL"]))
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]], [
+            (21256863, False), (21256927, True), (21256947, True),
+        ])
+        self.assertEqual([item["name"] for item in episode["guestCredits"]],
+                         ["Zuzana Ožanová", "Marian Jurečka"])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] == recording]
+        self.assertEqual({(item["person"], item["axis"], item["status"],
+                           item["assessment"]) for item in decisions}, {
+            ("Zuzana Ožanová", "economic", "excluded", None),
+            ("Zuzana Ožanová", "cultural", "excluded", None),
+            ("Marian Jurečka", "economic", "excluded", None),
+            ("Marian Jurečka", "cultural", "excluded", None),
+        })
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in decisions}, {("equal-share", 2)})
+        self.assertTrue(all(item.get("scopeSource") == item["source"]
+                            for item in decisions))
+
+        profiles = {item["id"]: item for item in
+                    json.loads((source / "public-guest-profiles.json").read_text())}
+        ozanova = profiles["zuzana-ozanova"]
+        jurecka = profiles["marian-jurecka"]
+        self.assertEqual(ozanova["appearances"][0]["institution"], "ano")
+        self.assertIn("licenci", ozanova["portraitNote"]["text"])
+        self.assertEqual(jurecka["appearances"][0]["institution"], "kdu-csl")
+        self.assertIn("dvě reprízy", jurecka["appearances"][0]["roleNote"])
+
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        self.assertTrue({("zuzana-ozanova", "ano"),
+                         ("marian-jurecka", "kdu-csl")} <=
+                        {(item["guest"], item["institution"])
+                         for item in affiliations})
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        self.assertEqual(credits[episode["creditSource"]]["presenter"],
+                         "Lukáš Matoška")
+        self.assertEqual(credits[episode["creditSource"]]["byline"],
+                         ["Lukáš Matoška", "aha"])
+        images = json.loads((source / "profile-images.json").read_text())
+        self.assertEqual(images["marian-jurecka"]["license"], "CC BY-SA 4.0")
+        self.assertTrue((ROOT / "site/public" /
+                         images["marian-jurecka"]["image"].lstrip("/")).is_file())
+
     def test_september_afd_debate_keeps_cultural_uncertainty_and_excludes_economic(self):
         source = ROOT / "data/research"
         recording = ("https://www.mujrozhlas.cz/pro-proti/"

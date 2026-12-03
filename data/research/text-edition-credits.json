@@ -590,5 +590,14 @@
       "ntu"
     ],
     "bylineSource": "https://plus.rozhlas.cz/doksansky-nemci-volili-afd-kvuli-strachu-z-migrace-lipavsky-pro-radikaly-je-ale-9641645"
+  },
+  "https://plus.rozhlas.cz/cistky-ci-kvalitnejsi-urady-hrozi-rychlejsi-vyhazovani-rika-jurecka-ozanova-9641396": {
+    "presenter": "Lukáš Matoška",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/09/07/plus.json",
+    "byline": [
+      "Lukáš Matoška",
+      "aha"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/cistky-ci-kvalitnejsi-urady-hrozi-rychlejsi-vyhazovani-rika-jurecka-ozanova-9641396"
   }
 }

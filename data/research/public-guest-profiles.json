@@ -4296,5 +4296,84 @@
         }
       }
     ]
+  },
+  {
+    "id": "zuzana-ozanova",
+    "name": "Zuzana Ožanová",
+    "description": "Poslankyně hnutí ANO, místopředsedkyně ústavně-právního výboru a spoluautorka návrhu zákona o státních zaměstnancích. V Pro a proti hájila zachování pojistek proti politizaci státní správy.",
+    "portraitNote": {
+      "text": "Text ČRo ověřuje totožnost a podobu Zuzany Ožanové, ale u fotografie neuvádí licenci pro další užití; snímek proto nepřebíráme.",
+      "url": "https://www.mujrozhlas.cz/pro-proti/cistky-ci-kvalitnejsi-urady-hrozi-rychlejsi-vyhazovani-rika-jurecka-ozanova-pojistky",
+      "label": "ČRo – vydání s fotografií a uvedenými fotografy"
+    },
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-07",
+        "topic": "Nový zákon o státních zaměstnancích a politizace úřadů",
+        "url": "https://plus.rozhlas.cz/cistky-ci-kvalitnejsi-urady-hrozi-rychlejsi-vyhazovani-rika-jurecka-ozanova-9641396",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/cistky-ci-kvalitnejsi-urady-hrozi-rychlejsi-vyhazovani-rika-jurecka-ozanova-pojistky",
+        "institution": "ano",
+        "affiliationRole": "Poslankyně za",
+        "roleNote": "ČRo uvádí jako hosty Zuzanu Ožanovou za ANO a Mariana Jurečku za KDU-ČSL. Lukáš Matoška je moderátor a spolu s redakční značkou aha autor textu, nikoli host. Program dokládá jednu premiéru a dvě reprízy. Vydání je na obou osách doloženě nerelevantní, takže se stranické skóre ANO nepoužije.",
+        "professionalSource": {
+          "label": "Poslanecká sněmovna – profil Zuzany Ožanové",
+          "url": "https://www.psp.cz/sqw/detail.sqw?id=6474&o=10"
+        },
+        "economic": "Debata se týká pracovního režimu státních úředníků, výběrových řízení a ochrany před politickým ovlivňováním. Ožanová nenavrhuje změnu celkové daňové zátěže ani přerozdělování; její podíl je proto doloženě mimo ekonomickou osu.",
+        "economicEvidence": {
+          "author": "Lukáš Matoška",
+          "date": "2026-09-07",
+          "locator": "Otázka k pracovnímu režimu státních zaměstnanců",
+          "quote": "Zaměstnávání státních úředníků by se, pokud projde váš zákon, mělo přiblížit běžnému pracovnímu poměru, že?",
+          "url": "https://plus.rozhlas.cz/cistky-ci-kvalitnejsi-urady-hrozi-rychlejsi-vyhazovani-rika-jurecka-ozanova-9641396"
+        },
+        "cultural": "Vydání řeší stabilitu, profesionalitu a politickou nezávislost státní správy. Neobsahuje Ožanové návrh měnit osobní volbu, rovnost ani tradiční společenská pravidla; její podíl je proto doloženě mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Lukáš Matoška",
+          "date": "2026-09-07",
+          "locator": "Úvodní otázka k riziku politizace",
+          "quote": "Paní poslankyně, senátoři váš zákon odmítli, tvrdí, že by umožnil politizaci státní správy.",
+          "url": "https://plus.rozhlas.cz/cistky-ci-kvalitnejsi-urady-hrozi-rychlejsi-vyhazovani-rika-jurecka-ozanova-9641396"
+        }
+      }
+    ]
+  },
+  {
+    "id": "marian-jurecka",
+    "name": "Marian Jurečka",
+    "description": "Poslanec a předseda poslaneckého klubu KDU-ČSL, bývalý vicepremiér. V Pro a proti varoval, že nový zákon oslabí pojistky proti politizaci a usnadní propouštění státních úředníků.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-07",
+        "topic": "Nový zákon o státních zaměstnancích a politizace úřadů",
+        "url": "https://plus.rozhlas.cz/cistky-ci-kvalitnejsi-urady-hrozi-rychlejsi-vyhazovani-rika-jurecka-ozanova-9641396",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/cistky-ci-kvalitnejsi-urady-hrozi-rychlejsi-vyhazovani-rika-jurecka-ozanova-pojistky",
+        "institution": "kdu-csl",
+        "affiliationRole": "Poslanec a předseda klubu",
+        "roleNote": "ČRo uvádí jako hosty Mariana Jurečku za KDU-ČSL a Zuzanu Ožanovou za ANO. Lukáš Matoška je moderátor a spolu s redakční značkou aha autor textu, nikoli host. Program dokládá jednu premiéru a dvě reprízy. Vydání je na obou osách doloženě nerelevantní, takže se stranická skóre KDU-ČSL nepoužijí.",
+        "professionalSource": {
+          "label": "Poslanecká sněmovna – profil Mariana Jurečky",
+          "url": "https://www.psp.cz/sqw/detail.sqw?id=6205"
+        },
+        "economic": "Debata se týká pracovního režimu státních úředníků, výběrových řízení a ochrany před politickým ovlivňováním. Jurečka nenavrhuje změnu celkové daňové zátěže ani přerozdělování; jeho podíl je proto doloženě mimo ekonomickou osu.",
+        "economicEvidence": {
+          "author": "Lukáš Matoška",
+          "date": "2026-09-07",
+          "locator": "Otázka k pracovnímu režimu státních zaměstnanců",
+          "quote": "Zaměstnávání státních úředníků by se, pokud projde váš zákon, mělo přiblížit běžnému pracovnímu poměru, že?",
+          "url": "https://plus.rozhlas.cz/cistky-ci-kvalitnejsi-urady-hrozi-rychlejsi-vyhazovani-rika-jurecka-ozanova-9641396"
+        },
+        "cultural": "Vydání řeší stabilitu, profesionalitu a politickou nezávislost státní správy. Neobsahuje Jurečkův návrh měnit osobní volbu, rovnost ani tradiční společenská pravidla; jeho podíl je proto doloženě mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Lukáš Matoška",
+          "date": "2026-09-07",
+          "locator": "Úvodní otázka k riziku politizace",
+          "quote": "Paní poslankyně, senátoři váš zákon odmítli, tvrdí, že by umožnil politizaci státní správy.",
+          "url": "https://plus.rozhlas.cz/cistky-ci-kvalitnejsi-urady-hrozi-rychlejsi-vyhazovani-rika-jurecka-ozanova-9641396"
+        }
+      }
+    ]
   }
 ]

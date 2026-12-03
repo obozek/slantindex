@@ -1,0 +1,43 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-09-07",
+    "topic": "Nový zákon o státních zaměstnancích a politizace úřadů",
+    "source": "https://www.mujrozhlas.cz/pro-proti/cistky-ci-kvalitnejsi-urady-hrozi-rychlejsi-vyhazovani-rika-jurecka-ozanova-pojistky",
+    "organizations": [
+      "ANO",
+      "KDU-ČSL"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/cistky-ci-kvalitnejsi-urady-hrozi-rychlejsi-vyhazovani-rika-jurecka-ozanova-9641396",
+    "guestCredits": [
+      {
+        "name": "Zuzana Ožanová",
+        "capacity": "spoluautorka návrhu zákona a poslankyně hnutí ANO"
+      },
+      {
+        "name": "Marian Jurečka",
+        "capacity": "poslanec KDU-ČSL a bývalý vicepremiér"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21256863,
+        "start": "2026-09-07T09:36:01+02:00",
+        "end": "2026-09-07T10:00:00+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21256927,
+        "start": "2026-09-07T22:34:16+02:00",
+        "end": "2026-09-07T22:58:14+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21256947,
+        "start": "2026-09-08T03:33:23+02:00",
+        "end": "2026-09-08T03:57:21+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]
