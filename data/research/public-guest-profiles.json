@@ -3187,8 +3187,7 @@
           "quote": "Přinese nová definice větší právní jistotu, nebo připraví část pracovníků o ochranu?",
           "url": "https://plus.rozhlas.cz/osvc-nebo-zamestnanec-podnikatele-vitaji-upresneni-je-legalizace-svarcystemu-9646425"
         }
-      }
-      ,
+      },
       {
         "show": "Pro a proti",
         "date": "2026-08-31",
@@ -4654,7 +4653,7 @@
   {
     "id": "ludek-niedermayer",
     "name": "Luděk Niedermayer",
-    "description": "Ekonom, bývalý viceguvernér České národní banky a europoslanec za TOP 09. V Pro a proti vysvětloval těsné odmítnutí přístupových rozhovorů na Islandu jeho specifickou ekonomikou a připomínal přínos jednotného trhu i měnové stability.",
+    "description": "Ekonom, bývalý viceguvernér České národní banky a europoslanec za TOP 09. V srpnu 2026 odmítl rušení eurocenter a žádal spíše posílit veřejné informování o Evropské unii.",
     "appearances": [
       {
         "show": "Pro a proti",
@@ -4684,6 +4683,36 @@
           "locator": "Odpověď k významu jednotného trhu pro islandskou ekonomiku",
           "quote": "Mám pocit, že samotná účast na společném jednotném trhu, který znamená, že ta pravidla země musí pasivně přejímat, výrazným způsobem formuje podobu ekonomiky.",
           "url": "https://plus.rozhlas.cz/island-odmitl-nevyhody-evropske-regulace-mini-dostal-niedermayer-ukazuje-9640349"
+        }
+      },
+      {
+        "show": "Interview Plus",
+        "date": "2026-08-20",
+        "topic": "Zrušení eurocenter a veřejná komunikace o Evropské unii",
+        "url": "https://www.irozhlas.cz/zpravy-domov/niedermayer-ruseni-eurocenter-zapada-do-kulturnich-valek-kopani-do-bruselu_2608201911_ape",
+        "archiveUrl": "https://www.mujrozhlas.cz/interview-plus/niedermayer-ruseni-eurocenter-zapada-do-kulturnich-valek-kopani-do-bruselu-zachazi",
+        "institution": "top-09",
+        "affiliationRole": "Europoslanec za",
+        "roleNote": "ČRo uvádí Luďka Niedermayera jako europoslance za TOP 09 a ekonoma. Petr Vizina je moderátor a spolu s redakční značkou ert autor textu, nikoli host. Program dokládá jednu premiéru a dvě reprízy. Ekonomické skóre popisuje Niedermayerův vlastní návrh, nikoli obecné stanovisko TOP 09.",
+        "professionalSource": {
+          "label": "Evropský parlament – profil Luďka Niedermayera",
+          "url": "https://www.europarl.europa.eu/meps/cs/124701/LUDEK_NIEDERMAYER/home"
+        },
+        "economic": "Niedermayer odmítá úsporu přibližně deseti milionů korun zrušením eurocenter a navrhuje veřejné informování o Evropské unii naopak posílit. Jde o osobní návrh omezeného zvýšení veřejných výdajů v jedné oblasti, proto se použije ekonomické skóre +1. Podklad nestačí pro +2 a skóre se nepřenáší na TOP 09.",
+        "economicEvidence": {
+          "author": "Luděk Niedermayer",
+          "date": "2026-08-20",
+          "locator": "Úvodní odpověď k úspoře za zrušení eurocenter",
+          "quote": "Ta částka je pro státní rozpočet absolutně zanedbatelná a vzhledem k tomu, jaké jsou naše znalosti o Evropské unii, tak bychom zde měli spíš notně přidat.",
+          "url": "https://www.irozhlas.cz/zpravy-domov/niedermayer-ruseni-eurocenter-zapada-do-kulturnich-valek-kopani-do-bruselu_2608201911_ape"
+        },
+        "cultural": "Niedermayer kritizuje rušení informačních center a politické útoky na Evropskou unii, neziskové organizace a veřejnoprávní média. Ani označení „kulturní války“ zde nedokládá návrh měnit osobní volbu, rovná práva nebo tradiční pravidla soukromého života, proto je příspěvek pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Luděk Niedermayer",
+          "date": "2026-08-20",
+          "locator": "Úvodní hodnocení důvodů zrušení eurocenter",
+          "quote": "Zapadá to do konceptu kulturních válek, kdy vláda útočí na Brusel, neziskové organizace nebo veřejnoprávní média.",
+          "url": "https://www.irozhlas.cz/zpravy-domov/niedermayer-ruseni-eurocenter-zapada-do-kulturnich-valek-kopani-do-bruselu_2608201911_ape"
         }
       }
     ]
@@ -5490,6 +5519,132 @@
           "locator": "Redakční otázka k vapování; chybí výrok připsaný hostovi",
           "quote": "A jak moc vapování poškozuje plíce dětem a mladistvým?",
           "url": "https://radiozurnal.rozhlas.cz/unikatni-nahravka-z-prvnich-hodin-okupace-vystavba-osady-na-zapadnim-brehu-9638084"
+        }
+      }
+    ]
+  },
+  {
+    "id": "helena-gherasim",
+    "name": "Helena Gherasim",
+    "description": "Předsedkyně Rady Asociace poskytovatelů adiktologických služeb. V Dvaceti minutách Radiožurnálu hájila navýšení státního financování stávající sítě služeb pro lidi se závislostmi.",
+    "portraitNote": {
+      "text": "ČRo zveřejnilo ověřenou fotografii Heleny Gherasim s kreditem Ludmily Opltové. Dohledaná stránka ale neuvádí licenci k převzetí snímku, proto fotografii nezveřejňujeme.",
+      "url": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/se-415-miliony-vystacime-protoze-musime-premier-uznal-ze-je-malo-rika",
+      "label": "ČRo – vydání s fotografií a uvedenou autorkou"
+    },
+    "appearances": [
+      {
+        "show": "Dvacet minut Radiožurnálu",
+        "date": "2026-08-20",
+        "topic": "Financování adiktologických služeb a přesun protidrogové politiky",
+        "url": "https://radiozurnal.rozhlas.cz/se-415-miliony-vystacime-protoze-musime-premier-uznal-ze-je-malo-rika-helena-9637909",
+        "archiveUrl": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/se-415-miliony-vystacime-protoze-musime-premier-uznal-ze-je-malo-rika",
+        "institution": "apas",
+        "affiliationRole": "Předsedkyně Rady",
+        "roleNote": "Gherasim vystupuje jako předsedkyně Rady APAS, používá množné číslo a vyčísluje potřebu organizací sdružených v sektoru. Proto se ekonomické skóre vztahuje k APAS, nikoli k jejímu osobnímu postoji. Vladimír Kroc je moderátor a spolu s redakční značkou opa autor textu, nikoli host. Program dokládá jednu premiéru a dvě reprízy.",
+        "professionalSource": {
+          "label": "APAS – členové Rady Asociace",
+          "url": "https://www.asociace.org/kontakty/"
+        },
+        "economic": "APAS prostřednictvím své předsedkyně žádá zvýšit státní dotační titul nad 415 milionů korun a vyčísluje potřebu stávajících služeb pro další rok na 623 milionů. Jde o omezený institucionální návrh vyšších veřejných výdajů v jedné oblasti, proto se použije skóre APAS +1. Osobní skóre Heleny Gherasim nevzniká.",
+        "economicEvidence": {
+          "author": "Helena Gherasim za APAS",
+          "date": "2026-08-20",
+          "locator": "Odpověď k potřebné výši dotačního titulu pro rok 2027",
+          "quote": "pro další rok předpokládáme, že to bude 623 milionů korun. To je částka, kterou stávající adiktologické služby hlásí jako potřebnou",
+          "url": "https://radiozurnal.rozhlas.cz/se-415-miliony-vystacime-protoze-musime-premier-uznal-ze-je-malo-rika-helena-9637909"
+        },
+        "cultural": "Rozhovor se týká financování, správy a kapacity adiktologických služeb. Nedokládá návrh APAS ani osobní návrh Gherasim měnit osobní volbu, rovná práva nebo tradiční pravidla soukromého života, proto je příspěvek pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Helena Gherasim",
+          "date": "2026-08-20",
+          "locator": "Odpověď k šíři protidrogové politiky",
+          "quote": "ona to není jen zdravotnická agenda, ale i agenda zdravotní a sociální – je tam část prevence, vzdělávání, má to přesahy třeba i do vězeňství",
+          "url": "https://radiozurnal.rozhlas.cz/se-415-miliony-vystacime-protoze-musime-premier-uznal-ze-je-malo-rika-helena-9637909"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tomas-navratil",
+    "name": "Tomáš Navrátil",
+    "description": "Senátor zvolený za ANO 2011 a primátor Opavy. V Pro a proti hájil novelu stavebního zákona jako cestu ke zrychlení výstavby a odmítal, že by zvýhodňovala jednu skupinu.",
+    "portraitNote": {
+      "text": "Senát publikuje ověřený profilový snímek Tomáše Navrátila, ale stránka nedokládá licenci k jeho převzetí. Portrét proto nezveřejňujeme.",
+      "url": "https://www.senat.cz/senatori/index.php?O=15&ke_dni=20.08.2026&lng=cz&par_3=481",
+      "label": "Senát Parlamentu ČR – profil k datu účasti"
+    },
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-08-20",
+        "topic": "Ústavnost a dopady novely stavebního zákona",
+        "url": "https://www.irozhlas.cz/zpravy-domov/stavebni-zakon-nikoho-nezvyhodnuje-veri-v-ano-lidovci-mame-pravni-analyzy-pro_2608201945_elev",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/stavebni-zakon-nikoho-nezvyhodnuje-veri-v-ano-lidovci-mame-pravni-analyzy-pro-ustavni",
+        "institution": "ano",
+        "affiliationRole": "Senátor zvolený za",
+        "roleNote": "ČRo a časově datovaný profil Senátu uvádějí Navrátila jako senátora za ANO 2011; v debatě vystupuje také jako primátor Opavy. Josef Bazala je druhý host. Lukáš Matoška je moderátor a spolu s redakční značkou ntu autor textu, nikoli host. Program dokládá jednu premiéru a tři reprízy. Vydání je na obou osách doloženě nerelevantní, takže se stranická skóre ANO nepoužijí.",
+        "professionalSource": {
+          "label": "Senát Parlamentu ČR – profil Tomáše Navrátila k 20. srpnu 2026",
+          "url": "https://www.senat.cz/senatori/index.php?O=15&ke_dni=20.08.2026&lng=cz&par_3=481"
+        },
+        "economic": "Navrátil hájí procesní změny stavebního řízení, pravomoci obcí a poměřování veřejných zájmů. Text nedokládá návrh měnit celkovou daňovou zátěž, veřejné výdaje nebo přerozdělování, proto je jeho příspěvek pro ekonomickou osu mimo rozsah.",
+        "economicEvidence": {
+          "author": "Tomáš Navrátil",
+          "date": "2026-08-20",
+          "locator": "Úvodní odpověď k cíli novely",
+          "quote": "Já věřím, že novela jednoznačně pomůže urychlit výstavbu.",
+          "url": "https://www.irozhlas.cz/zpravy-domov/stavebni-zakon-nikoho-nezvyhodnuje-veri-v-ano-lidovci-mame-pravni-analyzy-pro_2608201945_elev"
+        },
+        "cultural": "Navrátil posuzuje stavební řízení, územní plánování a pravomoci obecních orgánů. Nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je jeho příspěvek pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Tomáš Navrátil",
+          "date": "2026-08-20",
+          "locator": "Odpověď k rozhodování obecní rady",
+          "quote": "rada má stejnou odpovědnost. Nese odpovědnost za svá rozhodnutí, a pokud nově má tuto pravomoc, tak ji to nezbavuje žádných povinností",
+          "url": "https://www.irozhlas.cz/zpravy-domov/stavebni-zakon-nikoho-nezvyhodnuje-veri-v-ano-lidovci-mame-pravni-analyzy-pro_2608201945_elev"
+        }
+      }
+    ]
+  },
+  {
+    "id": "josef-bazala",
+    "name": "Josef Bazala",
+    "description": "Politik KDU-ČSL a v době účasti místopředseda senátorského klubu a kandidát do Senátu. V Pro a proti kritizoval centralizaci stavebního řízení a způsob přípravy novely.",
+    "portraitNote": {
+      "text": "KDU-ČSL zveřejňuje ověřenou profilovou fotografii Josefa Bazaly, ale dohledaná stránka neuvádí licenci k převzetí. Portrét proto nezveřejňujeme.",
+      "url": "https://www.kdu.cz/o-nas/nasi-lide/senatori/bazala",
+      "label": "KDU-ČSL – profil Josefa Bazaly"
+    },
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-08-20",
+        "topic": "Ústavnost a dopady novely stavebního zákona",
+        "url": "https://www.irozhlas.cz/zpravy-domov/stavebni-zakon-nikoho-nezvyhodnuje-veri-v-ano-lidovci-mame-pravni-analyzy-pro_2608201945_elev",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/stavebni-zakon-nikoho-nezvyhodnuje-veri-v-ano-lidovci-mame-pravni-analyzy-pro-ustavni",
+        "institution": "kdu-csl",
+        "affiliationRole": "Místopředseda senátorského klubu a kandidát za",
+        "roleNote": "Text ČRo z 20. srpna uvádí Bazalu jako místopředsedu senátorského klubu KDU-ČSL a kandidáta do Senátu. Pozdější profil Senátu nelze zpětně použít jako důkaz tehdejšího mandátu. Tomáš Navrátil je druhý host. Lukáš Matoška je moderátor a spolu s redakční značkou ntu autor textu, nikoli host. Program dokládá jednu premiéru a tři reprízy. Vydání je na obou osách doloženě nerelevantní, takže se stranická skóre KDU-ČSL nepoužijí.",
+        "professionalSource": {
+          "label": "ČRo – role Josefa Bazaly v debatě 20. srpna 2026",
+          "url": "https://www.irozhlas.cz/zpravy-domov/stavebni-zakon-nikoho-nezvyhodnuje-veri-v-ano-lidovci-mame-pravni-analyzy-pro_2608201945_elev"
+        },
+        "economic": "Bazala kritizuje centralizaci stavebního řízení, zásah do pravomocí obcí a nestandardní legislativní proces. Text nedokládá návrh měnit celkovou daňovou zátěž, veřejné výdaje nebo přerozdělování, proto je jeho příspěvek pro ekonomickou osu mimo rozsah.",
+        "economicEvidence": {
+          "author": "Josef Bazala",
+          "date": "2026-08-20",
+          "locator": "Úvodní odpověď k centralizaci stavebního řízení",
+          "quote": "novela je skutečně revolucí ve stavebním řízení, kdy centralizuje moc.",
+          "url": "https://www.irozhlas.cz/zpravy-domov/stavebni-zakon-nikoho-nezvyhodnuje-veri-v-ano-lidovci-mame-pravni-analyzy-pro_2608201945_elev"
+        },
+        "cultural": "Bazala posuzuje rozdělení pravomocí mezi obecní radu, zastupitelstvo a centrální stavební správu. Nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je jeho příspěvek pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Josef Bazala",
+          "date": "2026-08-20",
+          "locator": "Odpověď k odchylkám od územního plánu",
+          "quote": "rozhodně by bylo vhodnější, aby tyto odchylky schvalovalo zastupitelstvo.",
+          "url": "https://www.irozhlas.cz/zpravy-domov/stavebni-zakon-nikoho-nezvyhodnuje-veri-v-ano-lidovci-mame-pravni-analyzy-pro_2608201945_elev"
         }
       }
     ]

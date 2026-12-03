@@ -1,0 +1,121 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-08-20",
+    "topic": "Ústavnost a dopady novely stavebního zákona",
+    "source": "https://www.mujrozhlas.cz/pro-proti/stavebni-zakon-nikoho-nezvyhodnuje-veri-v-ano-lidovci-mame-pravni-analyzy-pro-ustavni",
+    "organizations": [
+      "ANO",
+      "KDU-ČSL"
+    ],
+    "creditSource": "https://www.irozhlas.cz/zpravy-domov/stavebni-zakon-nikoho-nezvyhodnuje-veri-v-ano-lidovci-mame-pravni-analyzy-pro_2608201945_elev",
+    "guestCredits": [
+      {
+        "name": "Tomáš Navrátil",
+        "capacity": "senátor za ANO 2011 a primátor Opavy"
+      },
+      {
+        "name": "Josef Bazala",
+        "capacity": "místopředseda senátorského klubu KDU-ČSL a kandidát do Senátu"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21199895,
+        "start": "2026-08-20T09:32:05+02:00",
+        "end": "2026-08-20T09:59:54+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21199925,
+        "start": "2026-08-20T14:32:02+02:00",
+        "end": "2026-08-20T14:59:51+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21199959,
+        "start": "2026-08-20T22:34:52+02:00",
+        "end": "2026-08-20T22:58:18+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21199979,
+        "start": "2026-08-21T03:30:52+02:00",
+        "end": "2026-08-21T03:58:41+02:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Interview Plus",
+    "date": "2026-08-20",
+    "topic": "Zrušení eurocenter a veřejná komunikace o Evropské unii",
+    "source": "https://www.mujrozhlas.cz/interview-plus/niedermayer-ruseni-eurocenter-zapada-do-kulturnich-valek-kopani-do-bruselu-zachazi",
+    "organizations": [
+      "TOP 09"
+    ],
+    "creditSource": "https://www.irozhlas.cz/zpravy-domov/niedermayer-ruseni-eurocenter-zapada-do-kulturnich-valek-kopani-do-bruselu_2608201911_ape",
+    "guestCredits": [
+      {
+        "name": "Luděk Niedermayer",
+        "capacity": "europoslanec za TOP 09 a ekonom"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21199907,
+        "start": "2026-08-20T11:33:30+02:00",
+        "end": "2026-08-20T11:59:41+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21199931,
+        "start": "2026-08-20T15:33:19+02:00",
+        "end": "2026-08-20T15:59:24+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21199983,
+        "start": "2026-08-21T06:04:12+02:00",
+        "end": "2026-08-21T06:30:17+02:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Dvacet minut Radiožurnálu",
+    "date": "2026-08-20",
+    "topic": "Financování adiktologických služeb a přesun protidrogové politiky",
+    "source": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/se-415-miliony-vystacime-protoze-musime-premier-uznal-ze-je-malo-rika",
+    "organizations": [
+      "Asociace poskytovatelů adiktologických služeb (APAS)"
+    ],
+    "creditSource": "https://radiozurnal.rozhlas.cz/se-415-miliony-vystacime-protoze-musime-premier-uznal-ze-je-malo-rika-helena-9637909",
+    "guestCredits": [
+      {
+        "name": "Helena Gherasim",
+        "capacity": "předsedkyně Rady Asociace poskytovatelů adiktologických služeb"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21199938,
+        "start": "2026-08-20T17:06:00+02:00",
+        "end": "2026-08-20T17:30:00+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21199965,
+        "start": "2026-08-21T00:10:17+02:00",
+        "end": "2026-08-21T00:34:21+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21199988,
+        "start": "2026-08-21T04:05:35+02:00",
+        "end": "2026-08-21T04:29:37+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]

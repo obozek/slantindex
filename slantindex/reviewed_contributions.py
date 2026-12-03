@@ -67,7 +67,7 @@ def reviewed_window(directory, audit, broadcasts, timings, summary, complete):
         else:
             represented = (review and claim["capacity"] in ("politician", "institution")
                            and claim["organization"] == review["organization"] in ep["organizations"])
-            personal = (review and claim["capacity"] == "independent" and claim["organization"] is None
+            personal = (review and claim["capacity"] in ("independent", "politician", "public-official", "expert")
                         and review["organization"] is None and claim.get("subject") == review["subject"])
             require(claim["status"] == "relevant" and review and review["axis"] == axis
                     and review["since"] <= ep["date"] and (not review["until"] or ep["date"] < review["until"])

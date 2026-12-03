@@ -1030,6 +1030,37 @@ class ResearchWindowTests(unittest.TestCase):
                          {"insufficient": 600})
         self.assertEqual(summary["axes"]["cultural"]["time"]["excluded"], 600)
 
+    def test_august_personal_score_overrides_politicians_party_for_the_appearance(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/interview-plus/"
+                     "niedermayer-ruseni-eurocenter-zapada-do-kulturnich-valek-"
+                     "kopani-do-bruselu-zachazi")
+        episodes = json.loads((source / "broadcasts" / "2026-08-20.json").read_text())
+        episode = next(item for item in episodes if item["source"] == recording)
+        decisions = [item for item in json.loads(
+            (source / "reviewed-contributions.json").read_text())["appearances"]
+            if item["recording"] == recording]
+        economic = next(item for item in decisions if item["axis"] == "economic")
+        self.assertEqual((economic["capacity"], economic["organization"],
+                          economic["assessment"]),
+                         ("politician", "TOP 09",
+                          "ludek-niedermayer-economic-2026-08"))
+
+        audit = {
+            "minutes": 10,
+            "approved": {axis: {} for axis in ("economic", "cultural")},
+        }
+        summary = {"axes": {axis: {"time": {}}
+                            for axis in ("economic", "cultural")}}
+        reviewed_window(source, audit, [episode], [{
+            "recording": recording,
+            "slotId": 21199907,
+            "externalGuests": 1,
+            "minutes": 10,
+        }], summary, True)
+        self.assertEqual(summary["axes"]["economic"]["time"]["bins"][1], 600)
+        self.assertEqual(summary["axes"]["cultural"]["time"]["excluded"], 600)
+
     def test_september_fuel_prices_debate_applies_party_scores_and_excludes_cultural_axis(self):
         source = ROOT / "data/research"
         recording = ("https://www.mujrozhlas.cz/pro-proti/"

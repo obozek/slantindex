@@ -472,5 +472,23 @@
     },
     "reason": "ČMKOS podporuje zvýšení tarifů ve veřejné sféře a odmítá vytvořit úsporu odebráním osobních příplatků nad výši tarifního navýšení. Jde o omezený návrh vyšších veřejných mzdových výdajů v jedné oblasti; od 17. září jej nahrazuje širší návrh ČMKOS +2.",
     "additionalSources": []
+  },
+  {
+    "organization": "Asociace poskytovatelů adiktologických služeb (APAS)",
+    "axis": "economic",
+    "proposedScore": 1,
+    "decision": "pending",
+    "since": "2026-08-20",
+    "evidence": {
+      "author": "Helena Gherasim za APAS",
+      "date": "2026-08-20",
+      "locator": "Odpověď k potřebné výši dotačního titulu pro rok 2027",
+      "quote": "pro další rok předpokládáme, že to bude 623 milionů korun. To je částka, kterou stávající adiktologické služby hlásí jako potřebnou",
+      "url": "https://radiozurnal.rozhlas.cz/se-415-miliony-vystacime-protoze-musime-premier-uznal-ze-je-malo-rika-helena-9637909"
+    },
+    "reason": "Předsedkyně Rady mluví za asociaci a žádá zvýšit státní dotační titul nad stávajících 415 milionů korun na částku potřebnou pro zachování služeb. Jde o omezené zvýšení veřejných výdajů v jedné oblasti, ne o široký daňový nebo výdajový program.",
+    "additionalSources": [
+      "https://www.asociace.org/prvni-den-pod-zdravotnictvim-adiktologicke-sluzby-cekaji-na-zaruky-pravidla-a-odpovedne-vedeni/"
+    ]
   }
 ]

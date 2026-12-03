@@ -734,5 +734,32 @@
       "vpl"
     ],
     "bylineSource": "https://radiozurnal.rozhlas.cz/unikatni-nahravka-z-prvnich-hodin-okupace-vystavba-osady-na-zapadnim-brehu-9638084"
+  },
+  "https://www.irozhlas.cz/zpravy-domov/stavebni-zakon-nikoho-nezvyhodnuje-veri-v-ano-lidovci-mame-pravni-analyzy-pro_2608201945_elev": {
+    "presenter": "Lukáš Matoška",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/20/plus.json",
+    "byline": [
+      "Lukáš Matoška",
+      "ntu"
+    ],
+    "bylineSource": "https://www.irozhlas.cz/zpravy-domov/stavebni-zakon-nikoho-nezvyhodnuje-veri-v-ano-lidovci-mame-pravni-analyzy-pro_2608201945_elev"
+  },
+  "https://www.irozhlas.cz/zpravy-domov/niedermayer-ruseni-eurocenter-zapada-do-kulturnich-valek-kopani-do-bruselu_2608201911_ape": {
+    "presenter": "Petr Vizina",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/20/plus.json",
+    "byline": [
+      "Petr Vizina",
+      "ert"
+    ],
+    "bylineSource": "https://www.irozhlas.cz/zpravy-domov/niedermayer-ruseni-eurocenter-zapada-do-kulturnich-valek-kopani-do-bruselu_2608201911_ape"
+  },
+  "https://radiozurnal.rozhlas.cz/se-415-miliony-vystacime-protoze-musime-premier-uznal-ze-je-malo-rika-helena-9637909": {
+    "presenter": "Vladimír Kroc",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/20/plus.json",
+    "byline": [
+      "Vladimír Kroc",
+      "opa"
+    ],
+    "bylineSource": "https://radiozurnal.rozhlas.cz/se-415-miliony-vystacime-protoze-musime-premier-uznal-ze-je-malo-rika-helena-9637909"
   }
 }

@@ -2674,5 +2674,36 @@
         "url": "https://radiozurnal.rozhlas.cz/unikatni-nahravka-z-prvnich-hodin-okupace-vystavba-osady-na-zapadnim-brehu-9638084"
       }
     ]
+  },
+  {
+    "id": "apas",
+    "name": "Asociace poskytovatelů adiktologických služeb (APAS)",
+    "kind": "Profesní asociace poskytovatelů sociálních a zdravotních služeb",
+    "description": "APAS sdružuje organizace poskytující prevenci a léčbu závislostí a zastupuje jejich společné odborné a provozní zájmy.",
+    "about": "https://www.asociace.org/o-nas/",
+    "finding": "Předsedkyně Rady Helena Gherasim v srpnu 2026 jménem sektoru požadovala navýšení státního dotačního titulu nad 415 milionů korun. Asociace na svém webu současně žádala písemné záruky financování pro rok 2027. Logo nepřebíráme, protože dohledaný web neuvádí licenci ani podmínky dalšího užití.",
+    "publication": "https://www.asociace.org/prvni-den-pod-zdravotnictvim-adiktologicke-sluzby-cekaji-na-zaruky-pravidla-a-odpovedne-vedeni/",
+    "example": {
+      "date": "2026-08-20",
+      "show": "Dvacet minut Radiožurnálu",
+      "topic": "Financování adiktologických služeb a přesun protidrogové politiky",
+      "url": "https://radiozurnal.rozhlas.cz/se-415-miliony-vystacime-protoze-musime-premier-uznal-ze-je-malo-rika-helena-9637909"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-08-20",
+        "reason": "Předsedkyně Rady jménem asociace vyčíslila potřebu 623 milionů korun pro rok 2027 a žádala zvýšit státní dotační titul nad 415 milionů. Jde o omezený institucionální návrh vyšších veřejných výdajů v jedné oblasti, proto je schválené ekonomické skóre APAS +1.",
+        "document": "ČRo, Dvacet minut Radiožurnálu – rozhovor s Helenou Gherasim",
+        "url": "https://radiozurnal.rozhlas.cz/se-415-miliony-vystacime-protoze-musime-premier-uznal-ze-je-malo-rika-helena-9637909"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-08-20",
+        "reason": "Rozhovor se týká financování, správy a kapacity adiktologických služeb. Nedokládá návrh APAS měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je účast na kulturní ose mimo rozsah.",
+        "document": "ČRo, Dvacet minut Radiožurnálu – rozhovor s Helenou Gherasim",
+        "url": "https://radiozurnal.rozhlas.cz/se-415-miliony-vystacime-protoze-musime-premier-uznal-ze-je-malo-rika-helena-9637909"
+      }
+    ]
   }
 ]

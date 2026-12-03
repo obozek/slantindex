@@ -590,5 +590,29 @@
     "checked": "2026-12-03",
     "source": "https://is.cuni.cz/webapps/whois2/org/1216066939576916/",
     "label": "Univerzita Karlova – vedení Plicní kliniky v Hradci Králové"
+  },
+  {
+    "guest": "helena-gherasim",
+    "institution": "apas",
+    "role": "Předsedkyně Rady",
+    "checked": "2026-12-03",
+    "source": "https://www.asociace.org/kontakty/",
+    "label": "APAS – členové Rady Asociace"
+  },
+  {
+    "guest": "tomas-navratil",
+    "institution": "ano",
+    "role": "Senátor zvolený za ANO 2011 v mandátu 2024–2030",
+    "checked": "2026-12-03",
+    "source": "https://www.senat.cz/senatori/index.php?O=15&ke_dni=20.08.2026&lng=cz&par_3=481",
+    "label": "Senát Parlamentu ČR – profil Tomáše Navrátila k 20. srpnu 2026"
+  },
+  {
+    "guest": "josef-bazala",
+    "institution": "kdu-csl",
+    "role": "Místopředseda senátorského klubu KDU-ČSL a kandidát do Senátu podle textu ČRo",
+    "checked": "2026-12-03",
+    "source": "https://www.irozhlas.cz/zpravy-domov/stavebni-zakon-nikoho-nezvyhodnuje-veri-v-ano-lidovci-mame-pravni-analyzy-pro_2608201945_elev",
+    "label": "ČRo – role Josefa Bazaly v debatě 20. srpna 2026"
   }
 ]
