@@ -628,5 +628,21 @@
     "license": "CC BY-SA 4.0",
     "image": "/profily/ondrej-kolar.webp",
     "alt": "Ondřej Kolář v roce 2019"
+  },
+  "denis-doksansky": {
+    "source": "https://commons.wikimedia.org/wiki/File:Denis_Doksansky.jpg",
+    "credit": "natea88",
+    "license": "CC BY-SA 4.0",
+    "image": "/profily/denis-doksansky.jpg",
+    "original": true,
+    "alt": "Denis Doksanský v roce 2014"
+  },
+  "jan-lipavsky": {
+    "source": "https://commons.wikimedia.org/wiki/File:Jan_Lipavsk%C3%BD_2022.jpg",
+    "credit": "David Sedlecký",
+    "license": "CC BY-SA 4.0",
+    "image": "/profily/jan-lipavsky.jpg",
+    "original": true,
+    "alt": "Jan Lipavský v roce 2022"
   }
 }

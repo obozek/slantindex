@@ -1748,6 +1748,66 @@ class ResearchWindowTests(unittest.TestCase):
             self.assertTrue((ROOT / "site/public" /
                              images[key]["image"].lstrip("/")).is_file())
 
+    def test_september_afd_debate_keeps_cultural_uncertainty_and_excludes_economic(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/pro-proti/"
+                     "doksansky-nemci-volili-afd-kvuli-strachu-z-migrace-"
+                     "lipavsky-pro-radikaly-je-ale-i-cech")
+        episode = json.loads((source / "broadcasts" / "2026-09-08.json").read_text())[0]
+        self.assertEqual((episode["date"], episode["organizations"]),
+                         ("2026-09-08", ["ANO", "ODS"]))
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]], [
+            (21256975, False), (21257039, True), (21257059, True),
+        ])
+        self.assertEqual([item["name"] for item in episode["guestCredits"]],
+                         ["Denis Doksanský", "Jan Lipavský"])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        assessments = {item["id"]: item for item in reviewed["assessments"]}
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] == recording]
+        self.assertEqual({(item["person"], item["axis"], item["status"],
+                           item["assessment"]) for item in decisions}, {
+            ("Denis Doksanský", "economic", "excluded", None),
+            ("Denis Doksanský", "cultural", "relevant",
+             "denis-doksansky-cultural-insufficient-2026"),
+            ("Jan Lipavský", "economic", "excluded", None),
+            ("Jan Lipavský", "cultural", "relevant",
+             "jan-lipavsky-cultural-insufficient-2026"),
+        })
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in decisions}, {("equal-share", 2)})
+        for key in ("denis-doksansky-cultural-insufficient-2026",
+                    "jan-lipavsky-cultural-insufficient-2026"):
+            self.assertEqual((assessments[key]["status"], assessments[key]["score"]),
+                             ("insufficient", None))
+
+        profiles = {item["id"]: item for item in
+                    json.loads((source / "public-guest-profiles.json").read_text())}
+        self.assertEqual(profiles["denis-doksansky"]["appearances"][0]["institution"],
+                         "ano")
+        self.assertEqual(profiles["jan-lipavsky"]["appearances"][0]["institution"],
+                         "ods")
+        self.assertIn("bez skóre",
+                      profiles["denis-doksansky"]["appearances"][0]["roleNote"])
+        self.assertIn("bez osobního skóre",
+                      profiles["jan-lipavsky"]["appearances"][0]["roleNote"])
+
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        self.assertTrue({("denis-doksansky", "ano"), ("jan-lipavsky", "ods")} <=
+                        {(item["guest"], item["institution"])
+                         for item in affiliations})
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        self.assertEqual(credits[episode["creditSource"]]["presenter"],
+                         "Lukáš Matoška")
+        self.assertEqual(credits[episode["creditSource"]]["byline"],
+                         ["Lukáš Matoška", "ntu"])
+        images = json.loads((source / "profile-images.json").read_text())
+        for key in ("denis-doksansky", "jan-lipavsky"):
+            self.assertEqual(images[key]["license"], "CC BY-SA 4.0")
+            self.assertTrue((ROOT / "site/public" /
+                             images[key]["image"].lstrip("/")).is_file())
+
     def test_september_agrofert_subsidy_debate_applies_party_scores_and_excludes_cultural(self):
         source = ROOT / "data/research"
         recording = ("https://www.mujrozhlas.cz/pro-proti/"

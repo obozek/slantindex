@@ -286,5 +286,21 @@
     "checked": "2026-12-03",
     "source": "https://www.europarl.europa.eu/meps/cs/256846/ONDREJ_KOLAR/history/10",
     "label": "Evropský parlament – národní strana Ondřeje Koláře"
+  },
+  {
+    "guest": "denis-doksansky",
+    "institution": "ano",
+    "role": "Poslanec a člen Poslaneckého klubu ANO 2011",
+    "checked": "2026-12-03",
+    "source": "https://www.psp.cz/cgi-bin/win/sqw/detail.sqw?id=7000&l=cz&o=10",
+    "label": "Poslanecká sněmovna – mandát a členství Denise Doksanského v klubu ANO"
+  },
+  {
+    "guest": "jan-lipavsky",
+    "institution": "ods",
+    "role": "Poslanec a člen Poslaneckého klubu ODS",
+    "checked": "2026-12-03",
+    "source": "https://www.psp.cz/sqw/detail.sqw?id=6537&o=10",
+    "label": "Poslanecká sněmovna – mandát a členství Jana Lipavského v klubu ODS"
   }
 ]

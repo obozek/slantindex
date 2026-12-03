@@ -4222,5 +4222,79 @@
         }
       }
     ]
+  },
+  {
+    "id": "denis-doksansky",
+    "name": "Denis Doksanský",
+    "description": "Poslanec hnutí ANO, člen zahraničního výboru a místopředseda výboru pro evropské záležitosti. V Pro a proti spojoval volební úspěch AfD s odporem německých voličů k migrační politice.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-08",
+        "topic": "Dopady volebního úspěchu AfD na Česko a Evropu",
+        "url": "https://plus.rozhlas.cz/doksansky-nemci-volili-afd-kvuli-strachu-z-migrace-lipavsky-pro-radikaly-je-ale-9641645",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/doksansky-nemci-volili-afd-kvuli-strachu-z-migrace-lipavsky-pro-radikaly-je-ale-i-cech",
+        "institution": "ano",
+        "affiliationRole": "Poslanec za",
+        "roleNote": "ČRo uvádí jako hosty Denise Doksanského za ANO a Jana Lipavského za ODS. Lukáš Matoška je moderátor a spolu s redakční značkou ntu autor textu, nikoli host. Program dokládá jednu premiéru a dvě reprízy. Ekonomická osa je doloženě nerelevantní; kulturní výrok je relevantní, ale bez konkrétního návrhu zůstává bez skóre a stranické skóre ANO se nepřenáší.",
+        "professionalSource": {
+          "label": "Poslanecká sněmovna – profil Denise Doksanského",
+          "url": "https://www.psp.cz/cgi-bin/win/sqw/detail.sqw?id=7000&l=cz&o=10"
+        },
+        "economic": "Debata se týká dopadů volebního úspěchu AfD, migrace, bezpečnosti a zahraniční politiky. Doksanský nenavrhuje změnu celkové daňové zátěže ani přerozdělování; jeho podíl je proto doloženě mimo ekonomickou osu.",
+        "economicEvidence": {
+          "author": "Lukáš Matoška",
+          "date": "2026-09-08",
+          "locator": "Závěrečné vymezení vydání",
+          "quote": "Stává se Evropa zranitelnější v hybridní válce s Ruskem? A jak by měli výsledky nedělních voleb v Sasku-Anhaltsku reflektovat čeští politici?",
+          "url": "https://plus.rozhlas.cz/doksansky-nemci-volili-afd-kvuli-strachu-z-migrace-lipavsky-pro-radikaly-je-ale-9641645"
+        },
+        "cultural": "Doksanský spojuje úspěch AfD s odporem vůči benevolentní migrační politice. Jde o kulturně relevantní postoj, ale text neobsahuje jeho konkrétní návrh právního omezení migrace nebo práv cizinců; osobní skóre proto zůstává nedoložené.",
+        "culturalEvidence": {
+          "author": "Denis Doksanský",
+          "date": "2026-09-08",
+          "locator": "Úvodní odpověď, hodnocení důvodů volebního úspěchu AfD",
+          "quote": "A také z toho, jak působila politika v Německu, která byla obrovsky benevolentní vůči migraci.",
+          "url": "https://plus.rozhlas.cz/doksansky-nemci-volili-afd-kvuli-strachu-z-migrace-lipavsky-pro-radikaly-je-ale-9641645"
+        }
+      }
+    ]
+  },
+  {
+    "id": "jan-lipavsky",
+    "name": "Jan Lipavský",
+    "description": "Poslanec ODS a bývalý ministr zahraničních věcí. V Pro a proti varoval před nedemokratickými částmi programu AfD a jejich dopadem na cizince včetně Čechů.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-09-08",
+        "topic": "Dopady volebního úspěchu AfD na Česko a Evropu",
+        "url": "https://plus.rozhlas.cz/doksansky-nemci-volili-afd-kvuli-strachu-z-migrace-lipavsky-pro-radikaly-je-ale-9641645",
+        "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/doksansky-nemci-volili-afd-kvuli-strachu-z-migrace-lipavsky-pro-radikaly-je-ale-i-cech",
+        "institution": "ods",
+        "affiliationRole": "Poslanec za",
+        "roleNote": "ČRo uvádí jako hosty Jana Lipavského za ODS a Denise Doksanského za ANO. Lukáš Matoška je moderátor a spolu s redakční značkou ntu autor textu, nikoli host. Program dokládá jednu premiéru a dvě reprízy. Ekonomická osa je doloženě nerelevantní; kulturní výrok je relevantní, ale bez konkrétního návrhu zůstává bez osobního skóre a schválené skóre ODS se na něj nepřenáší.",
+        "professionalSource": {
+          "label": "Poslanecká sněmovna – profil Jana Lipavského",
+          "url": "https://www.psp.cz/sqw/detail.sqw?id=6537&o=10"
+        },
+        "economic": "Debata se týká dopadů volebního úspěchu AfD, migrace, bezpečnosti a zahraniční politiky. Lipavský nenavrhuje změnu celkové daňové zátěže ani přerozdělování; jeho podíl je proto doloženě mimo ekonomickou osu.",
+        "economicEvidence": {
+          "author": "Lukáš Matoška",
+          "date": "2026-09-08",
+          "locator": "Závěrečné vymezení vydání",
+          "quote": "Stává se Evropa zranitelnější v hybridní válce s Ruskem? A jak by měli výsledky nedělních voleb v Sasku-Anhaltsku reflektovat čeští politici?",
+          "url": "https://plus.rozhlas.cz/doksansky-nemci-volili-afd-kvuli-strachu-z-migrace-lipavsky-pro-radikaly-je-ale-9641645"
+        },
+        "cultural": "Lipavský odmítá části programu AfD jako nedemokratické a rozdělující Němce do dvou kategorií. Jde o kulturně relevantní obhajobu rovnosti, ale text neobsahuje konkrétní návrh rozšíření práv; osobní skóre proto zůstává nedoložené.",
+        "culturalEvidence": {
+          "author": "Jan Lipavský",
+          "date": "2026-09-08",
+          "locator": "Úvodní odpověď, hodnocení programu AfD",
+          "quote": "Další pohled je, že to vede k zamyšlení, co všechno může AfD ze svého programu prosadit, protože tam jsou věci, které skutečně nejsou demokratické a rozdělují Němce na dvě kategorie.",
+          "url": "https://plus.rozhlas.cz/doksansky-nemci-volili-afd-kvuli-strachu-z-migrace-lipavsky-pro-radikaly-je-ale-9641645"
+        }
+      }
+    ]
   }
 ]

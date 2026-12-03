@@ -581,5 +581,14 @@
       "aha"
     ],
     "bylineSource": "https://plus.rozhlas.cz/pohreb-mladice-mela-evropa-vic-odsoudit-mini-kolar-stanek-meli-bychom-tu-zemi-9641884"
+  },
+  "https://plus.rozhlas.cz/doksansky-nemci-volili-afd-kvuli-strachu-z-migrace-lipavsky-pro-radikaly-je-ale-9641645": {
+    "presenter": "Lukáš Matoška",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/09/08/plus.json",
+    "byline": [
+      "Lukáš Matoška",
+      "ntu"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/doksansky-nemci-volili-afd-kvuli-strachu-z-migrace-lipavsky-pro-radikaly-je-ale-9641645"
   }
 }
