@@ -4824,5 +4824,47 @@
         }
       }
     ]
+  },
+  {
+    "id": "katerina-eklova",
+    "name": "Kateřina Eklová",
+    "description": "Expertka na udržitelnost budov a architektury, spoluzakladatelka Rethink Architecture a vyučující a výzkumná pracovnice Fakulty stavební ČVUT. V Osobnosti Plus vysvětlovala, jak omezit přehřívání budov a měst.",
+    "portraitNote": {
+      "text": "ČRo zveřejnil portrét Kateřiny Eklové s kreditem Kateřiny Cibulky, ale bez doloženého oprávnění k dalšímu převzetí. Profil jej proto nepřebírá.",
+      "url": "https://www.mujrozhlas.cz/osobnost-plus/nejdriv-stineni-pak-klimatizace-ta-urcite-patri-do-nemocnic-nebo-domovu-pro-seniory",
+      "label": "Fotografie Kateřiny Eklové na mujRozhlas"
+    },
+    "appearances": [
+      {
+        "show": "Osobnost Plus",
+        "date": "2026-08-27",
+        "topic": "Přizpůsobení budov a měst extrémnímu horku",
+        "url": "https://plus.rozhlas.cz/nejdriv-stineni-pak-klimatizace-ta-urcite-patri-do-nemocnic-nebo-domovu-pro-9639145",
+        "archiveUrl": "https://www.mujrozhlas.cz/osobnost-plus/nejdriv-stineni-pak-klimatizace-ta-urcite-patri-do-nemocnic-nebo-domovu-pro-seniory",
+        "institution": "rethink-architecture",
+        "affiliationRole": "Spoluzakladatelka Rethink Architecture; vyučující a výzkumná pracovnice Fakulty stavební ČVUT",
+        "roleNote": "ČRo uvádí Kateřinu Eklovou jako jedinou hostku a expertku na udržitelnost budov a architektury. Světlana Witowská je moderátorka a spolu s redakční značkou esta autorka textu, nikoli hostka. Program dokládá jednu premiéru a dvě reprízy. Profesní zdroje dokládají vazbu na Rethink Architecture a Fakultu stavební ČVUT, ale ČRo ji v tomto vydání nepředstavuje jako mluvčí těchto institucí; žádné institucionální skóre se proto nepřenáší.",
+        "professionalSource": {
+          "label": "Rethink Architecture – tým a profesní role Kateřiny Eklové",
+          "url": "https://www.rethinkarchitecture.cz/o-nas"
+        },
+        "economic": "Rozhovor se omezuje na technická a praktická opatření proti přehřívání budov a měst. Nedokládá návrh Kateřiny Eklové ani přidružených institucí měnit celkovou daňovou zátěž, veřejné výdaje nebo přerozdělování, proto je účast doloženě mimo ekonomickou osu.",
+        "economicEvidence": {
+          "author": "Kateřina Eklová",
+          "date": "2026-08-27",
+          "locator": "Doporučení vnějšího stínění jako prvního opatření",
+          "quote": "Vnější stínění je nejrychlejší věc s dobrým poměrem ceny a výkonu.",
+          "url": "https://plus.rozhlas.cz/nejdriv-stineni-pak-klimatizace-ta-urcite-patri-do-nemocnic-nebo-domovu-pro-9639145"
+        },
+        "cultural": "Rozhovor řeší stavební řešení, městskou zeleň a tepelný komfort. Nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je účast doloženě mimo kulturní osu.",
+        "culturalEvidence": {
+          "author": "Kateřina Eklová",
+          "date": "2026-08-27",
+          "locator": "Oddíl Udržitelnost starých budov",
+          "quote": "Udržitelná budova může být v první řadě ta, která už stojí a my ji pouze rekonstruujeme a dobře se o ni staráme.",
+          "url": "https://plus.rozhlas.cz/nejdriv-stineni-pak-klimatizace-ta-urcite-patri-do-nemocnic-nebo-domovu-pro-9639145"
+        }
+      }
+    ]
   }
 ]

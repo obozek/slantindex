@@ -45,5 +45,42 @@
         "repeat": true
       }
     ]
+  },
+  {
+    "show": "Osobnost Plus",
+    "date": "2026-08-27",
+    "topic": "Přizpůsobení budov a měst extrémnímu horku",
+    "source": "https://www.mujrozhlas.cz/osobnost-plus/nejdriv-stineni-pak-klimatizace-ta-urcite-patri-do-nemocnic-nebo-domovu-pro-seniory",
+    "organizations": [
+      "Rethink Architecture",
+      "České vysoké učení technické v Praze"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/nejdriv-stineni-pak-klimatizace-ta-urcite-patri-do-nemocnic-nebo-domovu-pro-9639145",
+    "guestCredits": [
+      {
+        "name": "Kateřina Eklová",
+        "capacity": "expertka na udržitelnost budov a architektury"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21200641,
+        "start": "2026-08-27T10:34:01+02:00",
+        "end": "2026-08-27T11:00:00+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21200681,
+        "start": "2026-08-27T17:33:40+02:00",
+        "end": "2026-08-27T17:58:50+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21200711,
+        "start": "2026-08-28T01:33:45+02:00",
+        "end": "2026-08-28T01:58:55+02:00",
+        "repeat": true
+      }
+    ]
   }
 ]

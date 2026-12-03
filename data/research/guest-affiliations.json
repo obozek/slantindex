@@ -414,5 +414,21 @@
     "checked": "2026-12-03",
     "source": "https://www.hrad.cz/cs/prezident-cr/soucasny-prezident-cr/poradci-prezidenta-republiky",
     "label": "Pražský hrad – poradci prezidenta republiky"
+  },
+  {
+    "guest": "katerina-eklova",
+    "institution": "rethink-architecture",
+    "role": "Spoluzakladatelka",
+    "checked": "2026-12-03",
+    "source": "https://www.rethinkarchitecture.cz/o-nas",
+    "label": "Rethink Architecture – tým a profesní role Kateřiny Eklové"
+  },
+  {
+    "guest": "katerina-eklova",
+    "institution": "cvut",
+    "role": "Vyučující a výzkumná pracovnice Fakulty stavební",
+    "checked": "2026-12-03",
+    "source": "https://usermap.cvut.cz/profile/400ebb9a-f92e-450f-9ca0-02e76bc04223",
+    "label": "ČVUT – univerzitní profil Kateřiny Eklové"
   }
 ]

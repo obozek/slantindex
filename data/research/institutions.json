@@ -2288,5 +2288,36 @@
         "url": "https://plus.rozhlas.cz/eu-a-izrael-hladik-verejne-vyzvy-nemusi-vest-k-vysledku-petricek-malo-vyuzivame-9639133"
       }
     ]
+  },
+  {
+    "id": "rethink-architecture",
+    "name": "Rethink Architecture",
+    "kind": "Expertní nezisková organizace",
+    "description": "Rethink Architecture vzdělává a propojuje profesionály ve stavebnictví a věnuje se environmentální, ekonomické a sociální udržitelnosti budov a měst. Kateřina Eklová je její spoluzakladatelkou.",
+    "about": "https://www.rethinkarchitecture.cz/o-nas",
+    "finding": "Profesní zdroj potvrzuje spoluzakladatelskou roli Kateřiny Eklové. ČRo ji ale v tomto vydání uvádí jako expertku, nikoli jako mluvčí organizace, a rozhovor je navíc pro obě projektové osy mimo rozsah. Osobní výroky se proto nepřenášejí na Rethink Architecture a institucionální skóre nevzniká.",
+    "publication": "https://plus.rozhlas.cz/nejdriv-stineni-pak-klimatizace-ta-urcite-patri-do-nemocnic-nebo-domovu-pro-9639145",
+    "example": {
+      "date": "2026-08-27",
+      "show": "Osobnost Plus",
+      "topic": "Přizpůsobení budov a měst extrémnímu horku",
+      "url": "https://plus.rozhlas.cz/nejdriv-stineni-pak-klimatizace-ta-urcite-patri-do-nemocnic-nebo-domovu-pro-9639145"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-08-27",
+        "reason": "Eklová popisuje technická opatření proti přehřívání budov. ČRo ji nepředstavuje jako mluvčí organizace a podklad neobsahuje návrh Rethink Architecture měnit celkové daně, veřejné výdaje nebo přerozdělování; ekonomické skóre instituce proto nevzniká.",
+        "document": "ČRo Plus, Osobnost Plus – adaptace budov na extrémní horko",
+        "url": "https://plus.rozhlas.cz/nejdriv-stineni-pak-klimatizace-ta-urcite-patri-do-nemocnic-nebo-domovu-pro-9639145"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-08-27",
+        "reason": "Doložená účast řeší stavební řešení a tepelný komfort. Neobsahuje návrh Rethink Architecture měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života; kulturní skóre instituce proto nevzniká.",
+        "document": "ČRo Plus, Osobnost Plus – adaptace budov na extrémní horko",
+        "url": "https://plus.rozhlas.cz/nejdriv-stineni-pak-klimatizace-ta-urcite-patri-do-nemocnic-nebo-domovu-pro-9639145"
+      }
+    ]
   }
 ]
