@@ -2226,5 +2226,67 @@
         "url": "https://plus.rozhlas.cz/kastrace-toulavych-kocek-potrebujeme-rychle-reseni-tvrdi-safrankova-z-spd-obce-9639075"
       }
     ]
+  },
+  {
+    "id": "ministerstvo-zahranicnich-veci",
+    "name": "Ministerstvo zahraničních věcí ČR",
+    "kind": "Ústřední orgán státní správy",
+    "description": "Ministerstvo zahraničních věcí zajišťuje zahraniční politiku České republiky a její diplomatické vztahy. Petr Hladík vede odbor Blízkého východu a severní Afriky.",
+    "about": "https://mzv.gov.cz/jnp/cz/o_ministerstvu/struktura/zivotopisy_reditelu/sekce_bezpecnostni_a_mimoevropskych_zemi/odbor_blizkeho_vychodu_a_severni_afriky.html",
+    "finding": "Petr Hladík ve vydání vystupuje jako ředitel odboru MZV a popisuje postoj české diplomacie. Debata o účinnosti veřejných výzev vůči Izraeli je však doloženě mimo obě projektové osy, takže institucionální skóre nevzniká.",
+    "publication": "https://plus.rozhlas.cz/eu-a-izrael-hladik-verejne-vyzvy-nemusi-vest-k-vysledku-petricek-malo-vyuzivame-9639133",
+    "example": {
+      "date": "2026-08-27",
+      "show": "Pro a proti",
+      "topic": "Diplomatický a ekonomický tlak Evropské unie na Izrael",
+      "url": "https://plus.rozhlas.cz/eu-a-izrael-hladik-verejne-vyzvy-nemusi-vest-k-vysledku-petricek-malo-vyuzivame-9639133"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-08-27",
+        "reason": "Hladík porovnává veřejnou a zákulisní diplomacii vůči Izraeli. Podklad neobsahuje návrh MZV měnit celkovou daňovou zátěž, veřejné výdaje nebo přerozdělování, takže ekonomické skóre nevzniká.",
+        "document": "ČRo Plus, Pro a proti – vztah Evropské unie a Izraele",
+        "url": "https://plus.rozhlas.cz/eu-a-izrael-hladik-verejne-vyzvy-nemusi-vest-k-vysledku-petricek-malo-vyuzivame-9639133"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-08-27",
+        "reason": "Doložená účast řeší zahraničněpolitické nástroje. Neobsahuje návrh MZV měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, takže kulturní skóre nevzniká.",
+        "document": "ČRo Plus, Pro a proti – vztah Evropské unie a Izraele",
+        "url": "https://plus.rozhlas.cz/eu-a-izrael-hladik-verejne-vyzvy-nemusi-vest-k-vysledku-petricek-malo-vyuzivame-9639133"
+      }
+    ]
+  },
+  {
+    "id": "prezident-republiky",
+    "name": "Prezident republiky",
+    "kind": "Ústavní instituce",
+    "description": "Prezident republiky je hlavou státu. Oficiální stránka Pražského hradu uvádí Tomáše Petříčka mezi poradci prezidenta.",
+    "about": "https://www.hrad.cz/cs/prezident-cr/soucasny-prezident-cr/poradci-prezidenta-republiky",
+    "finding": "Oficiální stránka dokládá Petříčkovu poradní roli, ale ČRo jej nepředstavuje jako mluvčího prezidenta. Jeho osobní návrhy vůči Izraeli se proto nepřenášejí na prezidenta ani jeho kancelář a nevzniká institucionální skóre.",
+    "publication": "https://plus.rozhlas.cz/eu-a-izrael-hladik-verejne-vyzvy-nemusi-vest-k-vysledku-petricek-malo-vyuzivame-9639133",
+    "example": {
+      "date": "2026-08-27",
+      "show": "Pro a proti",
+      "topic": "Diplomatický a ekonomický tlak Evropské unie na Izrael",
+      "url": "https://plus.rozhlas.cz/eu-a-izrael-hladik-verejne-vyzvy-nemusi-vest-k-vysledku-petricek-malo-vyuzivame-9639133"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-08-27",
+        "reason": "Petříčkův návrh využít obchodní postavení Evropské unie je zahraničněpolitický nástroj, nikoli doložený návrh prezidenta měnit celkové daně, výdaje nebo přerozdělování. Ekonomické skóre instituce nevzniká.",
+        "document": "Pražský hrad – poradci prezidenta; ČRo Plus – Pro a proti",
+        "url": "https://plus.rozhlas.cz/eu-a-izrael-hladik-verejne-vyzvy-nemusi-vest-k-vysledku-petricek-malo-vyuzivame-9639133"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-08-27",
+        "reason": "Petříčkův osobní zahraničněpolitický názor není stanoviskem prezidenta a podklad neobsahuje institucionální návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života. Kulturní skóre instituce nevzniká.",
+        "document": "Pražský hrad – poradci prezidenta; ČRo Plus – Pro a proti",
+        "url": "https://plus.rozhlas.cz/eu-a-izrael-hladik-verejne-vyzvy-nemusi-vest-k-vysledku-petricek-malo-vyuzivame-9639133"
+      }
+    ]
   }
 ]

@@ -398,5 +398,21 @@
     "checked": "2026-12-03",
     "source": "https://www.smscr.cz/kontakty/osoba-tomas-dubsky-49.html",
     "label": "Sdružení místních samospráv ČR – vedení a profil Tomáše Dubského"
+  },
+  {
+    "guest": "petr-hladik-diplomat",
+    "institution": "ministerstvo-zahranicnich-veci",
+    "role": "Ředitel odboru Blízkého východu a severní Afriky",
+    "checked": "2026-12-03",
+    "source": "https://mzv.gov.cz/jnp/cz/o_ministerstvu/struktura/zivotopisy_reditelu/sekce_bezpecnostni_a_mimoevropskych_zemi/odbor_blizkeho_vychodu_a_severni_afriky.html",
+    "label": "MZV – profesní životopis ředitele odboru Petra Hladíka"
+  },
+  {
+    "guest": "tomas-petricek",
+    "institution": "prezident-republiky",
+    "role": "Poradce prezidenta republiky",
+    "checked": "2026-12-03",
+    "source": "https://www.hrad.cz/cs/prezident-cr/soucasny-prezident-cr/poradci-prezidenta-republiky",
+    "label": "Pražský hrad – poradci prezidenta republiky"
   }
 ]

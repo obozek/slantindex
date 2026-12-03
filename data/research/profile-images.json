@@ -720,5 +720,13 @@
     "image": "/profily/smscr.webp",
     "retrievalSource": "https://www.smscr.cz/e_download.php?file=data%2Fkontakty%2Fsubjekty%2Fpoznamkacs5_1.png&original=barevnost.png",
     "alt": "Logo Sdružení místních samospráv ČR"
+  },
+  "tomas-petricek": {
+    "source": "https://commons.wikimedia.org/wiki/File:Tom%C3%A1%C5%A1_Pet%C5%99%C3%AD%C4%8Dek_(49553937436)_(cropped).jpg",
+    "credit": "U.S. Department of State / Ron Przysucha",
+    "license": "Public Domain",
+    "image": "/profily/tomas-petricek.webp",
+    "retrievalSource": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Tom%C3%A1%C5%A1_Pet%C5%99%C3%AD%C4%8Dek_(49553937436)_(cropped).jpg",
+    "alt": "Portrét Tomáše Petříčka"
   }
 }

@@ -644,5 +644,14 @@
       "esta"
     ],
     "bylineSource": "https://plus.rozhlas.cz/kastrace-toulavych-kocek-potrebujeme-rychle-reseni-tvrdi-safrankova-z-spd-obce-9639075"
+  },
+  "https://plus.rozhlas.cz/eu-a-izrael-hladik-verejne-vyzvy-nemusi-vest-k-vysledku-petricek-malo-vyuzivame-9639133": {
+    "presenter": "Lukáš Matoška",
+    "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/27/plus.json",
+    "byline": [
+      "Lukáš Matoška",
+      "jud"
+    ],
+    "bylineSource": "https://plus.rozhlas.cz/eu-a-izrael-hladik-verejne-vyzvy-nemusi-vest-k-vysledku-petricek-malo-vyuzivame-9639133"
   }
 }

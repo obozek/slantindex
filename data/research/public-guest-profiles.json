@@ -4745,5 +4745,84 @@
         }
       }
     ]
+  },
+  {
+    "id": "petr-hladik-diplomat",
+    "name": "Petr Hladík",
+    "description": "Český diplomat a ředitel odboru Blízkého východu a severní Afriky Ministerstva zahraničních věcí. V Pro a proti vysvětloval, proč česká diplomacie dává přednost konkrétním jednáním před veřejnými výzvami vůči Izraeli.",
+    "portraitNote": {
+      "text": "ČRo zveřejnil portrét Petra Hladíka s autorským kreditem, ale bez doložených podmínek dalšího užití. Profil jej proto nepřebírá.",
+      "url": "https://www.irozhlas.cz/fotogalerie/9570695",
+      "label": "Fotografie Petra Hladíka na iROZHLAS"
+    },
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-08-27",
+        "topic": "Diplomatický a ekonomický tlak Evropské unie na Izrael",
+        "url": "https://plus.rozhlas.cz/eu-a-izrael-hladik-verejne-vyzvy-nemusi-vest-k-vysledku-petricek-malo-vyuzivame-9639133",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/a27101ef-f0cb-3598-aa78-6089a6492201",
+        "institution": "ministerstvo-zahranicnich-veci",
+        "affiliationRole": "Ředitel odboru Blízkého východu a severní Afriky",
+        "roleNote": "ČRo uvádí jako hosty ředitele odboru MZV Petra Hladíka a poradce prezidenta Tomáše Petříčka. Lukáš Matoška je moderátor a spolu s redakční značkou jud autor textu, nikoli host. Program dokládá jednu premiéru a tři reprízy. Hladík popisuje postoj české diplomacie, ale celé vydání je pro obě osy doloženě mimo rozsah.",
+        "professionalSource": {
+          "label": "MZV – profesní životopis ředitele odboru Petra Hladíka",
+          "url": "https://mzv.gov.cz/jnp/cz/o_ministerstvu/struktura/zivotopisy_reditelu/sekce_bezpecnostni_a_mimoevropskych_zemi/odbor_blizkeho_vychodu_a_severni_afriky.html"
+        },
+        "economic": "Hladík porovnává veřejnou a zákulisní diplomacii vůči Izraeli. Text nedokládá jeho ani ministerský návrh měnit celkovou daňovou zátěž, veřejné výdaje nebo přerozdělování, proto je příspěvek pro ekonomickou osu mimo rozsah.",
+        "economicEvidence": {
+          "author": "Petr Hladík",
+          "date": "2026-08-27",
+          "locator": "Úvodní odpověď k účinnosti veřejných výzev",
+          "quote": "Není to tak, že by Evropa nevnímala, řekněme, ta problematická místa, i pokud jde o náš vztah k Izraeli. Ale jde spíš o to, že podobné veřejné výzvy nemusí nutně vést k výsledku.",
+          "url": "https://plus.rozhlas.cz/eu-a-izrael-hladik-verejne-vyzvy-nemusi-vest-k-vysledku-petricek-malo-vyuzivame-9639133"
+        },
+        "cultural": "Hladík řeší diplomatické nástroje a vztah Evropské unie k Izraeli. Text nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je příspěvek pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Petr Hladík",
+          "date": "2026-08-27",
+          "locator": "Úvodní odpověď k účinnosti veřejných výzev",
+          "quote": "Není to tak, že by Evropa nevnímala, řekněme, ta problematická místa, i pokud jde o náš vztah k Izraeli. Ale jde spíš o to, že podobné veřejné výzvy nemusí nutně vést k výsledku.",
+          "url": "https://plus.rozhlas.cz/eu-a-izrael-hladik-verejne-vyzvy-nemusi-vest-k-vysledku-petricek-malo-vyuzivame-9639133"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tomas-petricek",
+    "name": "Tomáš Petříček",
+    "description": "Bývalý ministr zahraničních věcí a poradce prezidenta republiky. V Pro a proti prosazoval důslednější využití diplomatických a obchodních nástrojů Evropské unie vůči izraelské vládě.",
+    "appearances": [
+      {
+        "show": "Pro a proti",
+        "date": "2026-08-27",
+        "topic": "Diplomatický a ekonomický tlak Evropské unie na Izrael",
+        "url": "https://plus.rozhlas.cz/eu-a-izrael-hladik-verejne-vyzvy-nemusi-vest-k-vysledku-petricek-malo-vyuzivame-9639133",
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/a27101ef-f0cb-3598-aa78-6089a6492201",
+        "institution": "prezident-republiky",
+        "affiliationRole": "Poradce prezidenta republiky",
+        "roleNote": "ČRo uvádí jako hosty poradce prezidenta a bývalého ministra zahraničí Tomáše Petříčka a ředitele odboru MZV Petra Hladíka. Lukáš Matoška je moderátor a spolu s redakční značkou jud autor textu. Petříčkův doložený osobní názor se nepřenáší na prezidenta ani jeho kancelář. Program dokládá jednu premiéru a tři reprízy; vydání je pro obě osy mimo rozsah.",
+        "professionalSource": {
+          "label": "Pražský hrad – poradci prezidenta republiky",
+          "url": "https://www.hrad.cz/cs/prezident-cr/soucasny-prezident-cr/poradci-prezidenta-republiky"
+        },
+        "economic": "Petříček navrhuje využít obchodní postavení Evropské unie jako zahraničněpolitický nástroj. Nejde o návrh měnit celkovou daňovou zátěž, veřejné výdaje nebo přerozdělování, proto je příspěvek pro ekonomickou osu mimo rozsah.",
+        "economicEvidence": {
+          "author": "Tomáš Petříček",
+          "date": "2026-08-27",
+          "locator": "Závěrečná odpověď k ekonomickému vlivu Evropské unie",
+          "quote": "Evropská unie stále nevyužívá fakt, že je to největší obchodní partner Izraele, více než třetina vývozu Izraele směřuje do Evropské unie.",
+          "url": "https://plus.rozhlas.cz/eu-a-izrael-hladik-verejne-vyzvy-nemusi-vest-k-vysledku-petricek-malo-vyuzivame-9639133"
+        },
+        "cultural": "Petříček řeší zahraničněpolitickou reakci Evropské unie na postup izraelské vlády. Text nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je příspěvek pro kulturní osu mimo rozsah.",
+        "culturalEvidence": {
+          "author": "Tomáš Petříček",
+          "date": "2026-08-27",
+          "locator": "Odpověď k přezkumu asociační dohody Evropské unie s Izraelem",
+          "quote": "Evropská unie dělala přezkum asociační dohody s Izraelem a sama konstatuje, že není naplňován článek 2, což je článek, který říká, obě strany se zavazují k respektu k lidským právům.",
+          "url": "https://plus.rozhlas.cz/eu-a-izrael-hladik-verejne-vyzvy-nemusi-vest-k-vysledku-petricek-malo-vyuzivame-9639133"
+        }
+      }
+    ]
   }
 ]

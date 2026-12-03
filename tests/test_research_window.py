@@ -2277,6 +2277,71 @@ class ResearchWindowTests(unittest.TestCase):
             self.assertTrue((ROOT / "site/public" /
                              images[key]["image"].lstrip("/")).is_file())
 
+    def test_august_israel_debate_excludes_both_axes_and_separates_affiliations(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/rapi/view/episode/"
+                     "a27101ef-f0cb-3598-aa78-6089a6492201")
+        episode = json.loads((source / "broadcasts" / "2026-08-27.json").read_text())[0]
+        self.assertEqual((episode["date"], episode["organizations"]),
+                         ("2026-08-27", [
+                             "Ministerstvo zahraničních věcí ČR",
+                             "Prezident republiky",
+                         ]))
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]], [
+            (21200635, False), (21200665, True), (21200699, True),
+            (21200719, True),
+        ])
+        self.assertEqual([item["name"] for item in episode["guestCredits"]],
+                         ["Petr Hladík", "Tomáš Petříček"])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] == recording]
+        self.assertEqual({(item["person"], item["axis"], item["status"],
+                           item["assessment"]) for item in decisions}, {
+            ("Petr Hladík", "economic", "excluded", None),
+            ("Petr Hladík", "cultural", "excluded", None),
+            ("Tomáš Petříček", "economic", "excluded", None),
+            ("Tomáš Petříček", "cultural", "excluded", None),
+        })
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in decisions}, {("equal-share", 2)})
+        self.assertTrue(all(item.get("scopeSource") == item["source"]
+                            for item in decisions))
+
+        profiles = {item["id"]: item for item in
+                    json.loads((source / "public-guest-profiles.json").read_text())}
+        hladik = profiles["petr-hladik-diplomat"]["appearances"][0]
+        petricek = profiles["tomas-petricek"]["appearances"][0]
+        self.assertEqual((hladik["institution"], petricek["institution"]),
+                         ("ministerstvo-zahranicnich-veci", "prezident-republiky"))
+        self.assertIn("tři reprízy", hladik["roleNote"])
+        self.assertIn("nepřenáší", petricek["roleNote"])
+        self.assertIn("portraitNote", profiles["petr-hladik-diplomat"])
+
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        pairs = {(item["guest"], item["institution"]) for item in affiliations}
+        self.assertTrue({
+            ("petr-hladik-diplomat", "ministerstvo-zahranicnich-veci"),
+            ("tomas-petricek", "prezident-republiky"),
+        } <= pairs)
+        institutions = {item["id"]: item for item in
+                        json.loads((source / "institutions.json").read_text())}
+        self.assertIn("ministerstvo-zahranicnich-veci", institutions)
+        self.assertIn("prezident-republiky", institutions)
+        self.assertIn("nepřenášejí", institutions["prezident-republiky"]["finding"])
+
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        self.assertEqual(credits[episode["creditSource"]]["presenter"],
+                         "Lukáš Matoška")
+        self.assertEqual(credits[episode["creditSource"]]["byline"],
+                         ["Lukáš Matoška", "jud"])
+        images = json.loads((source / "profile-images.json").read_text())
+        self.assertNotIn("petr-hladik-diplomat", images)
+        self.assertEqual(images["tomas-petricek"]["license"], "Public Domain")
+        self.assertTrue((ROOT / "site/public" /
+                         images["tomas-petricek"]["image"].lstrip("/")).is_file())
+
     def test_organizational_proposals_reconcile_with_november_airtime(self):
         # All represented guests in this reviewed window appeared in one capacity
         # per episode. Every current candidate predates the earliest interview.
