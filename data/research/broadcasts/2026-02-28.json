@@ -1,0 +1,42 @@
+[
+  {
+    "show": "Mezi námi",
+    "date": "2026-02-28",
+    "topic": "Přístup k uprchlíkům v Řecku, Bulharsku a Česku",
+    "source": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3459946",
+    "creditSource": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3459946",
+    "organizations": [
+      "Alarm",
+      "Ústav řeckých a latinských studií FF UK",
+      "Rada vlády pro národnostní menšiny"
+    ],
+    "guestCredits": [
+      {
+        "name": "Saša Uhlová",
+        "capacity": "novinářka a redaktorka Deníku Alarm"
+      },
+      {
+        "name": "Konstantinos Tsivos",
+        "capacity": "historik z Ústavu řeckých a latinských studií"
+      },
+      {
+        "name": "Georgi Bečev",
+        "capacity": "balkanolog a zástupce bulharské menšiny v Radě vlády pro národnostní menšiny"
+      }
+    ],
+    "slots": [
+      {
+        "id": 20823949,
+        "start": "2026-02-28T15:05:50+01:00",
+        "end": "2026-02-28T15:28:59+01:00",
+        "repeat": false
+      },
+      {
+        "id": 20882916,
+        "start": "2026-03-01T03:05:23+01:00",
+        "end": "2026-03-01T03:28:32+01:00",
+        "repeat": true
+      }
+    ]
+  }
+]

@@ -5,12 +5,15 @@ import InstitutionMarks from "../../components/InstitutionMarks.astro";
 import {institutions, guestsAtInstitution, photos} from "../../lib/profiles";
 import {axes,data,dateText,axisName} from "../../lib/data";
 import {anchor} from "../../lib/broadcasts";
+import {institutionAppearanceCredits, institutionParticipation} from "../../lib/institution-participation";
 export const getStaticPaths = () => institutions.filter(item=>!data.views["instituce/"+item.id])
   .map(item=>({params:{id:item.id},props:{item}}));
 const {item} = Astro.props;
 const {profile, broadcasts} = item;
 const sources = data.positionSources.filter(s=>s.organization===item.name);
-const participants = guestsAtInstitution(item.id);
+const credits = institutionAppearanceCredits.get(item.id) ?? [];
+const linkedGuests = new Set(credits.map(row => row.guest.id));
+const otherAffiliations = guestsAtInstitution(item.id).filter(person => !linkedGuests.has(person.id));
 ---
 <Layout title={item.name}><div class="profile-page"><p class="crumb"><a href="/instituce/">Instituce</a> / {item.name}</p>
 <header class="profile-heading"><div>{profile && <p class="kicker">{profile.kind}</p>}<h1>{item.name}</h1>
@@ -29,9 +32,32 @@ const participants = guestsAtInstitution(item.id);
   </div>;
 })}</section>
 {profile && <section><h2>Činnost a zdroje</h2><p>{profile.finding} <a href={profile.publication}>Původní podklad ↗</a></p></section>}
-{participants.length > 0 && <section><h2>Hosté s doloženou vazbou</h2>
-{participants.map(person=><p><a href={"/hoste/"+person.id+"/"}>{person.name}</a></p>)}</section>}
+{credits.length > 0 && <section><h2>Účast podle období</h2>
+<div class="tablebox"><table>
+<thead><tr><th scope="col">Období</th><th scope="col">Hosté</th><th scope="col">Vydání</th><th scope="col">Reprízy</th></tr></thead>
+<tbody>{institutionParticipation.map(({period, totals}) => {
+  const count = totals.get(item.id);
+  return <tr>
+    <th scope="row">{period.label}<br/><small>{dateText(period.first)} – {dateText(period.last)}</small></th>
+    <td>{count?.guests ?? 0}</td><td>{count?.editions ?? 0}</td><td>{count?.repeats ?? 0}</td>
+  </tr>;
+})}</tbody>
+</table></div>
+<p><a href="/instituce/ucast/">Srovnání s ostatními institucemi ↗</a></p>
+<h3>Doložení hosté a vydání</h3>
+<ul class="appearance-links">{credits.map(({guest, appearance, role}) => <li>
+  <a href={"/hoste/"+guest.id+"/"}>{guest.name}</a><span> · {role}</span>
+  <small><a href={appearance.url}>{appearance.show} · {dateText(appearance.date)} ↗</a></small>
+</li>)}</ul>
+</section>}
+{otherAffiliations.length > 0 && <section><h2>Vazby podle profesních profilů</h2>
+{otherAffiliations.map(person=><p><a href={"/hoste/"+person.id+"/"}>{person.name}</a></p>)}</section>}
 <section><h2>Ve vysílání</h2>{profile && <p>{profile.example.show} · {dateText(profile.example.date)}<br/><a href={profile.example.url}>{profile.example.topic} ↗</a></p>}
 {broadcasts && <a href={"/porady/#org-"+anchor(item.name)}>Přehled doložených vysílání · díly: {broadcasts.episodes.length} · termíny v programu: {broadcasts.slots}</a>}
 {profile?.verification && <p>{profile.verification.text} <a href={profile.verification.source}>Porovnání a zdrojové nahrávky ↗</a></p>}
 </section></div></Layout>
+<style>
+.appearance-links{list-style:none;padding:0}
+.appearance-links li{padding:.45rem 0;border-bottom:1px solid var(--line)}
+.appearance-links small{display:block;color:var(--muted)}
+</style>

@@ -19,6 +19,7 @@
           "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/d0ade471-113f-3927-a955-a51b6dd8a3d8",
           "institution": "alarm",
           "affiliationRole": "Kulturní redaktor",
+          "workplace": "Redakce Deníku Alarm",
           "roleNote": "ČRo uvádí jako hosta Karla Veselého a jako moderátora Matěje Skalického. Tea Veseláková je uvedena u textového zpracování. Rapper PTK je tématem rozhovoru. Funkce u Alarmu je profesní vazba. Veselý v rozhovoru analyzuje hudbu jako publicista a nedokládá stanovisko redakce. Program uvádí jeden termín bez příznaku reprízy a dvě reprízy.",
           "professionalSource": {
             "label": "Deník Alarm – autorský profil",
@@ -37,7 +38,7 @@
       "kind": "Nezávislé online médium",
       "description": "Český online deník vydávaný zapsaným ústavem Deník Alarm. Vydává komentáře, rozhovory, analýzy a reportáže o společnosti, politice a kultuře.",
       "about": "https://denikalarm.cz/o-nas/",
-      "finding": "Redakce uvádí Karla Veselého jako kulturního publicistu. ČRo jeho roli uvádí ve vydání o českém rapu. Web deníku zobrazuje oficiální logo, oprávnění k jeho převzetí se nepodařilo doložit.",
+      "finding": "ČRo v jednotlivých vydáních uvádí redaktory a autory spojené s Alarmem. Doložené role u jednotlivých pořadů jsou uvedené v přehledu účasti.",
       "publication": "https://denikalarm.cz/bio/karel-vesely/",
       "example": {
         "date": "2026-11-24",
@@ -45,63 +46,88 @@
         "topic": "Publikum současného českého rapu",
         "url": "https://www.irozhlas.cz/kultura/hudba/outsider-kteremu-nikdo-neveril-jak-chebsky-rapper-ptk-zvladl-za-den-vyprodat-tri_2611240600_nob"
       },
-      "logoRules": "https://denikalarm.cz/o-nas/"
+      "axisNotes": [
+        {
+          "axis": "cultural",
+          "date": "2026-04-16",
+          "reason": "Navazující redakční text uvádí dostupnou antikoncepci a kvalitní sexuální výchovu jako cestu k větší možnosti rozhodovat o rodičovství.",
+          "document": "Studio Alarm – debata o reprodukční svobodě",
+          "url": "https://denikalarm.cz/2026/04/proc-feministky-blokuji-hnuti-pro-zivotstrucne-dejiny-ceskeho-antigenderu/"
+        },
+        {
+          "axis": "economic",
+          "date": "2026-12-04",
+          "reason": "Revize obou os mění předchozí stav „nedostatek podkladů“ na +1 po dohledání vyjádření vydavatele a závazku v kampani redakce.",
+          "document": "Původní posudky a jejich doklady",
+          "url": "https://github.com/obozek/slantindex/blob/56e69b314598756da7b53d8c6c618a220c96f41e/data/research/text-batches/2026-11-24.json#L51"
+        }
+      ]
     }
   ],
+  "images": {
+    "alarm": {
+      "source": "https://commons.wikimedia.org/wiki/File:Den%C3%ADk_Alarm_logo.png",
+      "credit": "Logo Alarmu z roku 2022 · Wikimedia Commons",
+      "license": "Public domain",
+      "image": "/profily/alarm.png",
+      "alt": "Logo Deníku Alarm",
+      "original": true
+    }
+  },
   "assessments": [
     {
       "id": "alarm-economic-2026-11",
       "subject": "alarm",
       "organization": "Alarm",
       "axis": "economic",
-      "score": null,
-      "since": "2026-11-24",
+      "score": 1,
+      "since": "2026-11-05",
       "until": null,
       "decision": "approved",
-      "status": "insufficient",
+      "status": "scored",
       "publishable": true,
-      "revision": 1,
+      "revision": 2,
       "origin": "automated",
       "model": "Codex",
       "ruleVersion": "aff0511",
       "reviewedAt": "2026-12-04",
-      "reason": "Redakční text o osamostatnění popisuje financování vlastního deníku. Ani hodnoty solidarity a rovnosti ve veřejném představení Alarmu neurčují, zda redakce navrhuje zvýšit, snížit nebo zachovat celkovou daňovou zátěž či rozsah přerozdělování.",
-      "counterevidence": "Redakce se zabývá nerovností a veřejnými službami. Samotná volba témat a zveřejnění názorů jednotlivých autorů k určení institucionálního skóre nestačí.",
+      "reason": "Deník Alarm ve vlastním textu k vydání knihy podpořil zdanění miliardářů kvůli vyšším příjmům rozpočtu a rozvoji veřejných služeb. Jde o cílené zvýšení celkového daňového výnosu, proto ekonomická osa +1.",
+      "counterevidence": "Podklad je označený jako propagační text. Konstrukce minimální daně je návrhem Gabriela Zucmana. Posudek stojí na samostatném vyjádření Alarmu k dodatečným příjmům a jejich využití. Pro +2 chybí doklad o širším a výrazném zvýšení celkových daní a přerozdělování.",
       "evidence": {
-        "author": "Redakce Deníku Alarm (red)",
-        "date": "2022-01-28",
-        "url": "https://denikalarm.cz/2022/01/s-novym-rokem-vznikl-denik-alarm-co-to-znamena-pro-nase-pravidelne-darce/",
-        "quote": "Většinu vybraných peněz vkládáme do platů redaktorů",
-        "locator": "Mění se využití darů se vznikem nové organizace?"
+        "author": "Deník Alarm",
+        "date": "2026-11-05",
+        "url": "https://denikalarm.cz/2026/11/jak-zdanit-miliardare-alarm-vydava-preklad-knihy-slavneho-ekonoma-zucmana/",
+        "quote": "přineslo by ale i dostatek peněz do státního rozpočtu na rozvoj potřebných veřejných služeb",
+        "locator": "Odstavec o příjmech rozpočtu a veřejných službách"
       },
-      "evidenceHash": "a6d4ee3f4a0c606b264103c17b6262c5ffe8697c08d53b8d419ac8b326c178d0"
+      "evidenceHash": "8881247cfc47205cc42c979c86a764bf786f4f8d7ad1c23bb5d9c323e97863c5"
     },
     {
       "id": "alarm-cultural-2026-11",
       "subject": "alarm",
       "organization": "Alarm",
       "axis": "cultural",
-      "score": null,
-      "since": "2026-11-24",
+      "score": 1,
+      "since": "2025-09-10",
       "until": null,
       "decision": "approved",
-      "status": "insufficient",
+      "status": "scored",
       "publishable": true,
-      "revision": 1,
+      "revision": 2,
       "origin": "automated",
       "model": "Codex",
       "ruleVersion": "aff0511",
       "reviewedAt": "2026-12-04",
-      "reason": "Etický kodex dokládá antidiskriminační pravidla redakce. Jan Bělíček a Pavel Šplíchal ve vlastním textu výslovně řeší zrovnoprávnění manželství. Pro číselné skóre chybí dostatečný doklad, jakou konkrétní změnu práv nebo pravidel Alarm jako instituce zastával v době vydání ČRo.",
-      "counterevidence": "Úvod rozhovoru naznačuje podporu rovného manželství. Pro časovou platnost a institucionální autorství takového návrhu v listopadu 2026 nemáme dostatečnou oporu.",
+      "reason": "Alarm se v kampani vydavatele zavázal hájit legální interrupce a dostupnou péči pro trans lidi. Navazující redakční text prosazuje dostupnou antikoncepci a sexuální výchovu. Konkrétní důraz na osobní volbu v otázkách tělesné autonomie odpovídá kulturnímu skóre +1.",
+      "counterevidence": "Kampaň dokládá zejména ochranu práv a zlepšení dostupnosti péče v souvisejících oblastech. Pro +2 chybí stejně konkrétní závazek k rozsáhlému rozšíření práv napříč dalšími oblastmi.",
       "evidence": {
-        "author": "Jan Bělíček a Pavel Šplíchal",
-        "date": "2022-07-16",
-        "url": "https://denikalarm.cz/2022/07/ceska-cesta-k-ultrakonzervativni-internacionale-o-antigenderove-ideologii-s-politolozkou-svatonovou/",
-        "quote": "proč už dávno není zrovnoprávněno manželství stejnopohlavních párů",
-        "locator": "Úvod k rozhovoru s Evou Svatoňovou"
+        "author": "Magdalena Dušková v kampani Alarmu",
+        "date": "2025-09-10",
+        "url": "https://denikalarm.cz/2025/09/reprodukcni-spravedlnost-neni-intelektualni-koncept-ale-otazka-zivota-a-smrti/",
+        "quote": "Legální interrupce nebo dostupnost péče pro trans lidi jsou otázkou důstojnosti. Proto na Alarmu budeme tato práva a principy hájit",
+        "locator": "Odstavec o právech, která se Alarm zavazuje hájit"
       },
-      "evidenceHash": "fd6c3a0436256265b0f313b798b50898f8d550038a5015d7b8fea292119468ce"
+      "evidenceHash": "56dda7c453ac7cbab948c6d818e86252f36fc35e45c2b9eb3fb21286d402ff25"
     }
   ],
   "reviewedAppearances": [

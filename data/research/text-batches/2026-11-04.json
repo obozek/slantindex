@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-04",
+  "guestProfiles": [
+    {
+      "id": "magdalena-duskova",
+      "name": "Magdalena Dušková",
+      "description": "Redaktorka Deníku Alarm a spoluautorka reportážní knihy Neříkejte tomu ezo o alternativní spiritualitě v Česku.",
+      "portraitNote": {
+        "text": "Redakční medailon nabízí fotografii. Podmínky pro její převzetí se nepodařilo doložit.",
+        "url": "https://denikalarm.cz/bio/magdalena-duskova/",
+        "label": "Autorský profil Deníku Alarm"
+      },
+      "appearances": [
+        {
+          "date": "2026-11-04",
+          "show": "Ex libris",
+          "topic": "Současná spiritualita v Česku",
+          "url": "https://plus.rozhlas.cz/nerikejte-tomu-ezo-co-se-skryva-pod-nalepkou-alternativni-spirituality-9654276",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/d2f86763-ffc2-3cf7-8d30-1899f491ead4",
+          "institution": "alarm",
+          "affiliationRole": "Spoluautorka knihy",
+          "workplace": "Redakce Deníku Alarm",
+          "roleNote": "ČRo uvádí účast obou autorů knihy. Jitka Schlichtsová pořad připravila a je autorkou doprovodného textu. Dušková hovoří jako spoluautorka knihy vydané Alarmem. Zdroj nedokládá vystoupení jménem redakce. Program eviduje jeden termín bez příznaku reprízy a dvě reprízy 7. listopadu.",
+          "professionalSource": {
+            "label": "Alarm o vydání knihy Neříkejte tomu ezo",
+            "url": "https://denikalarm.cz/2026/01/alarm-vydal-dve-reportazni-novinky-knihy-o-ezu-a-o-integraci-ukrajinskych-uprchliku-v-cesku/"
+          },
+          "economic": "Text popisuje peníze a podnikání v prostředí alternativní spirituality. Konkrétní postoj Duškové ani Alarmu k celkové daňové zátěži nebo přerozdělování nedokládá.",
+          "cultural": "Text probírá vztah spirituality k politice, ochranu dětí i zkušenosti respondentů knihy. K určení postoje Duškové nebo Alarmu ke konkrétní změně práv či pravidel podklady nestačí."
+        }
+      ]
+    },
+    {
+      "id": "pavel-splichal",
+      "name": "Pavel Šplíchal",
+      "description": "Redaktor Deníku Alarm a spoluautor reportážní knihy Neříkejte tomu ezo o alternativní spiritualitě v Česku.",
+      "portraitNote": {
+        "text": "Redakce uvádí fotografii v přehledu týmu. Podmínky pro její převzetí se nepodařilo doložit.",
+        "url": "https://denikalarm.cz/kontakt/",
+        "label": "Redakční tým Deníku Alarm"
+      },
+      "appearances": [
+        {
+          "date": "2026-11-04",
+          "show": "Ex libris",
+          "topic": "Současná spiritualita v Česku",
+          "url": "https://plus.rozhlas.cz/nerikejte-tomu-ezo-co-se-skryva-pod-nalepkou-alternativni-spirituality-9654276",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/d2f86763-ffc2-3cf7-8d30-1899f491ead4",
+          "institution": "alarm",
+          "affiliationRole": "Spoluautor knihy",
+          "workplace": "Redakce Deníku Alarm",
+          "roleNote": "ČRo uvádí účast obou autorů knihy. Jitka Schlichtsová pořad připravila a je autorkou doprovodného textu. Šplíchal hovoří jako spoluautor knihy vydané Alarmem. Zdroj nedokládá vystoupení jménem redakce. Program eviduje jeden termín bez příznaku reprízy a dvě reprízy 7. listopadu.",
+          "professionalSource": {
+            "label": "Alarm o vydání knihy Neříkejte tomu ezo",
+            "url": "https://denikalarm.cz/2026/01/alarm-vydal-dve-reportazni-novinky-knihy-o-ezu-a-o-integraci-ukrajinskych-uprchliku-v-cesku/"
+          },
+          "economic": "Text popisuje peníze a podnikání v prostředí alternativní spirituality. Konkrétní postoj Šplíchala ani Alarmu k celkové daňové zátěži nebo přerozdělování nedokládá.",
+          "cultural": "Text probírá vztah spirituality k politice, ochranu dětí i zkušenosti respondentů knihy. K určení postoje Šplíchala nebo Alarmu ke konkrétní změně práv či pravidel podklady nestačí."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+---
+import Layout from "../../components/Layout.astro";
+import {dateText, number} from "../../lib/data";
+import {institutionParticipation} from "../../lib/institution-participation";
+---
+<Layout title="Hosté podle institucí">
+  <div class="profile-page">
+    <p class="crumb"><a href="/instituce/">Instituce</a> / Účast</p>
+    <h1>Hosté podle institucí</h1>
+    <p class="lead">Kolik různých hostů, vydání a repríz máme doloženo u jednotlivých institucí na ČRo Plus.</p>
+    <p>Počítáme vazby doložené u konkrétního vydání, včetně pracoviště. Pokud má host ve vydání dvě doložené vazby, objeví se u obou. V rámci jedné instituce se stejný host, vydání i repríza počítají jen jednou.</p>
+    <p>Období končí posledním zveřejněným dnem. Termíny řadíme podle pražského data vysílání. U textově doložených vydání bez přiřazeného termínu používáme datum vydání.</p>
+    {institutionParticipation.map(({period, rows}, index) => <details id={period.key} open={index === 0}>
+      <summary><strong>{period.label}</strong> · {dateText(period.first)} – {dateText(period.last)} · {number(rows.length)} institucí</summary>
+      {rows.length ? <div class="tablebox">
+        <table>
+          <caption class="sr-only">Hosté podle institucí za období {dateText(period.first)} až {dateText(period.last)}</caption>
+          <thead><tr><th scope="col">Instituce</th><th scope="col">Hosté</th><th scope="col">Vydání</th><th scope="col">Reprízy</th></tr></thead>
+          <tbody>{rows.map(row => <tr id={period.key + "-" + row.id}>
+            <th scope="row"><a href={row.href}>{row.name}</a></th>
+            <td>{number(row.guests)}</td><td>{number(row.editions)}</td><td>{number(row.repeats)}</td>
+          </tr>)}</tbody>
+        </table>
+      </div> : <p>Pro toto období zatím chybějí doložené vazby.</p>}
+    </details>)}
+  </div>
+</Layout>
+<style>
+details{border-top:1px solid var(--line);padding:.45rem 0}
+summary{cursor:pointer}
+.tablebox{margin-top:.65rem}
+table{width:100%;margin:0}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+tr>*:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}
+@media(max-width:36rem){tr>*{padding:.45rem .32rem;font-size:.875rem}}
+</style>

@@ -9,16 +9,14 @@ import {batchItems, batchRecords} from "./text-batches";
 
 type ProfilePatch = {id:string; description?:string; appearances?:unknown[]};
 const profilePatches = Map.groupBy(batchItems("guestProfilePatches") as ProfilePatch[], patch => patch.id);
-const editorialGuestProfiles = [
-  ...guestProfiles.map(guest => {
+const editorialGuestProfiles = ([...guestProfiles, ...batchItems("guestProfiles")] as typeof guestProfiles)
+  .map(guest => {
     const patches = profilePatches.get(guest.id) ?? [];
     return patches.reduce((profile, patch) => ({...profile,
       description: patch.description ?? profile.description,
       appearances: [...profile.appearances, ...(patch.appearances ?? [])],
     }), guest as unknown as {description:string; appearances:unknown[]});
-  }),
-  ...batchItems("guestProfiles"),
-] as unknown as typeof guestProfiles;
+  }) as unknown as typeof guestProfiles;
 const editorialInstitutionProfiles = [
   ...institutionProfiles,
   ...batchItems("institutions"),

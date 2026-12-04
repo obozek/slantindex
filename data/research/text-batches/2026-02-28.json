@@ -1,0 +1,121 @@
+{
+  "date": "2026-02-28",
+  "guestProfiles": [
+    {
+      "id": "sasa-uhlova",
+      "name": "Saša Uhlová",
+      "description": "Novinářka a redaktorka Deníku Alarm od roku 2017. Píše o pracovních podmínkách a sociálních tématech.",
+      "portraitNote": {
+        "text": "Paměť národa zveřejňuje portrét z roku 2018. Oprávnění pro převzetí snímku se nepodařilo doložit.",
+        "url": "https://www.pametnaroda.cz/en/uhlova-sasa-1977",
+        "label": "Portrét na Paměti národa"
+      },
+      "appearances": [
+        {
+          "date": "2026-02-28",
+          "show": "Mezi námi",
+          "topic": "Přístup k uprchlíkům v Řecku, Bulharsku a Česku",
+          "url": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3459946",
+          "institution": "alarm",
+          "affiliationRole": "Redaktorka",
+          "workplace": "Redakce Deníku Alarm",
+          "roleNote": "ČRo uvádí Uhlovou jako hostku a redaktorku Alarmu. Anotace dokládá profesní vazbu a téma debaty. Zastupování redakce nedokládá. Libor Kukal moderoval a pořad připravil s Tajanou Mančalovou. Program eviduje vysílání 28. února a výslovně označenou reprízu 1. března.",
+          "professionalSource": {
+            "label": "Profesní medailon na Deníku Alarm",
+            "url": "https://denikalarm.cz/sasa-uhlova-5/"
+          },
+          "economic": "Anotace neuvádí ekonomický návrh hostky ani redakce. Z názvu debaty nelze rozhodnout její relevanci pro daňovou nebo přerozdělovací politiku.",
+          "cultural": "Přístup k uprchlíkům může zahrnovat postoje k právům a povinnostem. Anotace stanovisko Uhlové ani redakce k žádné konkrétní změně nepřipisuje."
+        }
+      ]
+    },
+    {
+      "id": "konstantinos-tsivos",
+      "name": "Konstantinos Tsivos",
+      "description": "Historik Ústavu řeckých a latinských studií Filozofické fakulty Univerzity Karlovy. Zabývá se moderními dějinami Řecka a řecké emigrace.",
+      "portraitNote": {
+        "text": "Univerzita uvádí fotografii v akademickém profilu. Podmínky jejího převzetí se nepodařilo doložit.",
+        "url": "https://urls.ff.cuni.cz/cs/ustavkatedra/vyucujici/konstantinos-tsivos/",
+        "label": "Profil na Filozofické fakultě UK"
+      },
+      "appearances": [
+        {
+          "date": "2026-02-28",
+          "show": "Mezi námi",
+          "topic": "Přístup k uprchlíkům v Řecku, Bulharsku a Česku",
+          "url": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3459946",
+          "institution": "ustav-reckych-a-latinskych-studii-ff-uk",
+          "affiliationRole": "Historik",
+          "workplace": "Ústav řeckých a latinských studií",
+          "roleNote": "ČRo uvádí Tsivose jako hosta a historika z konkrétního ústavu. Anotace dokládá pracoviště, zastupování ústavu ani univerzity neuvádí. Vydání se opakovalo 1. března.",
+          "professionalSource": {
+            "label": "Akademický profil Ústavu řeckých a latinských studií FF UK",
+            "url": "https://urls.ff.cuni.cz/cs/ustavkatedra/vyucujici/konstantinos-tsivos/"
+          },
+          "economic": "Text uvádí téma a obor hosta. Ekonomický postoj hosta ani ústavu z něj nelze určit.",
+          "cultural": "Téma může souviset s právy uprchlíků. Anotace neuvádí, jakou právní či politickou změnu by host nebo ústav podporoval."
+        }
+      ]
+    },
+    {
+      "id": "georgi-becev",
+      "name": "Georgi Bečev",
+      "description": "Balkanolog a v době pořadu občanský člen Rady vlády pro národnostní menšiny za bulharskou menšinu.",
+      "portraitNote": {
+        "text": "Ověřený portrét s právy k převzetí se nepodařilo doložit. Rozhlas u epizody používá ilustrační snímek.",
+        "url": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3459946",
+        "label": "Kredit snímku k vydání Mezi námi"
+      },
+      "appearances": [
+        {
+          "date": "2026-02-28",
+          "show": "Mezi námi",
+          "topic": "Přístup k uprchlíkům v Řecku, Bulharsku a Česku",
+          "url": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3459946",
+          "institution": "rada-vlady-pro-narodnostni-mensiny",
+          "affiliationRole": "Člen Rady za bulharskou menšinu",
+          "workplace": "Občanské členství v poradním orgánu",
+          "roleNote": "ČRo uvádí Bečeva jako hosta, balkanologa a zástupce bulharské menšiny v Radě. Z této funkce nelze odvodit vystupování za Radu jako celek. Vydání se opakovalo 1. března.",
+          "professionalSource": {
+            "label": "Úřad vlády o zástupcích menšin v Radě",
+            "url": "https://vlada.gov.cz/cz/ppov/rnm/aktuality/prohlaseni-zastupkyn-a-zastupcu-narodnostnich-mensin-v-rade-vlady-pro-narodnostni-mensiny-222385/"
+          },
+          "economic": "Anotace neuvádí ekonomický postoj hosta ani Rady.",
+          "cultural": "Téma může souviset s právy uprchlíků. Text hostovi ani Radě nepřipisuje návrh změny práv či povinností."
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "ustav-reckych-a-latinskych-studii-ff-uk",
+      "name": "Ústav řeckých a latinských studií FF UK",
+      "kind": "Akademické pracoviště",
+      "description": "Pracoviště Filozofické fakulty Univerzity Karlovy zaměřené na řecká, latinská a příbuzná studia.",
+      "about": "https://urls.ff.cuni.cz/cs/",
+      "finding": "Působení Konstantina Tsivose potvrzuje akademický profil ústavu. Univerzita je nadřazený subjekt. Oprávnění k převzetí použité vizuální značky ústavu se nepodařilo doložit.",
+      "publication": "https://urls.ff.cuni.cz/cs/ustavkatedra/vyucujici/konstantinos-tsivos/",
+      "example": {
+        "date": "2026-02-28",
+        "show": "Mezi námi",
+        "topic": "Přístup k uprchlíkům v Řecku, Bulharsku a Česku",
+        "url": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3459946"
+      }
+    },
+    {
+      "id": "rada-vlady-pro-narodnostni-mensiny",
+      "name": "Rada vlády pro národnostní menšiny",
+      "kind": "Poradní orgán vlády",
+      "description": "Poradní orgán české vlády pro záležitosti národnostních menšin. Podílí se na něm občanští zástupci jednotlivých menšin.",
+      "about": "https://vlada.gov.cz/cz/ppov/rnm/",
+      "finding": "ČRo i Úřad vlády dokládají, že Bečev v Radě zastupuje bulharskou menšinu. Zdroj nedokládá stanovisko Rady k otázkám diskutovaným ve vysílání. Samostatnou vizuální značku Rady s právy k převzetí se nepodařilo doložit.",
+      "publication": "https://vlada.gov.cz/cz/ppov/rnm/aktuality/prohlaseni-zastupkyn-a-zastupcu-narodnostnich-mensin-v-rade-vlady-pro-narodnostni-mensiny-222385/",
+      "example": {
+        "date": "2026-02-28",
+        "show": "Mezi námi",
+        "topic": "Přístup k uprchlíkům v Řecku, Bulharsku a Česku",
+        "url": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3459946"
+      }
+    }
+  ]
+}

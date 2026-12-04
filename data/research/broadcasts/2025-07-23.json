@@ -1,0 +1,26 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2025-07-23",
+    "topic": "Začleňování ukrajinských uprchlíků do dávkového systému a na trh práce",
+    "source": "https://www.mujrozhlas.cz/pro-proti/ukrajinci-nedosahnou-na-pomoc-ani-lepsi-praci-kritizuje-novinarka-ministerstvo-delame-co",
+    "organizations": ["Alarm", "Ministerstvo práce a sociálních věcí"],
+    "creditSource": "https://plus.rozhlas.cz/ukrajinci-nedosahnou-na-pomoc-ani-lepsi-praci-kritizuje-novinarka-ministerstvo-9520498",
+    "guestCredits": [
+      {
+        "name": "Saša Uhlová",
+        "capacity": "Novinářka Alarmu, v debatě vychází z vlastní reportážní práce"
+      },
+      {
+        "name": "Aneta Ečeková Maršálová",
+        "capacity": "Za MPSV jako koordinátorka pro adaptaci a integraci Ukrajinců, členka STAN"
+      }
+    ],
+    "slots": [
+      {"id": 20417450, "start": "2025-07-23T09:35:02+02:00", "end": "2025-07-23T10:00:00+02:00", "repeat": false},
+      {"id": 20417480, "start": "2025-07-23T14:35:39+02:00", "end": "2025-07-23T14:59:56+02:00", "repeat": true},
+      {"id": 20417513, "start": "2025-07-23T22:34:15+02:00", "end": "2025-07-23T22:58:32+02:00", "repeat": true},
+      {"id": 20417533, "start": "2025-07-24T03:33:52+02:00", "end": "2025-07-24T03:58:09+02:00", "repeat": true}
+    ]
+  }
+]

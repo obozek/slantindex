@@ -1,0 +1,70 @@
+{
+  "date": "2025-07-08",
+  "guestProfilePatches": [
+    {
+      "id": "karel-vesely",
+      "appearances": [
+        {
+          "date": "2025-07-08",
+          "show": "Vinohradská 12",
+          "topic": "Kanye West, adorace Hitlera a chystaný koncert na Slovensku",
+          "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/hudba-kanye-west-adolf-hitler-slovensko-historie-nacismus_2507080600_duk",
+          "archiveUrl": "https://www.mujrozhlas.cz/vinohradska-12/kanye-west-adorace-hitlera-vzrusuje-ho-jako-hybatel-dejin-vysvetluje-poboureni",
+          "institution": "alarm",
+          "affiliationRole": "Kulturní redaktor",
+          "roleNote": "ČRo uvádí jako hosta Karla Veselého, jako moderátora a autora textu Matěje Skalického. Kanye West je tématem rozhovoru. Alarm je Veselého pracoviště; v rozhovoru mluví jako kulturní publicista. Program uvádí jeden termín bez příznaku reprízy a tři reprízy. mujRozhlas oznámil odstranění pasáže o kapele Kneecap z vydání. Přesný obsah jednotlivých repríz není z textových zdrojů doložen.",
+          "professionalSource": {
+            "label": "Deník Alarm – autorský profil a role Karla Veselého",
+            "url": "https://denikalarm.cz/bio/karel-vesely/"
+          },
+          "economic": "Rozhovor se na ekonomické ose týká komerčního zájmu pořadatele koncertu a kariéry hudebníka. Tato účast je mimo rozsah ekonomické osy, která sleduje daně, veřejné výdaje a přerozdělování.",
+          "economicEvidence": {
+            "author": "Karel Veselý",
+            "date": "2025-07-08",
+            "locator": "Odpověď k důvodu pozvání na festival Rubicon",
+            "quote": "Z komerčního hlediska asi docela chápu finanční kalkulaci",
+            "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/hudba-kanye-west-adolf-hitler-slovensko-historie-nacismus_2507080600_duk"
+          },
+          "cultural": "Veselý hodnotí nenávistné projevy rappera a meze argumentu svobodou slova. Téma je relevantní. Z dochovaného textu nelze určit, zda Veselý navrhuje konkrétní změnu práv nebo pravidel, a jeho číselné skóre zůstává nedoložené.",
+          "culturalEvidence": {
+            "author": "Karel Veselý",
+            "date": "2025-07-08",
+            "locator": "Závěrečná odpověď ke svobodě slova",
+            "quote": "Nepřijde mi, že by na to fungoval argument svobodou slova.",
+            "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/hudba-kanye-west-adolf-hitler-slovensko-historie-nacismus_2507080600_duk"
+          }
+        }
+      ]
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/vinohradska-12/kanye-west-adorace-hitlera-vzrusuje-ho-jako-hybatel-dejin-vysvetluje-poboureni",
+      "date": "2025-07-08",
+      "person": "Karel Veselý",
+      "subject": "karel-vesely",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zivotni-styl/spolecnost/hudba-kanye-west-adolf-hitler-slovensko-historie-nacismus_2507080600_duk",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2025/07/08/plus.json",
+      "quote": "Z komerčního hlediska asi docela chápu finanční kalkulaci",
+      "reason": "Veselý vysvětluje komerční motivaci pořadatele ke konkrétnímu koncertu. Rozsah rozhovoru nezasahuje do daní, veřejných výdajů ani přerozdělování. Oznámená redakční úprava se týká pasáže o projevech jiné hudební skupiny.",
+      "author": "Karel Veselý",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "d85833c",
+      "origin": "automated"
+    }
+  ],
+  "credits": {
+    "https://www.irozhlas.cz/zivotni-styl/spolecnost/hudba-kanye-west-adolf-hitler-slovensko-historie-nacismus_2507080600_duk": {
+      "presenter": "Matěj Skalický",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2025/07/08/plus.json",
+      "byline": ["Matěj Skalický"],
+      "bylineSource": "https://www.irozhlas.cz/zivotni-styl/spolecnost/hudba-kanye-west-adolf-hitler-slovensko-historie-nacismus_2507080600_duk"
+    }
+  }
+}

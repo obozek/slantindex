@@ -1,0 +1,22 @@
+[
+  {
+    "show": "Vinohradská 12",
+    "date": "2025-07-08",
+    "topic": "Kanye West, adorace Hitlera a chystaný koncert na Slovensku",
+    "source": "https://www.mujrozhlas.cz/vinohradska-12/kanye-west-adorace-hitlera-vzrusuje-ho-jako-hybatel-dejin-vysvetluje-poboureni",
+    "organizations": ["Alarm"],
+    "creditSource": "https://www.irozhlas.cz/zivotni-styl/spolecnost/hudba-kanye-west-adolf-hitler-slovensko-historie-nacismus_2507080600_duk",
+    "guestCredits": [
+      {
+        "name": "Karel Veselý",
+        "capacity": "Kulturní redaktor Alarmu, v tomto rozhovoru odborný host"
+      }
+    ],
+    "slots": [
+      {"id": 20415868, "start": "2025-07-08T10:06:34+02:00", "end": "2025-07-08T10:29:05+02:00", "repeat": false},
+      {"id": 20415917, "start": "2025-07-08T19:06:19+02:00", "end": "2025-07-08T19:27:16+02:00", "repeat": true},
+      {"id": 20415936, "start": "2025-07-09T00:33:34+02:00", "end": "2025-07-09T00:54:31+02:00", "repeat": true},
+      {"id": 20415958, "start": "2025-07-09T04:05:41+02:00", "end": "2025-07-09T04:26:38+02:00", "repeat": true}
+    ]
+  }
+]

@@ -1,0 +1,135 @@
+{
+  "date": "2025-07-23",
+  "guestProfiles": [
+    {
+      "id": "aneta-ecekova-marsalova",
+      "name": "Aneta Ečeková Maršálová",
+      "description": "Zdravotní sestra, která se věnuje bezbariérovosti a působila jako koordinátorka pro adaptaci a integraci ukrajinských uprchlíků na Ministerstvu práce a sociálních věcí.",
+      "portraitNote": {
+        "text": "ČRo identifikuje Anetu Ečekovou Maršálovou na fotografii ze studia a uvádí autorku Kateřinu Cibulkovou. Právo k převzetí fotografie se nepodařilo doložit.",
+        "url": "https://plus.rozhlas.cz/ukrajinci-nedosahnou-na-pomoc-ani-lepsi-praci-kritizuje-novinarka-ministerstvo-9520498",
+        "label": "ČRo Plus – fotografie obou hostek"
+      },
+      "appearances": [
+        {
+          "date": "2025-07-23",
+          "show": "Pro a proti",
+          "topic": "Začleňování ukrajinských uprchlíků do dávkového systému a na trh práce",
+          "url": "https://plus.rozhlas.cz/ukrajinci-nedosahnou-na-pomoc-ani-lepsi-praci-kritizuje-novinarka-ministerstvo-9520498",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/ukrajinci-nedosahnou-na-pomoc-ani-lepsi-praci-kritizuje-novinarka-ministerstvo-delame-co",
+          "institution": "mpsv",
+          "affiliationRole": "Koordinátorka pro adaptaci a integraci Ukrajinců",
+          "roleNote": "ČRo uvádí Ečekovou Maršálovou jako koordinátorku za MPSV a v této roli se jí ptá na kroky ministerstva. Členství a kandidatura za STAN jsou doložené politické vazby. Druhou hostkou byla Saša Uhlová. Moderoval Lukáš Matoška, který je společně s autorem uvedeným zkratkou job podepsán pod textem. V programu je jeden termín bez příznaku reprízy a tři reprízy.",
+          "professionalSource": {
+            "label": "STAN – profesní profil a práce pro MPSV",
+            "url": "https://www.starostove.cz/persons/aneta-ecekova-marsalova"
+          },
+          "economic": "Účast je relevantní. Koordinátorka popisuje tehdejší dávky pro uprchlíky i předpokládané začlenění do celkového dávkového systému. Výrok popisuje stav a časový výhled. Celkový dopad na přerozdělování ani osobní postoj k němu z textu nevyplývá.",
+          "economicEvidence": {
+            "author": "Aneta Ečeková Maršálová za MPSV",
+            "date": "2025-07-23",
+            "locator": "Dávkový systém, odpověď k očekávanému plošnému začlenění",
+            "quote": "A s tím, že vstoupí do celkového dávkového systému, se také počítá.",
+            "url": "https://plus.rozhlas.cz/ukrajinci-nedosahnou-na-pomoc-ani-lepsi-praci-kritizuje-novinarka-ministerstvo-9520498"
+          },
+          "cultural": "Text zachycuje překážky v integraci a přístupu ke službám. Z textu nelze rozhodnout o kulturní relevanci celé účasti ani stanovit skóre.",
+          "culturalEvidence": {
+            "author": "Český rozhlas Plus",
+            "date": "2025-07-23",
+            "locator": "Anotace debaty v programu ČRo Plus",
+            "quote": "Daří se integrovat Ukrajince?",
+            "url": "https://api.rozhlas.cz/data/v2/schedule/day/2025/07/23/plus.json"
+          }
+        }
+      ]
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "sasa-uhlova",
+      "appearances": [
+        {
+          "date": "2025-07-23",
+          "show": "Pro a proti",
+          "topic": "Začleňování ukrajinských uprchlíků do dávkového systému a na trh práce",
+          "url": "https://plus.rozhlas.cz/ukrajinci-nedosahnou-na-pomoc-ani-lepsi-praci-kritizuje-novinarka-ministerstvo-9520498",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/ukrajinci-nedosahnou-na-pomoc-ani-lepsi-praci-kritizuje-novinarka-ministerstvo-delame-co",
+          "institution": "alarm",
+          "affiliationRole": "Reportérka",
+          "roleNote": "ČRo uvádí Sašu Uhlovou jako novinářku Alarmu a odkazuje na její reportážní práci o integraci. Profesní příslušnost je doložená. V debatě uvádí vlastní zjištění. Druhou hostkou byla Aneta Ečeková Maršálová za MPSV. Moderoval Lukáš Matoška. V programu je jeden termín bez příznaku reprízy a tři reprízy.",
+          "professionalSource": {
+            "label": "Deník Alarm – autorský profil a práce pro redakci od roku 2017",
+            "url": "https://denikalarm.cz/bio/sasa-uhlova/"
+          },
+          "economic": "Účast je relevantní. Uhlová kritizuje obtížný přístup uprchlíků k sociální pomoci a popisuje nedostatky mimořádné okamžité pomoci. Konkretizuje problémy, ale z citované debaty nelze určit její návrh k celkové výši výdajů nebo přerozdělování. Číselné skóre zůstává nedoložené.",
+          "economicEvidence": {
+            "author": "Saša Uhlová",
+            "date": "2025-07-23",
+            "locator": "Dávkový systém, odpověď na otázku, proč tehdejší dávky nestačí",
+            "quote": "Z toho je to jenom skutečně ta mimořádná okamžitá pomoc.",
+            "url": "https://plus.rozhlas.cz/ukrajinci-nedosahnou-na-pomoc-ani-lepsi-praci-kritizuje-novinarka-ministerstvo-9520498"
+          },
+          "cultural": "Text zachycuje hlavně přístup k sociální pomoci, výuce češtiny a uplatnění kvalifikace. Kulturní relevance celé účasti a číselné skóre zůstávají nedoložené.",
+          "culturalEvidence": {
+            "author": "Lukáš Matoška, Český rozhlas Plus",
+            "date": "2025-07-23",
+            "locator": "Představení tématu debaty na mujRozhlas",
+            "quote": "Uprchlíci jsou již částečně začleněni do dávkového systému",
+            "url": "https://www.mujrozhlas.cz/pro-proti/ukrajinci-nedosahnou-na-pomoc-ani-lepsi-praci-kritizuje-novinarka-ministerstvo-delame-co"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "mpsv",
+      "name": "Ministerstvo práce a sociálních věcí",
+      "kind": "Ministerstvo",
+      "description": "Ústřední orgán státní správy pro zaměstnanost, pracovněprávní vztahy, důchody a sociální politiku.",
+      "about": "https://mpsv.gov.cz/",
+      "finding": "ČRo uvádí Anetu Ečekovou Maršálovou v debatě o integraci uprchlíků jako koordinátorku ministerstva. Popsala tehdejší podporu a její očekávané změny. Pro číselné skóre ministerstva na obou osách chybí dostatečně přesný věcný podklad. Podmínky převzetí loga ministerstva se nepodařilo doložit.",
+      "publication": "https://www.mpsv.cz/cms/documents/0a228cb7-c7f8-85ec-8889-5b4dd0a89a66/Rocni_zprava-MPSV.pdf#page=4",
+      "example": {
+        "date": "2025-07-23",
+        "show": "Pro a proti",
+        "topic": "Začleňování ukrajinských uprchlíků do dávkového systému a na trh práce",
+        "url": "https://plus.rozhlas.cz/ukrajinci-nedosahnou-na-pomoc-ani-lepsi-praci-kritizuje-novinarka-ministerstvo-9520498"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2025-07-23",
+          "reason": "Koordinátorka za ministerstvo vysvětluje harmonogram začlenění ukrajinských uprchlíků do dávkového systému. Podklad dokládá ekonomickou relevanci. Chybí údaje, které by umožnily určit směr změny celkových výdajů nebo přerozdělování.",
+          "document": "ČRo Plus – odpověď Anety Ečekové Maršálové v části Dávkový systém",
+          "url": "https://plus.rozhlas.cz/ukrajinci-nedosahnou-na-pomoc-ani-lepsi-praci-kritizuje-novinarka-ministerstvo-9520498"
+        },
+        {
+          "axis": "cultural",
+          "date": "2025-07-23",
+          "reason": "V tomto vydání převažuje otázka dostupnosti dávek a pracovního uplatnění. Text neposkytuje dostatečné stanovisko ministerstva k rozšíření nebo zúžení rovných práv či osobní volby pro kulturní skóre.",
+          "document": "ČRo Plus – debata Anety Ečekové Maršálové a Saši Uhlové",
+          "url": "https://plus.rozhlas.cz/ukrajinci-nedosahnou-na-pomoc-ani-lepsi-praci-kritizuje-novinarka-ministerstvo-9520498"
+        }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "aneta-ecekova-marsalova",
+      "institution": "stan",
+      "role": "Členka a kandidátka ve sněmovních volbách 2025",
+      "checked": "2026-12-04",
+      "source": "https://volby.gov.cz/app/ps2025/cs/name-lists/%21_1_1100_23",
+      "label": "ČSÚ – kandidatura a politická příslušnost ve volbách 2025"
+    }
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/ukrajinci-nedosahnou-na-pomoc-ani-lepsi-praci-kritizuje-novinarka-ministerstvo-9520498": {
+      "presenter": "Lukáš Matoška",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2025/07/23/plus.json",
+      "byline": ["Lukáš Matoška", "job"],
+      "bylineSource": "https://plus.rozhlas.cz/ukrajinci-nedosahnou-na-pomoc-ani-lepsi-praci-kritizuje-novinarka-ministerstvo-9520498"
+    }
+  }
+}
