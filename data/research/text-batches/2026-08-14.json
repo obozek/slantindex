@@ -254,6 +254,92 @@
           }
         }
       ]
+    },
+    {
+      "id": "tereza-matejckova",
+      "name": "Tereza Matějčková",
+      "description": "Filozofka a spisovatelka publikující na Echo24. Ve Vinohradské 12 vysvětlovala okolnosti Sókratovy smrti a význam jeho příběhu pro vznik filozofie.",
+      "portraitNote": {
+        "text": "iROZHLAS zveřejnil ověřenou fotografii Terezy Matějčkové od Agáty Nezbedové pro Český rozhlas, ale neuvádí licenci k dalšímu užití. Fotografii proto nepřebíráme.",
+        "url": "https://www.irozhlas.cz/veda-technologie/historie/nastval-athenany-pak-mu-ztezkly-nohy-sokrata-otravil-bolehlav-z-truchleni-se_2608140600_cen",
+        "label": "iROZHLAS – fotografie a kredit u vydání"
+      },
+      "appearances": [
+        {
+          "date": "2026-08-14",
+          "show": "Vinohradská 12",
+          "topic": "Sókratova smrt a její význam pro filozofii",
+          "url": "https://www.mujrozhlas.cz/vinohradska-12/nastval-athenany-pak-mu-ztezkly-nohy-sokrata-otravil-bolehlav-z-truchleni-se-zrodila",
+          "archiveUrl": "https://www.mujrozhlas.cz/vinohradska-12/nastval-athenany-pak-mu-ztezkly-nohy-sokrata-otravil-bolehlav-z-truchleni-se-zrodila",
+          "institution": "echo24",
+          "workplace": "Echo24",
+          "affiliationRole": "Filozofka a spisovatelka publikující na Echo24",
+          "roleNote": "ČRo uvádí Matějčkovou jako jedinou hostku, filozofku a spisovatelku publikující na Echo24. Jde o doloženou pracovní příslušnost, nikoli o vystoupení jménem redakce nebo o její skóre. Vydání mělo jednu premiéru a dvě reprízy. Matěj Skalický byl moderátor, Kristýna Vašíčková editorka, Jaroslav Pokorný autor sound designu, Stela Chvojková rešeršérka a Tereza Velebilová autorka přepisu; nikdo z nich není hostem. Rozhodnutí zachycují osobní odborný výklad Matějčkové.",
+          "professionalSource": {
+            "label": "Echo24 – profil Terezy Matějčkové",
+            "url": "https://tydenik.echo24.cz/autor/tereza-matejckova-629ceff12b38c29dcacfbd18"
+          },
+          "economic": "Rozhovor se věnuje Sókratově smrti a dějinám filozofie. Matějčková nenavrhuje měnit daně, celkové veřejné výdaje ani rozsah přerozdělování, proto je její příspěvek na ekonomické ose mimo rozsah.",
+          "economicEvidence": {
+            "author": "Tereza Matějčková",
+            "date": "2026-08-14",
+            "locator": "Odpověď k účinku bolehlavu",
+            "quote": "Podle toho, co víme, tak mu ztěžkly relativně rychle.",
+            "url": "https://www.irozhlas.cz/veda-technologie/historie/nastval-athenany-pak-mu-ztezkly-nohy-sokrata-otravil-bolehlav-z-truchleni-se_2608140600_cen"
+          },
+          "cultural": "Historický a filozofický výklad neobsahuje doporučení měnit konkrétní osobní či rovné právo nebo závazné pravidlo soukromého života. Příspěvek je proto mimo kulturní osu metodiky.",
+          "culturalEvidence": {
+            "author": "Tereza Matějčková",
+            "date": "2026-08-14",
+            "locator": "Závěrečná odpověď k významu Sókrata",
+            "quote": "Pro mě je úplným principem filozofie a jiskrou, kterou někdo musel zažehnout.",
+            "url": "https://www.irozhlas.cz/veda-technologie/historie/nastval-athenany-pak-mu-ztezkly-nohy-sokrata-otravil-bolehlav-z-truchleni-se_2608140600_cen"
+          }
+        }
+      ]
+    },
+    {
+      "id": "petr-koubsky",
+      "name": "Petr Koubský",
+      "description": "Redaktor Deníku N pro vědu a techniku. V Online Plus hodnotil soudní opatření vůči společnosti Meta, která mají omezit škody sociálních sítí na dětech.",
+      "portraitNote": {
+        "text": "Oficiální profil Deníku N obsahuje ověřený portrét Petra Koubského, ale neuvádí licenci k jeho dalšímu užití. Fotografii proto nepřebíráme.",
+        "url": "https://denikn.cz/autor/petr-koubsky/",
+        "label": "Deník N – profil a portrét Petra Koubského"
+      },
+      "appearances": [
+        {
+          "date": "2026-08-14",
+          "show": "Online Plus",
+          "topic": "Soudní opatření proti společnosti Meta na ochranu dětí",
+          "url": "https://www.mujrozhlas.cz/online-plus/meta-poskozuje-spolecnost-nechrani-deti-rozhodl-soud-koubsky-libi-se-mi-opatreni-ktera",
+          "archiveUrl": "https://www.mujrozhlas.cz/online-plus/meta-poskozuje-spolecnost-nechrani-deti-rozhodl-soud-koubsky-libi-se-mi-opatreni-ktera",
+          "institution": "denik-n",
+          "workplace": "Deník N",
+          "affiliationRole": "Redaktor pro vědu a techniku",
+          "roleNote": "ČRo uvádí Koubského jako jediného hosta a vědeckého redaktora Deníku N. Jde o doloženou pracovní příslušnost, nikoli o vystoupení jménem redakce nebo o její skóre. Vydání mělo jednu premiéru a tři reprízy. David Slížek byl moderátor a spoluautor textu, redakční zkratka kma byla druhý autor; ani jeden není hostem. Oba posudky patří Koubskému osobně.",
+          "professionalSource": {
+            "label": "Deník N – profil Petra Koubského",
+            "url": "https://denikn.cz/autor/petr-koubsky/"
+          },
+          "economic": "Koubský hodnotí pokutu pro Metu, financování nápravných programů a dopad opatření na obchodní model firmy. Ekonomická relevance je doložena, ale text neurčuje doporučený směr celkových daní, veřejných výdajů ani přerozdělování; schválený posudek proto zůstává bez číselného skóre.",
+          "economicEvidence": {
+            "author": "Petr Koubský",
+            "date": "2026-08-14",
+            "locator": "Odpověď k velikosti pokuty a zisku Mety",
+            "quote": "Ta pokuta je, pokud se nepletu, asi šedesátinou ročního zisku Mety.",
+            "url": "https://plus.rozhlas.cz/meta-poskozuje-spolecnost-nechrani-deti-rozhodl-soud-koubsky-libi-se-mi-opatreni-ktera-9636409"
+          },
+          "cultural": "Koubský schvaluje závazná opatření omezující způsob, jakým nezletilí používají sociální sítě, takže příspěvek je na kulturní ose relevantní. Opatření na ochranu dětí však nelze bez dalšího podkladu bezpečně zařadit jako rozšíření práv a volby nebo jako prosazení tradičních pravidel; schválený posudek proto zůstává bez číselného skóre.",
+          "culturalEvidence": {
+            "author": "Petr Koubský",
+            "date": "2026-08-14",
+            "locator": "Hodnocení soudem uložených omezení pro nezletilé",
+            "quote": "Ta opatření dávají smysl. Zároveň jsou méně restriktivní vůči dětem a mladistvým než úplný zákaz.",
+            "url": "https://plus.rozhlas.cz/meta-poskozuje-spolecnost-nechrani-deti-rozhodl-soud-koubsky-libi-se-mi-opatreni-ktera-9636409"
+          }
+        }
+      ]
     }
   ],
   "guestProfilePatches": [],
@@ -384,6 +470,22 @@
       "checked": "2026-12-04",
       "source": "https://www.artmill.eu/cs/about-us",
       "label": "ArtMill – zakladatelka a poradkyně Barbara Benish"
+    },
+    {
+      "guest": "tereza-matejckova",
+      "institution": "echo24",
+      "role": "Filozofka a spisovatelka publikující na Echo24",
+      "checked": "2026-12-04",
+      "source": "https://tydenik.echo24.cz/autor/tereza-matejckova-629ceff12b38c29dcacfbd18",
+      "label": "Echo24 – profil Terezy Matějčkové"
+    },
+    {
+      "guest": "petr-koubsky",
+      "institution": "denik-n",
+      "role": "Redaktor pro vědu a techniku",
+      "checked": "2026-12-04",
+      "source": "https://denikn.cz/autor/petr-koubsky/",
+      "label": "Deník N – profil Petra Koubského"
     }
   ],
   "assessments": [
@@ -413,6 +515,60 @@
         "locator": "Odpověď k dotacím a rizikovosti zemědělství"
       },
       "evidenceHash": "40447315a8dec32277db437d1dc0ed7a9a5b3ecad5ff0c31b872449275f68a8b"
+    },
+    {
+      "id": "petr-koubsky-economic-insufficient-2026-08",
+      "subject": "petr-koubsky",
+      "organization": null,
+      "axis": "economic",
+      "score": null,
+      "since": "2026-08-14",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "7623b94",
+      "reviewedAt": "2026-12-04",
+      "reason": "Koubský hodnotí pokutu pro Metu, financování nápravných programů a dopad soudních opatření na obchodní model firmy. Ekonomická relevance je doložena, publikovaný text však neurčuje doporučený směr celkových daní, veřejných výdajů ani přerozdělování.",
+      "counterevidence": "Komentář k nízké pokutě vůči zisku firmy může znít jako podpora vyšší sankce, ale nejde o návrh celkové daňové, výdajové ani redistribuční politiky. Bez takového návrhu by skóre bylo spekulací. Jde o osobní hodnocení Koubského, nikoli stanovisko Deníku N.",
+      "evidence": {
+        "author": "Petr Koubský",
+        "date": "2026-08-14",
+        "url": "https://plus.rozhlas.cz/meta-poskozuje-spolecnost-nechrani-deti-rozhodl-soud-koubsky-libi-se-mi-opatreni-ktera-9636409",
+        "quote": "Ta pokuta je, pokud se nepletu, asi šedesátinou ročního zisku Mety.",
+        "locator": "Odpověď k velikosti pokuty a zisku Mety"
+      },
+      "evidenceHash": "f1a6a48c42d30163618c6f820180d9b4bcb856e6c4399b9c96d335e5db3efdee"
+    },
+    {
+      "id": "petr-koubsky-cultural-insufficient-2026-08",
+      "subject": "petr-koubsky",
+      "organization": null,
+      "axis": "cultural",
+      "score": null,
+      "since": "2026-08-14",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "7623b94",
+      "reviewedAt": "2026-12-04",
+      "reason": "Koubský schvaluje závazná opatření, která omezují způsob používání sociálních sítí nezletilými. Kulturní relevance je doložena, ochranu dětí ale nelze z publikovaného textu jednoznačně zařadit jako rozšíření osobních práv a volby nebo jako prosazení tradičních pravidel.",
+      "counterevidence": "Výrok podporuje regulaci osobní volby nezletilých, současně však výslovně oceňuje, že opatření jsou méně restriktivní než zákaz. Bez dalšího podkladu by skóre −1, 0 nebo +1 překračovalo metodiku. Jde o osobní hodnocení Koubského, nikoli stanovisko Deníku N.",
+      "evidence": {
+        "author": "Petr Koubský",
+        "date": "2026-08-14",
+        "url": "https://plus.rozhlas.cz/meta-poskozuje-spolecnost-nechrani-deti-rozhodl-soud-koubsky-libi-se-mi-opatreni-ktera-9636409",
+        "quote": "Ta opatření dávají smysl. Zároveň jsou méně restriktivní vůči dětem a mladistvým než úplný zákaz.",
+        "locator": "Hodnocení soudem uložených omezení pro nezletilé"
+      },
+      "evidenceHash": "7fd3875b6c6f82992b2b2398479c321781c843f6a83693faacd7e3f857d8206e"
     }
   ],
   "reviewedAppearances": [
@@ -662,6 +818,84 @@
       "reviewedAt": "2026-12-04",
       "ruleVersion": "7623b94",
       "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/vinohradska-12/nastval-athenany-pak-mu-ztezkly-nohy-sokrata-otravil-bolehlav-z-truchleni-se-zrodila",
+      "date": "2026-08-14",
+      "person": "Tereza Matějčková",
+      "subject": "tereza-matejckova",
+      "capacity": "expert",
+      "organization": "Echo24",
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/veda-technologie/historie/nastval-athenany-pak-mu-ztezkly-nohy-sokrata-otravil-bolehlav-z-truchleni-se_2608140600_cen",
+      "scopeSource": "https://www.irozhlas.cz/veda-technologie/historie/nastval-athenany-pak-mu-ztezkly-nohy-sokrata-otravil-bolehlav-z-truchleni-se_2608140600_cen",
+      "quote": "Podle toho, co víme, tak mu ztěžkly relativně rychle.",
+      "reason": "Matějčková vysvětluje Sókratovu smrt a její historický a filozofický význam bez návrhu měnit daně, celkové veřejné výdaje nebo přerozdělování, proto se její příspěvek v premiéře a obou reprízách vyjímá z ekonomické osy i jejího jmenovatele pokrytí.",
+      "author": "Tereza Matějčková",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/vinohradska-12/nastval-athenany-pak-mu-ztezkly-nohy-sokrata-otravil-bolehlav-z-truchleni-se-zrodila",
+      "date": "2026-08-14",
+      "person": "Tereza Matějčková",
+      "subject": "tereza-matejckova",
+      "capacity": "expert",
+      "organization": "Echo24",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/veda-technologie/historie/nastval-athenany-pak-mu-ztezkly-nohy-sokrata-otravil-bolehlav-z-truchleni-se_2608140600_cen",
+      "scopeSource": "https://www.irozhlas.cz/veda-technologie/historie/nastval-athenany-pak-mu-ztezkly-nohy-sokrata-otravil-bolehlav-z-truchleni-se_2608140600_cen",
+      "quote": "Pro mě je úplným principem filozofie a jiskrou, kterou někdo musel zažehnout.",
+      "reason": "Matějčková podává historický a filozofický výklad bez doporučení měnit konkrétní osobní či rovné právo nebo závazné pravidlo soukromého života, proto se její příspěvek v premiéře a obou reprízách vyjímá z kulturní osy i jejího jmenovatele pokrytí.",
+      "author": "Tereza Matějčková",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/online-plus/meta-poskozuje-spolecnost-nechrani-deti-rozhodl-soud-koubsky-libi-se-mi-opatreni-ktera",
+      "date": "2026-08-14",
+      "person": "Petr Koubský",
+      "subject": "petr-koubsky",
+      "capacity": "expert",
+      "organization": "Deník N",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "petr-koubsky-economic-insufficient-2026-08",
+      "source": "https://plus.rozhlas.cz/meta-poskozuje-spolecnost-nechrani-deti-rozhodl-soud-koubsky-libi-se-mi-opatreni-ktera-9636409",
+      "quote": "Ta pokuta je, pokud se nepletu, asi šedesátinou ročního zisku Mety.",
+      "reason": "Koubský osobně hodnotí pokutu, nápravné financování a dopad soudních opatření na obchodní model Mety. Ekonomická relevance je doložena pro premiéru a tři reprízy, ale posudek zůstává bez čísla, protože výrok neurčuje směr celkových daní, veřejných výdajů ani přerozdělování.",
+      "author": "Petr Koubský",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/online-plus/meta-poskozuje-spolecnost-nechrani-deti-rozhodl-soud-koubsky-libi-se-mi-opatreni-ktera",
+      "date": "2026-08-14",
+      "person": "Petr Koubský",
+      "subject": "petr-koubsky",
+      "capacity": "expert",
+      "organization": "Deník N",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "petr-koubsky-cultural-insufficient-2026-08",
+      "source": "https://plus.rozhlas.cz/meta-poskozuje-spolecnost-nechrani-deti-rozhodl-soud-koubsky-libi-se-mi-opatreni-ktera-9636409",
+      "quote": "Ta opatření dávají smysl. Zároveň jsou méně restriktivní vůči dětem a mladistvým než úplný zákaz.",
+      "reason": "Koubský osobně schvaluje závazná omezení používání sociálních sítí nezletilými. Kulturní relevance je doložena pro premiéru a tři reprízy, ale posudek zůstává bez čísla, protože text opatření jednoznačně neřadí k rozšíření práv a volby ani k prosazení tradičních pravidel.",
+      "author": "Petr Koubský",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
     }
   ],
   "credits": {
@@ -709,6 +943,27 @@
         "dci"
       ],
       "bylineSource": "https://plus.rozhlas.cz/zalozila-umeleckou-akademii-artmill-dnesni-umeni-je-propojeno-se-skutecnym-9636483"
+    },
+    "https://www.irozhlas.cz/veda-technologie/historie/nastval-athenany-pak-mu-ztezkly-nohy-sokrata-otravil-bolehlav-z-truchleni-se_2608140600_cen": {
+      "presenter": "Matěj Skalický",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/14/plus.json",
+      "byline": [
+        "Matěj Skalický",
+        "Kristýna Vašíčková",
+        "Jaroslav Pokorný",
+        "Stela Chvojková",
+        "Tereza Velebilová"
+      ],
+      "bylineSource": "https://www.irozhlas.cz/veda-technologie/historie/nastval-athenany-pak-mu-ztezkly-nohy-sokrata-otravil-bolehlav-z-truchleni-se_2608140600_cen"
+    },
+    "https://plus.rozhlas.cz/meta-poskozuje-spolecnost-nechrani-deti-rozhodl-soud-koubsky-libi-se-mi-opatreni-ktera-9636409": {
+      "presenter": "David Slížek",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/14/plus.json",
+      "byline": [
+        "David Slížek",
+        "kma"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/meta-poskozuje-spolecnost-nechrani-deti-rozhodl-soud-koubsky-libi-se-mi-opatreni-ktera-9636409"
     }
   }
 }

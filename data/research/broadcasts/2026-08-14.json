@@ -174,5 +174,83 @@
         "repeat": true
       }
     ]
+  },
+  {
+    "show": "Vinohradská 12",
+    "date": "2026-08-14",
+    "topic": "Sókratova smrt a její význam pro filozofii",
+    "source": "https://www.mujrozhlas.cz/vinohradska-12/nastval-athenany-pak-mu-ztezkly-nohy-sokrata-otravil-bolehlav-z-truchleni-se-zrodila",
+    "organizations": [
+      "Echo24"
+    ],
+    "creditSource": "https://www.irozhlas.cz/veda-technologie/historie/nastval-athenany-pak-mu-ztezkly-nohy-sokrata-otravil-bolehlav-z-truchleni-se_2608140600_cen",
+    "guestCredits": [
+      {
+        "name": "Tereza Matějčková",
+        "capacity": "filozofka a spisovatelka publikující na Echo24"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21199270,
+        "start": "2026-08-14T10:04:35+02:00",
+        "end": "2026-08-14T10:28:57+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21199319,
+        "start": "2026-08-14T19:05:40+02:00",
+        "end": "2026-08-14T19:30:02+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21199338,
+        "start": "2026-08-15T00:33:43+02:00",
+        "end": "2026-08-15T00:58:05+02:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Online Plus",
+    "date": "2026-08-14",
+    "topic": "Soudní opatření proti společnosti Meta na ochranu dětí",
+    "source": "https://www.mujrozhlas.cz/online-plus/meta-poskozuje-spolecnost-nechrani-deti-rozhodl-soud-koubsky-libi-se-mi-opatreni-ktera",
+    "organizations": [
+      "Deník N"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/meta-poskozuje-spolecnost-nechrani-deti-rozhodl-soud-koubsky-libi-se-mi-opatreni-ktera-9636409",
+    "guestCredits": [
+      {
+        "name": "Petr Koubský",
+        "capacity": "vědecký redaktor Deníku N"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21199276,
+        "start": "2026-08-14T11:07:43+02:00",
+        "end": "2026-08-14T11:29:56+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21199325,
+        "start": "2026-08-14T20:34:04+02:00",
+        "end": "2026-08-14T20:56:17+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21199428,
+        "start": "2026-08-16T00:09:55+02:00",
+        "end": "2026-08-16T00:32:08+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21199453,
+        "start": "2026-08-16T07:06:12+02:00",
+        "end": "2026-08-16T07:28:25+02:00",
+        "repeat": true
+      }
+    ]
   }
 ]
