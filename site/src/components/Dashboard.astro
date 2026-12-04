@@ -1,5 +1,5 @@
 ---
-import {data, number, dateText, timeText, axes, axisName, ends, signed, name, entityUrl, viewUrl, filters, kinds} from "../lib/data";
+import {data, number, percentage, dateText, timeText, axes, axisName, ends, signed, name, entityUrl, viewUrl, filters, kinds} from "../lib/data";
 import {anchor, organizations as broadcastOrgs, slotCount} from "../lib/broadcasts";
 import {pragueDay} from "../lib/days";
 import {institutionRows} from "../lib/institutions";
@@ -18,6 +18,8 @@ const catalogue = slug === "prehled" && filter === "externi" && data.broadcasts.
 const trend = selected.trend ?? data.emptyTrends[selected.trendWindow ?? 0];
 const station = view.kind === "station";
 const audit = station && filter === "externi" ? data.researchWindow : null;
+const profile = audit ? data.airtimeProfile : null;
+const bandNames: Record<string, string> = {"06-09": "6–9 h", "09-18": "9–18 h", "18-22": "18–22 h", "22-06": "22–6 h"};
 const rankedOrganizations = Object.entries(audit?.organizationMinutes ?? {}).sort((a,b) => b[1] - a[1]).slice(0,5);
 const title = station ? "Názorový index ČRo Plus" : view.title;
 const catalogueCounts = catalogue && !selected.credits.length
@@ -86,6 +88,13 @@ const examples = data.institutions.map(profile => profile.example)
 <p>Součet odhadnutých minut hostů podle doložené organizace v {Object.keys(audit.shows).length} zpracovaných pořadech.</p>
 <ol class="rank">{rankedOrganizations.map(([org,m]) => <li>{broadcastOrgs.some(entry => entry.name === org) ? <a href={"/porady/#org-"+anchor(org)}>{org}</a> : <span>{org}</span>}<meter aria-label="Minuty v ověřeném vzorku" max={rankedOrganizations[0][1]} value={m}></meter><b>{number(m)} min</b></li>)}</ol>
 <a href="/minuty/">Vysílání a podklady pro minutáž ↗</a></section>}
+{profile && profile.minutes > 0 && <section class="breakdown" id="kdy"><h2>Kdy hosté zazněli</h2>
+<p>Reprízy tvoří {percentage(profile.repeatMinutes / profile.minutes)} přidělených minut externích hlasů ({number(profile.repeatMinutes)} z {number(profile.minutes)} min).
+  Minuty dělíme podle pražského času vysílání.</p>
+<table><thead><tr><th>Čas vysílání</th><th>Minuty</th><th>Podíl</th></tr></thead><tbody>
+{profile.bands.map(b => <tr><th>{bandNames[b.band]}</th><td>{number(b.minutes)}</td><td>{percentage(b.minutes / profile.minutes)}</td></tr>)}
+</tbody></table>
+<a href="/minuty/">Jednotlivá vysílání a jejich zdroje ↗</a></section>}
 {trend && <Trend points={trend} scope={slug} filter={filter}/>}
 {catalogue && <section class="breakdown">
 <div class="sectionHeading"><h2>Pořady ve sledovaném období</h2><a href="/porady/">Díly a nahrávky ↗</a></div>

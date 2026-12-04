@@ -47,7 +47,8 @@ type Timing = {slotId:number|null; externalGuests:number; show:string; start:str
   minutes:number; recording:string; schedule:string};
 type AdditionalAiring = {id:number; start:string; end:string; repeat:boolean; show:string; topic:string; recording:string; schedule:string;
   creditSource:string|null; organizations:string[]; externalGuests:null; estimatedMinutes:null};
-type Release = {additionalSchedules?:Record<string,{schedule:Day;entries:ScheduleEntry[];airings:AdditionalAiring[]}>;station:string;stationCues:StationHour[];excerpts:Excerpt[];scheduleEntries:Record<string,ScheduleEntry[]>|null;programmeInventory:ProgrammeInventory|null;emptyTrends:Record<string,Point[]>;airtime:Timing[];positionSources:PositionSource[]; researchWindow:ResearchWindow|null; broadcasts:Broadcast[];institutions:InstitutionProfile[];mode:"demo"|"observed";first:string;last:string;days:Day[];archive:Day[];recovered:number;
+type AirtimeProfile = {minutes:number; repeatMinutes:number; unmatchedMinutes:number; bands:{band:string; minutes:number}[]};
+type Release = {airtimeProfile:AirtimeProfile|null; additionalSchedules?:Record<string,{schedule:Day;entries:ScheduleEntry[];airings:AdditionalAiring[]}>;station:string;stationCues:StationHour[];excerpts:Excerpt[];scheduleEntries:Record<string,ScheduleEntry[]>|null;programmeInventory:ProgrammeInventory|null;emptyTrends:Record<string,Point[]>;airtime:Timing[];positionSources:PositionSource[]; researchWindow:ResearchWindow|null; broadcasts:Broadcast[];institutions:InstitutionProfile[];mode:"demo"|"observed";first:string;last:string;days:Day[];archive:Day[];recovered:number;
   slots:number|null; repeats:number|null; coveredSeconds:number|null;knownBroadcasts:number;views:Record<string,View>;
   records:Records;ledger:Record<string,{axes:Record<Axis,Applied>;roles:string[];seconds:number;estimated:number}>};
 export const data = input as unknown as Release;
