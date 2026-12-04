@@ -19,23 +19,20 @@ class TextBatch2026120203Test(unittest.TestCase):
             for item in json.loads(
                 (ROOT / f"data/research/broadcasts/{day}.json").read_text()
             )
-            if item["show"] in {"Pro a proti", "Interview Plus"}
+            if item["show"] != "Vinohradská 12"
         ]
 
-    def test_four_editions_cover_twelve_schedule_terms(self):
-        new_sources = {
-            item["source"] for item in self.broadcasts
-            if "titulky-me-vyplasily" not in item["source"]
-        }
-        self.assertEqual(len(new_sources), 4)
+    def test_nine_editions_cover_twenty_two_schedule_terms(self):
+        new_sources = {item["source"] for item in self.broadcasts}
+        self.assertEqual(len(new_sources), 9)
         slots = [
             slot
             for item in self.broadcasts
             if item["source"] in new_sources
             for slot in item["slots"]
         ]
-        self.assertEqual(len(slots), 12)
-        self.assertEqual(sum(slot["repeat"] for slot in slots), 8)
+        self.assertEqual(len(slots), 22)
+        self.assertEqual(sum(slot["repeat"] for slot in slots), 13)
 
     def test_guests_are_distinct_from_presenters_and_authors(self):
         guests = {
@@ -47,6 +44,8 @@ class TextBatch2026120203Test(unittest.TestCase):
             {
                 "Benjamin Činčila", "Jana Murová", "Zuzana Pavelková",
                 "Renáta Černá", "Alexandra Košťálová", "Petr Drbohlav",
+                "Tomáš Sedláček", "Miroslav Singer", "Marie Zámečníková",
+                "Jana Matesová", "Tomio Okamura",
             },
         )
         credits = {
@@ -57,7 +56,7 @@ class TextBatch2026120203Test(unittest.TestCase):
         }
         self.assertTrue(guests.isdisjoint(credits))
 
-    def test_existing_guest_is_patched_and_seven_profiles_are_new(self):
+    def test_existing_guest_is_patched_and_ten_profiles_are_new(self):
         self.assertEqual(self.batches[0]["guestProfilePatches"][0]["id"], "jana-murova")
         profiles = {
             profile["id"] for batch in self.batches
@@ -69,7 +68,8 @@ class TextBatch2026120203Test(unittest.TestCase):
             {
                 "benjamin-cincila", "zuzana-pavelkova", "renata-cerna",
                 "alexandra-kostalova", "petr-drbohlav", "tomas-sedlacek",
-                "miroslav-singer",
+                "miroslav-singer", "marie-zamecnikova", "jana-matesova",
+                "tomio-okamura",
             },
         )
 
@@ -95,6 +95,35 @@ class TextBatch2026120203Test(unittest.TestCase):
         self.assertTrue(all(item["status"] == "excluded" for item in reviews))
         self.assertTrue(all(item["assessment"] is None for item in reviews))
         self.assertTrue(all(item.get("scopeSource") for item in reviews))
+
+    def test_faculty_is_specific_and_scores_keep_their_owner(self):
+        newest = self.batches[1]
+        profile = next(
+            item for item in newest["guestProfiles"]
+            if item["id"] == "marie-zamecnikova"
+        )
+        self.assertEqual(
+            profile["appearances"][0]["institution"],
+            "katedra-ustavniho-prava-politologie-prf-mu",
+        )
+        assessments = {item["id"]: item for item in newest["assessments"]}
+        self.assertEqual(
+            (assessments["jana-matesova-economic-2026-12"]["subject"],
+             assessments["jana-matesova-economic-2026-12"]["organization"],
+             assessments["jana-matesova-economic-2026-12"]["score"]),
+            ("jana-matesova", None, None),
+        )
+        reviews = [
+            item for item in newest["reviewedAppearances"]
+            if item["person"] == "Tomio Okamura"
+        ]
+        self.assertEqual(
+            {item["axis"]: item["assessment"] for item in reviews},
+            {
+                "economic": "spd-economic-2025",
+                "cultural": "tomio-okamura-cultural-2026-12",
+            },
+        )
 
 
 if __name__ == "__main__":

@@ -82,5 +82,85 @@
         "repeat": true
       }
     ]
+  },
+  {
+    "show": "Osobnost Plus",
+    "date": "2026-12-03",
+    "topic": "Navrhované změny soudní soustavy a odpovědnosti členů justice",
+    "source": "https://www.mujrozhlas.cz/osobnost-plus/se-tak-v-zivote-sejde-ze-je-vyhodne-pro-babise-rika-expertka-o-navrhu-resortu",
+    "creditSource": "https://plus.rozhlas.cz/se-tak-v-zivote-sejde-ze-je-vyhodne-pro-babise-rika-expertka-o-navrhu-resortu-9660770",
+    "guestCredits": [
+      {
+        "name": "Marie Zámečníková",
+        "capacity": "ústavní právnička z Masarykovy univerzity"
+      }
+    ],
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21440867,
+        "start": "2026-12-03T10:34:00+01:00",
+        "end": "2026-12-03T11:00:00+01:00",
+        "repeat": false
+      },
+      {
+        "id": 21440908,
+        "start": "2026-12-03T17:33:00+01:00",
+        "end": "2026-12-03T18:00:00+01:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Řečí peněz",
+    "date": "2026-12-03",
+    "topic": "Víceletý rozpočet Evropské unie a využívání evropských prostředků",
+    "source": "https://www.mujrozhlas.cz/reci-penez/cesko-vede-v-mrhani-evropskych-penez-polaci-staveli-dalnice-my-rozhledny-pripomina",
+    "creditSource": "https://plus.rozhlas.cz/cesko-vede-v-mrhani-evropskych-penez-polaci-staveli-dalnice-my-rozhledny-9660649",
+    "guestCredits": [
+      {
+        "name": "Jana Matesová",
+        "capacity": "ekonomka a bývalá česká zástupkyně při Světové bance"
+      }
+    ],
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21440870,
+        "start": "2026-12-03T11:10:00+01:00",
+        "end": "2026-12-03T11:30:00+01:00",
+        "repeat": false
+      },
+      {
+        "id": 21440920,
+        "start": "2026-12-03T20:34:00+01:00",
+        "end": "2026-12-03T21:00:00+01:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Dvacet minut Radiožurnálu",
+    "date": "2026-12-03",
+    "topic": "Obranné výdaje, rozpočtové priority SPD a financování veřejnoprávních médií",
+    "source": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/tomio-okamura-vydaje-na-obranu-ve-vysi-dvou-procent-hdp-jsou-dostacujici",
+    "creditSource": "https://radiozurnal.rozhlas.cz/tomio-okamura-vydaje-na-obranu-ve-vysi-dvou-procent-hdp-jsou-dostacujici-ani-na-9660854",
+    "guestCredits": [
+      {
+        "name": "Tomio Okamura",
+        "capacity": "předseda SPD a Poslanecké sněmovny"
+      }
+    ],
+    "organizations": [
+      "SPD"
+    ],
+    "slots": [
+      {
+        "id": 21440905,
+        "start": "2026-12-03T17:06:00+01:00",
+        "end": "2026-12-03T17:30:00+01:00",
+        "repeat": false
+      }
+    ]
   }
 ]

@@ -111,6 +111,89 @@
           "cultural": "Rozhovor se týká války, bezpečnosti a humanitární práce, nikoli změny osobních práv nebo tradičních pravidel soukromého života. Je mimo kulturní osu."
         }
       ]
+    },
+    {
+      "id": "marie-zamecnikova",
+      "name": "Marie Zámečníková",
+      "description": "Ústavní právnička a odborná asistentka Katedry ústavního práva a politologie Právnické fakulty Masarykovy univerzity. V Osobnosti Plus hodnotila návrhy změn české justice.",
+      "portraitNote": {
+        "text": "ČRo zveřejnil ověřený portrét Elišky Fenclové u konkrétního vydání, ale neuvedl licenci k dalšímu užití. Fotografii proto nepřebíráme.",
+        "url": "https://www.mujrozhlas.cz/osobnost-plus/marie-zamecnikova-ustavni-pravnicka",
+        "label": "ČRo – fotografie a kredit u vydání"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-03",
+          "show": "Osobnost Plus",
+          "topic": "Navrhované změny soudní soustavy a odpovědnosti členů justice",
+          "url": "https://plus.rozhlas.cz/se-tak-v-zivote-sejde-ze-je-vyhodne-pro-babise-rika-expertka-o-navrhu-resortu-9660770",
+          "archiveUrl": "https://www.mujrozhlas.cz/osobnost-plus/se-tak-v-zivote-sejde-ze-je-vyhodne-pro-babise-rika-expertka-o-navrhu-resortu",
+          "institution": "katedra-ustavniho-prava-politologie-prf-mu",
+          "affiliationRole": "Odborná asistentka",
+          "roleNote": "ČRo uvádí Zámečníkovou jako jedinou hostku a ústavní právničku z Masarykovy univerzity. Světlana Witowská byla moderátorka; není hostkou. Oficiální profil dokládá přesné pracoviště na Právnické fakultě MU. Jde o odbornou afiliaci, nikoli o pověření mluvit za katedru. Program dokládá jednu premiéru a jednu reprízu.",
+          "professionalSource": {
+            "label": "Masarykova univerzita – profil a pracoviště",
+            "url": "https://www.muni.cz/lide/246748-marie-zamecnikova"
+          },
+          "economic": "Rozhovor posuzuje právní a organizační podobu justice. Jednotlivá zmínka o očekávané úspoře bez stanoviska k celkovým daním, výdajům nebo přerozdělování je na ekonomické ose mimo rozsah.",
+          "cultural": "Rozhovor se týká fungování soudů, procesních pravidel a odpovědnosti soudců. Nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je na kulturní ose mimo rozsah. Vyřazení není neutrální skóre 0."
+        }
+      ]
+    },
+    {
+      "id": "jana-matesova",
+      "name": "Jana Matesová",
+      "description": "Ekonomka a bývalá česká zástupkyně při Světové bance. V Řečí peněz hodnotila návrh víceletého rozpočtu Evropské unie a české využívání evropských prostředků.",
+      "portraitNote": {
+        "text": "ČRo zveřejnil ověřený portrét Kateřiny Cibulky u konkrétního vydání, ale neuvedl licenci k dalšímu užití. Fotografii proto nepřebíráme.",
+        "url": "https://plus.rozhlas.cz/cesko-vede-v-mrhani-evropskych-penez-polaci-staveli-dalnice-my-rozhledny-9660649",
+        "label": "ČRo Plus – fotografie a kredit u vydání"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-03",
+          "show": "Řečí peněz",
+          "topic": "Víceletý rozpočet Evropské unie a využívání evropských prostředků",
+          "url": "https://plus.rozhlas.cz/cesko-vede-v-mrhani-evropskych-penez-polaci-staveli-dalnice-my-rozhledny-9660649",
+          "archiveUrl": "https://www.mujrozhlas.cz/reci-penez/cesko-vede-v-mrhani-evropskych-penez-polaci-staveli-dalnice-my-rozhledny-pripomina",
+          "institution": null,
+          "roleNote": "ČRo uvádí Matesovou jako jedinou hostku, ekonomku a bývalou českou zástupkyni při Světové bance. Václav Pešička byl moderátor a autor textu, značka esta druhý autor; nejsou hosty. Historická vazba ke Světové bance není vedena jako současné zastoupení instituce. Program dokládá jednu premiéru a jednu reprízu.",
+          "professionalSource": {
+            "label": "ČRo – profesní označení hostky",
+            "url": "https://plus.rozhlas.cz/cesko-vede-v-mrhani-evropskych-penez-polaci-staveli-dalnice-my-rozhledny-9660649"
+          },
+          "economic": "Matesová hodnotí velikost a skladbu rozpočtu EU, evropské daně, emisní povolenky a efektivitu veřejných výdajů. Příspěvek je ekonomicky relevantní, ale publikovaný text neprokazuje jednoznačný směr jejího celkového postoje k daním, výdajům a přerozdělování. Osobní skóre proto zůstává nedostatečně podložené.",
+          "cultural": "Vydání se omezuje na evropský rozpočet, investice a konkurenceschopnost. Neobsahuje návrh změny osobních práv nebo tradičních pravidel soukromého života, proto je na kulturní ose mimo rozsah."
+        }
+      ]
+    },
+    {
+      "id": "tomio-okamura",
+      "name": "Tomio Okamura",
+      "description": "Předseda hnutí SPD, poslanec a předseda Poslanecké sněmovny. Ve Dvaceti minutách Radiožurnálu hájil rozpočtové priority SPD, zejména omezení růstu obranných výdajů ve prospěch důchodů a podpory rodin.",
+      "portraitNote": {
+        "text": "Poslanecká sněmovna zveřejňuje ověřitelný portrét na oficiálním profilu, ale licenci k jeho převzetí se nepodařilo doložit. Fotografii proto nekopírujeme.",
+        "url": "https://pspen.psp.cz/poslance/tomio-okamura/",
+        "label": "Poslanecká sněmovna – oficiální profil"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-03",
+          "show": "Dvacet minut Radiožurnálu",
+          "topic": "Obranné výdaje, rozpočtové priority SPD a financování veřejnoprávních médií",
+          "url": "https://radiozurnal.rozhlas.cz/tomio-okamura-vydaje-na-obranu-ve-vysi-dvou-procent-hdp-jsou-dostacujici-ani-na-9660854",
+          "archiveUrl": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/tomio-okamura-vydaje-na-obranu-ve-vysi-dvou-procent-hdp-jsou-dostacujici",
+          "institution": "spd",
+          "affiliationRole": "Předseda hnutí",
+          "roleNote": "ČRo uvádí Okamuru jako jediného hosta, předsedu SPD a předsedu Poslanecké sněmovny. Vladimír Kroc byl moderátor a autor textu, značka opa druhý autor; nejsou hosty. Okamura výslovně mluví za program SPD, proto se ekonomický příspěvek váže k platnému posudku hnutí. Kulturní téma je v textu jen položenou otázkou bez publikované odpovědi, takže osobní kulturní skóre zůstává nedostatečně doložené.",
+          "professionalSource": {
+            "label": "Poslanecká sněmovna – mandát, klub a funkce",
+            "url": "https://www.psp.cz/sqw/hp.sqw?k=202&r=2026&c=8"
+          },
+          "economic": "Okamura výslovně zdůvodňuje omezení růstu obranných výdajů přesunem rozpočtových priorit k důchodům, podpoře rodin a konsolidaci dluhu. Jde o ekonomicky relevantní vystoupení předsedy SPD; použije se tehdy platný ekonomický posudek hnutí −1, nikoli osobní skóre.",
+          "cultural": "Text klade otázku k omezení trestnosti popírání či schvalování genocidy, ale nepublikuje Okamurovu odpověď. Téma je kulturně relevantní, avšak z tohoto dokladu nelze odvodit jeho osobní postoj ani mechanicky přenést stranický posudek založený na rodinném právu. Stav proto zůstává nedostatečný."
+        }
+      ]
     }
   ],
   "institutions": [
@@ -209,6 +292,38 @@
           "url": "https://plus.rozhlas.cz/nova-pravidla-pro-jidelny-neochrani-zdravi-deti-vadi-expertce-asociace-spotrebni-9660715"
         }
       ]
+    },
+    {
+      "id": "katedra-ustavniho-prava-politologie-prf-mu",
+      "name": "Katedra ústavního práva a politologie Právnické fakulty MU",
+      "kind": "Katedra vysoké školy",
+      "description": "Základní pedagogické a vědecké pracoviště Právnické fakulty Masarykovy univerzity zaměřené na ústavní právo, státovědu a politologii.",
+      "about": "https://ustavko.law.muni.cz/",
+      "finding": "Oficiální profil Masarykovy univerzity dokládá Marii Zámečníkovou jako odbornou asistentku této konkrétní katedry. ČRo ji uvedl obecněji jako ústavní právničku z Masarykovy univerzity; odborné vystoupení proto nedokládá schválené stanovisko katedry ani její číselné skóre.",
+      "publication": "https://www.muni.cz/lide/246748-marie-zamecnikova",
+      "example": {
+        "date": "2026-12-03",
+        "show": "Osobnost Plus",
+        "topic": "Navrhované změny soudní soustavy a odpovědnosti členů justice",
+        "url": "https://plus.rozhlas.cz/se-tak-v-zivote-sejde-ze-je-vyhodne-pro-babise-rika-expertka-o-navrhu-resortu-9660770"
+      },
+      "logoRules": "https://www.law.muni.cz/content/cs/o-fakulte/organizacni-struktura/katedry-a-ustavy/katedra-ustavniho-prava-a-politologie/",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-03",
+          "reason": "Rozhovor hodnotí procesní a organizační změny justice. Jednotlivá zmínka o očekávané úspoře nedokládá stanovisko katedry k celkovým daním, výdajům nebo přerozdělování.",
+          "document": "ČRo Plus – Osobnost Plus",
+          "url": "https://plus.rozhlas.cz/se-tak-v-zivote-sejde-ze-je-vyhodne-pro-babise-rika-expertka-o-navrhu-resortu-9660770"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-03",
+          "reason": "Odborné hodnocení fungování soudů nedokládá stanovisko katedry k osobním právům nebo tradičním pravidlům soukromého života.",
+          "document": "ČRo Plus – Osobnost Plus",
+          "url": "https://plus.rozhlas.cz/se-tak-v-zivote-sejde-ze-je-vyhodne-pro-babise-rika-expertka-o-navrhu-resortu-9660770"
+        }
+      ]
     }
   ],
   "affiliations": [
@@ -235,6 +350,78 @@
       "checked": "2026-12-04",
       "source": "https://www.clovekvtisni.cz/kontakty/humanitarni-a-rozvojova-sekce-8/regiony-a-zeme-82",
       "label": "Člověk v tísni – kontaktní profil"
+    },
+    {
+      "guest": "marie-zamecnikova",
+      "institution": "katedra-ustavniho-prava-politologie-prf-mu",
+      "role": "Odborná asistentka",
+      "checked": "2026-12-04",
+      "source": "https://www.muni.cz/lide/246748-marie-zamecnikova",
+      "label": "Masarykova univerzita – profil a přesné pracoviště"
+    },
+    {
+      "guest": "tomio-okamura",
+      "institution": "spd",
+      "role": "Předseda hnutí",
+      "checked": "2026-12-04",
+      "source": "https://www.psp.cz/sqw/hp.sqw?k=202&r=2026&c=8",
+      "label": "Poslanecká sněmovna – funkce a poslanecký klub"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "jana-matesova-economic-2026-12",
+      "subject": "jana-matesova",
+      "organization": null,
+      "axis": "economic",
+      "score": null,
+      "since": "2026-12-03",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "80e80bd",
+      "reviewedAt": "2026-12-04",
+      "reason": "Matesová hodnotí velikost a skladbu rozpočtu EU, evropské daně, emisní povolenky a efektivitu veřejných výdajů. Příspěvek je ekonomicky relevantní, ale publikovaný text neprokazuje jednoznačný směr jejího celkového postoje k daním, výdajům a přerozdělování.",
+      "counterevidence": "Kritika neefektivního využívání prostředků a výhrad k nastavení emisních povolenek sama neurčuje, zda Matesová prosazuje celkově vyšší, nebo nižší daně, výdaje a přerozdělování. Číselné skóre by bylo domněnkou.",
+      "evidence": {
+        "author": "Jana Matesová",
+        "date": "2026-12-03",
+        "url": "https://plus.rozhlas.cz/cesko-vede-v-mrhani-evropskych-penez-polaci-staveli-dalnice-my-rozhledny-9660649",
+        "quote": "A Česko je v tom promrhávání vůdce.",
+        "locator": "Hodnocení využívání evropských prostředků v Česku"
+      },
+      "evidenceHash": "f339a943525ec70b715b192b3d6cf39542d664b69fe63cb043107151e7efac0b"
+    },
+    {
+      "id": "tomio-okamura-cultural-2026-12",
+      "subject": "tomio-okamura",
+      "organization": null,
+      "axis": "cultural",
+      "score": null,
+      "since": "2026-12-03",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "80e80bd",
+      "reviewedAt": "2026-12-04",
+      "reason": "Textový souhrn otevírá kulturně relevantní otázku omezení trestnosti popírání či schvalování genocidy, ale neobsahuje Okamurovu odpověď. Z tohoto dokladu proto nelze určit jeho osobní kulturní skóre.",
+      "counterevidence": "Platný kulturní posudek SPD je doložen postojem k rodinnému právu. Bez hostovy publikované odpovědi nelze tento odlišný podklad mechanicky přenést na konkrétní příspěvek o trestním právu.",
+      "evidence": {
+        "author": "Vladimír Kroc, Český rozhlas",
+        "date": "2026-12-03",
+        "url": "https://radiozurnal.rozhlas.cz/tomio-okamura-vydaje-na-obranu-ve-vysi-dvou-procent-hdp-jsou-dostacujici-ani-na-9660854",
+        "quote": "Proč SPD podporuje změnu trestního zákoníku, která by omezila trestnost popírání či schvalování genocidy?",
+        "locator": "Závěrečná otázka textového souhrnu bez publikované odpovědi hosta"
+      },
+      "evidenceHash": "74cbc0ec1edb5815651fc3d4613c538fede671ae818ac84f17c99b691314861a"
     }
   ],
   "reviewedAppearances": [
@@ -405,6 +592,126 @@
       "reviewedAt": "2026-12-04",
       "ruleVersion": "80e80bd",
       "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/osobnost-plus/se-tak-v-zivote-sejde-ze-je-vyhodne-pro-babise-rika-expertka-o-navrhu-resortu",
+      "date": "2026-12-03",
+      "person": "Marie Zámečníková",
+      "subject": "marie-zamecnikova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/se-tak-v-zivote-sejde-ze-je-vyhodne-pro-babise-rika-expertka-o-navrhu-resortu-9660770",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/03/plus.json",
+      "quote": "Resort tvrdí, že by touto změnou ušetřil 100 milionů korun, Zámečníková ale připomíná, že pro to zatím nejsou data.",
+      "reason": "Jednotlivá očekávaná úspora u reorganizace soudů bez postoje k celkovým daním, veřejným výdajům nebo přerozdělování je na ekonomické ose mimo rozsah.",
+      "author": "Světlana Witowská, Český rozhlas",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/osobnost-plus/se-tak-v-zivote-sejde-ze-je-vyhodne-pro-babise-rika-expertka-o-navrhu-resortu",
+      "date": "2026-12-03",
+      "person": "Marie Zámečníková",
+      "subject": "marie-zamecnikova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/se-tak-v-zivote-sejde-ze-je-vyhodne-pro-babise-rika-expertka-o-navrhu-resortu-9660770",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/03/plus.json",
+      "quote": "Chybí mi ucelená diskuze o tom, jak má justice do budoucna fungovat.",
+      "reason": "Procesní a organizační pravidla fungování soudů nedokládají návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života.",
+      "author": "Marie Zámečníková",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/reci-penez/cesko-vede-v-mrhani-evropskych-penez-polaci-staveli-dalnice-my-rozhledny-pripomina",
+      "date": "2026-12-03",
+      "person": "Jana Matesová",
+      "subject": "jana-matesova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "jana-matesova-economic-2026-12",
+      "source": "https://plus.rozhlas.cz/cesko-vede-v-mrhani-evropskych-penez-polaci-staveli-dalnice-my-rozhledny-9660649",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/03/plus.json",
+      "quote": "A Česko je v tom promrhávání vůdce.",
+      "reason": "Vydání se přímo týká velikosti a skladby rozpočtu EU, evropských daní a efektivity veřejných výdajů. Osobní směr na celé ekonomické ose však publikovaný text nedokládá, proto zůstává posudek nedostatečný.",
+      "author": "Jana Matesová",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/reci-penez/cesko-vede-v-mrhani-evropskych-penez-polaci-staveli-dalnice-my-rozhledny-pripomina",
+      "date": "2026-12-03",
+      "person": "Jana Matesová",
+      "subject": "jana-matesova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/cesko-vede-v-mrhani-evropskych-penez-polaci-staveli-dalnice-my-rozhledny-9660649",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/03/plus.json",
+      "quote": "Jak bude vypadat příští rozpočet EU?",
+      "reason": "Vydání se omezuje na evropský rozpočet, investice a konkurenceschopnost a neobsahuje návrh změny osobních práv nebo pravidel soukromého života.",
+      "author": "Václav Pešička, Český rozhlas",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/tomio-okamura-vydaje-na-obranu-ve-vysi-dvou-procent-hdp-jsou-dostacujici",
+      "date": "2026-12-03",
+      "person": "Tomio Okamura",
+      "subject": "tomio-okamura",
+      "capacity": "politician",
+      "organization": "SPD",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "spd-economic-2025",
+      "source": "https://radiozurnal.rozhlas.cz/tomio-okamura-vydaje-na-obranu-ve-vysi-dvou-procent-hdp-jsou-dostacujici-ani-na-9660854",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/03/plus.json",
+      "quote": "My ty peníze v rozpočtu nemáme. A ty, co máme, jsme se rozhodli dát na zvyšování důchodů a podporu rodin.",
+      "reason": "Okamura výslovně obhajuje rozpočtové priority SPD a omezení růstu obranných výdajů. Jako předseda hnutí zde mluví za jeho program, proto se použije tehdy platný ekonomický posudek SPD −1, nikoli osobní skóre.",
+      "author": "Tomio Okamura",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/tomio-okamura-vydaje-na-obranu-ve-vysi-dvou-procent-hdp-jsou-dostacujici",
+      "date": "2026-12-03",
+      "person": "Tomio Okamura",
+      "subject": "tomio-okamura",
+      "capacity": "politician",
+      "organization": "SPD",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "tomio-okamura-cultural-2026-12",
+      "source": "https://radiozurnal.rozhlas.cz/tomio-okamura-vydaje-na-obranu-ve-vysi-dvou-procent-hdp-jsou-dostacujici-ani-na-9660854",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/03/plus.json",
+      "quote": "Proč SPD podporuje změnu trestního zákoníku, která by omezila trestnost popírání či schvalování genocidy?",
+      "reason": "Otázka se týká rozsahu trestní represe, takže je kulturně relevantní. Text ale neobsahuje Okamurovu odpověď; osobní posudek proto zůstává nedostatečný a stranické skóre z jiného okruhu se mechanicky nepřenáší.",
+      "author": "Vladimír Kroc, Český rozhlas",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
     }
   ],
   "credits": {
@@ -425,6 +732,33 @@
         "ert"
       ],
       "bylineSource": "https://plus.rozhlas.cz/v-kyjeve-je-valka-citit-vic-nez-driv-mluvit-o-dohode-s-ruskem-uz-neni-tabu-9660743"
+    },
+    "https://plus.rozhlas.cz/se-tak-v-zivote-sejde-ze-je-vyhodne-pro-babise-rika-expertka-o-navrhu-resortu-9660770": {
+      "presenter": "Světlana Witowská",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/03/plus.json",
+      "byline": [
+        "Světlana Witowská",
+        "kac"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/se-tak-v-zivote-sejde-ze-je-vyhodne-pro-babise-rika-expertka-o-navrhu-resortu-9660770"
+    },
+    "https://plus.rozhlas.cz/cesko-vede-v-mrhani-evropskych-penez-polaci-staveli-dalnice-my-rozhledny-9660649": {
+      "presenter": "Václav Pešička",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/03/plus.json",
+      "byline": [
+        "Václav Pešička",
+        "esta"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/cesko-vede-v-mrhani-evropskych-penez-polaci-staveli-dalnice-my-rozhledny-9660649"
+    },
+    "https://radiozurnal.rozhlas.cz/tomio-okamura-vydaje-na-obranu-ve-vysi-dvou-procent-hdp-jsou-dostacujici-ani-na-9660854": {
+      "presenter": "Vladimír Kroc",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/03/plus.json",
+      "byline": [
+        "Vladimír Kroc",
+        "opa"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/tomio-okamura-vydaje-na-obranu-ve-vysi-dvou-procent-hdp-jsou-dostacujici-ani-na-9660854"
     }
   }
 }
