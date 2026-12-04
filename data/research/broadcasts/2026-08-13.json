@@ -1,0 +1,37 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-08-13",
+    "topic": "Ochrana evropských hranic, azylová pravidla a lidská práva",
+    "source": "https://www.mujrozhlas.cz/pro-proti/spanelsko-zvladlo-situaci-v-ceute-prikladne-mysli-si-rozumek-vondra-pochvala-neni-na",
+    "organizations": [
+      "ODS",
+      "Organizace pro pomoc uprchlíkům"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/spanelsko-zvladlo-situaci-v-ceute-prikladne-mysli-si-rozumek-vondra-pochvala-9636322",
+    "guestCredits": [
+      {
+        "name": "Alexandr Vondra",
+        "capacity": "europoslanec za ODS"
+      },
+      {
+        "name": "Martin Rozumek",
+        "capacity": "ředitel Organizace pro pomoc uprchlíkům"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21199155,
+        "start": "2026-08-13T09:35:58+02:00",
+        "end": "2026-08-13T10:00:00+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21199185,
+        "start": "2026-08-13T14:35:00+02:00",
+        "end": "2026-08-13T14:58:34+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]

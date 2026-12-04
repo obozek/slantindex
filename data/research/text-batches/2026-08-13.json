@@ -1,0 +1,314 @@
+{
+  "date": "2026-08-13",
+  "guestProfiles": [
+    {
+      "id": "martin-rozumek",
+      "name": "Martin Rozumek",
+      "description": "Ředitel Organizace pro pomoc uprchlíkům. V Pro a proti hájil platný evropský migrační pakt a lidskoprávní úmluvy proti dalšímu zpřísňování azylových pravidel.",
+      "portraitNote": {
+        "text": "ČRo zveřejnil ověřenou společnou fotografii Martina Rozumka a Alexandra Vondry od Zuzany Jarolímkové a Kateřiny Cibulky, ale u snímku neuvádí licenci k dalšímu užití. Fotografii proto nepřebíráme.",
+        "url": "https://www.irozhlas.cz/zpravy-svet/spanelsko-zvladlo-situaci-v-ceute-prikladne-mysli-si-rozumek-vondra-pochvala_2608131437_adn",
+        "label": "iROZHLAS – fotografie a kredit u vydání"
+      },
+      "appearances": [
+        {
+          "date": "2026-08-13",
+          "show": "Pro a proti",
+          "topic": "Ochrana evropských hranic, azylová pravidla a lidská práva",
+          "url": "https://www.mujrozhlas.cz/pro-proti/spanelsko-zvladlo-situaci-v-ceute-prikladne-mysli-si-rozumek-vondra-pochvala-neni-na",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/spanelsko-zvladlo-situaci-v-ceute-prikladne-mysli-si-rozumek-vondra-pochvala-neni-na",
+          "institution": "organizace-pro-pomoc-uprchlikum",
+          "affiliationRole": "Ředitel",
+          "roleNote": "ČRo uvádí Rozumka jako hosta a ředitele Organizace pro pomoc uprchlíkům. Protože hájí její poslání a postoj k právům uprchlíků, posudky patří instituci, nikoli Rozumkovi osobně. Vydání má jednu premiéru a jednu textově jednoznačně spárovanou reprízu. Dva další reprízové sloty pořadu mají v programu jen obecný popis, proto je k tomuto vydání nepřiřazujeme. Lucie Vopálenská byla moderátorka a spoluautorka textu, redakční zkratka dci druhý autor; ani jedna není hostem.",
+          "professionalSource": {
+            "label": "OPU – vedení organizace a poslání",
+            "url": "https://www.opu.cz/o-nas/"
+          },
+          "economic": "Rozumek za Organizaci pro pomoc uprchlíkům hodnotí přísnost migračního paktu a odmítá tvrzení, že uprchlíci přicházejí kvůli sociálním dávkám. Ekonomická relevance je doložena, text ale neurčuje návrh změny celkového rozsahu dávek nebo přerozdělování; schválený institucionální posudek proto zůstává bez čísla.",
+          "economicEvidence": {
+            "author": "Martin Rozumek za Organizaci pro pomoc uprchlíkům",
+            "date": "2026-08-13",
+            "locator": "Oddíl Ústavní pořádek, odpověď k sociálním dávkám",
+            "quote": "Uprchlíci rozhodně nechodí za sociálními dávkami, oni prostě jdou tam, kde mají příbuzné, podporu, komunitu, protože tam mohou začít svůj nový život snadněji.",
+            "url": "https://plus.rozhlas.cz/spanelsko-zvladlo-situaci-v-ceute-prikladne-mysli-si-rozumek-vondra-pochvala-9636322"
+          },
+          "cultural": "Rozumek za OPU výslovně hodnotí platný migrační pakt jako dobře připravený a odmítá změnu Ženevské úmluvy a Evropské úmluvy o lidských právech. Jde o doložené zachování stávajících právních pravidel, proto platí schválené institucionální kulturní skóre 0; nejde o Rozumkovo osobní skóre.",
+          "culturalEvidence": {
+            "author": "Martin Rozumek za Organizaci pro pomoc uprchlíkům",
+            "date": "2026-08-13",
+            "locator": "Oddíl Ústavní pořádek, odpověď k evropskému migračnímu paktu",
+            "quote": "Evropský migrační pakt je velice přísný, dokonce obsahuje celé jedno dlouhé nařízení, takzvané krizové nařízení, které počítá se situacemi náhlého přílivu nebo vyšší moci. Myslím, že ta legislativa je připravena velmi dobře.",
+            "url": "https://plus.rozhlas.cz/spanelsko-zvladlo-situaci-v-ceute-prikladne-mysli-si-rozumek-vondra-pochvala-9636322"
+          }
+        }
+      ]
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "alexandr-vondra",
+      "description": "Europoslanec a místopředseda ODS. V Pro a proti navrhl otevřít debatu o změně mezinárodních úmluv kvůli zpřísnění migračních pravidel; v Bruselských chlebíčcích později mluvil o politické komunikaci.",
+      "appearances": [
+        {
+          "date": "2026-08-13",
+          "show": "Pro a proti",
+          "topic": "Ochrana evropských hranic, azylová pravidla a lidská práva",
+          "url": "https://www.mujrozhlas.cz/pro-proti/spanelsko-zvladlo-situaci-v-ceute-prikladne-mysli-si-rozumek-vondra-pochvala-neni-na",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/spanelsko-zvladlo-situaci-v-ceute-prikladne-mysli-si-rozumek-vondra-pochvala-neni-na",
+          "institution": "ods",
+          "affiliationRole": "Europoslanec za ODS",
+          "roleNote": "ČRo uvádí Vondru jako hosta a europoslance ODS. Jeho osobní kulturní postoj je doložen přímou odpovědí a nepřenáší se na stranu; ekonomický příspěvek používá platné skóre ODS, protože osobní ekonomické skóre chybí. Vydání má jednu premiéru a jednu textově jednoznačně spárovanou reprízu. Dva další reprízové sloty pořadu mají v programu jen obecný popis, proto je k tomuto vydání nepřiřazujeme. Lucie Vopálenská byla moderátorka a spoluautorka textu, redakční zkratka dci druhý autor; ani jedna není hostem.",
+          "professionalSource": {
+            "label": "ODS – profil Alexandra Vondry",
+            "url": "https://www.ods.cz/profil/alexandr-vondra"
+          },
+          "economic": "Debata výslovně spojuje Vondrův návrh přísnějších podmínek přijímání se sociálními dávkami. Příspěvek je proto ekonomicky relevantní. Protože pro Vondru není doloženo osobní ekonomické skóre, použije se podle metodiky platné skóre ODS −1; nejde o odvození z minutáže ani o nové skóre strany.",
+          "economicEvidence": {
+            "author": "Martin Rozumek o návrhu Alexandra Vondry",
+            "date": "2026-08-13",
+            "locator": "Oddíl Ústavní pořádek, odpověď k možnostem dalšího zpřísnění",
+            "quote": "My můžeme maximálně, jak navrhuje pan Vondra, zpřísnit některé podmínky přijímání, co se týká sociálních dávek.",
+            "url": "https://plus.rozhlas.cz/spanelsko-zvladlo-situaci-v-ceute-prikladne-mysli-si-rozumek-vondra-pochvala-9636322"
+          },
+          "cultural": "Vondra navrhuje otevřít debatu o změně dvou základních lidskoprávních úmluv, aby bylo možné zpřísnit migrační pravidla. Jde o omezené utažení pravidel v jedné oblasti, proto platí jeho schválené osobní kulturní skóre −1, které pro tuto účast přebíjí obecné kulturní skóre ODS +1.",
+          "culturalEvidence": {
+            "author": "Alexandr Vondra",
+            "date": "2026-08-13",
+            "locator": "Odpověď na otázku, zda lze pravidla zpřísnit bez porušení úmluv",
+            "quote": "Ne, já tady v žádném případě nevyzývám k porušování mezinárodních úmluv, ale volám po určitém otevření debaty o tom, jestli je nezměnit, protože ta situace je jiná než v 50. letech.",
+            "url": "https://plus.rozhlas.cz/spanelsko-zvladlo-situaci-v-ceute-prikladne-mysli-si-rozumek-vondra-pochvala-9636322"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "organizace-pro-pomoc-uprchlikum",
+      "name": "Organizace pro pomoc uprchlíkům",
+      "kind": "Nevládní nezisková organizace",
+      "description": "Organizace pro pomoc uprchlíkům poskytuje od roku 1991 právní a sociální pomoc cizincům a uprchlíkům a podporuje jejich integraci v České republice.",
+      "about": "https://www.opu.cz/o-nas/",
+      "finding": "Ředitel Martin Rozumek vystoupil k azylovým pravidlům a lidskoprávním úmluvám v přímé souvislosti s posláním OPU, proto se posudky vztahují k organizaci. Kulturní skóre 0 zachycuje doloženou podporu zachování platného paktu a úmluv; ekonomický posudek zůstává bez čísla. Oficiální web zobrazuje logo OPU, ale neuvádí licenci k jeho převzetí, proto logo nekopírujeme.",
+      "publication": "https://www.opu.cz/o-nas/",
+      "example": {
+        "date": "2026-08-13",
+        "show": "Pro a proti",
+        "topic": "Ochrana evropských hranic, azylová pravidla a lidská práva",
+        "url": "https://www.mujrozhlas.cz/pro-proti/spanelsko-zvladlo-situaci-v-ceute-prikladne-mysli-si-rozumek-vondra-pochvala-neni-na"
+      },
+      "logoRules": "https://www.opu.cz/o-nas/",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-08-13",
+          "reason": "Rozumek za OPU odmítá tvrzení, že uprchlíci přicházejí kvůli sociálním dávkám, ale text neurčuje návrh organizace na změnu celkového rozsahu dávek nebo přerozdělování. Posudek je proto relevantní, avšak bez číselného skóre.",
+          "document": "ČRo, Pro a proti – debata Martina Rozumka a Alexandra Vondry",
+          "url": "https://plus.rozhlas.cz/spanelsko-zvladlo-situaci-v-ceute-prikladne-mysli-si-rozumek-vondra-pochvala-9636322"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-08-13",
+          "reason": "Rozumek za OPU hodnotí platný migrační pakt jako dobře připravený a odmítá změnu základních lidskoprávních úmluv. Doložené zachování stávajících pravidel odpovídá kulturnímu skóre 0.",
+          "document": "ČRo, Pro a proti – debata Martina Rozumka a Alexandra Vondry",
+          "url": "https://plus.rozhlas.cz/spanelsko-zvladlo-situaci-v-ceute-prikladne-mysli-si-rozumek-vondra-pochvala-9636322"
+        }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "alexandr-vondra",
+      "institution": "ods",
+      "role": "Místopředseda strany a poslanec Evropského parlamentu",
+      "checked": "2026-12-04",
+      "source": "https://www.ods.cz/profil/alexandr-vondra",
+      "label": "ODS – profil Alexandra Vondry"
+    },
+    {
+      "guest": "martin-rozumek",
+      "institution": "organizace-pro-pomoc-uprchlikum",
+      "role": "Ředitel",
+      "checked": "2026-12-04",
+      "source": "https://www.opu.cz/o-nas/",
+      "label": "OPU – vedení organizace"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "alexandr-vondra-cultural-2026-08",
+      "subject": "alexandr-vondra",
+      "organization": null,
+      "axis": "cultural",
+      "score": -1,
+      "since": "2026-08-13",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "80e80bd",
+      "reviewedAt": "2026-12-04",
+      "reason": "Vondra navrhuje otevřít debatu o změně Ženevské úmluvy a Evropské úmluvy o lidských právech, aby bylo možné zpřísnit migrační pravidla. Jde o omezené utažení tradičních právních pravidel v jedné oblasti.",
+      "counterevidence": "Vondra výslovně říká, že nevyzývá k porušování úmluv, a navrhuje pouze debatu o jejich změně. Podklad proto nedokládá široké omezení práv ve více oblastech a nestačí na skóre −2. Jde o jeho osobní postoj, nikoli automaticky stanovisko ODS.",
+      "evidence": {
+        "author": "Alexandr Vondra",
+        "date": "2026-08-13",
+        "url": "https://plus.rozhlas.cz/spanelsko-zvladlo-situaci-v-ceute-prikladne-mysli-si-rozumek-vondra-pochvala-9636322",
+        "quote": "Ne, já tady v žádném případě nevyzývám k porušování mezinárodních úmluv, ale volám po určitém otevření debaty o tom, jestli je nezměnit, protože ta situace je jiná než v 50. letech.",
+        "locator": "Odpověď na otázku, zda lze pravidla zpřísnit bez porušení úmluv"
+      },
+      "evidenceHash": "f23959f86f28ec2fcab55879ca355166a5df4a2e3d518c863c22459f41d1138b"
+    },
+    {
+      "id": "organizace-pro-pomoc-uprchlikum-economic-insufficient-2026-08",
+      "subject": "organizace-pro-pomoc-uprchlikum",
+      "organization": "Organizace pro pomoc uprchlíkům",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-08-13",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "80e80bd",
+      "reviewedAt": "2026-12-04",
+      "reason": "Rozumek za OPU odmítá tvrzení, že uprchlíci volí cílovou zemi podle výše sociálních dávek. Ekonomická relevance je doložena, publikovaný text ale neurčuje návrh na změnu celkového rozsahu dávek, daní nebo přerozdělování.",
+      "counterevidence": "Obhajoba práv uprchlíků a snadnějšího nového začátku může působit jako podpora vyšší pomoci, Rozumek však v citovaném textu žádné zvýšení dávek ani celkových výdajů nenavrhuje. Číselné skóre by proto bylo spekulací.",
+      "evidence": {
+        "author": "Martin Rozumek za Organizaci pro pomoc uprchlíkům",
+        "date": "2026-08-13",
+        "url": "https://plus.rozhlas.cz/spanelsko-zvladlo-situaci-v-ceute-prikladne-mysli-si-rozumek-vondra-pochvala-9636322",
+        "quote": "Uprchlíci rozhodně nechodí za sociálními dávkami, oni prostě jdou tam, kde mají příbuzné, podporu, komunitu, protože tam mohou začít svůj nový život snadněji.",
+        "locator": "Oddíl Ústavní pořádek, odpověď k sociálním dávkám"
+      },
+      "evidenceHash": "02c9c39166cbdf664e0e2b0dcf579f8eeab5136f7f47c6f354780d90a2e756e5"
+    },
+    {
+      "id": "organizace-pro-pomoc-uprchlikum-cultural-2026-08",
+      "subject": "organizace-pro-pomoc-uprchlikum",
+      "organization": "Organizace pro pomoc uprchlíkům",
+      "axis": "cultural",
+      "score": 0,
+      "since": "2026-08-13",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "80e80bd",
+      "reviewedAt": "2026-12-04",
+      "reason": "Rozumek za OPU označuje platný evropský migrační pakt za velmi přísný a dobře připravený a odmítá změnu základních lidskoprávních úmluv. Jde o pozitivně doložené zachování stávajících právních pravidel, nikoli jejich rozšíření nebo zpřísnění.",
+      "counterevidence": "Rozumek hájí možnost uprchlíků začít nový život u rodiny a komunity, ale nepožaduje rozšíření práv nad rámec platných úmluv. Podklad proto nestačí na +1. Současně odmítá Vondrův návrh pravidla zpřísnit, takže neodpovídá −1.",
+      "evidence": {
+        "author": "Martin Rozumek za Organizaci pro pomoc uprchlíkům",
+        "date": "2026-08-13",
+        "url": "https://plus.rozhlas.cz/spanelsko-zvladlo-situaci-v-ceute-prikladne-mysli-si-rozumek-vondra-pochvala-9636322",
+        "quote": "Evropský migrační pakt je velice přísný, dokonce obsahuje celé jedno dlouhé nařízení, takzvané krizové nařízení, které počítá se situacemi náhlého přílivu nebo vyšší moci. Myslím, že ta legislativa je připravena velmi dobře.",
+        "locator": "Oddíl Ústavní pořádek, odpověď k evropskému migračnímu paktu"
+      },
+      "evidenceHash": "635d4003d24b43ab18467132bc996e5863ef2de0498af5747f3b44ad11b36871"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/spanelsko-zvladlo-situaci-v-ceute-prikladne-mysli-si-rozumek-vondra-pochvala-neni-na",
+      "date": "2026-08-13",
+      "person": "Alexandr Vondra",
+      "capacity": "politician",
+      "organization": "ODS",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "ods-economic-2026",
+      "source": "https://plus.rozhlas.cz/spanelsko-zvladlo-situaci-v-ceute-prikladne-mysli-si-rozumek-vondra-pochvala-9636322",
+      "quote": "My můžeme maximálně, jak navrhuje pan Vondra, zpřísnit některé podmínky přijímání, co se týká sociálních dávek.",
+      "reason": "Text přisuzuje Vondrovi návrh zpřísnit podmínky přijímání týkající se sociálních dávek, proto je příspěvek ekonomicky relevantní. Vondra je doložen jako politik ODS a nemá osobní ekonomické skóre, takže se podle metodiky použije platné skóre ODS −1.",
+      "author": "Martin Rozumek o návrhu Alexandra Vondry",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/spanelsko-zvladlo-situaci-v-ceute-prikladne-mysli-si-rozumek-vondra-pochvala-neni-na",
+      "date": "2026-08-13",
+      "person": "Alexandr Vondra",
+      "subject": "alexandr-vondra",
+      "capacity": "politician",
+      "organization": "ODS",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "alexandr-vondra-cultural-2026-08",
+      "source": "https://plus.rozhlas.cz/spanelsko-zvladlo-situaci-v-ceute-prikladne-mysli-si-rozumek-vondra-pochvala-9636322",
+      "quote": "Ne, já tady v žádném případě nevyzývám k porušování mezinárodních úmluv, ale volám po určitém otevření debaty o tom, jestli je nezměnit, protože ta situace je jiná než v 50. letech.",
+      "reason": "Vondra osobně navrhuje otevřít změnu základních úmluv, aby bylo možné migrační pravidla zpřísnit. Příspěvek je kulturně relevantní a osobní skóre −1 pro tuto účast přebíjí obecné kulturní skóre ODS +1.",
+      "author": "Alexandr Vondra",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/spanelsko-zvladlo-situaci-v-ceute-prikladne-mysli-si-rozumek-vondra-pochvala-neni-na",
+      "date": "2026-08-13",
+      "person": "Martin Rozumek",
+      "capacity": "institution",
+      "organization": "Organizace pro pomoc uprchlíkům",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "organizace-pro-pomoc-uprchlikum-economic-insufficient-2026-08",
+      "source": "https://plus.rozhlas.cz/spanelsko-zvladlo-situaci-v-ceute-prikladne-mysli-si-rozumek-vondra-pochvala-9636322",
+      "quote": "Uprchlíci rozhodně nechodí za sociálními dávkami, oni prostě jdou tam, kde mají příbuzné, podporu, komunitu, protože tam mohou začít svůj nový život snadněji.",
+      "reason": "Rozumek za OPU hodnotí vztah migrace a sociálních dávek. Ekonomická relevance je doložena, posudek ale zůstává bez čísla, protože text neurčuje směr celkového rozsahu dávek nebo přerozdělování.",
+      "author": "Martin Rozumek za Organizaci pro pomoc uprchlíkům",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/spanelsko-zvladlo-situaci-v-ceute-prikladne-mysli-si-rozumek-vondra-pochvala-neni-na",
+      "date": "2026-08-13",
+      "person": "Martin Rozumek",
+      "capacity": "institution",
+      "organization": "Organizace pro pomoc uprchlíkům",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "organizace-pro-pomoc-uprchlikum-cultural-2026-08",
+      "source": "https://plus.rozhlas.cz/spanelsko-zvladlo-situaci-v-ceute-prikladne-mysli-si-rozumek-vondra-pochvala-9636322",
+      "quote": "Evropský migrační pakt je velice přísný, dokonce obsahuje celé jedno dlouhé nařízení, takzvané krizové nařízení, které počítá se situacemi náhlého přílivu nebo vyšší moci. Myslím, že ta legislativa je připravena velmi dobře.",
+      "reason": "Rozumek za OPU výslovně hájí zachování platného migračního paktu a základních lidskoprávních úmluv. Doložený status quo odpovídá institucionálnímu kulturnímu skóre 0.",
+      "author": "Martin Rozumek za Organizaci pro pomoc uprchlíkům",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
+    }
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/spanelsko-zvladlo-situaci-v-ceute-prikladne-mysli-si-rozumek-vondra-pochvala-9636322": {
+      "presenter": "Lucie Vopálenská",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/13/plus.json",
+      "byline": [
+        "Lucie Vopálenská",
+        "dci"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/spanelsko-zvladlo-situaci-v-ceute-prikladne-mysli-si-rozumek-vondra-pochvala-9636322"
+    }
+  }
+}
