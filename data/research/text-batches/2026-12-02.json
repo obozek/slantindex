@@ -165,6 +165,48 @@
           }
         }
       ]
+    },
+    {
+      "id": "tomas-kulka",
+      "name": "Tomáš Kulka",
+      "description": "Filozof a docent analytické estetiky na Katedře estetiky Filozofické fakulty Univerzity Karlovy. V Hovorech popsal život v Izraeli, izraelskou politiku a hranici mezi kritikou Izraele a antisemitismem.",
+      "portraitNote": {
+        "text": "ČRo zveřejnil u konkrétního vydání ověřený portrét Kateřiny Cibulky, ale neuvedl licenci k dalšímu užití. Fotografii proto nepřebíráme.",
+        "url": "https://plus.rozhlas.cz/filozof-kulka-v-izraeli-jsem-mohl-zustat-jaky-jsem-vadila-mi-ale-ortodoxie-v-9660536",
+        "label": "ČRo Plus – fotografie a kredit u vydání"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-02",
+          "show": "Hovory",
+          "topic": "Život v Izraeli, izraelská politika a hranice mezi kritikou Izraele a antisemitismem",
+          "url": "https://plus.rozhlas.cz/filozof-kulka-v-izraeli-jsem-mohl-zustat-jaky-jsem-vadila-mi-ale-ortodoxie-v-9660536",
+          "archiveUrl": "https://www.mujrozhlas.cz/hovory/filozof-kulka-v-izraeli-jsem-mohl-zustat-jaky-jsem-vadila-mi-ale-ortodoxie-v-beznem-zivote",
+          "institution": "filozoficka-fakulta-univerzity-karlovy",
+          "affiliationRole": "Docent na Katedře estetiky",
+          "roleNote": "ČRo uvádí Tomáše Kulku jako jediného hosta a filozofa; Lucie Vopálenská byla moderátorka a autorka textu. Oficiální profil a rozvrh FF UK dokládají Kulkovo současné působení na Katedře estetiky. Jde o odbornou afiliaci, nikoli o pověření mluvit za fakultu. Program dokládá jednu premiéru a jednu reprízu.",
+          "professionalSource": {
+            "label": "Katedra estetiky FF UK – profesní profil Tomáše Kulky",
+            "url": "https://kest.ff.cuni.cz/cs/vyucujici/doc-tomas-kulka-ph-d/"
+          },
+          "economic": "Rozhovor se věnuje životu v Izraeli, izraelské politice a antisemitismu. Nedokládá návrh měnit celkové daně, veřejné výdaje nebo přerozdělování, proto je na ekonomické ose mimo rozsah.",
+          "economicEvidence": {
+            "author": "Lucie Vopálenská, Český rozhlas",
+            "date": "2026-12-02",
+            "locator": "Tematické shrnutí vydání",
+            "quote": "Jak vznikla kniha Z Prahy do Jeruzaléma a zpět? Co Kulka říká na protiizraelské nálady mezi mladými lidmi?",
+            "url": "https://plus.rozhlas.cz/filozof-kulka-v-izraeli-jsem-mohl-zustat-jaky-jsem-vadila-mi-ale-ortodoxie-v-9660536"
+          },
+          "cultural": "Kulka hodnotí izraelskou politiku, antisemitismus a náboženskou ortodoxii v každodenním životě. Publikovaný text ale neobsahuje návrh změny českých osobních práv ani pravidel soukromého života, proto je příspěvek podle vymezení osy mimo rozsah; nevzniká neutrální skóre 0.",
+          "culturalEvidence": {
+            "author": "Tomáš Kulka",
+            "date": "2026-12-02",
+            "locator": "Odpověď k životu v Izraeli",
+            "quote": "Kdybych měl něco kritizovat, tak ortodoxii, která zasahuje do běžného života.",
+            "url": "https://plus.rozhlas.cz/filozof-kulka-v-izraeli-jsem-mohl-zustat-jaky-jsem-vadila-mi-ale-ortodoxie-v-9660536"
+          }
+        }
+      ]
     }
   ],
   "guestProfilePatches": [
@@ -236,6 +278,38 @@
           "url": "https://vlada.gov.cz/cz/urad-vlady/"
         }
       ]
+    },
+    {
+      "id": "filozoficka-fakulta-univerzity-karlovy",
+      "name": "Filozofická fakulta Univerzity Karlovy",
+      "kind": "Fakulta veřejné vysoké školy",
+      "description": "Humanitně zaměřená fakulta Univerzity Karlovy. Katedra estetiky, na níž působí Tomáš Kulka, se věnuje teorii a dějinám estetiky.",
+      "about": "https://www.ff.cuni.cz/fakulta/",
+      "finding": "Oficiální profil Katedry estetiky dokládá, že Tomáš Kulka na katedře působí od roku 1996. V Hovorech vystupoval jako filozof a pedagog za sebe, nikoli jako pověřený mluvčí fakulty.",
+      "publication": "https://kest.ff.cuni.cz/cs/vyucujici/doc-tomas-kulka-ph-d/",
+      "example": {
+        "date": "2026-12-02",
+        "show": "Hovory",
+        "topic": "Život v Izraeli, izraelská politika a hranice mezi kritikou Izraele a antisemitismem",
+        "url": "https://plus.rozhlas.cz/filozof-kulka-v-izraeli-jsem-mohl-zustat-jaky-jsem-vadila-mi-ale-ortodoxie-v-9660536"
+      },
+      "logoRules": "https://www.ff.cuni.cz/wp-content/uploads/2014/07/Pravidla_logoFFUK.pdf",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-02",
+          "reason": "Kulkovo vystoupení se netýká daní, veřejných výdajů ani přerozdělování a ČRo je nepředkládá jako stanovisko fakulty. Institucionální ekonomické skóre proto chybí.",
+          "document": "ČRo Plus – Hovory s Tomášem Kulkou",
+          "url": "https://plus.rozhlas.cz/filozof-kulka-v-izraeli-jsem-mohl-zustat-jaky-jsem-vadila-mi-ale-ortodoxie-v-9660536"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-02",
+          "reason": "Kulkova osobní kritika náboženské ortodoxie v Izraeli není doloženým stanoviskem FF UK a nepřenáší se na fakultu. Institucionální kulturní skóre proto chybí.",
+          "document": "ČRo Plus – Hovory s Tomášem Kulkou",
+          "url": "https://plus.rozhlas.cz/filozof-kulka-v-izraeli-jsem-mohl-zustat-jaky-jsem-vadila-mi-ale-ortodoxie-v-9660536"
+        }
+      ]
     }
   ],
   "affiliations": [
@@ -262,6 +336,14 @@
       "checked": "2026-12-04",
       "source": "https://vlada.gov.cz/cz/vlada/clenove-vlady/premier/poradci/poradni-sbor-predsedy-vlady-andreje-babise-224516/",
       "label": "Úřad vlády – Poradní sbor předsedy vlády Andreje Babiše"
+    },
+    {
+      "guest": "tomas-kulka",
+      "institution": "filozoficka-fakulta-univerzity-karlovy",
+      "role": "Docent na Katedře estetiky",
+      "checked": "2026-12-04",
+      "source": "https://kest.ff.cuni.cz/cs/vyucujici/doc-tomas-kulka-ph-d/",
+      "label": "Katedra estetiky FF UK – profesní profil Tomáše Kulky"
     }
   ],
   "assessments": [
@@ -553,8 +635,59 @@
       "reviewedAt": "2026-12-04",
       "ruleVersion": "80e80bd",
       "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hovory/filozof-kulka-v-izraeli-jsem-mohl-zustat-jaky-jsem-vadila-mi-ale-ortodoxie-v-beznem-zivote",
+      "date": "2026-12-02",
+      "person": "Tomáš Kulka",
+      "subject": "tomas-kulka",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/filozof-kulka-v-izraeli-jsem-mohl-zustat-jaky-jsem-vadila-mi-ale-ortodoxie-v-9660536",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/plus.json",
+      "quote": "Rozhovor se věnuje životu v Izraeli, izraelské politice a hranici mezi kritikou Izraele a antisemitismem.",
+      "reason": "Text neobsahuje návrh změny celkových daní, veřejných výdajů nebo přerozdělování.",
+      "author": "Lucie Vopálenská, Český rozhlas",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hovory/filozof-kulka-v-izraeli-jsem-mohl-zustat-jaky-jsem-vadila-mi-ale-ortodoxie-v-beznem-zivote",
+      "date": "2026-12-02",
+      "person": "Tomáš Kulka",
+      "subject": "tomas-kulka",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/filozof-kulka-v-izraeli-jsem-mohl-zustat-jaky-jsem-vadila-mi-ale-ortodoxie-v-9660536",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/plus.json",
+      "quote": "Kdybych měl něco kritizovat, tak ortodoxii, která zasahuje do běžného života.",
+      "reason": "Osobní hodnocení života a náboženské ortodoxie v Izraeli není návrhem změny českých osobních práv ani závazných pravidel soukromého života. Příspěvek je na kulturní ose mimo rozsah; nevzniká skóre 0.",
+      "author": "Tomáš Kulka",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
     }
   ],
+  "images": {
+    "filozoficka-fakulta-univerzity-karlovy": {
+      "source": "https://www.ff.cuni.cz/fakulta/pro-media-a-verejnost/",
+      "credit": "Filozofická fakulta Univerzity Karlovy",
+      "license": "Pravidla užití loga FF UK",
+      "image": "/profily/filozoficka-fakulta-univerzity-karlovy.png",
+      "original": true,
+      "retrievalSource": "https://www.ff.cuni.cz/wp-content/uploads/2014/07/rgb1-1-1024x317.png",
+      "alt": "Logo Filozofické fakulty Univerzity Karlovy"
+    }
+  },
   "credits": {
     "https://plus.rozhlas.cz/objektivni-a-verohodny-je-rozpocet-na-rok-2027-rika-murova-cincila-je-krizovy-9660455": {
       "presenter": "Lukáš Matoška",
@@ -591,6 +724,22 @@
         "vpl"
       ],
       "bylineSource": "https://radiozurnal.rozhlas.cz/navrh-rozpoctu-je-krokem-do-deficitu-katastroficky-ale-neni-mini-poradce-9660369"
+    },
+    "https://plus.rozhlas.cz/filozof-kulka-v-izraeli-jsem-mohl-zustat-jaky-jsem-vadila-mi-ale-ortodoxie-v-9660536": {
+      "presenter": "Lucie Vopálenská",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/plus.json",
+      "byline": [
+        "Lucie Vopálenská"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/filozof-kulka-v-izraeli-jsem-mohl-zustat-jaky-jsem-vadila-mi-ale-ortodoxie-v-9660536"
+    },
+    "https://plus.rozhlas.cz/poslechnete-si-vsechny-stredecni-komentare-s-ondrejem-konradem-9660413": {
+      "presenter": "Ondřej Konrád",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/plus.json",
+      "byline": [
+        "Ondřej Konrád"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/poslechnete-si-vsechny-stredecni-komentare-s-ondrejem-konradem-9660413"
     }
   }
 }

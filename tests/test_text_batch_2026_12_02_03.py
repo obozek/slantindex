@@ -22,17 +22,17 @@ class TextBatch2026120203Test(unittest.TestCase):
             if item["show"] != "Vinohradská 12"
         ]
 
-    def test_twelve_editions_cover_twenty_eight_schedule_terms(self):
+    def test_fourteen_editions_cover_thirty_five_schedule_terms(self):
         new_sources = {item["source"] for item in self.broadcasts}
-        self.assertEqual(len(new_sources), 12)
+        self.assertEqual(len(new_sources), 14)
         slots = [
             slot
             for item in self.broadcasts
             if item["source"] in new_sources
             for slot in item["slots"]
         ]
-        self.assertEqual(len(slots), 28)
-        self.assertEqual(sum(slot["repeat"] for slot in slots), 17)
+        self.assertEqual(len(slots), 35)
+        self.assertEqual(sum(slot["repeat"] for slot in slots), 22)
 
     def test_guests_are_distinct_from_presenters(self):
         guests = {
@@ -46,7 +46,7 @@ class TextBatch2026120203Test(unittest.TestCase):
                 "Renáta Černá", "Alexandra Košťálová", "Petr Drbohlav",
                 "Tomáš Sedláček", "Miroslav Singer", "Marie Zámečníková",
                 "Jana Matesová", "Tomio Okamura", "Lenka Hrabalová",
-                "Filip Remunda",
+                "Filip Remunda", "Tomáš Kulka",
             },
         )
         presenters = {
@@ -56,7 +56,7 @@ class TextBatch2026120203Test(unittest.TestCase):
         }
         self.assertTrue(guests.isdisjoint(presenters))
 
-    def test_existing_guest_is_patched_and_twelve_profiles_are_new(self):
+    def test_existing_guest_is_patched_and_thirteen_profiles_are_new(self):
         self.assertEqual(self.batches[0]["guestProfilePatches"][0]["id"], "jana-murova")
         profiles = {
             profile["id"] for batch in self.batches
@@ -70,6 +70,7 @@ class TextBatch2026120203Test(unittest.TestCase):
                 "alexandra-kostalova", "petr-drbohlav", "tomas-sedlacek",
                 "miroslav-singer", "marie-zamecnikova", "jana-matesova",
                 "tomio-okamura", "lenka-hrabalova", "filip-remunda",
+                "tomas-kulka",
             },
         )
 
