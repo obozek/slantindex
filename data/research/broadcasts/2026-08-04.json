@@ -1,0 +1,44 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-08-04",
+    "topic": "Délka povinné školní docházky a smysl devátých tříd",
+    "source": "https://www.mujrozhlas.cz/pro-proti/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-usetrime-50",
+    "organizations": [
+      "Učitelská platforma",
+      "Základní škola Pod Beckovem",
+      "Základní škola Plaňany"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-9634408",
+    "guestCredits": [
+      {
+        "name": "Petra Mazancová",
+        "capacity": "předsedkyně Učitelské platformy a ředitelka Základní školy Pod Beckovem"
+      },
+      {
+        "name": "Martin Šmahel",
+        "capacity": "ředitel Základní školy Plaňany"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21198193,
+        "start": "2026-08-04T09:36:02+02:00",
+        "end": "2026-08-04T10:00:00+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21198257,
+        "start": "2026-08-04T22:34:54+02:00",
+        "end": "2026-08-04T22:58:24+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21198277,
+        "start": "2026-08-05T03:32:35+02:00",
+        "end": "2026-08-05T03:56:05+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]

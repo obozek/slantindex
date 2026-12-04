@@ -1,0 +1,371 @@
+{
+  "date": "2026-08-04",
+  "guestProfiles": [
+    {
+      "id": "petra-mazancova",
+      "name": "Petra Mazancová",
+      "description": "Ředitelka Základní školy Pod Beckovem a v době vystoupení předsedkyně Učitelské platformy. V Pro a proti hájila delší povinné vzdělávání a odmítla prosté vypuštění dětí po osmi letech školy na pracovní trh.",
+      "portraitNote": {
+        "text": "Oficiální profil Základní školy Pod Beckovem zveřejňuje ověřenou fotografii Petry Mazancové, ale neuvádí licenci k jejímu dalšímu užití. Fotografii proto nepřebíráme.",
+        "url": "https://skolapodbeckovem.cz/kontakty/lide/petra-mazancova.138",
+        "label": "Základní škola Pod Beckovem – profil ředitelky a fotografie"
+      },
+      "appearances": [
+        {
+          "date": "2026-08-04",
+          "show": "Pro a proti",
+          "topic": "Délka povinné školní docházky a smysl devátých tříd",
+          "url": "https://www.mujrozhlas.cz/pro-proti/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-usetrime-50",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-usetrime-50",
+          "institution": "ucitelska-platforma",
+          "affiliationRole": "Předsedkyně v době vystoupení",
+          "otherAffiliation": {
+            "institution": "zakladni-skola-pod-beckovem",
+            "role": "Ředitelka"
+          },
+          "roleNote": "Program ČRo uvádí Mazancovou jako předsedkyni Učitelské platformy a ředitelku Základní školy Pod Beckovem; datovaná tisková zpráva Učitelské platformy funkci předsedkyně potvrzuje pro dobu vystoupení. Její konkrétní odpověď je osobní odborný postoj a není označena jako schválené stanovisko spolku ani školy. Vydání mělo jednu premiéru a dvě textově jednoznačně spárované reprízy. Martin Šmahel byl druhý host. Šárka Fenyková byla moderátorka a autorka článku, redakční zkratka jud spoluautor; ani jeden z autorů není hostem. Andrej Babiš a Tomio Okamura jsou v textu pouze zmíněni.",
+          "professionalSource": {
+            "label": "Učitelská platforma – funkce Petry Mazancové v roce 2026",
+            "url": "https://www.ucitelskaplatforma.cz/2026/02/17/digitalni-karta-zaka-a-digitalni-karta-pedagoga-dva-kroky-ke-snizeni-administrativy-a-lepsim-datum-ve-vzdelavani/"
+          },
+          "economic": "Mazancová řeší délku povinné školní docházky, vzdělávací výsledky a sociální nerovnosti. Nedoporučuje změnu celkových daní, veřejných výdajů ani rozsahu přerozdělování, proto je příspěvek na ekonomické ose mimo rozsah.",
+          "economicEvidence": {
+            "author": "Petra Mazancová",
+            "date": "2026-08-04",
+            "locator": "Úvodní odpověď k cíli základní školy",
+            "quote": "Od školy chceme trochu víc než jenom poskytnout základní vzdělání, ale že škola má v současnosti daleko větší přesah.",
+            "url": "https://plus.rozhlas.cz/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-9634408"
+          },
+          "cultural": "Mazancová podporuje, aby děti zůstaly v povinném vzdělávání déle, a odmítá jejich prosté vypuštění na pracovní trh po osmi letech. Jde o zachování či prodloužení závazného pravidla v jedné oblasti, proto platí její osobní kulturní skóre −1; nejde o skóre Učitelské platformy ani školy.",
+          "culturalEvidence": {
+            "author": "Petra Mazancová",
+            "date": "2026-08-04",
+            "locator": "Oddíl Povinná střední škola? – odpověď k modelu 8+2",
+            "quote": "To mi v zásadě přijde dobře, protože děti déle udržujeme u vzdělávání, což může být vždycky prospěšné.",
+            "url": "https://plus.rozhlas.cz/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-9634408"
+          }
+        }
+      ]
+    },
+    {
+      "id": "martin-smahel",
+      "name": "Martin Šmahel",
+      "description": "Ředitel Základní školy Plaňany. V Pro a proti připustil diskusi o osmi i devíti letech základní školy, ale odmítl izolovanou změnu bez návazné reformy vzdělávací soustavy.",
+      "portraitNote": {
+        "text": "Reportáž Deníku z dubna 2026 obsahuje ověřitelnou fotografii Martina Šmahela ve škole, ale fotografie je redakční a nemá licenci dovolující její převzetí. Proto ji nezveřejňujeme.",
+        "url": "https://www.denik.cz/skolstvi-a-vzdelavani/zs-planany-reditel-martin-smahel.html",
+        "label": "Deník – reportáž a fotografie ředitele ZŠ Plaňany bez licence k převzetí"
+      },
+      "appearances": [
+        {
+          "date": "2026-08-04",
+          "show": "Pro a proti",
+          "topic": "Délka povinné školní docházky a smysl devátých tříd",
+          "url": "https://www.mujrozhlas.cz/pro-proti/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-usetrime-50",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-usetrime-50",
+          "institution": "zakladni-skola-planany",
+          "affiliationRole": "Ředitel",
+          "roleNote": "Program ČRo uvádí Šmahela jako ředitele Základní školy Plaňany a Portál České školní inspekce funkci potvrzuje. Jeho odpověď je osobní odborný postoj a nepřenáší se automaticky na školu ani na Asociaci ředitelů základních škol, kterou v textu pouze zmiňuje. Vydání mělo jednu premiéru a dvě textově jednoznačně spárované reprízy. Petra Mazancová byla druhá hostka. Šárka Fenyková byla moderátorka a autorka článku, redakční zkratka jud spoluautor; ani jeden z autorů není hostem. Andrej Babiš a Tomio Okamura jsou pouze zmíněni.",
+          "professionalSource": {
+            "label": "Portál České školní inspekce – Základní škola Plaňany",
+            "url": "https://portal.csicr.cz/School/600045544"
+          },
+          "economic": "Šmahel odmítá stavět změnu školy na tvrzené úspoře, ale nenavrhuje změnu celkových daní, veřejných výdajů ani přerozdělování. Jeho příspěvek se soustředí na podobu vzdělávací soustavy, proto je na ekonomické ose mimo rozsah.",
+          "economicEvidence": {
+            "author": "Martin Šmahel",
+            "date": "2026-08-04",
+            "locator": "Úvodní odpověď k tvrzené úspoře",
+            "quote": "Není možné to stavět na tom, že ušetříme 50 miliard. Na tom to nestojí.",
+            "url": "https://plus.rozhlas.cz/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-9634408"
+          },
+          "cultural": "Šmahel výslovně připouští osm i devět let školy a vítá debatu, současně však odmítá izolované zrušení devátých tříd bez změny celého systému. Pozitivně doložená střední pozice k závaznému pravidlu odpovídá jeho osobnímu kulturnímu skóre 0; nejde o skóre školy.",
+          "culturalEvidence": {
+            "author": "Martin Šmahel",
+            "date": "2026-08-04",
+            "locator": "Úvodní odpověď k osmi a devíti letům základní školy",
+            "quote": "Osm let je nějaký čas. Devět let je také nějaký čas. Co se obsahu týče, dá se řada věcí škrtnout, dělat jinak.",
+            "url": "https://plus.rozhlas.cz/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-9634408"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "ucitelska-platforma",
+      "name": "Učitelská platforma",
+      "kind": "Profesní organizace učitelů",
+      "description": "Profesní sdružení učitelek, učitelů a ředitelů škol, které připomínkuje vzdělávací politiku, školní legislativu a podmínky učitelské profese.",
+      "about": "https://www.ucitelskaplatforma.cz/o-nas/",
+      "finding": "ČRo uvádí Petru Mazancovou jako předsedkyni Učitelské platformy a datovaný zdroj spolku potvrzuje funkci pro rok 2026. Konkrétní odpovědi v debatě jsou ale formulovány jako její osobní odborný názor, nikoli jako schválené stanovisko spolku, takže se osobní kulturní skóre −1 na Učitelskou platformu nepřenáší. Oficiální web zobrazuje logo, ale neuvádí licenci k jeho převzetí; logo proto nekopírujeme.",
+      "publication": "https://www.ucitelskaplatforma.cz/2026/02/17/digitalni-karta-zaka-a-digitalni-karta-pedagoga-dva-kroky-ke-snizeni-administrativy-a-lepsim-datum-ve-vzdelavani/",
+      "example": {
+        "date": "2026-08-04",
+        "show": "Pro a proti",
+        "topic": "Délka povinné školní docházky a smysl devátých tříd",
+        "url": "https://www.mujrozhlas.cz/pro-proti/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-usetrime-50"
+      },
+      "logoRules": "https://www.ucitelskaplatforma.cz/",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-08-04",
+          "reason": "Debata o délce školní docházky nedokládá stanovisko Učitelské platformy k celkovým daním, veřejným výdajům ani přerozdělování. Institucionální ekonomické skóre proto chybí.",
+          "document": "ČRo, Pro a proti – debata Petry Mazancové a Martina Šmahela",
+          "url": "https://plus.rozhlas.cz/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-9634408"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-08-04",
+          "reason": "ČRo dokládá funkci Petry Mazancové, ale její odpověď není označena jako formální stanovisko spolku. Kulturní skóre −1 proto patří osobě, nikoli Učitelské platformě.",
+          "document": "ČRo, Pro a proti – debata Petry Mazancové a Martina Šmahela",
+          "url": "https://plus.rozhlas.cz/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-9634408"
+        }
+      ]
+    },
+    {
+      "id": "zakladni-skola-pod-beckovem",
+      "name": "Základní škola Pod Beckovem",
+      "kind": "Svazková základní škola",
+      "description": "Svazková základní škola pro obce Bašť, Bořanovice, Líbeznice, Měšice, Předboj a Zlonín, vedená Petrou Mazancovou.",
+      "about": "https://skolapodbeckovem.cz/kontakty",
+      "finding": "Oficiální web potvrzuje Petru Mazancovou jako ředitelku školy. Její odpověď v Pro a proti je osobním odborným postojem a nedokládá samostatné stanovisko školy, takže škole nepřisuzujeme číselné skóre. Web používá vlastní logo, ale bez licence k převzetí; logo proto nezveřejňujeme.",
+      "publication": "https://skolapodbeckovem.cz/kontakty/lide",
+      "example": {
+        "date": "2026-08-04",
+        "show": "Pro a proti",
+        "topic": "Délka povinné školní docházky a smysl devátých tříd",
+        "url": "https://www.mujrozhlas.cz/pro-proti/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-usetrime-50"
+      },
+      "logoRules": "https://skolapodbeckovem.cz/",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-08-04",
+          "reason": "Vystoupení ředitelky se týká podoby povinného vzdělávání, nikoli institucionálního postoje školy k daním, celkovým výdajům nebo přerozdělování. Ekonomické skóre chybí.",
+          "document": "ČRo, Pro a proti – debata Petry Mazancové a Martina Šmahela",
+          "url": "https://plus.rozhlas.cz/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-9634408"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-08-04",
+          "reason": "Osobní odpověď ředitelky nedokládá trvalé institucionální stanovisko školy. Kulturní skóre −1 patří Petře Mazancové, nikoli škole.",
+          "document": "ČRo, Pro a proti – debata Petry Mazancové a Martina Šmahela",
+          "url": "https://plus.rozhlas.cz/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-9634408"
+        }
+      ]
+    },
+    {
+      "id": "zakladni-skola-planany",
+      "name": "Základní škola Plaňany",
+      "kind": "Základní škola",
+      "description": "Základní škola v Plaňanech na Kolínsku vedená Martinem Šmahelem, která poskytuje základní vzdělávání a rozvíjí podpůrná opatření pro různorodé žáky.",
+      "about": "https://portal.csicr.cz/School/600045544",
+      "finding": "Portál České školní inspekce potvrzuje Martina Šmahela jako ředitele školy. Jeho odpověď v Pro a proti je osobním odborným postojem a nepřenáší se automaticky na školu. Oficiální web školy zobrazuje grafické označení, ale bez licence k dalšímu užití; logo proto nekopírujeme.",
+      "publication": "https://zsplanany.cz/",
+      "example": {
+        "date": "2026-08-04",
+        "show": "Pro a proti",
+        "topic": "Délka povinné školní docházky a smysl devátých tříd",
+        "url": "https://www.mujrozhlas.cz/pro-proti/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-usetrime-50"
+      },
+      "logoRules": "https://zsplanany.cz/",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-08-04",
+          "reason": "Šmahel odmítá stavět reformu na tvrzené úspoře, ale nevyslovuje institucionální postoj školy k celkovým daním, veřejným výdajům ani přerozdělování. Ekonomické skóre chybí.",
+          "document": "ČRo, Pro a proti – debata Petry Mazancové a Martina Šmahela",
+          "url": "https://plus.rozhlas.cz/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-9634408"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-08-04",
+          "reason": "Osobní střední pozice ředitele není samostatným a trvale platným stanoviskem školy. Kulturní skóre 0 patří Martinu Šmahelovi, nikoli škole.",
+          "document": "ČRo, Pro a proti – debata Petry Mazancové a Martina Šmahela",
+          "url": "https://plus.rozhlas.cz/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-9634408"
+        }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "petra-mazancova",
+      "institution": "ucitelska-platforma",
+      "role": "Předsedkyně v době vystoupení",
+      "checked": "2026-12-04",
+      "source": "https://www.ucitelskaplatforma.cz/2026/02/17/digitalni-karta-zaka-a-digitalni-karta-pedagoga-dva-kroky-ke-snizeni-administrativy-a-lepsim-datum-ve-vzdelavani/",
+      "label": "Učitelská platforma – Petra Mazancová jako předsedkyně v roce 2026"
+    },
+    {
+      "guest": "petra-mazancova",
+      "institution": "zakladni-skola-pod-beckovem",
+      "role": "Ředitelka",
+      "checked": "2026-12-04",
+      "source": "https://skolapodbeckovem.cz/kontakty/lide/petra-mazancova.138",
+      "label": "Základní škola Pod Beckovem – profil ředitelky"
+    },
+    {
+      "guest": "martin-smahel",
+      "institution": "zakladni-skola-planany",
+      "role": "Ředitel",
+      "checked": "2026-12-04",
+      "source": "https://portal.csicr.cz/School/600045544",
+      "label": "Portál České školní inspekce – vedení ZŠ Plaňany"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "petra-mazancova-cultural-2026-08",
+      "subject": "petra-mazancova",
+      "organization": null,
+      "axis": "cultural",
+      "score": -1,
+      "since": "2026-08-04",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "aff0511",
+      "reviewedAt": "2026-12-04",
+      "reason": "Mazancová podporuje, aby děti zůstaly v povinném vzdělávání déle, a považuje prodloužení docházky v modelu 8+2 za prospěšné. Jde o zachování či prodloužení závazného pravidla v jedné oblasti, což odpovídá kulturnímu skóre −1.",
+      "counterevidence": "Mazancová připouští, že osm let by pro předání základních znalostí relativně stačilo, a hodnotí i praktickou proveditelnost reformy. Podklad proto nedokládá široké omezování volby ve více oblastech a nestačí na −2. Jde o její osobní postoj, nikoli automaticky stanovisko Učitelské platformy nebo školy.",
+      "evidence": {
+        "author": "Petra Mazancová",
+        "date": "2026-08-04",
+        "url": "https://plus.rozhlas.cz/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-9634408",
+        "quote": "To mi v zásadě přijde dobře, protože děti déle udržujeme u vzdělávání, což může být vždycky prospěšné.",
+        "locator": "Oddíl Povinná střední škola? – odpověď k modelu 8+2"
+      },
+      "evidenceHash": "fde8ed208ddf3e6692864640f12b1d898685bf115ffeb2621dfc19809f294865"
+    },
+    {
+      "id": "martin-smahel-cultural-2026-08",
+      "subject": "martin-smahel",
+      "organization": null,
+      "axis": "cultural",
+      "score": 0,
+      "since": "2026-08-04",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "aff0511",
+      "reviewedAt": "2026-12-04",
+      "reason": "Šmahel považuje osm i devět let základní školy za možné varianty a vítá debatu, ale změnu podmiňuje návaznou reformou celého vzdělávacího systému. Jde o pozitivně doloženou střední pozici k jednomu závaznému pravidlu, která odpovídá skóre 0.",
+      "counterevidence": "Šmahel odmítá zrušit deváté třídy bez návazné změny středních škol, takže podklad nestačí na +1. Současně nepovažuje devítiletý model za jedinou přijatelnou možnost a vítá debatu, takže nedokládá zachování pravidla za každou cenu a neodpovídá −1. Jde o jeho osobní postoj, nikoli skóre školy.",
+      "evidence": {
+        "author": "Martin Šmahel",
+        "date": "2026-08-04",
+        "url": "https://plus.rozhlas.cz/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-9634408",
+        "quote": "Osm let je nějaký čas. Devět let je také nějaký čas. Co se obsahu týče, dá se řada věcí škrtnout, dělat jinak.",
+        "locator": "Úvodní odpověď k osmi a devíti letům základní školy"
+      },
+      "evidenceHash": "146eb36ce27503d51b3254423fed4ec78d6b2b7e3f903c4eb07d21ff07e7efd7"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-usetrime-50",
+      "date": "2026-08-04",
+      "person": "Petra Mazancová",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-9634408",
+      "scopeSource": "https://plus.rozhlas.cz/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-9634408",
+      "quote": "Od školy chceme trochu víc než jenom poskytnout základní vzdělání, ale že škola má v současnosti daleko větší přesah.",
+      "reason": "Mazancová řeší délku povinného vzdělávání, práci se znalostmi a sociální nerovnosti. Nedoporučuje změnu celkových daní, veřejných výdajů ani přerozdělování, proto se její rovný podíl v premiéře a dvou reprízách vyjímá z ekonomické osy i jejího jmenovatele pokrytí.",
+      "author": "Petra Mazancová",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-usetrime-50",
+      "date": "2026-08-04",
+      "person": "Petra Mazancová",
+      "subject": "petra-mazancova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "petra-mazancova-cultural-2026-08",
+      "source": "https://plus.rozhlas.cz/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-9634408",
+      "quote": "To mi v zásadě přijde dobře, protože děti déle udržujeme u vzdělávání, což může být vždycky prospěšné.",
+      "reason": "Mazancová osobně podporuje delší povinné vzdělávání. Na její rovný podíl v premiéře a dvou reprízách se použije osobní kulturní skóre −1, nikoli skóre Učitelské platformy nebo školy.",
+      "author": "Petra Mazancová",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-usetrime-50",
+      "date": "2026-08-04",
+      "person": "Martin Šmahel",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-9634408",
+      "scopeSource": "https://plus.rozhlas.cz/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-9634408",
+      "quote": "Není možné to stavět na tom, že ušetříme 50 miliard. Na tom to nestojí.",
+      "reason": "Šmahel odmítá hodnotit reformu podle tvrzené úspory a soustředí se na návaznost vzdělávací soustavy. Nenavrhuje změnu celkových daní, veřejných výdajů ani přerozdělování, proto se jeho rovný podíl v premiéře a dvou reprízách vyjímá z ekonomické osy i jejího jmenovatele pokrytí.",
+      "author": "Martin Šmahel",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-usetrime-50",
+      "date": "2026-08-04",
+      "person": "Martin Šmahel",
+      "subject": "martin-smahel",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "martin-smahel-cultural-2026-08",
+      "source": "https://plus.rozhlas.cz/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-9634408",
+      "quote": "Osm let je nějaký čas. Devět let je také nějaký čas. Co se obsahu týče, dá se řada věcí škrtnout, dělat jinak.",
+      "reason": "Šmahel osobně připouští osm i devět let základní školy a změnu podmiňuje systémovou návazností. Na jeho rovný podíl v premiéře a dvou reprízách se použije osobní kulturní skóre 0, nikoli skóre školy.",
+      "author": "Martin Šmahel",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    }
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-9634408": {
+      "presenter": "Šárka Fenyková",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/04/plus.json",
+      "byline": [
+        "Šárka Fenyková",
+        "jud"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/devata-trida-ma-smysl-tvrdi-mazancova-smahel-zruseni-nejde-stavet-na-tom-ze-9634408"
+    }
+  },
+  "images": {}
+}
