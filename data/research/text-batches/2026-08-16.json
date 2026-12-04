@@ -1,0 +1,110 @@
+{
+  "date": "2026-08-16",
+  "guestProfiles": [
+    {
+      "id": "jan-payne",
+      "name": "Jan Payne",
+      "description": "Neurolog, filozof a lékařský etik, který vede Centrum pro bioetiku při 1. lékařské fakultě Univerzity Karlovy. V Osobnosti Plus mluvil o svobodě, odvaze a odpovědnosti politiků i voličů.",
+      "portraitNote": {
+        "text": "Stránka vydání obsahuje fotografii Elišky Fenclové pro Český rozhlas, ale licenci k jejímu dalšímu užití neuvádí. Fotografii proto nepřebíráme.",
+        "url": "https://www.mujrozhlas.cz/osobnost-plus/jan-payne-filozof-etik-lekar",
+        "label": "mujRozhlas – fotografie a kredit u vydání"
+      },
+      "appearances": [
+        {
+          "date": "2026-08-15",
+          "show": "Osobnost Plus",
+          "topic": "Svoboda, odvaha a odpovědnost politiků a voličů",
+          "url": "https://www.mujrozhlas.cz/osobnost-plus/jan-payne-filozof-etik-lekar",
+          "archiveUrl": "https://www.mujrozhlas.cz/osobnost-plus/jan-payne-filozof-etik-lekar",
+          "institution": null,
+          "affiliationRole": "Neurolog, filozof a lékařský etik",
+          "roleNote": "Program ČRo uvádí Jana Payna jako jediného hosta a Barboru Tachecí jako moderátorku. Vydání mělo premiéru 15. srpna a dvě doložené reprízy, z nichž druhá byla odvysílána 16. srpna. Payne vystupoval jako odborník ve vlastní osobní kapacitě; ČRo ho v tomto vydání neuvádí jako zástupce Univerzity Karlovy, takže se jeho výroky na univerzitu nepřenášejí. Barbora Tachecí a redakční zkratka esta jsou autory textu, nikoli dalšími hosty.",
+          "professionalSource": {
+            "label": "1. LF UK – vedení Centra pro bioetiku",
+            "url": "https://uhsl.lf1.cuni.cz/kontakty1"
+          },
+          "economic": "Text se zabývá svobodou, odvahou, politickou odpovědností a pravdivostí. Neobsahuje doporučení měnit daně, celkové veřejné výdaje ani rozsah přerozdělování, proto je Payneův příspěvek na ekonomické ose mimo rozsah.",
+          "economicEvidence": {
+            "author": "Jan Payne",
+            "date": "2026-08-17",
+            "locator": "Oddíl Odpovědnost voličům a sobě",
+            "quote": "Politik proto nesmí uvíznout v politickém habitu, protože pak už dělá jenom to, co po něm chtějí voliči.",
+            "url": "https://www.irozhlas.cz/zpravy-domov/filozof-payne-svoboda_2608172313_elev"
+          },
+          "cultural": "Payne popisuje filozofické pojetí vnější a vnitřní svobody a morální odpovědnost politiků. Text ale nedokládá doporučení rozšířit nebo omezit konkrétní právo, osobní volbu či závazné společenské pravidlo, proto je příspěvek mimo kulturní osu.",
+          "culturalEvidence": {
+            "author": "Jan Payne",
+            "date": "2026-08-17",
+            "locator": "Výklad vnější a vnitřní svobody",
+            "quote": "Vnější svoboda znamená, že dělám, co chci. To ale není svoboda vnitřní, protože jsem ve vleku svého chtění.",
+            "url": "https://www.irozhlas.cz/zpravy-domov/filozof-payne-svoboda_2608172313_elev"
+          }
+        }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "jan-payne",
+      "institution": "univerzita-karlova",
+      "role": "Vedoucí Centra pro bioetiku a zástupce přednosty Ústavu humanitních studií v lékařství 1. LF UK",
+      "checked": "2026-12-04",
+      "source": "https://uhsl.lf1.cuni.cz/kontakty1",
+      "label": "1. LF UK – vedení ústavu a Centra pro bioetiku"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/osobnost-plus/jan-payne-filozof-etik-lekar",
+      "date": "2026-08-15",
+      "person": "Jan Payne",
+      "subject": "jan-payne",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zpravy-domov/filozof-payne-svoboda_2608172313_elev",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/filozof-payne-svoboda_2608172313_elev",
+      "quote": "Politik proto nesmí uvíznout v politickém habitu, protože pak už dělá jenom to, co po něm chtějí voliči.",
+      "reason": "Text se zabývá svobodou, odvahou, politickou odpovědností a pravdivostí. Neobsahuje doporučení měnit daně, celkové veřejné výdaje ani rozsah přerozdělování, proto se příspěvek v premiéře a obou reprízách vyjímá z ekonomické osy i jejího jmenovatele pokrytí.",
+      "author": "Jan Payne",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/osobnost-plus/jan-payne-filozof-etik-lekar",
+      "date": "2026-08-15",
+      "person": "Jan Payne",
+      "subject": "jan-payne",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zpravy-domov/filozof-payne-svoboda_2608172313_elev",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/filozof-payne-svoboda_2608172313_elev",
+      "quote": "Vnější svoboda znamená, že dělám, co chci. To ale není svoboda vnitřní, protože jsem ve vleku svého chtění.",
+      "reason": "Payne popisuje filozofické pojetí svobody a morální odpovědnost politiků. Text nedokládá doporučení rozšířit nebo omezit konkrétní právo, osobní volbu či závazné společenské pravidlo, proto se příspěvek v premiéře a obou reprízách vyjímá z kulturní osy i jejího jmenovatele pokrytí.",
+      "author": "Jan Payne",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
+    }
+  ],
+  "credits": {
+    "https://www.irozhlas.cz/zpravy-domov/filozof-payne-svoboda_2608172313_elev": {
+      "presenter": "Barbora Tachecí",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/15/plus.json",
+      "byline": [
+        "Barbora Tachecí",
+        "esta"
+      ],
+      "bylineSource": "https://www.irozhlas.cz/zpravy-domov/filozof-payne-svoboda_2608172313_elev"
+    }
+  }
+}

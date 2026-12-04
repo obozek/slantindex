@@ -3201,3 +3201,56 @@ class ResearchWindowTests(unittest.TestCase):
         self.assertEqual([credits[episode["creditSource"]]["presenter"]
                           for episode in episodes],
                          ["Lukáš Matoška", "Petr Vizina", "Vladimír Kroc"])
+
+    def test_august_sixteenth_repeat_profile_and_exclusions_are_traceable(self):
+        source = ROOT / "data/research"
+        episodes = json.loads((source / "broadcasts" /
+                               "2026-08-15_2026-08-16.json").read_text())
+        self.assertEqual(len(episodes), 1)
+        episode = episodes[0]
+        self.assertEqual((episode["show"], episode["date"]),
+                         ("Osobnost Plus", "2026-08-15"))
+        self.assertEqual([slot["id"] for slot in episode["slots"]],
+                         [21199377, 21199421, 21199494])
+        self.assertEqual([slot["repeat"] for slot in episode["slots"]],
+                         [False, True, True])
+        self.assertTrue(episode["slots"][-1]["start"].startswith("2026-08-16"))
+        self.assertEqual(episode["guestCredits"], [{
+            "name": "Jan Payne",
+            "capacity": "neurolog, filozof a lékařský etik",
+        }])
+        self.assertEqual(episode["organizations"], [])
+
+        batch = json.loads((source / "text-batches" /
+                            "2026-08-16.json").read_text())
+        self.assertEqual(batch["date"], "2026-08-16")
+        self.assertNotIn("assessments", batch)
+        profile = batch["guestProfiles"][0]
+        self.assertEqual((profile["id"], profile["name"]),
+                         ("jan-payne", "Jan Payne"))
+        appearance = profile["appearances"][0]
+        self.assertIsNone(appearance["institution"])
+        self.assertIn("vlastní osobní kapacitě", appearance["roleNote"])
+        self.assertIn("druhá byla odvysílána 16. srpna", appearance["roleNote"])
+        self.assertIn("nepřenášejí", appearance["roleNote"])
+        self.assertIn("Fotografii proto nepřebíráme",
+                      profile["portraitNote"]["text"])
+        self.assertNotIn("images", batch)
+
+        decisions = batch["reviewedAppearances"]
+        self.assertEqual(len(decisions), 2)
+        self.assertEqual({item["axis"] for item in decisions},
+                         {"economic", "cultural"})
+        self.assertEqual({item["status"] for item in decisions}, {"excluded"})
+        self.assertEqual({item["subject"] for item in decisions}, {"jan-payne"})
+        self.assertEqual({item["organization"] for item in decisions}, {None})
+        self.assertTrue(all("premiéře a obou reprízách" in item["reason"]
+                            for item in decisions))
+
+        affiliation = batch["affiliations"][0]
+        self.assertEqual((affiliation["guest"], affiliation["institution"]),
+                         ("jan-payne", "univerzita-karlova"))
+        self.assertIn("Centra pro bioetiku", affiliation["role"])
+        credit = batch["credits"][episode["creditSource"]]
+        self.assertEqual(credit["presenter"], "Barbora Tachecí")
+        self.assertEqual(credit["byline"], ["Barbora Tachecí", "esta"])
