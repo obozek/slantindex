@@ -1,0 +1,373 @@
+{
+  "date": "2026-12-04",
+  "guestProfiles": [
+    {
+      "id": "michaela-fukacova",
+      "name": "Michaela Fukačová",
+      "description": "Česko-dánská violoncellistka a autorka vzpomínkové knihy Bytí naboso. V Knize dne vystoupila jako autorka knihy, nikoli jako zástupkyně instituce.",
+      "portraitNote": {
+        "text": "Autorský web zveřejňuje ověřitelný portrét, ale licenci k jeho převzetí neuvádí. Fotografii proto nekopírujeme.",
+        "url": "https://fukacova.com/cs/cv/",
+        "label": "Autorský profesní profil"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-01",
+          "show": "Kniha dne",
+          "topic": "Michaela Fukačová: Bytí naboso",
+          "url": "https://www.mujrozhlas.cz/kniha-dne/michaela-fukacova-byti-naboso-argo",
+          "institution": null,
+          "roleNote": "ČRo výslovně uvádí rozhovor s autorkou knihy a světově uznávanou violoncellistkou. Michaela Vetešková vydání připravila; není hostkou. Program dokládá jeden termín bez příznaku reprízy.",
+          "professionalSource": {
+            "label": "Autorský web – profesní životopis",
+            "url": "https://fukacova.com/cs/cv/"
+          },
+          "economic": "Rozhovor je věnován vzpomínkové knize a umělecké dráze. Neobsahuje návrh změny celkových daní, veřejných výdajů nebo přerozdělování, proto je na ekonomické ose mimo rozsah.",
+          "cultural": "Umělecké a autobiografické téma samo o sobě není postojem k osobním právům ani závazným společenským pravidlům. Účast je na kulturní ose mimo rozsah, nikoli neutrální skóre 0."
+        }
+      ]
+    },
+    {
+      "id": "pavel-eichler",
+      "name": "Pavel Eichler",
+      "description": "Bývalý novinář a spoluautor knihy Aby byl táta zase veselej. V Knize dne mluvil o zkušenosti se závislostí, léčbou a návratem do života.",
+      "portraitNote": {
+        "text": "ČRo u vydání používá obecnou fotografii pořadu, nikoli portrét hosta. Ověřený portrét s doloženým oprávněním k převzetí zatím chybí.",
+        "url": "https://www.mujrozhlas.cz/kniha-dne/pavel-eichler-michal-miovsky-aby-byl-tata-zase-veselej-universum",
+        "label": "ČRo – text a obrazový kredit vydání"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-02",
+          "show": "Kniha dne",
+          "topic": "Pavel Eichler a Michal Miovský: Aby byl táta zase veselej",
+          "url": "https://www.mujrozhlas.cz/kniha-dne/pavel-eichler-michal-miovsky-aby-byl-tata-zase-veselej-universum",
+          "institution": null,
+          "roleNote": "Název vydání uvádí Pavla Eichlera a Michala Miovského a anotace je popisuje jako účastníky otevřeného rozhovoru. Alžběta Havlová vydání připravila; není hostkou. Program dokládá jeden termín bez příznaku reprízy.",
+          "professionalSource": {
+            "label": "ČRo – profesní označení v rozhovoru",
+            "url": "https://www.mujrozhlas.cz/kniha-dne/pavel-eichler-michal-miovsky-aby-byl-tata-zase-veselej-universum"
+          },
+          "economic": "Rozhovor popisuje osobní zkušenost se závislostí a léčbou, nikoli návrh změny daní, veřejných výdajů nebo přerozdělování. Na ekonomické ose je mimo rozsah.",
+          "cultural": "Rozhovor o závislosti a léčbě nedokládá návrh měnit osobní práva ani tradiční pravidla soukromého života. Na kulturní ose je mimo rozsah, nikoli neutrálně ohodnocen."
+        }
+      ]
+    },
+    {
+      "id": "michal-miovsky",
+      "name": "Michal Miovský",
+      "description": "Adiktolog, klinický psycholog a pracovník Kliniky adiktologie 1. lékařské fakulty Univerzity Karlovy a Všeobecné fakultní nemocnice. V Knize dne vystoupil jako odborný spoluautor knihy o závislosti.",
+      "portraitNote": {
+        "text": "Oficiální profil Univerzity Karlovy ověřuje totožnost a pracoviště, ale oprávnění k převzetí portrétu nedokládá. Fotografii proto nekopírujeme.",
+        "url": "https://is.cuni.cz/webapps/whois2/osoba/1022785544728116/?lang=cs",
+        "label": "Univerzita Karlova – osobní profil"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-02",
+          "show": "Kniha dne",
+          "topic": "Pavel Eichler a Michal Miovský: Aby byl táta zase veselej",
+          "url": "https://www.mujrozhlas.cz/kniha-dne/pavel-eichler-michal-miovsky-aby-byl-tata-zase-veselej-universum",
+          "institution": "klinika-adiktologie-1-lf-uk-vfn",
+          "affiliationRole": "Adiktolog, klinický psycholog a psychoterapeut",
+          "roleNote": "ČRo uvádí Miovského jako předního českého adiktologa a účastníka rozhovoru. Oficiální profil UK dokládá přesné společné pracoviště kliniky; nejde o přenos na celou Univerzitu Karlovu ani o pověření mluvit za fakultu. Alžběta Havlová vydání připravila; není hostkou.",
+          "professionalSource": {
+            "label": "Univerzita Karlova – profil a přesné pracoviště",
+            "url": "https://is.cuni.cz/webapps/whois2/osoba/1022785544728116/?lang=cs"
+          },
+          "economic": "Rozhovor se týká závislosti, léčby a osobní zkušenosti. Nedokládá postoj k celkovým daním, veřejným výdajům nebo přerozdělování, proto je na ekonomické ose mimo rozsah.",
+          "cultural": "Zdravotní a autobiografické téma nedokládá návrh změny osobních práv ani závazných společenských pravidel. Účast je na kulturní ose mimo rozsah."
+        }
+      ]
+    },
+    {
+      "id": "katerina-fuksova",
+      "name": "Kateřina Fuksová",
+      "description": "Antropoložka a historička z Fakulty sociálních věd Univerzity Karlovy, která se zabývá Moldavskem a postsovětskou transformací. V podcastu Na Východ! vysvětlovala politický vývoj Moldavska.",
+      "portraitNote": {
+        "text": "Oficiální profil Institutu mezinárodních studií ověřuje osobu a pracoviště, ale licenci k převzetí portrétu neuvádí. Fotografii proto nekopírujeme.",
+        "url": "https://ims.fsv.cuni.cz/en/contacts/institute-members/97183712",
+        "label": "IMS FSV UK – osobní profil"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-02",
+          "show": "Na Východ!",
+          "topic": "Příběh moldavské prezidentky Maii Sanduové",
+          "url": "https://www.mujrozhlas.cz/na-vychod/krehky-sen-o-evrope-pribeh-moldavske-prezidentky-maii-sanduove",
+          "archiveUrl": "https://plus.rozhlas.cz/krehky-sen-o-evrope-pribeh-moldavske-prezidentky-maii-sanduove-9660066",
+          "institution": "fsv-uk",
+          "affiliationRole": "Antropoložka a historička",
+          "roleNote": "ČRo ji výslovně uvádí jako hostku z Fakulty sociálních věd Univerzity Karlovy. Josef Pazderka a Ondřej Soukup jsou autoři a moderátoři, Daniela Vrbová autorka textu a produkce; nejsou hosty. Vazba zůstává na konkrétní fakultě a nepřenáší se na celou univerzitu.",
+          "professionalSource": {
+            "label": "IMS FSV UK – profil a výzkumné zaměření",
+            "url": "https://ims.fsv.cuni.cz/en/contacts/institute-members/97183712"
+          },
+          "economic": "Vydání zmiňuje sociální a ekonomické reformy Moldavska, ale krátká anotace nepublikuje dostatečný konkrétní výrok hostky pro ekonomické skóre ani pro doložené vyřazení. Podklad je otevřeně nedostatečný.",
+          "cultural": "Textový souhrn se věnuje geopolitickému a historickému vývoji Moldavska, ale neobsahuje dostatečný výrok hostky k osobním právům nebo společenským pravidlům. Kulturní podklad zůstává nedostatečný."
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "fsv-uk",
+      "name": "Fakulta sociálních věd Univerzity Karlovy",
+      "kind": "Vysokoškolská fakulta",
+      "description": "Samostatná fakulta Univerzity Karlovy zaměřená na společenské vědy, včetně mezinárodních studií, politologie, ekonomie, sociologie a médií.",
+      "about": "https://fsv.cuni.cz/o-fakulte",
+      "finding": "ČRo uvádí Kateřinu Fuksovou přímo z Fakulty sociálních věd UK a profil institutu potvrzuje její pracoviště. Její odborný výklad není automaticky stanoviskem fakulty, proto se fakultě nepřisuzuje číselné skóre. Fakulta zveřejňuje své logo bez licence k převzetí; nekopírujeme je.",
+      "publication": "https://ims.fsv.cuni.cz/en/contacts/institute-members/97183712",
+      "example": {
+        "date": "2026-12-02",
+        "show": "Na Východ!",
+        "topic": "Příběh moldavské prezidentky Maii Sanduové",
+        "url": "https://www.mujrozhlas.cz/na-vychod/krehky-sen-o-evrope-pribeh-moldavske-prezidentky-maii-sanduove"
+      },
+      "logoRules": "https://fsv.cuni.cz/o-fakulte/vizualni-identita",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-02",
+          "reason": "Text dokládá pracoviště hostky, nikoli schválené stanovisko fakulty k daním, výdajům nebo přerozdělování. Institucionální ekonomické skóre chybí.",
+          "document": "ČRo Plus, Na Východ! – Moldavsko",
+          "url": "https://plus.rozhlas.cz/krehky-sen-o-evrope-pribeh-moldavske-prezidentky-maii-sanduove-9660066"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-02",
+          "reason": "Odborné vystoupení zaměstnankyně není formálním stanoviskem fakulty k osobním právům nebo společenským pravidlům. Institucionální kulturní skóre chybí.",
+          "document": "ČRo Plus, Na Východ! – Moldavsko",
+          "url": "https://plus.rozhlas.cz/krehky-sen-o-evrope-pribeh-moldavske-prezidentky-maii-sanduove-9660066"
+        }
+      ]
+    },
+    {
+      "id": "klinika-adiktologie-1-lf-uk-vfn",
+      "name": "Klinika adiktologie 1. LF UK a VFN",
+      "kind": "Univerzitní a nemocniční klinika",
+      "description": "Společné pracoviště 1. lékařské fakulty Univerzity Karlovy a Všeobecné fakultní nemocnice zaměřené na adiktologii, léčbu a výzkum závislostí.",
+      "about": "https://www.adiktologie.cz/klinika-adiktologie",
+      "finding": "Oficiální profil UK dokládá působení Michala Miovského na konkrétní klinice. ČRo jej ale představuje profesí, nikoli jako mluvčí kliniky, a z rozhovoru nelze odvodit institucionální skóre. Logo pracoviště bez doložené licence nepřebíráme.",
+      "publication": "https://is.cuni.cz/webapps/whois2/osoba/1022785544728116/?lang=cs",
+      "example": {
+        "date": "2026-12-02",
+        "show": "Kniha dne",
+        "topic": "Pavel Eichler a Michal Miovský: Aby byl táta zase veselej",
+        "url": "https://www.mujrozhlas.cz/kniha-dne/pavel-eichler-michal-miovsky-aby-byl-tata-zase-veselej-universum"
+      },
+      "logoRules": "https://www.adiktologie.cz/",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-02",
+          "reason": "Rozhovor o závislosti a léčbě nedokládá stanovisko kliniky k daním, celkovým veřejným výdajům nebo přerozdělování. Ekonomické skóre chybí.",
+          "document": "ČRo, Kniha dne – Aby byl táta zase veselej",
+          "url": "https://www.mujrozhlas.cz/kniha-dne/pavel-eichler-michal-miovsky-aby-byl-tata-zase-veselej-universum"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-02",
+          "reason": "Zdravotní a autobiografické téma nedokládá institucionální postoj kliniky k osobním právům ani společenským pravidlům. Kulturní skóre chybí.",
+          "document": "ČRo, Kniha dne – Aby byl táta zase veselej",
+          "url": "https://www.mujrozhlas.cz/kniha-dne/pavel-eichler-michal-miovsky-aby-byl-tata-zase-veselej-universum"
+        }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "katerina-fuksova",
+      "institution": "fsv-uk",
+      "role": "Antropoložka a historička",
+      "checked": "2026-12-04",
+      "source": "https://ims.fsv.cuni.cz/en/contacts/institute-members/97183712",
+      "label": "IMS FSV UK – Kateřina Fuksová"
+    },
+    {
+      "guest": "michal-miovsky",
+      "institution": "klinika-adiktologie-1-lf-uk-vfn",
+      "role": "Adiktolog, klinický psycholog a psychoterapeut",
+      "checked": "2026-12-04",
+      "source": "https://is.cuni.cz/webapps/whois2/osoba/1022785544728116/?lang=cs",
+      "label": "Univerzita Karlova – Michal Miovský"
+    }
+  ],
+  "credits": {
+    "https://www.mujrozhlas.cz/kniha-dne/michaela-fukacova-byti-naboso-argo": {
+      "preparedBy": "Michaela Vetešková",
+      "preparedBySource": "https://www.mujrozhlas.cz/kniha-dne/michaela-fukacova-byti-naboso-argo"
+    },
+    "https://www.mujrozhlas.cz/kniha-dne/pavel-eichler-michal-miovsky-aby-byl-tata-zase-veselej-universum": {
+      "preparedBy": "Alžběta Havlová",
+      "preparedBySource": "https://www.mujrozhlas.cz/kniha-dne/pavel-eichler-michal-miovsky-aby-byl-tata-zase-veselej-universum"
+    },
+    "https://www.mujrozhlas.cz/kniha-dne/ditta-kutova-marmelada-vysehrad": {
+      "preparedBy": "Martina Vacková",
+      "preparedBySource": "https://www.mujrozhlas.cz/kniha-dne/ditta-kutova-marmelada-vysehrad"
+    },
+    "https://www.mujrozhlas.cz/na-vychod/krehky-sen-o-evrope-pribeh-moldavske-prezidentky-maii-sanduove": {
+      "presenters": ["Josef Pazderka", "Ondřej Soukup"],
+      "preparedBy": ["Josef Pazderka", "Ondřej Soukup"],
+      "textAndProduction": "Daniela Vrbová",
+      "creditSource": "https://www.mujrozhlas.cz/na-vychod/krehky-sen-o-evrope-pribeh-moldavske-prezidentky-maii-sanduove"
+    },
+    "https://www.mujrozhlas.cz/navraty-casem/navraty-casem-z-historie-svobodne-evropy-jejiho-spolupracovnika-urzidila": {
+      "preparedBy": ["František Smrček", "David Hertl"],
+      "byline": ["David Hertl", "František Smrček", "Pavel Hlavatý"],
+      "creditSource": "https://www.mujrozhlas.cz/navraty-casem/navraty-casem-z-historie-svobodne-evropy-jejiho-spolupracovnika-urzidila"
+    },
+    "https://www.mujrozhlas.cz/navraty-casem/ceskoslovensko-pred-35-lety-lucemburkove-ve-stredoveke-politice-poslouchejte-v": {
+      "preparedBy": ["Pavel Hlavatý", "Daniela Vrbová"],
+      "byline": ["Daniela Vrbová", "Pavel Hlavatý"],
+      "creditSource": "https://www.mujrozhlas.cz/navraty-casem/ceskoslovensko-pred-35-lety-lucemburkove-ve-stredoveke-politice-poslouchejte-v"
+    },
+    "https://www.mujrozhlas.cz/navraty-casem/hitler-si-ziskal-srdce-milionu-nemcu-ocekavali-od-nej-narodni-spasu-pise-historik": {
+      "preparedBy": "Alexandr Tolčinský",
+      "byline": ["Alexandr Tolčinský"],
+      "creditSource": "https://www.mujrozhlas.cz/navraty-casem/hitler-si-ziskal-srdce-milionu-nemcu-ocekavali-od-nej-narodni-spasu-pise-historik"
+    },
+    "https://www.mujrozhlas.cz/radiokniha/na-vlastni-kuzi-3706886": {
+      "byline": ["Vladimíra Bezdíčková"],
+      "creditSource": "https://www.mujrozhlas.cz/radiokniha/na-vlastni-kuzi-3706886"
+    },
+    "https://www.mujrozhlas.cz/radiokniha/radek-galas-otilie-vranska-jak-bylo-doopravdy-s-jeji-vrazdou": {
+      "author": "Radek Galaš",
+      "performers": ["Michal Bumbálek", "Jiří Miroslav Valůšek", "Martin Sláma", "Petra Lorenc", "Štěpánka Romová"],
+      "preparedBy": "Vendula Záhoříková",
+      "dramaturgy": "Alena Blažejovská",
+      "director": "Radim Nejedlý",
+      "creditSource": "https://www.mujrozhlas.cz/radiokniha/radek-galas-otilie-vranska-jak-bylo-doopravdy-s-jeji-vrazdou"
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/kniha-dne/michaela-fukacova-byti-naboso-argo",
+      "date": "2026-12-01",
+      "person": "Michaela Fukačová",
+      "subject": "michaela-fukacova",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.mujrozhlas.cz/kniha-dne/michaela-fukacova-byti-naboso-argo",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/01/plus.json",
+      "quote": "Rozhovor s autorkou knihy, světově uznávanou violoncellistkou.",
+      "reason": "Anotace vymezuje autobiografický a umělecký rozhovor bez návrhu změny daní, celkových veřejných výdajů nebo přerozdělování.",
+      "author": "Český rozhlas",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/kniha-dne/michaela-fukacova-byti-naboso-argo",
+      "date": "2026-12-01",
+      "person": "Michaela Fukačová",
+      "subject": "michaela-fukacova",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.mujrozhlas.cz/kniha-dne/michaela-fukacova-byti-naboso-argo",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/01/plus.json",
+      "quote": "Rozhovor s autorkou knihy, světově uznávanou violoncellistkou.",
+      "reason": "Anotace neobsahuje návrh změny osobních práv ani závazných společenských pravidel; kulturní tvorba sama není kulturním skóre.",
+      "author": "Český rozhlas",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/kniha-dne/pavel-eichler-michal-miovsky-aby-byl-tata-zase-veselej-universum",
+      "date": "2026-12-02",
+      "person": "Pavel Eichler",
+      "subject": "pavel-eichler",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.mujrozhlas.cz/kniha-dne/pavel-eichler-michal-miovsky-aby-byl-tata-zase-veselej-universum",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/plus.json",
+      "quote": "Otevřený rozhovor bývalého novináře a předního českého adiktologa o závislosti, léčbě a návratu do života.",
+      "reason": "Anotace vymezuje osobní a zdravotní téma bez návrhu změny daní, celkových veřejných výdajů nebo přerozdělování.",
+      "author": "Český rozhlas",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/kniha-dne/pavel-eichler-michal-miovsky-aby-byl-tata-zase-veselej-universum",
+      "date": "2026-12-02",
+      "person": "Pavel Eichler",
+      "subject": "pavel-eichler",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.mujrozhlas.cz/kniha-dne/pavel-eichler-michal-miovsky-aby-byl-tata-zase-veselej-universum",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/plus.json",
+      "quote": "Otevřený rozhovor bývalého novináře a předního českého adiktologa o závislosti, léčbě a návratu do života.",
+      "reason": "Zdravotní a autobiografické téma nedokládá návrh změny osobních práv nebo závazných pravidel soukromého života.",
+      "author": "Český rozhlas",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/kniha-dne/pavel-eichler-michal-miovsky-aby-byl-tata-zase-veselej-universum",
+      "date": "2026-12-02",
+      "person": "Michal Miovský",
+      "subject": "michal-miovsky",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.mujrozhlas.cz/kniha-dne/pavel-eichler-michal-miovsky-aby-byl-tata-zase-veselej-universum",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/plus.json",
+      "quote": "Otevřený rozhovor bývalého novináře a předního českého adiktologa o závislosti, léčbě a návratu do života.",
+      "reason": "Odborný rozhovor o závislosti a léčbě neobsahuje návrh změny daní, celkových veřejných výdajů nebo přerozdělování.",
+      "author": "Český rozhlas",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/kniha-dne/pavel-eichler-michal-miovsky-aby-byl-tata-zase-veselej-universum",
+      "date": "2026-12-02",
+      "person": "Michal Miovský",
+      "subject": "michal-miovsky",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.mujrozhlas.cz/kniha-dne/pavel-eichler-michal-miovsky-aby-byl-tata-zase-veselej-universum",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/plus.json",
+      "quote": "Otevřený rozhovor bývalého novináře a předního českého adiktologa o závislosti, léčbě a návratu do života.",
+      "reason": "Anotace neobsahuje návrh změny osobních práv ani závazných společenských pravidel; zdravotní téma samo není kulturním skóre.",
+      "author": "Český rozhlas",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    }
+  ]
+}

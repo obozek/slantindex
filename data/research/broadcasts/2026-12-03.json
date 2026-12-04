@@ -278,5 +278,53 @@
         "repeat": true
       }
     ]
+  },
+  {
+    "show": "Kniha dne",
+    "date": "2026-12-03",
+    "topic": "Ditta Kůtová: Marmeláda",
+    "source": "https://www.mujrozhlas.cz/kniha-dne/ditta-kutova-marmelada-vysehrad",
+    "creditSource": "https://www.mujrozhlas.cz/kniha-dne/ditta-kutova-marmelada-vysehrad",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21440901,
+        "start": "2026-12-03T16:20:00+01:00",
+        "end": "2026-12-03T16:30:00+01:00",
+        "repeat": false
+      }
+    ]
+  },
+  {
+    "show": "Návraty časem",
+    "date": "2026-12-03",
+    "topic": "Ian Kershaw o Hitlerovi v repríze Politické literatury",
+    "source": "https://www.mujrozhlas.cz/navraty-casem/hitler-si-ziskal-srdce-milionu-nemcu-ocekavali-od-nej-narodni-spasu-pise-historik",
+    "creditSource": "https://www.mujrozhlas.cz/navraty-casem/hitler-si-ziskal-srdce-milionu-nemcu-ocekavali-od-nej-narodni-spasu-pise-historik",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21440922,
+        "start": "2026-12-03T21:10:00+01:00",
+        "end": "2026-12-03T22:00:00+01:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Radiokniha",
+    "date": "2026-12-03",
+    "topic": "Radek Galaš: Otilie Vranská (2/10)",
+    "source": "https://www.mujrozhlas.cz/radiokniha/otilie-vranska-jak-bylo-doopravdy-s-jeji-vrazdou",
+    "creditSource": "https://www.mujrozhlas.cz/radiokniha/radek-galas-otilie-vranska-jak-bylo-doopravdy-s-jeji-vrazdou",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21440929,
+        "start": "2026-12-03T23:33:00+01:00",
+        "end": "2026-12-04T00:00:00+01:00",
+        "repeat": false
+      }
+    ]
   }
 ]

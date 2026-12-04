@@ -236,5 +236,103 @@
         "repeat": true
       }
     ]
+  },
+  {
+    "show": "Na Východ!",
+    "date": "2026-12-02",
+    "topic": "Příběh moldavské prezidentky Maii Sanduové",
+    "source": "https://www.mujrozhlas.cz/na-vychod/krehky-sen-o-evrope-pribeh-moldavske-prezidentky-maii-sanduove",
+    "creditSource": "https://www.mujrozhlas.cz/na-vychod/krehky-sen-o-evrope-pribeh-moldavske-prezidentky-maii-sanduove",
+    "guestCredits": [
+      {
+        "name": "Kateřina Fuksová",
+        "capacity": "hostka pořadu"
+      }
+    ],
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21440758,
+        "start": "2026-12-02T11:10:00+01:00",
+        "end": "2026-12-02T11:30:00+01:00",
+        "repeat": false
+      },
+      {
+        "id": 21440807,
+        "start": "2026-12-02T20:32:00+01:00",
+        "end": "2026-12-02T21:00:00+01:00",
+        "repeat": true
+      },
+      {
+        "id": 21440831,
+        "start": "2026-12-03T03:05:00+01:00",
+        "end": "2026-12-03T03:30:00+01:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Kniha dne",
+    "date": "2026-12-02",
+    "topic": "Pavel Eichler a Michal Miovský: Aby byl táta zase veselej",
+    "source": "https://www.mujrozhlas.cz/kniha-dne/pavel-eichler-michal-miovsky-aby-byl-tata-zase-veselej-universum",
+    "creditSource": "https://www.mujrozhlas.cz/kniha-dne/pavel-eichler-michal-miovsky-aby-byl-tata-zase-veselej-universum",
+    "guestCredits": [
+      {
+        "name": "Pavel Eichler",
+        "capacity": "bývalý novinář a účastník rozhovoru"
+      },
+      {
+        "name": "Michal Miovský",
+        "capacity": "adiktolog a účastník rozhovoru"
+      }
+    ],
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21440789,
+        "start": "2026-12-02T16:20:00+01:00",
+        "end": "2026-12-02T16:30:00+01:00",
+        "repeat": false
+      }
+    ]
+  },
+  {
+    "show": "Návraty časem",
+    "date": "2026-12-02",
+    "topic": "Československo před 35 lety a Lucemburkové ve středověké politice",
+    "source": "https://www.mujrozhlas.cz/navraty-casem/ceskoslovensko-pred-35-lety-lucemburkove-ve-stredoveke-politice-poslouchejte-v",
+    "creditSource": "https://www.mujrozhlas.cz/navraty-casem/ceskoslovensko-pred-35-lety-lucemburkove-ve-stredoveke-politice-poslouchejte-v",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21440809,
+        "start": "2026-12-02T21:05:00+01:00",
+        "end": "2026-12-02T22:00:00+01:00",
+        "repeat": false
+      },
+      {
+        "id": 21440835,
+        "start": "2026-12-03T04:05:00+01:00",
+        "end": "2026-12-03T05:00:00+01:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Radiokniha",
+    "date": "2026-12-02",
+    "topic": "Radek Galaš: Otilie Vranská (1/10)",
+    "source": "https://www.mujrozhlas.cz/radiokniha/otilie-vranska-jak-bylo-doopravdy-s-jeji-vrazdou-3708509",
+    "creditSource": "https://www.mujrozhlas.cz/radiokniha/radek-galas-otilie-vranska-jak-bylo-doopravdy-s-jeji-vrazdou",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21440816,
+        "start": "2026-12-02T23:33:00+01:00",
+        "end": "2026-12-03T00:00:00+01:00",
+        "repeat": false
+      }
+    ]
   }
 ]

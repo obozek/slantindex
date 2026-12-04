@@ -16,7 +16,8 @@ class TextBatch20261201Test(unittest.TestCase):
             (ROOT / "data/research/broadcasts/2026-12-01.json").read_text()
         )
         cls.profiled_broadcasts = [
-            item for item in cls.broadcasts if item["show"] != "Věda Plus"
+            item for item in cls.broadcasts
+            if item["show"] in {"Pro a proti", "Interview Plus", "Osobnost Plus"}
         ]
         cls.profiles = {
             profile["id"]: profile

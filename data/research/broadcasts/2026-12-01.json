@@ -107,5 +107,65 @@
         "repeat": false
       }
     ]
+  },
+  {
+    "show": "Kniha dne",
+    "date": "2026-12-01",
+    "topic": "Michaela Fukačová: Bytí naboso",
+    "source": "https://www.mujrozhlas.cz/kniha-dne/michaela-fukacova-byti-naboso-argo",
+    "creditSource": "https://www.mujrozhlas.cz/kniha-dne/michaela-fukacova-byti-naboso-argo",
+    "guestCredits": [
+      {
+        "name": "Michaela Fukačová",
+        "capacity": "autorka knihy a violoncellistka"
+      }
+    ],
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21440676,
+        "start": "2026-12-01T16:20:00+01:00",
+        "end": "2026-12-01T16:30:00+01:00",
+        "repeat": false
+      }
+    ]
+  },
+  {
+    "show": "Návraty časem",
+    "date": "2026-12-01",
+    "topic": "Historie Svobodné Evropy a spisovatel Johannes Urzidil",
+    "source": "https://www.mujrozhlas.cz/navraty-casem/navraty-casem-z-historie-svobodne-evropy-jejiho-spolupracovnika-urzidila",
+    "creditSource": "https://www.mujrozhlas.cz/navraty-casem/navraty-casem-z-historie-svobodne-evropy-jejiho-spolupracovnika-urzidila",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21440697,
+        "start": "2026-12-01T21:10:00+01:00",
+        "end": "2026-12-01T22:00:00+01:00",
+        "repeat": false
+      },
+      {
+        "id": 21440724,
+        "start": "2026-12-02T04:05:00+01:00",
+        "end": "2026-12-02T05:00:00+01:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Radiokniha",
+    "date": "2026-12-01",
+    "topic": "Heda Margoliová-Kovályová: Na vlastní kůži (8/8)",
+    "source": "https://www.mujrozhlas.cz/radiokniha/na-vlastni-kuzi-3706886",
+    "creditSource": "https://www.mujrozhlas.cz/radiokniha/na-vlastni-kuzi-3706886",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21440704,
+        "start": "2026-12-01T23:33:00+01:00",
+        "end": "2026-12-02T00:00:00+01:00",
+        "repeat": true
+      }
+    ]
   }
 ]
