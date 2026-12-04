@@ -1,0 +1,325 @@
+{
+  "date": "2026-08-14",
+  "guestProfiles": [
+    {
+      "id": "jan-barta-radecky",
+      "name": "Jan Bárta",
+      "description": "Architekt a předseda Spolku Radecký Praha. V Pro a proti hájil návrat pomníku maršála Radeckého na Malostranské náměstí jako obnovu významného sochařského díla a připomínku českých dějin.",
+      "portraitNote": {
+        "text": "Stránka vydání obsahuje společnou fotografii hostů od Kateřiny Cibulky pro Český rozhlas Plus, ale neuvádí licenci k jejímu dalšímu užití. Fotografii proto nepřebíráme.",
+        "url": "https://www.mujrozhlas.cz/pro-proti/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha-namita",
+        "label": "mujRozhlas – fotografie a kredit u vydání"
+      },
+      "appearances": [
+        {
+          "date": "2026-08-14",
+          "show": "Pro a proti",
+          "topic": "Návrat pomníku maršála Radeckého na Malostranské náměstí",
+          "url": "https://www.mujrozhlas.cz/pro-proti/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha-namita",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha-namita",
+          "institution": "spolek-radecky-praha",
+          "affiliationRole": "Předseda",
+          "roleNote": "ČRo uvádí Bártu jako hosta, architekta a předsedu Spolku Radecký Praha. Vystupuje za spolek a hájí jeho doložený účel obnovit pomník. Vydání mělo jednu premiéru a tři reprízy. Lucie Vopálenská byla moderátorka a spoluautorka textu, redakční zkratka esta byla druhý autor; ani jedna není hostem. Posudky patří spolku, nikoli Bártovi osobně.",
+          "professionalSource": {
+            "label": "ČRo – Jan Bárta jako předseda Spolku Radecký Praha",
+            "url": "https://www.irozhlas.cz/veda-technologie/historie/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha_2608141733_elev"
+          },
+          "economic": "Bárta hájí návrat konkrétního pomníku a jeho hodnotu ve veřejném prostoru. Publikovaný text neobsahuje návrh měnit daně, celkové veřejné výdaje ani rozsah přerozdělování, proto je příspěvek spolku na ekonomické ose mimo rozsah.",
+          "economicEvidence": {
+            "author": "Jan Bárta za Spolek Radecký Praha",
+            "date": "2026-08-14",
+            "locator": "Úvodní odpověď k důvodům návratu pomníku",
+            "quote": "Do Prahy patří, protože v Praze vznikl, v Praze stál a byl tam také uložen.",
+            "url": "https://www.irozhlas.cz/veda-technologie/historie/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha_2608141733_elev"
+          },
+          "cultural": "Debata se týká umístění historického pomníku a výkladu dějin ve veřejném prostoru. Nedokládá návrh spolku rozšířit nebo omezit konkrétní právo, osobní volbu či závazné pravidlo soukromého života, proto je příspěvek mimo kulturní osu metodiky.",
+          "culturalEvidence": {
+            "author": "Jan Bárta za Spolek Radecký Praha",
+            "date": "2026-08-14",
+            "locator": "Odpověď k umělecké hodnotě pomníku",
+            "quote": "První impulz je vrátit sochu ze skladiště do veřejného prostoru, protože to je nepochybně prvotřídní ukázka sochařského umění první poloviny 19. století.",
+            "url": "https://www.irozhlas.cz/veda-technologie/historie/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha_2608141733_elev"
+          }
+        }
+      ]
+    },
+    {
+      "id": "zdenek-zacpal",
+      "name": "Zdeněk Zacpal",
+      "description": "Překladatel a někdejší organizátor protestů proti návratu pomníku maršála Radeckého. V Pro a proti odmítal návrat pomníku na Malostranské náměstí kvůli tomu, co podle něj symbolizuje.",
+      "portraitNote": {
+        "text": "Stránka vydání obsahuje společnou fotografii hostů od Kateřiny Cibulky pro Český rozhlas Plus, ale neuvádí licenci k jejímu dalšímu užití. Fotografii proto nepřebíráme.",
+        "url": "https://www.mujrozhlas.cz/pro-proti/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha-namita",
+        "label": "mujRozhlas – fotografie a kredit u vydání"
+      },
+      "appearances": [
+        {
+          "date": "2026-08-14",
+          "show": "Pro a proti",
+          "topic": "Návrat pomníku maršála Radeckého na Malostranské náměstí",
+          "url": "https://www.mujrozhlas.cz/pro-proti/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha-namita",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha-namita",
+          "institution": null,
+          "affiliationRole": "Překladatel a někdejší organizátor protestů proti návratu pomníku",
+          "roleNote": "ČRo uvádí Zacpala jako hosta, překladatele a někdejšího organizátora protestů, nikoli jako zástupce pojmenované instituce. Vydání mělo jednu premiéru a tři reprízy. Lucie Vopálenská byla moderátorka a spoluautorka textu, redakční zkratka esta byla druhý autor; ani jedna není hostem. Posudky proto zachycují Zacpalův osobní postoj.",
+          "professionalSource": {
+            "label": "ČRo – role Zdeňka Zacpala v debatě",
+            "url": "https://www.irozhlas.cz/veda-technologie/historie/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha_2608141733_elev"
+          },
+          "economic": "Zacpal odmítá návrat pomníku kvůli jeho historickému významu a navrhuje jiné využití místa. Text neobsahuje návrh měnit daně, celkové veřejné výdaje ani rozsah přerozdělování, proto je jeho příspěvek na ekonomické ose mimo rozsah.",
+          "economicEvidence": {
+            "author": "Zdeněk Zacpal",
+            "date": "2026-08-14",
+            "locator": "Odpověď k alternativnímu využití místa",
+            "quote": "Na stejné místo by se hodila nápodoba kašny, která tam už byla dříve, a stromy.",
+            "url": "https://www.irozhlas.cz/veda-technologie/historie/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha_2608141733_elev"
+          },
+          "cultural": "Zacpalův spor se týká veřejného pomníku a historické paměti. Text nedokládá doporučení rozšířit nebo omezit konkrétní právo, osobní volbu či závazné pravidlo soukromého života, proto je příspěvek mimo kulturní osu metodiky.",
+          "culturalEvidence": {
+            "author": "Zdeněk Zacpal",
+            "date": "2026-08-14",
+            "locator": "Odpověď k historickému významu monarchie",
+            "quote": "Rakousko bylo typické impérium, které se udržovalo jenom tím, že nedopřávalo svobodu svým lidem.",
+            "url": "https://www.irozhlas.cz/veda-technologie/historie/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha_2608141733_elev"
+          }
+        }
+      ]
+    },
+    {
+      "id": "radek-provazek",
+      "name": "Radek Provázek",
+      "description": "Lektor angličtiny a autor knihy Buďte boží v angličtině. V Osobnosti Plus mluvil o motivaci, strachu z chyb a o tom, kdy by se děti měly začít učit anglicky.",
+      "portraitNote": {
+        "text": "ČRo zveřejnil ověřenou fotografii Radka Provázka od Kateřiny Cibulky, ale u snímku neuvádí licenci k dalšímu užití. Fotografii proto nepřebíráme.",
+        "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/cesi-a-anglictina-stydime-se-a-chceme-byt-perfektni-je-ale-samo-o-sobe-hloupost_2608161318_jva",
+        "label": "iROZHLAS – fotografie a kredit u vydání"
+      },
+      "appearances": [
+        {
+          "date": "2026-08-14",
+          "show": "Osobnost Plus",
+          "topic": "Výuka angličtiny, motivace a strach z chyb",
+          "url": "https://plus.rozhlas.cz/cesi-a-anglictina-stydime-se-a-chceme-byt-perfektni-je-ale-samo-o-sobe-hloupost-9636589",
+          "archiveUrl": "https://plus.rozhlas.cz/cesi-a-anglictina-stydime-se-a-chceme-byt-perfektni-je-ale-samo-o-sobe-hloupost-9636589",
+          "institution": null,
+          "affiliationRole": "Lektor angličtiny a autor",
+          "roleNote": "ČRo uvádí Provázka jako jediného hosta a lektora angličtiny, nikoli jako zástupce pojmenované instituce. Vydání mělo jednu premiéru a dvě reprízy. Světlana Witowská byla moderátorka a spoluautorka textu, redakční zkratka jud byla druhý autor; ani jedna není hostem. Posudky proto zachycují Provázkův osobní postoj.",
+          "professionalSource": {
+            "label": "Radek Provázek – vlastní nabídka kurzů a služeb",
+            "url": "https://radekprovazek.cz/"
+          },
+          "economic": "Rozhovor se zabývá učením angličtiny, motivací a kvalitou výuky. Provázek neformuluje návrh měnit daně, celkové veřejné výdaje ani rozsah přerozdělování, proto je příspěvek na ekonomické ose mimo rozsah.",
+          "economicEvidence": {
+            "author": "Radek Provázek",
+            "date": "2026-08-16",
+            "locator": "Oddíl Strach chybovat",
+            "quote": "Zaprvé chceme být perfektní, což je samo o sobě hloupost.",
+            "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/cesi-a-anglictina-stydime-se-a-chceme-byt-perfektni-je-ale-samo-o-sobe-hloupost_2608161318_jva"
+          },
+          "cultural": "Provázek doporučuje začít s angličtinou od první třídy a hodnotí způsob výuky. Text ale nedokládá postoj k rozšíření nebo omezení osobních práv, rovných práv ani závazných pravidel soukromého života, proto je příspěvek mimo kulturní osu metodiky.",
+          "culturalEvidence": {
+            "author": "Radek Provázek",
+            "date": "2026-08-16",
+            "locator": "Odpověď k věku pro zahájení výuky angličtiny",
+            "quote": "Těžko říct jednotný věk, myslím si ale, že by se děti anglicky nemusely učit už od školky. Ve škole bych ji ale dal od první třídy.",
+            "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/cesi-a-anglictina-stydime-se-a-chceme-byt-perfektni-je-ale-samo-o-sobe-hloupost_2608161318_jva"
+          }
+        }
+      ]
+    }
+  ],
+  "guestProfilePatches": [],
+  "institutions": [
+    {
+      "id": "spolek-radecky-praha",
+      "name": "Spolek Radecký Praha",
+      "kind": "Spolek",
+      "description": "Spolek usiluje o obnovení pomníku maršála Radeckého a jeho návrat do veřejného prostoru v Praze.",
+      "about": "https://www.radecky.org/",
+      "finding": "Jan Bárta vystoupil výslovně jako předseda a hájil návrat pomníku, tedy doložený účel spolku. Ani ekonomické, ani kulturní skóre podle os SlantIndex z tohoto úzce zaměřeného postoje nevyplývá. Logo nezveřejňujeme, protože nebylo doloženo oprávnění k jeho převzetí.",
+      "publication": "https://www.irozhlas.cz/veda-technologie/historie/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha_2608141733_elev",
+      "example": {
+        "date": "2026-08-14",
+        "show": "Pro a proti",
+        "topic": "Návrat pomníku maršála Radeckého na Malostranské náměstí",
+        "url": "https://www.mujrozhlas.cz/pro-proti/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha-namita"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-08-14",
+          "reason": "Spolek prostřednictvím předsedy hájí návrat konkrétního pomníku. Text nedokládá návrh měnit daně, celkové veřejné výdaje ani přerozdělování, proto je účast mimo ekonomickou osu.",
+          "document": "ČRo, Pro a proti – debata Jana Bárty a Zdeňka Zacpala",
+          "url": "https://www.irozhlas.cz/veda-technologie/historie/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha_2608141733_elev"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-08-14",
+          "reason": "Návrh se týká historického pomníku ve veřejném prostoru, nikoli rozšíření či omezení konkrétního práva, osobní volby nebo závazného pravidla soukromého života, proto je účast mimo kulturní osu metodiky.",
+          "document": "ČRo, Pro a proti – debata Jana Bárty a Zdeňka Zacpala",
+          "url": "https://www.irozhlas.cz/veda-technologie/historie/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha_2608141733_elev"
+        }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "jan-barta-radecky",
+      "institution": "spolek-radecky-praha",
+      "role": "Předseda",
+      "checked": "2026-12-04",
+      "source": "https://www.irozhlas.cz/veda-technologie/historie/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha_2608141733_elev",
+      "label": "ČRo – Jan Bárta jako předseda Spolku Radecký Praha"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha-namita",
+      "date": "2026-08-14",
+      "person": "Jan Bárta",
+      "subject": "spolek-radecky-praha",
+      "capacity": "institution",
+      "organization": "Spolek Radecký Praha",
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/veda-technologie/historie/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha_2608141733_elev",
+      "scopeSource": "https://www.irozhlas.cz/veda-technologie/historie/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha_2608141733_elev",
+      "quote": "Do Prahy patří, protože v Praze vznikl, v Praze stál a byl tam také uložen.",
+      "reason": "Bárta za spolek hájí návrat konkrétního pomníku. Text neobsahuje návrh měnit daně, celkové veřejné výdaje ani přerozdělování, proto se příspěvek v premiéře a třech reprízách vyjímá z ekonomické osy i jejího jmenovatele pokrytí.",
+      "author": "Jan Bárta za Spolek Radecký Praha",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "7623b94",
+      "origin": "automated",
+      "creditMethod": "equal-share",
+      "participantCount": 2
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha-namita",
+      "date": "2026-08-14",
+      "person": "Jan Bárta",
+      "subject": "spolek-radecky-praha",
+      "capacity": "institution",
+      "organization": "Spolek Radecký Praha",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/veda-technologie/historie/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha_2608141733_elev",
+      "scopeSource": "https://www.irozhlas.cz/veda-technologie/historie/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha_2608141733_elev",
+      "quote": "První impulz je vrátit sochu ze skladiště do veřejného prostoru, protože to je nepochybně prvotřídní ukázka sochařského umění první poloviny 19. století.",
+      "reason": "Debata o historickém pomníku nedokládá návrh spolku měnit konkrétní právo, osobní volbu ani závazné pravidlo soukromého života, proto se příspěvek v premiéře a třech reprízách vyjímá z kulturní osy i jejího jmenovatele pokrytí.",
+      "author": "Jan Bárta za Spolek Radecký Praha",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "7623b94",
+      "origin": "automated",
+      "creditMethod": "equal-share",
+      "participantCount": 2
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha-namita",
+      "date": "2026-08-14",
+      "person": "Zdeněk Zacpal",
+      "subject": "zdenek-zacpal",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/veda-technologie/historie/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha_2608141733_elev",
+      "scopeSource": "https://www.irozhlas.cz/veda-technologie/historie/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha_2608141733_elev",
+      "quote": "Na stejné místo by se hodila nápodoba kašny, která tam už byla dříve, a stromy.",
+      "reason": "Zacpal odmítá návrat pomníku kvůli jeho významu a umístění, nikoli kvůli daním, celkovým veřejným výdajům nebo přerozdělování, proto se příspěvek v premiéře a třech reprízách vyjímá z ekonomické osy i jejího jmenovatele pokrytí.",
+      "author": "Zdeněk Zacpal",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "7623b94",
+      "origin": "automated",
+      "creditMethod": "equal-share",
+      "participantCount": 2
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha-namita",
+      "date": "2026-08-14",
+      "person": "Zdeněk Zacpal",
+      "subject": "zdenek-zacpal",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/veda-technologie/historie/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha_2608141733_elev",
+      "scopeSource": "https://www.irozhlas.cz/veda-technologie/historie/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha_2608141733_elev",
+      "quote": "Rakousko bylo typické impérium, které se udržovalo jenom tím, že nedopřávalo svobodu svým lidem.",
+      "reason": "Zacpal hodnotí historickou monarchii a vhodnost veřejného pomníku, ale nenavrhuje měnit současné osobní právo, volbu ani závazné pravidlo soukromého života, proto se příspěvek v premiéře a třech reprízách vyjímá z kulturní osy i jejího jmenovatele pokrytí.",
+      "author": "Zdeněk Zacpal",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "7623b94",
+      "origin": "automated",
+      "creditMethod": "equal-share",
+      "participantCount": 2
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/cesi-a-anglictina-stydime-se-a-chceme-byt-perfektni-je-ale-samo-o-sobe-hloupost-9636589",
+      "date": "2026-08-14",
+      "person": "Radek Provázek",
+      "subject": "radek-provazek",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zivotni-styl/spolecnost/cesi-a-anglictina-stydime-se-a-chceme-byt-perfektni-je-ale-samo-o-sobe-hloupost_2608161318_jva",
+      "scopeSource": "https://www.irozhlas.cz/zivotni-styl/spolecnost/cesi-a-anglictina-stydime-se-a-chceme-byt-perfektni-je-ale-samo-o-sobe-hloupost_2608161318_jva",
+      "quote": "Zaprvé chceme být perfektní, což je samo o sobě hloupost.",
+      "reason": "Rozhovor řeší učení angličtiny, motivaci a strach z chyb bez návrhu měnit daně, celkové veřejné výdaje nebo přerozdělování, proto se příspěvek v premiéře a obou reprízách vyjímá z ekonomické osy i jejího jmenovatele pokrytí.",
+      "author": "Radek Provázek",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/cesi-a-anglictina-stydime-se-a-chceme-byt-perfektni-je-ale-samo-o-sobe-hloupost-9636589",
+      "date": "2026-08-14",
+      "person": "Radek Provázek",
+      "subject": "radek-provazek",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zivotni-styl/spolecnost/cesi-a-anglictina-stydime-se-a-chceme-byt-perfektni-je-ale-samo-o-sobe-hloupost_2608161318_jva",
+      "scopeSource": "https://www.irozhlas.cz/zivotni-styl/spolecnost/cesi-a-anglictina-stydime-se-a-chceme-byt-perfektni-je-ale-samo-o-sobe-hloupost_2608161318_jva",
+      "quote": "Těžko říct jednotný věk, myslím si ale, že by se děti anglicky nemusely učit už od školky. Ve škole bych ji ale dal od první třídy.",
+      "reason": "Provázek doporučuje věk pro zahájení školní výuky, ale text nedokládá postoj k osobním či rovným právům ani k závazným pravidlům soukromého života, proto se příspěvek v premiéře a obou reprízách vyjímá z kulturní osy i jejího jmenovatele pokrytí.",
+      "author": "Radek Provázek",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
+    }
+  ],
+  "credits": {
+    "https://www.irozhlas.cz/veda-technologie/historie/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha_2608141733_elev": {
+      "presenter": "Lucie Vopálenská",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/14/plus.json",
+      "byline": [
+        "Lucie Vopálenská",
+        "esta"
+      ],
+      "bylineSource": "https://www.irozhlas.cz/veda-technologie/historie/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha_2608141733_elev"
+    },
+    "https://www.irozhlas.cz/zivotni-styl/spolecnost/cesi-a-anglictina-stydime-se-a-chceme-byt-perfektni-je-ale-samo-o-sobe-hloupost_2608161318_jva": {
+      "presenter": "Světlana Witowská",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/14/plus.json",
+      "byline": [
+        "Světlana Witowská",
+        "jud"
+      ],
+      "bylineSource": "https://www.irozhlas.cz/zivotni-styl/spolecnost/cesi-a-anglictina-stydime-se-a-chceme-byt-perfektni-je-ale-samo-o-sobe-hloupost_2608161318_jva"
+    }
+  }
+}

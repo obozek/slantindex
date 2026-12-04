@@ -3254,3 +3254,74 @@ class ResearchWindowTests(unittest.TestCase):
         credit = batch["credits"][episode["creditSource"]]
         self.assertEqual(credit["presenter"], "Barbora Tachecí")
         self.assertEqual(credit["byline"], ["Barbora Tachecí", "esta"])
+
+    def test_august_fourteenth_profiles_roles_and_exclusions_are_traceable(self):
+        source = ROOT / "data/research"
+        episodes = json.loads((source / "broadcasts" /
+                               "2026-08-14.json").read_text())
+        self.assertEqual([episode["show"] for episode in episodes],
+                         ["Pro a proti", "Osobnost Plus"])
+        self.assertEqual([[slot["id"] for slot in episode["slots"]]
+                          for episode in episodes], [
+            [21199267, 21199297, 21199331, 21199351],
+            [21199273, 21199313, 21199343],
+        ])
+        self.assertEqual([[slot["repeat"] for slot in episode["slots"]]
+                          for episode in episodes], [
+            [False, True, True, True],
+            [False, True, True],
+        ])
+        self.assertTrue(all(episode["slots"][-1]["start"]
+                            .startswith("2026-08-15") for episode in episodes))
+        self.assertEqual({item["name"] for item in episodes[0]["guestCredits"]},
+                         {"Jan Bárta", "Zdeněk Zacpal"})
+        self.assertEqual(episodes[1]["guestCredits"], [{
+            "name": "Radek Provázek",
+            "capacity": "lektor angličtiny a autor",
+        }])
+
+        batch = json.loads((source / "text-batches" /
+                            "2026-08-14.json").read_text())
+        self.assertEqual(batch["date"], "2026-08-14")
+        self.assertNotIn("assessments", batch)
+        self.assertNotIn("images", batch)
+        profiles = {item["id"]: item for item in batch["guestProfiles"]}
+        self.assertEqual(set(profiles), {
+            "jan-barta-radecky", "zdenek-zacpal", "radek-provazek",
+        })
+        self.assertIn("Posudky patří spolku",
+                      profiles["jan-barta-radecky"]["appearances"][0]["roleNote"])
+        self.assertIsNone(profiles["zdenek-zacpal"]
+                          ["appearances"][0]["institution"])
+        self.assertIn("osobní postoj", profiles["radek-provazek"]
+                      ["appearances"][0]["roleNote"])
+        self.assertTrue(all("nepřebíráme" in item["portraitNote"]["text"]
+                            for item in profiles.values()))
+
+        decisions = batch["reviewedAppearances"]
+        self.assertEqual(len(decisions), 6)
+        self.assertEqual({item["axis"] for item in decisions},
+                         {"economic", "cultural"})
+        self.assertEqual({item["status"] for item in decisions}, {"excluded"})
+        self.assertTrue(all(item["assessment"] is None for item in decisions))
+        debate_decisions = [item for item in decisions
+                            if item["edition"] == episodes[0]["source"]]
+        self.assertEqual(len(debate_decisions), 4)
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in debate_decisions}, {("equal-share", 2)})
+        self.assertTrue(all("premiéře a třech reprízách" in item["reason"]
+                            for item in debate_decisions))
+        interview_decisions = [item for item in decisions
+                               if item["edition"] == episodes[1]["source"]]
+        self.assertTrue(all("premiéře a obou reprízách" in item["reason"]
+                            for item in interview_decisions))
+
+        institution = batch["institutions"][0]
+        self.assertEqual(institution["id"], "spolek-radecky-praha")
+        self.assertIn("Logo nezveřejňujeme", institution["finding"])
+        affiliation = batch["affiliations"][0]
+        self.assertEqual((affiliation["guest"], affiliation["institution"]),
+                         ("jan-barta-radecky", "spolek-radecky-praha"))
+        self.assertEqual([batch["credits"][episode["creditSource"]]["presenter"]
+                          for episode in episodes],
+                         ["Lucie Vopálenská", "Světlana Witowská"])

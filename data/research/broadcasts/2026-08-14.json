@@ -1,0 +1,82 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-08-14",
+    "topic": "Návrat pomníku maršála Radeckého na Malostranské náměstí",
+    "source": "https://www.mujrozhlas.cz/pro-proti/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha-namita",
+    "organizations": [
+      "Spolek Radecký Praha"
+    ],
+    "creditSource": "https://www.irozhlas.cz/veda-technologie/historie/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha_2608141733_elev",
+    "guestCredits": [
+      {
+        "name": "Jan Bárta",
+        "capacity": "architekt a předseda Spolku Radecký Praha"
+      },
+      {
+        "name": "Zdeněk Zacpal",
+        "capacity": "překladatel a někdejší organizátor protestů proti návratu pomníku"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21199267,
+        "start": "2026-08-14T09:36:17+02:00",
+        "end": "2026-08-14T10:00:00+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21199297,
+        "start": "2026-08-14T14:35:27+02:00",
+        "end": "2026-08-14T14:58:54+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21199331,
+        "start": "2026-08-14T22:35:17+02:00",
+        "end": "2026-08-14T22:58:44+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21199351,
+        "start": "2026-08-15T03:32:59+02:00",
+        "end": "2026-08-15T03:56:26+02:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Osobnost Plus",
+    "date": "2026-08-14",
+    "topic": "Výuka angličtiny, motivace a strach z chyb",
+    "source": "https://plus.rozhlas.cz/cesi-a-anglictina-stydime-se-a-chceme-byt-perfektni-je-ale-samo-o-sobe-hloupost-9636589",
+    "organizations": [],
+    "creditSource": "https://www.irozhlas.cz/zivotni-styl/spolecnost/cesi-a-anglictina-stydime-se-a-chceme-byt-perfektni-je-ale-samo-o-sobe-hloupost_2608161318_jva",
+    "guestCredits": [
+      {
+        "name": "Radek Provázek",
+        "capacity": "lektor angličtiny a autor"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21199273,
+        "start": "2026-08-14T10:33:36+02:00",
+        "end": "2026-08-14T10:59:24+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21199313,
+        "start": "2026-08-14T17:33:43+02:00",
+        "end": "2026-08-14T17:59:31+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21199343,
+        "start": "2026-08-15T01:33:24+02:00",
+        "end": "2026-08-15T01:59:12+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]
