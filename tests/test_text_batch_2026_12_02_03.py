@@ -57,7 +57,7 @@ class TextBatch2026120203Test(unittest.TestCase):
         }
         self.assertTrue(guests.isdisjoint(credits))
 
-    def test_existing_guest_is_patched_and_five_profiles_are_new(self):
+    def test_existing_guest_is_patched_and_seven_profiles_are_new(self):
         self.assertEqual(self.batches[0]["guestProfilePatches"][0]["id"], "jana-murova")
         profiles = {
             profile["id"] for batch in self.batches
@@ -68,7 +68,8 @@ class TextBatch2026120203Test(unittest.TestCase):
             profiles,
             {
                 "benjamin-cincila", "zuzana-pavelkova", "renata-cerna",
-                "alexandra-kostalova", "petr-drbohlav",
+                "alexandra-kostalova", "petr-drbohlav", "tomas-sedlacek",
+                "miroslav-singer",
             },
         )
 

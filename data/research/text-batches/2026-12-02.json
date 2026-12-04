@@ -84,6 +84,87 @@
           }
         }
       ]
+    },
+    {
+      "id": "tomas-sedlacek",
+      "name": "Tomáš Sedláček",
+      "description": "Český ekonom a filozof. V Osobnosti Plus mluvil o koncentraci hospodářské moci, kapitalismu a evropské regulaci velkých digitálních korporací.",
+      "portraitNote": {
+        "text": "ČRo zveřejnil ověřený portrét u konkrétního vydání, ale neuvedl licenci k dalšímu užití. Fotografii proto nepřebíráme.",
+        "url": "https://plus.rozhlas.cz/kdyby-nebyla-evropska-unie-velke-korporace-si-nas-rozdaji-ke-snidani-pripomina-9660478",
+        "label": "ČRo Plus – fotografie a kredit u vydání"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-02",
+          "show": "Osobnost Plus",
+          "topic": "Koncentrace hospodářské moci, kapitalismus a evropská regulace korporací",
+          "url": "https://plus.rozhlas.cz/kdyby-nebyla-evropska-unie-velke-korporace-si-nas-rozdaji-ke-snidani-pripomina-9660478",
+          "institution": null,
+          "roleNote": "ČRo uvádí Tomáše Sedláčka jako jediného hosta a ekonoma. Barbora Tachecí byla moderátorka a autorka textu, značka dci druhý autor; nejsou hosty. Program dokládá jednu premiéru a dvě reprízy. Ekonomická relevance je doložena, ale úryvek nestačí k určení směru celkových daní, výdajů nebo přerozdělování. Kulturní osa je mimo rozsah.",
+          "professionalSource": {
+            "label": "ČRo Plus – profesní označení hosta",
+            "url": "https://plus.rozhlas.cz/kdyby-nebyla-evropska-unie-velke-korporace-si-nas-rozdaji-ke-snidani-pripomina-9660478"
+          },
+          "economic": "Sedláček výslovně obhajuje schopnost Evropské unie omezovat velké korporace. Jde o ekonomicky relevantní postoj k regulaci tržní moci, ale text neurčuje jeho celkový postoj k daním, veřejným výdajům ani přerozdělování. Osobní skóre proto zůstává nedoložené.",
+          "economicEvidence": {
+            "author": "Tomáš Sedláček",
+            "date": "2026-12-02",
+            "locator": "Odpověď k evropské regulaci velkých digitálních korporací",
+            "quote": "Kdyby EU nebyla, tak si nás tyhle velké korporace rozdají ke snídani.",
+            "url": "https://plus.rozhlas.cz/kdyby-nebyla-evropska-unie-velke-korporace-si-nas-rozdaji-ke-snidani-pripomina-9660478"
+          },
+          "cultural": "Rozhovor se týká hospodářské moci, kapitalismu a regulace korporací. Nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je mimo kulturní osu.",
+          "culturalEvidence": {
+            "author": "Barbora Tachecí, Český rozhlas",
+            "date": "2026-12-02",
+            "locator": "Titul a tematické vymezení vydání",
+            "quote": "Kdyby nebyla Evropská unie, velké korporace si nás rozdají ke snídani.",
+            "url": "https://plus.rozhlas.cz/kdyby-nebyla-evropska-unie-velke-korporace-si-nas-rozdaji-ke-snidani-pripomina-9660478"
+          }
+        }
+      ]
+    },
+    {
+      "id": "miroslav-singer",
+      "name": "Miroslav Singer",
+      "description": "Ekonom, bývalý guvernér České národní banky a poradce předsedy vlády pro makroekonomii, měnovou politiku, centrální bankovnictví a hospodářskou politiku.",
+      "portraitNote": {
+        "text": "ČRo zveřejnil ověřený portrét u konkrétního vydání, ale neuvedl licenci k dalšímu užití. Fotografii proto nepřebíráme.",
+        "url": "https://radiozurnal.rozhlas.cz/navrh-rozpoctu-je-krokem-do-deficitu-katastroficky-ale-neni-mini-poradce-9660369",
+        "label": "ČRo Radiožurnál – fotografie a kredit u vydání"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-02",
+          "show": "Dvacet minut Radiožurnálu",
+          "topic": "Návrh státního rozpočtu, deficit, privatizace a velikost státu",
+          "url": "https://radiozurnal.rozhlas.cz/navrh-rozpoctu-je-krokem-do-deficitu-katastroficky-ale-neni-mini-poradce-9660369",
+          "institution": "urad-vlady-cr",
+          "affiliationRole": "Poradce předsedy vlády pro makroekonomii a hospodářskou politiku",
+          "roleNote": "ČRo uvádí Miroslava Singera jako jediného hosta, poradce premiéra a bývalého guvernéra ČNB. Tomáš Pancíř byl moderátor a autor textu, značka vpl druhý autor; nejsou hosty. Program dokládá jednu premiéru a jednu reprízu. Osobní ekonomické skóre −1 vychází ze Singerova vlastního návrhu zmenšovat stát a snižovat deficit; nepřenáší se na Úřad vlády ČR. Kulturní osa je mimo rozsah.",
+          "professionalSource": {
+            "label": "Úřad vlády – Poradní sbor předsedy vlády Andreje Babiše",
+            "url": "https://vlada.gov.cz/cz/vlada/clenove-vlady/premier/poradci/poradni-sbor-predsedy-vlady-andreje-babise-224516/"
+          },
+          "economic": "Singer požaduje využít každou možnost ke zmenšení rozměru státu a výnosy z privatizace směrovat ke snížení deficitu. Jde o omezený, konkrétní návrh snížit rozsah veřejného sektoru, proto má jeho osobní ekonomické skóre −1.",
+          "economicEvidence": {
+            "author": "Miroslav Singer",
+            "date": "2026-12-02",
+            "locator": "Odpověď k privatizaci a použití výnosu na snížení deficitu",
+            "quote": "Jsem přesvědčen, že ten stát má využít každé možnosti, kterou má ke zmenšení svého rozměru.",
+            "url": "https://radiozurnal.rozhlas.cz/navrh-rozpoctu-je-krokem-do-deficitu-katastroficky-ale-neni-mini-poradce-9660369"
+          },
+          "cultural": "Rozhovor řeší rozpočet, deficit, privatizaci a velikost státu. Nedokládá Singerův návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je mimo kulturní osu.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř, Český rozhlas",
+            "date": "2026-12-02",
+            "locator": "Titul a tematické vymezení vydání",
+            "quote": "Návrh rozpočtu je krokem do deficitu, katastrofický ale není.",
+            "url": "https://radiozurnal.rozhlas.cz/navrh-rozpoctu-je-krokem-do-deficitu-katastroficky-ale-neni-mini-poradce-9660369"
+          }
+        }
+      ]
     }
   ],
   "guestProfilePatches": [
@@ -123,7 +204,40 @@
       ]
     }
   ],
-  "institutions": [],
+  "institutions": [
+    {
+      "id": "urad-vlady-cr",
+      "name": "Úřad vlády ČR",
+      "kind": "Ústřední orgán státní správy",
+      "description": "Ústřední orgán státní správy, který zajišťuje odborné, organizační a technické podmínky pro činnost vlády České republiky.",
+      "about": "https://vlada.gov.cz/cz/urad-vlady/",
+      "finding": "Úřad vlády doložil Singerovo členství v poradním sboru předsedy vlády. Tato pracovní vazba sama neurčuje, že host v rozhovoru vyslovoval institucionální stanovisko, a Singerovo osobní ekonomické skóre se proto na úřad nepřenáší.",
+      "publication": "https://vlada.gov.cz/cz/vlada/clenove-vlady/premier/poradci/poradni-sbor-predsedy-vlady-andreje-babise-224516/",
+      "example": {
+        "date": "2026-12-02",
+        "show": "Dvacet minut Radiožurnálu",
+        "topic": "Návrh státního rozpočtu, deficit, privatizace a velikost státu",
+        "url": "https://radiozurnal.rozhlas.cz/navrh-rozpoctu-je-krokem-do-deficitu-katastroficky-ale-neni-mini-poradce-9660369"
+      },
+      "logoRules": "https://vlada.gov.cz/cz/urad-vlady/poskytovani-informaci/poskytnute-informace-na-zadost/informace-tykajici-se-uradu-vlady-cr-204007/",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-02",
+          "reason": "Singerův návrh zmenšovat stát je jeho osobní výrok v rozhovoru. ČRo jej neoznačuje za stanovisko Úřadu vlády a oficiální seznam poradců žádné takové stanovisko neobsahuje, proto z něj institucionální skóre nevzniká.",
+          "document": "Úřad vlády – Poradní sbor předsedy vlády",
+          "url": "https://vlada.gov.cz/cz/vlada/clenove-vlady/premier/poradci/poradni-sbor-predsedy-vlady-andreje-babise-224516/"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-02",
+          "reason": "Oficiální popis úřadu ani Singerovo rozpočtové vystoupení nedokládají stanovisko Úřadu vlády k osobním právům nebo pravidlům soukromého života.",
+          "document": "Úřad vlády – informace o úřadu",
+          "url": "https://vlada.gov.cz/cz/urad-vlady/"
+        }
+      ]
+    }
+  ],
   "affiliations": [
     {
       "guest": "benjamin-cincila",
@@ -140,6 +254,14 @@
       "checked": "2026-12-04",
       "source": "https://www.opu.cz/tiskova-zprava/cesko-porusilo-prava-deti-kdyz-je-zavrelo-do-imigracni-detence/",
       "label": "OPU – tisková zpráva a kontakt"
+    },
+    {
+      "guest": "miroslav-singer",
+      "institution": "urad-vlady-cr",
+      "role": "Poradce předsedy vlády pro makroekonomii, měnovou politiku, centrální bankovnictví a hospodářskou politiku",
+      "checked": "2026-12-04",
+      "source": "https://vlada.gov.cz/cz/vlada/clenove-vlady/premier/poradci/poradni-sbor-predsedy-vlady-andreje-babise-224516/",
+      "label": "Úřad vlády – Poradní sbor předsedy vlády Andreje Babiše"
     }
   ],
   "assessments": [
@@ -169,6 +291,60 @@
         "locator": "Tisková zpráva, závěrečná výzva vládě"
       },
       "evidenceHash": "7eeefb4b1a2b64b2fc0250c41f545e12ed9b32884fc8eae32bf2304eb6ee9cc6"
+    },
+    {
+      "id": "tomas-sedlacek-economic-2026-12",
+      "subject": "tomas-sedlacek",
+      "organization": null,
+      "axis": "economic",
+      "score": null,
+      "since": "2026-12-02",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "80e80bd",
+      "reviewedAt": "2026-12-04",
+      "reason": "Sedláček výslovně obhajuje evropskou regulaci velkých digitálních korporací. To činí příspěvek ekonomicky relevantním, ale samotná podpora regulace tržní moci neurčuje směr jeho celkového postoje k daním, veřejným výdajům nebo přerozdělování.",
+      "counterevidence": "Text obsahuje kritiku koncentrace soukromé hospodářské moci, ale neobsahuje návrh na změnu celkového daňového zatížení, rozsahu veřejných výdajů ani přerozdělování. Skóre by proto bylo domněnkou.",
+      "evidence": {
+        "author": "Tomáš Sedláček",
+        "date": "2026-12-02",
+        "url": "https://plus.rozhlas.cz/kdyby-nebyla-evropska-unie-velke-korporace-si-nas-rozdaji-ke-snidani-pripomina-9660478",
+        "quote": "Kdyby EU nebyla, tak si nás tyhle velké korporace rozdají ke snídani.",
+        "locator": "Odpověď k evropské regulaci velkých digitálních korporací"
+      },
+      "evidenceHash": "3b9f3486236069cb0e4e80413eecdda6303c802fbada6711351c989bda76f140"
+    },
+    {
+      "id": "miroslav-singer-economic-2026-12",
+      "subject": "miroslav-singer",
+      "organization": null,
+      "axis": "economic",
+      "score": -1,
+      "since": "2026-12-02",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "80e80bd",
+      "reviewedAt": "2026-12-04",
+      "reason": "Singer požaduje využít každou příležitost ke zmenšení rozměru státu a výnosy z privatizace použít ke snížení deficitu. Jde o konkrétní, omezený návrh snížit rozsah veřejného sektoru, který podle metodiky odpovídá ekonomickému skóre −1.",
+      "counterevidence": "Rozhovor nekvantifikuje plošný pokles daní nebo výdajů ani neprosazuje zásadní demontáž přerozdělování, proto podklad nestačí na −2. Jde o Singerův osobní postoj, nikoli o schválené stanovisko Úřadu vlády.",
+      "evidence": {
+        "author": "Miroslav Singer",
+        "date": "2026-12-02",
+        "url": "https://radiozurnal.rozhlas.cz/navrh-rozpoctu-je-krokem-do-deficitu-katastroficky-ale-neni-mini-poradce-9660369",
+        "quote": "Jsem přesvědčen, že ten stát má využít každé možnosti, kterou má ke zmenšení svého rozměru.",
+        "locator": "Odpověď k privatizaci a použití výnosu na snížení deficitu"
+      },
+      "evidenceHash": "678a22e8a18630550f83e9eadc18db44554d5163766f27b923755d7aa02c414b"
     }
   ],
   "reviewedAppearances": [
@@ -297,6 +473,86 @@
       "reviewedAt": "2026-12-04",
       "ruleVersion": "80e80bd",
       "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/kdyby-nebyla-evropska-unie-velke-korporace-si-nas-rozdaji-ke-snidani-pripomina-9660478",
+      "date": "2026-12-02",
+      "person": "Tomáš Sedláček",
+      "subject": "tomas-sedlacek",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "tomas-sedlacek-economic-2026-12",
+      "source": "https://plus.rozhlas.cz/kdyby-nebyla-evropska-unie-velke-korporace-si-nas-rozdaji-ke-snidani-pripomina-9660478",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/plus.json",
+      "quote": "Kdyby EU nebyla, tak si nás tyhle velké korporace rozdají ke snídani.",
+      "reason": "Sedláček výslovně řeší regulaci tržní moci velkých korporací, proto je příspěvek ekonomicky relevantní. Podklad ale nestačí k určení osobního skóre.",
+      "author": "Tomáš Sedláček",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/kdyby-nebyla-evropska-unie-velke-korporace-si-nas-rozdaji-ke-snidani-pripomina-9660478",
+      "date": "2026-12-02",
+      "person": "Tomáš Sedláček",
+      "subject": "tomas-sedlacek",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/kdyby-nebyla-evropska-unie-velke-korporace-si-nas-rozdaji-ke-snidani-pripomina-9660478",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/plus.json",
+      "quote": "Rozhovor se týká koncentrace hospodářské moci, kapitalismu a evropské regulace korporací.",
+      "reason": "Text celého vydání nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života.",
+      "author": "Barbora Tachecí, Český rozhlas",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/navrh-rozpoctu-je-krokem-do-deficitu-katastroficky-ale-neni-mini-poradce",
+      "date": "2026-12-02",
+      "person": "Miroslav Singer",
+      "subject": "miroslav-singer",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "miroslav-singer-economic-2026-12",
+      "source": "https://radiozurnal.rozhlas.cz/navrh-rozpoctu-je-krokem-do-deficitu-katastroficky-ale-neni-mini-poradce-9660369",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/plus.json",
+      "quote": "Jsem přesvědčen, že ten stát má využít každé možnosti, kterou má ke zmenšení svého rozměru.",
+      "reason": "Singer navrhuje zmenšovat stát a privatizační výnos použít ke snížení deficitu. Použije se jeho osobní ekonomické skóre −1, nikoli skóre Úřadu vlády.",
+      "author": "Miroslav Singer",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/navrh-rozpoctu-je-krokem-do-deficitu-katastroficky-ale-neni-mini-poradce",
+      "date": "2026-12-02",
+      "person": "Miroslav Singer",
+      "subject": "miroslav-singer",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/navrh-rozpoctu-je-krokem-do-deficitu-katastroficky-ale-neni-mini-poradce-9660369",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/plus.json",
+      "quote": "Rozhovor se týká státního rozpočtu, deficitu, privatizace a velikosti státu.",
+      "reason": "Text celého vydání nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života.",
+      "author": "Tomáš Pancíř, Český rozhlas",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
     }
   ],
   "credits": {
@@ -317,6 +573,24 @@
         "ert"
       ],
       "bylineSource": "https://plus.rozhlas.cz/deti-uprchliku-nemaji-byt-zavrene-v-detenci-zduraznuje-pravnicka-ktera-uspela-se-9660475"
+    },
+    "https://plus.rozhlas.cz/kdyby-nebyla-evropska-unie-velke-korporace-si-nas-rozdaji-ke-snidani-pripomina-9660478": {
+      "presenter": "Barbora Tachecí",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/plus.json",
+      "byline": [
+        "Barbora Tachecí",
+        "dci"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/kdyby-nebyla-evropska-unie-velke-korporace-si-nas-rozdaji-ke-snidani-pripomina-9660478"
+    },
+    "https://radiozurnal.rozhlas.cz/navrh-rozpoctu-je-krokem-do-deficitu-katastroficky-ale-neni-mini-poradce-9660369": {
+      "presenter": "Tomáš Pancíř",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/plus.json",
+      "byline": [
+        "Tomáš Pancíř",
+        "vpl"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/navrh-rozpoctu-je-krokem-do-deficitu-katastroficky-ale-neni-mini-poradce-9660369"
     }
   }
 }
