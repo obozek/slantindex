@@ -1,7 +1,7 @@
 """Build a single public read model from an immutable SQLite read transaction."""
 import argparse
 from contextlib import closing
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, time, timedelta
 from fractions import Fraction
 import json
 from pathlib import Path
@@ -23,6 +23,8 @@ ROOT = Path(__file__).resolve().parents[1]
 RESEARCH = ROOT / "data/research"
 WINDOW = 30
 SHOW_WINDOW = 90
+# Prague clock bands for credited minutes. The night band ends at 06:00 on the next day.
+BANDS = (("06-09", 6, 9), ("09-18", 9, 18), ("18-22", 18, 22), ("22-06", 22, 30))
 
 
 def observed_days(directory):
@@ -66,6 +68,34 @@ def public_research_window(raw):
     for scenario in ("approved", "includingProposals"):
         result[scenario] = {axis: {k: raw[scenario][axis][k] for k in assessment} for axis in AXES}
     return result
+
+
+def airtime_profile(airtime, broadcasts):
+    """Split credited external minutes into repeats and Prague clock bands, pro rata by elapsed UTC time."""
+    rows = [row for row in airtime if row["externalGuests"]]
+    if not rows:
+        return None
+    repeats = {slot["id"]: slot["repeat"] for episode in broadcasts for slot in episode["slots"]}
+    bands = {name: Fraction() for name, _, _ in BANDS}
+    total = repeat = unmatched = Fraction()
+    for row in rows:
+        minutes = Fraction(str(row["minutes"]))
+        start, end = timestamp(row["start"]), timestamp(row["end"])
+        total += minutes
+        if row["slotId"] is None:
+            unmatched += minutes
+        elif repeats[row["slotId"]]:
+            repeat += minutes
+        first = datetime.fromtimestamp(start, PRAGUE).date() - timedelta(days=1)
+        for day in dates(first, datetime.fromtimestamp(end, PRAGUE).date()):
+            for name, begin, finish in BANDS:
+                lower, upper = (int(datetime.combine(day + timedelta(days=h // 24), time(h % 24), PRAGUE).timestamp())
+                                for h in (begin, finish))
+                overlap = min(end, upper) - max(start, lower)
+                if overlap > 0:
+                    bands[name] += minutes * overlap / (end - start)
+    return dict(minutes=total, repeatMinutes=repeat, unmatchedMinutes=unmatched,
+                bands=[dict(band=name, minutes=bands[name]) for name, _, _ in BANDS])
 
 
 def institutions(research_dir):
@@ -255,7 +285,7 @@ def build(db, last, mode, monthly, *, approvals=None, research_dir=RESEARCH):
     extra_days = additional_schedules(research_dir, projections, first, last)
     full_evidence = schedule_entries if schedule_entries and len(schedule_entries) == len(available) else None
     return dict(version=1,mode=mode,station=STATION,first=str(first),last=str(last),days=month_days,
-                positionSources=position_sources, airtime=airtime,
+                positionSources=position_sources, airtime=airtime, airtimeProfile=airtime_profile(airtime, observed),
                 scheduleEntries=schedule_entries,
                 **({"additionalSchedules": extra_days} if extra_days else {}),
                 programmeInventory=programme_inventory(research_window, research_dir, observed, airtime, full_evidence),

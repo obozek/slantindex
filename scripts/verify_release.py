@@ -433,6 +433,36 @@ def verify_interview_seconds(window):
     return total
 
 
+def verify_airtime_profile(data, slots):
+    """Recount repeat and clock-band minutes in one-hour UTC steps. Prague offsets are whole hours."""
+    def band(hour):
+        return "06-09" if 6 <= hour < 9 else "09-18" if 9 <= hour < 18 else "18-22" if 18 <= hour < 22 else "22-06"
+    totals = {"06-09": Fraction(), "09-18": Fraction(), "18-22": Fraction(), "22-06": Fraction()}
+    total = repeat = unmatched = Fraction()
+    for row in data["airtime"]:
+        if not row["externalGuests"]:
+            continue
+        minutes = Fraction(str(row["minutes"]))
+        total += minutes
+        if row["slotId"] is None:
+            unmatched += minutes
+        elif slots[row["slotId"]][1]["repeat"]:
+            repeat += minutes
+        start, end = instant(row["start"]), instant(row["end"])
+        cursor = start
+        while cursor < end:
+            step = min(end, cursor - cursor % 3600 + 3600)
+            totals[band(datetime.fromtimestamp(cursor, PRAGUE).hour)] += minutes * (step - cursor) / (end - start)
+            cursor = step
+    profile = data["airtimeProfile"]
+    for field, value in (("minutes", total), ("repeatMinutes", repeat), ("unmatchedMinutes", unmatched)):
+        check(profile[field], value, "airtimeProfile." + field)
+    check([b["band"] for b in profile["bands"]], list(totals), "airtimeProfile bands")
+    for item in profile["bands"]:
+        check(item["minutes"], totals[item["band"]], "airtimeProfile." + item["band"])
+    return {"repeatMinutes": float(repeat), "bands": {k: float(v) for k, v in totals.items()}}
+
+
 def verify(data):
     check(data["version"], 1, "version")
     if data["mode"] not in ("observed", "demo"):
@@ -482,6 +512,12 @@ def verify(data):
     if inventory is not None:
         for key, expected in (("scheduled", data["slots"]), ("matched", len(slots)), ("withExternal", audit["airings"])):
             check(sum(row[key] for row in inventory.values()), expected, f"programme inventory {key}")
+
+    # Version-1 releases before this field omit it.
+    if data.get("airtimeProfile") is not None:
+        summary["airtimeProfile"] = verify_airtime_profile(data, slots)
+    elif any(row["externalGuests"] for row in data["airtime"]) and "airtimeProfile" in data:
+        raise ValueError("airtimeProfile is null although the release has credited airings")
 
     if data.get("scheduleEntries") is not None:
         summary["archivedSchedule"] = verify_schedule(data, data["scheduleEntries"], allow_partial=True)

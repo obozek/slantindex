@@ -9,11 +9,11 @@ import tempfile
 import unittest
 
 from scripts.export_public_sqlite import populate
-from scripts.verify_release import verify, verify_day, verify_interview_seconds, source_entries
+from scripts.verify_release import verify, verify_airtime_profile, verify_day, verify_interview_seconds, source_entries
 from slantindex.archive import connect
 from slantindex.demo import demo_pack
 from slantindex.editorial import import_pack
-from slantindex.release import ROOT, build, json_value
+from slantindex.release import ROOT, airtime_profile, build, json_value
 from slantindex.schedule import source_url
 from slantindex.schedule_evidence import write_evidence
 
@@ -97,6 +97,38 @@ class PublicVerificationTests(unittest.TestCase):
             verify_interview_seconds(dict(window, verifiedCoreSeconds=10))
         with self.assertRaisesRegex(ValueError, "outside"):
             verify_interview_seconds(dict(window, matchedReferenceWindows=[[10, 51]]))
+
+    def test_airtime_profile_splits_repeats_and_clock_bands(self):
+        # A: 21:30-22:30, 60 min, repeat -> 30 min at 18-22 and 30 min at 22-06.
+        # B: 08:00-08:20, 20 min, premiere -> 20 min at 06-09.
+        # C: 01:30 CEST to 02:30 CET on the autumn change is two elapsed hours: 120 min at 22-06, unmatched.
+        # D: no external guest, so it is ignored.
+        # Totals: 200 min, 60 repeat, 120 unmatched; bands 20 / 0 / 30 / 150.
+        def row(start, end, minutes, slot, guests=1):
+            return dict(start=start, end=end, minutes=minutes, slotId=slot, externalGuests=guests)
+        airtime = [row("2026-11-20T21:30:00+01:00", "2026-11-20T22:30:00+01:00", 60.0, 1),
+                   row("2026-11-21T08:00:00+01:00", "2026-11-21T08:20:00+01:00", 20.0, 2),
+                   row("2026-10-25T01:30:00+02:00", "2026-10-25T02:30:00+01:00", 120.0, None),
+                   row("2026-11-21T12:00:00+01:00", "2026-11-21T13:00:00+01:00", 0.0, 3, guests=0)]
+        broadcasts = [{"slots": [{"id": 1, "repeat": True}, {"id": 2, "repeat": False}, {"id": 3, "repeat": False}]}]
+        profile = json.loads(json.dumps(airtime_profile(airtime, broadcasts), default=json_value))
+        self.assertEqual(profile, {"minutes": 200, "repeatMinutes": 60, "unmatchedMinutes": 120, "bands": [
+            {"band": "06-09", "minutes": 20}, {"band": "09-18", "minutes": 0},
+            {"band": "18-22", "minutes": 30}, {"band": "22-06", "minutes": 150}]})
+        slots = {s["id"]: (broadcasts[0], s) for s in broadcasts[0]["slots"]}
+        data = {"airtime": airtime, "airtimeProfile": profile}
+        self.assertEqual(verify_airtime_profile(data, slots)["repeatMinutes"], 60)
+        data["airtimeProfile"] = deepcopy(profile)
+        data["airtimeProfile"]["bands"][3]["minutes"] = 149
+        with self.assertRaisesRegex(ValueError, "airtimeProfile.22-06"):
+            verify_airtime_profile(data, slots)
+
+    def test_observed_airtime_profile_is_recounted(self):
+        sample = deepcopy(self.observed)
+        self.assertAlmostEqual(sample["airtimeProfile"]["repeatMinutes"], 8532.733333333334)
+        sample["airtimeProfile"]["repeatMinutes"] += 1
+        with self.assertRaisesRegex(ValueError, "airtimeProfile.repeatMinutes"):
+            verify(sample)
 
     def test_observed_withheld_index_cannot_be_replaced_with_zero(self):
         sample = deepcopy(self.observed)
