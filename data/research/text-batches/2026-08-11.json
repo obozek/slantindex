@@ -1,0 +1,292 @@
+{
+  "date": "2026-08-11",
+  "guestProfiles": [
+    {
+      "id": "radka-vladykova",
+      "name": "Radka Vladyková",
+      "description": "Výkonná ředitelka Svazu měst a obcí České republiky. V Pro a proti za Svaz popisovala adaptační opatření obcí a jejich finanční náročnost.",
+      "portraitNote": {
+        "text": "Oficiální profil Svazu měst a obcí České republiky zveřejňuje ověřenou fotografii Radky Vladykové, ale neuvádí licenci k jejímu dalšímu užití. Fotografii proto nepřebíráme.",
+        "url": "https://www.smocr.cz/en/representatives/executive-director",
+        "label": "Svaz měst a obcí ČR – profil výkonné ředitelky a fotografie"
+      },
+      "appearances": [
+        {
+          "date": "2026-08-11",
+          "show": "Pro a proti",
+          "topic": "Připravenost měst a obcí na vlny veder",
+          "url": "https://www.mujrozhlas.cz/pro-proti/horko-klicove-je-udrzet-vodu-v-krajine-obhajuje-svaz-obci-svuj-pristup-expertka-co-vlny",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/horko-klicove-je-udrzet-vodu-v-krajine-obhajuje-svaz-obci-svuj-pristup-expertka-co-vlny",
+          "institution": "svaz-mest-a-obci-cr",
+          "affiliationRole": "Výkonná ředitelka kanceláře Svazu",
+          "roleNote": "Titulek i text ČRo uvádějí, že Vladyková obhajuje přístup Svazu měst a obcí, a její funkce ji opravňuje vystupovat za organizaci. Ekonomický posudek proto patří Svazu, nikoli automaticky jí osobně. Vydání mělo jednu premiéru a tři textově jednoznačně spárované reprízy. Šárka Fenyková byla moderátorka a spoluautorka textu, redakční zkratka dci druhý autor; ani jedna není hostem.",
+          "professionalSource": {
+            "label": "Svaz měst a obcí ČR – výkonná ředitelka",
+            "url": "https://www.smocr.cz/en/representatives/executive-director"
+          },
+          "economic": "Vladyková za Svaz popisuje veřejné investice do zásobování vodou, zeleně a zadržování vody a upozorňuje, že malé obce finančně nedosáhnou na velká opatření. Ekonomická relevance je doložena, text ale neurčuje požadovanou změnu daní, celkových veřejných výdajů ani přerozdělování. Schválený institucionální posudek proto zůstává bez číselného skóre.",
+          "economicEvidence": {
+            "author": "Radka Vladyková za Svaz měst a obcí České republiky",
+            "date": "2026-08-11",
+            "locator": "Odpověď k možnostem malých obcí financovat adaptační opatření",
+            "quote": "Pak už máme 300tisícová města a zbytek jsou opravdu malé obce, které nejsou schopny finančně dosáhnout na velká opatření.",
+            "url": "https://plus.rozhlas.cz/horko-klicove-je-udrzet-vodu-v-krajine-obhajuje-svaz-obci-svuj-pristup-expertka-9635812"
+          },
+          "cultural": "Příspěvek řeší technická adaptační opatření, vodu, veřejnou zeleň a jejich financování. Nedokládá postoj k osobní volbě, právům ani tradičním pravidlům, proto je na kulturní ose doloženě mimo rozsah.",
+          "culturalEvidence": {
+            "author": "Radka Vladyková za Svaz měst a obcí České republiky",
+            "date": "2026-08-11",
+            "locator": "Odpověď k adaptačním opatřením měst a obcí",
+            "quote": "Klíčem je udržet vodu, která u nás je, tak, aby zůstala k našemu dalšímu využití. Jsou to ale dlouhodobé projekty a mnohé jsou finančně velice náročné.",
+            "url": "https://plus.rozhlas.cz/horko-klicove-je-udrzet-vodu-v-krajine-obhajuje-svaz-obci-svuj-pristup-expertka-9635812"
+          }
+        }
+      ]
+    },
+    {
+      "id": "katarina-svitkova",
+      "name": "Katarína Svitková",
+      "description": "Expertka na klimatickou adaptaci měst a výzkumná pracovnice Institutu EUROPEUM. V Pro a proti upozorňovala na slabou operativní přípravu na vlny veder a potřebu dlouhodobého plánování.",
+      "portraitNote": {
+        "text": "Oficiální profil Institutu EUROPEUM zveřejňuje ověřenou fotografii Kataríny Svitkové, ale neuvádí licenci k jejímu dalšímu užití. Fotografii proto nepřebíráme.",
+        "url": "https://www.europeum.org/autor/katarina-svitkova/",
+        "label": "Institut EUROPEUM – profil expertky a fotografie"
+      },
+      "appearances": [
+        {
+          "date": "2026-08-11",
+          "show": "Pro a proti",
+          "topic": "Připravenost měst a obcí na vlny veder",
+          "url": "https://www.mujrozhlas.cz/pro-proti/horko-klicove-je-udrzet-vodu-v-krajine-obhajuje-svaz-obci-svuj-pristup-expertka-co-vlny",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/horko-klicove-je-udrzet-vodu-v-krajine-obhajuje-svaz-obci-svuj-pristup-expertka-co-vlny",
+          "institution": "europeum",
+          "affiliationRole": "Výzkumná pracovnice programu Zelená Evropa",
+          "roleNote": "ČRo uvádí Svitkovou jako expertku z Institutu EUROPEUM a oficiální profil dokládá její výzkumnou roli. Text ji však nepředstavuje jako mluvčí institutu, proto posudek její přímé odpovědi patří jí osobně a nepřenáší se na EUROPEUM. Vydání mělo jednu premiéru a tři textově jednoznačně spárované reprízy. Šárka Fenyková byla moderátorka a spoluautorka textu, redakční zkratka dci druhý autor; ani jedna není hostem.",
+          "professionalSource": {
+            "label": "Institut EUROPEUM – Katarína Svitková",
+            "url": "https://www.europeum.org/autor/katarina-svitkova/"
+          },
+          "economic": "Svitková podporuje investice do zeleno-modré infrastruktury a dlouhodobé plánování a financování adaptace. Ekonomická relevance je doložena, text však neříká, zda se mají zvýšit celkové veřejné výdaje, změnit daně nebo přerozdělování. Schválený osobní posudek proto zůstává bez číselného skóre.",
+          "economicEvidence": {
+            "author": "Katarína Svitková",
+            "date": "2026-08-11",
+            "locator": "Odpověď k adaptačním opatřením a jejich financování",
+            "quote": "Uznávám, že je to finančně velice náročná záležitost, která vyžaduje dlouhodobé plánování a dlouhodobé financování.",
+            "url": "https://plus.rozhlas.cz/horko-klicove-je-udrzet-vodu-v-krajine-obhajuje-svaz-obci-svuj-pristup-expertka-9635812"
+          },
+          "cultural": "Příspěvek se omezuje na klimatickou adaptaci, operativní přípravu na vedra a veřejnou infrastrukturu. Nedokládá postoj k osobní volbě, právům ani tradičním pravidlům, proto je na kulturní ose doloženě mimo rozsah.",
+          "culturalEvidence": {
+            "author": "Katarína Svitková",
+            "date": "2026-08-11",
+            "locator": "Odpověď k operativní přípravě na vlny veder",
+            "quote": "Kde já vidím slabé místo, je řízení nebo operativní příprava na vlny veder – na ty konkrétní vlny veder, které zažíváme během této letní sezóny.",
+            "url": "https://plus.rozhlas.cz/horko-klicove-je-udrzet-vodu-v-krajine-obhajuje-svaz-obci-svuj-pristup-expertka-9635812"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "svaz-mest-a-obci-cr",
+      "name": "Svaz měst a obcí České republiky",
+      "kind": "Dobrovolná organizace měst a obcí",
+      "description": "Nepolitická a dobrovolná organizace sdružující města a obce, která zastupuje jejich společné zájmy a podílí se na přípravě opatření pro místní samosprávu.",
+      "about": "https://www.smocr.cz/cs/o-nas",
+      "finding": "ČRo výslovně představuje Radku Vladykovou jako výkonnou ředitelku a titulkem připisuje obhajovaný přístup Svazu. Ekonomický posudek proto patří instituci, avšak kvůli chybějícímu směru celkových výdajů, daní nebo přerozdělování nemá číselné skóre. Kulturní postoj vydání nedokládá. Logo je zapsaná ochranná známka a Svaz vyžaduje předchozí výslovné svolení i schválení náhledu; bez něj logo nezveřejňujeme.",
+      "publication": "https://plus.rozhlas.cz/horko-klicove-je-udrzet-vodu-v-krajine-obhajuje-svaz-obci-svuj-pristup-expertka-9635812",
+      "example": {
+        "date": "2026-08-11",
+        "show": "Pro a proti",
+        "topic": "Připravenost měst a obcí na vlny veder",
+        "url": "https://www.mujrozhlas.cz/pro-proti/horko-klicove-je-udrzet-vodu-v-krajine-obhajuje-svaz-obci-svuj-pristup-expertka-co-vlny"
+      },
+      "logoRules": "https://www.smocr.cz/cs/novinky/a/logomanual-svazu-mest-a-obci-ceske-republiky",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-08-11",
+          "reason": "Vladyková za Svaz popisuje veřejné investice a finanční limity malých obcí, ale nedokládá požadovaný směr celkových výdajů, daní ani přerozdělování. Schválený institucionální posudek je proto zveřejněn jako nedostatečný bez číselného skóre.",
+          "document": "ČRo Plus, Pro a proti – debata o připravenosti na vlny veder",
+          "url": "https://plus.rozhlas.cz/horko-klicove-je-udrzet-vodu-v-krajine-obhajuje-svaz-obci-svuj-pristup-expertka-9635812"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-08-11",
+          "reason": "Vystoupení Svazu se týká vody, zeleně a financování adaptačních opatření; postoj k osobní volbě, právům nebo tradičním pravidlům nedokládá. Institucionální kulturní skóre proto chybí.",
+          "document": "ČRo Plus, Pro a proti – debata o připravenosti na vlny veder",
+          "url": "https://plus.rozhlas.cz/horko-klicove-je-udrzet-vodu-v-krajine-obhajuje-svaz-obci-svuj-pristup-expertka-9635812"
+        }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "radka-vladykova",
+      "institution": "svaz-mest-a-obci-cr",
+      "role": "Výkonná ředitelka kanceláře Svazu",
+      "checked": "2026-12-04",
+      "source": "https://www.smocr.cz/en/representatives/executive-director",
+      "label": "Svaz měst a obcí ČR – výkonná ředitelka"
+    },
+    {
+      "guest": "katarina-svitkova",
+      "institution": "europeum",
+      "role": "Výzkumná pracovnice programu Zelená Evropa",
+      "checked": "2026-12-04",
+      "source": "https://www.europeum.org/autor/katarina-svitkova/",
+      "label": "Institut EUROPEUM – profil expertky"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "svaz-mest-a-obci-cr-economic-insufficient-2026-08",
+      "subject": "svaz-mest-a-obci-cr",
+      "organization": "Svaz měst a obcí České republiky",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-08-11",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "81ba0e6",
+      "reviewedAt": "2026-12-04",
+      "reason": "Vladyková za Svaz popisuje veřejné investice do adaptačních opatření a finanční nedostupnost velkých projektů pro malé obce. Ekonomická relevance je doložena, publikovaný text však neurčuje požadovanou změnu celkových výdajů, daní ani přerozdělování.",
+      "counterevidence": "Důraz na finanční náročnost a omezenou kapacitu obcí může naznačovat potřebu větší podpory, Vladyková však v citovaném textu nepožaduje zvýšení dotací, výdajů ani daní. Číselné skóre −1, 0 nebo +1 by proto bylo spekulací.",
+      "evidence": {
+        "author": "Radka Vladyková za Svaz měst a obcí České republiky",
+        "date": "2026-08-11",
+        "url": "https://plus.rozhlas.cz/horko-klicove-je-udrzet-vodu-v-krajine-obhajuje-svaz-obci-svuj-pristup-expertka-9635812",
+        "quote": "Pak už máme 300tisícová města a zbytek jsou opravdu malé obce, které nejsou schopny finančně dosáhnout na velká opatření.",
+        "locator": "Odpověď k možnostem malých obcí financovat adaptační opatření"
+      },
+      "evidenceHash": "c71fc9b96dee223f782e19f151739cd4eaae1201479d50debeedb50528942806"
+    },
+    {
+      "id": "katarina-svitkova-economic-insufficient-2026-08",
+      "subject": "katarina-svitkova",
+      "organization": null,
+      "axis": "economic",
+      "score": null,
+      "since": "2026-08-11",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "81ba0e6",
+      "reviewedAt": "2026-12-04",
+      "reason": "Svitková podporuje dlouhodobé plánování a financování klimatické adaptace. Ekonomická relevance je doložena, publikovaný text ale neurčuje, zda chce zvýšit, snížit nebo zachovat celkové veřejné výdaje, daně či přerozdělování.",
+      "counterevidence": "Souhlas s investicemi do zeleno-modré infrastruktury může působit jako podpora vyšších veřejných výdajů, citovaná odpověď však neuvádí jejich zdroj, objem ani změnu celkového rozpočtu. Číselné skóre by proto bylo spekulací. Jde o osobní odborné hodnocení, nikoli doložené stanovisko EUROPEUM.",
+      "evidence": {
+        "author": "Katarína Svitková",
+        "date": "2026-08-11",
+        "url": "https://plus.rozhlas.cz/horko-klicove-je-udrzet-vodu-v-krajine-obhajuje-svaz-obci-svuj-pristup-expertka-9635812",
+        "quote": "Uznávám, že je to finančně velice náročná záležitost, která vyžaduje dlouhodobé plánování a dlouhodobé financování.",
+        "locator": "Odpověď k adaptačním opatřením a jejich financování"
+      },
+      "evidenceHash": "fafcb4495722cd757288838d6b05051eee3431b63b653132a570f1a47587719d"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/horko-klicove-je-udrzet-vodu-v-krajine-obhajuje-svaz-obci-svuj-pristup-expertka-co-vlny",
+      "date": "2026-08-11",
+      "person": "Radka Vladyková",
+      "subject": "svaz-mest-a-obci-cr",
+      "capacity": "institution",
+      "organization": "Svaz měst a obcí České republiky",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "svaz-mest-a-obci-cr-economic-insufficient-2026-08",
+      "source": "https://plus.rozhlas.cz/horko-klicove-je-udrzet-vodu-v-krajine-obhajuje-svaz-obci-svuj-pristup-expertka-9635812",
+      "quote": "Pak už máme 300tisícová města a zbytek jsou opravdu malé obce, které nejsou schopny finančně dosáhnout na velká opatření.",
+      "reason": "Vladyková za Svaz popisuje veřejné investice a finanční limity malých obcí. Na rovný podíl Svazu v premiéře a třech reprízách se použije schválený nedostatečný ekonomický posudek bez číselného skóre.",
+      "author": "Radka Vladyková za Svaz měst a obcí České republiky",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "81ba0e6",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/horko-klicove-je-udrzet-vodu-v-krajine-obhajuje-svaz-obci-svuj-pristup-expertka-co-vlny",
+      "date": "2026-08-11",
+      "person": "Radka Vladyková",
+      "capacity": "institution",
+      "organization": "Svaz měst a obcí České republiky",
+      "axis": "cultural",
+      "status": "excluded",
+      "source": "https://plus.rozhlas.cz/horko-klicove-je-udrzet-vodu-v-krajine-obhajuje-svaz-obci-svuj-pristup-expertka-9635812",
+      "scopeSource": "https://plus.rozhlas.cz/horko-klicove-je-udrzet-vodu-v-krajine-obhajuje-svaz-obci-svuj-pristup-expertka-9635812",
+      "quote": "Klíčem je udržet vodu, která u nás je, tak, aby zůstala k našemu dalšímu využití.",
+      "reason": "Vladyková za Svaz řeší vodu, zeleň a financování adaptačních projektů, nikoli osobní volbu, práva nebo tradiční pravidla. Jeho rovný podíl v premiéře a třech reprízách se proto vyjímá z kulturní osy i jejího jmenovatele pokrytí.",
+      "author": "Radka Vladyková za Svaz měst a obcí České republiky",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "81ba0e6",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/horko-klicove-je-udrzet-vodu-v-krajine-obhajuje-svaz-obci-svuj-pristup-expertka-co-vlny",
+      "date": "2026-08-11",
+      "person": "Katarína Svitková",
+      "subject": "katarina-svitkova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "katarina-svitkova-economic-insufficient-2026-08",
+      "source": "https://plus.rozhlas.cz/horko-klicove-je-udrzet-vodu-v-krajine-obhajuje-svaz-obci-svuj-pristup-expertka-9635812",
+      "quote": "Uznávám, že je to finančně velice náročná záležitost, která vyžaduje dlouhodobé plánování a dlouhodobé financování.",
+      "reason": "Svitková osobně podporuje dlouhodobé plánování a financování adaptace. Na její rovný podíl v premiéře a třech reprízách se použije schválený nedostatečný ekonomický posudek bez číselného skóre, nikoli skóre EUROPEUM.",
+      "author": "Katarína Svitková",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "81ba0e6",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/horko-klicove-je-udrzet-vodu-v-krajine-obhajuje-svaz-obci-svuj-pristup-expertka-co-vlny",
+      "date": "2026-08-11",
+      "person": "Katarína Svitková",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "source": "https://plus.rozhlas.cz/horko-klicove-je-udrzet-vodu-v-krajine-obhajuje-svaz-obci-svuj-pristup-expertka-9635812",
+      "scopeSource": "https://plus.rozhlas.cz/horko-klicove-je-udrzet-vodu-v-krajine-obhajuje-svaz-obci-svuj-pristup-expertka-9635812",
+      "quote": "Kde já vidím slabé místo, je řízení nebo operativní příprava na vlny veder.",
+      "reason": "Svitková řeší klimatickou adaptaci, řízení vln veder a veřejnou infrastrukturu, nikoli osobní volbu, práva nebo tradiční pravidla. Její rovný podíl v premiéře a třech reprízách se proto vyjímá z kulturní osy i jejího jmenovatele pokrytí.",
+      "author": "Katarína Svitková",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "81ba0e6",
+      "origin": "automated"
+    }
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/horko-klicove-je-udrzet-vodu-v-krajine-obhajuje-svaz-obci-svuj-pristup-expertka-9635812": {
+      "presenter": "Šárka Fenyková",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/11/plus.json",
+      "byline": [
+        "Šárka Fenyková",
+        "dci"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/horko-klicove-je-udrzet-vodu-v-krajine-obhajuje-svaz-obci-svuj-pristup-expertka-9635812"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-08-11",
+    "topic": "Připravenost měst a obcí na vlny veder",
+    "source": "https://www.mujrozhlas.cz/pro-proti/horko-klicove-je-udrzet-vodu-v-krajine-obhajuje-svaz-obci-svuj-pristup-expertka-co-vlny",
+    "organizations": [
+      "Svaz měst a obcí České republiky",
+      "Institut pro evropskou politiku EUROPEUM"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/horko-klicove-je-udrzet-vodu-v-krajine-obhajuje-svaz-obci-svuj-pristup-expertka-9635812",
+    "guestCredits": [
+      {
+        "name": "Radka Vladyková",
+        "capacity": "výkonná ředitelka Svazu měst a obcí České republiky"
+      },
+      {
+        "name": "Katarína Svitková",
+        "capacity": "expertka na klimatickou adaptaci měst z Institutu EUROPEUM"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21198933,
+        "start": "2026-08-11T09:35:26+02:00",
+        "end": "2026-08-11T10:00:00+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21198963,
+        "start": "2026-08-11T14:33:29+02:00",
+        "end": "2026-08-11T14:59:23+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21198997,
+        "start": "2026-08-11T22:34:22+02:00",
+        "end": "2026-08-11T22:58:25+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21199017,
+        "start": "2026-08-12T03:33:56+02:00",
+        "end": "2026-08-12T03:57:59+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]
