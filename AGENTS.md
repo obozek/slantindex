@@ -1,6 +1,6 @@
 # Working on SlantIndex
 
-SlantIndex measures airtime on ČRo Plus. Read [DESIGN.md](DESIGN.md) for the release scope, [METHODOLOGY.md](METHODOLOGY.md) for the counting rules, and [SOURCES.md](SOURCES.md) for the evidence required to match broadcasts and participants. Public pages are in Czech.
+SlantIndex measures airtime on ČRo Plus. Read [DESIGN.md](DESIGN.md) for the release scope, [METHODOLOGY.md](METHODOLOGY.md) for the counting rules, [SOURCES.md](SOURCES.md) for the evidence required to match broadcasts and participants, and [PRIVACY.md](PRIVACY.md) before you publish anything about a named person. Public pages are in Czech.
 
 ## Where changes belong
 
@@ -9,6 +9,13 @@ SlantIndex measures airtime on ČRo Plus. Read [DESIGN.md](DESIGN.md) for the re
 - `release.py` builds the public snapshot. Check each exported field, including nested evidence, before introducing new private editorial fields. Check profile, episode, download and history views when changing publication rules.
 - Keep the curated institutional research in `data/research/institutions.json`. Each entry links the organization's own work and a dated broadcaster source. A profile by itself contributes no measured minutes or political score.
 - Change the Astro components under `site/src/` for presentation. Regenerate the release to change its data. Generated JSON, databases and build products are excluded from version control.
+
+## Task map
+
+- **Guest card.** Text in `data/research/public-guest-profiles.json`, image credit in `data/research/profile-images.json`, portrait in `site/public/profily/<id>.webp`. A card holds prose only. A score needs an approved assessment record in `editorial.py`.
+- **Field in `/summary.json`.** Change `site/src/pages/summary.json.ts`, `verify_summary` in `scripts/verify_release.py`, `scripts/check_summary.py` and the table in `docs/public-data.md`. Change `site/src/pages/llms.txt.ts` if it names the field.
+- **Another station.** The CLI and the builders accept only `cro-plus` (`schedule.STATION`). Replace the Plus-specific constants first.
+- **Fast checks.** `python3 -m unittest discover -s tests` takes about 3 s. The offline release and verifier commands in TESTING.md take about 2 s. The Astro build needs `npm ci`.
 
 ## Verification
 

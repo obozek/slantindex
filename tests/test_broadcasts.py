@@ -32,7 +32,9 @@ class ObservedBroadcastsTest(unittest.TestCase):
         self.assertFalse(observed_broadcasts(ROOT, date(2026, 9, 30), date(2026, 9, 30)))
 
     def test_rejects_double_counted_slots(self):
-        record = json.loads(next(ROOT.glob("*.json")).read_text())[0]
+        # Pick a record that references no side files, so the duplicate check runs first.
+        record = next(r for path in sorted(ROOT.glob("*.json")) for r in json.loads(path.read_text())
+                      if "clipCreditFile" not in r and not any("interviewCueFile" in s for s in r["slots"]))
         with TemporaryDirectory() as tmp:
             Path(tmp, "duplicate.json").write_text(json.dumps([record, record]))
             with self.assertRaisesRegex(ValueError, "slot ID"):
