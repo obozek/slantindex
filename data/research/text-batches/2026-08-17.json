@@ -1,0 +1,585 @@
+{
+  "date": "2026-08-17",
+  "guestProfiles": [
+    {
+      "id": "martin-pycha",
+      "name": "Martin Pýcha",
+      "description": "Předseda Zemědělského svazu ČR. V Pro a proti požadoval rychle dostupnou finanční pomoc zemědělcům zasaženým suchem.",
+      "portraitNote": {
+        "text": "Oficiální profil obsahuje fotografii, ale oprávnění k jejímu převzetí zatím není doloženo.",
+        "url": "https://www.zscr.cz/PracovniciZscr",
+        "label": "Oficiální profil předsedy svazu"
+      },
+      "appearances": [
+        {
+          "date": "2026-08-17",
+          "show": "Pro a proti",
+          "topic": "Dopady sucha na zemědělství a reakce vlády",
+          "url": "https://www.mujrozhlas.cz/pro-proti/zemedelci-sucho-chceme-uvolnit-vyjimky-financni-pomoc-rika-pycha-sebek-pomuze-pestra",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/zemedelci-sucho-chceme-uvolnit-vyjimky-financni-pomoc-rika-pycha-sebek-pomuze-pestra",
+          "institution": "zemedelsky-svaz-cr",
+          "affiliationRole": "Předseda",
+          "roleNote": "ČRo uvádí Pýchu jako hosta a předsedu Zemědělského svazu ČR. Vydání mělo jednu premiéru a dvě reprízy. Lukáš Matoška byl moderátor a autor textu, nikoli další host. Posudek patří svazu, protože Pýcha opakovaně odpovídá výslovně za Zemědělský svaz.",
+          "professionalSource": {
+            "label": "Zemědělský svaz ČR – předseda Martin Pýcha",
+            "url": "https://www.zscr.cz/PracovniciZscr"
+          },
+          "economic": "Pýcha za Zemědělský svaz žádá 3,5 miliardy korun nad rámec státního rozpočtu a co nejjednodušší distribuci zemědělcům. Jde o omezené zvýšení veřejných výdajů v jedné oblasti, proto platí schválené institucionální ekonomické skóre +1; nejde o Pýchovo osobní skóre.",
+          "economicEvidence": {
+            "author": "Martin Pýcha za Zemědělský svaz ČR",
+            "date": "2026-08-18",
+            "locator": "Odpověď k finanční pomoci zemědělcům",
+            "quote": "Máme příslib asi 3,5 miliardy korun navíc nad rámec státního rozpočtu.",
+            "url": "https://www.irozhlas.cz/zpravy-domov/zemedelstvi-sucho-asociace-soukromeho-zemedelstvi-vlada-ministerstvo-zemedelstvi_2608181120_elev"
+          },
+          "cultural": "Debata se týká sucha, zemědělských pravidel, finanční pomoci a hospodaření v krajině. Nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je Pýchův podíl na kulturní ose mimo rozsah.",
+          "culturalEvidence": {
+            "author": "Martin Pýcha za Zemědělský svaz ČR",
+            "date": "2026-08-18",
+            "locator": "Odpověď k okamžitým opatřením proti suchu",
+            "quote": "Momentální opatření, o kterých se tady můžeme bavit, jsou v podstatě dvě.",
+            "url": "https://www.irozhlas.cz/zpravy-domov/zemedelstvi-sucho-asociace-soukromeho-zemedelstvi-vlada-ministerstvo-zemedelstvi_2608181120_elev"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jaroslav-sebek-asz",
+      "name": "Jaroslav Šebek",
+      "description": "Předseda Asociace soukromého zemědělství ČR a rodinný farmář. V Pro a proti kritizoval reakci vlády na sucho a prosazoval dlouhodobá opatření pro pestřejší krajinu.",
+      "portraitNote": {
+        "text": "Oficiální profil obsahuje fotografii, ale oprávnění k jejímu převzetí zatím není doloženo. Profil je oddělen od stejnojmenného historika.",
+        "url": "https://www.asz.cz/kontakty/predsednictvo-asz-cr/",
+        "label": "Předsednictvo ASZ ČR"
+      },
+      "appearances": [
+        {
+          "date": "2026-08-17",
+          "show": "Pro a proti",
+          "topic": "Dopady sucha na zemědělství a reakce vlády",
+          "url": "https://www.mujrozhlas.cz/pro-proti/zemedelci-sucho-chceme-uvolnit-vyjimky-financni-pomoc-rika-pycha-sebek-pomuze-pestra",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/zemedelci-sucho-chceme-uvolnit-vyjimky-financni-pomoc-rika-pycha-sebek-pomuze-pestra",
+          "institution": "asz-cr",
+          "affiliationRole": "Předseda",
+          "roleNote": "ČRo uvádí Šebka jako hosta a předsedu Asociace soukromého zemědělství ČR. Vydání mělo jednu premiéru a dvě reprízy. Lukáš Matoška byl moderátor a autor textu, nikoli další host. Jde o zemědělce Jaroslava Šebka, nikoli stejnojmenného historika.",
+          "professionalSource": {
+            "label": "ASZ ČR – předseda Jaroslav Šebek",
+            "url": "https://www.asz.cz/kontakty/predsednictvo-asz-cr/"
+          },
+          "economic": "Šebek za ASZ požaduje rychlejší vládní reakci, úlevy a dlouhodobá opatření, ale publikovaný text neurčuje, zda má růst nebo klesat celková úroveň veřejných výdajů a přerozdělování. Ekonomická relevance je doložena, směr skóre nikoli; posudek proto zůstává jako nedostatek podkladů.",
+          "economicEvidence": {
+            "author": "Jaroslav Šebek za Asociaci soukromého zemědělství ČR",
+            "date": "2026-08-18",
+            "locator": "Odpověď k dosavadní reakci vlády na sucho",
+            "quote": "Snažíme se o to, aby se to řešilo ve dvou rovinách – to znamená v aktuálních, která se mohou přijmout, jak říkal pan Pýcha, nějakým zjednodušením nebo úlevou.",
+            "url": "https://www.irozhlas.cz/zpravy-domov/zemedelstvi-sucho-asociace-soukromeho-zemedelstvi-vlada-ministerstvo-zemedelstvi_2608181120_elev"
+          },
+          "cultural": "Debata řeší sucho, zemědělské úlevy, přehrady a stav krajiny. Nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je Šebkův podíl na kulturní ose mimo rozsah.",
+          "culturalEvidence": {
+            "author": "Jaroslav Šebek za Asociaci soukromého zemědělství ČR",
+            "date": "2026-08-18",
+            "locator": "Odpověď k odolnosti zemědělské krajiny",
+            "quote": "Lépe to zvládá krajina pestřejší.",
+            "url": "https://www.irozhlas.cz/zpravy-domov/zemedelstvi-sucho-asociace-soukromeho-zemedelstvi-vlada-ministerstvo-zemedelstvi_2608181120_elev"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vojtech-kotecky",
+      "name": "Vojtěch Kotecký",
+      "description": "Výzkumný pracovník Centra pro otázky životního prostředí UK zaměřený na environmentální inovace a spolupráci s podniky. V Interview Plus prosazoval systémovou podporu správců krajiny a zemědělských inovací.",
+      "appearances": [
+        {
+          "date": "2026-08-17",
+          "show": "Interview Plus",
+          "topic": "Opatření proti suchu a inovace v zemědělství",
+          "url": "https://www.mujrozhlas.cz/interview-plus/prehrady-problem-sucha-nevyresi-dosly-nam-reky-nadeji-jsou-inovace-v-zemedelstvi",
+          "archiveUrl": "https://www.mujrozhlas.cz/interview-plus/prehrady-problem-sucha-nevyresi-dosly-nam-reky-nadeji-jsou-inovace-v-zemedelstvi",
+          "institution": "centrum-pro-otazky-zivotniho-prostredi-uk",
+          "affiliationRole": "Výzkumný pracovník a koordinátor programu spolupráce s podniky",
+          "roleNote": "ČRo uvádí Koteckého jako jediného hosta z Centra pro otázky životního prostředí UK. Vydání mělo jednu premiéru a dvě reprízy. Petr Vizina byl moderátor a autor textu, nikoli další host. Ekonomický posudek patří Koteckému osobně a nepřenáší se na centrum ani Univerzitu Karlovu.",
+          "professionalSource": {
+            "label": "Centrum pro otázky životního prostředí UK – profil Vojtěcha Koteckého",
+            "url": "https://czp.cuni.cz/cz/centrum/pracovnici-kontakty/mgr-vojtech-kotecky-ph-d"
+          },
+          "economic": "Kotecký prosazuje veřejné programy, které pomohou správcům krajiny investovat do zadržování vody a zemědělských inovací, přičemž státu ponechává omezené infrastrukturní úkoly. Jde o omezené zvýšení veřejných výdajů v jedné oblasti, proto platí jeho schválené osobní ekonomické skóre +1.",
+          "economicEvidence": {
+            "author": "Vojtěch Kotecký",
+            "date": "2026-08-18",
+            "locator": "Úvodní odpověď k roli státu v opatřeních proti suchu",
+            "quote": "Stát by měl dělat opatření, která povedou k systémové změně. Tedy programy, které budou někomu pomáhat, aby něco dělal – ne že by to stát dělal sám.",
+            "url": "https://www.irozhlas.cz/zpravy-domov/prehrady-problem-sucha-nevyresi-dosly-nam-reky-nadeji-jsou-inovace-v-zemedelstvi_2608180828_elev"
+          },
+          "cultural": "Rozhovor se omezuje na sucho, krajinu, infrastrukturu, zemědělské technologie a spolupráci firem. Nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je příspěvek na kulturní ose mimo rozsah.",
+          "culturalEvidence": {
+            "author": "Vojtěch Kotecký",
+            "date": "2026-08-18",
+            "locator": "Shrnutí potřebných investic",
+            "quote": "Potřebujeme investovat nejenom do opatření, která budou přímo zadržovat vodu v krajině, ale také do inovací, které umožní, aby zemědělství mohlo uspět v globální konkurenci.",
+            "url": "https://www.irozhlas.cz/zpravy-domov/prehrady-problem-sucha-nevyresi-dosly-nam-reky-nadeji-jsou-inovace-v-zemedelstvi_2608180828_elev"
+          }
+        }
+      ]
+    },
+    {
+      "id": "radim-tolasz",
+      "name": "Radim Tolasz",
+      "description": "Klimatolog a vedoucí oddělení klimatické změny Českého hydrometeorologického ústavu. V Dvaceti minutách Radiožurnálu vysvětloval význam koordinace a dlouhodobé adaptační strategie proti suchu.",
+      "appearances": [
+        {
+          "date": "2026-08-17",
+          "show": "Dvacet minut Radiožurnálu",
+          "topic": "Koordinace opatření proti suchu a dlouhodobá adaptační strategie",
+          "url": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/koalice-proti-suchu-pomuze-s-koordinaci-opatreni-nemeli-bychom-se-ale",
+          "archiveUrl": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/koalice-proti-suchu-pomuze-s-koordinaci-opatreni-nemeli-bychom-se-ale",
+          "institution": "cesky-hydrometeorologicky-ustav",
+          "affiliationRole": "Vedoucí oddělení klimatické změny",
+          "roleNote": "ČRo uvádí Tolasze jako jediného hosta a vedoucího oddělení změny klimatu ČHMÚ. Vydání mělo jednu premiéru a dvě reprízy. Vladimír Kroc byl moderátor a autor textu, nikoli další host. Ekonomický posudek zachycuje Tolaszův doložený výrok a nepřenáší se na ČHMÚ.",
+          "professionalSource": {
+            "label": "ČHMÚ – vedoucí oddělení klimatické změny",
+            "url": "https://www.chmi.cz/o-chmu/kontakty/kontakty-na-pobocky/ostrava"
+          },
+          "economic": "Tolasz souhlasí s kontinuitou dlouhodobé adaptační strategie a koordinací opatření, ale nevyjadřuje se jednoznačně k celkové úrovni výdajů, daní nebo přerozdělování. Ekonomická relevance je doložena otázkou po rozpočtových škrtech a jeho odpovědí, směr skóre však zůstává nedostatečně podložený.",
+          "economicEvidence": {
+            "author": "Radim Tolasz",
+            "date": "2026-08-18",
+            "locator": "Odpověď na otázku po kontinuitě výdajů a adaptační strategie",
+            "quote": "Zcela jistě ano a od toho ty strategie jsou.",
+            "url": "https://www.irozhlas.cz/zpravy-domov/tolasz-koalice-proti-suchu-pomuze-s-koordinaci-opatreni-nezamerujme-se-ale-jen_2608180010_elev"
+          },
+          "cultural": "Rozhovor se týká meteorologie, sucha, přehrad, hospodaření v krajině a adaptační strategie. Nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je příspěvek na kulturní ose mimo rozsah.",
+          "culturalEvidence": {
+            "author": "Radim Tolasz",
+            "date": "2026-08-18",
+            "locator": "Odpověď k funkci přehrad při suchu",
+            "quote": "Přehrady nadlepšují průtoky v případě, že už sucho je, ale pro zadržování vody v krajině musíme dělat úplně jiné věci.",
+            "url": "https://www.irozhlas.cz/zpravy-domov/tolasz-koalice-proti-suchu-pomuze-s-koordinaci-opatreni-nezamerujme-se-ale-jen_2608180010_elev"
+          }
+        }
+      ]
+    }
+  ],
+  "guestProfilePatches": [],
+  "institutions": [
+    {
+      "id": "zemedelsky-svaz-cr",
+      "name": "Zemědělský svaz ČR",
+      "kind": "Profesní sdružení",
+      "description": "Zemědělský svaz ČR zastupuje zemědělské podniky a jejich zaměstnavatelské, hospodářské a profesní zájmy.",
+      "about": "https://www.zscr.cz/onas",
+      "finding": "Martin Pýcha vystoupil výslovně za Zemědělský svaz ČR a doložil požadavek na 3,5 miliardy korun navíc nad rámec státního rozpočtu. Institucionální ekonomické skóre +1 se vztahuje na tento postoj platný při účasti. Logo nezveřejňujeme, protože dohledaný oficiální web neuvádí licenci k jeho převzetí.",
+      "publication": "https://www.zscr.cz/PracovniciZscr",
+      "example": {
+        "date": "2026-08-17",
+        "show": "Pro a proti",
+        "topic": "Dopady sucha na zemědělství a reakce vlády",
+        "url": "https://www.mujrozhlas.cz/pro-proti/zemedelci-sucho-chceme-uvolnit-vyjimky-financni-pomoc-rika-pycha-sebek-pomuze-pestra"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-08-17",
+          "reason": "Pýcha za svaz žádá 3,5 miliardy korun nad rámec státního rozpočtu pro zemědělce. Jde o omezené zvýšení veřejných výdajů v jedné oblasti, tedy institucionální skóre +1.",
+          "document": "ČRo, Pro a proti – debata Martina Pýchy a Jaroslava Šebka",
+          "url": "https://www.irozhlas.cz/zpravy-domov/zemedelstvi-sucho-asociace-soukromeho-zemedelstvi-vlada-ministerstvo-zemedelstvi_2608181120_elev"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-08-17",
+          "reason": "Debata řeší sucho, zemědělská pravidla, finanční pomoc a krajinu. Nedokládá návrh svazu měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto je účast mimo kulturní osu.",
+          "document": "ČRo, Pro a proti – debata Martina Pýchy a Jaroslava Šebka",
+          "url": "https://www.irozhlas.cz/zpravy-domov/zemedelstvi-sucho-asociace-soukromeho-zemedelstvi-vlada-ministerstvo-zemedelstvi_2608181120_elev"
+        }
+      ]
+    },
+    {
+      "id": "centrum-pro-otazky-zivotniho-prostredi-uk",
+      "name": "Centrum pro otázky životního prostředí UK",
+      "kind": "Vysokoškolské výzkumné pracoviště",
+      "description": "Centrum pro otázky životního prostředí Univerzity Karlovy se věnuje mezioborovému výzkumu udržitelnosti, environmentální politice a spolupráci s veřejnou správou i podniky.",
+      "about": "https://czp.cuni.cz/cz/centrum",
+      "finding": "Vojtěch Kotecký vystoupil jako výzkumný pracovník centra, ale ekonomické skóre +1 vychází z jeho vlastního výroku a nepřenáší se na centrum ani Univerzitu Karlovu. Logo nezveřejňujeme, protože pro samostatné logo centra nebylo doloženo oprávnění k převzetí.",
+      "publication": "https://czp.cuni.cz/cz/centrum/pracovnici-kontakty/mgr-vojtech-kotecky-ph-d",
+      "example": {
+        "date": "2026-08-17",
+        "show": "Interview Plus",
+        "topic": "Opatření proti suchu a inovace v zemědělství",
+        "url": "https://www.mujrozhlas.cz/interview-plus/prehrady-problem-sucha-nevyresi-dosly-nam-reky-nadeji-jsou-inovace-v-zemedelstvi"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-08-17",
+          "reason": "Kotecký navrhuje veřejné programy podpory správců krajiny, ale publikovaný text nedokládá, že jde o samostatně schválené stanovisko centra. Osobní skóre +1 proto instituci nepřipisujeme.",
+          "document": "ČRo, Interview Plus – rozhovor s Vojtěchem Koteckým",
+          "url": "https://www.irozhlas.cz/zpravy-domov/prehrady-problem-sucha-nevyresi-dosly-nam-reky-nadeji-jsou-inovace-v-zemedelstvi_2608180828_elev"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-08-17",
+          "reason": "Rozhovor se týká sucha, krajiny, infrastruktury a zemědělských inovací. Nedokládá postoj centra k osobní volbě, rovným právům ani tradičním pravidlům soukromého života, proto je účast mimo kulturní osu.",
+          "document": "ČRo, Interview Plus – rozhovor s Vojtěchem Koteckým",
+          "url": "https://www.irozhlas.cz/zpravy-domov/prehrady-problem-sucha-nevyresi-dosly-nam-reky-nadeji-jsou-inovace-v-zemedelstvi_2608180828_elev"
+        }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "martin-pycha",
+      "institution": "zemedelsky-svaz-cr",
+      "role": "Předseda",
+      "checked": "2026-12-04",
+      "source": "https://www.zscr.cz/PracovniciZscr",
+      "label": "Zemědělský svaz ČR – pracovníci a předseda"
+    },
+    {
+      "guest": "jaroslav-sebek-asz",
+      "institution": "asz-cr",
+      "role": "Předseda",
+      "checked": "2026-12-04",
+      "source": "https://www.asz.cz/kontakty/predsednictvo-asz-cr/",
+      "label": "ASZ ČR – předsednictvo"
+    },
+    {
+      "guest": "vojtech-kotecky",
+      "institution": "centrum-pro-otazky-zivotniho-prostredi-uk",
+      "role": "Výzkumný pracovník a koordinátor programu spolupráce s podniky",
+      "checked": "2026-12-04",
+      "source": "https://czp.cuni.cz/cz/centrum/pracovnici-kontakty/mgr-vojtech-kotecky-ph-d",
+      "label": "Centrum pro otázky životního prostředí UK – profil pracovníka"
+    },
+    {
+      "guest": "radim-tolasz",
+      "institution": "cesky-hydrometeorologicky-ustav",
+      "role": "Vedoucí oddělení klimatické změny",
+      "checked": "2026-12-04",
+      "source": "https://www.chmi.cz/o-chmu/kontakty/kontakty-na-pobocky/ostrava",
+      "label": "ČHMÚ – odborní garanti pobočky Ostrava"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "zemedelsky-svaz-cr-economic-2026-08",
+      "subject": "zemedelsky-svaz-cr",
+      "organization": "Zemědělský svaz ČR",
+      "axis": "economic",
+      "score": 1,
+      "since": "2026-08-17",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "7623b94",
+      "reviewedAt": "2026-12-04",
+      "reason": "Zemědělský svaz prostřednictvím svého předsedy žádá 3,5 miliardy korun navíc nad rámec státního rozpočtu a jejich jednoduchou distribuci zemědělcům. Jde o omezené zvýšení veřejných výdajů v jedné oblasti, které podle metodiky odpovídá institucionálnímu ekonomickému skóre +1.",
+      "counterevidence": "Požadavek se týká mimořádné pomoci jediné skupině a nedokládá plošné zvýšení daní nebo přerozdělování pro +2. Pýcha výslovně odpovídá za Zemědělský svaz, proto se skóre nepřipisuje jemu osobně ani ostatním sedmi organizacím, které v rozhovoru nejmenuje.",
+      "evidence": {
+        "author": "Martin Pýcha za Zemědělský svaz ČR",
+        "date": "2026-08-18",
+        "url": "https://www.irozhlas.cz/zpravy-domov/zemedelstvi-sucho-asociace-soukromeho-zemedelstvi-vlada-ministerstvo-zemedelstvi_2608181120_elev",
+        "quote": "Máme příslib asi 3,5 miliardy korun navíc nad rámec státního rozpočtu.",
+        "locator": "Odpověď k finanční pomoci zemědělcům"
+      },
+      "evidenceHash": "c82272e88edc440262908e0118b8b744ecbd5de13be6edc7bbec7ddfe41adda7"
+    },
+    {
+      "id": "asz-cr-economic-insufficient-2026-08",
+      "subject": "asz-cr",
+      "organization": "Asociace soukromého zemědělství ČR",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-08-17",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "7623b94",
+      "reviewedAt": "2026-12-04",
+      "reason": "ASZ prostřednictvím svého předsedy žádá rychlejší vládní reakci, zjednodušení či úlevy a dlouhodobá opatření pro pestřejší krajinu. Tím je ekonomická relevance doložena, ale text neurčuje směr celkové úrovně výdajů, daní nebo přerozdělování.",
+      "counterevidence": "Kritika peněz na přehrady může působit jako odmítnutí konkrétního výdaje, Šebek však současně žádá jiná vládní opatření a neříká, zda se mají prostředky ušetřit, přesunout nebo navýšit. Skóre −1, 0 ani +1 proto nelze spolehlivě obhájit.",
+      "evidence": {
+        "author": "Jaroslav Šebek za Asociaci soukromého zemědělství ČR",
+        "date": "2026-08-18",
+        "url": "https://www.irozhlas.cz/zpravy-domov/zemedelstvi-sucho-asociace-soukromeho-zemedelstvi-vlada-ministerstvo-zemedelstvi_2608181120_elev",
+        "quote": "Snažíme se o to, aby se to řešilo ve dvou rovinách – to znamená v aktuálních, která se mohou přijmout, jak říkal pan Pýcha, nějakým zjednodušením nebo úlevou.",
+        "locator": "Odpověď k dosavadní reakci vlády na sucho"
+      },
+      "evidenceHash": "a797b56acfe563c049676fd85703ee834a8f036106e42d8649134ec6a43ace88"
+    },
+    {
+      "id": "vojtech-kotecky-economic-2026-08",
+      "subject": "vojtech-kotecky",
+      "organization": null,
+      "axis": "economic",
+      "score": 1,
+      "since": "2026-08-17",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "7623b94",
+      "reviewedAt": "2026-12-04",
+      "reason": "Kotecký prosazuje veřejné programy, které pomohou správcům krajiny investovat do zadržování vody a zemědělských inovací, přičemž státu ponechává také omezené infrastrukturní úkoly. Jde o omezené zvýšení veřejných výdajů v jedné oblasti, tedy osobní ekonomické skóre +1.",
+      "counterevidence": "Kotecký nepožaduje, aby stát opatření plošně prováděl sám, a nevyjadřuje se k celkové výši daní nebo přerozdělování. Podklad proto nestačí pro +2. Výrok je jeho osobním návrhem a bez samostatného stanoviska se nepřenáší na centrum ani Univerzitu Karlovu.",
+      "evidence": {
+        "author": "Vojtěch Kotecký",
+        "date": "2026-08-18",
+        "url": "https://www.irozhlas.cz/zpravy-domov/prehrady-problem-sucha-nevyresi-dosly-nam-reky-nadeji-jsou-inovace-v-zemedelstvi_2608180828_elev",
+        "quote": "Stát by měl dělat opatření, která povedou k systémové změně. Tedy programy, které budou někomu pomáhat, aby něco dělal – ne že by to stát dělal sám.",
+        "locator": "Úvodní odpověď k roli státu v opatřeních proti suchu"
+      },
+      "evidenceHash": "616d9ff24bc2ad32e60b8b503a8c862d198f80152b4302ae283fca7ddae2adae"
+    },
+    {
+      "id": "radim-tolasz-economic-insufficient-2026-08",
+      "subject": "radim-tolasz",
+      "organization": null,
+      "axis": "economic",
+      "score": null,
+      "since": "2026-08-17",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "7623b94",
+      "reviewedAt": "2026-12-04",
+      "reason": "Tolasz souhlasí s kontinuitou dlouhodobé adaptační strategie v odpovědi na otázku po snížení výdajů na boj se suchem. Ekonomická relevance je doložena, ale neříká, zda má být předchozí objem obnoven, jaká opatření mají být financována ani jak se má změnit celková úroveň výdajů či přerozdělování.",
+      "counterevidence": "Souhlas s dlouhodobou strategií by mohl implikovat zachování výdajů, Tolasz však současně odmítá zaměření na přehrady a mluví především o koordinaci a hospodaření v krajině. Bez rozpočtového návrhu by číslo zaměnilo odbornou kontinuitu za spolehlivý ekonomický směr.",
+      "evidence": {
+        "author": "Radim Tolasz",
+        "date": "2026-08-18",
+        "url": "https://www.irozhlas.cz/zpravy-domov/tolasz-koalice-proti-suchu-pomuze-s-koordinaci-opatreni-nezamerujme-se-ale-jen_2608180010_elev",
+        "quote": "Zcela jistě ano a od toho ty strategie jsou.",
+        "locator": "Odpověď na otázku po kontinuitě výdajů a adaptační strategie"
+      },
+      "evidenceHash": "80d929bcf0eeb47f47d88d6c198a42773fa06a9cc51454f4b673c59b97b8bf8a"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/zemedelci-sucho-chceme-uvolnit-vyjimky-financni-pomoc-rika-pycha-sebek-pomuze-pestra",
+      "date": "2026-08-17",
+      "person": "Martin Pýcha",
+      "subject": "zemedelsky-svaz-cr",
+      "capacity": "institution",
+      "organization": "Zemědělský svaz ČR",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "zemedelsky-svaz-cr-economic-2026-08",
+      "source": "https://www.irozhlas.cz/zpravy-domov/zemedelstvi-sucho-asociace-soukromeho-zemedelstvi-vlada-ministerstvo-zemedelstvi_2608181120_elev",
+      "quote": "Máme příslib asi 3,5 miliardy korun navíc nad rámec státního rozpočtu.",
+      "reason": "Pýcha výslovně odpovídá za Zemědělský svaz a žádá omezené zvýšení veřejných výdajů. Na jeho rovný podíl v premiéře a dvou reprízách se použije institucionální ekonomické skóre +1, nikoli osobní skóre.",
+      "author": "Martin Pýcha za Zemědělský svaz ČR",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/zemedelci-sucho-chceme-uvolnit-vyjimky-financni-pomoc-rika-pycha-sebek-pomuze-pestra",
+      "date": "2026-08-17",
+      "person": "Martin Pýcha",
+      "subject": "zemedelsky-svaz-cr",
+      "capacity": "institution",
+      "organization": "Zemědělský svaz ČR",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zpravy-domov/zemedelstvi-sucho-asociace-soukromeho-zemedelstvi-vlada-ministerstvo-zemedelstvi_2608181120_elev",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/zemedelstvi-sucho-asociace-soukromeho-zemedelstvi-vlada-ministerstvo-zemedelstvi_2608181120_elev",
+      "quote": "Momentální opatření, o kterých se tady můžeme bavit, jsou v podstatě dvě.",
+      "reason": "Pýcha řeší sucho, zemědělská pravidla a finanční pomoc. Nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto se jeho rovný podíl v premiéře a dvou reprízách vyjímá z kulturní osy i jejího jmenovatele pokrytí.",
+      "author": "Martin Pýcha za Zemědělský svaz ČR",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/zemedelci-sucho-chceme-uvolnit-vyjimky-financni-pomoc-rika-pycha-sebek-pomuze-pestra",
+      "date": "2026-08-17",
+      "person": "Jaroslav Šebek",
+      "subject": "asz-cr",
+      "capacity": "institution",
+      "organization": "Asociace soukromého zemědělství ČR",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "asz-cr-economic-insufficient-2026-08",
+      "source": "https://www.irozhlas.cz/zpravy-domov/zemedelstvi-sucho-asociace-soukromeho-zemedelstvi-vlada-ministerstvo-zemedelstvi_2608181120_elev",
+      "quote": "Snažíme se o to, aby se to řešilo ve dvou rovinách – to znamená v aktuálních, která se mohou přijmout, jak říkal pan Pýcha, nějakým zjednodušením nebo úlevou.",
+      "reason": "Šebek výslovně mluví za ASZ a žádá vládní opatření. Ekonomická relevance je doložena, ale posudek zůstává bez čísla, protože výrok neurčuje směr celkových výdajů, daní nebo přerozdělování.",
+      "author": "Jaroslav Šebek za Asociaci soukromého zemědělství ČR",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/zemedelci-sucho-chceme-uvolnit-vyjimky-financni-pomoc-rika-pycha-sebek-pomuze-pestra",
+      "date": "2026-08-17",
+      "person": "Jaroslav Šebek",
+      "subject": "asz-cr",
+      "capacity": "institution",
+      "organization": "Asociace soukromého zemědělství ČR",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zpravy-domov/zemedelstvi-sucho-asociace-soukromeho-zemedelstvi-vlada-ministerstvo-zemedelstvi_2608181120_elev",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/zemedelstvi-sucho-asociace-soukromeho-zemedelstvi-vlada-ministerstvo-zemedelstvi_2608181120_elev",
+      "quote": "Lépe to zvládá krajina pestřejší.",
+      "reason": "Šebek řeší sucho, zemědělské úlevy, přehrady a stav krajiny. Nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto se jeho rovný podíl v premiéře a dvou reprízách vyjímá z kulturní osy i jejího jmenovatele pokrytí.",
+      "author": "Jaroslav Šebek za Asociaci soukromého zemědělství ČR",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/interview-plus/prehrady-problem-sucha-nevyresi-dosly-nam-reky-nadeji-jsou-inovace-v-zemedelstvi",
+      "date": "2026-08-17",
+      "person": "Vojtěch Kotecký",
+      "subject": "vojtech-kotecky",
+      "capacity": "expert",
+      "organization": "Centrum pro otázky životního prostředí UK",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "vojtech-kotecky-economic-2026-08",
+      "source": "https://www.irozhlas.cz/zpravy-domov/prehrady-problem-sucha-nevyresi-dosly-nam-reky-nadeji-jsou-inovace-v-zemedelstvi_2608180828_elev",
+      "quote": "Stát by měl dělat opatření, která povedou k systémové změně. Tedy programy, které budou někomu pomáhat, aby něco dělal – ne že by to stát dělal sám.",
+      "reason": "Kotecký osobně prosazuje omezené veřejné programy a infrastrukturní úkoly. Na všechna tři doložená vysílání se použije jeho osobní ekonomické skóre +1, nikoli skóre centra nebo Univerzity Karlovy.",
+      "author": "Vojtěch Kotecký",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/interview-plus/prehrady-problem-sucha-nevyresi-dosly-nam-reky-nadeji-jsou-inovace-v-zemedelstvi",
+      "date": "2026-08-17",
+      "person": "Vojtěch Kotecký",
+      "subject": "vojtech-kotecky",
+      "capacity": "expert",
+      "organization": "Centrum pro otázky životního prostředí UK",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zpravy-domov/prehrady-problem-sucha-nevyresi-dosly-nam-reky-nadeji-jsou-inovace-v-zemedelstvi_2608180828_elev",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/prehrady-problem-sucha-nevyresi-dosly-nam-reky-nadeji-jsou-inovace-v-zemedelstvi_2608180828_elev",
+      "quote": "Potřebujeme investovat nejenom do opatření, která budou přímo zadržovat vodu v krajině, ale také do inovací, které umožní, aby zemědělství mohlo uspět v globální konkurenci.",
+      "reason": "Kotecký řeší sucho, krajinu, infrastrukturu a zemědělské inovace. Nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto se příspěvek ve všech třech vysíláních vyjímá z kulturní osy i jejího jmenovatele pokrytí.",
+      "author": "Vojtěch Kotecký",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/koalice-proti-suchu-pomuze-s-koordinaci-opatreni-nemeli-bychom-se-ale",
+      "date": "2026-08-17",
+      "person": "Radim Tolasz",
+      "subject": "radim-tolasz",
+      "capacity": "expert",
+      "organization": "Český hydrometeorologický ústav",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "radim-tolasz-economic-insufficient-2026-08",
+      "source": "https://www.irozhlas.cz/zpravy-domov/tolasz-koalice-proti-suchu-pomuze-s-koordinaci-opatreni-nezamerujme-se-ale-jen_2608180010_elev",
+      "quote": "Zcela jistě ano a od toho ty strategie jsou.",
+      "reason": "Tolasz reaguje na otázku po rozpočtových škrtech a kontinuitě strategie. Ekonomická relevance je doložena, ale posudek zůstává bez čísla, protože neurčuje směr celkových výdajů, daní ani přerozdělování.",
+      "author": "Radim Tolasz",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/koalice-proti-suchu-pomuze-s-koordinaci-opatreni-nemeli-bychom-se-ale",
+      "date": "2026-08-17",
+      "person": "Radim Tolasz",
+      "subject": "radim-tolasz",
+      "capacity": "expert",
+      "organization": "Český hydrometeorologický ústav",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zpravy-domov/tolasz-koalice-proti-suchu-pomuze-s-koordinaci-opatreni-nezamerujme-se-ale-jen_2608180010_elev",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/tolasz-koalice-proti-suchu-pomuze-s-koordinaci-opatreni-nezamerujme-se-ale-jen_2608180010_elev",
+      "quote": "Přehrady nadlepšují průtoky v případě, že už sucho je, ale pro zadržování vody v krajině musíme dělat úplně jiné věci.",
+      "reason": "Tolasz řeší meteorologii, sucho, přehrady, hospodaření v krajině a adaptační strategii. Nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, proto se příspěvek ve všech třech vysíláních vyjímá z kulturní osy i jejího jmenovatele pokrytí.",
+      "author": "Radim Tolasz",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
+    }
+  ],
+  "credits": {
+    "https://www.irozhlas.cz/zpravy-domov/zemedelstvi-sucho-asociace-soukromeho-zemedelstvi-vlada-ministerstvo-zemedelstvi_2608181120_elev": {
+      "presenter": "Lukáš Matoška",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/17/plus.json",
+      "byline": [
+        "Lukáš Matoška",
+        "ntu"
+      ],
+      "bylineSource": "https://www.irozhlas.cz/zpravy-domov/zemedelstvi-sucho-asociace-soukromeho-zemedelstvi-vlada-ministerstvo-zemedelstvi_2608181120_elev"
+    },
+    "https://www.irozhlas.cz/zpravy-domov/prehrady-problem-sucha-nevyresi-dosly-nam-reky-nadeji-jsou-inovace-v-zemedelstvi_2608180828_elev": {
+      "presenter": "Petr Vizina",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/17/plus.json",
+      "byline": [
+        "Petr Vizina",
+        "ert"
+      ],
+      "bylineSource": "https://www.irozhlas.cz/zpravy-domov/prehrady-problem-sucha-nevyresi-dosly-nam-reky-nadeji-jsou-inovace-v-zemedelstvi_2608180828_elev"
+    },
+    "https://www.irozhlas.cz/zpravy-domov/tolasz-koalice-proti-suchu-pomuze-s-koordinaci-opatreni-nezamerujme-se-ale-jen_2608180010_elev": {
+      "presenter": "Vladimír Kroc",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/17/plus.json",
+      "byline": [
+        "Vladimír Kroc",
+        "krt"
+      ],
+      "bylineSource": "https://www.irozhlas.cz/zpravy-domov/tolasz-koalice-proti-suchu-pomuze-s-koordinaci-opatreni-nezamerujme-se-ale-jen_2608180010_elev"
+    }
+  },
+  "images": {
+    "vojtech-kotecky": {
+      "source": "https://commons.wikimedia.org/wiki/File:Vojt%C4%9Bch_Koteck%C3%BD_in_2016_(2).jpg",
+      "credit": "Chmee2",
+      "license": "CC BY 4.0",
+      "image": "/profily/vojtech-kotecky.jpg",
+      "retrievalSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Vojt%C4%9Bch_Koteck%C3%BD_in_2016_%282%29.jpg/960px-Vojt%C4%9Bch_Koteck%C3%BD_in_2016_%282%29.jpg",
+      "alt": "Vojtěch Kotecký v roce 2016"
+    },
+    "radim-tolasz": {
+      "source": "https://commons.wikimedia.org/wiki/File:Radim_Tolasz.jpg",
+      "credit": "Dr Petr Dvorak",
+      "license": "CC BY-SA 4.0",
+      "image": "/profily/radim-tolasz.jpg",
+      "retrievalSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Radim_Tolasz.jpg/960px-Radim_Tolasz.jpg",
+      "alt": "Radim Tolasz"
+    }
+  }
+}

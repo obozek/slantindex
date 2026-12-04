@@ -2,30 +2,33 @@ import affiliationFacts from "../../../data/research/guest-affiliations.json";
 import pictures from "../../../data/research/profile-images.json";
 import guestProfiles from "../../../data/research/public-guest-profiles.json";
 import institutionProfiles from "../../../data/research/institutions.json";
-import augustEighteenth from "../../../data/research/text-batches/2026-08-18.json";
 import {data} from "./data";
 import {dayPackets, pragueDay} from "./days";
 import {anchor, organizations} from "./broadcasts";
+import {batchItems, batchRecords} from "./text-batches";
 
-const profilePatches = new Map(augustEighteenth.guestProfilePatches.map(patch => [patch.id, patch]));
+type ProfilePatch = {id:string; description?:string; appearances?:unknown[]};
+const profilePatches = Map.groupBy(batchItems("guestProfilePatches") as ProfilePatch[], patch => patch.id);
 const editorialGuestProfiles = [
   ...guestProfiles.map(guest => {
-    const patch = profilePatches.get(guest.id);
-    return patch ? {...guest, description: patch.description,
-      appearances: [...guest.appearances, ...patch.appearances]} : guest;
+    const patches = profilePatches.get(guest.id) ?? [];
+    return patches.reduce((profile, patch) => ({...profile,
+      description: patch.description ?? profile.description,
+      appearances: [...profile.appearances, ...(patch.appearances ?? [])],
+    }), guest as unknown as {description:string; appearances:unknown[]});
   }),
-  ...augustEighteenth.guestProfiles,
+  ...batchItems("guestProfiles"),
 ] as unknown as typeof guestProfiles;
 const editorialInstitutionProfiles = [
   ...institutionProfiles,
-  ...augustEighteenth.institutions,
+  ...batchItems("institutions"),
 ] as unknown as typeof institutionProfiles;
 const editorialAffiliationFacts = [
   ...affiliationFacts,
-  ...augustEighteenth.affiliations,
+  ...batchItems("affiliations"),
 ] as unknown as typeof affiliationFacts;
 
-export const photos: Record<string, {source:string; credit:string; license:string; alt?:string; image?:string; original?:boolean; retrievalSource?:string}> = {...pictures, ...augustEighteenth.images};
+export const photos: Record<string, {source:string; credit:string; license:string; alt?:string; image?:string; original?:boolean; retrievalSource?:string}> = {...pictures, ...batchRecords("images")};
 type Appearance = (typeof editorialGuestProfiles)[number]["appearances"][number];
 const airings = dayPackets.flatMap(day => day.airings);
 const byRecording = Map.groupBy(airings, airing => airing.recording);

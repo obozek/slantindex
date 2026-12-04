@@ -3112,3 +3112,92 @@ class ResearchWindowTests(unittest.TestCase):
         self.assertEqual([credits[episode["creditSource"]]["presenter"]
                           for episode in episodes],
                          ["Lukáš Matoška", "Petr Vizina", "Vladimír Kroc"])
+
+    def test_august_seventeenth_profiles_scores_and_schedule_are_traceable(self):
+        source = ROOT / "data/research"
+        episodes = json.loads((source / "broadcasts" / "2026-08-17.json").read_text())
+        self.assertEqual([episode["show"] for episode in episodes], [
+            "Pro a proti", "Interview Plus", "Dvacet minut Radiožurnálu",
+        ])
+        self.assertEqual([[slot["id"] for slot in episode["slots"]]
+                          for episode in episodes], [
+            [21199561, 21199625, 21199645],
+            [21199573, 21199597, 21199649],
+            [21199604, 21199631, 21199657],
+        ])
+        self.assertEqual({item["name"] for item in episodes[0]["guestCredits"]},
+                         {"Martin Pýcha", "Jaroslav Šebek"})
+
+        batch = json.loads((source / "text-batches" / "2026-08-17.json").read_text())
+        assessments = {item["id"]: item for item in batch["assessments"]}
+        expected = {
+            "zemedelsky-svaz-cr-economic-2026-08":
+                ("zemedelsky-svaz-cr", "economic", 1,
+                 "Zemědělský svaz ČR", "scored"),
+            "asz-cr-economic-insufficient-2026-08":
+                ("asz-cr", "economic", None,
+                 "Asociace soukromého zemědělství ČR", "insufficient"),
+            "vojtech-kotecky-economic-2026-08":
+                ("vojtech-kotecky", "economic", 1, None, "scored"),
+            "radim-tolasz-economic-insufficient-2026-08":
+                ("radim-tolasz", "economic", None, None, "insufficient"),
+        }
+        for assessment_id, values in expected.items():
+            assessment = assessments[assessment_id]
+            self.assertEqual((assessment["subject"], assessment["axis"],
+                              assessment["score"], assessment["organization"],
+                              assessment["status"]), values)
+            self.assertEqual((assessment["decision"], assessment["publishable"]),
+                             ("approved", True))
+            digest = hashlib.sha256(json.dumps(
+                assessment["evidence"], ensure_ascii=False, sort_keys=True,
+                separators=(",", ":")).encode()).hexdigest()
+            self.assertEqual(assessment["evidenceHash"], digest)
+
+        decisions = batch["reviewedAppearances"]
+        self.assertEqual(len(decisions), 8)
+        self.assertEqual(sum(item["status"] == "excluded" for item in decisions), 4)
+        self.assertEqual(sum(item["status"] == "relevant" for item in decisions), 4)
+        self.assertEqual({item["assessment"] for item in decisions
+                          if item["status"] == "relevant"}, set(expected))
+        debate_decisions = [item for item in decisions
+                            if item["edition"] == episodes[0]["source"]]
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in debate_decisions}, {("equal-share", 2)})
+
+        profiles = {item["id"]: item for item in batch["guestProfiles"]}
+        self.assertEqual(set(profiles), {
+            "martin-pycha", "jaroslav-sebek-asz", "vojtech-kotecky", "radim-tolasz",
+        })
+        self.assertIn("institucionální ekonomické skóre +1",
+                      profiles["martin-pycha"]["appearances"][0]["economic"])
+        self.assertIn("nedostatek podkladů",
+                      profiles["jaroslav-sebek-asz"]["appearances"][0]["economic"])
+        self.assertIn("nepřenáší se na ČHMÚ",
+                      profiles["radim-tolasz"]["appearances"][0]["roleNote"])
+        self.assertIn("stejnojmenného historika",
+                      profiles["jaroslav-sebek-asz"]["portraitNote"]["text"])
+
+        images = batch["images"]
+        self.assertEqual((images["vojtech-kotecky"]["license"],
+                          images["radim-tolasz"]["license"]),
+                         ("CC BY 4.0", "CC BY-SA 4.0"))
+        for profile_id in ("vojtech-kotecky", "radim-tolasz"):
+            self.assertTrue((ROOT / "site/public" /
+                             images[profile_id]["image"].lstrip("/")).is_file())
+        self.assertNotIn("martin-pycha", images)
+        self.assertNotIn("jaroslav-sebek-asz", images)
+
+        institutions = {item["id"]: item for item in batch["institutions"]}
+        self.assertEqual(set(institutions), {
+            "zemedelsky-svaz-cr", "centrum-pro-otazky-zivotniho-prostredi-uk",
+        })
+        self.assertIn("Logo nezveřejňujeme",
+                      institutions["zemedelsky-svaz-cr"]["finding"])
+        self.assertIn("nepřenáší se na centrum",
+                      institutions["centrum-pro-otazky-zivotniho-prostredi-uk"]["finding"])
+
+        credits = batch["credits"]
+        self.assertEqual([credits[episode["creditSource"]]["presenter"]
+                          for episode in episodes],
+                         ["Lukáš Matoška", "Petr Vizina", "Vladimír Kroc"])

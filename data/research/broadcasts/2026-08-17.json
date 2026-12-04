@@ -1,0 +1,115 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-08-17",
+    "topic": "Dopady sucha na zemědělství a reakce vlády",
+    "source": "https://www.mujrozhlas.cz/pro-proti/zemedelci-sucho-chceme-uvolnit-vyjimky-financni-pomoc-rika-pycha-sebek-pomuze-pestra",
+    "organizations": [
+      "Zemědělský svaz ČR",
+      "Asociace soukromého zemědělství ČR"
+    ],
+    "creditSource": "https://www.irozhlas.cz/zpravy-domov/zemedelstvi-sucho-asociace-soukromeho-zemedelstvi-vlada-ministerstvo-zemedelstvi_2608181120_elev",
+    "guestCredits": [
+      {
+        "name": "Martin Pýcha",
+        "capacity": "předseda Zemědělského svazu ČR"
+      },
+      {
+        "name": "Jaroslav Šebek",
+        "capacity": "předseda Asociace soukromého zemědělství ČR"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21199561,
+        "start": "2026-08-17T09:35:40+02:00",
+        "end": "2026-08-17T10:00:00+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21199625,
+        "start": "2026-08-17T22:34:54+02:00",
+        "end": "2026-08-17T22:58:59+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21199645,
+        "start": "2026-08-18T03:33:47+02:00",
+        "end": "2026-08-18T03:57:52+02:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Interview Plus",
+    "date": "2026-08-17",
+    "topic": "Opatření proti suchu a inovace v zemědělství",
+    "source": "https://www.mujrozhlas.cz/interview-plus/prehrady-problem-sucha-nevyresi-dosly-nam-reky-nadeji-jsou-inovace-v-zemedelstvi",
+    "organizations": [
+      "Centrum pro otázky životního prostředí UK"
+    ],
+    "creditSource": "https://www.irozhlas.cz/zpravy-domov/prehrady-problem-sucha-nevyresi-dosly-nam-reky-nadeji-jsou-inovace-v-zemedelstvi_2608180828_elev",
+    "guestCredits": [
+      {
+        "name": "Vojtěch Kotecký",
+        "capacity": "výzkumný pracovník Centra pro otázky životního prostředí UK"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21199573,
+        "start": "2026-08-17T11:33:52+02:00",
+        "end": "2026-08-17T11:59:45+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21199597,
+        "start": "2026-08-17T15:33:33+02:00",
+        "end": "2026-08-17T15:59:26+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21199649,
+        "start": "2026-08-18T06:04:03+02:00",
+        "end": "2026-08-18T06:29:56+02:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Dvacet minut Radiožurnálu",
+    "date": "2026-08-17",
+    "topic": "Koordinace opatření proti suchu a dlouhodobá adaptační strategie",
+    "source": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/koalice-proti-suchu-pomuze-s-koordinaci-opatreni-nemeli-bychom-se-ale",
+    "organizations": [
+      "Český hydrometeorologický ústav"
+    ],
+    "creditSource": "https://www.irozhlas.cz/zpravy-domov/tolasz-koalice-proti-suchu-pomuze-s-koordinaci-opatreni-nezamerujme-se-ale-jen_2608180010_elev",
+    "guestCredits": [
+      {
+        "name": "Radim Tolasz",
+        "capacity": "vedoucí oddělení klimatické změny Českého hydrometeorologického ústavu"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21199604,
+        "start": "2026-08-17T17:06:56+02:00",
+        "end": "2026-08-17T17:29:38+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21199631,
+        "start": "2026-08-18T00:10:22+02:00",
+        "end": "2026-08-18T00:32:45+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21199657,
+        "start": "2026-08-18T04:05:23+02:00",
+        "end": "2026-08-18T04:27:46+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]

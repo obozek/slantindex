@@ -1,7 +1,7 @@
 ---
 import editions from "../../../data/research/text-edition-credits.json";
-import augustEighteenth from "../../../data/research/text-batches/2026-08-18.json";
 import {guestsBySlot, institutions} from "../lib/profiles";
+import {batchRecords} from "../lib/text-batches";
 interface Props {slot?: number; source?: string | null; linkInstitutions?: boolean}
 interface EditionCredits {
   presenter?: string;
@@ -15,7 +15,7 @@ interface EditionCredits {
   additionalGuests?: string[];
   simulcast?: {station: string; schedule: string; slotId: number};
 }
-const rolesBySource: Record<string, EditionCredits> = {...editions, ...augustEighteenth.credits};
+const rolesBySource: Record<string, EditionCredits> = {...editions, ...batchRecords("credits")};
 const roles = rolesBySource[Astro.props.source ?? ""];
 const credits = Astro.props.slot === undefined ? [] : guestsBySlot.get(Astro.props.slot) ?? [];
 const additionalGuests = roles?.additionalGuests ?? [];
