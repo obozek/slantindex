@@ -146,6 +146,23 @@ class ReleaseBoundaries(unittest.TestCase):
             self.assertNotIn(entity["name"], json.dumps(public, default=release.json_value))
             self.assertNotIn("osoba/person", public["views"])
 
+    def test_malformed_withdrawn_flag_cannot_skip_approval(self):
+        # Before: withdrawn="" skipped the approval check (SQL reads "" as withdrawn) while
+        # catalog() published the record (Python reads "" as not withdrawn).
+        policy = {key: "synthetic" for key in ("reference","controller","purpose","lawfulBasis","retention","reviewer")}
+        entity = dict(id="person", revision=1, type="person", name="SYNTHETIC-MALFORMED-MARKER", withdrawn="")
+        with closing(connect(":memory:")) as db:
+            for value in ("", [], {}, 0):
+                with self.assertRaisesRegex(ValueError, "withdrawn must be true or false"):
+                    import_pack(db, {"mode":"observed", "entity":[dict(entity, withdrawn=value)],
+                                     "privacyDecision":policy}, allow_identifiable=True)
+            # A database written before this check is refused at release time.
+            with db:
+                db.execute("INSERT INTO collection VALUES (1,'observed')")
+                db.execute("INSERT INTO editorial_record VALUES ('entity','person',1,?,'x')", (json.dumps(entity),))
+            with self.assertRaisesRegex(ValueError, "withdrawn must be true or false: entity/person"):
+                release.build(db, LAST, "observed", self.root)
+
     def test_deployment_rejects_stale_html_css_and_data(self):
         (self.root / "_astro").mkdir()
         (self.root / "overeni").mkdir()
