@@ -1,5 +1,6 @@
 import reviewed from "../../../data/research/reviewed-contributions.json";
 import {data} from "./data";
+import {mergeEditorialAssessments} from "./assessment-selection";
 import {batchItems} from "./text-batches";
 
 const editorialObserved = data.mode === "observed" && Object.keys(data.records.entity).length === 0;
@@ -13,7 +14,7 @@ const rawAssessments = Object.fromEntries(editorialReviews.assessments
   .map(review => [review.id, review]));
 
 export const publicAssessments = editorialObserved
-  ? {...rawAssessments, ...data.researchWindow?.assessments}
+  ? mergeEditorialAssessments(data.researchWindow?.assessments, rawAssessments)
   : (data.researchWindow?.assessments ?? {});
 
 export const publicDecisions = editorialObserved
