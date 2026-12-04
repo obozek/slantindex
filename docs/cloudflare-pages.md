@@ -27,7 +27,7 @@ Demo build command:
 python3 -m slantindex.release --mode demo && cd site && npm ci --no-audit --no-fund && SLANTINDEX_MODE=demo npm run build
 ```
 
-Set PUBLIC_CORRECTIONS_ENABLED=true in the observed project's production build environment and bind its private D1 database. Apply deploy/corrections.sql before activating intake. Inspect the build's commit and deployment state in the Pages project. Re-run the browser journeys on the canonical hostnames after publication:
+Guest cards from `data/research/public-guest-profiles.json` appear only when the build sets PUBLIC_CORRECTIONS_EMAIL or PUBLIC_CORRECTIONS_ENABLED=true. Set PUBLIC_CORRECTIONS_ENABLED=true in the observed project's production build environment and bind its private D1 database. Apply deploy/corrections.sql before activating intake. Inspect the build's commit and deployment state in the Pages project. Re-run the browser journeys on the canonical hostnames after publication:
 
 ```sh
 python scripts/browser_check.py site/dist --url https://slantindex-plus.pages.dev
