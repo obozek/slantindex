@@ -1,0 +1,332 @@
+{
+  "date": "2026-08-10",
+  "guestProfiles": [
+    {
+      "id": "irena-hulova",
+      "name": "Irena Hůlová",
+      "description": "Expertka na lidská práva působící v organizaci Lobbio. V Pro a proti podpořila dostupnost metod asistované reprodukce také ženám bez partnera.",
+      "portraitNote": {
+        "text": "Stránka vydání na mujRozhlas zveřejňuje společnou fotografii Ireny Hůlové a Hany Konečné s uvedením fotografky Kateřiny Cibulkové. Popisek však komolí příjmení druhé hostky a neuvádí licenci k dalšímu užití, proto fotografii nepřebíráme.",
+        "url": "https://www.mujrozhlas.cz/pro-proti/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-peci",
+        "label": "mujRozhlas – fotografie hostek a autorský údaj"
+      },
+      "appearances": [
+        {
+          "date": "2026-08-10",
+          "show": "Pro a proti",
+          "topic": "Přístup žen bez partnera k asistované reprodukci",
+          "url": "https://www.mujrozhlas.cz/pro-proti/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-peci",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-peci",
+          "institution": "lobbio",
+          "affiliationRole": "Expertka na lidská práva",
+          "roleNote": "ČRo uvádí Hůlovou jako expertku na lidská práva z Lobbio a oficiální web ji označuje za svou expertku. Publikovaný text ale nepřipisuje její odpověď organizaci jako schválené stanovisko. Kulturní posudek proto patří Hůlové osobně a nepřenáší se na Lobbio. Vydání mělo jednu premiéru a dvě textově jednoznačně spárované reprízy. Lucie Vopálenská byla moderátorka a spoluautorka textu, redakční zkratka ntu druhý autor; ani jedna není hostem.",
+          "professionalSource": {
+            "label": "Lobbio – tým a expertka Irena Hůlová",
+            "url": "https://www.lobbio.cz/o-nas/nase-uspechy/"
+          },
+          "economic": "Debata se týká přístupu k asistované reprodukci, rovnosti a právního rámce rodičovství. Hůlová v citovaném textu nenavrhuje změnu daní, celkových veřejných výdajů ani rozsahu přerozdělování, proto je její příspěvek na ekonomické ose mimo rozsah.",
+          "economicEvidence": {
+            "author": "Irena Hůlová",
+            "date": "2026-08-10",
+            "locator": "Odpověď na úvodní otázku k dostupnosti asistované reprodukce",
+            "quote": "Asistovaná reprodukce nebo její metody by měly být dostupné i ženám bez partnera.",
+            "url": "https://plus.rozhlas.cz/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-9635557"
+          },
+          "cultural": "Hůlová výslovně podporuje rozšíření přístupu k metodám asistované reprodukce na ženy bez partnera. Jde o rozšíření jednoho konkrétního práva a osobní volby, proto platí její schválené osobní kulturní skóre +1; nejde o skóre Lobbio.",
+          "culturalEvidence": {
+            "author": "Irena Hůlová",
+            "date": "2026-08-10",
+            "locator": "Odpověď na úvodní otázku k dostupnosti asistované reprodukce",
+            "quote": "Asistovaná reprodukce nebo její metody by měly být dostupné i ženám bez partnera.",
+            "url": "https://plus.rozhlas.cz/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-9635557"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hana-konecna",
+      "name": "Hana Konečná",
+      "description": "Psycholožka a docentka na Zdravotně sociální fakultě Jihočeské univerzity, která se zabývá etickými otázkami asistované reprodukce. V Pro a proti odmítla rozšíření asistované reprodukce z léčby neplodnosti na obecnou metodu tvorby rodiny.",
+      "portraitNote": {
+        "text": "Stránka vydání na mujRozhlas zveřejňuje společnou fotografii Ireny Hůlové a Hany Konečné s uvedením fotografky Kateřiny Cibulkové. Popisek uvádí chybné příjmení „Kopečná“ a neobsahuje licenci k dalšímu užití, proto fotografii nepřebíráme.",
+        "url": "https://www.mujrozhlas.cz/pro-proti/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-peci",
+        "label": "mujRozhlas – fotografie hostek a autorský údaj"
+      },
+      "appearances": [
+        {
+          "date": "2026-08-10",
+          "show": "Pro a proti",
+          "topic": "Přístup žen bez partnera k asistované reprodukci",
+          "url": "https://www.mujrozhlas.cz/pro-proti/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-peci",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-peci",
+          "institution": "eticka-komise-mzcr",
+          "affiliationRole": "ČRo ji k datu vysílání uvedl jako členku Etické komise Ministerstva zdravotnictví; veřejné úřední potvrzení obnoveného členství chybí",
+          "roleNote": "ČRo uvádí Konečnou jako psycholožku, českou zástupkyni ve Výboru pro bioetiku Rady Evropy a členku Etické komise Ministerstva zdravotnictví. Oficiální profil Jihočeské univerzity dokládá její akademickou funkci. Ministerstvo však veřejně oznámilo pozastavení činnosti komise od 1. února 2025 a dohledaný úřední podklad neprokazuje její nové složení k datu účasti; tuto příslušnost proto zveřejňujeme jako tvrzení ČRo s výhradou. Konečná nevystupuje jménem žádné z institucí, takže kulturní posudek patří jí osobně. Vydání mělo jednu premiéru a dvě reprízy. Lucie Vopálenská byla moderátorka a spoluautorka textu, redakční zkratka ntu druhý autor; ani jedna není hostem.",
+          "professionalSource": {
+            "label": "Jihočeská univerzita – profil Hany Konečné",
+            "url": "https://www.jcu.cz/cz/univerzita/lide/clovek?identita=Konecna_Hana_31833"
+          },
+          "economic": "Debata se týká účelu asistované reprodukce, práv dětí a rodičovství. Konečná v citovaném textu nenavrhuje změnu daní, celkových veřejných výdajů ani rozsahu přerozdělování, proto je její příspěvek na ekonomické ose mimo rozsah.",
+          "economicEvidence": {
+            "author": "Hana Konečná",
+            "date": "2026-08-10",
+            "locator": "Odpověď na úvodní otázku k rozšíření asistované reprodukce",
+            "quote": "Pokud přistoupíme na další rozšíření asistované reprodukce, mění se úplně rámec asistované reprodukce z léčby neplodnosti na metodu tvorby rodiny.",
+            "url": "https://plus.rozhlas.cz/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-9635557"
+          },
+          "cultural": "Konečná odmítá další rozšíření asistované reprodukce na ženy bez partnera a hájí její dosavadní rámec léčby neplodnosti párů. Jde o zachování jednoho konkrétního právního omezení, proto platí její schválené osobní kulturní skóre −1; nejde o skóre etické komise ani Jihočeské univerzity.",
+          "culturalEvidence": {
+            "author": "Hana Konečná",
+            "date": "2026-08-10",
+            "locator": "Odpověď na úvodní otázku k rozšíření asistované reprodukce",
+            "quote": "Já myslím, že zúžení debaty právě na singl ženy versus vdané ženy je neodpovědné, zjednodušující a zavádějící. Pokud přistoupíme na další rozšíření asistované reprodukce, mění se úplně rámec asistované reprodukce z léčby neplodnosti na metodu tvorby rodiny.",
+            "url": "https://plus.rozhlas.cz/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-9635557"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "lobbio",
+      "name": "Lobbio",
+      "kind": "Nezisková organizace",
+      "description": "Česká nezisková organizace zaměřená na ochranu veřejného zájmu, transparentnost rozhodování a prosazování systémových změn.",
+      "about": "https://www.lobbio.cz/o-nas/",
+      "finding": "Lobbio označuje Irenu Hůlovou za svou expertku a ČRo její příslušnost uvádí jako profesní kontext. Publikovaný text ale nedokládá schválené stanovisko organizace k asistované reprodukci; osobní skóre Hůlové se proto na Lobbio nepřenáší. Oficiální web používá vlastní logo, ale neuvádí licenci k jeho převzetí, proto logo nezveřejňujeme.",
+      "publication": "https://www.lobbio.cz/o-nas/nase-uspechy/",
+      "example": {
+        "date": "2026-08-10",
+        "show": "Pro a proti",
+        "topic": "Přístup žen bez partnera k asistované reprodukci",
+        "url": "https://www.mujrozhlas.cz/pro-proti/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-peci"
+      },
+      "logoRules": "https://www.lobbio.cz/o-nas/",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-08-10",
+          "reason": "Účast expertky se týká přístupu k asistované reprodukci a nedokládá návrh Lobbio měnit daně, celkové veřejné výdaje ani přerozdělování. Institucionální ekonomické skóre proto chybí.",
+          "document": "ČRo Plus, Pro a proti – debata o přístupu k IVF",
+          "url": "https://plus.rozhlas.cz/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-9635557"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-08-10",
+          "reason": "ČRo uvádí Hůlovou jako expertku z Lobbio, ale její přímou odpověď nepřipisuje organizaci jako schválené stanovisko. Kulturní skóre +1 patří Hůlové osobně, nikoli Lobbio.",
+          "document": "ČRo Plus, Pro a proti – debata o přístupu k IVF",
+          "url": "https://plus.rozhlas.cz/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-9635557"
+        }
+      ]
+    },
+    {
+      "id": "eticka-komise-mzcr",
+      "name": "Etická komise Ministerstva zdravotnictví",
+      "kind": "Poradní orgán Ministerstva zdravotnictví",
+      "description": "Poradní orgán Ministerstva zdravotnictví pro etické otázky ve zdravotnictví. Ministerstvo oznámilo pozastavení jeho činnosti od 1. února 2025 po skončení funkčních období členů.",
+      "about": "https://ppo.mzcr.cz/",
+      "finding": "ČRo 10. srpna 2026 představilo Hanu Konečnou jako členku komise. Veřejný portál ministerstva ale obsahuje oznámení o pozastavení činnosti od 1. února 2025 a dohledaný úřední podklad nepotvrzuje obnovené složení k datu vysílání. Příslušnost proto zůstává otevřeně nejistá. Konečná navíc nevystupovala jménem komise, takže její osobní skóre se na komisi nepřenáší. Samostatné logo komise ani oprávnění k převzetí vizuální identity ministerstva nebylo doloženo; logo nezveřejňujeme.",
+      "publication": "https://ppo.mzcr.cz/upload/files/oznameni-o-cinnosti-ek-mz-oznameni-67b83ad9bbd9d.pdf#page=1",
+      "example": {
+        "date": "2026-08-10",
+        "show": "Pro a proti",
+        "topic": "Přístup žen bez partnera k asistované reprodukci",
+        "url": "https://www.mujrozhlas.cz/pro-proti/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-peci"
+      },
+      "logoRules": "https://ppo.mzcr.cz/",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-08-10",
+          "reason": "Vydání nedokládá stanovisko komise k daním, celkovým veřejným výdajům ani přerozdělování; Konečná navíc nevystupuje jejím jménem. Institucionální ekonomické skóre proto chybí.",
+          "document": "ČRo Plus, Pro a proti – debata o přístupu k IVF",
+          "url": "https://plus.rozhlas.cz/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-9635557"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-08-10",
+          "reason": "Konečná vyjadřuje osobní odborný postoj a veřejný podklad neprokazuje její obnovené členství ani schválené stanovisko komise. Kulturní skóre −1 proto patří Konečné osobně, nikoli komisi.",
+          "document": "ČRo Plus, Pro a proti – debata o přístupu k IVF",
+          "url": "https://plus.rozhlas.cz/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-9635557"
+        }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "irena-hulova",
+      "institution": "lobbio",
+      "role": "Expertka na lidská práva",
+      "checked": "2026-12-04",
+      "source": "https://www.lobbio.cz/o-nas/nase-uspechy/",
+      "label": "Lobbio – expertka Irena Hůlová"
+    },
+    {
+      "guest": "hana-konecna",
+      "institution": "jihoceska-univerzita-v-ceskych-budejovicich",
+      "role": "Docentka Ústavu humanitních studií v pomáhajících profesích Zdravotně sociální fakulty",
+      "checked": "2026-12-04",
+      "source": "https://www.jcu.cz/cz/univerzita/lide/clovek?identita=Konecna_Hana_31833",
+      "label": "Jihočeská univerzita – profil Hany Konečné"
+    },
+    {
+      "guest": "hana-konecna",
+      "institution": "eticka-komise-mzcr",
+      "role": "ČRo ji 10. srpna 2026 uvedl jako členku; veřejné úřední potvrzení obnoveného členství chybí",
+      "checked": "2026-12-04",
+      "source": "https://plus.rozhlas.cz/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-9635557",
+      "label": "ČRo Plus – uvedení hostky a nejistá příslušnost"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "irena-hulova-cultural-2026-08",
+      "subject": "irena-hulova",
+      "organization": null,
+      "axis": "cultural",
+      "score": 1,
+      "since": "2026-08-10",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "46016cc",
+      "reviewedAt": "2026-12-04",
+      "reason": "Hůlová výslovně podporuje dostupnost metod asistované reprodukce také ženám bez partnera. Rozšiřuje tím osobní volbu a rovný přístup v jedné konkrétní oblasti, což odpovídá kulturnímu skóre +1.",
+      "counterevidence": "Výrok se omezuje na jedinou oblast reprodukční péče a nedokládá obecnější program rozšiřování práv ve více oblastech, proto nestačí na +2. Jde o osobní vyjádření Hůlové, nikoli automaticky stanovisko Lobbio.",
+      "evidence": {
+        "author": "Irena Hůlová",
+        "date": "2026-08-10",
+        "url": "https://plus.rozhlas.cz/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-9635557",
+        "quote": "Asistovaná reprodukce nebo její metody by měly být dostupné i ženám bez partnera.",
+        "locator": "Odpověď na úvodní otázku k dostupnosti asistované reprodukce"
+      },
+      "evidenceHash": "a9d34b302679064482f71781632b10241e017171aeb6dd21769c67036beffde9"
+    },
+    {
+      "id": "hana-konecna-cultural-2026-08",
+      "subject": "hana-konecna",
+      "organization": null,
+      "axis": "cultural",
+      "score": -1,
+      "since": "2026-08-10",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "46016cc",
+      "reviewedAt": "2026-12-04",
+      "reason": "Konečná odmítá další rozšíření asistované reprodukce z léčby neplodnosti párů na obecnou metodu tvorby rodiny. Hájí tím zachování jednoho konkrétního právního omezení přístupu, což odpovídá kulturnímu skóre −1.",
+      "counterevidence": "Konečná v debatě nerozvíjí široký program omezování osobní volby a její námitka se týká účelu asistované reprodukce, dárcovství a práv dítěte. Podklad proto nestačí na −2. Jde o její osobní odborný postoj, nikoli doložené stanovisko etické komise nebo Jihočeské univerzity.",
+      "evidence": {
+        "author": "Hana Konečná",
+        "date": "2026-08-10",
+        "url": "https://plus.rozhlas.cz/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-9635557",
+        "quote": "Já myslím, že zúžení debaty právě na singl ženy versus vdané ženy je neodpovědné, zjednodušující a zavádějící. Pokud přistoupíme na další rozšíření asistované reprodukce, mění se úplně rámec asistované reprodukce z léčby neplodnosti na metodu tvorby rodiny.",
+        "locator": "Odpověď na úvodní otázku k rozšíření asistované reprodukce"
+      },
+      "evidenceHash": "7af6aafdf1fab9a93f62fa0baad17e7251393d0810d3852e973771829d24d8ce"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-peci",
+      "date": "2026-08-10",
+      "person": "Irena Hůlová",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "source": "https://plus.rozhlas.cz/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-9635557",
+      "scopeSource": "https://plus.rozhlas.cz/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-9635557",
+      "quote": "Asistovaná reprodukce nebo její metody by měly být dostupné i ženám bez partnera.",
+      "reason": "Hůlová řeší přístup k asistované reprodukci a rovná práva, nikoli daně, celkové veřejné výdaje nebo přerozdělování. Její rovný podíl v premiéře a dvou reprízách se proto vyjímá z ekonomické osy i jejího jmenovatele pokrytí.",
+      "author": "Irena Hůlová",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "46016cc",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-peci",
+      "date": "2026-08-10",
+      "person": "Irena Hůlová",
+      "subject": "irena-hulova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "irena-hulova-cultural-2026-08",
+      "source": "https://plus.rozhlas.cz/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-9635557",
+      "quote": "Asistovaná reprodukce nebo její metody by měly být dostupné i ženám bez partnera.",
+      "reason": "Hůlová osobně podporuje rozšíření přístupu k asistované reprodukci. Na její rovný podíl v premiéře a dvou reprízách se použije osobní kulturní posudek +1, nikoli skóre Lobbio.",
+      "author": "Irena Hůlová",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "46016cc",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-peci",
+      "date": "2026-08-10",
+      "person": "Hana Konečná",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "source": "https://plus.rozhlas.cz/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-9635557",
+      "scopeSource": "https://plus.rozhlas.cz/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-9635557",
+      "quote": "Pokud přistoupíme na další rozšíření asistované reprodukce, mění se úplně rámec asistované reprodukce z léčby neplodnosti na metodu tvorby rodiny.",
+      "reason": "Konečná řeší účel asistované reprodukce, rodičovství a práva dítěte, nikoli daně, celkové veřejné výdaje nebo přerozdělování. Její rovný podíl v premiéře a dvou reprízách se proto vyjímá z ekonomické osy i jejího jmenovatele pokrytí.",
+      "author": "Hana Konečná",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "46016cc",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-peci",
+      "date": "2026-08-10",
+      "person": "Hana Konečná",
+      "subject": "hana-konecna",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "hana-konecna-cultural-2026-08",
+      "source": "https://plus.rozhlas.cz/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-9635557",
+      "quote": "Pokud přistoupíme na další rozšíření asistované reprodukce, mění se úplně rámec asistované reprodukce z léčby neplodnosti na metodu tvorby rodiny.",
+      "reason": "Konečná osobně odmítá rozšíření přístupu k asistované reprodukci mimo léčbu neplodnosti párů. Na její rovný podíl v premiéře a dvou reprízách se použije osobní kulturní posudek −1, nikoli skóre etické komise nebo Jihočeské univerzity.",
+      "author": "Hana Konečná",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "46016cc",
+      "origin": "automated"
+    }
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-9635557": {
+      "presenter": "Lucie Vopálenská",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/10/plus.json",
+      "byline": [
+        "Lucie Vopálenská",
+        "ntu"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-9635557"
+    }
+  }
+}

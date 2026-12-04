@@ -1,0 +1,43 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-08-10",
+    "topic": "Přístup žen bez partnera k asistované reprodukci",
+    "source": "https://www.mujrozhlas.cz/pro-proti/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-peci",
+    "organizations": [
+      "Lobbio",
+      "Etická komise Ministerstva zdravotnictví"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/ivf-pro-zeny-bez-partnera-ma-byt-lecba-paru-rika-eticka-expertka-proc-ne-kdyz-9635557",
+    "guestCredits": [
+      {
+        "name": "Irena Hůlová",
+        "capacity": "expertka na lidská práva z Lobbio"
+      },
+      {
+        "name": "Hana Konečná",
+        "capacity": "psycholožka, česká zástupkyně ve Výboru pro bioetiku Rady Evropy a členka Etické komise Ministerstva zdravotnictví"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21198821,
+        "start": "2026-08-10T09:36:01+02:00",
+        "end": "2026-08-10T10:00:00+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21198885,
+        "start": "2026-08-10T22:33:32+02:00",
+        "end": "2026-08-10T22:57:31+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21198905,
+        "start": "2026-08-11T03:33:46+02:00",
+        "end": "2026-08-11T03:57:45+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]
