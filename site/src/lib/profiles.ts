@@ -92,10 +92,12 @@ const publicInstitutionProfiles = data.mode === "observed" && !namedRelease
   : data.institutions;
 const curated = new Map(publicInstitutionProfiles.map(profile => [profile.name, profile]));
 const broadcasts = new Map(organizations.map(org => [org.name, org]));
+const namedInstitutions = new Map(Object.values(data.records.entity)
+  .filter(entity => entity.type !== "person").map(entity => [entity.name, entity.id]));
 const names = new Set([...curated.keys(), ...broadcasts.keys()]);
 export const institutions = Array.from(names, name => {
   const profile = curated.get(name);
-  return {id:profile?.id ?? anchor(name), name, profile, broadcasts:broadcasts.get(name)};
+  return {id:namedInstitutions.get(name) ?? profile?.id ?? anchor(name), name, profile, broadcasts:broadcasts.get(name)};
 }).sort((a,b) => a.name.localeCompare(b.name, "cs"));
 if (new Set(institutions.map(item => item.id)).size !== institutions.length) {
   throw new Error("Two institutions share a profile URL");

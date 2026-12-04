@@ -217,7 +217,21 @@ def main():
                         paq.get_by_role("link", name="Ekonomická osa · +1", exact=True).click()
                         source = assessments["paq-research-economic-2025"]["evidence"]["url"]
                         expect(page.locator("main a[href=" + repr(source) + "]")).to_be_visible()
+                    if "alarm-cultural-2026-11" in assessments:
+                        assessment = 'a[href="/posudek/alarm-cultural-2026-11/"]'
+                        for path, container in (
+                            ("/instituce/", "li#alarm"),
+                            ("/instituce/alarm/", "main"),
+                            ("/porady/#org-alarm", "#org-alarm"),
+                        ):
+                            assert page.goto(base + path).ok
+                            expect(page.locator(container).locator(assessment)).to_have_text(
+                                "Kulturní osa · nedostatek podkladů")
+                            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
                 assert page.goto(base + "/hoste/").ok
+                personal = page.locator('#guest-list a[href="/posudek/apolena-rychlikova-economic-2026/"]')
+                if "apolena-rychlikova-economic-2026" in (data.get("researchWindow") or {}).get("assessments", {}):
+                    expect(personal).to_have_text("Ekonomická osa · +1")
                 if page.locator('a[href="/hoste/pavel-vana/"]').count():
                     query = page.get_by_role("searchbox", name="Vyhledat hosta")
                     query.fill("vana   pavel")

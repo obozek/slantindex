@@ -2,17 +2,19 @@
 import Dial from "./Dial.astro";
 import {axes, axisName, signed, statuses} from "../lib/data";
 import {institutionAssessment} from "../lib/institutions";
-interface Props {id: string; subject?: string | null}
-const {id, subject = id} = Astro.props;
+interface Props {id: string; subject?: string; textOnly?: boolean}
+const {id, subject = id, textOnly = false} = Astro.props;
 ---
-<div class="marks">{axes.map(axis => {
-  const result = subject ? institutionAssessment(subject, axis) : undefined;
+<div class:list={["marks", {"text-only": textOnly}]}>{axes.map(axis => {
+  const result = institutionAssessment(subject, axis);
   const value = result?.[1].score ?? null;
+  const label = result ? (value === null ? statuses[result[1].status] : signed(value)) : statuses.awaiting;
   return <div class="mark-axis">
-    <Dial compact axis={axis} value={value} id={"scale-"+id+"-"+axis}/>
-    <small>{axisName[axis]}<br/>{result ? <a href={"/posudek/"+result[0]+"/"}>{value === null ? statuses[result[1].status] : signed(value)}</a> : "Bez skóre"}</small>
+    {!textOnly && <Dial compact axis={axis} value={value} id={"scale-"+id+"-"+axis}/>}
+    <small>{result ? <a href={"/posudek/"+result[0]+"/"}>{axisName[axis]} · {label}</a> : <>{axisName[axis]} · {label}</>}</small>
   </div>;
 })}</div>
 <style>
-.marks,.mark-axis{display:flex;align-items:center;gap:.55rem}.marks{gap:clamp(.7rem,3vw,2.5rem)}small{color:var(--muted);line-height:1.3;font-size:.72rem}.mark-axis{white-space:nowrap}
+.marks,.mark-axis{display:flex;align-items:center;gap:.55rem}.marks{flex-wrap:wrap;gap:.55rem clamp(.7rem,3vw,2.5rem)}small{color:var(--muted);line-height:1.4;font-size:.8rem}
+.text-only{margin-bottom:.55rem}.marks a{display:inline;min-height:0;padding:0;text-decoration:underline;text-underline-offset:.16em}
 </style>

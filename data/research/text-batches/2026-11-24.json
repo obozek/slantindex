@@ -1,0 +1,149 @@
+{
+  "date": "2026-11-24",
+  "guestProfiles": [
+    {
+      "id": "karel-vesely",
+      "name": "Karel Veselý",
+      "description": "Kulturní publicista a spisovatel. V Alarmu působí od září 2023 a píše zejména o hudbě a popkultuře.",
+      "portraitNote": {
+        "text": "Profil redakce obsahuje portrét. Oprávnění k převzetí se nepodařilo doložit.",
+        "url": "https://denikalarm.cz/bio/karel-vesely/",
+        "label": "Profil Karla Veselého na Alarmu"
+      },
+      "appearances": [
+        {
+          "date": "2026-11-24",
+          "show": "Vinohradská 12",
+          "topic": "Publikum současného českého rapu",
+          "url": "https://www.irozhlas.cz/kultura/hudba/outsider-kteremu-nikdo-neveril-jak-chebsky-rapper-ptk-zvladl-za-den-vyprodat-tri_2611240600_nob",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/d0ade471-113f-3927-a955-a51b6dd8a3d8",
+          "institution": "alarm",
+          "affiliationRole": "Kulturní redaktor",
+          "roleNote": "ČRo uvádí jako hosta Karla Veselého a jako moderátora Matěje Skalického. Tea Veseláková je uvedena u textového zpracování. Rapper PTK je tématem rozhovoru. Funkce u Alarmu je profesní vazba. Veselý v rozhovoru analyzuje hudbu jako publicista a nedokládá stanovisko redakce. Program uvádí jeden termín bez příznaku reprízy a dvě reprízy.",
+          "professionalSource": {
+            "label": "Deník Alarm – autorský profil",
+            "url": "https://denikalarm.cz/bio/karel-vesely/"
+          },
+          "economic": "V tomto vydání je příspěvek mimo rozsah ekonomické osy. Rozhovor rozebírá úspěch a publikum rappera i důraz jeho tvorby na peníze a individuální úspěch. Neobsahuje doporučení k celkové daňové zátěži, veřejným výdajům ani přerozdělování.",
+          "cultural": "V tomto vydání je příspěvek mimo rozsah kulturní osy. Rozhovor rozebírá současný rap, jeho publikum a hodnoty obsažené v písních. Neobsahuje návrh změny práv, osobních svobod ani závazných společenských pravidel."
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "alarm",
+      "name": "Alarm",
+      "kind": "Nezávislé online médium",
+      "description": "Český online deník vydávaný zapsaným ústavem Deník Alarm. Vydává komentáře, rozhovory, analýzy a reportáže o společnosti, politice a kultuře.",
+      "about": "https://denikalarm.cz/o-nas/",
+      "finding": "Redakce uvádí Karla Veselého jako kulturního publicistu. ČRo jeho roli uvádí ve vydání o českém rapu. Web deníku zobrazuje oficiální logo, oprávnění k jeho převzetí se nepodařilo doložit.",
+      "publication": "https://denikalarm.cz/bio/karel-vesely/",
+      "example": {
+        "date": "2026-11-24",
+        "show": "Vinohradská 12",
+        "topic": "Publikum současného českého rapu",
+        "url": "https://www.irozhlas.cz/kultura/hudba/outsider-kteremu-nikdo-neveril-jak-chebsky-rapper-ptk-zvladl-za-den-vyprodat-tri_2611240600_nob"
+      },
+      "logoRules": "https://denikalarm.cz/o-nas/"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "alarm-economic-2026-11",
+      "subject": "alarm",
+      "organization": "Alarm",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-11-24",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "aff0511",
+      "reviewedAt": "2026-12-04",
+      "reason": "Redakční text o osamostatnění popisuje financování vlastního deníku. Ani hodnoty solidarity a rovnosti ve veřejném představení Alarmu neurčují, zda redakce navrhuje zvýšit, snížit nebo zachovat celkovou daňovou zátěž či rozsah přerozdělování.",
+      "counterevidence": "Redakce se zabývá nerovností a veřejnými službami. Samotná volba témat a zveřejnění názorů jednotlivých autorů k určení institucionálního skóre nestačí.",
+      "evidence": {
+        "author": "Redakce Deníku Alarm (red)",
+        "date": "2022-01-28",
+        "url": "https://denikalarm.cz/2022/01/s-novym-rokem-vznikl-denik-alarm-co-to-znamena-pro-nase-pravidelne-darce/",
+        "quote": "Většinu vybraných peněz vkládáme do platů redaktorů",
+        "locator": "Mění se využití darů se vznikem nové organizace?"
+      },
+      "evidenceHash": "a6d4ee3f4a0c606b264103c17b6262c5ffe8697c08d53b8d419ac8b326c178d0"
+    },
+    {
+      "id": "alarm-cultural-2026-11",
+      "subject": "alarm",
+      "organization": "Alarm",
+      "axis": "cultural",
+      "score": null,
+      "since": "2026-11-24",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "aff0511",
+      "reviewedAt": "2026-12-04",
+      "reason": "Etický kodex dokládá antidiskriminační pravidla redakce. Jan Bělíček a Pavel Šplíchal ve vlastním textu výslovně řeší zrovnoprávnění manželství. Pro číselné skóre chybí dostatečný doklad, jakou konkrétní změnu práv nebo pravidel Alarm jako instituce zastával v době vydání ČRo.",
+      "counterevidence": "Úvod rozhovoru naznačuje podporu rovného manželství. Pro časovou platnost a institucionální autorství takového návrhu v listopadu 2026 nemáme dostatečnou oporu.",
+      "evidence": {
+        "author": "Jan Bělíček a Pavel Šplíchal",
+        "date": "2022-07-16",
+        "url": "https://denikalarm.cz/2022/07/ceska-cesta-k-ultrakonzervativni-internacionale-o-antigenderove-ideologii-s-politolozkou-svatonovou/",
+        "quote": "proč už dávno není zrovnoprávněno manželství stejnopohlavních párů",
+        "locator": "Úvod k rozhovoru s Evou Svatoňovou"
+      },
+      "evidenceHash": "fd6c3a0436256265b0f313b798b50898f8d550038a5015d7b8fea292119468ce"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/d0ade471-113f-3927-a955-a51b6dd8a3d8",
+      "date": "2026-11-24",
+      "person": "Karel Veselý",
+      "subject": "karel-vesely",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/kultura/hudba/outsider-kteremu-nikdo-neveril-jak-chebsky-rapper-ptk-zvladl-za-den-vyprodat-tri_2611240600_nob",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/24/plus.json",
+      "quote": "že člověk zbohatne skrz rap",
+      "reason": "Veselý interpretuje motiv bohatství a způsob, jakým PTK oslovuje publikum. Nedoporučuje měnit daně, celkový rozsah veřejných výdajů ani přerozdělování.",
+      "author": "Karel Veselý",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/d0ade471-113f-3927-a955-a51b6dd8a3d8",
+      "date": "2026-11-24",
+      "person": "Karel Veselý",
+      "subject": "karel-vesely",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/kultura/hudba/outsider-kteremu-nikdo-neveril-jak-chebsky-rapper-ptk-zvladl-za-den-vyprodat-tri_2611240600_nob",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/24/plus.json",
+      "quote": "Naučil jsem se morálně nehodnotit rap nebo hudebníky.",
+      "reason": "Rozhovor se věnuje hudebnímu žánru, publiku a hodnotám v rapových textech. Téma se nepromítá do návrhu změnit práva, osobní volbu ani závazná společenská pravidla.",
+      "author": "Karel Veselý",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    }
+  ]
+}

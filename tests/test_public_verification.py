@@ -55,16 +55,23 @@ class PublicVerificationTests(unittest.TestCase):
         self.assertEqual((kdu["status"], kdu["score"]), ("scored", -1))
         ods = next(d for d in data["researchWindow"]["decisions"] if d["person"] == "Renáta Zajíčková")
         self.assertEqual((ods["creditMethod"], ods["participantCount"]), ("equal-share", 2))
-        self.assertEqual(axes["cultural"]["time"]["excluded"], 1070.5 * 60)
-        self.assertEqual(axes["economic"]["time"]["excluded"], 718 * 60)
+        # Add the existing programme weights of the three PTK debate terms on both axes.
+        vesely = [d for d in data["researchWindow"]["decisions"] if d["person"] == "Karel Veselý"]
+        self.assertEqual({(d["axis"], d["status"], tuple(d["slots"])) for d in vesely}, {
+            ("economic", "excluded", (21383613, 21383663, 21383683)),
+            ("cultural", "excluded", (21383613, 21383663, 21383683)),
+        })
+        edition_weight = (20 + 25 + 24) * 60
+        self.assertEqual(axes["cultural"]["time"]["excluded"], 1070.5 * 60 + edition_weight)
+        self.assertEqual(axes["economic"]["time"]["excluded"], 718 * 60 + edition_weight)
         self.assertAlmostEqual(data["researchWindow"]["approved"]["economic"]["coverage"],
-                               0.06604155461043246)
+                               794 * 60 / (721364 - edition_weight))
         self.assertAlmostEqual(data["researchWindow"]["approved"]["cultural"]["coverage"],
-                               0.045029091106433175)
+                               525.5 * 60 / (700214 - edition_weight))
         self.assertAlmostEqual(data["researchWindow"]["approved"]["economic"]["missingMinutes"],
-                               6419.64)
+                               6419.64 - 0.6 * edition_weight / 60)
         self.assertAlmostEqual(data["researchWindow"]["approved"]["cultural"]["missingMinutes"],
-                               6476.64)
+                               6476.64 - 0.6 * edition_weight / 60)
         self.assertEqual(axes["economic"]["time"]["missing"]["insufficient"], 137 * 60)
         verify(data)
         referendum_decisions = [d for d in data["researchWindow"]["decisions"]

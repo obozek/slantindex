@@ -45,7 +45,7 @@ const examples = data.institutions.map(profile => profile.example)
     <strong><time datetime={view.first}>{dateText(view.first)}</time> – <time datetime={data.last}>{dateText(data.last)}</time></strong></p>
   {audit ? <><dl class="coverage-overview">
     <div><dt>Termíny v programu</dt><dd><a href="/archiv/">{number(data.slots)}</a></dd></div>
-    <div><dt>Termíny s nahrávkou</dt><dd><a href="/porady/">{number(slotCount(data.broadcasts))}</a></dd></div>
+    <div><dt>Termíny s dohledaným dílem</dt><dd><a href="/archiv/#porady">{number(slotCount(data.broadcasts))}</a></dd></div>
     <div><dt>Různí externí účastníci</dt><dd><a href="/overeni/">{number(audit.guests)}</a></dd></div>
     <div><dt>Odhad přidělených minut</dt><dd><a href="/minuty/">{number(audit.minutes)}</a></dd></div>
   </dl><p><a href="/overeni/">Jak ověřit výsledky ↗</a> · Získaný program za {data.recovered} z {data.days.length} dní.</p></>

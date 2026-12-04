@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-03",
+  "guestProfiles": [
+    {
+      "id": "ivana-singr-trummova",
+      "name": "Ivana Singr Trummová",
+      "description": "Výzkumnice v kryptografii a vyučující na Fakultě informačních technologií ČVUT. Zkoumá zejména lidské faktory v kryptografii a zavádění postkvantové kryptografie.",
+      "portraitNote": {
+        "text": "Autorský web obsahuje ověřitelný portrét. Oprávnění k převzetí se nepodařilo doložit.",
+        "url": "https://ivanatrummova.cz/",
+        "label": "Autorský profil a portrét"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-03",
+          "show": "Vinohradská 12",
+          "topic": "Kryptografie a tvrzení o prolomení šifrování",
+          "url": "https://www.mujrozhlas.cz/vinohradska-12/titulky-me-vyplasily-ale-anthropic-sifrovani-jeste-neprolomil-uklidnuje-expertka-na",
+          "institution": "fit-cvut",
+          "affiliationRole": "Výzkumnice v kryptografii",
+          "roleNote": "Program ČRo uvádí jako hostku Ivanu Singr Trummovou z FIT ČVUT a jako moderátora Matěje Skalického. Jde o odborné vystoupení, příslušnost k fakultě popisuje pracoviště. Program 3. prosince uvádí jeden termín bez příznaku reprízy a jednu reprízu.",
+          "professionalSource": {
+            "label": "FIT ČVUT – profil Ivany Singr",
+            "url": "https://fit.cvut.cz/cs/fakulta/lide/18779-ivana-trummova"
+          },
+          "economic": "Text vydání se věnuje zabezpečení dat a možnostem umělé inteligence v kryptografii. Příspěvek je na ekonomické ose mimo rozsah.",
+          "cultural": "Text vydání rozebírá technickou ochranu dat. Příspěvek je na kulturní ose mimo rozsah."
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "fit-cvut",
+      "name": "Fakulta informačních technologií ČVUT",
+      "kind": "Fakulta vysoké školy",
+      "description": "Fakulta Českého vysokého učení technického v Praze se zaměřuje na výuku a výzkum v informatice, včetně informační bezpečnosti.",
+      "about": "https://fit.cvut.cz/cs/fakulta",
+      "finding": "Fakultní profil a popis pořadu ČRo dokládají pracoviště Ivany Singr Trummové. Číselné skóre fakulty by vyžadovalo doložené stanovisko této fakulty na konkrétní ose.",
+      "publication": "https://fit.cvut.cz/cs/fakulta/lide/18779-ivana-trummova",
+      "example": {
+        "date": "2026-12-03",
+        "show": "Vinohradská 12",
+        "topic": "Kryptografie a tvrzení o prolomení šifrování",
+        "url": "https://www.mujrozhlas.cz/vinohradska-12/titulky-me-vyplasily-ale-anthropic-sifrovani-jeste-neprolomil-uklidnuje-expertka-na"
+      },
+      "logoRules": "https://fit.cvut.cz/cs/media-a-pr/corporate-identity",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-03",
+          "reason": "V tomto vydání hostka vysvětluje technické otázky zabezpečení. Zdroj nedokládá stanovisko fakulty k celkovým daním nebo přerozdělování.",
+          "document": "ČRo – Vinohradská 12",
+          "url": "https://www.mujrozhlas.cz/vinohradska-12/titulky-me-vyplasily-ale-anthropic-sifrovani-jeste-neprolomil-uklidnuje-expertka-na"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-03",
+          "reason": "Odborný rozhovor o šifrování nedokládá stanovisko fakulty ke změně práv či závazných společenských pravidel.",
+          "document": "ČRo – Vinohradská 12",
+          "url": "https://www.mujrozhlas.cz/vinohradska-12/titulky-me-vyplasily-ale-anthropic-sifrovani-jeste-neprolomil-uklidnuje-expertka-na"
+        }
+      ]
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/vinohradska-12/titulky-me-vyplasily-ale-anthropic-sifrovani-jeste-neprolomil-uklidnuje-expertka-na",
+      "date": "2026-12-03",
+      "person": "Ivana Singr Trummová",
+      "subject": "ivana-singr-trummova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.mujrozhlas.cz/vinohradska-12/titulky-me-vyplasily-ale-anthropic-sifrovani-jeste-neprolomil-uklidnuje-expertka-na",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/03/plus.json",
+      "quote": "Dotěrná AI a slabiny v zabezpečení.",
+      "reason": "Anotace vymezuje technický rozhovor o kryptografii a zabezpečení dat, bez tématu celkových daní, veřejných výdajů nebo přerozdělování.",
+      "author": "Matěj Skalický, Český rozhlas",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/vinohradska-12/titulky-me-vyplasily-ale-anthropic-sifrovani-jeste-neprolomil-uklidnuje-expertka-na",
+      "date": "2026-12-03",
+      "person": "Ivana Singr Trummová",
+      "subject": "ivana-singr-trummova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.mujrozhlas.cz/vinohradska-12/titulky-me-vyplasily-ale-anthropic-sifrovani-jeste-neprolomil-uklidnuje-expertka-na",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/03/plus.json",
+      "quote": "Jsou naše data v ohrožení? Jak je lépe chránit?",
+      "reason": "Anotace vymezuje technické otázky ochrany dat a možností AI, bez návrhů na změnu práv nebo závazných společenských pravidel.",
+      "author": "Matěj Skalický, Český rozhlas",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    }
+  ]
+}

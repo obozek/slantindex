@@ -1,0 +1,15 @@
+[
+  {
+    "show": "Vinohradská 12",
+    "date": "2026-12-03",
+    "topic": "Kryptografie a tvrzení o prolomení šifrování",
+    "source": "https://www.mujrozhlas.cz/vinohradska-12/titulky-me-vyplasily-ale-anthropic-sifrovani-jeste-neprolomil-uklidnuje-expertka-na",
+    "creditSource": "https://www.mujrozhlas.cz/vinohradska-12/titulky-me-vyplasily-ale-anthropic-sifrovani-jeste-neprolomil-uklidnuje-expertka-na",
+    "guestCredits": [{"name": "Ivana Singr Trummová", "capacity": "Odbornice na kryptografii z FIT ČVUT"}],
+    "organizations": ["Fakulta informačních technologií ČVUT"],
+    "slots": [
+      {"id": 21440864, "start": "2026-12-03T10:10:00+01:00", "end": "2026-12-03T10:30:00+01:00", "repeat": false},
+      {"id": 21440914, "start": "2026-12-03T19:05:00+01:00", "end": "2026-12-03T19:30:00+01:00", "repeat": true}
+    ]
+  }
+]

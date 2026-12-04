@@ -94,4 +94,13 @@ python3 -m slantindex.schedule_evidence "$SAVED_DAYS" --from 2026-10-29 --to 202
 cmp /tmp/schedule-evidence.csv data/research/schedules/2026-11-27.csv
 ```
 
+To scan the programme for explicit guest cues and possible repeat matches, use the same saved responses:
+
+```sh
+python3 -m slantindex.programme_candidates --from 2026-11-04 --to 2026-12-03 \
+  --schedule-dir "$SAVED_DAYS" --out /tmp/plus-programme-candidates.json
+```
+
+Omit `--schedule-dir` to read the live text programme. The output contains programme row IDs and source links. Guest cues and repeat suggestions still require editorial verification.
+
 The browser journeys open each curated institution from the directory, check both axes and follow the primary evidence. When public guest cards are present, they check the guest portrait, both axes, the linked institution and viewport width.
