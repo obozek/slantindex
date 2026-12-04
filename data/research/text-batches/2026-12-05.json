@@ -1,0 +1,413 @@
+{
+  "date": "2026-12-05",
+  "guestProfiles": [
+    {
+      "id": "jiri-ludvik",
+      "name": "Jiří Ludvík",
+      "description": "Prezident Hudebního festivalu Znojmo. V Chybě systému zastupoval festival v debatě o veřejné podpoře kultury a svobodě umělecké tvorby.",
+      "portraitNote": {
+        "text": "ČRo u vydání publikuje ověřitelnou fotografii s kreditem Vít Šimánek / Koláž Český rozhlas, ale licenci k jejímu převzetí neuvádí. Fotografii proto nekopírujeme.",
+        "url": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060",
+        "label": "ČRo Plus – fotografie a obrazový kredit vydání"
+      },
+      "appearances": [
+        {
+          "date": "2026-11-27",
+          "show": "Chyba systému",
+          "topic": "Státní kulturní politika a podmínky grantů",
+          "url": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060",
+          "institution": "hudebni-festival-znojmo",
+          "affiliationRole": "Prezident festivalu",
+          "roleNote": "ČRo Jiřího Ludvíka výslovně uvádí jako prezidenta Hudebního festivalu Znojmo; v debatě mluví o podmínkách kulturních grantů z této zastupující pozice. Apolena Rychlíková a David Klimeš jsou další hosté, Jan Pokorný moderátor a Iva Vokurková editorka. Program dokládá jednu premiéru a dvě reprízy.",
+          "professionalSource": {
+            "label": "Hudební festival Znojmo – kontakt a vedení",
+            "url": "https://www.hudbaznojmo.cz/kontakt"
+          },
+          "economic": "Ludvík kritizuje představu, že veřejné granty jsou penězi aktuální vlády, a hájí legitimitu veřejné podpory kultury. Příspěvek je ekonomicky relevantní, ale neudává celkový směr daní, veřejných výdajů ani přerozdělování; institucionální číselné skóre proto zůstává nedostatečné.",
+          "economicEvidence": {
+            "author": "Jiří Ludvík",
+            "date": "2026-11-27",
+            "locator": "Debata o podmínkách kulturních grantů",
+            "quote": "Trošku je teď z těch vyjádření cítit ‚Koho chleba jíš, toho píseň zpívej.‘ Na druhou stranu to ale nejsou peníze Motoristů ani této vlády, jsou to naše peníze.",
+            "url": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060"
+          },
+          "cultural": "Jako prezident festivalu hájí konflikt a kritickou funkci umění proti politickému usměrňování. Jde o doloženou institucionální podporu svobody tvorby v jedné oblasti, proto kulturní skóre festivalu činí +1; podklad nestačí pro široké +2.",
+          "culturalEvidence": {
+            "author": "Jiří Ludvík",
+            "date": "2026-11-27",
+            "locator": "Úvodní teze k roli umění",
+            "quote": "Kultura a umění obecně mají přinášet konflikt, protože z něj vychází ty největší kulturní hodnoty.",
+            "url": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060"
+          }
+        }
+      ]
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "apolena-rychlikova",
+      "appearances": [
+        {
+          "date": "2026-11-27",
+          "show": "Chyba systému",
+          "topic": "Státní kulturní politika a podmínky grantů",
+          "url": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060",
+          "institution": "page-not-found",
+          "affiliationRole": "Šéfredaktorka",
+          "roleNote": "ČRo uvádí Apolenu Rychlíkovou jako jednu ze tří hostů. David Klimeš a Jiří Ludvík jsou další hosté, Jan Pokorný moderátor a Iva Vokurková editorka. Rychlíková vystupuje osobně jako novinářka, nikoli jako pověřená mluvčí Page Not Found. Program dokládá premiéru a dvě reprízy.",
+          "professionalSource": {
+            "label": "Page Not Found – tiráž",
+            "url": "https://pagenotfound.cz/tiraz"
+          },
+          "economic": "Debata o veřejném financování kultury je ekonomicky relevantní. Pro osobu se použije platné doložené skóre +1 z jejího dřívějšího výroku o veřejných investicích a sociálních škrtech; vazba na Page Not Found se nepřenáší.",
+          "economicEvidence": {
+            "author": "Apolena Rychlíková",
+            "date": "2026-09-18",
+            "locator": "Oddíl Mikroškrty nic neřeší, kritika škrtů v investicích a sociálních oblastech",
+            "quote": "V investicích do naší budoucnosti a konkurenceschopnosti se naopak škrtá, stejně jako v řadě sociálních oblastí.",
+            "url": "https://plus.rozhlas.cz/bittner-ridime-stat-jako-jzd-hlavne-jadro-zbrane-dalnice-stat-ma-ale-pecovat-o-9643620"
+          },
+          "cultural": "Rychlíková kritizuje politické zásahy a finanční zaškrcování kultury. Jde o osobní podporu svobodné kulturní tvorby v jedné oblasti, proto kulturní skóre činí +1; podklad není širokým programem práv pro +2.",
+          "culturalEvidence": {
+            "author": "Apolena Rychlíková",
+            "date": "2026-11-27",
+            "locator": "Srovnání s maďarskou kulturní politikou",
+            "quote": "Permanentně protestují, ale skončilo to tam něčím, čemu pracovně říkám Do it yourself stát, kdy se skládají na to, aby kultura přežila politické zásahy a to zaškrcení.",
+            "url": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060"
+          }
+        }
+      ]
+    },
+    {
+      "id": "david-klimes",
+      "appearances": [
+        {
+          "date": "2026-11-27",
+          "show": "Chyba systému",
+          "topic": "Státní kulturní politika a podmínky grantů",
+          "url": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060",
+          "institution": "fsv-uk",
+          "workplace": "Fakulta sociálních věd Univerzity Karlovy",
+          "affiliationRole": "Vysokoškolský pedagog",
+          "roleNote": "ČRo uvádí Davida Klimeše jako komentátora a jednoho ze tří hostů. Apolena Rychlíková a Jiří Ludvík jsou další hosté, Jan Pokorný moderátor a Iva Vokurková editorka. Klimeš nevystupuje jako mluvčí FSV UK; fakulta proto nepřebírá jeho postoje. Program dokládá premiéru a dvě reprízy.",
+          "professionalSource": {
+            "label": "Profesní životopis Davida Klimeše",
+            "url": "https://davidklimes.cz/o-mne"
+          },
+          "economic": "Debata o rozdělování veřejných peněz na kulturu je ekonomicky relevantní. Dříve schválený osobní posudek však zůstává nedostatečný, protože publikované texty neurčují Klimešův celkový směr daní, výdajů a přerozdělování.",
+          "economicEvidence": {
+            "author": "David Klimeš",
+            "date": "2026-09-18",
+            "locator": "Oddíl Řídit stát jako JZD, závěr k daním a poplatkům OZE",
+            "quote": "Stát si na to ale musel půjčit 21 miliard a jednou to bude muset splatit, takže to jsou jen odložené daně.",
+            "url": "https://plus.rozhlas.cz/bittner-ridime-stat-jako-jzd-hlavne-jadro-zbrane-dalnice-stat-ma-ale-pecovat-o-9643620"
+          },
+          "cultural": "Klimeš výslovně hájí možnost umění moralizovat proti politicky vymezené představě jeho přípustné role. Jde o osobní podporu svobody tvorby v jedné oblasti, proto kulturní skóre činí +1; nejde o široký program pro +2.",
+          "culturalEvidence": {
+            "author": "David Klimeš",
+            "date": "2026-11-27",
+            "locator": "Hodnocení programového výroku o roli umění",
+            "quote": "Pro jakéhokoli umělce je prostě složité, když je na ministerstvu kultury někdo, kdo ve volebním programu měl, že umění nemá moralizovat, ale kultivovat, vzdělávat, bavit a uchovávat tradice národa. S tím druhým souhlasím, ale tak co jiného by mělo dělat umění, než moralizovat?",
+            "url": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "hudebni-festival-znojmo",
+      "name": "Hudební festival Znojmo",
+      "kind": "Kulturní festival",
+      "description": "Znojemský hudební festival zaměřený na klasickou hudbu, vlastní inscenace a propojování hudby s místním kulturním dědictvím.",
+      "about": "https://hudbaznojmo.cz/o-festivalu",
+      "finding": "ČRo uvádí Jiřího Ludvíka jako prezidenta Hudebního festivalu Znojmo a oficiální kontakt tuto vedoucí funkci potvrzuje. Jeho výrok o roli umění proto v tomto vydání patří festivalu. Ekonomický směr zůstává nedostatečný; kulturní podklad odpovídá +1. Web publikuje logo, ale neuvádí licenci k jeho převzetí, proto je nekopírujeme.",
+      "publication": "https://www.hudbaznojmo.cz/kontakt",
+      "example": {
+        "date": "2026-11-27",
+        "show": "Chyba systému",
+        "topic": "Státní kulturní politika a podmínky grantů",
+        "url": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060"
+      },
+      "logoRules": "https://hudbaznojmo.cz/o-festivalu",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-27",
+          "reason": "Prezident festivalu hájí legitimitu veřejné podpory kultury, ale neudává celkovou úroveň daní, výdajů ani přerozdělování. Ekonomický příspěvek je relevantní, číselné skóre však zůstává nedostatečné.",
+          "document": "ČRo Plus – Chyba systému",
+          "url": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-27",
+          "reason": "Prezident festivalu hájí konflikt a kritickou funkci umění proti politickému usměrňování. Doložená podpora svobody tvorby v jedné oblasti odpovídá institucionálnímu skóre +1.",
+          "document": "ČRo Plus – Chyba systému",
+          "url": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060"
+        }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "jiri-ludvik",
+      "institution": "hudebni-festival-znojmo",
+      "role": "Prezident festivalu",
+      "checked": "2026-12-05",
+      "source": "https://www.hudbaznojmo.cz/kontakt",
+      "label": "Hudební festival Znojmo – kontakt a vedení"
+    }
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060": {
+      "presenters": ["Jan Pokorný"],
+      "guests": ["Apolena Rychlíková", "David Klimeš", "Jiří Ludvík"],
+      "editor": "Iva Vokurková",
+      "creditSource": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060"
+    }
+  },
+  "assessments": [
+    {
+      "id": "apolena-rychlikova-cultural-2026-11",
+      "subject": "apolena-rychlikova",
+      "organization": null,
+      "axis": "cultural",
+      "score": 1,
+      "since": "2026-11-27",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "acd1510",
+      "reviewedAt": "2026-12-05",
+      "reason": "Rychlíková kritizuje politické zásahy a finanční zaškrcování kultury a hájí její přežití mimo politickou kontrolu. Jde o podporu svobodné tvorby v jedné oblasti, která podle metodiky odpovídá +1.",
+      "counterevidence": "Výrok se týká jedné kulturní sféry a neobsahuje široký program rozšiřování osobních práv ve více oblastech, proto se nepoužije +2. Skóre patří Rychlíkové osobně, ne platformě Page Not Found.",
+      "evidence": {
+        "author": "Apolena Rychlíková",
+        "date": "2026-11-27",
+        "url": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060",
+        "quote": "Permanentně protestují, ale skončilo to tam něčím, čemu pracovně říkám Do it yourself stát, kdy se skládají na to, aby kultura přežila politické zásahy a to zaškrcení.",
+        "locator": "Srovnání s maďarskou kulturní politikou"
+      },
+      "evidenceHash": "832f1b74f3171ab8a1e2c198f140d7dfdf0b4a46f3dff977a8c61b5f0fff6f60"
+    },
+    {
+      "id": "david-klimes-cultural-2026-11",
+      "subject": "david-klimes",
+      "organization": null,
+      "axis": "cultural",
+      "score": 1,
+      "since": "2026-11-27",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "acd1510",
+      "reviewedAt": "2026-12-05",
+      "reason": "Klimeš odmítá politicky vymezenou představu přípustné role umění a výslovně hájí jeho možnost moralizovat. Podpora svobody tvorby v jedné oblasti odpovídá osobnímu kulturnímu skóre +1.",
+      "counterevidence": "Výrok nedokládá široký program rovných práv nebo osobních svobod napříč více oblastmi, takže se nepoužije +2. Profesní vazba na FSV UK není zastupováním fakulty a skóre se na ni nepřenáší.",
+      "evidence": {
+        "author": "David Klimeš",
+        "date": "2026-11-27",
+        "url": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060",
+        "quote": "Pro jakéhokoli umělce je prostě složité, když je na ministerstvu kultury někdo, kdo ve volebním programu měl, že umění nemá moralizovat, ale kultivovat, vzdělávat, bavit a uchovávat tradice národa. S tím druhým souhlasím, ale tak co jiného by mělo dělat umění, než moralizovat?",
+        "locator": "Hodnocení programového výroku o roli umění"
+      },
+      "evidenceHash": "2e3a7f46997e2ebe9b03f953d2c0e779d6348541e3367aa56c0111568507a3f9"
+    },
+    {
+      "id": "hudebni-festival-znojmo-economic-insufficient-2026-11",
+      "subject": "jiri-ludvik",
+      "organization": "hudebni-festival-znojmo",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-11-27",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "acd1510",
+      "reviewedAt": "2026-12-05",
+      "reason": "Prezident festivalu odmítá stranické vlastnictví veřejných prostředků a hájí legitimitu kulturních grantů. Příspěvek je ekonomicky relevantní, ale neurčuje celkový směr daní, veřejných výdajů ani přerozdělování, proto se číselné skóre nevytváří.",
+      "counterevidence": "Obhajoba jedné výdajové oblasti sama nerozlišuje mezi +1, 0 a −1 na celé ekonomické ose a neříká, zda má být podpora financována vyššími daněmi, přesunem jiných výdajů nebo jinak.",
+      "evidence": {
+        "author": "Jiří Ludvík",
+        "date": "2026-11-27",
+        "url": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060",
+        "quote": "Trošku je teď z těch vyjádření cítit ‚Koho chleba jíš, toho píseň zpívej.‘ Na druhou stranu to ale nejsou peníze Motoristů ani této vlády, jsou to naše peníze.",
+        "locator": "Debata o podmínkách kulturních grantů"
+      },
+      "evidenceHash": "24194d78c8a32a26e87ea466d910ccccba5cc9fc3726f5b3d0691c90eb90116d"
+    },
+    {
+      "id": "hudebni-festival-znojmo-cultural-2026-11",
+      "subject": "jiri-ludvik",
+      "organization": "hudebni-festival-znojmo",
+      "axis": "cultural",
+      "score": 1,
+      "since": "2026-11-27",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "acd1510",
+      "reviewedAt": "2026-12-05",
+      "reason": "Prezident festivalu hájí konflikt jako legitimní a hodnototvornou funkci umění proti politickému usměrňování. Doložená podpora svobody tvorby v jedné oblasti odpovídá institucionálnímu kulturnímu skóre +1.",
+      "counterevidence": "Jde o stanovisko v jedné kulturní oblasti, nikoli široký program osobních práv nebo rovných svobod napříč více oblastmi, proto podklad nestačí pro +2. Skóre patří festivalu, za který jeho prezident v debatě vystupuje.",
+      "evidence": {
+        "author": "Jiří Ludvík",
+        "date": "2026-11-27",
+        "url": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060",
+        "quote": "Kultura a umění obecně mají přinášet konflikt, protože z něj vychází ty největší kulturní hodnoty.",
+        "locator": "Úvodní teze k roli umění"
+      },
+      "evidenceHash": "ef6b89b63f08eb3af4c9612b61f1005296a2871d5477f3f8146c580b6875fa37"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060",
+      "date": "2026-11-27",
+      "person": "Apolena Rychlíková",
+      "subject": "apolena-rychlikova",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "apolena-rychlikova-economic-2026",
+      "source": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/28/plus.json",
+      "quote": "Permanentně protestují, ale skončilo to tam něčím, čemu pracovně říkám Do it yourself stát, kdy se skládají na to, aby kultura přežila politické zásahy a to zaškrcení.",
+      "reason": "Debata se přímo týká veřejného financování kultury. Použije se tehdy platné osobní ekonomické skóre Rychlíkové +1; profesní vazba na Page Not Found se nepřenáší.",
+      "author": "Apolena Rychlíková",
+      "creditMethod": "equal-share",
+      "participantCount": 3,
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "acd1510",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060",
+      "date": "2026-11-27",
+      "person": "Apolena Rychlíková",
+      "subject": "apolena-rychlikova",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "apolena-rychlikova-cultural-2026-11",
+      "source": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/28/plus.json",
+      "quote": "Permanentně protestují, ale skončilo to tam něčím, čemu pracovně říkám Do it yourself stát, kdy se skládají na to, aby kultura přežila politické zásahy a to zaškrcení.",
+      "reason": "Kritika politických zásahů do kultury je kulturně relevantní a dokládá osobní podporu svobody tvorby v jedné oblasti, tedy +1.",
+      "author": "Apolena Rychlíková",
+      "creditMethod": "equal-share",
+      "participantCount": 3,
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "acd1510",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060",
+      "date": "2026-11-27",
+      "person": "David Klimeš",
+      "subject": "david-klimes",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "david-klimes-economic-insufficient-2026",
+      "source": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/28/plus.json",
+      "quote": "Pro jakéhokoli umělce je prostě složité, když je na ministerstvu kultury někdo, kdo ve volebním programu měl, že umění nemá moralizovat, ale kultivovat, vzdělávat, bavit a uchovávat tradice národa.",
+      "reason": "Veřejné financování kultury je ekonomicky relevantní, ale tehdy platný osobní posudek Klimeše zůstává nedostatečný a nelze z něj vyrobit číselné skóre.",
+      "author": "David Klimeš",
+      "creditMethod": "equal-share",
+      "participantCount": 3,
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "acd1510",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060",
+      "date": "2026-11-27",
+      "person": "David Klimeš",
+      "subject": "david-klimes",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "david-klimes-cultural-2026-11",
+      "source": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/28/plus.json",
+      "quote": "S tím druhým souhlasím, ale tak co jiného by mělo dělat umění, než moralizovat?",
+      "reason": "Klimeš výslovně hájí kritickou funkci umění proti politickému omezení; osobní kulturní skóre v jedné oblasti činí +1.",
+      "author": "David Klimeš",
+      "creditMethod": "equal-share",
+      "participantCount": 3,
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "acd1510",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060",
+      "date": "2026-11-27",
+      "person": "Jiří Ludvík",
+      "subject": "jiri-ludvik",
+      "capacity": "institution",
+      "organization": "Hudební festival Znojmo",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "hudebni-festival-znojmo-economic-insufficient-2026-11",
+      "source": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/28/plus.json",
+      "quote": "Na druhou stranu to ale nejsou peníze Motoristů ani této vlády, jsou to naše peníze.",
+      "reason": "Prezident festivalu hájí legitimitu veřejné podpory kultury, ale neurčuje celkový fiskální směr. Příspěvek je relevantní, institucionální skóre zůstává nedostatečné.",
+      "author": "Jiří Ludvík",
+      "creditMethod": "equal-share",
+      "participantCount": 3,
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "acd1510",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060",
+      "date": "2026-11-27",
+      "person": "Jiří Ludvík",
+      "subject": "jiri-ludvik",
+      "capacity": "institution",
+      "organization": "Hudební festival Znojmo",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "hudebni-festival-znojmo-cultural-2026-11",
+      "source": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/28/plus.json",
+      "quote": "Kultura a umění obecně mají přinášet konflikt, protože z něj vychází ty největší kulturní hodnoty.",
+      "reason": "Výrok prezidenta zastupujícího festival hájí svobodu a kritickou funkci tvorby v jedné oblasti; institucionální kulturní skóre činí +1.",
+      "author": "Jiří Ludvík",
+      "creditMethod": "equal-share",
+      "participantCount": 3,
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "acd1510",
+      "origin": "automated"
+    }
+  ]
+}

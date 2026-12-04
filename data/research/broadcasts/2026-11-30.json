@@ -179,6 +179,21 @@
     "organizations": [
       "Hudební festival Znojmo"
     ],
+    "creditSource": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060",
+    "guestCredits": [
+      {
+        "name": "Apolena Rychlíková",
+        "capacity": "šéfredaktorka serveru Page Not Found"
+      },
+      {
+        "name": "David Klimeš",
+        "capacity": "komentátor"
+      },
+      {
+        "name": "Jiří Ludvík",
+        "capacity": "prezident Hudebního festivalu Znojmo"
+      }
+    ],
     "slots": [
       {
         "id": 21384219,
