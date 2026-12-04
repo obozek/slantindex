@@ -1,0 +1,271 @@
+{
+  "date": "2026-08-07",
+  "guestProfiles": [
+    {
+      "id": "martina-sochmanova",
+      "name": "Martina Šochmanová",
+      "description": "Prezidentka České asociace sester a náměstkyně ředitelky IKEM pro ošetřovatelskou péči a kvalitu. V Pro a proti hájila přesně vymezené rozšíření kompetencí vysokoškolsky vzdělaných sester.",
+      "portraitNote": {
+        "text": "Oficiální profil České asociace sester obsahuje portrét Martiny Šochmanové, ale neuvádí autora fotografie ani licenci k převzetí. Vydání ČRo používá pouze ilustrační snímek zdravotnictví ze Shutterstocku. Ověřený portrét proto zatím nepřebíráme.",
+        "url": "https://www.cnna.cz/prezidium/zivotopisy/martina-sochmanova",
+        "label": "Česká asociace sester – oficiální profil bez licence fotografie"
+      },
+      "appearances": [
+        {
+          "date": "2026-08-07",
+          "show": "Pro a proti",
+          "topic": "Rozšíření kompetencí zdravotních sester",
+          "url": "https://www.mujrozhlas.cz/pro-proti/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-kubek",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-kubek",
+          "institution": "ceska-asociace-sester",
+          "affiliationRole": "Prezidentka",
+          "roleNote": "ČRo Šochmanovou výslovně představuje jako prezidentku České asociace sester a oficiální profil asociace tuto funkci dokládá. Program ji jednou nepřesně označuje jako prezidentku „České asociace zdravotních sester“; používáme oficiální název organizace. Vydání mělo jednu premiéru a tři textově jednoznačně spárované reprízy. Lucie Vopálenská byla moderátorka a spoluautorka článku, redakční zkratka dci druhý autor; ani jedna není hostem.",
+          "professionalSource": {
+            "label": "Česká asociace sester – prezidentka Martina Šochmanová",
+            "url": "https://www.cnna.cz/prezidium/zivotopisy/martina-sochmanova"
+          },
+          "economic": "Šochmanová řeší dělbu odborných kompetencí, předepisování chronické medikace a odpovědnost zdravotních sester. Její citovaný návrh neurčuje změnu celkových daní, veřejných výdajů ani rozsahu přerozdělování, proto je příspěvek na ekonomické ose mimo rozsah.",
+          "economicEvidence": {
+            "author": "Martina Šochmanová",
+            "date": "2026-08-07",
+            "locator": "Oddíl Pod vedením – odpověď k předepisování léků",
+            "quote": "Pokud se bavíme o předepisování léků, tak já nevidím problém.",
+            "url": "https://plus.rozhlas.cz/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-9634829"
+          },
+          "cultural": "Příspěvek se omezuje na regulaci odborných zdravotnických činností a profesní odpovědnost. Nedokládá návrh rozšířit nebo omezit konkrétní osobní právo, soukromou volbu či závazné pravidlo kulturní osy, proto je mimo její rozsah.",
+          "culturalEvidence": {
+            "author": "Martina Šochmanová",
+            "date": "2026-08-07",
+            "locator": "Oddíl Pod vedením – odpověď k předepisování léků",
+            "quote": "Pokud se bavíme o předepisování léků, tak já nevidím problém.",
+            "url": "https://plus.rozhlas.cz/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-9634829"
+          }
+        }
+      ]
+    },
+    {
+      "id": "milan-kubek",
+      "name": "Milan Kubek",
+      "description": "Lékař a prezident České lékařské komory. V Pro a proti připouštěl sdílení úkonů uvnitř lékařem vedeného týmu, odmítal však samostatný převod odpovědnosti na sestry.",
+      "appearances": [
+        {
+          "date": "2026-08-07",
+          "show": "Pro a proti",
+          "topic": "Rozšíření kompetencí zdravotních sester",
+          "url": "https://www.mujrozhlas.cz/pro-proti/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-kubek",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-kubek",
+          "institution": "ceska-lekarska-komora",
+          "affiliationRole": "Prezident",
+          "roleNote": "ČRo Kubka představuje jako prezidenta České lékařské komory a oficiální profil komory jeho funkci potvrzuje. Vydání mělo jednu premiéru a tři textově jednoznačně spárované reprízy. Lucie Vopálenská byla moderátorka a spoluautorka článku, redakční zkratka dci druhý autor; ani jedna není hostem.",
+          "professionalSource": {
+            "label": "Česká lékařská komora – prezident Milan Kubek",
+            "url": "https://www.lkcr.cz/prezident-clk"
+          },
+          "economic": "Kubek řeší vedení zdravotnického týmu, odbornou odpovědnost a hranice samostatné práce sester. Přestože v debatě zpochybňuje očekávanou úsporu, citovaný postoj nenavrhuje změnu celkových daní, veřejných výdajů ani přerozdělování, proto je příspěvek na ekonomické ose mimo rozsah.",
+          "economicEvidence": {
+            "author": "Milan Kubek",
+            "date": "2026-08-07",
+            "locator": "Úvodní odpověď k vedení zdravotnického týmu",
+            "quote": "Celý ten tým vede lékař, který nese vždy konečnou odpovědnost.",
+            "url": "https://plus.rozhlas.cz/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-9634829"
+          },
+          "cultural": "Kubkův příspěvek se týká regulace zdravotnických profesí, klinické odpovědnosti a bezpečnosti péče. Nedokládá návrh rozšířit nebo omezit konkrétní osobní právo, soukromou volbu či závazné pravidlo kulturní osy, proto je mimo její rozsah.",
+          "culturalEvidence": {
+            "author": "Milan Kubek",
+            "date": "2026-08-07",
+            "locator": "Úvodní odpověď k vedení zdravotnického týmu",
+            "quote": "Celý ten tým vede lékař, který nese vždy konečnou odpovědnost.",
+            "url": "https://plus.rozhlas.cz/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-9634829"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "ceska-asociace-sester",
+      "name": "Česká asociace sester",
+      "kind": "Profesní organizace",
+      "description": "Profesní organizace zastupující zdravotní sestry a další nelékařské zdravotnické pracovníky v České republice.",
+      "about": "https://www.cnna.cz/",
+      "finding": "Martina Šochmanová vystoupila jako prezidentka asociace v debatě přímo věnované kompetencím sester. Vydání a vlastní přehled médií asociace dokládají její zastupování. Debata ale neposkytuje podklad pro číselné skóre organizace na ekonomické ani kulturní ose. Oficiální web nabízí soubory loga a grafický manuál, ten však stanoví omezení úprav a neuděluje obecnou licenci k dalšímu zveřejnění; bez doloženého svolení logo nepřebíráme.",
+      "publication": "https://www.cnna.cz/napsali-o-nas/",
+      "example": {
+        "date": "2026-08-07",
+        "show": "Pro a proti",
+        "topic": "Rozšíření kompetencí zdravotních sester",
+        "url": "https://www.mujrozhlas.cz/pro-proti/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-kubek"
+      },
+      "logoRules": "https://www.cnna.cz/docs/tiskoviny/manual-cas.pdf#page=9",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-08-07",
+          "reason": "Asociace obhajuje rozšíření přesně vymezených kompetencí sester, nikoli změnu celkové daňové zátěže, veřejných výdajů nebo přerozdělování. Institucionální ekonomické skóre proto chybí.",
+          "document": "ČRo Plus, Pro a proti – kompetence zdravotních sester",
+          "url": "https://plus.rozhlas.cz/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-9634829"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-08-07",
+          "reason": "Stanovisko se týká regulace zdravotnických profesí a odborné odpovědnosti, nikoli osobních práv, soukromé volby nebo kulturních pravidel. Institucionální kulturní skóre proto chybí.",
+          "document": "ČRo Plus, Pro a proti – kompetence zdravotních sester",
+          "url": "https://plus.rozhlas.cz/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-9634829"
+        }
+      ]
+    },
+    {
+      "id": "ceska-lekarska-komora",
+      "name": "Česká lékařská komora",
+      "kind": "Profesní samospráva",
+      "description": "Zákonem zřízená profesní samospráva lékařů, která dohlíží na odborný a etický výkon povolání a hájí profesní zájmy členů.",
+      "about": "https://www.lkcr.cz/clk",
+      "finding": "Milan Kubek vystoupil jako prezident komory v debatě přímo věnované hranicím lékařské a sesterské odpovědnosti. Jeho funkci potvrzuje oficiální profil ČLK. Debata ale neposkytuje podklad pro číselné skóre komory na ekonomické ani kulturní ose. Web komory zobrazuje její znak a portrét prezidenta, ale neuvádí licenci k převzetí znaku; logo proto nepřebíráme.",
+      "publication": "https://www.lkcr.cz/prezident-clk",
+      "example": {
+        "date": "2026-08-07",
+        "show": "Pro a proti",
+        "topic": "Rozšíření kompetencí zdravotních sester",
+        "url": "https://www.mujrozhlas.cz/pro-proti/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-kubek"
+      },
+      "logoRules": "https://www.lkcr.cz/clk",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-08-07",
+          "reason": "Komora odmítá samostatný převod klinické odpovědnosti na sestry. Zmínka o možné úspoře není návrhem komory měnit celkové daně, veřejné výdaje nebo přerozdělování, proto institucionální ekonomické skóre chybí.",
+          "document": "ČRo Plus, Pro a proti – kompetence zdravotních sester",
+          "url": "https://plus.rozhlas.cz/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-9634829"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-08-07",
+          "reason": "Stanovisko se týká odborné regulace a odpovědnosti zdravotnických profesí, nikoli osobních práv, soukromé volby nebo kulturních pravidel. Institucionální kulturní skóre proto chybí.",
+          "document": "ČRo Plus, Pro a proti – kompetence zdravotních sester",
+          "url": "https://plus.rozhlas.cz/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-9634829"
+        }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "martina-sochmanova",
+      "institution": "ceska-asociace-sester",
+      "role": "Prezidentka",
+      "checked": "2026-12-04",
+      "source": "https://www.cnna.cz/prezidium/zivotopisy/martina-sochmanova",
+      "label": "Česká asociace sester – prezidentka Martina Šochmanová"
+    },
+    {
+      "guest": "milan-kubek",
+      "institution": "ceska-lekarska-komora",
+      "role": "Prezident",
+      "checked": "2026-12-04",
+      "source": "https://www.lkcr.cz/prezident-clk",
+      "label": "Česká lékařská komora – prezident Milan Kubek"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-kubek",
+      "date": "2026-08-07",
+      "person": "Martina Šochmanová",
+      "capacity": "institution",
+      "organization": "Česká asociace sester",
+      "axis": "economic",
+      "status": "excluded",
+      "source": "https://plus.rozhlas.cz/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-9634829",
+      "scopeSource": "https://plus.rozhlas.cz/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-9634829",
+      "quote": "Pokud se bavíme o předepisování léků, tak já nevidím problém.",
+      "reason": "Šochmanová řeší dělbu odborných kompetencí, chronickou medikaci a odpovědnost sester, nikoli celkové daně, veřejné výdaje nebo přerozdělování. Její rovný podíl v premiéře a třech reprízách se proto vyjímá z ekonomické osy i jejího jmenovatele pokrytí.",
+      "author": "Martina Šochmanová",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-kubek",
+      "date": "2026-08-07",
+      "person": "Martina Šochmanová",
+      "capacity": "institution",
+      "organization": "Česká asociace sester",
+      "axis": "cultural",
+      "status": "excluded",
+      "source": "https://plus.rozhlas.cz/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-9634829",
+      "scopeSource": "https://plus.rozhlas.cz/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-9634829",
+      "quote": "Pokud se bavíme o předepisování léků, tak já nevidím problém.",
+      "reason": "Příspěvek se omezuje na odborné pravomoci a profesní odpovědnost, nikoli osobní práva, soukromou volbu nebo kulturní pravidla. Její rovný podíl v premiéře a třech reprízách se proto vyjímá z kulturní osy i jejího jmenovatele pokrytí.",
+      "author": "Martina Šochmanová",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-kubek",
+      "date": "2026-08-07",
+      "person": "Milan Kubek",
+      "capacity": "institution",
+      "organization": "Česká lékařská komora",
+      "axis": "economic",
+      "status": "excluded",
+      "source": "https://plus.rozhlas.cz/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-9634829",
+      "scopeSource": "https://plus.rozhlas.cz/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-9634829",
+      "quote": "Celý ten tým vede lékař, který nese vždy konečnou odpovědnost.",
+      "reason": "Kubek řeší vedení zdravotnického týmu a klinickou odpovědnost. Zmínka o možné úspoře není jeho návrhem měnit celkové daně, veřejné výdaje nebo přerozdělování. Jeho rovný podíl v premiéře a třech reprízách se proto vyjímá z ekonomické osy i jejího jmenovatele pokrytí.",
+      "author": "Milan Kubek",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-kubek",
+      "date": "2026-08-07",
+      "person": "Milan Kubek",
+      "capacity": "institution",
+      "organization": "Česká lékařská komora",
+      "axis": "cultural",
+      "status": "excluded",
+      "source": "https://plus.rozhlas.cz/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-9634829",
+      "scopeSource": "https://plus.rozhlas.cz/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-9634829",
+      "quote": "Celý ten tým vede lékař, který nese vždy konečnou odpovědnost.",
+      "reason": "Kubkův příspěvek se týká regulace zdravotnických profesí a bezpečnosti péče, nikoli osobních práv, soukromé volby nebo kulturních pravidel. Jeho rovný podíl v premiéře a třech reprízách se proto vyjímá z kulturní osy i jejího jmenovatele pokrytí.",
+      "author": "Milan Kubek",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    }
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-9634829": {
+      "presenter": "Lucie Vopálenská",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/07/plus.json",
+      "byline": [
+        "Lucie Vopálenská",
+        "dci"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-9634829"
+    }
+  },
+  "images": {
+    "milan-kubek": {
+      "source": "https://commons.wikimedia.org/wiki/File:20150226-david-kilgour-ethan-gutmann-milan-kubek.jpg",
+      "credit": "Žen",
+      "license": "CC BY-SA 4.0",
+      "image": "/profily/milan-kubek.jpg",
+      "retrievalSource": "https://commons.wikimedia.org/wiki/Special:Redirect/file/20150226-david-kilgour-ethan-gutmann-milan-kubek.jpg?width=500",
+      "alt": "Milan Kubek uprostřed při pracovním setkání v roce 2015"
+    }
+  }
+}

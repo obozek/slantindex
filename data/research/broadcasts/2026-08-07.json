@@ -1,0 +1,49 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-08-07",
+    "topic": "Rozšíření kompetencí zdravotních sester",
+    "source": "https://www.mujrozhlas.cz/pro-proti/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-kubek",
+    "organizations": [
+      "Česká asociace sester",
+      "Česká lékařská komora"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/v-predepisovani-leku-sestrami-nevidim-jediny-problem-rika-sefka-jejich-asociace-9634829",
+    "guestCredits": [
+      {
+        "name": "Martina Šochmanová",
+        "capacity": "prezidentka České asociace sester"
+      },
+      {
+        "name": "Milan Kubek",
+        "capacity": "prezident České lékařské komory"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21198527,
+        "start": "2026-08-07T09:34:45+02:00",
+        "end": "2026-08-07T09:58:57+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21198557,
+        "start": "2026-08-07T14:34:46+02:00",
+        "end": "2026-08-07T14:58:58+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21198591,
+        "start": "2026-08-07T22:35:03+02:00",
+        "end": "2026-08-07T22:59:15+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21198611,
+        "start": "2026-08-08T03:33:53+02:00",
+        "end": "2026-08-08T03:58:05+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]
