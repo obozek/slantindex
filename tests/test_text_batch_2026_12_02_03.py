@@ -19,7 +19,7 @@ class TextBatch2026120203Test(unittest.TestCase):
             for item in json.loads(
                 (ROOT / f"data/research/broadcasts/{day}.json").read_text()
             )
-            if item["show"] != "Vinohradská 12"
+            if item["show"] not in {"Vinohradská 12", "Věda Plus", "Portréty"}
         ]
 
     def test_fourteen_editions_cover_thirty_five_schedule_terms(self):

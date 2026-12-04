@@ -240,5 +240,43 @@
         "repeat": true
       }
     ]
+  },
+  {
+    "show": "Věda Plus",
+    "date": "2026-12-03",
+    "topic": "Historická čeština, kvalita vzdělávání a nové druhy světlušek",
+    "source": "https://www.mujrozhlas.cz/veda-plus/do-virtualni-studovny-k-poznani-historicke-cestiny",
+    "creditSource": "https://www.mujrozhlas.cz/veda-plus/do-virtualni-studovny-k-poznani-historicke-cestiny",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21440885,
+        "start": "2026-12-03T13:34:00+01:00",
+        "end": "2026-12-03T14:00:00+01:00",
+        "repeat": false
+      },
+      {
+        "id": 21440916,
+        "start": "2026-12-03T19:34:00+01:00",
+        "end": "2026-12-03T20:00:00+01:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Portréty",
+    "date": "2024-10-31",
+    "topic": "Politické angažmá herce Petra Čepka v roce 1989",
+    "source": "https://plus.rozhlas.cz/jak-si-herec-petr-cepek-odskocil-do-politiky-8122759",
+    "creditSource": "https://plus.rozhlas.cz/jak-si-herec-petr-cepek-odskocil-do-politiky-8122759",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21440918,
+        "start": "2026-12-03T20:05:00+01:00",
+        "end": "2026-12-03T20:30:00+01:00",
+        "repeat": true
+      }
+    ]
   }
 ]

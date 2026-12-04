@@ -91,5 +91,21 @@
         "repeat": true
       }
     ]
+  },
+  {
+    "show": "Věda Plus",
+    "date": "2026-12-01",
+    "topic": "Vzorky půdy z Ukrajiny, listopadové teploty a Digitální archeologický atlas ČR",
+    "source": "https://www.mujrozhlas.cz/veda-plus/jako-nejprisnejsi-tajemstvi-strezi-sve-vzorky-z-ukrajiny-odbornici-z-prirodovedecke",
+    "creditSource": "https://www.mujrozhlas.cz/veda-plus/jako-nejprisnejsi-tajemstvi-strezi-sve-vzorky-z-ukrajiny-odbornici-z-prirodovedecke",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21440660,
+        "start": "2026-12-01T13:34:00+01:00",
+        "end": "2026-12-01T14:00:00+01:00",
+        "repeat": false
+      }
+    ]
   }
 ]

@@ -15,6 +15,9 @@ class TextBatch20261201Test(unittest.TestCase):
         cls.broadcasts = json.loads(
             (ROOT / "data/research/broadcasts/2026-12-01.json").read_text()
         )
+        cls.profiled_broadcasts = [
+            item for item in cls.broadcasts if item["show"] != "Věda Plus"
+        ]
         cls.profiles = {
             profile["id"]: profile
             for profile in json.loads(
@@ -23,8 +26,10 @@ class TextBatch20261201Test(unittest.TestCase):
         }
 
     def test_three_editions_cover_six_schedule_terms(self):
-        self.assertEqual(len(self.broadcasts), 3)
-        slots = [slot for item in self.broadcasts for slot in item["slots"]]
+        self.assertEqual(len(self.profiled_broadcasts), 3)
+        slots = [
+            slot for item in self.profiled_broadcasts for slot in item["slots"]
+        ]
         self.assertEqual(len(slots), 6)
         self.assertEqual(sum(slot["repeat"] for slot in slots), 3)
         self.assertEqual(len({slot["id"] for slot in slots}), 6)
@@ -32,8 +37,8 @@ class TextBatch20261201Test(unittest.TestCase):
     def test_guests_are_distinct_from_presenters_and_authors(self):
         guests = {
             credit["name"]
-            for item in self.broadcasts
-            for credit in item["guestCredits"]
+            for item in self.profiled_broadcasts
+            for credit in item.get("guestCredits", [])
         }
         self.assertEqual(
             guests,
