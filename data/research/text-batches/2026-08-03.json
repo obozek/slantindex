@@ -1,0 +1,412 @@
+{
+  "date": "2026-08-03",
+  "guestProfiles": [
+    {
+      "id": "lenka-desatova",
+      "name": "Lenka Desatová",
+      "description": "Předsedkyně Rady seniorů ČR. V Pro a proti odmítla přenést povinné doplácení pobytových služeb na děti seniorů bez ohledu na příjmy a životní náklady rodiny.",
+      "portraitNote": {
+        "text": "Textový článek Českého rozhlasu zveřejňuje ověřitelnou fotografii Lenky Desatové v koláži s kreditem Kateřina Cibulka. Licence k dalšímu užití uvedena není, proto fotografii nepřebíráme.",
+        "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva",
+        "label": "Český rozhlas – fotografie a kredit u textu vydání"
+      },
+      "appearances": [
+        {
+          "date": "2026-07-14",
+          "show": "Pro a proti",
+          "topic": "Spoluúčast rodin na nákladech pobytové péče o seniory",
+          "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva",
+          "archiveUrl": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva",
+          "institution": "rada-senioru-cr",
+          "affiliationRole": "Předsedkyně",
+          "roleNote": "ČRo uvádí Desatovou jako předsedkyni Rady seniorů ČR a její formulace „za nás“ dokládá institucionální zastoupení. Rada seniorů funkci potvrzuje pro dobu vydání. Premiéra 14. července měla večerní a časně ranní reprízu; stejné vydání se opakovalo dvakrát 3. srpna a ještě jednou časně 4. srpna. Jiří Horecký byl druhý host. Lukáš Matoška byl moderátor a autor článku, redakční zkratka jud spoluautor; nejsou hosty.",
+          "professionalSource": {
+            "label": "Rada seniorů ČR – vedení zvolené v únoru 2025",
+            "url": "https://www.rscr.cz/o-nas/vedeni-rs-cr/"
+          },
+          "economic": "Desatová za Radu seniorů odmítá bezpodmínečnou povinnou spoluúčast dětí a upozorňuje na příjmové a bytové poměry rodin. Příspěvek je ekonomicky relevantní, ale text neurčuje, zda má chybějící část financovat senior, stát nebo jiný zdroj a jak se má změnit celková míra přerozdělování. Ekonomický posudek je proto nedostatečný pro číslo.",
+          "economicEvidence": {
+            "author": "Lenka Desatová za Radu seniorů ČR",
+            "date": "2026-07-14",
+            "locator": "Odpověď k povinné spoluúčasti dětí v evropských zemích",
+            "quote": "není možné zadlužovat budoucí generace",
+            "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva"
+          },
+          "cultural": "Rada seniorů prostřednictvím Desatové odmítá zavést novou povinnou finanční odpovědnost dětí za pobyt rodičů. Jde o ochranu osobní a rodinné volby před novým závazným pravidlem v jedné oblasti, proto platí institucionální kulturní skóre +1; nejde o osobní skóre Desatové.",
+          "culturalEvidence": {
+            "author": "Lenka Desatová za Radu seniorů ČR",
+            "date": "2026-07-14",
+            "locator": "Odpověď k povinné spoluúčasti dětí v evropských zemích",
+            "quote": "není možné zadlužovat budoucí generace",
+            "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva"
+          }
+        }
+      ]
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "jiri-horecky",
+      "description": "Prezident Konfederace zaměstnavatelských a podnikatelských svazů ČR a v době červencového vydání také prezident Asociace poskytovatelů sociálních služeb ČR a European Ageing Network. V debatách vystupoval za konkrétně uvedenou instituci, jejíž postoj se odděluje od jeho osobního skóre.",
+      "appearances": [
+        {
+          "date": "2026-07-14",
+          "show": "Pro a proti",
+          "topic": "Spoluúčast rodin na nákladech pobytové péče o seniory",
+          "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva",
+          "archiveUrl": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva",
+          "institution": "asociace-poskytovatelu-socialnich-sluzeb-cr",
+          "affiliationRole": "Prezident a mluvčí návrhu",
+          "otherAffiliation": {
+            "institution": "european-ageing-network",
+            "role": "Prezident"
+          },
+          "roleNote": "ČRo uvádí Horeckého jako prezidenta Asociace poskytovatelů sociálních služeb ČR a European Ageing Network. Návrh ale v textu formuluje výslovně za Asociaci poskytovatelů sociálních služeb, proto se pro obě osy používá skóre APSS, nikoli EAN ani osobní skóre Horeckého. Premiéra 14. července měla večerní a časně ranní reprízu; stejné vydání se opakovalo dvakrát 3. srpna a ještě jednou časně 4. srpna. Lenka Desatová byla druhá hostka. Lukáš Matoška byl moderátor a autor článku, redakční zkratka jud spoluautor; nejsou hosty.",
+          "professionalSource": {
+            "label": "APSS ČR – prezident Jiří Horecký",
+            "url": "https://www.apsscr.cz/kontakt"
+          },
+          "economic": "APSS prostřednictvím Horeckého navrhuje, aby po příjmu a majetku seniora nesly odpovědnost za chybějící náklady děti a veřejná dávka nastupovala až tam, kde si rodina spoluúčast nemůže dovolit. Jde o omezený přesun financování z veřejného přerozdělování na rodinu v jedné oblasti, proto platí institucionální ekonomické skóre −1.",
+          "economicEvidence": {
+            "author": "Jiří Horecký za Asociaci poskytovatelů sociálních služeb ČR",
+            "date": "2026-07-14",
+            "locator": "Úvodní odpověď k pořadí odpovědnosti za základní potřeby",
+            "quote": "má, jak se domníváme, ještě nějakou odpovědnost pomoci se základními potřebami rodina, respektive děti",
+            "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva"
+          },
+          "cultural": "APSS navrhuje novou povinnou odpovědnost dětí za základní náklady rodičů v pobytové službě. Jde o zpřísnění závazného rodinného pravidla v jedné oblasti, proto platí institucionální kulturní skóre −1; nejde o osobní skóre Horeckého ani skóre EAN.",
+          "culturalEvidence": {
+            "author": "Jiří Horecký za Asociaci poskytovatelů sociálních služeb ČR",
+            "date": "2026-07-14",
+            "locator": "Úvodní odpověď k pořadí odpovědnosti za základní potřeby",
+            "quote": "má, jak se domníváme, ještě nějakou odpovědnost pomoci se základními potřebami rodina, respektive děti",
+            "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "rada-senioru-cr",
+      "name": "Rada seniorů ČR",
+      "kind": "Seniorská a proseniorská organizace",
+      "description": "Celostátní zastřešující organizace seniorů a proseniorských sdružení, která hájí jejich sociální, zdravotní a občanské zájmy.",
+      "about": "https://www.rscr.cz/o-nas/vedeni-rs-cr/",
+      "finding": "Rada seniorů uvádí Lenku Desatovou jako předsedkyni zvolenou v únoru 2025 a datovaný zdroj potvrzuje funkci i v květnu 2026. Desatová v debatě mluví za organizaci. Oficiální web používá vlastní logo, ale neuvádí licenci k jeho převzetí; logo proto nekopírujeme.",
+      "publication": "https://www.rscr.cz/2026/05/memorandum-o-spolupraci-s-nrzp/",
+      "example": {
+        "date": "2026-07-14",
+        "show": "Pro a proti",
+        "topic": "Spoluúčast rodin na nákladech pobytové péče o seniory",
+        "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva"
+      },
+      "logoRules": "https://www.rscr.cz/",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-07-14",
+          "reason": "Rada seniorů odmítá bezpodmínečné povinné doplácení dětmi a požaduje zohlednit příjmy a bydlení rodiny. Text však neurčuje celkový zdroj chybějícího financování, proto je ekonomická relevance doložena, ale číselné skóre zůstává nedostatečné.",
+          "document": "ČRo, Pro a proti – Lenka Desatová a Jiří Horecký",
+          "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-07-14",
+          "reason": "Rada seniorů odmítá zavést novou povinnou finanční odpovědnost dětí za pobyt rodičů. Ochrana rodinné volby před novým závazkem v jedné oblasti odpovídá institucionálnímu skóre +1.",
+          "document": "ČRo, Pro a proti – Lenka Desatová a Jiří Horecký",
+          "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva"
+        }
+      ]
+    },
+    {
+      "id": "asociace-poskytovatelu-socialnich-sluzeb-cr",
+      "name": "Asociace poskytovatelů sociálních služeb ČR",
+      "kind": "Profesní sdružení poskytovatelů sociálních služeb",
+      "description": "Profesní asociace poskytovatelů sociálních služeb, která sdružuje organizace z pobytových, terénních, ambulantních a dalších oblastí sociální péče.",
+      "about": "https://www.apsscr.cz/kontakt",
+      "finding": "Oficiální web APSS potvrzuje Jiřího Horeckého jako prezidenta ve volebním období začínajícím v říjnu 2022. Horecký návrh v debatě formuluje za asociaci. Web zobrazuje logo APSS, ale bez veřejné licence k jeho převzetí; logo proto nekopírujeme.",
+      "publication": "https://www.apsscr.cz/asociace/historie",
+      "example": {
+        "date": "2026-07-14",
+        "show": "Pro a proti",
+        "topic": "Spoluúčast rodin na nákladech pobytové péče o seniory",
+        "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva"
+      },
+      "logoRules": "https://www.apsscr.cz/",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-07-14",
+          "reason": "APSS navrhuje, aby děti nesly část nákladů před nástupem veřejné dávky. Omezený přesun financování z veřejného přerozdělování na rodinu v jedné oblasti odpovídá institucionálnímu skóre −1.",
+          "document": "ČRo, Pro a proti – Lenka Desatová a Jiří Horecký",
+          "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-07-14",
+          "reason": "Návrh APSS zavádí novou povinnou odpovědnost dětí za část nákladů rodičů. Zpřísnění rodinného pravidla v jedné oblasti odpovídá institucionálnímu skóre −1.",
+          "document": "ČRo, Pro a proti – Lenka Desatová a Jiří Horecký",
+          "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva"
+        }
+      ]
+    },
+    {
+      "id": "european-ageing-network",
+      "name": "European Ageing Network",
+      "kind": "Evropská síť poskytovatelů dlouhodobé péče",
+      "description": "Panevropská síť poskytovatelů bydlení, sociálních služeb a dlouhodobé péče pro starší lidi, působící ve třiceti evropských zemích.",
+      "about": "https://www.ean.care/en/about-us",
+      "finding": "ČRo uvádí Jiřího Horeckého také jako prezidenta European Ageing Network a oficiální web EAN funkci potvrzuje. Konkrétní návrh v debatě ale Horecký připisuje APSS, nikoli EAN, proto EAN nedostává žádné přenesené skóre. Oficiální web používá logo EAN, ale neuvádí licenci k jeho převzetí; logo proto nekopírujeme.",
+      "publication": "https://www.ean.care/en/about-us",
+      "example": {
+        "date": "2026-07-14",
+        "show": "Pro a proti",
+        "topic": "Spoluúčast rodin na nákladech pobytové péče o seniory",
+        "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva"
+      },
+      "logoRules": "https://www.ean.care/en",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-07-14",
+          "reason": "Vydání dokládá Horeckého funkci v EAN, ale návrh na spoluúčast rodin výslovně připisuje APSS. Institucionální ekonomický postoj EAN proto z textu nelze určit a skóre chybí.",
+          "document": "ČRo, Pro a proti – Lenka Desatová a Jiří Horecký",
+          "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-07-14",
+          "reason": "ČRo nedokládá, že návrh nové rodinné povinnosti schválila EAN. Kulturní skóre −1 patří APSS a na EAN se nepřenáší.",
+          "document": "ČRo, Pro a proti – Lenka Desatová a Jiří Horecký",
+          "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva"
+        }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "lenka-desatova",
+      "institution": "rada-senioru-cr",
+      "role": "Předsedkyně",
+      "checked": "2026-12-04",
+      "source": "https://www.rscr.cz/2026/05/memorandum-o-spolupraci-s-nrzp/",
+      "label": "Rada seniorů ČR – Lenka Desatová jako předsedkyně v květnu 2026"
+    },
+    {
+      "guest": "jiri-horecky",
+      "institution": "asociace-poskytovatelu-socialnich-sluzeb-cr",
+      "role": "Prezident",
+      "checked": "2026-12-04",
+      "source": "https://www.apsscr.cz/kontakt",
+      "label": "APSS ČR – prezident Jiří Horecký"
+    },
+    {
+      "guest": "jiri-horecky",
+      "institution": "european-ageing-network",
+      "role": "Prezident a CEO",
+      "checked": "2026-12-04",
+      "source": "https://www.ean.care/en/about-us",
+      "label": "European Ageing Network – výkonná rada od dubna 2023"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "rada-senioru-cr-economic-insufficient-2026-07",
+      "subject": "rada-senioru-cr",
+      "organization": "Rada seniorů ČR",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-07-14",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "aff0511",
+      "reviewedAt": "2026-12-04",
+      "reason": "Rada seniorů prostřednictvím Lenky Desatové odmítá bezpodmínečné povinné doplácení dětmi a požaduje zohlednit příjmy a náklady rodiny. Tím je ekonomická relevance doložena, ale publikovaný text neurčuje celkový zdroj chybějícího financování ani směr veřejného přerozdělování.",
+      "counterevidence": "Desatová připouští spoluúčast od určité příjmové hranice a zmiňuje primární použití majetku seniora. Bez návrhu, zda má chybějící část uhradit stát, senior nebo jiný zdroj, nelze spolehlivě obhájit −1, 0 ani +1.",
+      "evidence": {
+        "author": "Lenka Desatová za Radu seniorů ČR",
+        "date": "2026-07-14",
+        "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva",
+        "quote": "není možné zadlužovat budoucí generace",
+        "locator": "Odpověď k povinné spoluúčasti dětí v evropských zemích"
+      },
+      "evidenceHash": "05ef4c41e022dce3fbf506050058504a68bcebfb44fa656ea7254c7c324eac60"
+    },
+    {
+      "id": "rada-senioru-cr-cultural-2026-07",
+      "subject": "rada-senioru-cr",
+      "organization": "Rada seniorů ČR",
+      "axis": "cultural",
+      "score": 1,
+      "since": "2026-07-14",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "aff0511",
+      "reviewedAt": "2026-12-04",
+      "reason": "Rada seniorů prostřednictvím Desatové odmítá zavést novou povinnou finanční odpovědnost dětí za pobyt rodičů. Ochrana rodinné volby před novým závazným pravidlem v jedné oblasti odpovídá kulturnímu skóre +1.",
+      "counterevidence": "Rada nepožaduje širší změnu rodinného práva ani rozšíření rovných práv ve více oblastech, proto podklad nestačí na +2. Desatová připouští dobrovolnou či příjmově omezenou spoluúčast, což ale neobrací doložené odmítnutí bezpodmínečné povinnosti.",
+      "evidence": {
+        "author": "Lenka Desatová za Radu seniorů ČR",
+        "date": "2026-07-14",
+        "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva",
+        "quote": "není možné zadlužovat budoucí generace",
+        "locator": "Odpověď k povinné spoluúčasti dětí v evropských zemích"
+      },
+      "evidenceHash": "05ef4c41e022dce3fbf506050058504a68bcebfb44fa656ea7254c7c324eac60"
+    },
+    {
+      "id": "asociace-poskytovatelu-socialnich-sluzeb-cr-economic-2026-07",
+      "subject": "asociace-poskytovatelu-socialnich-sluzeb-cr",
+      "organization": "Asociace poskytovatelů sociálních služeb ČR",
+      "axis": "economic",
+      "score": -1,
+      "since": "2026-07-14",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "aff0511",
+      "reviewedAt": "2026-12-04",
+      "reason": "APSS prostřednictvím Jiřího Horeckého navrhuje, aby po příjmu a majetku seniora nesly odpovědnost za chybějící náklady děti a veřejná dávka nastupovala až při nedostatečné schopnosti rodiny platit. Omezený přesun financování z veřejného přerozdělování na rodinu v jedné oblasti odpovídá ekonomickému skóre −1.",
+      "counterevidence": "APSS zachovává bezplatnou zdravotní a sociální péči a chce veřejnou dávku pro rodiny, které spoluúčast nezvládnou. Nejde proto o široké škrty v daních, výdajích a přerozdělování pro −2 ani o úplné odmítnutí veřejné odpovědnosti.",
+      "evidence": {
+        "author": "Jiří Horecký za Asociaci poskytovatelů sociálních služeb ČR",
+        "date": "2026-07-14",
+        "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva",
+        "quote": "má, jak se domníváme, ještě nějakou odpovědnost pomoci se základními potřebami rodina, respektive děti",
+        "locator": "Úvodní odpověď k pořadí odpovědnosti za základní potřeby"
+      },
+      "evidenceHash": "1ff79b40b31bdc4024056820a94bd68be42c3809a1022c0ba22d73275010dc4a"
+    },
+    {
+      "id": "asociace-poskytovatelu-socialnich-sluzeb-cr-cultural-2026-07",
+      "subject": "asociace-poskytovatelu-socialnich-sluzeb-cr",
+      "organization": "Asociace poskytovatelů sociálních služeb ČR",
+      "axis": "cultural",
+      "score": -1,
+      "since": "2026-07-14",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "aff0511",
+      "reviewedAt": "2026-12-04",
+      "reason": "APSS prostřednictvím Horeckého navrhuje novou povinnou odpovědnost dětí za část základních nákladů rodičů v pobytové službě. Zpřísnění závazného rodinného pravidla v jedné oblasti odpovídá kulturnímu skóre −1.",
+      "counterevidence": "Návrh nepožaduje širší návrat tradičních pravidel v dalších oblastech života a spoluúčast váže na schopnost rodiny platit, proto nestačí na −2. Jde o institucionální návrh APSS, nikoli osobní skóre Horeckého nebo stanovisko EAN.",
+      "evidence": {
+        "author": "Jiří Horecký za Asociaci poskytovatelů sociálních služeb ČR",
+        "date": "2026-07-14",
+        "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva",
+        "quote": "má, jak se domníváme, ještě nějakou odpovědnost pomoci se základními potřebami rodina, respektive děti",
+        "locator": "Úvodní odpověď k pořadí odpovědnosti za základní potřeby"
+      },
+      "evidenceHash": "1ff79b40b31bdc4024056820a94bd68be42c3809a1022c0ba22d73275010dc4a"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva",
+      "date": "2026-07-14",
+      "person": "Lenka Desatová",
+      "subject": "rada-senioru-cr",
+      "capacity": "institution",
+      "organization": "Rada seniorů ČR",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "rada-senioru-cr-economic-insufficient-2026-07",
+      "source": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva",
+      "quote": "není možné zadlužovat budoucí generace",
+      "reason": "Rada seniorů odmítá bezpodmínečné povinné doplácení dětmi a požaduje zohlednit příjmy a náklady rodiny. Ekonomická relevance je doložena, ale text neurčuje celkový zdroj chybějícího financování, takže příspěvek v premiéře a všech pěti reprízách zůstává relevantní s nedostatečným podkladem pro číslo.",
+      "author": "Lenka Desatová za Radu seniorů ČR",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva",
+      "date": "2026-07-14",
+      "person": "Lenka Desatová",
+      "subject": "rada-senioru-cr",
+      "capacity": "institution",
+      "organization": "Rada seniorů ČR",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "rada-senioru-cr-cultural-2026-07",
+      "source": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva",
+      "quote": "není možné zadlužovat budoucí generace",
+      "reason": "Rada seniorů odmítá zavedení nové povinné odpovědnosti dětí za pobyt rodičů. Na rovný podíl Desatové v premiéře a všech pěti reprízách se použije institucionální kulturní skóre +1, nikoli osobní skóre Desatové.",
+      "author": "Lenka Desatová za Radu seniorů ČR",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva",
+      "date": "2026-07-14",
+      "person": "Jiří Horecký",
+      "subject": "asociace-poskytovatelu-socialnich-sluzeb-cr",
+      "capacity": "institution",
+      "organization": "Asociace poskytovatelů sociálních služeb ČR",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "asociace-poskytovatelu-socialnich-sluzeb-cr-economic-2026-07",
+      "source": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva",
+      "quote": "má, jak se domníváme, ještě nějakou odpovědnost pomoci se základními potřebami rodina, respektive děti",
+      "reason": "APSS navrhuje omezený přesun části financování z veřejného přerozdělování na rodinu. Na rovný podíl Horeckého v premiéře a všech pěti reprízách se použije institucionální ekonomické skóre −1, nikoli osobní skóre Horeckého ani skóre EAN.",
+      "author": "Jiří Horecký za Asociaci poskytovatelů sociálních služeb ČR",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva",
+      "date": "2026-07-14",
+      "person": "Jiří Horecký",
+      "subject": "asociace-poskytovatelu-socialnich-sluzeb-cr",
+      "capacity": "institution",
+      "organization": "Asociace poskytovatelů sociálních služeb ČR",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "asociace-poskytovatelu-socialnich-sluzeb-cr-cultural-2026-07",
+      "source": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva",
+      "quote": "má, jak se domníváme, ještě nějakou odpovědnost pomoci se základními potřebami rodina, respektive děti",
+      "reason": "APSS navrhuje novou povinnou finanční odpovědnost dětí za část nákladů rodičů. Na rovný podíl Horeckého v premiéře a všech pěti reprízách se použije institucionální kulturní skóre −1, nikoli osobní skóre Horeckého ani skóre EAN.",
+      "author": "Jiří Horecký za Asociaci poskytovatelů sociálních služeb ČR",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    }
+  ],
+  "credits": {
+    "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva": {
+      "presenter": "Lukáš Matoška",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/07/14/plus.json",
+      "byline": [
+        "Lukáš Matoška",
+        "jud"
+      ],
+      "bylineSource": "https://www.irozhlas.cz/zivotni-styl/spolecnost/deti-doplaci-na-ubytovani-pro-seniory-v-domovech-rika-asociace-rada-senioru_2607141750_jva"
+    }
+  }
+}
