@@ -1,0 +1,221 @@
+{
+  "date": "2026-08-06",
+  "guestProfiles": [
+    {
+      "id": "ivo-strejcek",
+      "name": "Ivo Strejček",
+      "description": "Bývalý politik, člen správní rady Institutu Václava Klause a vedoucí autorského kolektivu knihy Fenomén Knížák. V Pro a proti vzpomínal na Milana Knížáka jako na vnitřně uspořádaného rebela.",
+      "portraitNote": {
+        "text": "Oficiální profil Institutu Václava Klause a profil Evropského parlamentu obsahují ověřitelné portréty Iva Strejčka, ale ani jeden z dohledaných zdrojů neuvádí licenci dovolující jejich převzetí. Fotografii proto zatím nezveřejňujeme.",
+        "url": "https://www.institutvk.cz/spravni-rada?mutace=cs",
+        "label": "Institut Václava Klause – oficiální profil bez licence fotografie"
+      },
+      "appearances": [
+        {
+          "date": "2026-08-06",
+          "show": "Pro a proti",
+          "topic": "Osobnost Milana Knížáka a jeho vztah k institucím",
+          "url": "https://www.mujrozhlas.cz/pro-proti/knizak-byl-vzdy-proti-systemu-vzpomina-strejcek-fischer-kdyz-dostal-moc-staval-se-jinym",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/knizak-byl-vzdy-proti-systemu-vzpomina-strejcek-fischer-kdyz-dostal-moc-staval-se-jinym",
+          "institution": "institut-vaclava-klause",
+          "affiliationRole": "Člen správní rady",
+          "roleNote": "ČRo uvádí Strejčka jako bývalého politika z Institutu Václava Klause a jako autora knihy Fenomén Knížák; oficiální zdroje IVK dokládají členství ve správní radě i spoluautorství knihy. Vydání mělo jednu premiéru a tři textově jednoznačně spárované reprízy. Petr Fischer byl druhý host. Lucie Vopálenská byla moderátorka a spoluautorka článku, redakční zkratka dci druhý autor; ani jedna není hostem. Milan Knížák byl předmětem vzpomínky, nikoli účastníkem vydání.",
+          "professionalSource": {
+            "label": "Institut Václava Klause – správní rada",
+            "url": "https://www.institutvk.cz/spravni-rada?mutace=cs"
+          },
+          "economic": "Strejček ve vydání popisuje Knížákovu osobnost, rebelství a působení v Národní galerii. Citovaný příspěvek neobsahuje návrh změnit celkové daně, veřejné výdaje ani přerozdělování, proto je na ekonomické ose mimo rozsah.",
+          "economicEvidence": {
+            "author": "Ivo Strejček",
+            "date": "2026-08-06",
+            "locator": "Oddíl Eruptivní osobnost – odpověď k rebelství Milana Knížáka",
+            "quote": "Milan Knížák byl eruptivní osobnost, vždycky antiestablishmentový, vždycky.",
+            "url": "https://plus.rozhlas.cz/knizak-byl-vzdy-proti-systemu-vzpomina-strejcek-fischer-kdyz-dostal-moc-staval-9634913"
+          },
+          "cultural": "Rozhovor hodnotí umělcovu povahu a vztah k establishmentu, ale Strejček v něm nenavrhuje rozšířit nebo omezit konkrétní osobní právo, soukromou volbu ani závazné kulturní pravidlo. Příspěvek je proto na kulturní ose mimo rozsah.",
+          "culturalEvidence": {
+            "author": "Ivo Strejček",
+            "date": "2026-08-06",
+            "locator": "Oddíl Eruptivní osobnost – odpověď k rebelství Milana Knížáka",
+            "quote": "Milan Knížák byl eruptivní osobnost, vždycky antiestablishmentový, vždycky.",
+            "url": "https://plus.rozhlas.cz/knizak-byl-vzdy-proti-systemu-vzpomina-strejcek-fischer-kdyz-dostal-moc-staval-9634913"
+          }
+        }
+      ]
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "petr-fischer",
+      "appearances": [
+        {
+          "date": "2026-08-06",
+          "show": "Pro a proti",
+          "topic": "Osobnost Milana Knížáka a jeho vztah k institucím",
+          "url": "https://www.mujrozhlas.cz/pro-proti/knizak-byl-vzdy-proti-systemu-vzpomina-strejcek-fischer-kdyz-dostal-moc-staval-se-jinym",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/knizak-byl-vzdy-proti-systemu-vzpomina-strejcek-fischer-kdyz-dostal-moc-staval-se-jinym",
+          "institution": null,
+          "roleNote": "ČRo představuje Fischera jako filozofa a publicistu, nikoli jako zástupce instituce. Vydání mělo jednu premiéru a tři textově jednoznačně spárované reprízy. Ivo Strejček byl druhý host. Lucie Vopálenská byla moderátorka a spoluautorka článku, redakční zkratka dci druhý autor; ani jedna není hostem. Milan Knížák byl předmětem vzpomínky, nikoli účastníkem vydání.",
+          "professionalSource": {
+            "label": "Český rozhlas – profesní profil Petra Fischera",
+            "url": "https://temata.rozhlas.cz/petr-fischer-5000643"
+          },
+          "economic": "Fischer analyzuje Knížákovu proměnu z kritika establishmentu v představitele veřejných institucí. Text nedokládá Fischerův vlastní návrh změnit celkové daně, veřejné výdaje ani přerozdělování, proto je příspěvek na ekonomické ose mimo rozsah.",
+          "economicEvidence": {
+            "author": "Petr Fischer",
+            "date": "2026-08-06",
+            "locator": "Oddíl Eruptivní osobnost – odpověď k výkonu moci",
+            "quote": "Jakmile se dostal k něčemu, čemu se říká moc – v pozici rektora nebo ředitele Národní galerie – tak se z něj stával trochu jiný člověk.",
+            "url": "https://plus.rozhlas.cz/knizak-byl-vzdy-proti-systemu-vzpomina-strejcek-fischer-kdyz-dostal-moc-staval-9634913"
+          },
+          "cultural": "Fischer posuzuje Knížákovu osobnost, veřejné funkce a autoritu. Neprosazuje zde změnu konkrétního osobního práva, rovného zacházení, soukromé volby ani tradičního pravidla, proto je příspěvek na kulturní ose mimo rozsah.",
+          "culturalEvidence": {
+            "author": "Petr Fischer",
+            "date": "2026-08-06",
+            "locator": "Oddíl Eruptivní osobnost – odpověď k výkonu moci",
+            "quote": "Jakmile se dostal k něčemu, čemu se říká moc – v pozici rektora nebo ředitele Národní galerie – tak se z něj stával trochu jiný člověk.",
+            "url": "https://plus.rozhlas.cz/knizak-byl-vzdy-proti-systemu-vzpomina-strejcek-fischer-kdyz-dostal-moc-staval-9634913"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "institut-vaclava-klause",
+      "name": "Institut Václava Klause",
+      "kind": "Liberálně-konzervativní think tank",
+      "description": "Český liberálně-konzervativní think tank založený v roce 2012, který se věnuje politickým, ekonomickým a společenským tématům a odkazu Václava Klause.",
+      "about": "https://www.institutvk.cz/o-institutu",
+      "finding": "ČRo uvádí Iva Strejčka z Institutu Václava Klause a oficiální web potvrzuje jeho členství ve správní radě i autorství knihy Fenomén Knížák. Vzpomínkové vydání ale nedokládá postoj instituce na ekonomické ani kulturní ose. Vlastní charakteristika IVK mluví obecně o volném trhu a tradičních hodnotách, bez konkrétního návrhu, který by podle metodiky stačil k číselnému skóre. Oficiální web zobrazuje logo institutu, ale neuvádí licenci k jeho převzetí; logo proto nezveřejňujeme.",
+      "publication": "https://www.institutvk.cz/publikace/2.html?p=3",
+      "example": {
+        "date": "2026-08-06",
+        "show": "Pro a proti",
+        "topic": "Osobnost Milana Knížáka a jeho vztah k institucím",
+        "url": "https://www.mujrozhlas.cz/pro-proti/knizak-byl-vzdy-proti-systemu-vzpomina-strejcek-fischer-kdyz-dostal-moc-staval-se-jinym"
+      },
+      "logoRules": "https://www.institutvk.cz/o-institutu",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-08-06",
+          "reason": "IVK se označuje za zastánce volného trhu, ale vzpomínkové vydání ani obecná charakteristika institutu neobsahují konkrétní návrh celkového směru daní, veřejných výdajů nebo přerozdělování. Institucionální ekonomické skóre proto chybí.",
+          "document": "Institut Václava Klause – O institutu",
+          "url": "https://www.institutvk.cz/o-institutu"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-08-06",
+          "reason": "IVK obecně uvádí obranu tradičních hodnot, ale bez konkrétního návrhu závazného pravidla nebo změny osobních práv nelze podle metodiky určit kulturní skóre. Vzpomínkové vydání takový podklad nepřidává.",
+          "document": "Institut Václava Klause – O institutu",
+          "url": "https://www.institutvk.cz/o-institutu"
+        }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "ivo-strejcek",
+      "institution": "institut-vaclava-klause",
+      "role": "Člen správní rady",
+      "checked": "2026-12-04",
+      "source": "https://www.institutvk.cz/spravni-rada?mutace=cs",
+      "label": "Institut Václava Klause – správní rada"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/knizak-byl-vzdy-proti-systemu-vzpomina-strejcek-fischer-kdyz-dostal-moc-staval-se-jinym",
+      "date": "2026-08-06",
+      "person": "Ivo Strejček",
+      "capacity": "institution",
+      "organization": "Institut Václava Klause",
+      "axis": "economic",
+      "status": "excluded",
+      "source": "https://plus.rozhlas.cz/knizak-byl-vzdy-proti-systemu-vzpomina-strejcek-fischer-kdyz-dostal-moc-staval-9634913",
+      "scopeSource": "https://plus.rozhlas.cz/knizak-byl-vzdy-proti-systemu-vzpomina-strejcek-fischer-kdyz-dostal-moc-staval-9634913",
+      "quote": "Milan Knížák byl eruptivní osobnost, vždycky antiestablishmentový, vždycky.",
+      "reason": "Strejček ve vydání popisuje Knížákovu osobnost, rebelství a působení v kulturních institucích, nikoli celkové daně, veřejné výdaje nebo přerozdělování. Jeho rovný podíl v premiéře a třech reprízách se proto vyjímá z ekonomické osy i jejího jmenovatele pokrytí.",
+      "author": "Ivo Strejček",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/knizak-byl-vzdy-proti-systemu-vzpomina-strejcek-fischer-kdyz-dostal-moc-staval-se-jinym",
+      "date": "2026-08-06",
+      "person": "Ivo Strejček",
+      "capacity": "institution",
+      "organization": "Institut Václava Klause",
+      "axis": "cultural",
+      "status": "excluded",
+      "source": "https://plus.rozhlas.cz/knizak-byl-vzdy-proti-systemu-vzpomina-strejcek-fischer-kdyz-dostal-moc-staval-9634913",
+      "scopeSource": "https://plus.rozhlas.cz/knizak-byl-vzdy-proti-systemu-vzpomina-strejcek-fischer-kdyz-dostal-moc-staval-9634913",
+      "quote": "Milan Knížák byl eruptivní osobnost, vždycky antiestablishmentový, vždycky.",
+      "reason": "Vzpomínka hodnotí Knížákovu povahu a vztah k establishmentu, ale nenavrhuje změnu osobních práv, soukromé volby ani závazného kulturního pravidla. Strejčkův rovný podíl v premiéře a třech reprízách se proto vyjímá z kulturní osy i jejího jmenovatele pokrytí.",
+      "author": "Ivo Strejček",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/knizak-byl-vzdy-proti-systemu-vzpomina-strejcek-fischer-kdyz-dostal-moc-staval-se-jinym",
+      "date": "2026-08-06",
+      "person": "Petr Fischer",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "source": "https://plus.rozhlas.cz/knizak-byl-vzdy-proti-systemu-vzpomina-strejcek-fischer-kdyz-dostal-moc-staval-9634913",
+      "scopeSource": "https://plus.rozhlas.cz/knizak-byl-vzdy-proti-systemu-vzpomina-strejcek-fischer-kdyz-dostal-moc-staval-9634913",
+      "quote": "Jakmile se dostal k něčemu, čemu se říká moc – v pozici rektora nebo ředitele Národní galerie – tak se z něj stával trochu jiný člověk.",
+      "reason": "Fischer analyzuje Knížákovu proměnu z kritika establishmentu v představitele veřejných institucí. Neformuluje vlastní návrh celkových daní, veřejných výdajů ani přerozdělování. Jeho rovný podíl v premiéře a třech reprízách se proto vyjímá z ekonomické osy i jejího jmenovatele pokrytí.",
+      "author": "Petr Fischer",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/knizak-byl-vzdy-proti-systemu-vzpomina-strejcek-fischer-kdyz-dostal-moc-staval-se-jinym",
+      "date": "2026-08-06",
+      "person": "Petr Fischer",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "source": "https://plus.rozhlas.cz/knizak-byl-vzdy-proti-systemu-vzpomina-strejcek-fischer-kdyz-dostal-moc-staval-9634913",
+      "scopeSource": "https://plus.rozhlas.cz/knizak-byl-vzdy-proti-systemu-vzpomina-strejcek-fischer-kdyz-dostal-moc-staval-9634913",
+      "quote": "Jakmile se dostal k něčemu, čemu se říká moc – v pozici rektora nebo ředitele Národní galerie – tak se z něj stával trochu jiný člověk.",
+      "reason": "Fischer hodnotí Knížákovu osobnost, veřejné funkce a autoritu, nikoli změnu konkrétního osobního práva, soukromé volby nebo tradičního pravidla. Jeho rovný podíl v premiéře a třech reprízách se proto vyjímá z kulturní osy i jejího jmenovatele pokrytí.",
+      "author": "Petr Fischer",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    }
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/knizak-byl-vzdy-proti-systemu-vzpomina-strejcek-fischer-kdyz-dostal-moc-staval-9634913": {
+      "presenter": "Lucie Vopálenská",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/06/plus.json",
+      "byline": [
+        "Lucie Vopálenská",
+        "dci"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/knizak-byl-vzdy-proti-systemu-vzpomina-strejcek-fischer-kdyz-dostal-moc-staval-9634913"
+    }
+  },
+  "images": {}
+}
