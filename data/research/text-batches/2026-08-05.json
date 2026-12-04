@@ -1,0 +1,253 @@
+{
+  "date": "2026-08-05",
+  "guestProfiles": [
+    {
+      "id": "jiri-rusnok",
+      "name": "Jiří Rusnok",
+      "description": "Ekonom, bývalý předseda vlády a guvernér České národní banky v letech 2016 až 2022. V Pro a proti hodnotil rozvolnění rozpočtových pravidel, veřejné investice a efektivitu státu.",
+      "appearances": [
+        {
+          "date": "2026-08-05",
+          "show": "Pro a proti",
+          "topic": "Rozvolnění rozpočtových pravidel, schodek a veřejné investice",
+          "url": "https://www.mujrozhlas.cz/pro-proti/nechceme-podvazat-hospodarsky-rust-tvrdi-spd-investujeme-hodne-ale-neefektivne-poukazuje",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/nechceme-podvazat-hospodarsky-rust-tvrdi-spd-investujeme-hodne-ale-neefektivne-poukazuje",
+          "institution": null,
+          "roleNote": "ČRo uvádí Rusnoka jako bývalého guvernéra České národní banky; nejde o zastupování ČNB. Vystoupil jako nezávislý odborný host proti Janu Hrnčířovi. Lucie Vopálenská byla moderátorka a spoluautorka článku, redakční zkratka esta druhý autor; ani jedna není hostem. Vydání mělo jednu premiéru a tři textově jednoznačně spárované reprízy.",
+          "professionalSource": {
+            "label": "Česká národní banka – Jiří Rusnok",
+            "url": "https://www.historie.cnb.cz/cs/statutarni_organy/rusnok_jiri.html"
+          },
+          "economic": "Rusnok požaduje v době růstu snižovat schodek a kritizuje neefektivní investice. Text ale neurčuje, zda má schodek klesnout snížením výdajů, zvýšením příjmů nebo jinou kombinací, proto je příspěvek relevantní, ale bez číselného skóre.",
+          "economicEvidence": {
+            "author": "Jiří Rusnok",
+            "date": "2026-08-05",
+            "locator": "Odpověď k rozvolnění rozpočtových pravidel v době růstu",
+            "quote": "Bylo normální, že bychom v době ekonomického růstu snižovali schodek. Nejde o konkrétní číslo.",
+            "url": "https://plus.rozhlas.cz/nechceme-podvazat-hospodarsky-rust-tvrdi-spd-investujeme-hodne-ale-neefektivne-9634667"
+          },
+          "cultural": "Debata se týká schodku, veřejných investic a efektivity státu. Rusnok nenavrhuje změnu osobních práv, soukromé volby ani tradičních pravidel, proto je příspěvek na kulturní ose mimo rozsah.",
+          "culturalEvidence": {
+            "author": "Jiří Rusnok",
+            "date": "2026-08-05",
+            "locator": "Odpověď k efektivitě veřejných investic",
+            "quote": "Investujeme hodně a relativně velmi neefektivně.",
+            "url": "https://plus.rozhlas.cz/nechceme-podvazat-hospodarsky-rust-tvrdi-spd-investujeme-hodne-ale-neefektivne-9634667"
+          }
+        }
+      ]
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "jan-hrncir",
+      "description": "Poslanec za SPD. V debatách obhajoval rozvolnění rozpočtových pravidel kvůli investicím a službám státu i mimořádné zdanění rafinerií.",
+      "appearances": [
+        {
+          "date": "2026-08-05",
+          "show": "Pro a proti",
+          "topic": "Rozvolnění rozpočtových pravidel, schodek a veřejné investice",
+          "url": "https://www.mujrozhlas.cz/pro-proti/nechceme-podvazat-hospodarsky-rust-tvrdi-spd-investujeme-hodne-ale-neefektivne-poukazuje",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/nechceme-podvazat-hospodarsky-rust-tvrdi-spd-investujeme-hodne-ale-neefektivne-poukazuje",
+          "institution": "spd",
+          "affiliationRole": "Poslanec",
+          "roleNote": "ČRo uvádí Hrnčíře jako poslance SPD a zastánce rozvolnění rozpočtových pravidel. Jiří Rusnok byl druhý host. Lucie Vopálenská byla moderátorka a spoluautorka článku, redakční zkratka esta druhý autor; ani jedna není hostem. Vydání mělo jednu premiéru a tři textově jednoznačně spárované reprízy.",
+          "professionalSource": {
+            "label": "ČRo Plus – účast a politická příslušnost",
+            "url": "https://plus.rozhlas.cz/nechceme-podvazat-hospodarsky-rust-tvrdi-spd-investujeme-hodne-ale-neefektivne-9634667"
+          },
+          "economic": "Hrnčíř osobně obhajuje rozvolnění pravidel, aby se neškrtaly investice a služby státu. Jde o omezenou podporu vyšších veřejných výdajů oproti popsanému výchozímu rozpočtu, proto se použije jeho osobní ekonomické skóre +1, nikoli odlišné programové skóre SPD.",
+          "economicEvidence": {
+            "author": "Jan Hrnčíř",
+            "date": "2026-08-05",
+            "locator": "Úvodní odpověď k důvodům rozvolnění rozpočtových pravidel",
+            "quote": "Jakákoliv vláda, která by nastoupila po podzimních volbách, by rozvolnění musela udělat, protože schodek pro příští rok byl na úrovni 150 miliard korun, což by znamenalo výrazné proškrtání investic a možná i některých dalších služeb státu. A tomu se chceme vyvarovat.",
+            "url": "https://plus.rozhlas.cz/nechceme-podvazat-hospodarsky-rust-tvrdi-spd-investujeme-hodne-ale-neefektivne-9634667"
+          },
+          "cultural": "Vydání se omezuje na schodek, investice a služby státu. Hrnčíř zde nenavrhuje změnu osobních práv, soukromé volby ani tradičních pravidel, proto je příspěvek na kulturní ose mimo rozsah.",
+          "culturalEvidence": {
+            "author": "Jan Hrnčíř",
+            "date": "2026-08-05",
+            "locator": "Odpověď k dopadu škrtů na hospodářský růst",
+            "quote": "Kdyby se sáhlo do investic, podvázalo by to budoucí hospodářský růst.",
+            "url": "https://plus.rozhlas.cz/nechceme-podvazat-hospodarsky-rust-tvrdi-spd-investujeme-hodne-ale-neefektivne-9634667"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [],
+  "affiliations": [
+    {
+      "guest": "jan-hrncir",
+      "institution": "spd",
+      "role": "Poslanec",
+      "checked": "2026-12-04",
+      "source": "https://plus.rozhlas.cz/nechceme-podvazat-hospodarsky-rust-tvrdi-spd-investujeme-hodne-ale-neefektivne-9634667",
+      "label": "ČRo Plus – Jan Hrnčíř jako poslanec SPD"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "jan-hrncir-economic-2026-08",
+      "subject": "jan-hrncir",
+      "organization": null,
+      "axis": "economic",
+      "score": 1,
+      "since": "2026-08-05",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "aff0511",
+      "reviewedAt": "2026-12-04",
+      "reason": "Hrnčíř osobně podporuje rozvolnění rozpočtových pravidel, aby se oproti připravovanému rozpočtu nemusely výrazně škrtat veřejné investice a některé služby státu. Jde o omezenou podporu vyšších veřejných výdajů, což odpovídá ekonomickému skóre +1.",
+      "counterevidence": "Hrnčíř současně říká, že vláda nechce zemi výrazně zadlužovat a chce škrtat provozní výdaje. Neprosazuje plošné zvýšení daní ani široké přerozdělování, proto podklad nestačí na +2. Jde o jeho osobní obhajobu konkrétního kroku, nikoli automaticky o změnu institucionálního skóre SPD.",
+      "evidence": {
+        "author": "Jan Hrnčíř",
+        "date": "2026-08-05",
+        "url": "https://plus.rozhlas.cz/nechceme-podvazat-hospodarsky-rust-tvrdi-spd-investujeme-hodne-ale-neefektivne-9634667",
+        "quote": "Jakákoliv vláda, která by nastoupila po podzimních volbách, by rozvolnění musela udělat, protože schodek pro příští rok byl na úrovni 150 miliard korun, což by znamenalo výrazné proškrtání investic a možná i některých dalších služeb státu. A tomu se chceme vyvarovat.",
+        "locator": "Úvodní odpověď k důvodům rozvolnění rozpočtových pravidel"
+      },
+      "evidenceHash": "44691c35e322c0ca9f00625b4baadc2152ad542e99c1ed108b3fd3ae9a165128"
+    },
+    {
+      "id": "jiri-rusnok-economic-insufficient-2026-08",
+      "subject": "jiri-rusnok",
+      "organization": null,
+      "axis": "economic",
+      "score": null,
+      "since": "2026-08-05",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "aff0511",
+      "reviewedAt": "2026-12-04",
+      "reason": "Rusnok požaduje v době hospodářského růstu snižovat schodek a kritizuje neefektivní investice. Ekonomická relevance je doložena, ale text neříká, zda má schodek klesnout snížením výdajů, zvýšením příjmů nebo jinou kombinací.",
+      "counterevidence": "Požadavek snižovat schodek může naznačovat výdajovou zdrženlivost, Rusnok však zároveň neodmítá veřejné investice a kritizuje především jejich efektivitu. Bez konkrétního směru celkových daní, výdajů nebo přerozdělování by číselné skóre bylo domněnkou.",
+      "evidence": {
+        "author": "Jiří Rusnok",
+        "date": "2026-08-05",
+        "url": "https://plus.rozhlas.cz/nechceme-podvazat-hospodarsky-rust-tvrdi-spd-investujeme-hodne-ale-neefektivne-9634667",
+        "quote": "Bylo normální, že bychom v době ekonomického růstu snižovali schodek. Nejde o konkrétní číslo.",
+        "locator": "Odpověď k rozvolnění rozpočtových pravidel v době růstu"
+      },
+      "evidenceHash": "72b1227fffe59e060e2269c1441a59969ef17fae6f0ecb23fe188742f28c2b61"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/nechceme-podvazat-hospodarsky-rust-tvrdi-spd-investujeme-hodne-ale-neefektivne-poukazuje",
+      "date": "2026-08-05",
+      "person": "Jan Hrnčíř",
+      "subject": "jan-hrncir",
+      "capacity": "politician",
+      "organization": "SPD",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "jan-hrncir-economic-2026-08",
+      "source": "https://plus.rozhlas.cz/nechceme-podvazat-hospodarsky-rust-tvrdi-spd-investujeme-hodne-ale-neefektivne-9634667",
+      "quote": "Jakákoliv vláda, která by nastoupila po podzimních volbách, by rozvolnění musela udělat, protože schodek pro příští rok byl na úrovni 150 miliard korun, což by znamenalo výrazné proškrtání investic a možná i některých dalších služeb státu. A tomu se chceme vyvarovat.",
+      "reason": "Hrnčíř osobně obhajuje rozvolnění pravidel kvůli zachování veřejných investic a služeb. Na jeho rovný podíl v premiéře a třech reprízách se použije osobní ekonomické skóre +1, nikoli programové skóre SPD.",
+      "author": "Jan Hrnčíř",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/nechceme-podvazat-hospodarsky-rust-tvrdi-spd-investujeme-hodne-ale-neefektivne-poukazuje",
+      "date": "2026-08-05",
+      "person": "Jan Hrnčíř",
+      "capacity": "politician",
+      "organization": "SPD",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/nechceme-podvazat-hospodarsky-rust-tvrdi-spd-investujeme-hodne-ale-neefektivne-9634667",
+      "scopeSource": "https://plus.rozhlas.cz/nechceme-podvazat-hospodarsky-rust-tvrdi-spd-investujeme-hodne-ale-neefektivne-9634667",
+      "quote": "Kdyby se sáhlo do investic, podvázalo by to budoucí hospodářský růst.",
+      "reason": "Hrnčíř řeší schodek, investice a služby státu, nikoli změnu osobních práv, soukromé volby nebo tradičních pravidel. Jeho rovný podíl v premiéře a třech reprízách se proto vyjímá z kulturní osy i jejího jmenovatele pokrytí.",
+      "author": "Jan Hrnčíř",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/nechceme-podvazat-hospodarsky-rust-tvrdi-spd-investujeme-hodne-ale-neefektivne-poukazuje",
+      "date": "2026-08-05",
+      "person": "Jiří Rusnok",
+      "subject": "jiri-rusnok",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "jiri-rusnok-economic-insufficient-2026-08",
+      "source": "https://plus.rozhlas.cz/nechceme-podvazat-hospodarsky-rust-tvrdi-spd-investujeme-hodne-ale-neefektivne-9634667",
+      "quote": "Bylo normální, že bychom v době ekonomického růstu snižovali schodek. Nejde o konkrétní číslo.",
+      "reason": "Rusnok řeší požadovaný vývoj schodku a efektivitu investic. Jeho rovný podíl je ekonomicky relevantní, ale posudek zůstává bez čísla, protože text neurčuje směr celkových výdajů, daní nebo přerozdělování.",
+      "author": "Jiří Rusnok",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/nechceme-podvazat-hospodarsky-rust-tvrdi-spd-investujeme-hodne-ale-neefektivne-poukazuje",
+      "date": "2026-08-05",
+      "person": "Jiří Rusnok",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/nechceme-podvazat-hospodarsky-rust-tvrdi-spd-investujeme-hodne-ale-neefektivne-9634667",
+      "scopeSource": "https://plus.rozhlas.cz/nechceme-podvazat-hospodarsky-rust-tvrdi-spd-investujeme-hodne-ale-neefektivne-poukazuje",
+      "quote": "Investujeme hodně a relativně velmi neefektivně.",
+      "reason": "Rusnok hodnotí schodek a efektivitu veřejných investic, nikoli změnu osobních práv, soukromé volby nebo tradičních pravidel. Jeho rovný podíl v premiéře a třech reprízách se proto vyjímá z kulturní osy i jejího jmenovatele pokrytí.",
+      "author": "Jiří Rusnok",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    }
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/nechceme-podvazat-hospodarsky-rust-tvrdi-spd-investujeme-hodne-ale-neefektivne-9634667": {
+      "presenter": "Lucie Vopálenská",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/05/plus.json",
+      "byline": [
+        "Lucie Vopálenská",
+        "esta"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/nechceme-podvazat-hospodarsky-rust-tvrdi-spd-investujeme-hodne-ale-neefektivne-9634667"
+    }
+  },
+  "images": {
+    "jiri-rusnok": {
+      "source": "https://commons.wikimedia.org/wiki/File:Rusnok_Ji%C5%99%C3%AD_2013.JPG",
+      "credit": "David Sedlecký",
+      "license": "CC BY-SA 3.0",
+      "image": "/profily/jiri-rusnok.jpg",
+      "original": true,
+      "alt": "Jiří Rusnok v roce 2013"
+    }
+  }
+}

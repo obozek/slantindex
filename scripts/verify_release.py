@@ -289,11 +289,16 @@ def verify_sample(data, slots, lower, upper):
                     continue
                 check(decision["status"], "relevant", "contribution relevance")
                 review = audit["assessments"][decision["assessment"]]
+                represented = (decision["capacity"] in ("politician", "institution")
+                               and review["organization"] == decision["organization"]
+                               and review["organization"] in ep["organizations"])
+                personal = (decision["capacity"] in ("independent", "politician", "public-official", "expert")
+                            and review["organization"] is None
+                            and decision.get("subject") == review["subject"])
                 if not (review["decision"] == "approved" and review["publishable"] is True
-                        and review["axis"] == axis and review["organization"] == decision["organization"]
-                        and review["organization"] in ep["organizations"]
+                        and review["axis"] == axis and (represented or personal)
                         and review["since"] <= ep["date"] and (not review["until"] or ep["date"] < review["until"])):
-                    raise ValueError("Inapplicable institutional assessment")
+                    raise ValueError("Inapplicable assessment owner")
                 weight = Fraction(str(term["minutes"])) * 60 / divisor
                 if review["status"] == "scored":
                     bins[str(review["score"])] += weight

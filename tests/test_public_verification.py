@@ -39,8 +39,8 @@ class PublicVerificationTests(unittest.TestCase):
     def test_institution_decision_replays_from_published_guest_credits(self):
         data = deepcopy(self.observed)
         axes = data["views"]["prehled"]["filters"]["externi"]["summary"]["axes"]
-        self.assertEqual(axes["economic"]["time"]["bins"]["1"], 247 * 60)
-        self.assertEqual(axes["economic"]["time"]["bins"]["-1"], 494.5 * 60)
+        self.assertEqual(axes["economic"]["time"]["bins"]["1"], 299.5 * 60)
+        self.assertEqual(axes["economic"]["time"]["bins"]["-1"], 442 * 60)
         self.assertEqual(axes["economic"]["time"]["bins"]["-2"], 39 * 60)
         self.assertEqual(axes["economic"]["time"]["bins"]["2"], 13.5 * 60)
         self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredMinutes"], 794.0)
@@ -145,18 +145,19 @@ class PublicVerificationTests(unittest.TestCase):
             assessments = {
                 row[0]: json.loads(row[1]) for row in db.execute(
                     """SELECT id, document FROM public_assessment
-                       WHERE id IN ('spd-economic-2025', 'spd-cultural-2024',
+                       WHERE id IN ('jan-hrncir-economic-2026-08', 'spd-economic-2025', 'spd-cultural-2024',
                                     'top-09-economic-2026', 'top-09-cultural-2024')""")
             }
         self.assertEqual([(person, axis, linked, json.loads(document)["status"])
                           for person, axis, linked, document in rows],
                          [("Jan Hrnčíř", "cultural", None, "excluded"),
-                          ("Jan Hrnčíř", "economic", "spd-economic-2025", "relevant"),
+                          ("Jan Hrnčíř", "economic", "jan-hrncir-economic-2026-08", "relevant"),
                           ("Jan Jakob", "cultural", None, "excluded"),
                           ("Jan Jakob", "economic", "top-09-economic-2026", "relevant")])
         self.assertEqual({key: (review["status"], review["score"])
                           for key, review in assessments.items()},
-                         {"spd-economic-2025": ("scored", -1),
+                         {"jan-hrncir-economic-2026-08": ("scored", 1),
+                          "spd-economic-2025": ("scored", -1),
                           "spd-cultural-2024": ("scored", -1),
                           "top-09-economic-2026": ("scored", -1),
                           "top-09-cultural-2024": ("scored", 1)})
