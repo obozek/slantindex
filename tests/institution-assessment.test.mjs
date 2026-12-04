@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import test from "node:test";
 import {
-  assessmentAt, assessmentOwnership, mergeEditorialAssessments,
+  assessmentAt, assessmentOwnedBy, assessmentOwnership, mergeEditorialAssessments,
 } from "../site/src/lib/assessment-selection.ts";
 
 const assessments = [
@@ -67,4 +67,16 @@ test("guest previews distinguish an institution score from a personal score", ()
     assessmentOwnership({organization: null}, "Apolena Rychlíková"),
     {owner: "osoby Apolena Rychlíková", scoreLabel: "Osobní skóre"},
   );
+});
+
+test("institution previews resolve assessments whose subject is its representative", () => {
+  const owned = [["festival-cultural", {
+    subject: "jiri-ludvik", organization: "hudebni-festival-znojmo",
+    axis: "cultural", score: 1, since: "2026-11-27", until: null,
+  }]];
+  const current = assessmentOwnedBy(
+    owned, "hudebni-festival-znojmo", "cultural", "2026-12-03",
+  );
+  assert.equal(current?.[0], "festival-cultural");
+  assert.equal(current?.[1].score, 1);
 });

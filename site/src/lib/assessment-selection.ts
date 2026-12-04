@@ -1,5 +1,6 @@
 export type DatedAssessment = {
   subject: string;
+  organization?: string | null;
   axis: string;
   since: string;
   until: string | null;
@@ -31,6 +32,15 @@ export function assessmentAt<T extends DatedAssessment>(
 ) {
   return assessments.find(([, review]) =>
     review.subject === subject && review.axis === axis &&
+    review.since <= asOf && (!review.until || asOf < review.until)
+  );
+}
+
+export function assessmentOwnedBy<T extends DatedAssessment>(
+  assessments: [string, T][], owner: string, axis: string, asOf: string,
+) {
+  return assessments.find(([, review]) =>
+    (review.subject === owner || review.organization === owner) && review.axis === axis &&
     review.since <= asOf && (!review.until || asOf < review.until)
   );
 }

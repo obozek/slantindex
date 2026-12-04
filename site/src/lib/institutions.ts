@@ -1,6 +1,6 @@
 import {data, entityUrl} from "./data";
 import type {Axis, Credit} from "./data";
-import {assessmentAt} from "./assessment-selection";
+import {assessmentOwnedBy} from "./assessment-selection";
 import {publicAssessments} from "./reviews";
 
 // Editorial profiles can include completed days stored outside the rolling
@@ -12,7 +12,9 @@ export const profileAssessmentDate = Object.keys(data.additionalSchedules ?? {})
 );
 
 export function institutionAssessment(id: string, axis: Axis, asOf = profileAssessmentDate) {
-  return assessmentAt(Object.entries({...publicAssessments, ...data.records.assessment}), id, axis, asOf);
+  return assessmentOwnedBy(
+    Object.entries({...publicAssessments, ...data.records.assessment}), id, axis, asOf,
+  );
 }
 
 export function institutionRows(credits: Credit[], catalogueCounts?: Map<string, number>) {
