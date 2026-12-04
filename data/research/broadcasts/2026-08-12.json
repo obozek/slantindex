@@ -1,0 +1,49 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-08-12",
+    "topic": "Plošný zákaz mobilních telefonů ve školách",
+    "source": "https://www.mujrozhlas.cz/pro-proti/kazda-skola-je-jina-namita-reditel-proti-plosnemu-zakazu-mobilu-reditelka-je-treba",
+    "organizations": [
+      "Základní škola Mníšek pod Brdy",
+      "Základní škola Dobříš"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/kazda-skola-je-jina-namita-reditel-proti-plosnemu-zakazu-mobilu-reditelka-je-9636055",
+    "guestCredits": [
+      {
+        "name": "Michaela Pažoutová",
+        "capacity": "ředitelka Základní školy Mníšek pod Brdy"
+      },
+      {
+        "name": "Petr Hlinka",
+        "capacity": "ředitel Základní školy Dobříš"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21199044,
+        "start": "2026-08-12T09:35:03+02:00",
+        "end": "2026-08-12T10:00:00+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21199074,
+        "start": "2026-08-12T14:33:41+02:00",
+        "end": "2026-08-12T14:58:34+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21199107,
+        "start": "2026-08-12T22:34:23+02:00",
+        "end": "2026-08-12T22:58:32+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21199127,
+        "start": "2026-08-13T03:33:08+02:00",
+        "end": "2026-08-13T03:58:01+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]

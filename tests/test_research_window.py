@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 51646)
-Total output lines: 3477
-
 from copy import deepcopy
 from collections import Counter
 from datetime import date
@@ -1642,7 +1639,109 @@ class ResearchWindowTests(unittest.TestCase):
                          "2c77d2dbce0f829ec552b92ad1f5dc1743a89773738b69b67797df634ef98672")
 
         profiles = {item["id"]: item for item in
-            …1646 tokens truncated… = [item for item in reviewed["appearances"]
+                    json.loads((source / "public-guest-profiles.json").read_text())}
+        self.assertEqual(profiles["martin-panek"]["appearances"][0]["institution"],
+                         "institut-liberalnich-studii")
+        self.assertEqual(profiles["daniel-hule"]["appearances"][0]["institution"],
+                         "clovek-v-tisni")
+        self.assertIn("nepřebíráme", profiles["daniel-hule"]["portraitNote"]["text"])
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        self.assertTrue({("martin-panek", "institut-liberalnich-studii"),
+                         ("daniel-hule", "clovek-v-tisni")} <=
+                        {(item["guest"], item["institution"]) for item in affiliations})
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        self.assertEqual(credits[episode["creditSource"]]["presenter"], "Lukáš Matoška")
+        self.assertEqual(credits[episode["creditSource"]]["byline"],
+                         ["Lukáš Matoška", "esta"])
+        images = json.loads((source / "profile-images.json").read_text())
+        self.assertEqual(images["martin-panek"]["license"], "CC BY-SA 4.0")
+        self.assertEqual(images["institut-liberalnich-studii"]["license"],
+                         "CC BY-SA 4.0")
+        self.assertEqual(images["clovek-v-tisni"]["license"], "Public domain")
+        for key in ("martin-panek", "institut-liberalnich-studii", "clovek-v-tisni"):
+            self.assertTrue((ROOT / "site/public" /
+                             images[key]["image"].lstrip("/")).is_file())
+
+    def test_september_building_law_debate_is_excluded_from_both_axes(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/pro-proti/"
+                     "stavebni-novela-je-prinos-ale-siri-se-kolem-ni-myty-"
+                     "rika-zmocnenkyne-pravnicka-kritika-ma")
+        episode = json.loads((source / "broadcasts" / "2026-09-10.json").read_text())[0]
+        self.assertEqual((episode["date"], episode["organizations"]),
+                         ("2026-09-10", ["Ministerstvo pro místní rozvoj",
+                                         "Právnická fakulta Univerzity Karlovy"]))
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]], [
+            (21257197, False), (21257227, True), (21257261, True),
+            (21257281, True),
+        ])
+        self.assertEqual([item["name"] for item in episode["guestCredits"]],
+                         ["Hana Landová", "Martina Franková"])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        decisions = [item for item in reviewed["appearances"]
+                     if item["recording"] == recording]
+        self.assertEqual({(item["person"], item["axis"], item["status"],
+                           item["assessment"]) for item in decisions}, {
+            ("Hana Landová", "economic", "excluded", None),
+            ("Hana Landová", "cultural", "excluded", None),
+            ("Martina Franková", "economic", "excluded", None),
+            ("Martina Franková", "cultural", "excluded", None),
+        })
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in decisions}, {("equal-share", 2)})
+        self.assertTrue(all(item.get("scopeSource") == item["source"]
+                            for item in decisions))
+
+        profiles = {item["id"]: item for item in
+                    json.loads((source / "public-guest-profiles.json").read_text())}
+        for key, institution in (("hana-landova", "ministerstvo-pro-mistni-rozvoj"),
+                                 ("martina-frankova", "pravnicka-fakulta-uk")):
+            self.assertEqual(profiles[key]["appearances"][0]["institution"], institution)
+            self.assertIn("nepřebíráme", profiles[key]["portraitNote"]["text"])
+            self.assertIn("mimo ekonomickou osu",
+                          profiles[key]["appearances"][0]["economic"])
+            self.assertIn("mimo kulturní osu",
+                          profiles[key]["appearances"][0]["cultural"])
+
+        institutions = {item["id"]: item for item in
+                        json.loads((source / "institutions.json").read_text())}
+        self.assertIn("ministerstvo-pro-mistni-rozvoj", institutions)
+        self.assertIn("pravnicka-fakulta-uk", institutions)
+        affiliations = json.loads((source / "guest-affiliations.json").read_text())
+        self.assertTrue({("hana-landova", "ministerstvo-pro-mistni-rozvoj"),
+                         ("martina-frankova", "pravnicka-fakulta-uk")} <=
+                        {(item["guest"], item["institution"])
+                         for item in affiliations})
+        credits = json.loads((source / "text-edition-credits.json").read_text())
+        self.assertEqual(credits[episode["creditSource"]]["presenter"], "Lukáš Matoška")
+        self.assertEqual(credits[episode["creditSource"]]["byline"],
+                         ["Lukáš Matoška", "esta"])
+        images = json.loads((source / "profile-images.json").read_text())
+        self.assertEqual(images["pravnicka-fakulta-uk"]["license"], "CC BY-SA 4.0")
+        self.assertEqual(images["ministerstvo-pro-mistni-rozvoj"]["license"],
+                         "Official logo – external-use rules")
+        for key in ("pravnicka-fakulta-uk", "ministerstvo-pro-mistni-rozvoj"):
+            self.assertTrue((ROOT / "site/public" /
+                             images[key]["image"].lstrip("/")).is_file())
+
+    def test_september_serbia_debate_excludes_both_axes_and_publishes_affiliation_conflict(self):
+        source = ROOT / "data/research"
+        recording = ("https://www.mujrozhlas.cz/pro-proti/"
+                     "pohreb-mladice-mela-evropa-vic-odsoudit-mini-kolar-"
+                     "stanek-meli-bychom-tu-zemi-trochu")
+        episode = json.loads((source / "broadcasts" / "2026-09-09.json").read_text())[0]
+        self.assertEqual((episode["date"], episode["organizations"]),
+                         ("2026-09-09", ["Motoristé sobě", "TOP 09"]))
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]], [
+            (21257086, False), (21257116, True), (21257149, True),
+            (21257169, True),
+        ])
+        self.assertEqual([item["name"] for item in episode["guestCredits"]],
+                         ["Antonín Staněk", "Ondřej Kolář"])
+
+        reviewed = json.loads((source / "reviewed-contributions.json").read_text())
+        decisions = [item for item in reviewed["appearances"]
                      if item["recording"] == recording]
         self.assertEqual({(item["person"], item["axis"], item["status"],
                            item["assessment"]) for item in decisions}, {
@@ -3374,5 +3473,47 @@ class ResearchWindowTests(unittest.TestCase):
         patch = batch["guestProfilePatches"][0]
         self.assertEqual(patch["id"], "alexandr-vondra")
         self.assertIn("nepřiřazujeme", patch["appearances"][0]["roleNote"])
+        self.assertEqual(batch["credits"][episode["creditSource"]]["presenter"],
+                         "Lucie Vopálenská")
+
+    def test_school_phone_debate_scores_people_not_their_schools(self):
+        source = ROOT / "data/research"
+        episodes = json.loads((source / "broadcasts" / "2026-08-12.json").read_text())
+        self.assertEqual(len(episodes), 1)
+        episode = episodes[0]
+        self.assertEqual({credit["name"] for credit in episode["guestCredits"]},
+                         {"Michaela Pažoutová", "Petr Hlinka"})
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]],
+                         [(21199044, False), (21199074, True),
+                          (21199107, True), (21199127, True)])
+
+        batch = json.loads((source / "text-batches" / "2026-08-12.json").read_text())
+        assessments = {item["id"]: item for item in batch["assessments"]}
+        self.assertEqual({(item["subject"], item["axis"], item["score"])
+                          for item in assessments.values()}, {
+            ("michaela-pazoutova", "cultural", -1),
+            ("petr-hlinka", "cultural", 0),
+        })
+        decisions = batch["reviewedAppearances"]
+        self.assertEqual(len(decisions), 4)
+        self.assertEqual({(item["person"], item["axis"], item["status"])
+                          for item in decisions}, {
+            ("Michaela Pažoutová", "economic", "excluded"),
+            ("Michaela Pažoutová", "cultural", "relevant"),
+            ("Petr Hlinka", "economic", "excluded"),
+            ("Petr Hlinka", "cultural", "relevant"),
+        })
+        self.assertTrue(all("assessment" not in item
+                            for item in decisions if item["status"] == "excluded"))
+        self.assertEqual({(item["creditMethod"], item["participantCount"])
+                          for item in decisions}, {("equal-share", 2)})
+        self.assertEqual({item["id"] for item in batch["institutions"]}, {
+            "zakladni-skola-mnisek-pod-brdy", "zakladni-skola-dobris",
+        })
+        self.assertTrue(all("nepřenáší" in item["finding"]
+                            for item in batch["institutions"]))
+        self.assertTrue(all("Fotografii proto nepřebíráme"
+                            in profile["portraitNote"]["text"]
+                            for profile in batch["guestProfiles"]))
         self.assertEqual(batch["credits"][episode["creditSource"]]["presenter"],
                          "Lucie Vopálenská")

@@ -1,0 +1,322 @@
+{
+  "date": "2026-08-12",
+  "guestProfiles": [
+    {
+      "id": "michaela-pazoutova",
+      "name": "Michaela Pažoutová",
+      "description": "Ředitelka ZŠ Mníšek pod Brdy. V Pro a proti hájila plošný zákaz mobilních telefonů ve školách, doplněný vysvětlováním a alternativními aktivitami.",
+      "portraitNote": {
+        "text": "Oficiální profil ZŠ Mníšek pod Brdy zveřejňuje ověřenou fotografii Michaely Pažoutové, ale neuvádí licenci k jejímu dalšímu užití. Fotografii proto nepřebíráme.",
+        "url": "https://www.zsmnisek.cz/nas-tym/michaela-pazoutova/",
+        "label": "ZŠ Mníšek pod Brdy – profil ředitelky a fotografie"
+      },
+      "appearances": [
+        {
+          "date": "2026-08-12",
+          "show": "Pro a proti",
+          "topic": "Plošný zákaz mobilních telefonů ve školách",
+          "url": "https://www.mujrozhlas.cz/pro-proti/kazda-skola-je-jina-namita-reditel-proti-plosnemu-zakazu-mobilu-reditelka-je-treba",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/kazda-skola-je-jina-namita-reditel-proti-plosnemu-zakazu-mobilu-reditelka-je-treba",
+          "institution": "zakladni-skola-mnisek-pod-brdy",
+          "affiliationRole": "Ředitelka",
+          "roleNote": "Program ČRo uvádí Pažoutovou jako hostku a ředitelku ZŠ Mníšek pod Brdy. Jde o doloženou pracovní příslušnost; osobní kulturní posudek vychází z její přímé odpovědi a nepřenáší se na školu. Vydání mělo jednu premiéru a tři textově jednoznačně spárované reprízy. Lucie Vopálenská byla moderátorka a spoluautorka textu, redakční zkratka jud druhý autor; ani jedna není hostem.",
+          "professionalSource": {
+            "label": "ZŠ Mníšek pod Brdy – profil ředitelky",
+            "url": "https://www.zsmnisek.cz/nas-tym/michaela-pazoutova/"
+          },
+          "economic": "Debata se omezuje na pravidla používání mobilních telefonů ve školách, soustředění žáků a doprovodné vzdělávací aktivity. Nedokládá návrh měnit daně, celkové veřejné výdaje ani rozsah přerozdělování, proto je příspěvek na ekonomické ose mimo rozsah.",
+          "economicEvidence": {
+            "author": "Michaela Pažoutová",
+            "date": "2026-08-12",
+            "locator": "Odpověď na úvodní otázku k zákazu mobilů",
+            "quote": "My jsme k tomuto rozhodnutí došli už před dvěma lety. Na naší škole už dva roky regulujeme používání mobilních telefonů.",
+            "url": "https://plus.rozhlas.cz/kazda-skola-je-jina-namita-reditel-proti-plosnemu-zakazu-mobilu-reditelka-je-9636055"
+          },
+          "cultural": "Pažoutová vítá závazný plošný zákaz mobilních telefonů ve školách a považuje regulaci za nutnou. Jde o doložené omezení osobní volby v jedné oblasti, proto platí její schválené osobní kulturní skóre −1; nejde o skóre školy.",
+          "culturalEvidence": {
+            "author": "Michaela Pažoutová",
+            "date": "2026-08-12",
+            "locator": "Odpověď na úvodní otázku k zákazu mobilů",
+            "quote": "My jsme k tomuto rozhodnutí došli už před dvěma lety. Na naší škole už dva roky regulujeme používání mobilních telefonů. Myslím si, že to je opravdu nutné, protože sami víme, co průzkumy dokazují a jaký negativní vliv to má na fungování žáků.",
+            "url": "https://plus.rozhlas.cz/kazda-skola-je-jina-namita-reditel-proti-plosnemu-zakazu-mobilu-reditelka-je-9636055"
+          }
+        }
+      ]
+    },
+    {
+      "id": "petr-hlinka",
+      "name": "Petr Hlinka",
+      "description": "Ředitel ZŠ Dobříš. V Pro a proti podporoval regulaci telefonů ve škole, ale odmítl jednotný plošný zákaz a obhajoval omezené mobilní zóny.",
+      "portraitNote": {
+        "text": "Oficiální profil ZŠ Dobříš zveřejňuje ověřenou fotografii Petra Hlinky, ale neuvádí licenci k jejímu dalšímu užití. Fotografii proto nepřebíráme.",
+        "url": "https://www.zsdobris.cz/pedagogove/petr-hlinka/",
+        "label": "ZŠ Dobříš – profil ředitele a fotografie"
+      },
+      "appearances": [
+        {
+          "date": "2026-08-12",
+          "show": "Pro a proti",
+          "topic": "Plošný zákaz mobilních telefonů ve školách",
+          "url": "https://www.mujrozhlas.cz/pro-proti/kazda-skola-je-jina-namita-reditel-proti-plosnemu-zakazu-mobilu-reditelka-je-treba",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/kazda-skola-je-jina-namita-reditel-proti-plosnemu-zakazu-mobilu-reditelka-je-treba",
+          "institution": "zakladni-skola-dobris",
+          "affiliationRole": "Ředitel školy a statutární orgán",
+          "roleNote": "Program ČRo uvádí Hlinku jako hosta a ředitele ZŠ Dobříš. Jde o doloženou pracovní příslušnost; osobní kulturní posudek vychází z jeho přímé odpovědi a nepřenáší se na školu. Vydání mělo jednu premiéru a tři textově jednoznačně spárované reprízy. Lucie Vopálenská byla moderátorka a spoluautorka textu, redakční zkratka jud druhý autor; ani jedna není hostem.",
+          "professionalSource": {
+            "label": "ZŠ Dobříš – profil ředitele",
+            "url": "https://www.zsdobris.cz/pedagogove/petr-hlinka/"
+          },
+          "economic": "Debata se omezuje na pravidla používání mobilních telefonů, výuku a školní přestávky. Nedokládá návrh měnit daně, celkové veřejné výdaje ani rozsah přerozdělování, proto je příspěvek na ekonomické ose mimo rozsah.",
+          "economicEvidence": {
+            "author": "Petr Hlinka",
+            "date": "2026-08-12",
+            "locator": "Odpověď na úvodní otázku k zákazu mobilů",
+            "quote": "Já nechci říct, že jsem proti, ale vítám nějakou regulaci. Souhlasím s paní Pažoutovou, taky se teď dva roky snažíme nějak regulovat.",
+            "url": "https://plus.rozhlas.cz/kazda-skola-je-jina-namita-reditel-proti-plosnemu-zakazu-mobilu-reditelka-je-9636055"
+          },
+          "cultural": "Hlinka podporuje regulaci telefonů, ale odmítá jednotný plošný zákaz a zachovává omezené mobilní zóny. Doložený střed mezi zákazem a volným používáním odpovídá jeho schválenému osobnímu kulturnímu skóre 0; nejde o skóre školy.",
+          "culturalEvidence": {
+            "author": "Petr Hlinka",
+            "date": "2026-08-12",
+            "locator": "Odpověď na úvodní otázku k zákazu mobilů",
+            "quote": "Já nechci říct, že jsem proti, ale vítám nějakou regulaci. Souhlasím s paní Pažoutovou, taky se teď dva roky snažíme nějak regulovat. Ale nelíbí se mi jednotné plošné řešení, protože každá škola je jiná, má jiné podmínky.",
+            "url": "https://plus.rozhlas.cz/kazda-skola-je-jina-namita-reditel-proti-plosnemu-zakazu-mobilu-reditelka-je-9636055"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "zakladni-skola-mnisek-pod-brdy",
+      "name": "Základní škola Mníšek pod Brdy",
+      "kind": "Základní škola",
+      "description": "Základní škola v Mníšku pod Brdy poskytuje základní vzdělávání a na svém webu představuje pedagogický tým i vedení školy.",
+      "about": "https://www.zsmnisek.cz/nas-tym/",
+      "finding": "ČRo uvádí Michaelu Pažoutovou jako ředitelku školy, ale její konkrétní odpověď o zákazu mobilů je osobním odborným postojem a nepřenáší se automaticky na školu. Pro školu proto nevzniká číselné skóre na žádné ose. Oficiální web zobrazuje logo školy, ale neuvádí licenci k převzetí, proto logo nekopírujeme.",
+      "publication": "https://www.zsmnisek.cz/nas-tym/",
+      "example": {
+        "date": "2026-08-12",
+        "show": "Pro a proti",
+        "topic": "Plošný zákaz mobilních telefonů ve školách",
+        "url": "https://www.mujrozhlas.cz/pro-proti/kazda-skola-je-jina-namita-reditel-proti-plosnemu-zakazu-mobilu-reditelka-je-treba"
+      },
+      "logoRules": "https://www.zsmnisek.cz/",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-08-12",
+          "reason": "Vydání se omezuje na školní pravidla pro mobilní telefony a nedokládá postoj školy k daním, celkovým veřejným výdajům ani přerozdělování. Institucionální ekonomické skóre proto chybí.",
+          "document": "ČRo, Pro a proti – debata Michaely Pažoutové a Petra Hlinky",
+          "url": "https://plus.rozhlas.cz/kazda-skola-je-jina-namita-reditel-proti-plosnemu-zakazu-mobilu-reditelka-je-9636055"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-08-12",
+          "reason": "Osobní odpověď ředitelky nedokládá samostatné a trvale platné institucionální stanovisko školy. Kulturní skóre −1 patří Michaele Pažoutové, nikoli škole.",
+          "document": "ČRo, Pro a proti – debata Michaely Pažoutové a Petra Hlinky",
+          "url": "https://plus.rozhlas.cz/kazda-skola-je-jina-namita-reditel-proti-plosnemu-zakazu-mobilu-reditelka-je-9636055"
+        }
+      ]
+    },
+    {
+      "id": "zakladni-skola-dobris",
+      "name": "Základní škola Dobříš",
+      "kind": "Základní škola",
+      "description": "Základní škola v Dobříši na Komenského náměstí poskytuje základní vzdělávání a zveřejňuje přehled vedení i pedagogického sboru.",
+      "about": "https://www.zsdobris.cz/kontakty/",
+      "finding": "ČRo uvádí Petra Hlinku jako ředitele školy, ale jeho konkrétní odpověď o regulaci mobilů je osobním odborným postojem a nepřenáší se automaticky na školu. Pro školu proto nevzniká číselné skóre na žádné ose. Oficiální web zobrazuje logo školy, ale neuvádí licenci k převzetí, proto logo nekopírujeme.",
+      "publication": "https://www.zsdobris.cz/kontakty/",
+      "example": {
+        "date": "2026-08-12",
+        "show": "Pro a proti",
+        "topic": "Plošný zákaz mobilních telefonů ve školách",
+        "url": "https://www.mujrozhlas.cz/pro-proti/kazda-skola-je-jina-namita-reditel-proti-plosnemu-zakazu-mobilu-reditelka-je-treba"
+      },
+      "logoRules": "https://www.zsdobris.cz/",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-08-12",
+          "reason": "Vydání se omezuje na školní pravidla pro mobilní telefony a nedokládá postoj školy k daním, celkovým veřejným výdajům ani přerozdělování. Institucionální ekonomické skóre proto chybí.",
+          "document": "ČRo, Pro a proti – debata Michaely Pažoutové a Petra Hlinky",
+          "url": "https://plus.rozhlas.cz/kazda-skola-je-jina-namita-reditel-proti-plosnemu-zakazu-mobilu-reditelka-je-9636055"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-08-12",
+          "reason": "Osobní odpověď ředitele nedokládá samostatné a trvale platné institucionální stanovisko školy. Kulturní skóre 0 patří Petru Hlinkovi, nikoli škole.",
+          "document": "ČRo, Pro a proti – debata Michaely Pažoutové a Petra Hlinky",
+          "url": "https://plus.rozhlas.cz/kazda-skola-je-jina-namita-reditel-proti-plosnemu-zakazu-mobilu-reditelka-je-9636055"
+        }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "michaela-pazoutova",
+      "institution": "zakladni-skola-mnisek-pod-brdy",
+      "role": "Ředitelka",
+      "checked": "2026-12-04",
+      "source": "https://www.zsmnisek.cz/nas-tym/michaela-pazoutova/",
+      "label": "ZŠ Mníšek pod Brdy – profil ředitelky"
+    },
+    {
+      "guest": "petr-hlinka",
+      "institution": "zakladni-skola-dobris",
+      "role": "Ředitel školy a statutární orgán",
+      "checked": "2026-12-04",
+      "source": "https://www.zsdobris.cz/pedagogove/petr-hlinka/",
+      "label": "ZŠ Dobříš – profil ředitele"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "michaela-pazoutova-cultural-2026-08",
+      "subject": "michaela-pazoutova",
+      "organization": null,
+      "axis": "cultural",
+      "score": -1,
+      "since": "2026-08-12",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "989aa27",
+      "reviewedAt": "2026-12-04",
+      "reason": "Pažoutová podporuje závazný plošný zákaz mobilních telefonů ve výuce i o přestávkách a označuje regulaci za nutnou. Jde o omezení osobní volby žáků v jedné oblasti, které odpovídá kulturnímu skóre −1.",
+      "counterevidence": "Pažoutová neodmítá digitální technologie a požaduje zákaz doprovodit vysvětlováním, workshopy a alternativními aktivitami. Podklad proto nedokládá široké omezení volby ve více oblastech a nestačí na −2. Jde o její osobní postoj, nikoli automaticky stanovisko školy.",
+      "evidence": {
+        "author": "Michaela Pažoutová",
+        "date": "2026-08-12",
+        "url": "https://plus.rozhlas.cz/kazda-skola-je-jina-namita-reditel-proti-plosnemu-zakazu-mobilu-reditelka-je-9636055",
+        "quote": "My jsme k tomuto rozhodnutí došli už před dvěma lety. Na naší škole už dva roky regulujeme používání mobilních telefonů. Myslím si, že to je opravdu nutné, protože sami víme, co průzkumy dokazují a jaký negativní vliv to má na fungování žáků.",
+        "locator": "Odpověď na úvodní otázku k zákazu mobilů"
+      },
+      "evidenceHash": "f41c81e6a3187f8ced9d708926d3651e3bd7f6c6d2f9c189c9de2d29e55d957b"
+    },
+    {
+      "id": "petr-hlinka-cultural-2026-08",
+      "subject": "petr-hlinka",
+      "organization": null,
+      "axis": "cultural",
+      "score": 0,
+      "since": "2026-08-12",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "989aa27",
+      "reviewedAt": "2026-12-04",
+      "reason": "Hlinka podporuje regulaci telefonů a jejich zákaz ve výuce, ale odmítá jednotný plošný zákaz a chce zachovat omezené mobilní zóny. Jde o pozitivně doloženou střední pozici mezi volným používáním a úplným zákazem.",
+      "counterevidence": "Hlinka stále podporuje omezení telefonů ve výuce a zákaz nevhodného používání, takže podklad nestačí na +1. Současně odmítá plošné utažení a zachovává omezenou volbu, takže neodpovídá −1. Jde o jeho osobní postoj, nikoli automaticky stanovisko školy.",
+      "evidence": {
+        "author": "Petr Hlinka",
+        "date": "2026-08-12",
+        "url": "https://plus.rozhlas.cz/kazda-skola-je-jina-namita-reditel-proti-plosnemu-zakazu-mobilu-reditelka-je-9636055",
+        "quote": "Já nechci říct, že jsem proti, ale vítám nějakou regulaci. Souhlasím s paní Pažoutovou, taky se teď dva roky snažíme nějak regulovat. Ale nelíbí se mi jednotné plošné řešení, protože každá škola je jiná, má jiné podmínky.",
+        "locator": "Odpověď na úvodní otázku k zákazu mobilů"
+      },
+      "evidenceHash": "422ba796d7b3af0585f8e457fd5670c05532a8628d8a7796dbe979128f4d2736"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/kazda-skola-je-jina-namita-reditel-proti-plosnemu-zakazu-mobilu-reditelka-je-treba",
+      "date": "2026-08-12",
+      "person": "Michaela Pažoutová",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "source": "https://plus.rozhlas.cz/kazda-skola-je-jina-namita-reditel-proti-plosnemu-zakazu-mobilu-reditelka-je-9636055",
+      "quote": "My jsme k tomuto rozhodnutí došli už před dvěma lety. Na naší škole už dva roky regulujeme používání mobilních telefonů.",
+      "reason": "Pažoutová řeší pravidla používání telefonů ve škole, soustředění žáků a doprovodné vzdělávání. Nedokládá návrh měnit daně, celkové veřejné výdaje ani přerozdělování, proto se její rovný podíl v premiéře a třech reprízách vyjímá z ekonomické osy i jejího jmenovatele pokrytí.",
+      "author": "Michaela Pažoutová",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "989aa27",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/kazda-skola-je-jina-namita-reditel-proti-plosnemu-zakazu-mobilu-reditelka-je-treba",
+      "date": "2026-08-12",
+      "person": "Michaela Pažoutová",
+      "subject": "michaela-pazoutova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "michaela-pazoutova-cultural-2026-08",
+      "source": "https://plus.rozhlas.cz/kazda-skola-je-jina-namita-reditel-proti-plosnemu-zakazu-mobilu-reditelka-je-9636055",
+      "quote": "My jsme k tomuto rozhodnutí došli už před dvěma lety. Na naší škole už dva roky regulujeme používání mobilních telefonů. Myslím si, že to je opravdu nutné, protože sami víme, co průzkumy dokazují a jaký negativní vliv to má na fungování žáků.",
+      "reason": "Pažoutová osobně podporuje plošný zákaz mobilních telefonů ve škole. Na její rovný podíl v premiéře a třech reprízách se použije osobní kulturní posudek −1, nikoli skóre školy.",
+      "author": "Michaela Pažoutová",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "989aa27",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/kazda-skola-je-jina-namita-reditel-proti-plosnemu-zakazu-mobilu-reditelka-je-treba",
+      "date": "2026-08-12",
+      "person": "Petr Hlinka",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "source": "https://plus.rozhlas.cz/kazda-skola-je-jina-namita-reditel-proti-plosnemu-zakazu-mobilu-reditelka-je-9636055",
+      "quote": "Já nechci říct, že jsem proti, ale vítám nějakou regulaci. Souhlasím s paní Pažoutovou, taky se teď dva roky snažíme nějak regulovat.",
+      "reason": "Hlinka řeší pravidla používání telefonů ve škole, výuku a přestávky. Nedokládá návrh měnit daně, celkové veřejné výdaje ani přerozdělování, proto se jeho rovný podíl v premiéře a třech reprízách vyjímá z ekonomické osy i jejího jmenovatele pokrytí.",
+      "author": "Petr Hlinka",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "989aa27",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/kazda-skola-je-jina-namita-reditel-proti-plosnemu-zakazu-mobilu-reditelka-je-treba",
+      "date": "2026-08-12",
+      "person": "Petr Hlinka",
+      "subject": "petr-hlinka",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "petr-hlinka-cultural-2026-08",
+      "source": "https://plus.rozhlas.cz/kazda-skola-je-jina-namita-reditel-proti-plosnemu-zakazu-mobilu-reditelka-je-9636055",
+      "quote": "Já nechci říct, že jsem proti, ale vítám nějakou regulaci. Souhlasím s paní Pažoutovou, taky se teď dva roky snažíme nějak regulovat. Ale nelíbí se mi jednotné plošné řešení, protože každá škola je jiná, má jiné podmínky.",
+      "reason": "Hlinka osobně podporuje regulaci, ale odmítá plošný zákaz a chce zachovat omezené mobilní zóny. Na jeho rovný podíl v premiéře a třech reprízách se použije osobní kulturní posudek 0, nikoli skóre školy.",
+      "author": "Petr Hlinka",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "989aa27",
+      "origin": "automated"
+    }
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/kazda-skola-je-jina-namita-reditel-proti-plosnemu-zakazu-mobilu-reditelka-je-9636055": {
+      "presenter": "Lucie Vopálenská",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/12/plus.json",
+      "byline": [
+        "Lucie Vopálenská",
+        "jud"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/kazda-skola-je-jina-namita-reditel-proti-plosnemu-zakazu-mobilu-reditelka-je-9636055"
+    }
+  }
+}
