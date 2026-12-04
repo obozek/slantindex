@@ -78,5 +78,101 @@
         "repeat": true
       }
     ]
+  },
+  {
+    "show": "Interview Plus",
+    "date": "2026-08-14",
+    "topic": "Vývoj války na Ukrajině a význam Slovjansku",
+    "source": "https://www.mujrozhlas.cz/interview-plus/novak-valka-se-vraci-tam-kde-v-roce-2014-zacala-slovjansk-chce-putin-dobyt-bez",
+    "organizations": [
+      "Seznam Zprávy"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/novak-valka-se-vraci-tam-kde-v-roce-2014-zacala-slovjansk-chce-putin-dobyt-bez-9636592",
+    "guestCredits": [
+      {
+        "name": "Martin Novák",
+        "capacity": "reportér zahraniční redakce Seznam Zpráv"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21199279,
+        "start": "2026-08-14T11:33:31+02:00",
+        "end": "2026-08-14T12:00:00+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21199303,
+        "start": "2026-08-14T15:33:32+02:00",
+        "end": "2026-08-14T15:59:25+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21199360,
+        "start": "2026-08-15T06:05:13+02:00",
+        "end": "2026-08-15T06:31:06+02:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Dvacet minut Radiožurnálu",
+    "date": "2026-08-14",
+    "topic": "Sklizeň obilí, ceny a zemědělské dotace",
+    "source": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/nizky-vynos-obili-zemedelstvi-je-rizikovy-podnik-od-toho-jsou-dotace",
+    "organizations": [
+      "Česká zemědělská univerzita v Praze"
+    ],
+    "creditSource": "https://www.irozhlas.cz/zpravy-domov/nizka-uroda-obili-zemedelstvi-je-rizikovy-podnik-od-toho-jsou-dotace-rika_2608150010_elev",
+    "guestCredits": [
+      {
+        "name": "Tomáš Maier",
+        "capacity": "agrární ekonom z České zemědělské univerzity v Praze"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21199310,
+        "start": "2026-08-14T17:06:00+02:00",
+        "end": "2026-08-14T17:30:00+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21199337,
+        "start": "2026-08-15T00:10:07+02:00",
+        "end": "2026-08-15T00:33:35+02:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Hovory",
+    "date": "2026-08-14",
+    "topic": "Vznik ArtMillu a propojení umění se skutečným životem",
+    "source": "https://www.mujrozhlas.cz/hovory/zalozila-umeleckou-akademii-artmill-dnesni-umeni-je-propojeno-se-skutecnym-zivotem-rika",
+    "organizations": [
+      "ArtMill"
+    ],
+    "creditSource": "https://plus.rozhlas.cz/zalozila-umeleckou-akademii-artmill-dnesni-umeni-je-propojeno-se-skutecnym-9636483",
+    "guestCredits": [
+      {
+        "name": "Barbara Benish",
+        "capacity": "umělkyně a zakladatelka ArtMillu"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21199329,
+        "start": "2026-08-14T22:06:18+02:00",
+        "end": "2026-08-14T22:29:24+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21199345,
+        "start": "2026-08-15T02:05:17+02:00",
+        "end": "2026-08-15T02:28:23+02:00",
+        "repeat": true
+      }
+    ]
   }
 ]

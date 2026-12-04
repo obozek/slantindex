@@ -126,6 +126,134 @@
           }
         }
       ]
+    },
+    {
+      "id": "martin-novak",
+      "name": "Martin Novák",
+      "description": "Reportér zahraniční redakce Seznam Zpráv se zkušeností z Ukrajiny. V Interview Plus hodnotil vývoj bojů, význam Slovjansku a možné další kroky Ruska.",
+      "portraitNote": {
+        "text": "ČRo zveřejnil ověřenou fotografii Martina Nováka od Kateřiny Cibulky, ale u snímku neuvádí licenci k dalšímu užití. Fotografii proto nepřebíráme.",
+        "url": "https://plus.rozhlas.cz/novak-valka-se-vraci-tam-kde-v-roce-2014-zacala-slovjansk-chce-putin-dobyt-bez-9636592",
+        "label": "ČRo Plus – fotografie a kredit u vydání"
+      },
+      "appearances": [
+        {
+          "date": "2026-08-14",
+          "show": "Interview Plus",
+          "topic": "Vývoj války na Ukrajině a význam Slovjansku",
+          "url": "https://www.mujrozhlas.cz/interview-plus/novak-valka-se-vraci-tam-kde-v-roce-2014-zacala-slovjansk-chce-putin-dobyt-bez",
+          "archiveUrl": "https://www.mujrozhlas.cz/interview-plus/novak-valka-se-vraci-tam-kde-v-roce-2014-zacala-slovjansk-chce-putin-dobyt-bez",
+          "institution": "seznam-zpravy",
+          "workplace": "Seznam Zprávy",
+          "affiliationRole": "Reportér zahraniční redakce",
+          "roleNote": "ČRo uvádí Nováka jako jediného hosta a reportéra Seznam Zpráv. Jde o doloženou pracovní příslušnost, nikoli o vystoupení jménem redakce nebo o její skóre. Vydání mělo jednu premiéru a dvě reprízy. Pavlína Nečásková byla moderátorka a spoluautorka textu, redakční zkratka ert byla druhý autor; ani jedna není hostem. Posudky zachycují Novákovu osobní novinářskou analýzu.",
+          "professionalSource": {
+            "label": "Seznam Zprávy – profil Martina Nováka",
+            "url": "https://www.seznamzpravy.cz/autor/martin-novak-1759"
+          },
+          "economic": "Rozhovor hodnotí vojenskou situaci, územní zisky a další vývoj války. Neobsahuje návrh měnit daně, celkové veřejné výdaje ani přerozdělování, proto je příspěvek na ekonomické ose mimo rozsah.",
+          "economicEvidence": {
+            "author": "Martin Novák",
+            "date": "2026-08-14",
+            "locator": "Odpověď k symbolickému významu Slovjansku",
+            "quote": "Slovjansk má velký symbolický význam, protože tam vlastně v roce 2014 celá válka začala.",
+            "url": "https://plus.rozhlas.cz/novak-valka-se-vraci-tam-kde-v-roce-2014-zacala-slovjansk-chce-putin-dobyt-bez-9636592"
+          },
+          "cultural": "Novák analyzuje vojenské cíle a možný vývoj bojů. Text nedokládá jeho návrh rozšířit nebo omezit konkrétní osobní právo, rovné právo či závazné pravidlo soukromého života, proto je příspěvek mimo kulturní osu metodiky.",
+          "culturalEvidence": {
+            "author": "Martin Novák",
+            "date": "2026-08-14",
+            "locator": "Odpověď k možnosti zmrazení bojů",
+            "quote": "Možná když dobude Donbas, tak bude souhlasit se zmrazením bojů, ale za rok nebo dva dozbrojí a zaútočí znovu.",
+            "url": "https://plus.rozhlas.cz/novak-valka-se-vraci-tam-kde-v-roce-2014-zacala-slovjansk-chce-putin-dobyt-bez-9636592"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tomas-maier",
+      "name": "Tomáš Maier",
+      "description": "Agrární ekonom a pedagog na České zemědělské univerzitě v Praze. Ve Dvaceti minutách Radiožurnálu hodnotil sklizeň obilí, ceny a smysl zemědělských dotací.",
+      "portraitNote": {
+        "text": "ČRo zveřejnil ověřenou fotografii Tomáše Maiera, ale uvádí pouze zdroj Český rozhlas Plus a nikoli licenci k dalšímu užití. Fotografii proto nepřebíráme.",
+        "url": "https://www.irozhlas.cz/zpravy-domov/nizka-uroda-obili-zemedelstvi-je-rizikovy-podnik-od-toho-jsou-dotace-rika_2608150010_elev",
+        "label": "iROZHLAS – fotografie a zdroj u vydání"
+      },
+      "appearances": [
+        {
+          "date": "2026-08-14",
+          "show": "Dvacet minut Radiožurnálu",
+          "topic": "Sklizeň obilí, ceny a zemědělské dotace",
+          "url": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/nizky-vynos-obili-zemedelstvi-je-rizikovy-podnik-od-toho-jsou-dotace",
+          "archiveUrl": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/nizky-vynos-obili-zemedelstvi-je-rizikovy-podnik-od-toho-jsou-dotace",
+          "institution": "ceska-zemedelska-univerzita-v-praze",
+          "workplace": "Česká zemědělská univerzita v Praze",
+          "affiliationRole": "Pedagog Katedry ekonomiky Provozně ekonomické fakulty",
+          "roleNote": "ČRo uvádí Maiera jako jediného hosta a agrárního ekonoma z České zemědělské univerzity v Praze. Jde o odbornou pracovní příslušnost, nikoli o vystoupení jménem univerzity nebo o její skóre. Vydání mělo jednu premiéru a jednu reprízu. Vladimír Kroc byl moderátor a spoluautor textu, redakční zkratka jkh byla druhý autor; ani jeden není hostem. Ekonomický posudek patří Maierovi osobně.",
+          "professionalSource": {
+            "label": "ČZU – profil Tomáše Maiera",
+            "url": "https://wp.czu.cz/cs/index.php/?idClovek=1189&mp=person.info&r=1071"
+          },
+          "economic": "Maier výslovně hodnotí veřejné zemědělské dotace a jejich funkci při kompenzaci rizika, takže příspěvek je ekonomicky relevantní. Z textu však nevyplývá, zda chce celkový objem dotací zvýšit, snížit nebo zachovat; schválený posudek proto zůstává bez číselného skóre.",
+          "economicEvidence": {
+            "author": "Tomáš Maier",
+            "date": "2026-08-15",
+            "locator": "Odpověď k dotacím a rizikovosti zemědělství",
+            "quote": "Do zemědělství tečou obrovské dotace.",
+            "url": "https://www.irozhlas.cz/zpravy-domov/nizka-uroda-obili-zemedelstvi-je-rizikovy-podnik-od-toho-jsou-dotace-rika_2608150010_elev"
+          },
+          "cultural": "Rozhovor se týká sklizně, cen, rizika podnikání a zemědělských dotací. Nedokládá návrh měnit osobní volbu, rovná práva ani závazná pravidla soukromého života, proto je příspěvek na kulturní ose mimo rozsah.",
+          "culturalEvidence": {
+            "author": "Tomáš Maier",
+            "date": "2026-08-15",
+            "locator": "Odpověď k dostupnosti obilí",
+            "quote": "Je ho dost.",
+            "url": "https://www.irozhlas.cz/zpravy-domov/nizka-uroda-obili-zemedelstvi-je-rizikovy-podnik-od-toho-jsou-dotace-rika_2608150010_elev"
+          }
+        }
+      ]
+    },
+    {
+      "id": "barbara-benish",
+      "name": "Barbara Benish",
+      "description": "Umělkyně, zakladatelka a poradkyně ArtMillu, alternativního kulturního prostoru zaměřeného na regenerativní umění a environmentální vzdělávání. V Hovorech popsala vznik akademie a její komunitní práci.",
+      "portraitNote": {
+        "text": "ČRo zveřejnil ověřenou fotografii Barbary Benish od Poliny Maliuk, ale u snímku neuvádí licenci k dalšímu užití. Fotografii proto nepřebíráme.",
+        "url": "https://plus.rozhlas.cz/zalozila-umeleckou-akademii-artmill-dnesni-umeni-je-propojeno-se-skutecnym-9636483",
+        "label": "ČRo Plus – fotografie a kredit u vydání"
+      },
+      "appearances": [
+        {
+          "date": "2026-08-14",
+          "show": "Hovory",
+          "topic": "Vznik ArtMillu a propojení umění se skutečným životem",
+          "url": "https://www.mujrozhlas.cz/hovory/zalozila-umeleckou-akademii-artmill-dnesni-umeni-je-propojeno-se-skutecnym-zivotem-rika",
+          "archiveUrl": "https://www.mujrozhlas.cz/hovory/zalozila-umeleckou-akademii-artmill-dnesni-umeni-je-propojeno-se-skutecnym-zivotem-rika",
+          "institution": "artmill",
+          "affiliationRole": "Zakladatelka a poradkyně",
+          "roleNote": "ČRo představuje Benish jako jedinou hostku a zakladatelku ArtMillu; oficiální web potvrzuje roli zakladatelky a poradkyně. Protože rozhovor popisuje vznik, poslání a činnost ArtMillu, posudky se vztahují k instituci, nikoli k domnělému osobnímu skóre Benish. Vydání mělo jednu premiéru a jednu reprízu. Markéta Vozková byla moderátorka a spoluautorka textu, redakční zkratka dci byla druhý autor; ani jedna není hostem.",
+          "professionalSource": {
+            "label": "ArtMill – zakladatelka a poradkyně Barbara Benish",
+            "url": "https://www.artmill.eu/cs/about-us"
+          },
+          "economic": "Benish za ArtMill popisuje vznik akademie, workshopy a komunitní provoz. Text neobsahuje návrh měnit daně, celkové veřejné výdaje ani přerozdělování, proto je institucionální příspěvek na ekonomické ose mimo rozsah.",
+          "economicEvidence": {
+            "author": "Barbara Benish za ArtMill",
+            "date": "2026-08-14",
+            "locator": "Odpověď k počátkům činnosti ArtMillu",
+            "quote": "Začali jsme pořádat přednášky, workshopy a sympozia a lidé tu začali zůstávat.",
+            "url": "https://plus.rozhlas.cz/zalozila-umeleckou-akademii-artmill-dnesni-umeni-je-propojeno-se-skutecnym-9636483"
+          },
+          "cultural": "Rozhovor se věnuje umění, ekologii, vzdělávání a komunitě, ale nedokládá návrh ArtMillu rozšířit nebo omezit konkrétní osobní či rovné právo nebo závazné pravidlo soukromého života. Příspěvek je proto mimo kulturní osu metodiky.",
+          "culturalEvidence": {
+            "author": "Barbara Benish za ArtMill",
+            "date": "2026-08-14",
+            "locator": "Odpověď k současnému umění",
+            "quote": "My všichni, kteří přemýšlíme o současném umění, se nacházíme v bodě, kdy se umění stále více zaměřuje na život. Je se skutečným životem stále více propojeno.",
+            "url": "https://plus.rozhlas.cz/zalozila-umeleckou-akademii-artmill-dnesni-umeni-je-propojeno-se-skutecnym-9636483"
+          }
+        }
+      ]
     }
   ],
   "guestProfilePatches": [],
@@ -160,6 +288,68 @@
           "url": "https://www.irozhlas.cz/veda-technologie/historie/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha_2608141733_elev"
         }
       ]
+    },
+    {
+      "id": "ceska-zemedelska-univerzita-v-praze",
+      "name": "Česká zemědělská univerzita v Praze",
+      "kind": "Veřejná vysoká škola",
+      "description": "Česká zemědělská univerzita v Praze je veřejná vysoká škola zaměřená mimo jiné na zemědělství, lesnictví, životní prostředí, ekonomiku a související obory.",
+      "about": "https://www.czu.cz/cs/r-7210-o-czu",
+      "finding": "Tomáš Maier vystoupil jako agrární ekonom a pedagog ČZU. Pracovní příslušnost dokládá jeho odbornost, ale ekonomický posudek vychází z jeho vlastního výroku a nepřenáší se na univerzitu. Logo nezveřejňujeme, protože nebylo doloženo oprávnění k jeho převzetí; oficiální materiály navíc podmiňují publikaci souhlasem.",
+      "publication": "https://wp.czu.cz/cs/index.php/?idClovek=1189&mp=person.info&r=1071",
+      "example": {
+        "date": "2026-08-14",
+        "show": "Dvacet minut Radiožurnálu",
+        "topic": "Sklizeň obilí, ceny a zemědělské dotace",
+        "url": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/nizky-vynos-obili-zemedelstvi-je-rizikovy-podnik-od-toho-jsou-dotace"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-08-14",
+          "reason": "Maier hodnotí funkci zemědělských dotací, ale text nedokládá schválené stanovisko ČZU. Osobní posudek bez číselného skóre proto univerzitě nepřipisujeme.",
+          "document": "ČRo, Dvacet minut Radiožurnálu – rozhovor s Tomášem Maierem",
+          "url": "https://www.irozhlas.cz/zpravy-domov/nizka-uroda-obili-zemedelstvi-je-rizikovy-podnik-od-toho-jsou-dotace-rika_2608150010_elev"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-08-14",
+          "reason": "Rozhovor se týká sklizně, cen a zemědělských dotací. Nedokládá postoj univerzity k osobním či rovným právům ani závazným pravidlům soukromého života.",
+          "document": "ČRo, Dvacet minut Radiožurnálu – rozhovor s Tomášem Maierem",
+          "url": "https://www.irozhlas.cz/zpravy-domov/nizka-uroda-obili-zemedelstvi-je-rizikovy-podnik-od-toho-jsou-dotace-rika_2608150010_elev"
+        }
+      ]
+    },
+    {
+      "id": "artmill",
+      "name": "ArtMill",
+      "kind": "Alternativní kulturní a vzdělávací prostor",
+      "description": "ArtMill je venkovský kulturní a vzdělávací prostor neziskové organizace ArtDialog zaměřený na regenerativní umění, environmentální vzdělávání a komunitní spolupráci.",
+      "about": "https://www.artmill.eu/cs/about-us",
+      "finding": "Barbara Benish vystoupila jako zakladatelka ArtMillu a popisovala jeho vznik, poslání a činnost. Publikovaný text ale nedokládá postoj na žádné z os SlantIndex, proto se instituci skóre nepřipisuje. Logo nezveřejňujeme, protože oficiální web neuvádí licenci k jeho převzetí.",
+      "publication": "https://www.artmill.eu/cs/about-us",
+      "example": {
+        "date": "2026-08-14",
+        "show": "Hovory",
+        "topic": "Vznik ArtMillu a propojení umění se skutečným životem",
+        "url": "https://www.mujrozhlas.cz/hovory/zalozila-umeleckou-akademii-artmill-dnesni-umeni-je-propojeno-se-skutecnym-zivotem-rika"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-08-14",
+          "reason": "Benish za ArtMill popisuje přednášky, workshopy a sympozia bez návrhu měnit daně, celkové veřejné výdaje nebo přerozdělování, proto je účast mimo ekonomickou osu.",
+          "document": "ČRo, Hovory – rozhovor s Barbarou Benish",
+          "url": "https://plus.rozhlas.cz/zalozila-umeleckou-akademii-artmill-dnesni-umeni-je-propojeno-se-skutecnym-9636483"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-08-14",
+          "reason": "Rozhovor představuje uměleckou a komunitní činnost, ale nedokládá návrh měnit konkrétní osobní či rovné právo nebo závazné pravidlo soukromého života, proto je účast mimo kulturní osu.",
+          "document": "ČRo, Hovory – rozhovor s Barbarou Benish",
+          "url": "https://plus.rozhlas.cz/zalozila-umeleckou-akademii-artmill-dnesni-umeni-je-propojeno-se-skutecnym-9636483"
+        }
+      ]
     }
   ],
   "affiliations": [
@@ -170,6 +360,59 @@
       "checked": "2026-12-04",
       "source": "https://www.irozhlas.cz/veda-technologie/historie/vratit-sochu-radeckeho-symbolizuje-bezpravi-rika-odpurce-je-nadherna-socha_2608141733_elev",
       "label": "ČRo – Jan Bárta jako předseda Spolku Radecký Praha"
+    },
+    {
+      "guest": "martin-novak",
+      "institution": "seznam-zpravy",
+      "role": "Reportér zahraniční redakce",
+      "checked": "2026-12-04",
+      "source": "https://www.seznamzpravy.cz/autor/martin-novak-1759",
+      "label": "Seznam Zprávy – profil Martina Nováka"
+    },
+    {
+      "guest": "tomas-maier",
+      "institution": "ceska-zemedelska-univerzita-v-praze",
+      "role": "Pedagog Katedry ekonomiky Provozně ekonomické fakulty",
+      "checked": "2026-12-04",
+      "source": "https://wp.czu.cz/cs/index.php/?idClovek=1189&mp=person.info&r=1071",
+      "label": "ČZU – profil Tomáše Maiera"
+    },
+    {
+      "guest": "barbara-benish",
+      "institution": "artmill",
+      "role": "Zakladatelka a poradkyně",
+      "checked": "2026-12-04",
+      "source": "https://www.artmill.eu/cs/about-us",
+      "label": "ArtMill – zakladatelka a poradkyně Barbara Benish"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "tomas-maier-economic-insufficient-2026-08",
+      "subject": "tomas-maier",
+      "organization": null,
+      "axis": "economic",
+      "score": null,
+      "since": "2026-08-14",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "7623b94",
+      "reviewedAt": "2026-12-04",
+      "reason": "Maier výslovně hodnotí veřejné zemědělské dotace a jejich funkci při kompenzaci rizika oboru. Ekonomická relevance je doložena, publikovaný text však neurčuje, zda chce celkový objem dotací zvýšit, snížit nebo zachovat.",
+      "counterevidence": "Výrok o velkém objemu dotací může znít kriticky, Maier je ale současně vysvětluje jako kompenzaci rizikovosti zemědělství. Bez explicitního návrhu změny by skóre −1, 0 nebo +1 bylo spekulací. Jde o osobní odborné hodnocení, nikoli stanovisko ČZU.",
+      "evidence": {
+        "author": "Tomáš Maier",
+        "date": "2026-08-15",
+        "url": "https://www.irozhlas.cz/zpravy-domov/nizka-uroda-obili-zemedelstvi-je-rizikovy-podnik-od-toho-jsou-dotace-rika_2608150010_elev",
+        "quote": "Do zemědělství tečou obrovské dotace.",
+        "locator": "Odpověď k dotacím a rizikovosti zemědělství"
+      },
+      "evidenceHash": "40447315a8dec32277db437d1dc0ed7a9a5b3ecad5ff0c31b872449275f68a8b"
     }
   ],
   "reviewedAppearances": [
@@ -300,6 +543,125 @@
       "reviewedAt": "2026-12-04",
       "ruleVersion": "7623b94",
       "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/interview-plus/novak-valka-se-vraci-tam-kde-v-roce-2014-zacala-slovjansk-chce-putin-dobyt-bez",
+      "date": "2026-08-14",
+      "person": "Martin Novák",
+      "subject": "martin-novak",
+      "capacity": "expert",
+      "organization": "Seznam Zprávy",
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/novak-valka-se-vraci-tam-kde-v-roce-2014-zacala-slovjansk-chce-putin-dobyt-bez-9636592",
+      "scopeSource": "https://plus.rozhlas.cz/novak-valka-se-vraci-tam-kde-v-roce-2014-zacala-slovjansk-chce-putin-dobyt-bez-9636592",
+      "quote": "Slovjansk má velký symbolický význam, protože tam vlastně v roce 2014 celá válka začala.",
+      "reason": "Novák analyzuje vojenskou situaci, územní cíle a další vývoj války bez návrhu měnit daně, celkové veřejné výdaje nebo přerozdělování, proto se jeho příspěvek v premiéře a obou reprízách vyjímá z ekonomické osy i jejího jmenovatele pokrytí.",
+      "author": "Martin Novák",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/interview-plus/novak-valka-se-vraci-tam-kde-v-roce-2014-zacala-slovjansk-chce-putin-dobyt-bez",
+      "date": "2026-08-14",
+      "person": "Martin Novák",
+      "subject": "martin-novak",
+      "capacity": "expert",
+      "organization": "Seznam Zprávy",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/novak-valka-se-vraci-tam-kde-v-roce-2014-zacala-slovjansk-chce-putin-dobyt-bez-9636592",
+      "scopeSource": "https://plus.rozhlas.cz/novak-valka-se-vraci-tam-kde-v-roce-2014-zacala-slovjansk-chce-putin-dobyt-bez-9636592",
+      "quote": "Možná když dobude Donbas, tak bude souhlasit se zmrazením bojů, ale za rok nebo dva dozbrojí a zaútočí znovu.",
+      "reason": "Novák analyzuje vojenské cíle a možný vývoj bojů, ale nenavrhuje měnit konkrétní osobní či rovné právo nebo závazné pravidlo soukromého života, proto se jeho příspěvek v premiéře a obou reprízách vyjímá z kulturní osy i jejího jmenovatele pokrytí.",
+      "author": "Martin Novák",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/nizky-vynos-obili-zemedelstvi-je-rizikovy-podnik-od-toho-jsou-dotace",
+      "date": "2026-08-14",
+      "person": "Tomáš Maier",
+      "subject": "tomas-maier",
+      "capacity": "expert",
+      "organization": "Česká zemědělská univerzita v Praze",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "tomas-maier-economic-insufficient-2026-08",
+      "source": "https://www.irozhlas.cz/zpravy-domov/nizka-uroda-obili-zemedelstvi-je-rizikovy-podnik-od-toho-jsou-dotace-rika_2608150010_elev",
+      "quote": "Do zemědělství tečou obrovské dotace.",
+      "reason": "Maier osobně hodnotí veřejné zemědělské dotace a jejich funkci. Ekonomická relevance je doložena pro premiéru i reprízu, ale posudek zůstává bez čísla, protože výrok neurčuje směr celkového objemu dotací, výdajů, daní ani přerozdělování.",
+      "author": "Tomáš Maier",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/nizky-vynos-obili-zemedelstvi-je-rizikovy-podnik-od-toho-jsou-dotace",
+      "date": "2026-08-14",
+      "person": "Tomáš Maier",
+      "subject": "tomas-maier",
+      "capacity": "expert",
+      "organization": "Česká zemědělská univerzita v Praze",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zpravy-domov/nizka-uroda-obili-zemedelstvi-je-rizikovy-podnik-od-toho-jsou-dotace-rika_2608150010_elev",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/nizka-uroda-obili-zemedelstvi-je-rizikovy-podnik-od-toho-jsou-dotace-rika_2608150010_elev",
+      "quote": "Je ho dost.",
+      "reason": "Maier řeší sklizeň, ceny, riziko podnikání a zemědělské dotace bez návrhu měnit osobní volbu, rovná práva nebo závazná pravidla soukromého života, proto se jeho příspěvek v premiéře a repríze vyjímá z kulturní osy i jejího jmenovatele pokrytí.",
+      "author": "Tomáš Maier",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hovory/zalozila-umeleckou-akademii-artmill-dnesni-umeni-je-propojeno-se-skutecnym-zivotem-rika",
+      "date": "2026-08-14",
+      "person": "Barbara Benish",
+      "subject": "artmill",
+      "capacity": "institution",
+      "organization": "ArtMill",
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/zalozila-umeleckou-akademii-artmill-dnesni-umeni-je-propojeno-se-skutecnym-9636483",
+      "scopeSource": "https://plus.rozhlas.cz/zalozila-umeleckou-akademii-artmill-dnesni-umeni-je-propojeno-se-skutecnym-9636483",
+      "quote": "Začali jsme pořádat přednášky, workshopy a sympozia a lidé tu začali zůstávat.",
+      "reason": "Benish za ArtMill popisuje vznik akademie, workshopy a komunitní provoz bez návrhu měnit daně, celkové veřejné výdaje nebo přerozdělování, proto se institucionální příspěvek v premiéře a repríze vyjímá z ekonomické osy i jejího jmenovatele pokrytí.",
+      "author": "Barbara Benish za ArtMill",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hovory/zalozila-umeleckou-akademii-artmill-dnesni-umeni-je-propojeno-se-skutecnym-zivotem-rika",
+      "date": "2026-08-14",
+      "person": "Barbara Benish",
+      "subject": "artmill",
+      "capacity": "institution",
+      "organization": "ArtMill",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/zalozila-umeleckou-akademii-artmill-dnesni-umeni-je-propojeno-se-skutecnym-9636483",
+      "scopeSource": "https://plus.rozhlas.cz/zalozila-umeleckou-akademii-artmill-dnesni-umeni-je-propojeno-se-skutecnym-9636483",
+      "quote": "My všichni, kteří přemýšlíme o současném umění, se nacházíme v bodě, kdy se umění stále více zaměřuje na život. Je se skutečným životem stále více propojeno.",
+      "reason": "Benish za ArtMill popisuje uměleckou a komunitní činnost, ale nenavrhuje měnit konkrétní osobní či rovné právo nebo závazné pravidlo soukromého života, proto se institucionální příspěvek v premiéře a repríze vyjímá z kulturní osy i jejího jmenovatele pokrytí.",
+      "author": "Barbara Benish za ArtMill",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "7623b94",
+      "origin": "automated"
     }
   ],
   "credits": {
@@ -320,6 +682,33 @@
         "jud"
       ],
       "bylineSource": "https://www.irozhlas.cz/zivotni-styl/spolecnost/cesi-a-anglictina-stydime-se-a-chceme-byt-perfektni-je-ale-samo-o-sobe-hloupost_2608161318_jva"
+    },
+    "https://plus.rozhlas.cz/novak-valka-se-vraci-tam-kde-v-roce-2014-zacala-slovjansk-chce-putin-dobyt-bez-9636592": {
+      "presenter": "Pavlína Nečásková",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/14/plus.json",
+      "byline": [
+        "Pavlína Nečásková",
+        "ert"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/novak-valka-se-vraci-tam-kde-v-roce-2014-zacala-slovjansk-chce-putin-dobyt-bez-9636592"
+    },
+    "https://www.irozhlas.cz/zpravy-domov/nizka-uroda-obili-zemedelstvi-je-rizikovy-podnik-od-toho-jsou-dotace-rika_2608150010_elev": {
+      "presenter": "Vladimír Kroc",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/14/plus.json",
+      "byline": [
+        "Vladimír Kroc",
+        "jkh"
+      ],
+      "bylineSource": "https://www.irozhlas.cz/zpravy-domov/nizka-uroda-obili-zemedelstvi-je-rizikovy-podnik-od-toho-jsou-dotace-rika_2608150010_elev"
+    },
+    "https://plus.rozhlas.cz/zalozila-umeleckou-akademii-artmill-dnesni-umeni-je-propojeno-se-skutecnym-9636483": {
+      "presenter": "Markéta Vozková",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/08/14/plus.json",
+      "byline": [
+        "Markéta Vozková",
+        "dci"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/zalozila-umeleckou-akademii-artmill-dnesni-umeni-je-propojeno-se-skutecnym-9636483"
     }
   }
 }

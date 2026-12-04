@@ -3260,16 +3260,23 @@ class ResearchWindowTests(unittest.TestCase):
         episodes = json.loads((source / "broadcasts" /
                                "2026-08-14.json").read_text())
         self.assertEqual([episode["show"] for episode in episodes],
-                         ["Pro a proti", "Osobnost Plus"])
+                         ["Pro a proti", "Osobnost Plus", "Interview Plus",
+                          "Dvacet minut Radiožurnálu", "Hovory"])
         self.assertEqual([[slot["id"] for slot in episode["slots"]]
                           for episode in episodes], [
             [21199267, 21199297, 21199331, 21199351],
             [21199273, 21199313, 21199343],
+            [21199279, 21199303, 21199360],
+            [21199310, 21199337],
+            [21199329, 21199345],
         ])
         self.assertEqual([[slot["repeat"] for slot in episode["slots"]]
                           for episode in episodes], [
             [False, True, True, True],
             [False, True, True],
+            [False, True, True],
+            [False, True],
+            [False, True],
         ])
         self.assertTrue(all(episode["slots"][-1]["start"]
                             .startswith("2026-08-15") for episode in episodes))
@@ -3279,15 +3286,18 @@ class ResearchWindowTests(unittest.TestCase):
             "name": "Radek Provázek",
             "capacity": "lektor angličtiny a autor",
         }])
+        self.assertEqual([episode["guestCredits"][0]["name"]
+                          for episode in episodes[2:]],
+                         ["Martin Novák", "Tomáš Maier", "Barbara Benish"])
 
         batch = json.loads((source / "text-batches" /
                             "2026-08-14.json").read_text())
         self.assertEqual(batch["date"], "2026-08-14")
-        self.assertNotIn("assessments", batch)
         self.assertNotIn("images", batch)
         profiles = {item["id"]: item for item in batch["guestProfiles"]}
         self.assertEqual(set(profiles), {
             "jan-barta-radecky", "zdenek-zacpal", "radek-provazek",
+            "martin-novak", "tomas-maier", "barbara-benish",
         })
         self.assertIn("Posudky patří spolku",
                       profiles["jan-barta-radecky"]["appearances"][0]["roleNote"])
@@ -3295,15 +3305,38 @@ class ResearchWindowTests(unittest.TestCase):
                           ["appearances"][0]["institution"])
         self.assertIn("osobní postoj", profiles["radek-provazek"]
                       ["appearances"][0]["roleNote"])
+        self.assertIn("nikoli o vystoupení jménem redakce",
+                      profiles["martin-novak"]["appearances"][0]["roleNote"])
+        self.assertIn("schválený posudek proto zůstává bez číselného skóre",
+                      profiles["tomas-maier"]["appearances"][0]["economic"])
+        self.assertIn("Posudky se vztahují k instituci".lower(),
+                      profiles["barbara-benish"]["appearances"][0]
+                      ["roleNote"].lower())
         self.assertTrue(all("nepřebíráme" in item["portraitNote"]["text"]
                             for item in profiles.values()))
 
+        assessment = batch["assessments"][0]
+        self.assertEqual((assessment["id"], assessment["subject"],
+                          assessment["axis"], assessment["status"],
+                          assessment["score"]),
+                         ("tomas-maier-economic-insufficient-2026-08",
+                          "tomas-maier", "economic", "insufficient", None))
+        self.assertTrue(assessment["publishable"])
+        self.assertEqual(assessment["decision"], "approved")
+
         decisions = batch["reviewedAppearances"]
-        self.assertEqual(len(decisions), 6)
+        self.assertEqual(len(decisions), 12)
         self.assertEqual({item["axis"] for item in decisions},
                          {"economic", "cultural"})
-        self.assertEqual({item["status"] for item in decisions}, {"excluded"})
-        self.assertTrue(all(item["assessment"] is None for item in decisions))
+        self.assertEqual({item["status"] for item in decisions},
+                         {"excluded", "relevant"})
+        relevant = [item for item in decisions if item["status"] == "relevant"]
+        self.assertEqual([(item["subject"], item["axis"], item["assessment"])
+                          for item in relevant], [
+            ("tomas-maier", "economic", assessment["id"]),
+        ])
+        self.assertTrue(all(item["assessment"] is None
+                            for item in decisions if item["status"] == "excluded"))
         debate_decisions = [item for item in decisions
                             if item["edition"] == episodes[0]["source"]]
         self.assertEqual(len(debate_decisions), 4)
@@ -3315,13 +3348,40 @@ class ResearchWindowTests(unittest.TestCase):
                                if item["edition"] == episodes[1]["source"]]
         self.assertTrue(all("premiéře a obou reprízách" in item["reason"]
                             for item in interview_decisions))
+        novak_decisions = [item for item in decisions
+                           if item["edition"] == episodes[2]["source"]]
+        self.assertTrue(all("premiéře a obou reprízách" in item["reason"]
+                            for item in novak_decisions))
+        maier_decisions = [item for item in decisions
+                           if item["edition"] == episodes[3]["source"]]
+        self.assertEqual({(item["axis"], item["status"])
+                          for item in maier_decisions}, {
+            ("economic", "relevant"), ("cultural", "excluded"),
+        })
+        benish_decisions = [item for item in decisions
+                            if item["edition"] == episodes[4]["source"]]
+        self.assertEqual({item["subject"] for item in benish_decisions},
+                         {"artmill"})
+        self.assertEqual({item["capacity"] for item in benish_decisions},
+                         {"institution"})
 
-        institution = batch["institutions"][0]
-        self.assertEqual(institution["id"], "spolek-radecky-praha")
-        self.assertIn("Logo nezveřejňujeme", institution["finding"])
-        affiliation = batch["affiliations"][0]
-        self.assertEqual((affiliation["guest"], affiliation["institution"]),
-                         ("jan-barta-radecky", "spolek-radecky-praha"))
+        institutions = {item["id"]: item for item in batch["institutions"]}
+        self.assertEqual(set(institutions), {
+            "spolek-radecky-praha", "ceska-zemedelska-univerzita-v-praze",
+            "artmill",
+        })
+        self.assertTrue(all("Logo nezveřejňujeme" in item["finding"]
+                            for item in institutions.values()))
+        affiliations = {(item["guest"], item["institution"])
+                        for item in batch["affiliations"]}
+        self.assertEqual(affiliations, {
+            ("jan-barta-radecky", "spolek-radecky-praha"),
+            ("martin-novak", "seznam-zpravy"),
+            ("tomas-maier", "ceska-zemedelska-univerzita-v-praze"),
+            ("barbara-benish", "artmill"),
+        })
         self.assertEqual([batch["credits"][episode["creditSource"]]["presenter"]
                           for episode in episodes],
-                         ["Lucie Vopálenská", "Světlana Witowská"])
+                         ["Lucie Vopálenská", "Světlana Witowská",
+                          "Pavlína Nečásková", "Vladimír Kroc",
+                          "Markéta Vozková"])
