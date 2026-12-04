@@ -6,6 +6,7 @@ import Dial from "../../components/Dial.astro";
 import {guests, institutions, photos} from "../../lib/profiles";
 import {institutionAssessment as assessmentForSubject} from "../../lib/institutions";
 import {publicAssessments, publicDecisions} from "../../lib/reviews";
+import {assessmentOwnership} from "../../lib/assessment-selection";
 import {signed, statuses} from "../../lib/data";
 import {pragueDay} from "../../lib/days";
 import {data,axes,axisName,dateText,timeText} from "../../lib/data";
@@ -29,8 +30,10 @@ const {person} = Astro.props;
 {publicDecisions.filter(d=>d.person===person.name &&
   (d.recording===a.archiveUrl || d.source===a.url || d.scopeSource===a.url) && d.assessment).map(d=>{
   const review = publicAssessments[d.assessment!];
-  const owner = review.subject === person.id ? `osoby ${person.name}`
-    : review.organization ? `zastoupené instituce ${review.organization}` : `osoby ${person.name}`;
+  const institutionName = review?.organization
+    ? institutions.find(institution => institution.id === review.organization)?.name
+    : undefined;
+  const {owner} = assessmentOwnership(review, person.name, institutionName);
   return review && <p>{axisName[d.axis]} · {review.status === "scored" ? "Započtené skóre" : "Dokončené posouzení"} {owner}: <a href={"/posudek/"+d.assessment+"/"}>{review.score === null ? statuses[review.status] : signed(review.score)}</a>{d.creditMethod === "equal-share" && <> · metodický podíl rovným dílem mezi {d.participantCount} hosty, nikoli měření řeči</>}</p>;
 })}
 {publicDecisions.filter(d=>d.person===person.name &&
@@ -42,9 +45,15 @@ const {person} = Astro.props;
 </article>)}</section>
 <section><h2>Zařazení na osách</h2><div class="profile-axes">{axes.map(axis => {
   const personal = assessmentForSubject(person.id, axis);
+  const institutionName = personal?.[1].organization
+    ? institutions.find(institution => institution.id === personal[1].organization)?.name
+    : undefined;
+  const scoreLabel = personal
+    ? assessmentOwnership(personal[1], person.name, institutionName).scoreLabel
+    : null;
   return <article>
 <div class="axis-heading"><Dial compact axis={axis} value={personal?.[1].score ?? null} id={person.id+"-"+axis}/><div>
-<h3>{axisName[axis]}</h3><small>{personal ? <a href={"/posudek/" + personal[0] + "/"}>{personal[1].score === null ? statuses[personal[1].status] : "Osobní skóre " + signed(personal[1].score)}</a> : "Bez schváleného skóre"}</small></div></div>
+<h3>{axisName[axis]}</h3><small>{personal ? <a href={"/posudek/" + personal[0] + "/"}>{personal[1].score === null ? statuses[personal[1].status] : scoreLabel + " " + signed(personal[1].score)}</a> : "Bez schváleného skóre"}</small></div></div>
 {person.appearances.map(a => {
   const evidence = axis === "cultural" ? a.culturalEvidence : a.economicEvidence;
   return <><p>{a[axis]}</p>{evidence

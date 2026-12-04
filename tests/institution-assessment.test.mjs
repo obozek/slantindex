@@ -1,7 +1,9 @@
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import test from "node:test";
-import {assessmentAt, mergeEditorialAssessments} from "../site/src/lib/assessment-selection.ts";
+import {
+  assessmentAt, assessmentOwnership, mergeEditorialAssessments,
+} from "../site/src/lib/assessment-selection.ts";
 
 const assessments = [
   ["organizace-pro-pomoc-uprchlikum-cultural-2026-08", {
@@ -47,4 +49,22 @@ test("Alarm cards resolve both approved +2 assessments from editorial data", () 
     assert.equal(current?.[1].publishable, true);
     assert.equal(current?.[1].score, 2);
   }
+});
+
+test("guest previews distinguish an institution score from a personal score", () => {
+  assert.deepEqual(
+    assessmentOwnership(
+      {organization: "hudebni-festival-znojmo"},
+      "Jiří Ludvík",
+      "Hudební festival Znojmo",
+    ),
+    {
+      owner: "zastoupené instituce Hudební festival Znojmo",
+      scoreLabel: "Skóre instituce",
+    },
+  );
+  assert.deepEqual(
+    assessmentOwnership({organization: null}, "Apolena Rychlíková"),
+    {owner: "osoby Apolena Rychlíková", scoreLabel: "Osobní skóre"},
+  );
 });

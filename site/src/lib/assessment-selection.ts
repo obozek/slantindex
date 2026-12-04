@@ -5,6 +5,19 @@ export type DatedAssessment = {
   until: string | null;
 };
 
+export function assessmentOwnership(
+  review: {organization?: string | null},
+  personName: string,
+  institutionName?: string,
+) {
+  return review.organization
+    ? {
+        owner: `zastoupené instituce ${institutionName ?? review.organization}`,
+        scoreLabel: "Skóre instituce",
+      }
+    : {owner: `osoby ${personName}`, scoreLabel: "Osobní skóre"};
+}
+
 export function mergeEditorialAssessments<T>(
   release: Record<string, T> | undefined, editorial: Record<string, T>,
 ) {
