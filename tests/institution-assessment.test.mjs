@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
 import test from "node:test";
 import {assessmentAt, mergeEditorialAssessments} from "../site/src/lib/assessment-selection.ts";
 
@@ -33,4 +34,17 @@ test("editorial interval correction overrides the rolling release snapshot", () 
   const release = {old: {until: null, score: 0}};
   const editorial = {old: {until: "2026-12-02", score: 0}, current: {until: null, score: 1}};
   assert.deepEqual(mergeEditorialAssessments(release, editorial), editorial);
+});
+
+test("Alarm cards resolve both approved +2 assessments from editorial data", () => {
+  const batch = JSON.parse(readFileSync(
+    new URL("../data/research/text-batches/2026-11-24.json", import.meta.url), "utf8",
+  ));
+  const editorial = batch.assessments.map(review => [review.id, review]);
+  for (const axis of ["economic", "cultural"]) {
+    const current = assessmentAt(editorial, "alarm", axis, "2026-12-03");
+    assert.equal(current?.[1].decision, "approved");
+    assert.equal(current?.[1].publishable, true);
+    assert.equal(current?.[1].score, 2);
+  }
 });

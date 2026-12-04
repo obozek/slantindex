@@ -16,7 +16,7 @@ const groups = guestAffiliations.get(guest) ?? [];
     {roles.map(link => <p>{link.workplace && link.workplace !== workplace && link.workplace !== institution.name ? link.workplace + " · " : ""}{link.role} · <a href={link.source}>{link.label}</a>
       <small> · {link.fromAppearance ? "vysíláno" : "ověřeno"} {dateText(link.date)}</small></p>)}
   </>}
-  {!workplace && axes.some(axis => institutionAssessment(institution.id, axis)) && <div class="institution-assessments">
+  {axes.some(axis => institutionAssessment(institution.id, axis)) && <div class="institution-assessments">
     <small>Hodnocení instituce</small>
     <InstitutionMarks id={institution.id} textOnly/>
   </div>}
