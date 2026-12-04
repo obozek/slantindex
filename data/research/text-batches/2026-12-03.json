@@ -27,6 +27,90 @@
           "cultural": "Text vydání rozebírá technickou ochranu dat. Příspěvek je na kulturní ose mimo rozsah."
         }
       ]
+    },
+    {
+      "id": "renata-cerna",
+      "name": "Renáta Černá",
+      "description": "Předsedkyně Asociace společného stravování a vedoucí školní jídelny. V debatě vysvětlovala stanovisko asociace k novým pravidlům školního stravování.",
+      "portraitNote": {
+        "text": "Web asociace zveřejňuje ověřitelnou fotografii ve výkonném výboru, ale neuvádí licenci k převzetí. Snímek proto nekopírujeme.",
+        "url": "https://aspos.cz/vykonny-vybor/",
+        "label": "ASPOS – výkonný výbor"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-03",
+          "show": "Pro a proti",
+          "topic": "Nová pravidla pro školní stravování a výživovou kvalitu jídel",
+          "url": "https://plus.rozhlas.cz/nova-pravidla-pro-jidelny-neochrani-zdravi-deti-vadi-expertce-asociace-spotrebni-9660715",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/nova-pravidla-pro-jidelny-neochrani-zdravi-deti-vadi-expertce-asociace-spotrebni-kos-nic",
+          "institution": "asociace-spolecneho-stravovani",
+          "affiliationRole": "Předsedkyně",
+          "roleNote": "ČRo uvádí Černou jako šéfku Asociace společného stravování a Košťálovou ze Státního zdravotního ústavu. Obě jsou hostky; Lukáš Matoška byl moderátor a autor textu, značka jud druhý autor. Program dokládá jednu premiéru a dvě reprízy. Vydání je na obou osách doloženě mimo rozsah, proto se instituci ani osobě nepřiřazuje neutrální skóre 0.",
+          "professionalSource": {
+            "label": "ASPOS – předsedkyně a kontakt",
+            "url": "https://aspos.cz/kontaktujte-nas/"
+          },
+          "economic": "Debata hodnotí nutriční a provozní podobu školního jídelníčku. Neobsahuje návrh změny celkových daní, veřejných výdajů nebo přerozdělování, proto je mimo ekonomickou osu.",
+          "cultural": "Debata řeší technická pravidla nutriční skladby jídel. Nedokládá postoj k osobní volbě, rovným právům ani tradičním pravidlům soukromého života, proto je mimo kulturní osu."
+        }
+      ]
+    },
+    {
+      "id": "alexandra-kostalova",
+      "name": "Alexandra Košťálová",
+      "description": "Vedoucí oddělení výživy a veřejného stravování Státního zdravotního ústavu. Odborně se věnuje kvalitě školního stravování.",
+      "portraitNote": {
+        "text": "Projekt Státního zdravotního ústavu zveřejňuje ověřitelný portrét, ale licenci k převzetí neuvádí. Fotografii proto nepřebíráme.",
+        "url": "https://www.mametonataliri.cz/team/alexandra-ko%C5%A1%C5%A5%C3%A1lov%C3%A1",
+        "label": "Máme to na talíři – profil Alexandry Košťálové"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-03",
+          "show": "Pro a proti",
+          "topic": "Nová pravidla pro školní stravování a výživovou kvalitu jídel",
+          "url": "https://plus.rozhlas.cz/nova-pravidla-pro-jidelny-neochrani-zdravi-deti-vadi-expertce-asociace-spotrebni-9660715",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/nova-pravidla-pro-jidelny-neochrani-zdravi-deti-vadi-expertce-asociace-spotrebni-kos-nic",
+          "institution": "statni-zdravotni-ustav",
+          "affiliationRole": "Vedoucí oddělení výživy a veřejného stravování",
+          "roleNote": "ČRo uvádí Košťálovou ze Státního zdravotního ústavu a Černou jako šéfku Asociace společného stravování. Obě jsou hostky; Lukáš Matoška byl moderátor a autor textu, značka jud druhý autor. Program dokládá jednu premiéru a dvě reprízy. Vydání je na obou osách doloženě mimo rozsah, proto se instituci ani osobě nepřiřazuje neutrální skóre 0.",
+          "professionalSource": {
+            "label": "SZÚ – oddělení výživy a veřejného stravování",
+            "url": "https://szu.gov.cz/odborna-centra-a-pracoviste/centrum-podpory-verejneho-zdravi/oddeleni-vyzivy-a-verejneho-stravovani/"
+          },
+          "economic": "Odborné výhrady se týkají výživové kvality a proveditelnosti pravidel, nikoli celkového rozsahu daní, výdajů nebo přerozdělování. Příspěvek je mimo ekonomickou osu.",
+          "cultural": "Příspěvek posuzuje nutriční metodiku školních jídelen, nikoli osobní práva nebo tradiční pravidla soukromého života. Je mimo kulturní osu."
+        }
+      ]
+    },
+    {
+      "id": "petr-drbohlav",
+      "name": "Petr Drbohlav",
+      "description": "Regionální ředitel Člověka v tísni pro východní Evropu a Afghánistán. V Interview Plus popsal bezpečnostní a humanitární situaci na Ukrajině.",
+      "portraitNote": {
+        "text": "Člověk v tísni zveřejňuje ověřitelný portrét v kontaktech, ale neuvádí licenci k jeho převzetí. Fotografii proto nekopírujeme.",
+        "url": "https://www.clovekvtisni.cz/kontakty/humanitarni-a-rozvojova-sekce-8/regiony-a-zeme-82",
+        "label": "Člověk v tísni – kontaktní profil"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-03",
+          "show": "Interview Plus",
+          "topic": "Humanitární situace na Ukrajině a práce Člověka v tísni",
+          "url": "https://plus.rozhlas.cz/v-kyjeve-je-valka-citit-vic-nez-driv-mluvit-o-dohode-s-ruskem-uz-neni-tabu-9660743",
+          "archiveUrl": "https://www.mujrozhlas.cz/interview-plus/v-kyjeve-je-valka-citit-vic-nez-driv-mluvit-o-dohode-s-ruskem-uz-neni-tabu-popisuje",
+          "institution": "clovek-v-tisni",
+          "affiliationRole": "Regionální ředitel pro východní Evropu a Afghánistán",
+          "roleNote": "ČRo uvádí Drbohlava jako jediného hosta a regionálního ředitele Člověka v tísni. Pavlína Nečásková byla moderátorka a autorka textu, značka ert druhý autor. Program dokládá jednu premiéru a jednu reprízu. Rozhovor o válce a humanitární práci je na obou osách mimo rozsah; nevytváří osobní ani institucionální nulu.",
+          "professionalSource": {
+            "label": "Člověk v tísni – regionální ředitel",
+            "url": "https://www.clovekvtisni.cz/kontakty/humanitarni-a-rozvojova-sekce-8/regiony-a-zeme-82"
+          },
+          "economic": "Rozhovor popisuje odolnost infrastruktury a humanitární pomoc ve válce, ale neobsahuje stanovisko k celkovým daním, veřejným výdajům nebo přerozdělování v Česku. Je mimo ekonomickou osu.",
+          "cultural": "Rozhovor se týká války, bezpečnosti a humanitární práce, nikoli změny osobních práv nebo tradičních pravidel soukromého života. Je mimo kulturní osu."
+        }
+      ]
     }
   ],
   "institutions": [
@@ -61,6 +145,96 @@
           "url": "https://www.mujrozhlas.cz/vinohradska-12/titulky-me-vyplasily-ale-anthropic-sifrovani-jeste-neprolomil-uklidnuje-expertka-na"
         }
       ]
+    },
+    {
+      "id": "asociace-spolecneho-stravovani",
+      "name": "Asociace společného stravování",
+      "kind": "Profesní asociace",
+      "description": "Asociace sdružuje pracovníky společného a školního stravování a poskytuje jim odbornou podporu.",
+      "about": "https://aspos.cz/o-nas/",
+      "finding": "Předsedkyně Renáta Černá zastupovala asociaci v odborné debatě o nových pravidlech školního stravování. Vydání nedokládá stanovisko k žádné z os SlantIndexu.",
+      "publication": "https://aspos.cz/vykonny-vybor/",
+      "example": {
+        "date": "2026-12-03",
+        "show": "Pro a proti",
+        "topic": "Nová pravidla pro školní stravování a výživovou kvalitu jídel",
+        "url": "https://plus.rozhlas.cz/nova-pravidla-pro-jidelny-neochrani-zdravi-deti-vadi-expertce-asociace-spotrebni-9660715"
+      },
+      "logoRules": "https://aspos.cz/",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-03",
+          "reason": "Odborná debata se týká nutričního hodnocení a provozu školních jídelen; neobsahuje návrh asociace na změnu celkových daní, výdajů nebo přerozdělování.",
+          "document": "ČRo Plus – Pro a proti",
+          "url": "https://plus.rozhlas.cz/nova-pravidla-pro-jidelny-neochrani-zdravi-deti-vadi-expertce-asociace-spotrebni-9660715"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-03",
+          "reason": "Technická pravidla skladby školních jídel nedokládají stanovisko asociace k osobním právům nebo tradičním pravidlům soukromého života.",
+          "document": "ČRo Plus – Pro a proti",
+          "url": "https://plus.rozhlas.cz/nova-pravidla-pro-jidelny-neochrani-zdravi-deti-vadi-expertce-asociace-spotrebni-9660715"
+        }
+      ]
+    },
+    {
+      "id": "statni-zdravotni-ustav",
+      "name": "Státní zdravotní ústav",
+      "kind": "Příspěvková odborná organizace",
+      "description": "Státní zdravotní ústav je odborná instituce v oblasti ochrany a podpory veřejného zdraví.",
+      "about": "https://szu.gov.cz/o-nas/",
+      "finding": "Vedoucí oddělení Alexandra Košťálová vystoupila k výživové kvalitě školních jídel. Přímý doklad o skóre ústavu na ekonomické ani kulturní ose chybí.",
+      "publication": "https://szu.gov.cz/odborna-centra-a-pracoviste/centrum-podpory-verejneho-zdravi/oddeleni-vyzivy-a-verejneho-stravovani/",
+      "example": {
+        "date": "2026-12-03",
+        "show": "Pro a proti",
+        "topic": "Nová pravidla pro školní stravování a výživovou kvalitu jídel",
+        "url": "https://plus.rozhlas.cz/nova-pravidla-pro-jidelny-neochrani-zdravi-deti-vadi-expertce-asociace-spotrebni-9660715"
+      },
+      "logoRules": "https://szu.gov.cz/",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-03",
+          "reason": "Odborné hodnocení nutriční metodiky neobsahuje stanovisko ústavu k celkovému rozsahu daní, výdajů nebo přerozdělování.",
+          "document": "ČRo Plus – Pro a proti",
+          "url": "https://plus.rozhlas.cz/nova-pravidla-pro-jidelny-neochrani-zdravi-deti-vadi-expertce-asociace-spotrebni-9660715"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-03",
+          "reason": "Výživová pravidla školních jídelen nejsou v metodice postojem k osobní volbě, rovným právům ani tradičnímu soukromému životu.",
+          "document": "ČRo Plus – Pro a proti",
+          "url": "https://plus.rozhlas.cz/nova-pravidla-pro-jidelny-neochrani-zdravi-deti-vadi-expertce-asociace-spotrebni-9660715"
+        }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "renata-cerna",
+      "institution": "asociace-spolecneho-stravovani",
+      "role": "Předsedkyně",
+      "checked": "2026-12-04",
+      "source": "https://aspos.cz/kontaktujte-nas/",
+      "label": "ASPOS – předsedkyně a kontakt"
+    },
+    {
+      "guest": "alexandra-kostalova",
+      "institution": "statni-zdravotni-ustav",
+      "role": "Vedoucí oddělení výživy a veřejného stravování",
+      "checked": "2026-12-04",
+      "source": "https://szu.gov.cz/odborna-centra-a-pracoviste/centrum-podpory-verejneho-zdravi/oddeleni-vyzivy-a-verejneho-stravovani/",
+      "label": "SZÚ – oddělení výživy a veřejného stravování"
+    },
+    {
+      "guest": "petr-drbohlav",
+      "institution": "clovek-v-tisni",
+      "role": "Regionální ředitel pro východní Evropu a Afghánistán",
+      "checked": "2026-12-04",
+      "source": "https://www.clovekvtisni.cz/kontakty/humanitarni-a-rozvojova-sekce-8/regiony-a-zeme-82",
+      "label": "Člověk v tísni – kontaktní profil"
     }
   ],
   "reviewedAppearances": [
@@ -103,6 +277,154 @@
       "reviewedAt": "2026-12-04",
       "ruleVersion": "aff0511",
       "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/nova-pravidla-pro-jidelny-neochrani-zdravi-deti-vadi-expertce-asociace-spotrebni-kos-nic",
+      "date": "2026-12-03",
+      "person": "Renáta Černá",
+      "subject": "renata-cerna",
+      "capacity": "institution",
+      "organization": "Asociace společného stravování",
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/nova-pravidla-pro-jidelny-neochrani-zdravi-deti-vadi-expertce-asociace-spotrebni-9660715",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/03/plus.json",
+      "quote": "Vydání porovnává výživovou kvalitu a proveditelnost nových pravidel školních jídelen.",
+      "reason": "Text neobsahuje návrh na změnu celkových daní, veřejných výdajů nebo přerozdělování.",
+      "author": "Lukáš Matoška, Český rozhlas",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/nova-pravidla-pro-jidelny-neochrani-zdravi-deti-vadi-expertce-asociace-spotrebni-kos-nic",
+      "date": "2026-12-03",
+      "person": "Renáta Černá",
+      "subject": "renata-cerna",
+      "capacity": "institution",
+      "organization": "Asociace společného stravování",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/nova-pravidla-pro-jidelny-neochrani-zdravi-deti-vadi-expertce-asociace-spotrebni-9660715",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/03/plus.json",
+      "quote": "Vydání porovnává výživovou kvalitu a proveditelnost nových pravidel školních jídelen.",
+      "reason": "Technická pravidla skladby jídel nejsou návrhem změny osobních práv ani tradičních pravidel soukromého života.",
+      "author": "Lukáš Matoška, Český rozhlas",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/nova-pravidla-pro-jidelny-neochrani-zdravi-deti-vadi-expertce-asociace-spotrebni-kos-nic",
+      "date": "2026-12-03",
+      "person": "Alexandra Košťálová",
+      "subject": "alexandra-kostalova",
+      "capacity": "institution",
+      "organization": "Státní zdravotní ústav",
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/nova-pravidla-pro-jidelny-neochrani-zdravi-deti-vadi-expertce-asociace-spotrebni-9660715",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/03/plus.json",
+      "quote": "Vydání porovnává výživovou kvalitu a proveditelnost nových pravidel školních jídelen.",
+      "reason": "Odborné hodnocení nutriční metodiky neobsahuje návrh na změnu celkových daní, výdajů nebo přerozdělování.",
+      "author": "Lukáš Matoška, Český rozhlas",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/nova-pravidla-pro-jidelny-neochrani-zdravi-deti-vadi-expertce-asociace-spotrebni-kos-nic",
+      "date": "2026-12-03",
+      "person": "Alexandra Košťálová",
+      "subject": "alexandra-kostalova",
+      "capacity": "institution",
+      "organization": "Státní zdravotní ústav",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/nova-pravidla-pro-jidelny-neochrani-zdravi-deti-vadi-expertce-asociace-spotrebni-9660715",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/03/plus.json",
+      "quote": "Vydání porovnává výživovou kvalitu a proveditelnost nových pravidel školních jídelen.",
+      "reason": "Příspěvek posuzuje technickou nutriční metodiku, nikoli změnu osobních práv nebo pravidel soukromého života.",
+      "author": "Lukáš Matoška, Český rozhlas",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/interview-plus/v-kyjeve-je-valka-citit-vic-nez-driv-mluvit-o-dohode-s-ruskem-uz-neni-tabu-popisuje",
+      "date": "2026-12-03",
+      "person": "Petr Drbohlav",
+      "subject": "petr-drbohlav",
+      "capacity": "institution",
+      "organization": "Člověk v tísni",
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/v-kyjeve-je-valka-citit-vic-nez-driv-mluvit-o-dohode-s-ruskem-uz-neni-tabu-9660743",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/03/plus.json",
+      "quote": "Rozhovor popisuje válku, stav infrastruktury a humanitární práci na Ukrajině.",
+      "reason": "Text neobsahuje stanovisko k celkovému rozsahu českých daní, veřejných výdajů nebo přerozdělování.",
+      "author": "Pavlína Nečásková, Český rozhlas",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/interview-plus/v-kyjeve-je-valka-citit-vic-nez-driv-mluvit-o-dohode-s-ruskem-uz-neni-tabu-popisuje",
+      "date": "2026-12-03",
+      "person": "Petr Drbohlav",
+      "subject": "petr-drbohlav",
+      "capacity": "institution",
+      "organization": "Člověk v tísni",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/v-kyjeve-je-valka-citit-vic-nez-driv-mluvit-o-dohode-s-ruskem-uz-neni-tabu-9660743",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/03/plus.json",
+      "quote": "Rozhovor popisuje válku, stav infrastruktury a humanitární práci na Ukrajině.",
+      "reason": "Vydání nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života.",
+      "author": "Pavlína Nečásková, Český rozhlas",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
     }
-  ]
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/nova-pravidla-pro-jidelny-neochrani-zdravi-deti-vadi-expertce-asociace-spotrebni-9660715": {
+      "presenter": "Lukáš Matoška",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/03/plus.json",
+      "byline": [
+        "Lukáš Matoška",
+        "jud"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/nova-pravidla-pro-jidelny-neochrani-zdravi-deti-vadi-expertce-asociace-spotrebni-9660715"
+    },
+    "https://plus.rozhlas.cz/v-kyjeve-je-valka-citit-vic-nez-driv-mluvit-o-dohode-s-ruskem-uz-neni-tabu-9660743": {
+      "presenter": "Pavlína Nečásková",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/03/plus.json",
+      "byline": [
+        "Pavlína Nečásková",
+        "ert"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/v-kyjeve-je-valka-citit-vic-nez-driv-mluvit-o-dohode-s-ruskem-uz-neni-tabu-9660743"
+    }
+  }
 }

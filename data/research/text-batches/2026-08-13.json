@@ -89,13 +89,13 @@
       "kind": "Nevládní nezisková organizace",
       "description": "Organizace pro pomoc uprchlíkům poskytuje od roku 1991 právní a sociální pomoc cizincům a uprchlíkům a podporuje jejich integraci v České republice.",
       "about": "https://www.opu.cz/o-nas/",
-      "finding": "Ředitel Martin Rozumek vystoupil k azylovým pravidlům a lidskoprávním úmluvám v přímé souvislosti s posláním OPU, proto se posudky vztahují k organizaci. Kulturní skóre 0 zachycuje doloženou podporu zachování platného paktu a úmluv; ekonomický posudek zůstává bez čísla. Oficiální web zobrazuje logo OPU, ale neuvádí licenci k jeho převzetí, proto logo nekopírujeme.",
-      "publication": "https://www.opu.cz/o-nas/",
+      "finding": "Ředitel Martin Rozumek v srpnu hájil zachování platného migračního paktu, proto do 2. prosince platilo kulturní skóre 0. Novější institucionální výzva, kterou v Interview Plus vysvětlila právnička Zuzana Pavelková, žádá zákaz dětské imigrační detence; od 2. prosince proto platí kulturní skóre +1. Ekonomický posudek zůstává bez čísla. Oficiální web zobrazuje logo OPU, ale neuvádí licenci k jeho převzetí, proto logo nekopírujeme.",
+      "publication": "https://www.opu.cz/tiskova-zprava/cesko-porusilo-prava-deti-kdyz-je-zavrelo-do-imigracni-detence/",
       "example": {
-        "date": "2026-08-13",
-        "show": "Pro a proti",
-        "topic": "Ochrana evropských hranic, azylová pravidla a lidská práva",
-        "url": "https://www.mujrozhlas.cz/pro-proti/spanelsko-zvladlo-situaci-v-ceute-prikladne-mysli-si-rozumek-vondra-pochvala-neni-na"
+        "date": "2026-12-02",
+        "show": "Interview Plus",
+        "topic": "Práva dětí v imigrační detenci a rozhodnutí výboru OSN",
+        "url": "https://plus.rozhlas.cz/deti-uprchliku-nemaji-byt-zavrene-v-detenci-zduraznuje-pravnicka-ktera-uspela-se-9660475"
       },
       "logoRules": "https://www.opu.cz/o-nas/",
       "axisNotes": [
@@ -108,10 +108,10 @@
         },
         {
           "axis": "cultural",
-          "date": "2026-08-13",
-          "reason": "Rozumek za OPU hodnotí platný migrační pakt jako dobře připravený a odmítá změnu základních lidskoprávních úmluv. Doložené zachování stávajících pravidel odpovídá kulturnímu skóre 0.",
-          "document": "ČRo, Pro a proti – debata Martina Rozumka a Alexandra Vondry",
-          "url": "https://plus.rozhlas.cz/spanelsko-zvladlo-situaci-v-ceute-prikladne-mysli-si-rozumek-vondra-pochvala-9636322"
+          "date": "2026-12-02",
+          "reason": "OPU výslovně vyzývá vládu, aby imigrační detenci dětí postavila mimo zákon. Jde o rozšíření ochrany osobní svobody v jedné oblasti, proto od 2. prosince platí kulturní skóre +1; předchozí doložená nula zůstává časově zachována.",
+          "document": "OPU – tisková zpráva k rozhodnutí výboru OSN",
+          "url": "https://www.opu.cz/tiskova-zprava/cesko-porusilo-prava-deti-kdyz-je-zavrelo-do-imigracni-detence/"
         }
       ]
     }
@@ -196,7 +196,7 @@
       "axis": "cultural",
       "score": 0,
       "since": "2026-08-13",
-      "until": null,
+      "until": "2026-12-02",
       "decision": "approved",
       "status": "scored",
       "publishable": true,

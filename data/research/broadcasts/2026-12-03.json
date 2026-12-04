@@ -11,5 +11,76 @@
       {"id": 21440864, "start": "2026-12-03T10:10:00+01:00", "end": "2026-12-03T10:30:00+01:00", "repeat": false},
       {"id": 21440914, "start": "2026-12-03T19:05:00+01:00", "end": "2026-12-03T19:30:00+01:00", "repeat": true}
     ]
+  },
+  {
+    "show": "Pro a proti",
+    "date": "2026-12-03",
+    "topic": "Nová pravidla pro školní stravování a výživovou kvalitu jídel",
+    "source": "https://www.mujrozhlas.cz/pro-proti/nova-pravidla-pro-jidelny-neochrani-zdravi-deti-vadi-expertce-asociace-spotrebni-kos-nic",
+    "creditSource": "https://plus.rozhlas.cz/nova-pravidla-pro-jidelny-neochrani-zdravi-deti-vadi-expertce-asociace-spotrebni-9660715",
+    "guestCredits": [
+      {
+        "name": "Renáta Černá",
+        "capacity": "předsedkyně Asociace společného stravování"
+      },
+      {
+        "name": "Alexandra Košťálová",
+        "capacity": "vedoucí oddělení výživy a veřejného stravování Státního zdravotního ústavu"
+      }
+    ],
+    "organizations": [
+      "Asociace společného stravování",
+      "Státní zdravotní ústav"
+    ],
+    "slots": [
+      {
+        "id": 21440861,
+        "start": "2026-12-03T09:34:00+01:00",
+        "end": "2026-12-03T10:00:00+01:00",
+        "repeat": false
+      },
+      {
+        "id": 21440891,
+        "start": "2026-12-03T14:33:00+01:00",
+        "end": "2026-12-03T15:00:00+01:00",
+        "repeat": true
+      },
+      {
+        "id": 21440926,
+        "start": "2026-12-03T22:35:00+01:00",
+        "end": "2026-12-03T23:00:00+01:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Interview Plus",
+    "date": "2026-12-03",
+    "topic": "Humanitární situace na Ukrajině a práce Člověka v tísni",
+    "source": "https://www.mujrozhlas.cz/interview-plus/v-kyjeve-je-valka-citit-vic-nez-driv-mluvit-o-dohode-s-ruskem-uz-neni-tabu-popisuje",
+    "creditSource": "https://plus.rozhlas.cz/v-kyjeve-je-valka-citit-vic-nez-driv-mluvit-o-dohode-s-ruskem-uz-neni-tabu-9660743",
+    "guestCredits": [
+      {
+        "name": "Petr Drbohlav",
+        "capacity": "regionální ředitel Člověka v tísni pro východní Evropu a Afghánistán"
+      }
+    ],
+    "organizations": [
+      "Člověk v tísni"
+    ],
+    "slots": [
+      {
+        "id": 21440873,
+        "start": "2026-12-03T11:34:00+01:00",
+        "end": "2026-12-03T12:00:00+01:00",
+        "repeat": false
+      },
+      {
+        "id": 21440897,
+        "start": "2026-12-03T15:33:00+01:00",
+        "end": "2026-12-03T16:00:00+01:00",
+        "repeat": true
+      }
+    ]
   }
 ]

@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-02",
+  "guestProfiles": [
+    {
+      "id": "benjamin-cincila",
+      "name": "Benjamin Činčila",
+      "description": "Poslanec a první místopředseda KDU-ČSL, místopředseda sněmovního rozpočtového výboru. V debatě kritizoval deficit a plošné výdaje rozpočtu na rok 2027.",
+      "portraitNote": {
+        "text": "KDU-ČSL a Poslanecká sněmovna zveřejňují ověřitelné portréty. Licence k převzetí se nepodařila doložit, proto snímek nekopírujeme.",
+        "url": "https://www.kdu.cz/o-nas/nasi-lide/poslanci/cincila",
+        "label": "KDU-ČSL – profil Benjamina Činčily"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-02",
+          "show": "Pro a proti",
+          "topic": "Státní rozpočet na rok 2027, deficit a cílení veřejných výdajů",
+          "url": "https://plus.rozhlas.cz/objektivni-a-verohodny-je-rozpocet-na-rok-2027-rika-murova-cincila-je-krizovy-9660455",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/objektivni-verohodny-je-rozpocet-na-rok-2027-rika-murova-cincila-je-krizovy-ale-bez-krize",
+          "institution": "kdu-csl",
+          "affiliationRole": "Poslanec a první místopředseda KDU-ČSL",
+          "roleNote": "ČRo uvádí Benjamina Činčilu a Janu Murovou jako dva hosty s opačnými názory. Lukáš Matoška byl moderátor a autor textu, redakční značka kac druhý autor; nejsou hosty. Program dokládá jednu premiéru a tři reprízy. Pro ekonomickou osu se používá platné skóre KDU-ČSL −1, protože osobní skóre Činčily chybí; kulturní osa je pro tuto rozpočtovou debatu mimo rozsah.",
+          "professionalSource": {
+            "label": "Poslanecká sněmovna – mandát, klub a výbory",
+            "url": "https://www.psp.cz/sqw/detail.sqw?id=6998&s=1"
+          },
+          "economic": "Činčila kritizuje vysoký deficit a plošné výdaje, které mají pomoci i lidem bez potřeby. Příspěvek je ekonomicky relevantní. Bez osobního skóre se použije platné skóre KDU-ČSL −1, jehož program Činčila spolugarantoval.",
+          "economicEvidence": {
+            "author": "Benjamin Činčila",
+            "date": "2026-12-02",
+            "locator": "Odpověď k důvěryhodnosti rozpočtu a slevám na jízdném",
+            "quote": "To je druhý nejvyšší deficit v historii Česka. Je to krizový rozpočet bez krize.",
+            "url": "https://plus.rozhlas.cz/objektivni-a-verohodny-je-rozpocet-na-rok-2027-rika-murova-cincila-je-krizovy-9660455"
+          },
+          "cultural": "Debata řeší deficit, investice, jízdné a sociální služby. Nedokládá Činčilův postoj k osobním právům ani pravidlům soukromého života, proto je mimo kulturní osu.",
+          "culturalEvidence": {
+            "author": "Benjamin Činčila",
+            "date": "2026-12-02",
+            "locator": "Odpověď k cílení veřejných výdajů",
+            "quote": "Místo plošných opatření bychom měli cílit na potřebné.",
+            "url": "https://plus.rozhlas.cz/objektivni-a-verohodny-je-rozpocet-na-rok-2027-rika-murova-cincila-je-krizovy-9660455"
+          }
+        }
+      ]
+    },
+    {
+      "id": "zuzana-pavelkova",
+      "name": "Zuzana Pavelková",
+      "description": "Právnička Organizace pro pomoc uprchlíkům. Zastupovala rodinu ve stížnosti k výboru OSN a prosazuje ukončení imigrační detence dětí.",
+      "portraitNote": {
+        "text": "ČRo zveřejnil ověřený portrét od Kateřiny Cibulky, ale neuvedl licenci k dalšímu užití. Fotografii proto nepřebíráme.",
+        "url": "https://plus.rozhlas.cz/deti-uprchliku-nemaji-byt-zavrene-v-detenci-zduraznuje-pravnicka-ktera-uspela-se-9660475",
+        "label": "ČRo Plus – fotografie a kredit u vydání"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-02",
+          "show": "Interview Plus",
+          "topic": "Práva dětí v imigrační detenci a rozhodnutí výboru OSN",
+          "url": "https://plus.rozhlas.cz/deti-uprchliku-nemaji-byt-zavrene-v-detenci-zduraznuje-pravnicka-ktera-uspela-se-9660475",
+          "archiveUrl": "https://www.mujrozhlas.cz/interview-plus/deti-uprchliku-nemaji-byt-zavrene-v-detenci-zduraznuje-pravnicka-ktera-uspela-se",
+          "institution": "organizace-pro-pomoc-uprchlikum",
+          "affiliationRole": "Právnička",
+          "roleNote": "ČRo uvádí Pavelkovou jako jedinou hostku a právničku OPU. Mluví o případu vedeném organizací a její institucionální výzva žádá zákaz dětské detence, proto kulturní posudek patří OPU. Pavlína Nečásková byla moderátorka a autorka textu, značka ert druhý autor. Program dokládá jednu premiéru a dvě reprízy.",
+          "professionalSource": {
+            "label": "OPU – tisková zpráva a kontakt Zuzany Pavelkové",
+            "url": "https://www.opu.cz/tiskova-zprava/cesko-porusilo-prava-deti-kdyz-je-zavrelo-do-imigracni-detence/"
+          },
+          "economic": "Text se zabývá zákonností detence a alternativami k ní. Zmínka o nákladech neobsahuje návrh změny celkových daní, výdajů ani přerozdělování, proto je příspěvek mimo ekonomickou osu.",
+          "economicEvidence": {
+            "author": "Zuzana Pavelková",
+            "date": "2026-12-02",
+            "locator": "Odpověď k alternativám k detenci",
+            "quote": "Existují alternativy, například pravidelné hlášení policii nebo finanční záruka.",
+            "url": "https://plus.rozhlas.cz/deti-uprchliku-nemaji-byt-zavrene-v-detenci-zduraznuje-pravnicka-ktera-uspela-se-9660475"
+          },
+          "cultural": "OPU výslovně vyzývá vládu, aby dětskou imigrační detenci postavila mimo zákon. Jde o rozšíření ochrany osobní svobody v jedné oblasti, proto od 2. prosince platí institucionální kulturní skóre +1.",
+          "culturalEvidence": {
+            "author": "Organizace pro pomoc uprchlíkům, citace Zuzany Pavelkové",
+            "date": "2026-11-06",
+            "locator": "Tisková zpráva, závěrečná výzva vládě",
+            "quote": "Vyzýváme proto vládu, aby imigrační detenci dětí postavila mimo zákon.",
+            "url": "https://www.opu.cz/tiskova-zprava/cesko-porusilo-prava-deti-kdyz-je-zavrelo-do-imigracni-detence/"
+          }
+        }
+      ]
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "jana-murova",
+      "appearances": [
+        {
+          "date": "2026-12-02",
+          "show": "Pro a proti",
+          "topic": "Státní rozpočet na rok 2027, deficit a cílení veřejných výdajů",
+          "url": "https://plus.rozhlas.cz/objektivni-a-verohodny-je-rozpocet-na-rok-2027-rika-murova-cincila-je-krizovy-9660455",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/objektivni-verohodny-je-rozpocet-na-rok-2027-rika-murova-cincila-je-krizovy-ale-bez-krize",
+          "institution": "ano",
+          "affiliationRole": "Poslankyně za ANO a členka rozpočtového výboru",
+          "roleNote": "ČRo uvádí Janu Murovou a Benjamina Činčilu jako dva hosty. Lukáš Matoška byl moderátor a autor textu, redakční značka kac druhý autor. Program dokládá jednu premiéru a tři reprízy. Pro ekonomickou osu se používá Murové osobní skóre +1, které přebíjí opačné institucionální skóre ANO; kulturní osa je mimo rozsah.",
+          "professionalSource": {
+            "label": "Poslanecká sněmovna – mandát Jany Murové",
+            "url": "https://www.psp.cz/sqw/detail.sqw?id=7025"
+          },
+          "economic": "Murová hájí investiční výdaje a přesun poplatků za obnovitelné zdroje z domácností a firem na stát. Jde o ekonomicky relevantní pokračování jejího osobního postoje +1.",
+          "economicEvidence": {
+            "author": "Jana Murová",
+            "date": "2026-12-02",
+            "locator": "Odpověď k investicím a poplatkům za obnovitelné zdroje",
+            "quote": "Je tam historicky nejvyšší objem investic, z toho většina půjde do domácí ekonomiky.",
+            "url": "https://plus.rozhlas.cz/objektivni-a-verohodny-je-rozpocet-na-rok-2027-rika-murova-cincila-je-krizovy-9660455"
+          },
+          "cultural": "Rozpočtová debata nedokládá Murové postoj k osobní volbě, rovným právům ani tradičním pravidlům soukromého života, proto je mimo kulturní osu.",
+          "culturalEvidence": {
+            "author": "Jana Murová",
+            "date": "2026-12-02",
+            "locator": "Odpověď k investiční části rozpočtu",
+            "quote": "Je tam historicky nejvyšší objem investic.",
+            "url": "https://plus.rozhlas.cz/objektivni-a-verohodny-je-rozpocet-na-rok-2027-rika-murova-cincila-je-krizovy-9660455"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [],
+  "affiliations": [
+    {
+      "guest": "benjamin-cincila",
+      "institution": "kdu-csl",
+      "role": "Poslanec a první místopředseda KDU-ČSL",
+      "checked": "2026-12-04",
+      "source": "https://www.kdu.cz/o-nas/nasi-lide/poslanci/cincila",
+      "label": "KDU-ČSL – profil Benjamina Činčily"
+    },
+    {
+      "guest": "zuzana-pavelkova",
+      "institution": "organizace-pro-pomoc-uprchlikum",
+      "role": "Právnička",
+      "checked": "2026-12-04",
+      "source": "https://www.opu.cz/tiskova-zprava/cesko-porusilo-prava-deti-kdyz-je-zavrelo-do-imigracni-detence/",
+      "label": "OPU – tisková zpráva a kontakt"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "organizace-pro-pomoc-uprchlikum-cultural-2026-12",
+      "subject": "organizace-pro-pomoc-uprchlikum",
+      "organization": "Organizace pro pomoc uprchlíkům",
+      "axis": "cultural",
+      "score": 1,
+      "since": "2026-12-02",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 2,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "80e80bd",
+      "reviewedAt": "2026-12-04",
+      "reason": "OPU výslovně vyzývá vládu, aby imigrační detenci dětí postavila mimo zákon. Jde o rozšíření právní ochrany osobní svobody v jedné oblasti, které podle metodiky odpovídá kulturnímu skóre +1.",
+      "counterevidence": "Výzva se týká pouze dětí v imigrační detenci a nenavrhuje široké rozšíření práv ve více oblastech, proto podklad nestačí na +2. Předchozí doložená podpora zachování migračního paktu zůstává historicky skórem 0 do 2. prosince 2026.",
+      "evidence": {
+        "author": "Organizace pro pomoc uprchlíkům, citace Zuzany Pavelkové",
+        "date": "2026-11-06",
+        "url": "https://www.opu.cz/tiskova-zprava/cesko-porusilo-prava-deti-kdyz-je-zavrelo-do-imigracni-detence/",
+        "quote": "Vyzýváme proto vládu, aby imigrační detenci dětí postavila mimo zákon.",
+        "locator": "Tisková zpráva, závěrečná výzva vládě"
+      },
+      "evidenceHash": "7eeefb4b1a2b64b2fc0250c41f545e12ed9b32884fc8eae32bf2304eb6ee9cc6"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/objektivni-verohodny-je-rozpocet-na-rok-2027-rika-murova-cincila-je-krizovy-ale-bez-krize",
+      "date": "2026-12-02",
+      "person": "Benjamin Činčila",
+      "capacity": "politician",
+      "organization": "KDU-ČSL",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "kdu-csl-economic-2025",
+      "source": "https://plus.rozhlas.cz/objektivni-a-verohodny-je-rozpocet-na-rok-2027-rika-murova-cincila-je-krizovy-9660455",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/plus.json",
+      "quote": "To je druhý nejvyšší deficit v historii Česka. Je to krizový rozpočet bez krize.",
+      "reason": "Činčila kritizuje velikost schodku a plošné výdaje, proto je příspěvek ekonomicky relevantní. Nemá osobní skóre, takže se použije platné skóre KDU-ČSL −1.",
+      "author": "Benjamin Činčila",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/objektivni-verohodny-je-rozpocet-na-rok-2027-rika-murova-cincila-je-krizovy-ale-bez-krize",
+      "date": "2026-12-02",
+      "person": "Benjamin Činčila",
+      "subject": "benjamin-cincila",
+      "capacity": "politician",
+      "organization": "KDU-ČSL",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/objektivni-a-verohodny-je-rozpocet-na-rok-2027-rika-murova-cincila-je-krizovy-9660455",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/plus.json",
+      "quote": "Debata se týká státního rozpočtu, deficitu, investic, jízdného a sociálních služeb.",
+      "reason": "Text celého vydání nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života.",
+      "author": "Lukáš Matoška, Český rozhlas",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/objektivni-verohodny-je-rozpocet-na-rok-2027-rika-murova-cincila-je-krizovy-ale-bez-krize",
+      "date": "2026-12-02",
+      "person": "Jana Murová",
+      "subject": "jana-murova",
+      "capacity": "politician",
+      "organization": "ANO",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "jana-murova-economic-2026",
+      "source": "https://plus.rozhlas.cz/objektivni-a-verohodny-je-rozpocet-na-rok-2027-rika-murova-cincila-je-krizovy-9660455",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/plus.json",
+      "quote": "Je tam historicky nejvyšší objem investic, z toho většina půjde do domácí ekonomiky.",
+      "reason": "Murová hájí investiční výdaje a přesun poplatků na stát. Příspěvek je ekonomicky relevantní a používá její osobní skóre +1, nikoli skóre ANO.",
+      "author": "Jana Murová",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/objektivni-verohodny-je-rozpocet-na-rok-2027-rika-murova-cincila-je-krizovy-ale-bez-krize",
+      "date": "2026-12-02",
+      "person": "Jana Murová",
+      "subject": "jana-murova",
+      "capacity": "politician",
+      "organization": "ANO",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/objektivni-a-verohodny-je-rozpocet-na-rok-2027-rika-murova-cincila-je-krizovy-9660455",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/plus.json",
+      "quote": "Debata se týká státního rozpočtu, deficitu, investic, jízdného a sociálních služeb.",
+      "reason": "Text celého vydání nedokládá návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života.",
+      "author": "Lukáš Matoška, Český rozhlas",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/interview-plus/deti-uprchliku-nemaji-byt-zavrene-v-detenci-zduraznuje-pravnicka-ktera-uspela-se",
+      "date": "2026-12-02",
+      "person": "Zuzana Pavelková",
+      "subject": "zuzana-pavelkova",
+      "capacity": "institution",
+      "organization": "Organizace pro pomoc uprchlíkům",
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/deti-uprchliku-nemaji-byt-zavrene-v-detenci-zduraznuje-pravnicka-ktera-uspela-se-9660475",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/plus.json",
+      "quote": "Rozhovor se týká zákonnosti dětské detence a právních alternativ k ní.",
+      "reason": "Text neurčuje návrh na změnu celkových daní, veřejných výdajů nebo přerozdělování; dílčí zmínka nákladů sama ekonomickou relevanci nezakládá.",
+      "author": "Pavlína Nečásková, Český rozhlas",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/interview-plus/deti-uprchliku-nemaji-byt-zavrene-v-detenci-zduraznuje-pravnicka-ktera-uspela-se",
+      "date": "2026-12-02",
+      "person": "Zuzana Pavelková",
+      "capacity": "institution",
+      "organization": "Organizace pro pomoc uprchlíkům",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "organizace-pro-pomoc-uprchlikum-cultural-2026-12",
+      "source": "https://plus.rozhlas.cz/deti-uprchliku-nemaji-byt-zavrene-v-detenci-zduraznuje-pravnicka-ktera-uspela-se-9660475",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/plus.json",
+      "quote": "Vyzýváme proto vládu, aby imigrační detenci dětí postavila mimo zákon.",
+      "reason": "Pavelková vystupuje v případu vedeném OPU a institucionální tisková zpráva výslovně žádá zákaz dětské detence. Použije se kulturní skóre OPU +1 účinné od tohoto vydání.",
+      "author": "Organizace pro pomoc uprchlíkům, citace Zuzany Pavelkové",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
+    }
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/objektivni-a-verohodny-je-rozpocet-na-rok-2027-rika-murova-cincila-je-krizovy-9660455": {
+      "presenter": "Lukáš Matoška",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/plus.json",
+      "byline": [
+        "Lukáš Matoška",
+        "kac"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/objektivni-a-verohodny-je-rozpocet-na-rok-2027-rika-murova-cincila-je-krizovy-9660455"
+    },
+    "https://plus.rozhlas.cz/deti-uprchliku-nemaji-byt-zavrene-v-detenci-zduraznuje-pravnicka-ktera-uspela-se-9660475": {
+      "presenter": "Pavlína Nečásková",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/plus.json",
+      "byline": [
+        "Pavlína Nečásková",
+        "ert"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/deti-uprchliku-nemaji-byt-zavrene-v-detenci-zduraznuje-pravnicka-ktera-uspela-se-9660475"
+    }
+  }
+}

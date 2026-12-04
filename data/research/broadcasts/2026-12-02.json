@@ -1,0 +1,85 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-12-02",
+    "topic": "Státní rozpočet na rok 2027, deficit a cílení veřejných výdajů",
+    "source": "https://www.mujrozhlas.cz/pro-proti/objektivni-verohodny-je-rozpocet-na-rok-2027-rika-murova-cincila-je-krizovy-ale-bez-krize",
+    "creditSource": "https://plus.rozhlas.cz/objektivni-a-verohodny-je-rozpocet-na-rok-2027-rika-murova-cincila-je-krizovy-9660455",
+    "guestCredits": [
+      {
+        "name": "Benjamin Činčila",
+        "capacity": "místopředseda rozpočtového výboru za KDU-ČSL"
+      },
+      {
+        "name": "Jana Murová",
+        "capacity": "členka rozpočtového výboru za ANO"
+      }
+    ],
+    "organizations": [
+      "KDU-ČSL",
+      "ANO"
+    ],
+    "slots": [
+      {
+        "id": 21440749,
+        "start": "2026-12-02T09:34:00+01:00",
+        "end": "2026-12-02T10:00:00+01:00",
+        "repeat": false
+      },
+      {
+        "id": 21440779,
+        "start": "2026-12-02T14:33:00+01:00",
+        "end": "2026-12-02T14:59:00+01:00",
+        "repeat": true
+      },
+      {
+        "id": 21440813,
+        "start": "2026-12-02T22:35:00+01:00",
+        "end": "2026-12-02T23:00:00+01:00",
+        "repeat": true
+      },
+      {
+        "id": 21440833,
+        "start": "2026-12-03T03:33:00+01:00",
+        "end": "2026-12-03T04:00:00+01:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Interview Plus",
+    "date": "2026-12-02",
+    "topic": "Práva dětí v imigrační detenci a rozhodnutí výboru OSN",
+    "source": "https://www.mujrozhlas.cz/interview-plus/deti-uprchliku-nemaji-byt-zavrene-v-detenci-zduraznuje-pravnicka-ktera-uspela-se",
+    "creditSource": "https://plus.rozhlas.cz/deti-uprchliku-nemaji-byt-zavrene-v-detenci-zduraznuje-pravnicka-ktera-uspela-se-9660475",
+    "guestCredits": [
+      {
+        "name": "Zuzana Pavelková",
+        "capacity": "právnička Organizace pro pomoc uprchlíkům"
+      }
+    ],
+    "organizations": [
+      "Organizace pro pomoc uprchlíkům"
+    ],
+    "slots": [
+      {
+        "id": 21440761,
+        "start": "2026-12-02T11:34:00+01:00",
+        "end": "2026-12-02T11:59:00+01:00",
+        "repeat": false
+      },
+      {
+        "id": 21440785,
+        "start": "2026-12-02T15:33:00+01:00",
+        "end": "2026-12-02T16:00:00+01:00",
+        "repeat": true
+      },
+      {
+        "id": 21440837,
+        "start": "2026-12-03T05:05:00+01:00",
+        "end": "2026-12-03T05:30:00+01:00",
+        "repeat": true
+      }
+    ]
+  }
+]
