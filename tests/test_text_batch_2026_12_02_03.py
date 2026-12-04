@@ -125,6 +125,25 @@ class TextBatch2026120203Test(unittest.TestCase):
             },
         )
 
+    def test_alarm_extreme_scores_require_institutional_breadth_and_scale(self):
+        batch = json.loads(
+            (ROOT / "data/research/text-batches/2026-11-24.json").read_text()
+        )
+        assessments = {
+            item["axis"]: item for item in batch["assessments"]
+            if item["subject"] == "alarm"
+        }
+        self.assertEqual(
+            {axis: (item["score"], item["revision"])
+             for axis, item in assessments.items()},
+            {"economic": (2, 3), "cultural": (2, 3)},
+        )
+        notes = batch["institutions"][0]["axisNotes"]
+        self.assertEqual(sum(item["axis"] == "economic" for item in notes), 2)
+        self.assertEqual(sum(item["axis"] == "cultural" for item in notes), 2)
+        self.assertTrue(all(item["url"].startswith("https://denikalarm.cz/")
+                            for item in notes))
+
 
 if __name__ == "__main__":
     unittest.main()

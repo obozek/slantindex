@@ -49,17 +49,31 @@
       "axisNotes": [
         {
           "axis": "cultural",
-          "date": "2026-04-16",
-          "reason": "Navazující redakční text uvádí dostupnou antikoncepci a kvalitní sexuální výchovu jako cestu k větší možnosti rozhodovat o rodičovství.",
-          "document": "Studio Alarm – debata o reprodukční svobodě",
-          "url": "https://denikalarm.cz/2026/04/proc-feministky-blokuji-hnuti-pro-zivotstrucne-dejiny-ceskeho-antigenderu/"
+          "date": "2025-09-10",
+          "reason": "Kampaň vydavatele se jménem Alarmu zavazuje hájit legální interrupce a dostupnou péči pro trans lidi. Jde o dvě konkrétní oblasti tělesné autonomie a rovných práv.",
+          "document": "Alarm – kampaň za reprodukční spravedlnost",
+          "url": "https://denikalarm.cz/2025/09/reprodukcni-spravedlnost-neni-intelektualni-koncept-ale-otazka-zivota-a-smrti/"
         },
         {
           "axis": "economic",
-          "date": "2026-12-04",
-          "reason": "Revize obou os mění předchozí stav „nedostatek podkladů“ na +1 po dohledání vyjádření vydavatele a závazku v kampani redakce.",
-          "document": "Původní posudky a jejich doklady",
-          "url": "https://github.com/obozek/slantindex/blob/56e69b314598756da7b53d8c6c618a220c96f41e/data/research/text-batches/2026-11-24.json#L51"
+          "date": "2026-11-05",
+          "reason": "Nakladatelství Alarm vydalo a ve vlastním textu podpořilo návrh minimálního dvouprocentního zdanění superbohatství; dodatečné příjmy výslovně spojuje s rozvojem veřejných služeb.",
+          "document": "Alarm vydává český překlad knihy Zdaňme miliardáře",
+          "url": "https://denikalarm.cz/2026/11/jak-zdanit-miliardare-alarm-vydava-preklad-knihy-slavneho-ekonoma-zucmana/"
+        },
+        {
+          "axis": "economic",
+          "date": "2026-12-02",
+          "reason": "Doslov českého vydání vyčísluje roční český výnos navržené daně na 41 až 68 miliard korun a porovnává jej s rozpočty celých resortů. Tím dokládá, že nejde o omezenou dílčí úpravu, ale o podstatné zvýšení zdanění a přerozdělení od superbohatých do veřejných rozpočtů.",
+          "document": "Doslov českého vydání Nakladatelství Alarm",
+          "url": "https://denikalarm.cz/2026/12/miru-zdaneni-superbohatych-musime-oznacit-za-selhani-i-v-cesku/"
+        },
+        {
+          "axis": "cultural",
+          "date": "2025-09-19",
+          "reason": "Alarm je spoluautorem volebního projektu k právům žen a queer lidí, který vedle interrupcí řeší hrazenou antikoncepci a dostupnost asistované reprodukce pro všechny. Vlastní profil redakce současně řadí feminismus a práva menšin mezi stěžejní témata.",
+          "document": "Volební kalkulačka: práva žen a queer lidí",
+          "url": "https://denikalarm.cz/2025/09/volebni-kalkulacka-prava-zen-a-queer-lidi/"
         }
       ]
     }
@@ -80,19 +94,19 @@
       "subject": "alarm",
       "organization": "Alarm",
       "axis": "economic",
-      "score": 1,
+      "score": 2,
       "since": "2026-11-05",
       "until": null,
       "decision": "approved",
       "status": "scored",
       "publishable": true,
-      "revision": 2,
+      "revision": 3,
       "origin": "automated",
       "model": "Codex",
       "ruleVersion": "aff0511",
       "reviewedAt": "2026-12-04",
-      "reason": "Deník Alarm ve vlastním textu k vydání knihy podpořil zdanění miliardářů kvůli vyšším příjmům rozpočtu a rozvoji veřejných služeb. Jde o cílené zvýšení celkového daňového výnosu, proto ekonomická osa +1.",
-      "counterevidence": "Podklad je označený jako propagační text. Konstrukce minimální daně je návrhem Gabriela Zucmana. Posudek stojí na samostatném vyjádření Alarmu k dodatečným příjmům a jejich využití. Pro +2 chybí doklad o širším a výrazném zvýšení celkových daní a přerozdělování.",
+      "reason": "Alarm jako vydavatel podpořil minimální dvouprocentní zdanění superbohatství a dodatečné příjmy spojil s rozvojem veřejných služeb. Doslov jeho českého vydání vyčísluje roční český výnos na 41 až 68 miliard korun, tedy částky odpovídající rozpočtům celých resortů. Jde o podstatné zvýšení zdanění a přerozdělení od superbohatých do veřejných rozpočtů, proto ekonomická osa +2.",
+      "counterevidence": "Konstrukce daně pochází od Gabriela Zucmana a týká se úzké skupiny nejbohatších, nikoli plošného zvýšení všech daní. Institucionální přiřazení proto nestojí na názoru libovolného autora, ale na rozhodnutí Nakladatelství Alarm návrh vydat a propagovat, na vlastním textu Deníku Alarm o využití výnosu a na českém doslovu s vyčíslením dopadu. Skóre se nepřenáší na jednotlivé redaktory mluvící nezávisle.",
       "evidence": {
         "author": "Deník Alarm",
         "date": "2026-11-05",
@@ -107,19 +121,19 @@
       "subject": "alarm",
       "organization": "Alarm",
       "axis": "cultural",
-      "score": 1,
+      "score": 2,
       "since": "2025-09-10",
       "until": null,
       "decision": "approved",
       "status": "scored",
       "publishable": true,
-      "revision": 2,
+      "revision": 3,
       "origin": "automated",
       "model": "Codex",
       "ruleVersion": "aff0511",
       "reviewedAt": "2026-12-04",
-      "reason": "Alarm se v kampani vydavatele zavázal hájit legální interrupce a dostupnou péči pro trans lidi. Navazující redakční text prosazuje dostupnou antikoncepci a sexuální výchovu. Konkrétní důraz na osobní volbu v otázkách tělesné autonomie odpovídá kulturnímu skóre +1.",
-      "counterevidence": "Kampaň dokládá zejména ochranu práv a zlepšení dostupnosti péče v souvisejících oblastech. Pro +2 chybí stejně konkrétní závazek k rozsáhlému rozšíření práv napříč dalšími oblastmi.",
+      "reason": "Alarm se jménem vydavatele zavázal hájit legální interrupce a dostupnou péči pro trans lidi. Spoluautorský volební projekt rozšiřuje záběr na hrazenou antikoncepci, asistovanou reprodukci pro všechny a práva žen a queer lidí; oficiální profil redakce řadí feminismus a práva menšin mezi stěžejní témata. Jde o široké rozšíření osobní volby a rovných práv napříč několika oblastmi, proto kulturní osa +2.",
+      "counterevidence": "Hlavní citace pochází z kampaně napsané redaktorkou a volební kalkulačka vznikla s dalšími organizacemi; samotné otázky kalkulačky nejsou automaticky odpověďmi Alarmu. Institucionální přiřazení však podpírá výslovný závazek „na Alarmu budeme“, spoluautorství projektu a vlastní popis stěžejních témat redakce. Názory externích autorů se do skóre nezapočítávají.",
       "evidence": {
         "author": "Magdalena Dušková v kampani Alarmu",
         "date": "2025-09-10",
