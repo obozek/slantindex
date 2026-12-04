@@ -1,0 +1,73 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-06-18",
+    "topic": "Reforma řízení veřejných vysokých škol a akademická samospráva",
+    "source": "https://www.mujrozhlas.cz/pro-proti/hrozi-politizace-vysokych-skol-svobody-jsou-zaklad-brani-se-skoly-institut-ale-malo-se",
+    "organizations": [
+      "Rada vysokých škol",
+      "Institut pro rozvoj vysokého školství"
+    ],
+    "creditSource": "https://www.irozhlas.cz/zpravy-domov/reforma-vysokych-skol-rozdeluje-akademiky-spory-se-vedou-o-rizeni-univerzit_2606182310_elev",
+    "guestCredits": [
+      {
+        "name": "Tomáš Kašparovský",
+        "capacity": "předseda Rady vysokých škol"
+      },
+      {
+        "name": "Šimon Stiburek",
+        "capacity": "hlavní expert Institutu pro rozvoj vysokého školství"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21068496,
+        "start": "2026-06-18T09:36:00+02:00",
+        "end": "2026-06-18T10:00:00+02:00",
+        "repeat": false
+      },
+      {
+        "id": 21068526,
+        "start": "2026-06-18T14:34:17+02:00",
+        "end": "2026-06-18T14:58:11+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21068560,
+        "start": "2026-06-18T22:35:37+02:00",
+        "end": "2026-06-18T22:59:31+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21068580,
+        "start": "2026-06-19T03:33:50+02:00",
+        "end": "2026-06-19T03:57:44+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21133007,
+        "start": "2026-07-31T09:34:18+02:00",
+        "end": "2026-07-31T09:58:12+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21133037,
+        "start": "2026-07-31T14:34:59+02:00",
+        "end": "2026-07-31T14:58:51+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21133071,
+        "start": "2026-07-31T22:35:58+02:00",
+        "end": "2026-07-31T22:59:52+02:00",
+        "repeat": true
+      },
+      {
+        "id": 21197871,
+        "start": "2026-08-01T03:33:39+02:00",
+        "end": "2026-08-01T03:57:31+02:00",
+        "repeat": true
+      }
+    ]
+  }
+]
