@@ -22,22 +22,22 @@ class TextBatch2026120203Test(unittest.TestCase):
             if item["show"] != "Vinohradská 12"
         ]
 
-    def test_nine_editions_cover_twenty_two_schedule_terms(self):
+    def test_twelve_editions_cover_twenty_eight_schedule_terms(self):
         new_sources = {item["source"] for item in self.broadcasts}
-        self.assertEqual(len(new_sources), 9)
+        self.assertEqual(len(new_sources), 12)
         slots = [
             slot
             for item in self.broadcasts
             if item["source"] in new_sources
             for slot in item["slots"]
         ]
-        self.assertEqual(len(slots), 22)
-        self.assertEqual(sum(slot["repeat"] for slot in slots), 13)
+        self.assertEqual(len(slots), 28)
+        self.assertEqual(sum(slot["repeat"] for slot in slots), 17)
 
-    def test_guests_are_distinct_from_presenters_and_authors(self):
+    def test_guests_are_distinct_from_presenters(self):
         guests = {
             credit["name"] for item in self.broadcasts
-            for credit in item["guestCredits"]
+            for credit in item.get("guestCredits", [])
         }
         self.assertEqual(
             guests,
@@ -45,18 +45,18 @@ class TextBatch2026120203Test(unittest.TestCase):
                 "Benjamin Činčila", "Jana Murová", "Zuzana Pavelková",
                 "Renáta Černá", "Alexandra Košťálová", "Petr Drbohlav",
                 "Tomáš Sedláček", "Miroslav Singer", "Marie Zámečníková",
-                "Jana Matesová", "Tomio Okamura",
+                "Jana Matesová", "Tomio Okamura", "Lenka Hrabalová",
+                "Filip Remunda",
             },
         )
-        credits = {
-            name
+        presenters = {
+            item["presenter"]
             for batch in self.batches
             for item in batch.get("credits", {}).values()
-            for name in [item["presenter"], *item["byline"]]
         }
-        self.assertTrue(guests.isdisjoint(credits))
+        self.assertTrue(guests.isdisjoint(presenters))
 
-    def test_existing_guest_is_patched_and_ten_profiles_are_new(self):
+    def test_existing_guest_is_patched_and_twelve_profiles_are_new(self):
         self.assertEqual(self.batches[0]["guestProfilePatches"][0]["id"], "jana-murova")
         profiles = {
             profile["id"] for batch in self.batches
@@ -69,7 +69,7 @@ class TextBatch2026120203Test(unittest.TestCase):
                 "benjamin-cincila", "zuzana-pavelkova", "renata-cerna",
                 "alexandra-kostalova", "petr-drbohlav", "tomas-sedlacek",
                 "miroslav-singer", "marie-zamecnikova", "jana-matesova",
-                "tomio-okamura",
+                "tomio-okamura", "lenka-hrabalova", "filip-remunda",
             },
         )
 

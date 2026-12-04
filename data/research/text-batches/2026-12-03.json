@@ -194,6 +194,60 @@
           "cultural": "Text klade otázku k omezení trestnosti popírání či schvalování genocidy, ale nepublikuje Okamurovu odpověď. Téma je kulturně relevantní, avšak z tohoto dokladu nelze odvodit jeho osobní postoj ani mechanicky přenést stranický posudek založený na rodinném právu. Stav proto zůstává nedostatečný."
         }
       ]
+    },
+    {
+      "id": "lenka-hrabalova",
+      "name": "Lenka Hrabalová",
+      "description": "Arabistka, cestovatelka a autorka odborných i popularizačních textů o arabském světě. V pořadu Jak to vidí… vysvětlovala souvislost nedostatku vody, konfliktů a radikalizace.",
+      "portraitNote": {
+        "text": "ČRo zveřejnil u konkrétního vydání ověřený portrét Eleny Horálkové, ale neuvedl licenci k dalšímu užití. Fotografii proto nepřebíráme.",
+        "url": "https://dvojka.rozhlas.cz/arabistka-lenka-hrabalova-sucho-napomaha-radikalizaci-teroristicke-skupiny-9660685",
+        "label": "ČRo Dvojka – fotografie a kredit u vydání"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-03",
+          "show": "Jak to vidí...",
+          "topic": "Nedostatek vody, konflikty a radikalizace v Africe a na Blízkém východě",
+          "url": "https://dvojka.rozhlas.cz/arabistka-lenka-hrabalova-sucho-napomaha-radikalizaci-teroristicke-skupiny-9660685",
+          "archiveUrl": "https://www.mujrozhlas.cz/jak-vidi/arabistka-lenka-hrabalova-sucho-napomaha-radikalizaci-teroristicke-skupiny-nabizeji",
+          "institution": null,
+          "roleNote": "ČRo uvádí Lenku Hrabalovou jako jedinou hostku a Zitu Senkovou jako moderátorku. Profesní zdroj dokládá studium a odbornou práci, nikoli současné zastupování konkrétní instituce. Oba termíny na Plusu jsou reprízami původního vydání Dvojky. Téma je na obou osách doloženě mimo rozsah; nevytváří neutrální skóre 0.",
+          "professionalSource": {
+            "label": "Univerzita Palackého – odborný profil absolventky",
+            "url": "https://www.zurnal.upol.cz/nc/zprava/clanek/lenka-hrabalova-priblizuje-fenomen-niceni-kulturnich-pamatek-v-arabskem-svete/"
+          },
+          "economic": "Rozhovor popisuje nedostatek vody, konflikty a radikalizaci. Neobsahuje návrh změny celkových daní, veřejných výdajů nebo přerozdělování, proto je mimo ekonomickou osu.",
+          "cultural": "Rozhovor se týká bezpečnosti, klimatu a konfliktů, nikoli návrhu změny osobních práv nebo tradičních pravidel soukromého života. Je mimo kulturní osu."
+        }
+      ]
+    },
+    {
+      "id": "filip-remunda",
+      "name": "Filip Remunda",
+      "description": "Dokumentární režisér a producent. V Hovorech mluvil o filmu Expozice láskou, rodinných vztazích a způsobu práce s postavami dokumentárního filmu.",
+      "portraitNote": {
+        "text": "ČRo zveřejnil u konkrétního vydání ověřený portrét Eleny Horálkové, ale neuvedl licenci k dalšímu užití. Fotografii proto nepřebíráme.",
+        "url": "https://plus.rozhlas.cz/remunda-o-filmu-expozice-laskou-v-dokumentarni-tvorbe-nekdy-potkate-postavu-9660708",
+        "label": "ČRo Plus – fotografie a kredit u vydání"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-03",
+          "show": "Hovory",
+          "topic": "Film Expozice láskou, rodinné vztahy a dokumentární tvorba",
+          "url": "https://plus.rozhlas.cz/remunda-o-filmu-expozice-laskou-v-dokumentarni-tvorbe-nekdy-potkate-postavu-9660708",
+          "archiveUrl": "https://www.mujrozhlas.cz/hovory/remunda-o-filmu-expozice-laskou-v-dokumentarni-tvorbe-nekdy-potkate-postavu-ktera",
+          "institution": null,
+          "roleNote": "ČRo uvádí Filipa Remundu jako jediného hosta a Tatianu Čabákovou jako moderátorku. Profesní profil dokládá jeho filmovou práci a spoluzaložení Institutu dokumentárního filmu, ale vydání jej neuvádí jako zástupce instituce. Program dokládá jeden termín bez příznaku reprízy. Téma je na obou osách mimo rozsah; nejde o neutrální skóre 0.",
+          "professionalSource": {
+            "label": "Hypermarket Film – profesní profil",
+            "url": "https://hypermarketfilm.cz/team/filip-remunda/"
+          },
+          "economic": "Rozhovor rozebírá vznik filmu a dokumentární metodu. Neobsahuje stanovisko k celkovým daním, veřejným výdajům nebo přerozdělování, proto je mimo ekonomickou osu.",
+          "cultural": "Rodinné vztahy jsou tématem filmu, ale publikovaný text neobsahuje návrh na změnu osobních práv nebo závazných pravidel soukromého života. Příspěvek je mimo kulturní osu."
+        }
+      ]
     }
   ],
   "institutions": [
@@ -712,6 +766,86 @@
       "reviewedAt": "2026-12-04",
       "ruleVersion": "80e80bd",
       "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/jak-vidi/arabistka-lenka-hrabalova-sucho-napomaha-radikalizaci-teroristicke-skupiny-nabizeji",
+      "date": "2026-12-03",
+      "person": "Lenka Hrabalová",
+      "subject": "lenka-hrabalova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://dvojka.rozhlas.cz/arabistka-lenka-hrabalova-sucho-napomaha-radikalizaci-teroristicke-skupiny-9660685",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/03/plus.json",
+      "quote": "Sucho napomáhá radikalizaci. Teroristické skupiny nabízejí vodu a živobytí.",
+      "reason": "Text se věnuje nedostatku vody, konfliktům a radikalizaci a neobsahuje návrh změny celkových daní, veřejných výdajů nebo přerozdělování.",
+      "author": "Lenka Hrabalová",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/jak-vidi/arabistka-lenka-hrabalova-sucho-napomaha-radikalizaci-teroristicke-skupiny-nabizeji",
+      "date": "2026-12-03",
+      "person": "Lenka Hrabalová",
+      "subject": "lenka-hrabalova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://dvojka.rozhlas.cz/arabistka-lenka-hrabalova-sucho-napomaha-radikalizaci-teroristicke-skupiny-9660685",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/03/plus.json",
+      "quote": "Sucho napomáhá radikalizaci. Teroristické skupiny nabízejí vodu a živobytí.",
+      "reason": "Bezpečnostní a klimatické téma neobsahuje návrh změny osobních práv ani tradičních pravidel soukromého života.",
+      "author": "Lenka Hrabalová",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hovory/remunda-o-filmu-expozice-laskou-v-dokumentarni-tvorbe-nekdy-potkate-postavu-ktera",
+      "date": "2026-12-03",
+      "person": "Filip Remunda",
+      "subject": "filip-remunda",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/remunda-o-filmu-expozice-laskou-v-dokumentarni-tvorbe-nekdy-potkate-postavu-9660708",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/03/plus.json",
+      "quote": "Láskou v dokumentární tvorbě někdy potkáte postavu, která vám otevře dveře do nového světa.",
+      "reason": "Text pojednává o filmu a dokumentární metodě a neobsahuje stanovisko k celkovým daním, veřejným výdajům nebo přerozdělování.",
+      "author": "Filip Remunda",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hovory/remunda-o-filmu-expozice-laskou-v-dokumentarni-tvorbe-nekdy-potkate-postavu-ktera",
+      "date": "2026-12-03",
+      "person": "Filip Remunda",
+      "subject": "filip-remunda",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/remunda-o-filmu-expozice-laskou-v-dokumentarni-tvorbe-nekdy-potkate-postavu-9660708",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/03/plus.json",
+      "quote": "Láskou v dokumentární tvorbě někdy potkáte postavu, která vám otevře dveře do nového světa.",
+      "reason": "Rozhovor o filmovém zachycení rodiny neobsahuje návrh změny osobních práv ani závazných pravidel soukromého života.",
+      "author": "Filip Remunda",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "80e80bd",
+      "origin": "automated"
     }
   ],
   "credits": {
@@ -759,6 +893,33 @@
         "opa"
       ],
       "bylineSource": "https://radiozurnal.rozhlas.cz/tomio-okamura-vydaje-na-obranu-ve-vysi-dvou-procent-hdp-jsou-dostacujici-ani-na-9660854"
+    },
+    "https://dvojka.rozhlas.cz/arabistka-lenka-hrabalova-sucho-napomaha-radikalizaci-teroristicke-skupiny-9660685": {
+      "presenter": "Zita Senková",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/03/plus.json",
+      "byline": [
+        "Zita Senková",
+        "Lenka Hrabalová",
+        "opa"
+      ],
+      "bylineSource": "https://dvojka.rozhlas.cz/arabistka-lenka-hrabalova-sucho-napomaha-radikalizaci-teroristicke-skupiny-9660685"
+    },
+    "https://plus.rozhlas.cz/remunda-o-filmu-expozice-laskou-v-dokumentarni-tvorbe-nekdy-potkate-postavu-9660708": {
+      "presenter": "Tatiana Čabáková",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/03/plus.json",
+      "byline": [
+        "Tatiana Čabáková",
+        "kcj"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/remunda-o-filmu-expozice-laskou-v-dokumentarni-tvorbe-nekdy-potkate-postavu-9660708"
+    },
+    "https://plus.rozhlas.cz/poslechnete-si-vsechny-ctvrtecni-komentare-s-kamilou-pesekovou-9660651": {
+      "presenter": "Kamila Pešeková",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/03/plus.json",
+      "byline": [
+        "Kamila Pešeková"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/poslechnete-si-vsechny-ctvrtecni-komentare-s-kamilou-pesekovou-9660651"
     }
   }
 }

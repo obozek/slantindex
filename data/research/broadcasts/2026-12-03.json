@@ -162,5 +162,83 @@
         "repeat": false
       }
     ]
+  },
+  {
+    "show": "Jak to vidí...",
+    "date": "2026-12-03",
+    "topic": "Nedostatek vody, konflikty a radikalizace v Africe a na Blízkém východě",
+    "source": "https://www.mujrozhlas.cz/jak-vidi/arabistka-lenka-hrabalova-sucho-napomaha-radikalizaci-teroristicke-skupiny-nabizeji",
+    "creditSource": "https://dvojka.rozhlas.cz/arabistka-lenka-hrabalova-sucho-napomaha-radikalizaci-teroristicke-skupiny-9660685",
+    "guestCredits": [
+      {
+        "name": "Lenka Hrabalová",
+        "capacity": "arabistka a cestovatelka"
+      }
+    ],
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21440823,
+        "start": "2026-12-03T01:10:00+01:00",
+        "end": "2026-12-03T01:30:00+01:00",
+        "repeat": true
+      },
+      {
+        "id": 21440882,
+        "start": "2026-12-03T13:05:00+01:00",
+        "end": "2026-12-03T13:30:00+01:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Hovory",
+    "date": "2026-12-03",
+    "topic": "Film Expozice láskou, rodinné vztahy a dokumentární tvorba",
+    "source": "https://www.mujrozhlas.cz/hovory/remunda-o-filmu-expozice-laskou-v-dokumentarni-tvorbe-nekdy-potkate-postavu-ktera",
+    "creditSource": "https://plus.rozhlas.cz/remunda-o-filmu-expozice-laskou-v-dokumentarni-tvorbe-nekdy-potkate-postavu-9660708",
+    "guestCredits": [
+      {
+        "name": "Filip Remunda",
+        "capacity": "dokumentarista"
+      }
+    ],
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21440924,
+        "start": "2026-12-03T22:05:00+01:00",
+        "end": "2026-12-03T22:30:00+01:00",
+        "repeat": false
+      }
+    ]
+  },
+  {
+    "show": "Názory a argumenty",
+    "date": "2026-12-03",
+    "topic": "Čtvrteční komentáře k evropské, zahraniční a bezpečnostní politice",
+    "source": "https://www.mujrozhlas.cz/nazory-argumenty/poslechnete-si-vsechny-ctvrtecni-komentare-s-kamilou-pesekovou-3708914",
+    "creditSource": "https://plus.rozhlas.cz/poslechnete-si-vsechny-ctvrtecni-komentare-s-kamilou-pesekovou-9660651",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21440879,
+        "start": "2026-12-03T12:34:00+01:00",
+        "end": "2026-12-03T13:00:00+01:00",
+        "repeat": false
+      },
+      {
+        "id": 21440912,
+        "start": "2026-12-03T18:33:00+01:00",
+        "end": "2026-12-03T19:00:00+01:00",
+        "repeat": true
+      },
+      {
+        "id": 21440928,
+        "start": "2026-12-03T23:04:00+01:00",
+        "end": "2026-12-03T23:30:00+01:00",
+        "repeat": true
+      }
+    ]
   }
 ]
