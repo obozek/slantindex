@@ -1,0 +1,523 @@
+{
+  "date": "2026-12-01",
+  "guestProfiles": [
+    {
+      "id": "pavel-ruzicka",
+      "name": "Pavel Růžička",
+      "description": "Poslanec hnutí ANO a místopředseda sněmovního výboru pro obranu. V Pro a proti hájil stav plnění obranných závazků a připisoval část investičního dluhu předchozí vládě.",
+      "portraitNote": {
+        "text": "Poslanecká sněmovna zveřejňuje ověřitelný portrét. Licenci k převzetí snímku se nepodařilo doložit, proto jej nekopírujeme.",
+        "url": "https://www.psp.cz/sqw/detail.sqw?id=6520&o=10",
+        "label": "Poslanecká sněmovna – profil Pavla Růžičky"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-01",
+          "show": "Pro a proti",
+          "topic": "Kritika ministra obrany, obranyschopnost a výdaje na obranu",
+          "url": "https://plus.rozhlas.cz/kritika-zuny-deficit-je-z-fialovy-vlady-zni-z-vlady-opozice-nebavme-se-o-9660179",
+          "institution": "ano",
+          "affiliationRole": "Poslanec a člen Poslaneckého klubu ANO 2011",
+          "roleNote": "ČRo uvádí Růžičku a Lipavského jako dva hosty. Lukáš Matoška byl moderátor a spolu s redakční značkou aha autor textu. Program dokládá jednu premiéru a jednu reprízu. Obranné výdaje jsou ekonomicky relevantní; použije se tehdy platné skóre ANO, nikoli osobní skóre Růžičky. Kulturní osa je mimo rozsah.",
+          "professionalSource": {
+            "label": "Poslanecká sněmovna – mandát, klub a výbor pro obranu",
+            "url": "https://www.psp.cz/sqw/detail.sqw?id=6520&o=10"
+          },
+          "economic": "Růžička probírá investiční dluh armády, plnění závazků NATO a odklady akvizic. Téma je ekonomicky relevantní; bez schváleného osobního posudku se použije platné skóre ANO −1.",
+          "economicEvidence": {
+            "author": "Pavel Růžička",
+            "date": "2026-12-01",
+            "locator": "Oddíl Chyby minulé vlády, odklady armádních investic",
+            "quote": "Nyní musíme s tímto deficitem pracovat.",
+            "url": "https://plus.rozhlas.cz/kritika-zuny-deficit-je-z-fialovy-vlady-zni-z-vlady-opozice-nebavme-se-o-9660179"
+          },
+          "cultural": "Debata se týká obranyschopnosti, akvizic a politické odpovědnosti. Nedokládá Růžičkův návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života.",
+          "culturalEvidence": {
+            "author": "Lukáš Matoška",
+            "date": "2026-12-01",
+            "locator": "Úvodní vymezení debaty",
+            "quote": "Je prezidentova kritika na adresu ministra obrany Zůny na místě?",
+            "url": "https://plus.rozhlas.cz/kritika-zuny-deficit-je-z-fialovy-vlady-zni-z-vlady-opozice-nebavme-se-o-9660179"
+          }
+        }
+      ]
+    },
+    {
+      "id": "stefan-rahmstorf",
+      "name": "Stefan Rahmstorf",
+      "description": "Německý klimatolog a oceánograf, profesor fyziky oceánů a vedoucí oddělení analýzy zemského systému v Postupimském institutu pro výzkum dopadů změny klimatu.",
+      "portraitNote": {
+        "text": "Oficiální profil institutu obsahuje ověřitelný portrét, ale neuvádí licenci pro jeho převzetí. Fotografii proto nekopírujeme.",
+        "url": "https://www.pik-potsdam.de/members/stefan",
+        "label": "PIK – profil Stefana Rahmstorfa"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-01",
+          "show": "Interview Plus",
+          "topic": "Zrychlování globálního oteplování a odchod od fosilních paliv",
+          "url": "https://plus.rozhlas.cz/globalni-oteplovani-zrychluje-proto-je-treba-urychlit-konec-fosilnich-paliv-9660128",
+          "institution": "pik-potsdam",
+          "affiliationRole": "Vedoucí oddělení analýzy zemského systému",
+          "roleNote": "ČRo uvádí Rahmstorfa jako jediného hosta a odborníka z Postupimského institutu. Jan Kaliba byl moderátor a spolu s redakční značkou ert autor textu. Program dokládá jednu premiéru a jednu reprízu. Odborná afiliace je kontext, nikoli doklad, že Rahmstorf v tomto vydání zastupoval instituci.",
+          "professionalSource": {
+            "label": "Potsdam Institute for Climate Impact Research – Stefan Rahmstorf",
+            "url": "https://www.pik-potsdam.de/members/stefan"
+          },
+          "economic": "Výzva k rychlejšímu odchodu od fosilních paliv je ekonomicky relevantní, ale text neurčuje celkový směr daní, veřejných výdajů ani přerozdělování. Osobní skóre proto zůstává nedoložené.",
+          "economicEvidence": {
+            "author": "Stefan Rahmstorf",
+            "date": "2026-12-01",
+            "locator": "Výzva k urychlení odchodu od fosilních paliv",
+            "quote": "Znamená to, že musíme urychlit i náš odchod od spalování fosilních paliv, a ne to odkládat, což nyní řada zemí dělá.",
+            "url": "https://plus.rozhlas.cz/globalni-oteplovani-zrychluje-proto-je-treba-urychlit-konec-fosilnich-paliv-9660128"
+          },
+          "cultural": "Rozhovor se věnuje klimatickému výzkumu a energetické transformaci. Neobsahuje návrh změny osobních práv nebo tradičních pravidel soukromého života, proto je mimo kulturní osu.",
+          "culturalEvidence": {
+            "author": "Jan Kaliba",
+            "date": "2026-12-01",
+            "locator": "Úvodní vymezení rozhovoru",
+            "quote": "Přestože globální teplota roste, ochrana klimatu se komplikuje.",
+            "url": "https://plus.rozhlas.cz/globalni-oteplovani-zrychluje-proto-je-treba-urychlit-konec-fosilnich-paliv-9660128"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jaroslav-kmenta",
+      "name": "Jaroslav Kmenta",
+      "description": "Investigativní novinář, spisovatel a nakladatel. V Osobnosti Plus představoval závěry své knihy o vraždě Františka Mrázka a jejím možném politickém pozadí.",
+      "portraitNote": {
+        "text": "Autorský profil magazínu Reportér obsahuje ověřitelný portrét, ale bez doložené licence k převzetí. Snímek proto nekopírujeme.",
+        "url": "https://reportermagazin.cz/autor/jaroslav-kmenta/",
+        "label": "Magazín Reportér – autorský profil"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-01",
+          "show": "Osobnost Plus",
+          "topic": "Tvrzení o politickém pozadí vraždy Františka Mrázka",
+          "url": "https://plus.rozhlas.cz/kmenta-lide-kolem-grosse-sledovali-po-kom-policie-u-mrazka-jde-kdyby-s-tim-nic-9660218",
+          "institution": null,
+          "roleNote": "ČRo uvádí Kmentu jako jediného hosta a autora knihy Proč zabili Mrázka. Barbora Tachecí byla moderátorka a spolu s redakční značkou ntu autorka textu. Program dokládá jednu premiéru a jednu reprízu. Tvrzení o trestné činnosti a vyšetřování jsou na obou osách mimo rozsah; nevytvářejí neutrální skóre 0.",
+          "professionalSource": {
+            "label": "Magazín Reportér – Jaroslav Kmenta",
+            "url": "https://reportermagazin.cz/autor/jaroslav-kmenta/"
+          },
+          "economic": "Rozhovor popisuje údajné úplatky, vydírání a vyšetřování vražd. Neobsahuje Kmentův návrh změny celkových daní, veřejných výdajů nebo přerozdělování, proto je mimo ekonomickou osu.",
+          "economicEvidence": {
+            "author": "Jaroslav Kmenta",
+            "date": "2026-12-01",
+            "locator": "Oddíl Svědek, který slyšel nahrávky",
+            "quote": "Objektivně řečeno nemáme důkaz v podobě samotné nahrávky.",
+            "url": "https://plus.rozhlas.cz/kmenta-lide-kolem-grosse-sledovali-po-kom-policie-u-mrazka-jde-kdyby-s-tim-nic-9660218"
+          },
+          "cultural": "Popis tvrzení o korupci, vraždách a policejním vyšetřování neobsahuje návrh měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života. Příspěvek je mimo kulturní osu.",
+          "culturalEvidence": {
+            "author": "Jaroslav Kmenta",
+            "date": "2026-12-01",
+            "locator": "Shrnutí tvrzeného motivu vraždy",
+            "quote": "Je to politické. Mrázek musel zemřít, protože obchodoval s kompromitujícími materiály na expremiéra Stanislava Grosse.",
+            "url": "https://plus.rozhlas.cz/kmenta-lide-kolem-grosse-sledovali-po-kom-policie-u-mrazka-jde-kdyby-s-tim-nic-9660218"
+          }
+        }
+      ]
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "jan-lipavsky",
+      "appearances": [
+        {
+          "date": "2026-12-01",
+          "show": "Pro a proti",
+          "topic": "Kritika ministra obrany, obranyschopnost a výdaje na obranu",
+          "url": "https://plus.rozhlas.cz/kritika-zuny-deficit-je-z-fialovy-vlady-zni-z-vlady-opozice-nebavme-se-o-9660179",
+          "institution": "ods",
+          "affiliationRole": "Poslanec za ODS",
+          "roleNote": "ČRo uvádí Lipavského a Růžičku jako dva hosty. Lukáš Matoška byl moderátor a spolu s redakční značkou aha autor textu. Program dokládá jednu premiéru a jednu reprízu. Obranné výdaje jsou ekonomicky relevantní; použije se tehdy platné skóre ODS, nikoli osobní skóre Lipavského. Kulturní osa je mimo rozsah.",
+          "professionalSource": {
+            "label": "ODS – profil Jana Lipavského",
+            "url": "https://www.ods.cz/profil/41648-jan-lipavsky"
+          },
+          "economic": "Lipavský požaduje vyšší výdaje na obranu a kritizuje, že ministerstvo dostalo méně peněz než v dřívějších plánech. Příspěvek je ekonomicky relevantní; bez osobního posudku se použije platné skóre ODS −1.",
+          "economicEvidence": {
+            "author": "Jan Lipavský",
+            "date": "2026-12-01",
+            "locator": "Závěrečná odpověď k penězům na obranu",
+            "quote": "Zůna si nevybojoval peníze na resort obrany. Je tam výrazně méně, než bylo projektováno v našich bývalých plánech.",
+            "url": "https://plus.rozhlas.cz/kritika-zuny-deficit-je-z-fialovy-vlady-zni-z-vlady-opozice-nebavme-se-o-9660179"
+          },
+          "cultural": "Debata řeší obranné závazky, investice a výkon ministra. Neobsahuje Lipavského návrh změny osobních práv nebo společenských pravidel, proto je mimo kulturní osu.",
+          "culturalEvidence": {
+            "author": "Lukáš Matoška",
+            "date": "2026-12-01",
+            "locator": "Úvodní vymezení debaty",
+            "quote": "Je prezidentova kritika na adresu ministra obrany Zůny na místě?",
+            "url": "https://plus.rozhlas.cz/kritika-zuny-deficit-je-z-fialovy-vlady-zni-z-vlady-opozice-nebavme-se-o-9660179"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "pik-potsdam",
+      "name": "Postupimský institut pro výzkum dopadů změny klimatu",
+      "kind": "Výzkumný institut",
+      "description": "Německý výzkumný institut zaměřený na klimatický systém, dopady změny klimatu a možnosti řešení.",
+      "about": "https://www.pik-potsdam.de/en/institute",
+      "finding": "ČRo uvádí institut jako pracoviště Stefana Rahmstorfa. Odborná afiliace sama nedokládá, že host v konkrétním vydání zastupoval instituci, ani nepřenáší jeho osobní výroky na institucionální skóre.",
+      "publication": "https://www.pik-potsdam.de/members/stefan",
+      "example": {
+        "date": "2026-12-01",
+        "show": "Interview Plus",
+        "topic": "Zrychlování globálního oteplování a odchod od fosilních paliv",
+        "url": "https://plus.rozhlas.cz/globalni-oteplovani-zrychluje-proto-je-treba-urychlit-konec-fosilnich-paliv-9660128"
+      },
+      "logoRules": "https://www.pik-potsdam.de/en/about/press",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-01",
+          "reason": "Rahmstorfova výzva k odchodu od fosilních paliv je ekonomicky relevantní, ale vydání jej uvádí jako odborníka z institutu, nikoli jako jeho pověřeného mluvčího. Osobní výrok proto neurčuje institucionální skóre.",
+          "document": "ČRo Plus – Interview Plus",
+          "url": "https://plus.rozhlas.cz/globalni-oteplovani-zrychluje-proto-je-treba-urychlit-konec-fosilnich-paliv-9660128"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-01",
+          "reason": "Rozhovor o klimatu a energetice nedokládá stanovisko institutu k osobním právům nebo tradičním společenským pravidlům.",
+          "document": "ČRo Plus – Interview Plus",
+          "url": "https://plus.rozhlas.cz/globalni-oteplovani-zrychluje-proto-je-treba-urychlit-konec-fosilnich-paliv-9660128"
+        }
+      ]
+    },
+    {
+      "id": "prirodovedecka-fakulta-uk",
+      "name": "Přírodovědecká fakulta Univerzity Karlovy",
+      "kind": "Fakulta vysoké školy",
+      "description": "Fakulta Univerzity Karlovy zajišťuje výuku a výzkum v biologii, geografii, geologii, chemii a ochraně životního prostředí.",
+      "about": "https://natur.cuni.cz/fakulta",
+      "finding": "Oficiální profil dokládá Radima Perlína na katedře sociální geografie a regionálního rozvoje. Jeho odborný výklad v Leonardu Plus není stanoviskem fakulty a nevytváří fakultní skóre.",
+      "publication": "https://natur.cuni.cz/en/person?poid=1992867157760994",
+      "example": {
+        "date": "2026-11-29",
+        "show": "Leonardo Plus",
+        "topic": "Rusínská a ukrajinská identita na Zakarpatské Ukrajině",
+        "url": "https://plus.rozhlas.cz/zakarpatsti-rusini-existuji-ale-ukrajinska-identita-uz-je-pro-ne-mnohem-silnejsi-9659493"
+      },
+      "logoRules": "https://natur.cuni.cz/fakulta/oddeleni-dekanatu/oddeleni-vnejsich-vztahu/vizualni-identita",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-29",
+          "reason": "Rozhovor o národní identitě neobsahuje stanovisko fakulty k daním, veřejným výdajům nebo přerozdělování.",
+          "document": "ČRo Plus – Leonardo Plus",
+          "url": "https://plus.rozhlas.cz/zakarpatsti-rusini-existuji-ale-ukrajinska-identita-uz-je-pro-ne-mnohem-silnejsi-9659493"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-29",
+          "reason": "Perlín odborně popisuje proměnu identity. ČRo jej nepředstavuje jako mluvčího fakulty a text neobsahuje fakultní návrh změny práv menšin.",
+          "document": "ČRo Plus – Leonardo Plus",
+          "url": "https://plus.rozhlas.cz/zakarpatsti-rusini-existuji-ale-ukrajinska-identita-uz-je-pro-ne-mnohem-silnejsi-9659493"
+        }
+      ]
+    },
+    {
+      "id": "matematicko-fyzikalni-fakulta-uk",
+      "name": "Matematicko-fyzikální fakulta Univerzity Karlovy",
+      "kind": "Fakulta vysoké školy",
+      "description": "Fakulta Univerzity Karlovy zajišťuje výuku a výzkum v matematice, fyzice a informatice.",
+      "about": "https://www.mff.cuni.cz/cs/fakulta",
+      "finding": "Oficiální profil dokládá Pavla Váňu na Ústavu částicové a jaderné fyziky. Popularizační rozhovor o částicové fyzice není stanoviskem fakulty a nevytváří fakultní skóre.",
+      "publication": "https://www.mff.cuni.cz/cs/fakulta/organizacni-struktura/lide?hdl=14843",
+      "example": {
+        "date": "2026-10-31",
+        "show": "Žárovky",
+        "topic": "Výzkum raného vesmíru a práce částicového fyzika",
+        "url": "https://dvojka.rozhlas.cz/o-tom-jak-se-rodi-vedci-i-zkoumani-pocatku-vesmiru-zarovky-s-pavlem-vanou-9652792"
+      },
+      "logoRules": "https://www.mff.cuni.cz/cs/verejnost/loga-a-graficky-manual",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-10-31",
+          "reason": "Popularizace částicové fyziky neobsahuje stanovisko fakulty k celkovým daním, veřejným výdajům nebo přerozdělování.",
+          "document": "ČRo Dvojka – Žárovky",
+          "url": "https://dvojka.rozhlas.cz/o-tom-jak-se-rodi-vedci-i-zkoumani-pocatku-vesmiru-zarovky-s-pavlem-vanou-9652792"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-10-31",
+          "reason": "Technický rozhovor nedokládá stanovisko fakulty k osobní volbě, rovným právům ani tradičním pravidlům soukromého života.",
+          "document": "ČRo Dvojka – Žárovky",
+          "url": "https://dvojka.rozhlas.cz/o-tom-jak-se-rodi-vedci-i-zkoumani-pocatku-vesmiru-zarovky-s-pavlem-vanou-9652792"
+        }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "pavel-ruzicka",
+      "institution": "ano",
+      "role": "Poslanec a člen Poslaneckého klubu ANO 2011",
+      "checked": "2026-12-04",
+      "source": "https://www.psp.cz/sqw/detail.sqw?id=6520&o=10",
+      "label": "Poslanecká sněmovna – mandát a členství Pavla Růžičky"
+    },
+    {
+      "guest": "stefan-rahmstorf",
+      "institution": "pik-potsdam",
+      "role": "Vedoucí oddělení analýzy zemského systému",
+      "checked": "2026-12-04",
+      "source": "https://www.pik-potsdam.de/members/stefan",
+      "label": "PIK – profesní profil Stefana Rahmstorfa"
+    },
+    {
+      "guest": "radim-perlin",
+      "institution": "prirodovedecka-fakulta-uk",
+      "role": "Sociální geograf na katedře sociální geografie a regionálního rozvoje",
+      "checked": "2026-12-04",
+      "source": "https://natur.cuni.cz/en/person?poid=1992867157760994",
+      "label": "Přírodovědecká fakulta UK – profil Radima Perlína"
+    },
+    {
+      "guest": "pavel-vana",
+      "institution": "matematicko-fyzikalni-fakulta-uk",
+      "role": "Částicový fyzik na Ústavu částicové a jaderné fyziky",
+      "checked": "2026-12-04",
+      "source": "https://www.mff.cuni.cz/cs/fakulta/organizacni-struktura/lide?hdl=14843",
+      "label": "Matematicko-fyzikální fakulta UK – profil Pavla Váni"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "stefan-rahmstorf-economic-insufficient-2026",
+      "subject": "stefan-rahmstorf",
+      "organization": null,
+      "axis": "economic",
+      "score": null,
+      "since": "2026-12-01",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "aff0511",
+      "reviewedAt": "2026-12-04",
+      "reason": "Rahmstorf požaduje rychlejší odchod od spalování fosilních paliv a přechod k obnovitelným zdrojům. Jde o ekonomicky relevantní energetickou transformaci, ale podklad neurčuje celkový směr daní, veřejných výdajů ani přerozdělování, proto se osobní skóre nevytváří.",
+      "counterevidence": "Zmínka o zlevnění technologií a stoprocentně obnovitelné výrobě ukazuje směr energetiky, ne způsob financování ani celkový fiskální dopad. Připsat kladné, nulové nebo záporné ekonomické skóre by překročilo doložený obsah.",
+      "evidence": {
+        "author": "Stefan Rahmstorf",
+        "date": "2026-12-01",
+        "url": "https://plus.rozhlas.cz/globalni-oteplovani-zrychluje-proto-je-treba-urychlit-konec-fosilnich-paliv-9660128",
+        "quote": "Znamená to, že musíme urychlit i náš odchod od spalování fosilních paliv, a ne to odkládat, což nyní řada zemí dělá.",
+        "locator": "Oddíl Globální oteplování zrychluje, výzva k odchodu od fosilních paliv"
+      },
+      "evidenceHash": "35bd1114fb599d9127212a73e71df1c0bef805b5e058a2ac8ea18e3d50f34bdd"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://plus.rozhlas.cz/kritika-zuny-deficit-je-z-fialovy-vlady-zni-z-vlady-opozice-nebavme-se-o-9660179",
+      "date": "2026-12-01",
+      "person": "Jan Lipavský",
+      "subject": "jan-lipavsky",
+      "capacity": "politician",
+      "organization": "ODS",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "ods-economic-2026",
+      "source": "https://plus.rozhlas.cz/kritika-zuny-deficit-je-z-fialovy-vlady-zni-z-vlady-opozice-nebavme-se-o-9660179",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/01/plus.json",
+      "quote": "Zůna si nevybojoval peníze na resort obrany. Je tam výrazně méně, než bylo projektováno v našich bývalých plánech.",
+      "reason": "Lipavský přímo požaduje vyšší obranné výdaje, takže příspěvek je ekonomicky relevantní. ČRo jej uvádí za ODS; bez osobního posudku se použije platné ekonomické skóre ODS −1.",
+      "author": "Jan Lipavský",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/kritika-zuny-deficit-je-z-fialovy-vlady-zni-z-vlady-opozice-nebavme-se-o-9660179",
+      "date": "2026-12-01",
+      "person": "Jan Lipavský",
+      "subject": "jan-lipavsky",
+      "capacity": "politician",
+      "organization": "ODS",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/kritika-zuny-deficit-je-z-fialovy-vlady-zni-z-vlady-opozice-nebavme-se-o-9660179",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/01/plus.json",
+      "quote": "Je prezidentova kritika na adresu ministra obrany Zůny na místě?",
+      "reason": "Vydání se týká obranyschopnosti, obranných investic a výkonu ministra. Neobsahuje Lipavského návrh změny osobních práv nebo tradičních pravidel soukromého života.",
+      "author": "Lukáš Matoška, Český rozhlas",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/kritika-zuny-deficit-je-z-fialovy-vlady-zni-z-vlady-opozice-nebavme-se-o-9660179",
+      "date": "2026-12-01",
+      "person": "Pavel Růžička",
+      "subject": "pavel-ruzicka",
+      "capacity": "politician",
+      "organization": "ANO",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "ano-economic-2025",
+      "source": "https://plus.rozhlas.cz/kritika-zuny-deficit-je-z-fialovy-vlady-zni-z-vlady-opozice-nebavme-se-o-9660179",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/01/plus.json",
+      "quote": "Nyní musíme s tímto deficitem pracovat.",
+      "reason": "Růžička probírá investiční dluh armády, plnění závazků NATO a odklady akvizic, takže příspěvek je ekonomicky relevantní. ČRo jej uvádí za ANO; použije se platné skóre hnutí −1.",
+      "author": "Pavel Růžička",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/kritika-zuny-deficit-je-z-fialovy-vlady-zni-z-vlady-opozice-nebavme-se-o-9660179",
+      "date": "2026-12-01",
+      "person": "Pavel Růžička",
+      "subject": "pavel-ruzicka",
+      "capacity": "politician",
+      "organization": "ANO",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/kritika-zuny-deficit-je-z-fialovy-vlady-zni-z-vlady-opozice-nebavme-se-o-9660179",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/01/plus.json",
+      "quote": "Je prezidentova kritika na adresu ministra obrany Zůny na místě?",
+      "reason": "Vydání se týká obranyschopnosti, obranných investic a výkonu ministra. Neobsahuje Růžičkův návrh změny osobních práv nebo tradičních pravidel soukromého života.",
+      "author": "Lukáš Matoška, Český rozhlas",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/globalni-oteplovani-zrychluje-proto-je-treba-urychlit-konec-fosilnich-paliv-9660128",
+      "date": "2026-12-01",
+      "person": "Stefan Rahmstorf",
+      "subject": "stefan-rahmstorf",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "stefan-rahmstorf-economic-insufficient-2026",
+      "source": "https://plus.rozhlas.cz/globalni-oteplovani-zrychluje-proto-je-treba-urychlit-konec-fosilnich-paliv-9660128",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/01/plus.json",
+      "quote": "Znamená to, že musíme urychlit i náš odchod od spalování fosilních paliv, a ne to odkládat, což nyní řada zemí dělá.",
+      "reason": "Výzva k rychlejší energetické transformaci je ekonomicky relevantní, ale osobní posudek neurčuje celkový směr daní, výdajů nebo přerozdělování a zůstává bez skóre.",
+      "author": "Stefan Rahmstorf",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/globalni-oteplovani-zrychluje-proto-je-treba-urychlit-konec-fosilnich-paliv-9660128",
+      "date": "2026-12-01",
+      "person": "Stefan Rahmstorf",
+      "subject": "stefan-rahmstorf",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/globalni-oteplovani-zrychluje-proto-je-treba-urychlit-konec-fosilnich-paliv-9660128",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/01/plus.json",
+      "quote": "Přestože globální teplota roste, ochrana klimatu se komplikuje.",
+      "reason": "Rozhovor se týká klimatického výzkumu a energetické transformace, nikoli návrhu změny osobních práv nebo tradičních pravidel soukromého života.",
+      "author": "Jan Kaliba, Český rozhlas",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/kmenta-lide-kolem-grosse-sledovali-po-kom-policie-u-mrazka-jde-kdyby-s-tim-nic-9660218",
+      "date": "2026-12-01",
+      "person": "Jaroslav Kmenta",
+      "subject": "jaroslav-kmenta",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/kmenta-lide-kolem-grosse-sledovali-po-kom-policie-u-mrazka-jde-kdyby-s-tim-nic-9660218",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/01/plus.json",
+      "quote": "Objektivně řečeno nemáme důkaz v podobě samotné nahrávky.",
+      "reason": "Rozhovor popisuje údajné úplatky, vydírání a vyšetřování vražd. Neobsahuje návrh změny celkových daní, veřejných výdajů nebo přerozdělování.",
+      "author": "Jaroslav Kmenta",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/kmenta-lide-kolem-grosse-sledovali-po-kom-policie-u-mrazka-jde-kdyby-s-tim-nic-9660218",
+      "date": "2026-12-01",
+      "person": "Jaroslav Kmenta",
+      "subject": "jaroslav-kmenta",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/kmenta-lide-kolem-grosse-sledovali-po-kom-policie-u-mrazka-jde-kdyby-s-tim-nic-9660218",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/01/plus.json",
+      "quote": "Je to politické. Mrázek musel zemřít, protože obchodoval s kompromitujícími materiály na expremiéra Stanislava Grosse.",
+      "reason": "Tvrzení o politickém motivu vraždy neobsahuje návrh změny osobních práv, osobní volby nebo tradičních pravidel soukromého života.",
+      "author": "Jaroslav Kmenta",
+      "revision": 1,
+      "reviewedAt": "2026-12-04",
+      "ruleVersion": "aff0511",
+      "origin": "automated"
+    }
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/kritika-zuny-deficit-je-z-fialovy-vlady-zni-z-vlady-opozice-nebavme-se-o-9660179": {
+      "presenter": "Lukáš Matoška",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/01/plus.json",
+      "byline": [
+        "Lukáš Matoška",
+        "aha"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/kritika-zuny-deficit-je-z-fialovy-vlady-zni-z-vlady-opozice-nebavme-se-o-9660179"
+    },
+    "https://plus.rozhlas.cz/globalni-oteplovani-zrychluje-proto-je-treba-urychlit-konec-fosilnich-paliv-9660128": {
+      "presenter": "Jan Kaliba",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/01/plus.json",
+      "byline": [
+        "Jan Kaliba",
+        "ert"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/globalni-oteplovani-zrychluje-proto-je-treba-urychlit-konec-fosilnich-paliv-9660128"
+    },
+    "https://plus.rozhlas.cz/kmenta-lide-kolem-grosse-sledovali-po-kom-policie-u-mrazka-jde-kdyby-s-tim-nic-9660218": {
+      "presenter": "Barbora Tachecí",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/01/plus.json",
+      "byline": [
+        "Barbora Tachecí",
+        "ntu"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/kmenta-lide-kolem-grosse-sledovali-po-kom-policie-u-mrazka-jde-kdyby-s-tim-nic-9660218"
+    }
+  }
+}
