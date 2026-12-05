@@ -42,6 +42,7 @@ def station_premieres(episodes, timings, schedule):
 
 
 def reviewed_window(directory, audit, broadcasts, timings, summary, complete, schedule=None):
+    """Validate public episode evidence and apply weights only in an audited window."""
     path = directory / "reviewed-contributions.json"
     if not path.exists():
         return
@@ -120,7 +121,8 @@ def reviewed_window(directory, audit, broadcasts, timings, summary, complete, sc
                         and review["organization"] is None and claim.get("subject") == review["subject"])
             require(claim["status"] == "relevant" and review and review["axis"] == axis
                     and review["since"] <= ep["date"] and (not review["until"] or ep["date"] < review["until"])
-                    and (represented or personal), "Assessment does not apply to this appearance")
+                    and (represented or personal),
+                    f"Assessment does not apply to this appearance: {claim['assessment']} ({axis}, {ep['date']})")
             applied = dict(subject=review["subject"], assessment=review["id"],
                            score=review["score"], status=review["status"])
         slots = {s["id"]: s for s in ep["slots"]}
@@ -156,6 +158,11 @@ def reviewed_window(directory, audit, broadcasts, timings, summary, complete, sc
         if premiere_slot in terms:
             decision["premiereSlot"] = premiere_slot
         decisions.append(decision)
+
+    if audit is None:
+        referenced = {decision.get("assessment") for decision in decisions}
+        return {"decisions": decisions, "assessments": {
+            key: review for key, review in reviews.items() if key in referenced}}
 
     audit["decisions"] = decisions
     audit["assessments"] = reviews

@@ -50,7 +50,9 @@ class TextBatch20261205ChybaSystemuTest(unittest.TestCase):
         self.assertEqual(institution["id"], "hudebni-festival-znojmo")
         assessments = {item["id"]: item for item in self.batch["assessments"]}
         cultural = assessments["hudebni-festival-znojmo-cultural-2026-11"]
-        self.assertEqual(cultural["organization"], "hudebni-festival-znojmo")
+        self.assertEqual(cultural["organization"], "Hudební festival Znojmo")
+        self.assertEqual(cultural["subject"], institution["id"])
+        self.assertEqual(cultural["revision"], 2)
         self.assertEqual(cultural["score"], 1)
         economic = assessments["hudebni-festival-znojmo-economic-insufficient-2026-11"]
         self.assertEqual(economic["status"], "insufficient")

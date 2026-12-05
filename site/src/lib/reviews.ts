@@ -12,11 +12,15 @@ const editorialReviews = {
 const rawAssessments = Object.fromEntries(editorialReviews.assessments
   .filter(review => review.decision === "approved" && review.publishable)
   .map(review => [review.id, review]));
+const releaseReviews = data.researchWindow ?? data.textReviews;
+const releaseDecisions = releaseReviews?.decisions ?? [];
+const releasedEditions = new Set(data.broadcasts.map(ep => (ep.creditSource ?? ep.source) + "\n" + ep.date));
 
 export const publicAssessments = editorialObserved
-  ? mergeEditorialAssessments(data.researchWindow?.assessments, rawAssessments)
-  : (data.researchWindow?.assessments ?? {});
+  ? mergeEditorialAssessments(releaseReviews?.assessments, rawAssessments)
+  : (releaseReviews?.assessments ?? {});
 
 export const publicDecisions = editorialObserved
-  ? editorialReviews.appearances
-  : (data.researchWindow?.decisions ?? []);
+  ? [...releaseDecisions, ...editorialReviews.appearances.filter(
+    decision => !releasedEditions.has(decision.source + "\n" + decision.date))]
+  : releaseDecisions;

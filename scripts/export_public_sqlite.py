@@ -195,13 +195,14 @@ def populate(db, data):
         m = weights["time"]
         db.execute("INSERT INTO axis VALUES(?,?,?,?)", (key, m["index"], m["coverage"], json.dumps(m["reasons"])))
     audit = data["researchWindow"]
+    reviews = audit or data.get("textReviews", {})
+    for key, review in reviews.get("assessments", {}).items():
+        db.execute("INSERT INTO public_assessment VALUES(?,?,?,?)", (key, review["subject"], review["axis"],
+                   json.dumps(review, ensure_ascii=False)))
+    for decision in reviews.get("decisions", []):
+        db.execute("INSERT INTO reviewed_appearance VALUES(?,?,?,?,?)", (decision["recording"], decision["person"],
+                   decision["axis"], decision.get("assessment"), json.dumps(decision, ensure_ascii=False)))
     if audit:
-        for key, review in audit.get("assessments", {}).items():
-            db.execute("INSERT INTO public_assessment VALUES(?,?,?,?)", (key, review["subject"], review["axis"],
-                       json.dumps(review, ensure_ascii=False)))
-        for decision in audit.get("decisions", []):
-            db.execute("INSERT INTO reviewed_appearance VALUES(?,?,?,?,?)", (decision["recording"], decision["person"],
-                       decision["axis"], decision.get("assessment"), json.dumps(decision, ensure_ascii=False)))
         columns = ("guests", "episodes", "airings", "minutes")
         db.execute("INSERT INTO sample VALUES(?,?,?,?)", tuple(audit[k] for k in columns))
         db.executemany("INSERT INTO show_sample VALUES(?,?,?,?,?)", [

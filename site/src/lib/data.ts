@@ -37,6 +37,7 @@ export type Excerpt = {show:string; date:string; source:string; slotId:number; s
 type Coverage = {scoredMinutes:number; scoredGuests:number; firstAppearances:number; coverage:number|null; missingMinutes:number};
 type ReviewedPosition = Records["assessment"][string] & {organization:string|null; counterevidence:string; origin:string; ruleVersion:string};
 type ReviewedContribution = {scopeSource?:string; assessment?:string; subject?:string; status:"excluded"|"awaiting"|"relevant"; axis:Axis; person:string; reason:string; source:string; quote:string; date:string; slots:number[]; recording:string; premiereSlot?:number; creditMethod?:"equal-share"; participantCount?:number};
+type TextReviews = {assessments:Record<string,ReviewedPosition>; decisions:ReviewedContribution[]};
 type ResearchWindow = {assessments?:Record<string,ReviewedPosition>; decisions?:ReviewedContribution[];organizationMinutes:Record<string,number>;first:string; last:string; minutes:number; guests:number; airings:number; episodes:number;
   shows:Record<string,{minutes:number; guests:number; episodes:number; airings:number}>;
   approved:Record<Axis,Coverage>; includingProposals:Record<Axis,Coverage>};
@@ -49,7 +50,7 @@ type Timing = {slotId:number|null; externalGuests:number; show:string; start:str
   minutes:number; recording:string; schedule:string};
 type AdditionalAiring = {id:number; start:string; end:string; repeat:boolean; show:string; topic:string; recording:string; schedule:string;
   creditSource:string|null; organizations:string[]; externalGuests:null; estimatedMinutes:null};
-type Release = {additionalSchedules?:Record<string,{schedule:Day;entries:ScheduleEntry[];airings:AdditionalAiring[]}>;station:string;stationCues:StationHour[];excerpts:Excerpt[];scheduleEntries:Record<string,ScheduleEntry[]>|null;programmeInventory:ProgrammeInventory|null;emptyTrends:Record<string,Point[]>;airtime:Timing[];positionSources:PositionSource[]; researchWindow:ResearchWindow|null; broadcasts:Broadcast[];institutions:InstitutionProfile[];mode:"demo"|"observed";first:string;last:string;days:Day[];archive:Day[];recovered:number;
+type Release = {additionalSchedules?:Record<string,{schedule:Day;entries:ScheduleEntry[];airings:AdditionalAiring[]}>;station:string;stationCues:StationHour[];excerpts:Excerpt[];scheduleEntries:Record<string,ScheduleEntry[]>|null;programmeInventory:ProgrammeInventory|null;emptyTrends:Record<string,Point[]>;airtime:Timing[];positionSources:PositionSource[]; researchWindow:ResearchWindow|null; textReviews?:TextReviews; broadcasts:Broadcast[];institutions:InstitutionProfile[];mode:"demo"|"observed";first:string;last:string;days:Day[];archive:Day[];recovered:number;
   slots:number|null; repeats:number|null; coveredSeconds:number|null;knownBroadcasts:number;views:Record<string,View>;
   records:Records;ledger:Record<string,{axes:Record<Axis,Applied>;roles:string[];seconds:number;estimated:number}>};
 export const data = input as unknown as Release;

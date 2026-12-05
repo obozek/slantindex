@@ -37,6 +37,30 @@ class PublicVerificationTests(unittest.TestCase):
         cls.observed = edition("observed")
         cls.demo = edition("demo", demo_pack(LAST))
 
+    def test_text_reviews_are_downloadable_without_granting_a_weight(self):
+        data = edition("observed", end=date(2026, 12, 4))
+        self.assertIsNone(data["researchWindow"])
+        self.assertEqual(data["airtime"], [])
+        bundle = data["textReviews"]
+        decision = next(item for item in bundle["decisions"]
+                        if item["person"] == "Jiří Ludvík" and item["axis"] == "cultural")
+        self.assertEqual(decision["slots"], [])
+        self.assertNotIn("premiereSlot", decision)
+        review = bundle["assessments"][decision["assessment"]]
+        self.assertEqual((review["subject"], review["organization"], review["score"]),
+                         ("hudebni-festival-znojmo", "Hudební festival Znojmo", 1))
+        check_result = verify(data)
+        self.assertEqual(check_result["textReviews"]["decisions"], len(bundle["decisions"]))
+        self.assertEqual(check_result["axes"], {"economic": None, "cultural": None})
+        with closing(sqlite3.connect(":memory:")) as db:
+            populate(db, data)
+            saved, = db.execute("SELECT document FROM reviewed_appearance WHERE person = ? AND axis = ?",
+                                ("Jiří Ludvík", "cultural")).fetchone()
+            self.assertEqual(json.loads(saved), decision)
+        decision["slots"].append(1)
+        with self.assertRaisesRegex(ValueError, "unweighted text review slots"):
+            verify(data)
+
     def test_institution_decision_replays_from_published_guest_credits(self):
         data = deepcopy(self.observed)
         axes = data["views"]["prehled"]["filters"]["externi"]["summary"]["axes"]

@@ -548,6 +548,59 @@ def verify_interview_seconds(window):
     return total
 
 
+def verify_text_reviews(data):
+    bundle = data["textReviews"]
+    if data["mode"] != "observed" or data["researchWindow"] is not None or data["records"]["entity"]:
+        raise ValueError("Text reviews require an observed catalogue without an airtime audit")
+    recordings = {item["source"]: item for item in data["broadcasts"]}
+    assessments = bundle["assessments"]
+    referenced = set()
+    seen = set()
+    for decision in bundle["decisions"]:
+        key = decision["recording"], decision["person"], decision["axis"]
+        if key in seen or key[2] not in AXES or key[0] not in recordings:
+            raise ValueError("Invalid text review identity")
+        seen.add(key)
+        episode = recordings[key[0]]
+        check(decision["source"], episode["creditSource"], "text review source")
+        check(decision["date"], episode["date"], "text review edition date")
+        check(decision["slots"], [], "unweighted text review slots")
+        if "premiereSlot" in decision or not all(decision[k] for k in ("person", "quote", "reason", "author")):
+            raise ValueError("Invalid text review evidence")
+        assessment = decision.get("assessment")
+        if decision["status"] in ("awaiting", "excluded"):
+            check(assessment, None, "unscored text review assessment")
+            continue
+        check(decision["status"], "relevant", "text review status")
+        if assessment not in assessments:
+            raise ValueError("Missing linked text assessment")
+        referenced.add(assessment)
+        review = assessments[assessment]
+        check(review["id"], assessment, "text assessment ID")
+        check(review["axis"], key[2], "text assessment axis")
+        if (review["decision"] != "approved" or review["publishable"] is not True
+                or not review["since"] <= decision["date"]
+                or review["until"] and decision["date"] >= review["until"]):
+            raise ValueError("Text assessment is not approved for this edition")
+        if review["organization"] is not None:
+            if (decision["capacity"] not in ("politician", "institution")
+                    or decision["organization"] != review["organization"]
+                    or review["organization"] not in episode["organizations"]):
+                raise ValueError("Text assessment organization does not match the edition")
+        elif (review["subject"] != decision["subject"]
+              or decision["capacity"] not in ("independent", "politician", "public-official", "expert")):
+            raise ValueError("Text assessment subject does not match the contribution")
+        evidence = json.dumps(review["evidence"], sort_keys=True, ensure_ascii=False, separators=(",", ":"))
+        check(sha256(evidence.encode()).hexdigest(), review["evidenceHash"], "text assessment evidence digest")
+        if review["status"] == "scored":
+            if type(review["score"]) is not int or review["score"] not in range(-2, 3):
+                raise ValueError("Invalid text assessment score")
+        elif review["status"] not in ("insufficient", "disputed") or review["score"] is not None:
+            raise ValueError("Invalid unscored text assessment")
+    check(set(assessments), referenced, "referenced text assessments")
+    return {"decisions": len(seen), "assessments": len(referenced)}
+
+
 def verify(data):
     check(data["version"], 1, "version")
     if data["mode"] not in ("observed", "demo"):
@@ -593,6 +646,8 @@ def verify(data):
         summary.update(verify_sample(data, slots, lower, upper))
     elif data["airtime"]:
         raise ValueError("Timing ledger has no audit window")
+    if "textReviews" in data:
+        summary["textReviews"] = verify_text_reviews(data)
     inventory = data.get("programmeInventory")
     if inventory is not None:
         for key, expected in (("scheduled", data["slots"]), ("matched", len(slots)), ("withExternal", audit["airings"])):

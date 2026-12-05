@@ -102,6 +102,8 @@ The monthly station figures use the edition dates. For other reviewed days in SQ
 
 A reviewed appearance can carry `premiereSlot`, a link to the original Plus transmission. `airtime[].kind` preserves the audit's broadcast type. The verifier checks the unique `first` marker against the earliest documented transmission of the recording, the dated edition credit and an explicit non-repeat flag in the public schedule. A programme ID can recur across editions, so the join uses the matched transmission ID. Only appearances with an applicable published score count towards the premiere threshold, once per guest and edition on each axis.
 
+An observed window without an airtime audit can publish `textReviews.decisions` for catalogue editions matched to the schedule and `textReviews.assessments` for their linked approved assessments. Each decision preserves the edition credit URL, cited passage, author, axis and revision. Its `recording` links to the catalogue and its `slots` list of weighted terms is empty. The same records are available in SQLite through `reviewed_appearance` and `public_assessment`. These decisions carry no airtime weight. The station index and its coverage still require an audited denominator.
+
 To compare with ČRo directly, request one date. To replay the source comparison offline, pass a saved original daily response, or a directory of `YYYY-MM-DD.json` responses for all recovered dates. A mismatch can reflect a subsequent broadcaster update or an accepted editorial correction. The verifier exits nonzero and reports the differing field.
 
 ```sh
