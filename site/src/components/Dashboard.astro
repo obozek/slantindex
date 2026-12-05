@@ -1,5 +1,5 @@
 ---
-import {data, number, dateText, timeText, axes, axisName, ends, signed, name, entityUrl, viewUrl, filters, kinds} from "../lib/data";
+import {data, number, percentage, dateText, timeText, axes, axisName, ends, signed, name, entityUrl, viewUrl, filters, kinds} from "../lib/data";
 import {anchor, organizations as broadcastOrgs, slotCount} from "../lib/broadcasts";
 import {pragueDay} from "../lib/days";
 import {institutionRows} from "../lib/institutions";
@@ -62,6 +62,10 @@ const examples = data.institutions.map(profile => profile.example)
     </a>
     <div class="reading"><a href={"#detail-"+axis} aria-label={"Podklady k hodnotě · "+axisName[axis]}>{value === null ? "Skóre neurčeno" : signed(value)}</a></div>
     {audit && <p class="gauge-coverage">Schválené skóre pokrývá {number(audit.approved[axis].scoredMinutes)} z {number(audit.minutes)} min.</p>}
+    {/* METHODOLOGY.md:19: show the guests, the largest individual share and the estimated share next to a published index. */}
+    {!audit && value !== null && <p class="gauge-coverage">Zařazení hosté: {summary.axes[axis].time.guests} ·
+      Největší podíl jednoho hosta: {percentage(summary.largestShare)} ·
+      Odhadnutý čas: {percentage(summary.seconds ? summary.estimated / summary.seconds : null)} započtené minutáže</p>}
     <div class="poles"><span>{ends[axis][0]}</span><span>{ends[axis][1]}</span></div>
   </article>;
 })}</div>
