@@ -1,0 +1,75 @@
+[
+  {
+    "show": "Ranní Plus",
+    "date": "2026-11-30",
+    "topic": "Jak sledovali španělské volby obyvatelé Torrevieji?",
+    "source": "https://www.mujrozhlas.cz/ranni-plus/spanelsko-bylo-z-voleb-nervozni-tematy-byly-bytova-krize-migrace-popisuje-reditelka",
+    "creditSource": "https://plus.rozhlas.cz/spanelsko-bylo-z-voleb-nervozni-tematy-byly-bytova-krize-a-migrace-popisuje-9659917",
+    "guestCredits": [
+      {
+        "name": "Ivana Anderlová",
+        "capacity": "ředitelka české školy, mluví z vlastní zkušenosti"
+      }
+    ],
+    "organizations": [],
+    "slots": [],
+    "programmeCandidates": [
+      {
+        "id": 21384235,
+        "quote": "Co čeká Španělsko po předčasných parlamentních volbách?"
+      }
+    ]
+  },
+  {
+    "show": "Ranní Plus",
+    "date": "2026-12-01",
+    "topic": "Uzavření estonsko-ruské hranice a dopady na příhraničí",
+    "source": "https://www.mujrozhlas.cz/ranni-plus/velvyslanec-v-estonsku-uzavreni-hranic-utokum-ruska-nezabrani-je-ale-zpusob-jak-je",
+    "creditSource": "https://plus.rozhlas.cz/velvyslanec-v-estonsku-uzavreni-hranic-utokum-ruska-nezabrani-je-ale-zpusob-jak-9660194",
+    "guestCredits": [
+      {
+        "name": "Zdeněk Beránek",
+        "capacity": "český velvyslanec v Estonsku"
+      }
+    ],
+    "organizations": [
+      "Velvyslanectví České republiky v Tallinnu"
+    ],
+    "slots": [],
+    "programmeCandidates": [
+      {
+        "id": 21440617,
+        "quote": "Proč Estonsko ode dneška uzavírá hranice s Ruskem?"
+      },
+      {
+        "id": 21440623,
+        "quote": "Co se dělo na hraničních přechodech Estonska s Ruskem těsně před jejich uzavřením?"
+      },
+      {
+        "id": 21440633,
+        "quote": "Nakolik ochrání Estonsko před hybridními hrozbami uzavření hranic s Ruskem?"
+      }
+    ]
+  },
+  {
+    "show": "Ranní Plus",
+    "date": "2026-12-03",
+    "topic": "Polské obranné výdaje a státní vlastnictví v obranném průmyslu",
+    "source": "https://www.mujrozhlas.cz/ranni-plus/v-polsku-drzi-stat-90-procent-obranneho-prumyslu-cechy-nepovazuji-za-silne-bojovniky",
+    "creditSource": "https://plus.rozhlas.cz/v-polsku-drzi-stat-90-procent-obranneho-prumyslu-cechy-nepovazuji-za-silne-9660699",
+    "guestCredits": [
+      {
+        "name": "Martin Ehl",
+        "capacity": "analytik Hospodářských novin"
+      }
+    ],
+    "organizations": [],
+    "slots": [],
+    "programmeCandidates": [
+      {
+        "id": 21440853,
+        "quote": "Jak Polsko v posledních letech posílilo svoji obranu a proč by se Česko mělo u severního souseda inspirovat?"
+      }
+    ]
+  }
+]

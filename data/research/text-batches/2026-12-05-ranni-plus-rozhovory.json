@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-05",
+  "guestProfiles": [
+    {
+      "id": "zdenek-beranek",
+      "name": "Zdeněk Beránek",
+      "description": "Český diplomat a velvyslanec v Estonsku. V prosinci 2026 mluvil na ČRo Plus o dopadech uzavření estonsko-ruské hranice.",
+      "appearances": [
+        {
+          "date": "2026-12-01",
+          "show": "Ranní Plus",
+          "topic": "Uzavření estonsko-ruské hranice a dopady na příhraničí",
+          "url": "https://plus.rozhlas.cz/velvyslanec-v-estonsku-uzavreni-hranic-utokum-ruska-nezabrani-je-ale-zpusob-jak-9660194",
+          "archiveUrl": "https://www.mujrozhlas.cz/ranni-plus/velvyslanec-v-estonsku-uzavreni-hranic-utokum-ruska-nezabrani-je-ale-zpusob-jak-je",
+          "institution": "velvyslanectvi-cr-v-tallinnu",
+          "affiliationRole": "Velvyslanec České republiky v Estonsku",
+          "professionalSource": {
+            "label": "Profil velvyslance na webu MZV",
+            "url": "https://mzv.gov.cz/tallinn/cz/o_velvyslanectvi/velvyslanec_cr/index.html"
+          },
+          "exactSlotUnknown": true,
+          "roleNote": "ČRo uvádí Beránka jako hosta v roli českého velvyslance v Estonsku. Postoj k humanitárnímu koridoru připisuje estonské prezidentce. Text podepsali Tomáš Pavlíček a ntu. Denní program uvádí u možného bloku Tomáše Pavlíčka a Šárku Fenykovou jako moderátory.",
+          "economic": "Zveřejněné odpovědi se týkají uzavření hranice. Obchod a dodávky surovin popisují jeho praktické dopady. Rozhovor neřeší daně, veřejné výdaje, přerozdělování ani změnu hospodářské role státu v této oblasti.",
+          "economicEvidence": {
+            "author": "Zdeněk Beránek",
+            "date": "2026-12-01",
+            "locator": "Odpověď k provozu nákladní železnice",
+            "quote": "Vzájemný obchod i tranzitní obchod je velmi utlumen",
+            "url": "https://plus.rozhlas.cz/velvyslanec-v-estonsku-uzavreni-hranic-utokum-ruska-nezabrani-je-ale-zpusob-jak-9660194"
+          },
+          "cultural": "Rozhovor se dotýká volnosti pohybu při návštěvě rodin v pohraničí. Návrh humanitárního koridoru host připisuje estonské prezidentce. Vlastní návrh velvyslance nebo českého zastupitelského úřadu text nedokládá.",
+          "culturalEvidence": {
+            "author": "Zdeněk Beránek",
+            "date": "2026-12-01",
+            "locator": "Odpověď o dopadech na příhraničí",
+            "quote": "prezidentka apelovala na to, že by měl být zachován minimálně humanitární koridor",
+            "url": "https://plus.rozhlas.cz/velvyslanec-v-estonsku-uzavreni-hranic-utokum-ruska-nezabrani-je-ale-zpusob-jak-9660194"
+          }
+        }
+      ]
+    },
+    {
+      "id": "martin-ehl",
+      "name": "Martin Ehl",
+      "description": "Český novinář a analytik Hospodářských novin. V rozhovoru pro Ranní Plus srovnával českou a polskou debatu o obraně.",
+      "portraitNote": {
+        "text": "Autorský profil obsahuje portrét. Práva k jeho převzetí zatím nejsou ověřena.",
+        "label": "Autorský profil Hospodářských novin",
+        "url": "https://hn.cz/autori/martin-ehl-15436080"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-03",
+          "show": "Ranní Plus",
+          "topic": "Polské obranné výdaje a státní vlastnictví v obranném průmyslu",
+          "url": "https://plus.rozhlas.cz/v-polsku-drzi-stat-90-procent-obranneho-prumyslu-cechy-nepovazuji-za-silne-9660699",
+          "archiveUrl": "https://www.mujrozhlas.cz/ranni-plus/v-polsku-drzi-stat-90-procent-obranneho-prumyslu-cechy-nepovazuji-za-silne-bojovniky",
+          "institution": "hospodarske-noviny",
+          "affiliationRole": "Hlavní analytik Hospodářských novin",
+          "professionalSource": {
+            "label": "Autorský profil v Hospodářských novinách",
+            "url": "https://hn.cz/autori/martin-ehl-15436080"
+          },
+          "exactSlotUnknown": true,
+          "roleNote": "ČRo pozval Ehla jako analytika Hospodářských novin. Publikované odpovědi jsou jeho analýzou. Text podepsali Tomáš Pavlíček a kac. Denní program uvádí u možného bloku Tomáše Pavlíčka a Šárku Fenykovou jako moderátory.",
+          "economic": "Ehl srovnává polské obranné výdaje a roli státu jako vlastníka. Popisuje výhodu centralizace a obtíže při zavádění programů. Z popisu polského sektoru nelze odvodit jeho návrh na změnu vlastnictví nebo výdajů v Česku.",
+          "economicEvidence": {
+            "author": "Martin Ehl",
+            "date": "2026-12-03",
+            "locator": "Odpověď k uspořádání polského obranného průmyslu",
+            "quote": "je v Polsku 90 procent obranného průmyslu ve státních rukou",
+            "url": "https://plus.rozhlas.cz/v-polsku-drzi-stat-90-procent-obranneho-prumyslu-cechy-nepovazuji-za-silne-9660699"
+          },
+          "cultural": "Text řeší obranné výdaje, průmysl a obraz české obrany v Polsku. Historický stereotyp slouží jako vysvětlení reakce polské veřejnosti a v příspěvku se neřeší rozsah osobních svobod či závazných společenských pravidel.",
+          "culturalEvidence": {
+            "author": "Martin Ehl",
+            "date": "2026-12-03",
+            "locator": "Odpověď k obrazu Česka v Polsku",
+            "quote": "Poláci nás obecně nevnímají jako silné bojovníky.",
+            "url": "https://plus.rozhlas.cz/v-polsku-drzi-stat-90-procent-obranneho-prumyslu-cechy-nepovazuji-za-silne-9660699"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "velvyslanectvi-cr-v-tallinnu",
+      "name": "Velvyslanectví České republiky v Tallinnu",
+      "kind": "Zastupitelský úřad",
+      "about": "https://mzv.gov.cz/tallinn/cz/",
+      "publication": "https://mzv.gov.cz/tallinn/cz/o_velvyslanectvi/velvyslanec_cr/index.html",
+      "description": "Český zastupitelský úřad v Estonsku. Zajišťuje diplomatické vztahy s Estonskem a poskytuje konzulární služby.",
+      "finding": "Zdeněk Beránek v Ranním Plusu popsal rozhodnutí estonské vlády uzavřít pozemní hranici s Ruskem a jeho dopady.",
+      "example": {
+        "date": "2026-12-01",
+        "show": "Ranní Plus",
+        "topic": "Uzavření estonsko-ruské hranice a dopady na příhraničí",
+        "url": "https://plus.rozhlas.cz/velvyslanec-v-estonsku-uzavreni-hranic-utokum-ruska-nezabrani-je-ale-zpusob-jak-9660194"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-01",
+          "reason": "V rozhovoru velvyslanec popisuje dopady na přepravu zboží a místní dodávky. Úřad tu nepředkládá návrh na úpravu daní, výdajů ani přerozdělování.",
+          "document": "Tomáš Pavlíček a ntu, ČRo Plus · část o nákladní železnici",
+          "url": "https://plus.rozhlas.cz/velvyslanec-v-estonsku-uzavreni-hranic-utokum-ruska-nezabrani-je-ale-zpusob-jak-9660194"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-01",
+          "reason": "Velvyslanec připisuje návrh humanitárního koridoru estonské prezidentce. Rozhovor nedokládá návrh českého zastupitelského úřadu na změnu pravidel pohybu osob.",
+          "document": "Tomáš Pavlíček a ntu, ČRo Plus · část o příhraničí",
+          "url": "https://plus.rozhlas.cz/velvyslanec-v-estonsku-uzavreni-hranic-utokum-ruska-nezabrani-je-ale-zpusob-jak-9660194"
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/spanelsko-bylo-z-voleb-nervozni-tematy-byly-bytova-krize-a-migrace-popisuje-9659917": {
+      "guests": [
+        "Ivana Anderlová"
+      ],
+      "creditSource": "https://plus.rozhlas.cz/spanelsko-bylo-z-voleb-nervozni-tematy-byly-bytova-krize-a-migrace-popisuje-9659917",
+      "interviewer": "Daniela Vrbová",
+      "interviewerSource": "https://plus.rozhlas.cz/spanelsko-bylo-z-voleb-nervozni-tematy-byly-bytova-krize-a-migrace-popisuje-9659917",
+      "byline": [
+        "Daniela Vrbová",
+        "esta"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/spanelsko-bylo-z-voleb-nervozni-tematy-byly-bytova-krize-a-migrace-popisuje-9659917"
+    },
+    "https://plus.rozhlas.cz/velvyslanec-v-estonsku-uzavreni-hranic-utokum-ruska-nezabrani-je-ale-zpusob-jak-9660194": {
+      "guests": [
+        "Zdeněk Beránek"
+      ],
+      "creditSource": "https://plus.rozhlas.cz/velvyslanec-v-estonsku-uzavreni-hranic-utokum-ruska-nezabrani-je-ale-zpusob-jak-9660194",
+      "byline": [
+        "Tomáš Pavlíček",
+        "ntu"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/velvyslanec-v-estonsku-uzavreni-hranic-utokum-ruska-nezabrani-je-ale-zpusob-jak-9660194"
+    },
+    "https://plus.rozhlas.cz/v-polsku-drzi-stat-90-procent-obranneho-prumyslu-cechy-nepovazuji-za-silne-9660699": {
+      "guests": [
+        "Martin Ehl"
+      ],
+      "creditSource": "https://plus.rozhlas.cz/v-polsku-drzi-stat-90-procent-obranneho-prumyslu-cechy-nepovazuji-za-silne-9660699",
+      "byline": [
+        "Tomáš Pavlíček",
+        "kac"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/v-polsku-drzi-stat-90-procent-obranneho-prumyslu-cechy-nepovazuji-za-silne-9660699"
+    }
+  },
+  "images": {
+    "zdenek-beranek": {
+      "source": "https://www.flickr.com/photos/stenbockimaja/54958299442/",
+      "credit": "Stenbocki maja (Úřad vlády Estonska)",
+      "license": "CC BY 4.0",
+      "image": "/profily/zdenek-beranek.webp",
+      "alt": "Zdeněk Beránek při návštěvě úřadu estonského premiéra"
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/ranni-plus/spanelsko-bylo-z-voleb-nervozni-tematy-byly-bytova-krize-migrace-popisuje-reditelka",
+      "date": "2026-11-30",
+      "person": "Ivana Anderlová",
+      "subject": "ivana-anderlova",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/spanelsko-bylo-z-voleb-nervozni-tematy-byly-bytova-krize-a-migrace-popisuje-9659917",
+      "scopeSource": "https://plus.rozhlas.cz/spanelsko-bylo-z-voleb-nervozni-tematy-byly-bytova-krize-a-migrace-popisuje-9659917",
+      "quote": "je tady problém s vysokými daněmi",
+      "reason": "Anderlová mezi tématy voleb uvádí vysoké daně. Popisuje obavy místních obyvatel a nepředkládá vlastní návrh na změnu daňové zátěže.",
+      "author": "Ivana Anderlová",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "05b0eb2",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/ranni-plus/spanelsko-bylo-z-voleb-nervozni-tematy-byly-bytova-krize-migrace-popisuje-reditelka",
+      "date": "2026-11-30",
+      "person": "Ivana Anderlová",
+      "subject": "ivana-anderlova",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/spanelsko-bylo-z-voleb-nervozni-tematy-byly-bytova-krize-a-migrace-popisuje-9659917",
+      "scopeSource": "https://plus.rozhlas.cz/spanelsko-bylo-z-voleb-nervozni-tematy-byly-bytova-krize-a-migrace-popisuje-9659917",
+      "quote": "jsme rádi, že se tímto vše mění",
+      "reason": "Anderlová vítá rychlejší postup při vyklízení neoprávněně obsazených nemovitostí. Z odpovědi není jasné, jaké procesní záruky by zachovala. ČRo jí nepřisuzuje žádné stanovisko školy ani spolku.",
+      "author": "Ivana Anderlová",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "05b0eb2",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/ranni-plus/velvyslanec-v-estonsku-uzavreni-hranic-utokum-ruska-nezabrani-je-ale-zpusob-jak-je",
+      "date": "2026-12-01",
+      "person": "Zdeněk Beránek",
+      "subject": "zdenek-beranek",
+      "capacity": "institution",
+      "organization": "Velvyslanectví České republiky v Tallinnu",
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/velvyslanec-v-estonsku-uzavreni-hranic-utokum-ruska-nezabrani-je-ale-zpusob-jak-9660194",
+      "scopeSource": "https://plus.rozhlas.cz/velvyslanec-v-estonsku-uzavreni-hranic-utokum-ruska-nezabrani-je-ale-zpusob-jak-9660194",
+      "quote": "Vzájemný obchod i tranzitní obchod je velmi utlumen",
+      "reason": "Zveřejněné odpovědi se týkají uzavření hranice. Obchod a dodávky surovin popisují jeho praktické dopady. Rozhovor neřeší daně, veřejné výdaje, přerozdělování ani změnu hospodářské role státu v této oblasti.",
+      "author": "Zdeněk Beránek",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "05b0eb2",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/ranni-plus/velvyslanec-v-estonsku-uzavreni-hranic-utokum-ruska-nezabrani-je-ale-zpusob-jak-je",
+      "date": "2026-12-01",
+      "person": "Zdeněk Beránek",
+      "subject": "zdenek-beranek",
+      "capacity": "institution",
+      "organization": "Velvyslanectví České republiky v Tallinnu",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/velvyslanec-v-estonsku-uzavreni-hranic-utokum-ruska-nezabrani-je-ale-zpusob-jak-9660194",
+      "scopeSource": "https://plus.rozhlas.cz/velvyslanec-v-estonsku-uzavreni-hranic-utokum-ruska-nezabrani-je-ale-zpusob-jak-9660194",
+      "quote": "prezidentka apelovala na to, že by měl být zachován minimálně humanitární koridor",
+      "reason": "Rozhovor se dotýká volnosti pohybu při návštěvě rodin v pohraničí. Návrh humanitárního koridoru host připisuje estonské prezidentce. Vlastní návrh velvyslance nebo českého zastupitelského úřadu text nedokládá.",
+      "author": "Zdeněk Beránek",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "05b0eb2",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/ranni-plus/v-polsku-drzi-stat-90-procent-obranneho-prumyslu-cechy-nepovazuji-za-silne-bojovniky",
+      "date": "2026-12-03",
+      "person": "Martin Ehl",
+      "subject": "martin-ehl",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/v-polsku-drzi-stat-90-procent-obranneho-prumyslu-cechy-nepovazuji-za-silne-9660699",
+      "scopeSource": "https://plus.rozhlas.cz/v-polsku-drzi-stat-90-procent-obranneho-prumyslu-cechy-nepovazuji-za-silne-9660699",
+      "quote": "je v Polsku 90 procent obranného průmyslu ve státních rukou",
+      "reason": "Ehl srovnává polské obranné výdaje a roli státu jako vlastníka. Popisuje výhodu centralizace a obtíže při zavádění programů. Z popisu polského sektoru nelze odvodit jeho návrh na změnu vlastnictví nebo výdajů v Česku.",
+      "author": "Martin Ehl",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "05b0eb2",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/ranni-plus/v-polsku-drzi-stat-90-procent-obranneho-prumyslu-cechy-nepovazuji-za-silne-bojovniky",
+      "date": "2026-12-03",
+      "person": "Martin Ehl",
+      "subject": "martin-ehl",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/v-polsku-drzi-stat-90-procent-obranneho-prumyslu-cechy-nepovazuji-za-silne-9660699",
+      "scopeSource": "https://plus.rozhlas.cz/v-polsku-drzi-stat-90-procent-obranneho-prumyslu-cechy-nepovazuji-za-silne-9660699",
+      "quote": "Poláci nás obecně nevnímají jako silné bojovníky.",
+      "reason": "Text řeší obranné výdaje, průmysl a obraz české obrany v Polsku. Historický stereotyp slouží jako vysvětlení reakce polské veřejnosti a v příspěvku se neřeší rozsah osobních svobod či závazných společenských pravidel.",
+      "author": "Martin Ehl",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "05b0eb2",
+      "origin": "automated"
+    }
+  ]
+}

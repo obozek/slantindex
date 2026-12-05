@@ -69,6 +69,21 @@ class PublicVerificationTests(unittest.TestCase):
         komarek = interviews["2026-12-02"]
         self.assertEqual([item["id"] for item in interview["programmeCandidates"]], [21440966])
         self.assertEqual([item["id"] for item in komarek["programmeCandidates"]], [21440736, 21440741, 21440746])
+        recording_sources = {item["source"] for item in data["broadcasts"]}
+        for day, person, slots, status, organization in (
+            ("2026-11-30", "Ivana Anderlová", [21384235], ("relevant", "relevant"), None),
+            ("2026-12-01", "Zdeněk Beránek", [21440617, 21440623, 21440633], ("excluded", "relevant"),
+             "Velvyslanectví České republiky v Tallinnu"),
+            ("2026-12-03", "Martin Ehl", [21440853], ("relevant", "excluded"), None),
+        ):
+            entry = interviews[day]
+            self.assertNotIn(entry["source"], recording_sources)
+            self.assertEqual([item["id"] for item in entry["programmeCandidates"]], slots)
+            self.assertEqual({(item["person"], item["axis"], item["status"], item["organization"],
+                               item["assessment"], tuple(item["slots"]))
+                              for item in bundle["decisions"] if item["recording"] == entry["source"]},
+                             {(person, axis, state, organization, None, ())
+                              for axis, state in zip(("economic", "cultural"), status)})
         self.assertEqual({(item["person"], item["axis"], item["status"], item["assessment"], tuple(item["slots"]))
                           for item in bundle["decisions"] if item["recording"] == komarek["source"]},
                          {("Luboš Komárek", "economic", "relevant", None, ()),

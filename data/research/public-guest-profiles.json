@@ -766,8 +766,23 @@
           "label": "Škola a vedení spolku v adresáři MZV",
           "url": "https://mzv.gov.cz/jnp/cz/encyklopedie_statu/evropa/spanelsko/krajane/-mzv-publish-cz-zahranicni_vztahy-krajane-krajane_ve_svete-adresare-spanelsko_adresar_krajanskych_spolku.html"
         },
-        "economic": "Vysoké daně uvádí mezi problémy, které podle ní v regionu řešili voliči. V rozhovoru nepředkládá vlastní návrh na změnu daňové zátěže.",
-        "cultural": "Na otázku o násilí vůči ženám odpovídá vlastní zkušeností z Torrevieji. Její odpověď nedokládá stanovisko k zákonům na ochranu žen."
+        "economic": "Anderlová mezi tématy voleb uvádí vysoké daně. Popisuje obavy místních obyvatel a nepředkládá vlastní návrh na změnu daňové zátěže.",
+        "cultural": "Anderlová vítá rychlejší postup při vyklízení neoprávněně obsazených nemovitostí. Z odpovědi není jasné, jaké procesní záruky by zachovala. ČRo jí nepřisuzuje žádné stanovisko školy ani spolku.",
+        "archiveUrl": "https://www.mujrozhlas.cz/ranni-plus/spanelsko-bylo-z-voleb-nervozni-tematy-byly-bytova-krize-migrace-popisuje-reditelka",
+        "economicEvidence": {
+          "author": "Ivana Anderlová",
+          "date": "2026-11-30",
+          "locator": "Odpověď na otázku, čeho se lidé v okolí obávali",
+          "quote": "je tady problém s vysokými daněmi",
+          "url": "https://plus.rozhlas.cz/spanelsko-bylo-z-voleb-nervozni-tematy-byly-bytova-krize-a-migrace-popisuje-9659917"
+        },
+        "culturalEvidence": {
+          "author": "Ivana Anderlová",
+          "date": "2026-11-30",
+          "locator": "Odpověď na otázku o problému s bydlením",
+          "quote": "jsme rádi, že se tímto vše mění",
+          "url": "https://plus.rozhlas.cz/spanelsko-bylo-z-voleb-nervozni-tematy-byly-bytova-krize-a-migrace-popisuje-9659917"
+        }
       }
     ]
   },
