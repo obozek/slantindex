@@ -1,0 +1,562 @@
+{
+  "date": "2026-12-05",
+  "guestProfiles": [
+    {
+      "id": "iva-cermak-privrelova",
+      "name": "Iva Čermák Přivřelová",
+      "description": "Filmová publicistka a kritička, která píše také pro Deník N. V Hlavních zprávách připomněla hereckou kariéru Michaela Caina.",
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí.",
+        "url": "https://denikn.cz/autor/iva-privrelova/",
+        "label": "Profesní údaje"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-02",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Herecká kariéra Michaela Caina",
+          "url": "https://radiozurnal.rozhlas.cz/snemovna-o-duchodech-trh-prace-a-mzdy-herec-michael-caine-9660513",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/snemovna-o-duchodech-trh-prace-mzdy-herec-michael-caine",
+          "institution": null,
+          "roleNote": "Radiožurnál představuje Čermák Přivřelovou jako filmovou publicistku. Článek ji cituje jako odbornici a pamětnici; Michael Caine je tématem jejího příspěvku.",
+          "affiliationRole": "Filmová publicistka",
+          "professionalSource": {
+            "label": "Profesní role v době vydání",
+            "url": "https://denikn.cz/autor/iva-privrelova/"
+          },
+          "economic": "Publicistka připomíná role a ocenění Michaela Caina. Rozhovor se nedotýká změn veřejné podpory filmu, daní ani přerozdělování.",
+          "economicEvidence": {
+            "author": "Iva Čermák Přivřelová",
+            "date": "2026-12-02",
+            "quote": "Už v té době měl auru legendy.",
+            "locator": "Vzpomínka na setkání s hercem",
+            "url": "https://www.irozhlas.cz/kultura/film/caine-byl-jednim-z-nejznamejsich-hercu-sveta-zahral-aristokraty-i-gangstery_2612021550_jho"
+          },
+          "cultural": "Publicistka hodnotí herecký styl, příklady rolí a životní dráhu Michaela Caina. Téma se netýká práv ani pravidel osobního života.",
+          "culturalEvidence": {
+            "author": "Iva Čermák Přivřelová",
+            "date": "2026-12-02",
+            "quote": "Dokázal mít velmi pestrý rejstřík",
+            "locator": "Odpověď k hereckému stylu",
+            "url": "https://www.irozhlas.cz/kultura/film/caine-byl-jednim-z-nejznamejsich-hercu-sveta-zahral-aristokraty-i-gangstery_2612021550_jho"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ondrej-leinert",
+      "name": "Ondřej Leinert",
+      "description": "Politický novinář a komentátor Echo24. V Hlavních zprávách se jeho vystoupení týkalo vztahů vlády a opozice při jednání o rozpočtu.",
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí.",
+        "url": "https://www.echo24.cz/a/HJVBh/zpravy-domov-redakci-echo24-a-tydenik-echo-posili-ondrej-leinert",
+        "label": "Profesní údaje"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-02",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Vliv jednání o státním rozpočtu na vztahy mezi koalicí a opozicí",
+          "url": "https://radiozurnal.rozhlas.cz/vyhrocene-vztahy-mezi-koalici-a-opozici-odkaz-warrena-buffetta-polska-9660619",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/vyhrocene-vztahy-mezi-koalici-opozici-odkaz-warrena-buffetta",
+          "institution": "echo24",
+          "roleNote": "ČRo uvádí komentátora podle jeho redakce. Anotace mu nepřipisuje oficiální stanovisko Echo24.",
+          "affiliationRole": "Politický komentátor Echo24",
+          "professionalSource": {
+            "label": "Profesní role v době vydání",
+            "url": "https://www.echo24.cz/a/HJVBh/zpravy-domov-redakci-echo24-a-tydenik-echo-posili-ondrej-leinert"
+          },
+          "economic": "Rozpočet je v anotaci uveden jako příčina sporu. Bez Leinertovy odpovědi nelze určit, zda posuzoval i daňové nebo výdajové návrhy.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc (ČRo)",
+            "date": "2026-12-02",
+            "quote": "jednání o rozpočtu na příští rok",
+            "locator": "Anotace odpoledního vydání",
+            "url": "https://radiozurnal.rozhlas.cz/vyhrocene-vztahy-mezi-koalici-a-opozici-odkaz-warrena-buffetta-polska-9660619"
+          },
+          "cultural": "Otázka k napětí v politice neříká, zda komentátor hodnotil také otázky občanských práv nebo pravidel politické účasti.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc (ČRo)",
+            "date": "2026-12-02",
+            "quote": "vyhrocení vztahů mezi vládní koalicí a opozicí",
+            "locator": "Anotace odpoledního vydání",
+            "url": "https://radiozurnal.rozhlas.cz/vyhrocene-vztahy-mezi-koalici-a-opozici-odkaz-warrena-buffetta-polska-9660619"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ondrej-jonas",
+      "name": "Ondřej Jonáš",
+      "description": "Investiční bankéř. V Hlavních zprávách byl přizván ke komentáři o odkazu amerického investora Warrena Buffetta.",
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí.",
+        "url": "https://www.idnes.cz/zpravy/archiv/americane-nyni-skripou-zuby-ale-presvedceni-ze-dobre-roky-prijdou-u-nich-nezmizelo.A090401_134051_kavarna_bos",
+        "label": "Profesní údaje"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-02",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Investiční odkaz Warrena Buffetta",
+          "url": "https://radiozurnal.rozhlas.cz/vyhrocene-vztahy-mezi-koalici-a-opozici-odkaz-warrena-buffetta-polska-9660619",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/vyhrocene-vztahy-mezi-koalici-opozici-odkaz-warrena-buffetta",
+          "institution": null,
+          "roleNote": "ČRo přizval Jonáše jako investičního bankéře bez uvedení zastupované organizace. Warren Buffett je tématem příspěvku.",
+          "affiliationRole": "Investiční bankéř",
+          "professionalSource": {
+            "label": "Profesní role v době vydání",
+            "url": "https://www.idnes.cz/zpravy/archiv/americane-nyni-skripou-zuby-ale-presvedceni-ze-dobre-roky-prijdou-u-nich-nezmizelo.A090401_134051_kavarna_bos"
+          },
+          "economic": "Z anotace nelze určit, zda se Jonáš věnoval výhradně Buffettovu investování, nebo také jeho názorům na daně či vlastnímu postoji k přerozdělování.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc (ČRo)",
+            "date": "2026-12-02",
+            "quote": "odkaz zanechává zesnulý Warren Buffett",
+            "locator": "Anotace odpoledního vydání",
+            "url": "https://radiozurnal.rozhlas.cz/vyhrocene-vztahy-mezi-koalici-a-opozici-odkaz-warrena-buffetta-polska-9660619"
+          },
+          "cultural": "Anotace popisuje téma vydání, ale neobsahuje Jonášovu odpověď. Rozsah jeho vyjádření k otázkám kulturní osy nelze ověřit.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc (ČRo)",
+            "date": "2026-12-02",
+            "quote": "Ondřej Jonáš, investiční bankéř",
+            "locator": "Seznam hostů odpoledního vydání",
+            "url": "https://radiozurnal.rozhlas.cz/vyhrocene-vztahy-mezi-koalici-a-opozici-odkaz-warrena-buffetta-polska-9660619"
+          }
+        }
+      ]
+    },
+    {
+      "id": "michal-smetana",
+      "name": "Michal Smetana",
+      "description": "Bezpečnostní analytik Institutu mezinárodních studií FSV UK a ředitel Pražského centra pro výzkum míru.",
+      "appearances": [
+        {
+          "date": "2026-12-02",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Polská protivzdušná obrana a podpora Ukrajiny",
+          "url": "https://radiozurnal.rozhlas.cz/vyhrocene-vztahy-mezi-koalici-a-opozici-odkaz-warrena-buffetta-polska-9660619",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/vyhrocene-vztahy-mezi-koalici-opozici-odkaz-warrena-buffetta",
+          "institution": "fsv-uk",
+          "roleNote": "ČRo uvádí jeho pracoviště na Fakultě sociálních věd UK a funkci ředitele výzkumného centra. Rozhovor přináší jeho odborné posouzení zahraniční politiky bez institucionálního stanoviska.",
+          "affiliationRole": "Bezpečnostní expert IMS FSV UK a ředitel Pražského centra pro výzkum míru",
+          "professionalSource": {
+            "label": "Profesní role v době vydání",
+            "url": "https://ims.fsv.cuni.cz/contacts/institute-members/80745400"
+          },
+          "workplace": "Institut mezinárodních studií FSV UK",
+          "otherAffiliation": {
+            "institution": "prazske-centrum-pro-vyzkum-miru",
+            "role": "Ředitel"
+          },
+          "economic": "V odpovědích porovnává náklady na obranu a mluví o dostupnosti vojenské podpory pro Ukrajinu. Rozhovor však nedokládá Smetanův návrh na změnu celkové výše veřejných výdajů, daní či přerozdělování.",
+          "economicEvidence": {
+            "author": "Michal Smetana",
+            "date": "2026-12-02",
+            "quote": "aby obrana měla menší nevýhodu, než má v současné době",
+            "locator": "Odpověď k nákladům obrany",
+            "url": "https://www.irozhlas.cz/zpravy-svet/na-provokace-nasazuje-rusko-levne-rakety-a-drony-pro-nato-je-sestrelovani-drazsi_2612022020_adn"
+          },
+          "cultural": "Smetana rozebírá koordinaci států, postoje spojenců a reakci Ruska. Text řeší mezinárodní bezpečnost bez návrhu na změnu osobních svobod nebo občanských práv.",
+          "culturalEvidence": {
+            "author": "Michal Smetana",
+            "date": "2026-12-02",
+            "quote": "evropské státy si to řeší samy",
+            "locator": "Odpověď k postoji USA",
+            "url": "https://www.irozhlas.cz/zpravy-svet/na-provokace-nasazuje-rusko-levne-rakety-a-drony-pro-nato-je-sestrelovani-drazsi_2612022020_adn"
+          }
+        }
+      ]
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "petr-musil",
+      "appearances": [
+        {
+          "date": "2026-12-02",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Penzijní novela a možnosti úspor ve státním rozpočtu",
+          "url": "https://radiozurnal.rozhlas.cz/snemovna-o-duchodech-trh-prace-a-mzdy-herec-michael-caine-9660513",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/snemovna-o-duchodech-trh-prace-mzdy-herec-michael-caine",
+          "institution": "narodni-rozpoctova-rada",
+          "roleNote": "Kroc se ptá na výhrady Národní rozpočtové rady k výdajům a Musil odpovídá za radu. Rada jeho vystoupení uvádí na svém webu.",
+          "affiliationRole": "Člen a zástupce Národní rozpočtové rady",
+          "professionalSource": {
+            "label": "Profesní role v době vydání",
+            "url": "https://www.rozpoctovarada.cz/cro-radiozurnal-hlavni-zpravy-rozhovory-a-komentare-hostem-p-musil-jak-se-muze-do-rozpoctu-na-pristi-rok-promitnout-penzijni-novela-kterou-projednava-poslanecka-snemovna/"
+          },
+          "economic": "Za Národní rozpočtovou radu Musil při debatě o schodku uvádí možné úspory na podpoře obnovitelných zdrojů a platbách za státní pojištěnce. Tehdejší argumentace nedokládá výsledný směr celkového zdanění nebo přerozdělování. Pro toto vystoupení tedy ekonomické skóre chybí.",
+          "economicEvidence": {
+            "author": "Petr Musil za Národní rozpočtovou radu",
+            "date": "2026-12-02",
+            "quote": "kde by se daly výdaje ušetřit",
+            "locator": "Výhrady k výdajům",
+            "url": "https://www.irozhlas.cz/ekonomika/ekonom-duchody-uz-dnes-ostou-v-zavislosti-na-inflaci-zmeny-v-penzich-jen_2612021325_ntu"
+          },
+          "cultural": "Musil se věnuje valorizaci penzí, rozpočtu a ekonomickému výhledu. Popsaná valorizace upravuje výši penzí; v tomto příspěvku neřeší změnu osobních svobod ani rovných práv.",
+          "culturalEvidence": {
+            "author": "Petr Musil",
+            "date": "2026-12-02",
+            "quote": "důchody se valorizují alespoň o to, jak se zvyšují ceny",
+            "locator": "Odpověď k valorizaci důchodů",
+            "url": "https://www.irozhlas.cz/ekonomika/ekonom-duchody-uz-dnes-ostou-v-zavislosti-na-inflaci-zmeny-v-penzich-jen_2612021325_ntu"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jiri-horecky",
+      "appearances": [
+        {
+          "date": "2026-12-02",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Náborové a mzdové plány zaměstnavatelů",
+          "url": "https://radiozurnal.rozhlas.cz/snemovna-o-duchodech-trh-prace-a-mzdy-herec-michael-caine-9660513",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/snemovna-o-duchodech-trh-prace-mzdy-herec-michael-caine",
+          "institution": "kzps",
+          "roleNote": "Radiožurnál uvádí Horeckého jako prezidenta KZPS ČR. Anotace dokládá tuto roli; konkrétní stanovisko konfederace k představeným plánům necituje.",
+          "affiliationRole": "Prezident Konfederace zaměstnavatelských a podnikatelských svazů ČR",
+          "professionalSource": {
+            "label": "Profesní role v době vydání",
+            "url": "https://kzps.cz/jiri-horecky-znovuzvolen-prezidentem-kzps-cr/"
+          },
+          "economic": "Anotace uvádí téma zaměstnanosti a mezd. Chybí Horeckého odpověď, podle níž by šlo rozhodnout, zda popsal plány firem nebo též navrhoval změnu veřejné politiky.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc (ČRo)",
+            "date": "2026-12-02",
+            "quote": "náborovými a mzdovými plány",
+            "locator": "Anotace poledního vydání",
+            "url": "https://radiozurnal.rozhlas.cz/snemovna-o-duchodech-trh-prace-a-mzdy-herec-michael-caine-9660513"
+          },
+          "cultural": "Anotace uvádí hostovu funkci, ale z ní nelze určit, zda se jeho část dotkla práv zaměstnanců.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc (ČRo)",
+            "date": "2026-12-02",
+            "quote": "Jiří Horecký",
+            "locator": "Seznam hostů poledního vydání",
+            "url": "https://radiozurnal.rozhlas.cz/snemovna-o-duchodech-trh-prace-a-mzdy-herec-michael-caine-9660513"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "prazske-centrum-pro-vyzkum-miru",
+      "name": "Pražské centrum pro výzkum míru",
+      "kind": "Univerzitní výzkumné centrum",
+      "description": "Peace Research Center Prague sdružuje výzkumníky zabývající se válkou, mírem a mezinárodní bezpečností.",
+      "about": "https://ims.fsv.cuni.cz/veda-vyzkum/vyzkumna-centra/peace-research-center-prague-prcp",
+      "finding": "Radiožurnál uvádí ředitele centra Michala Smetanu jako bezpečnostního experta. Jeho odborná analýza v tomto vydání centrum profesně dokládá.",
+      "publication": "https://ims.fsv.cuni.cz/veda-vyzkum/vyzkumna-centra/peace-research-center-prague-prcp",
+      "example": {
+        "date": "2026-12-02",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Polská protivzdušná obrana a podpora Ukrajiny",
+        "url": "https://radiozurnal.rozhlas.cz/vyhrocene-vztahy-mezi-koalici-a-opozici-odkaz-warrena-buffetta-polska-9660619"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-02",
+          "reason": "K nákladům a dostupnosti západní pomoci se vyjadřuje analytik Michal Smetana. Podklad nedokládá schválenou rozpočtovou pozici centra.",
+          "document": "ČRo – rozhovor s Michalem Smetanou",
+          "url": "https://www.irozhlas.cz/zpravy-svet/na-provokace-nasazuje-rusko-levne-rakety-a-drony-pro-nato-je-sestrelovani-drazsi_2612022020_adn"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-02",
+          "reason": "Vystoupení se týká mezinárodních bezpečnostních vztahů. Pro stanovisko centra k občanským právům zde chybí podklad.",
+          "document": "ČRo – rozhovor s Michalem Smetanou",
+          "url": "https://www.irozhlas.cz/zpravy-svet/na-provokace-nasazuje-rusko-levne-rakety-a-drony-pro-nato-je-sestrelovani-drazsi_2612022020_adn"
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://radiozurnal.rozhlas.cz/snemovna-o-duchodech-trh-prace-a-mzdy-herec-michael-caine-9660513": {
+      "presenter": "Vladimír Kroc",
+      "presenterSource": "https://www.irozhlas.cz/ekonomika/ekonom-duchody-uz-dnes-ostou-v-zavislosti-na-inflaci-zmeny-v-penzich-jen_2612021325_ntu",
+      "byline": [
+        "Vladimír Kroc"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/snemovna-o-duchodech-trh-prace-a-mzdy-herec-michael-caine-9660513",
+      "guests": [
+        "Petr Musil",
+        "Jiří Horecký",
+        "Iva Čermák Přivřelová"
+      ],
+      "creditSource": "https://radiozurnal.rozhlas.cz/snemovna-o-duchodech-trh-prace-a-mzdy-herec-michael-caine-9660513",
+      "simulcast": {
+        "station": "Radiožurnál",
+        "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/radiozurnal.json",
+        "slotId": 21458229,
+        "policy": "https://rada.rozhlas.cz/sites/default/files/documents/99e376b3a2b84d1c2fa0e51d8b74ad87.pdf#page=151"
+      }
+    },
+    "https://radiozurnal.rozhlas.cz/vyhrocene-vztahy-mezi-koalici-a-opozici-odkaz-warrena-buffetta-polska-9660619": {
+      "presenter": "Vladimír Kroc",
+      "presenterSource": "https://radiozurnal.rozhlas.cz/vyhrocene-vztahy-mezi-koalici-a-opozici-odkaz-warrena-buffetta-polska-9660619",
+      "byline": [
+        "Vladimír Kroc"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/vyhrocene-vztahy-mezi-koalici-a-opozici-odkaz-warrena-buffetta-polska-9660619",
+      "guests": [
+        "Ondřej Leinert",
+        "Ondřej Jonáš",
+        "Michal Smetana"
+      ],
+      "creditSource": "https://radiozurnal.rozhlas.cz/vyhrocene-vztahy-mezi-koalici-a-opozici-odkaz-warrena-buffetta-polska-9660619",
+      "simulcast": {
+        "station": "Radiožurnál",
+        "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/radiozurnal.json",
+        "slotId": 21458274,
+        "policy": "https://rada.rozhlas.cz/sites/default/files/documents/99e376b3a2b84d1c2fa0e51d8b74ad87.pdf#page=151"
+      }
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/snemovna-o-duchodech-trh-prace-mzdy-herec-michael-caine",
+      "date": "2026-12-02",
+      "person": "Petr Musil",
+      "subject": "petr-musil",
+      "capacity": "institution",
+      "organization": "Národní rozpočtová rada",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/snemovna-o-duchodech-trh-prace-a-mzdy-herec-michael-caine-9660513",
+      "scopeSource": "https://www.irozhlas.cz/ekonomika/ekonom-duchody-uz-dnes-ostou-v-zavislosti-na-inflaci-zmeny-v-penzich-jen_2612021325_ntu",
+      "quote": "kde by se daly výdaje ušetřit",
+      "reason": "Za Národní rozpočtovou radu Musil při debatě o schodku uvádí možné úspory na podpoře obnovitelných zdrojů a platbách za státní pojištěnce. Tehdejší argumentace nedokládá výsledný směr celkového zdanění nebo přerozdělování. Pro toto vystoupení tedy ekonomické skóre chybí.",
+      "author": "Petr Musil za Národní rozpočtovou radu",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "d34af34",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/snemovna-o-duchodech-trh-prace-mzdy-herec-michael-caine",
+      "date": "2026-12-02",
+      "person": "Petr Musil",
+      "subject": "petr-musil",
+      "capacity": "institution",
+      "organization": "Národní rozpočtová rada",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/snemovna-o-duchodech-trh-prace-a-mzdy-herec-michael-caine-9660513",
+      "scopeSource": "https://www.irozhlas.cz/ekonomika/ekonom-duchody-uz-dnes-ostou-v-zavislosti-na-inflaci-zmeny-v-penzich-jen_2612021325_ntu",
+      "quote": "důchody se valorizují alespoň o to, jak se zvyšují ceny",
+      "reason": "Musil se věnuje valorizaci penzí, rozpočtu a ekonomickému výhledu. Popsaná valorizace upravuje výši penzí; v tomto příspěvku neřeší změnu osobních svobod ani rovných práv.",
+      "author": "Petr Musil",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "d34af34",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/snemovna-o-duchodech-trh-prace-mzdy-herec-michael-caine",
+      "date": "2026-12-02",
+      "person": "Jiří Horecký",
+      "subject": "jiri-horecky",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/snemovna-o-duchodech-trh-prace-a-mzdy-herec-michael-caine-9660513",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/snemovna-o-duchodech-trh-prace-a-mzdy-herec-michael-caine-9660513",
+      "quote": "náborovými a mzdovými plány",
+      "reason": "Anotace uvádí téma zaměstnanosti a mezd. Chybí Horeckého odpověď, podle níž by šlo rozhodnout, zda popsal plány firem nebo též navrhoval změnu veřejné politiky.",
+      "author": "Vladimír Kroc (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "d34af34",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/snemovna-o-duchodech-trh-prace-mzdy-herec-michael-caine",
+      "date": "2026-12-02",
+      "person": "Jiří Horecký",
+      "subject": "jiri-horecky",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/snemovna-o-duchodech-trh-prace-a-mzdy-herec-michael-caine-9660513",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/snemovna-o-duchodech-trh-prace-a-mzdy-herec-michael-caine-9660513",
+      "quote": "Jiří Horecký",
+      "reason": "Anotace uvádí hostovu funkci, ale z ní nelze určit, zda se jeho část dotkla práv zaměstnanců.",
+      "author": "Vladimír Kroc (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "d34af34",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/snemovna-o-duchodech-trh-prace-mzdy-herec-michael-caine",
+      "date": "2026-12-02",
+      "person": "Iva Čermák Přivřelová",
+      "subject": "iva-cermak-privrelova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/snemovna-o-duchodech-trh-prace-a-mzdy-herec-michael-caine-9660513",
+      "scopeSource": "https://www.irozhlas.cz/kultura/film/caine-byl-jednim-z-nejznamejsich-hercu-sveta-zahral-aristokraty-i-gangstery_2612021550_jho",
+      "quote": "Už v té době měl auru legendy.",
+      "reason": "Publicistka připomíná role a ocenění Michaela Caina. Rozhovor se nedotýká změn veřejné podpory filmu, daní ani přerozdělování.",
+      "author": "Iva Čermák Přivřelová",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "d34af34",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/snemovna-o-duchodech-trh-prace-mzdy-herec-michael-caine",
+      "date": "2026-12-02",
+      "person": "Iva Čermák Přivřelová",
+      "subject": "iva-cermak-privrelova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/snemovna-o-duchodech-trh-prace-a-mzdy-herec-michael-caine-9660513",
+      "scopeSource": "https://www.irozhlas.cz/kultura/film/caine-byl-jednim-z-nejznamejsich-hercu-sveta-zahral-aristokraty-i-gangstery_2612021550_jho",
+      "quote": "Dokázal mít velmi pestrý rejstřík",
+      "reason": "Publicistka hodnotí herecký styl, příklady rolí a životní dráhu Michaela Caina. Téma se netýká práv ani pravidel osobního života.",
+      "author": "Iva Čermák Přivřelová",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "d34af34",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/vyhrocene-vztahy-mezi-koalici-opozici-odkaz-warrena-buffetta",
+      "date": "2026-12-02",
+      "person": "Ondřej Leinert",
+      "subject": "ondrej-leinert",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/vyhrocene-vztahy-mezi-koalici-a-opozici-odkaz-warrena-buffetta-polska-9660619",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/vyhrocene-vztahy-mezi-koalici-a-opozici-odkaz-warrena-buffetta-polska-9660619",
+      "quote": "jednání o rozpočtu na příští rok",
+      "reason": "Rozpočet je v anotaci uveden jako příčina sporu. Bez Leinertovy odpovědi nelze určit, zda posuzoval i daňové nebo výdajové návrhy.",
+      "author": "Vladimír Kroc (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "d34af34",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/vyhrocene-vztahy-mezi-koalici-opozici-odkaz-warrena-buffetta",
+      "date": "2026-12-02",
+      "person": "Ondřej Leinert",
+      "subject": "ondrej-leinert",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/vyhrocene-vztahy-mezi-koalici-a-opozici-odkaz-warrena-buffetta-polska-9660619",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/vyhrocene-vztahy-mezi-koalici-a-opozici-odkaz-warrena-buffetta-polska-9660619",
+      "quote": "vyhrocení vztahů mezi vládní koalicí a opozicí",
+      "reason": "Otázka k napětí v politice neříká, zda komentátor hodnotil také otázky občanských práv nebo pravidel politické účasti.",
+      "author": "Vladimír Kroc (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "d34af34",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/vyhrocene-vztahy-mezi-koalici-opozici-odkaz-warrena-buffetta",
+      "date": "2026-12-02",
+      "person": "Ondřej Jonáš",
+      "subject": "ondrej-jonas",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/vyhrocene-vztahy-mezi-koalici-a-opozici-odkaz-warrena-buffetta-polska-9660619",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/vyhrocene-vztahy-mezi-koalici-a-opozici-odkaz-warrena-buffetta-polska-9660619",
+      "quote": "odkaz zanechává zesnulý Warren Buffett",
+      "reason": "Z anotace nelze určit, zda se Jonáš věnoval výhradně Buffettovu investování, nebo také jeho názorům na daně či vlastnímu postoji k přerozdělování.",
+      "author": "Vladimír Kroc (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "d34af34",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/vyhrocene-vztahy-mezi-koalici-opozici-odkaz-warrena-buffetta",
+      "date": "2026-12-02",
+      "person": "Ondřej Jonáš",
+      "subject": "ondrej-jonas",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/vyhrocene-vztahy-mezi-koalici-a-opozici-odkaz-warrena-buffetta-polska-9660619",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/vyhrocene-vztahy-mezi-koalici-a-opozici-odkaz-warrena-buffetta-polska-9660619",
+      "quote": "Ondřej Jonáš, investiční bankéř",
+      "reason": "Anotace popisuje téma vydání, ale neobsahuje Jonášovu odpověď. Rozsah jeho vyjádření k otázkám kulturní osy nelze ověřit.",
+      "author": "Vladimír Kroc (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "d34af34",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/vyhrocene-vztahy-mezi-koalici-opozici-odkaz-warrena-buffetta",
+      "date": "2026-12-02",
+      "person": "Michal Smetana",
+      "subject": "michal-smetana",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/vyhrocene-vztahy-mezi-koalici-a-opozici-odkaz-warrena-buffetta-polska-9660619",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-svet/na-provokace-nasazuje-rusko-levne-rakety-a-drony-pro-nato-je-sestrelovani-drazsi_2612022020_adn",
+      "quote": "aby obrana měla menší nevýhodu, než má v současné době",
+      "reason": "V odpovědích porovnává náklady na obranu a mluví o dostupnosti vojenské podpory pro Ukrajinu. Rozhovor však nedokládá Smetanův návrh na změnu celkové výše veřejných výdajů, daní či přerozdělování.",
+      "author": "Michal Smetana",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "d34af34",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/vyhrocene-vztahy-mezi-koalici-opozici-odkaz-warrena-buffetta",
+      "date": "2026-12-02",
+      "person": "Michal Smetana",
+      "subject": "michal-smetana",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/vyhrocene-vztahy-mezi-koalici-a-opozici-odkaz-warrena-buffetta-polska-9660619",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-svet/na-provokace-nasazuje-rusko-levne-rakety-a-drony-pro-nato-je-sestrelovani-drazsi_2612022020_adn",
+      "quote": "evropské státy si to řeší samy",
+      "reason": "Smetana rozebírá koordinaci států, postoje spojenců a reakci Ruska. Text řeší mezinárodní bezpečnost bez návrhu na změnu osobních svobod nebo občanských práv.",
+      "author": "Michal Smetana",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "d34af34",
+      "origin": "automated"
+    }
+  ]
+}

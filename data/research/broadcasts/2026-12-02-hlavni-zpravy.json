@@ -1,0 +1,64 @@
+[
+  {
+    "show": "Hlavní zprávy – rozhovory a komentáře",
+    "date": "2026-12-02",
+    "topic": "Penzijní novela, trh práce a herec Michael Caine",
+    "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/snemovna-o-duchodech-trh-prace-mzdy-herec-michael-caine",
+    "creditSource": "https://radiozurnal.rozhlas.cz/snemovna-o-duchodech-trh-prace-a-mzdy-herec-michael-caine-9660513",
+    "organizations": [
+      "Národní rozpočtová rada"
+    ],
+    "guestCredits": [
+      {
+        "name": "Petr Musil",
+        "capacity": "Člen a zástupce Národní rozpočtové rady"
+      },
+      {
+        "name": "Jiří Horecký",
+        "capacity": "Prezident Konfederace zaměstnavatelských a podnikatelských svazů ČR"
+      },
+      {
+        "name": "Iva Čermák Přivřelová",
+        "capacity": "Filmová publicistka"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21440764,
+        "start": "2026-12-02T12:10:00+01:00",
+        "end": "2026-12-02T12:30:00+01:00",
+        "repeat": false
+      }
+    ]
+  },
+  {
+    "show": "Hlavní zprávy – rozhovory a komentáře",
+    "date": "2026-12-02",
+    "topic": "Koalice a opozice, odkaz Warrena Buffetta a polská obrana",
+    "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/vyhrocene-vztahy-mezi-koalici-opozici-odkaz-warrena-buffetta",
+    "creditSource": "https://radiozurnal.rozhlas.cz/vyhrocene-vztahy-mezi-koalici-a-opozici-odkaz-warrena-buffetta-polska-9660619",
+    "organizations": [],
+    "guestCredits": [
+      {
+        "name": "Ondřej Leinert",
+        "capacity": "Politický komentátor Echo24"
+      },
+      {
+        "name": "Ondřej Jonáš",
+        "capacity": "Investiční bankéř"
+      },
+      {
+        "name": "Michal Smetana",
+        "capacity": "Bezpečnostní expert IMS FSV UK a ředitel Pražského centra pro výzkum míru"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21440798,
+        "start": "2026-12-02T18:10:00+01:00",
+        "end": "2026-12-02T18:30:00+01:00",
+        "repeat": false
+      }
+    ]
+  }
+]

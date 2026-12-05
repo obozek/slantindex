@@ -106,6 +106,8 @@ class PublicVerificationTests(unittest.TestCase):
     def test_shared_news_editions_publish_distinct_guests_and_apply_institutional_scores(self):
         data = edition("observed", end=date(2026, 12, 4))
         by_slot = {
+            21440764: {"Petr Musil", "Jiří Horecký", "Iva Čermák Přivřelová"},
+            21440798: {"Ondřej Leinert", "Ondřej Jonáš", "Michal Smetana"},
             21440876: {"Mikuláš Minář", "Patrik Nacher", "Vilém Žák"},
             21440910: {"Jana Boudníková Ďurišová", "Martin Smrčka", "Martin Mejstřík"},
             21440989: {"Štěpán Kochánek", "Lukáš Jelínek", "Dalibor Roháč"},
@@ -121,6 +123,12 @@ class PublicVerificationTests(unittest.TestCase):
             self.assertEqual({(d["person"], d["axis"]) for d in decisions},
                              {(person, axis) for person in people for axis in ("economic", "cultural")})
             self.assertTrue(all(not d["slots"] and "premiereSlot" not in d for d in decisions))
+        musil = {d["axis"]: d for d in bundle["decisions"] if d["person"] == "Petr Musil"
+                 and d["recording"] == editions[21440764]["source"]}
+        self.assertEqual((musil["economic"]["status"], musil["economic"]["organization"]),
+                         ("relevant", "Národní rozpočtová rada"))
+        self.assertIsNone(musil["economic"]["assessment"])
+        self.assertEqual(musil["cultural"]["status"], "excluded")
         review_id = "sdruzeni-pro-integraci-a-migraci-cultural-2025"
         review = bundle["assessments"][review_id]
         self.assertEqual((review["subject"], review["organization"], review["axis"], review["score"]),

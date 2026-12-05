@@ -792,5 +792,12 @@
     "image": "/profily/petra-prochazkova.jpg",
     "retrievalSource": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Petra_Proch%C3%A1zkov%C3%A1_%282024%29.jpg?width=500",
     "alt": "Portrét novinářky Petry Procházkové z roku 2024"
+  },
+  "michal-smetana": {
+    "source": "https://commons.wikimedia.org/wiki/File:Michal_Smetana_(2026).jpg",
+    "credit": "Jindřich Nosek (NoJin)",
+    "license": "CC BY 4.0",
+    "image": "/profily/michal-smetana.webp",
+    "alt": "Portrét Michala Smetany z roku 2026"
   }
 }
