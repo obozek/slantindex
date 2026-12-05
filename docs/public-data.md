@@ -11,6 +11,8 @@ Start with `/summary.json`. All routes below are static files on the same host a
 | `archiveClips` | Editions with separately archived contributions, edition-to-clip links and distinct clip source URLs. A clip reused in two editions adds two links. |
 | `auditedSample` | Curated observed window with attributable external participants. Guest and recording counts are distinct within the window. Estimated minutes can include interviewer questions. Null means this build has no matching aggregate audit. |
 
+The other summary fields count audio evidence: `clipTopicConflicts`, `clipAuthorRoles`, `clipCredits`, `interviewMeasurements`, `stationCues`, `interviewCues` and `excerpts`. The sections below explain each one.
+
 The homepage and the summary read the same release. To trace one recording in an observed build, use the published snapshot and preserve both source URLs. Where an edition lists guests on a separate broadcaster page, `broadcasts[].creditSource` and `recording.credit_source` point to that introduction. Replace the host with the deployment under review.
 
 ```sh
@@ -92,7 +94,7 @@ python3 scripts/verify_release.py data.json --summary summary.json
 | Named editorial records | Recalculate both axes and weightings in the six station role selections from the published credits and the public assessment valid on the episode date. Segment boundaries of real people stay private. |
 | Fictional example | Independently allocate the published segments before filtering roles. The verifier then checks credits, minutes at each score, reviewed and scored coverage, original appearances, sensitivity bounds and the publication thresholds. |
 
-For the observed archive, `/den/YYYY-MM-DD.json` is the small evidence packet for one Prague date in the release. `entries` holds that daily schedule response's public projection when available. `airings` contains only the matches starting on that day, with recording and schedule source URLs. `null` timing fields mean there is no audit for that match. A zero-minute row has a reviewed ledger entry. In the November baseline, the airing of *Peníze a vliv* on 24 November at 11:10 has one external participant and zero credited minutes. The month has 498 airings with an external appearance and 497 with a positive duration.
+For the observed archive, `/den/YYYY-MM-DD.json` is the small evidence packet for one Prague date in the release. `entries` holds that daily schedule response's public projection when available. `airings` contains only the matches starting on that day, with recording and schedule source URLs. `null` timing fields mean there is no audit for that match. A zero-minute row has a reviewed ledger entry. In the November baseline, the airing of *Peníze a vliv* on 24 November at 11:10 has one external participant and zero credited minutes. The month has 502 airings with an external appearance and 498 with a positive duration.
 
 For a rolling edition, `scheduleEntries` includes each selected day for which a reviewed item list exists. A day can have archived counts and a missing item list. Overlapping daily and monthly projections must agree. An individual daily file can supply a previously missing schedule day. A change of dates requires a separate participant audit before an aggregate can be published.
 
