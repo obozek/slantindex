@@ -10,7 +10,7 @@ const guestNames = new Map(guests.map(guest => [guest.id, guest.name]));
 const linkedNames = new Map(decisions.map(row => [row.assessment, row.person]));
 const scored = assessments.filter(([, assessment]) => assessment.status === "scored")
   .map(([id, assessment]) => ({
-    id, assessment, owner: assessment.organization ?? guestNames.get(assessment.subject) ?? linkedNames.get(id),
+    id, assessment, owner: guestNames.get(assessment.subject) ?? assessment.organization ?? linkedNames.get(id),
   }))
   .sort((a, b) => (a.owner ?? "").localeCompare(b.owner ?? "", "cs"));
 const summaries = axes.map(axis => {
@@ -42,7 +42,7 @@ const summaries = axes.map(axis => {
   {scored.length > 0 && <details>
     <summary>Použitelné číselné posudky ({number(scored.length)})</summary>
     <ul class="positions">{scored.map(({id, assessment, owner}) => <li>
-      <a href={"/posudek/" + id + "/"}>{owner ?? "Posudek"} · {axisName[assessment.axis]} {signed(assessment.score)}</a>
+      <a href={"/posudek/" + id + "/"}>{owner ?? "Posudek"} · {axisName[assessment.axis]}{" "}{signed(assessment.score)}</a>
       <small>Platnost od {dateText(assessment.since)}{assessment.until && " do " + dateText(assessment.until) + " (bez tohoto dne)"}</small>
     </li>)}</ul>
   </details>}

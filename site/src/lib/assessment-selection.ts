@@ -7,16 +7,16 @@ export type DatedAssessment = {
 };
 
 export function assessmentOwnership(
-  review: {organization?: string | null},
-  personName: string,
+  review: Pick<DatedAssessment, "subject" | "organization">,
+  person: {id: string; name: string},
   institutionName?: string,
 ) {
-  return review.organization
+  return review.organization && review.subject !== person.id
     ? {
         owner: `zastoupené instituce ${institutionName ?? review.organization}`,
         scoreLabel: "Skóre instituce",
       }
-    : {owner: `osoby ${personName}`, scoreLabel: "Osobní skóre"};
+    : {owner: `osoby ${person.name}`, scoreLabel: "Osobní skóre"};
 }
 
 export function mergeEditorialAssessments<T>(

@@ -118,6 +118,28 @@ class PublicVerificationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Invalid unmatched text review edition"):
             verify(data)
 
+    def test_budget_debates_link_scores_to_their_owners_without_weighting(self):
+        data = edition("observed", end=date(2026, 12, 4))
+        bundle = data["textReviews"]
+        rows = [row for row in bundle["decisions"] if row["date"] == "2026-11-30"
+                and row["source"].endswith(("-9660090", "-9659899"))]
+        self.assertEqual(len(rows), 10)
+        self.assertTrue(all(not row["slots"] and "premiereSlot" not in row for row in rows))
+        economic = [
+            (row["person"], bundle["assessments"][row["assessment"]])
+            for row in rows if row["axis"] == "economic"
+        ]
+        self.assertEqual({(person, assessment["subject"], assessment["score"])
+                          for person, assessment in economic},
+                         {("Klára Dostálová", "ano", -1), ("Ondřej Krutílek", "ods", -1),
+                          ("Věra Kovářová", "stan", 1), ("Vojtěch Munzar", "ods", -1),
+                          ("Jana Murová", "jana-murova", 1)})
+        self.assertEqual({row["person"] for row in rows if row["status"] == "excluded"},
+                         {"Klára Dostálová", "Ondřej Krutílek"})
+        self.assertEqual({row["person"] for row in rows if row["status"] == "awaiting"},
+                         {"Věra Kovářová", "Vojtěch Munzar", "Jana Murová"})
+        self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
+
     def test_shared_news_editions_publish_distinct_guests_and_apply_institutional_scores(self):
         data = edition("observed", end=date(2026, 12, 4))
         by_slot = {

@@ -34,7 +34,7 @@ const publishedDays = new Set(dayPackets.map(packet => packet.date));
   const institutionName = review?.organization
     ? institutions.find(institution => institution.id === review.organization)?.name
     : undefined;
-  const {owner} = assessmentOwnership(review, person.name, institutionName);
+  const {owner} = assessmentOwnership(review, person, institutionName);
   return review && <p>{axisName[d.axis]} · {review.status === "scored" ? "Doložené skóre" : "Dokončené posouzení"} {owner}: <a href={"/posudek/"+d.assessment+"/"}>{review.score === null ? statuses[review.status] : signed(review.score)}</a>{d.creditMethod === "equal-share" && <> · metodický podíl rovným dílem mezi {d.participantCount} hosty</>}</p>;
 })}
 {publicDecisions.filter(d=>d.person===person.name && d.date===a.date &&
@@ -51,7 +51,7 @@ const publishedDays = new Set(dayPackets.map(packet => packet.date));
     ? institutions.find(institution => institution.id === personal[1].organization)?.name
     : undefined;
   const scoreLabel = personal
-    ? assessmentOwnership(personal[1], person.name, institutionName).scoreLabel
+    ? assessmentOwnership(personal[1], person, institutionName).scoreLabel
     : null;
   return <article id={"osa-"+axis}>
 <div class="axis-heading"><Dial compact axis={axis} value={personal?.[1].score ?? null} id={person.id+"-"+axis}/><div>

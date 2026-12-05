@@ -54,8 +54,8 @@ test("Alarm cards resolve both approved +2 assessments from editorial data", () 
 test("guest previews distinguish an institution score from a personal score", () => {
   assert.deepEqual(
     assessmentOwnership(
-      {organization: "hudebni-festival-znojmo"},
-      "Jiří Ludvík",
+      {subject: "hudebni-festival-znojmo", organization: "hudebni-festival-znojmo"},
+      {id: "jiri-ludvik", name: "Jiří Ludvík"},
       "Hudební festival Znojmo",
     ),
     {
@@ -64,8 +64,14 @@ test("guest previews distinguish an institution score from a personal score", ()
     },
   );
   assert.deepEqual(
-    assessmentOwnership({organization: null}, "Apolena Rychlíková"),
+    assessmentOwnership({subject: "apolena-rychlikova", organization: null},
+      {id: "apolena-rychlikova", name: "Apolena Rychlíková"}),
     {owner: "osoby Apolena Rychlíková", scoreLabel: "Osobní skóre"},
+  );
+  assert.deepEqual(
+    assessmentOwnership({subject: "jana-murova", organization: "ANO"},
+      {id: "jana-murova", name: "Jana Murová"}),
+    {owner: "osoby Jana Murová", scoreLabel: "Osobní skóre"},
   );
 });
 
