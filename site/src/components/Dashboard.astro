@@ -129,6 +129,7 @@ const examples = data.institutions.map(profile => profile.example)
 <details><summary>Filtrovat podle role · {filters[filter]}</summary><nav aria-label="Role ve vysílání" class="filters">
 {Object.entries(filters).map(([key,label]) => <a href={viewUrl(slug,key)} aria-current={filter===key?"page":undefined}>{label}</a>)}</nav></details>
 <section class="evidence"><div class="sectionHeading"><h2>Podklady k indexu</h2><a href="/metodika/">Metodika ↗</a></div>
+{station && filter === "externi" && Boolean(data.textReviews?.decisions.length) && <p><a href="/overeni/#textove-doklady">Počty posudků a doklady k vyřazením ↗</a></p>}
 {axes.map(axis => <details id={"detail-"+axis}><summary>{axisName[axis]} · rozložení minut a zdroje</summary>
 {audit ? <div>
 <p>V {Object.keys(audit.shows).length} zpracovaných pořadech jsme přiřadili {number(audit.minutes)} minut externím hostům a komentátorům. Základem je plánovaná délka rozhovoru. U společných debat se čas dělí mezi hosty.</p>

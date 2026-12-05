@@ -200,7 +200,7 @@ def main():
                         page.get_by_role("link", name="Instituce", exact=True).click()
                     for profile in data["institutions"]:
                         assert page.goto(base + "/instituce/").ok
-                        page.locator("li#" + profile["id"]).get_by_role("link", name=profile["name"], exact=True).click()
+                        page.locator(f'li[id="{profile["id"]}"]').get_by_role("link", name=profile["name"], exact=True).click()
                         card = page.locator("main")
                         expect(card.locator("h1")).to_have_text(profile["name"])
                         expect(card.locator("svg[data-axis]")).to_have_count(2)
@@ -209,7 +209,7 @@ def main():
                             expect(card.get_by_role("link", name="Porovnání a zdrojové nahrávky ↗")).to_have_attribute(
                                 "href", profile["verification"]["source"])
                             card.screenshot(path=str(args.screenshots / f"institution-{profile['id']}-{size}.png"))
-                        expect(card.get_by_role("link", name=profile["example"]["topic"], exact=False)).to_have_attribute("href", profile["example"]["url"])
+                        expect(card.get_by_role("link", name=profile["example"]["topic"] + " ↗", exact=True)).to_have_attribute("href", profile["example"]["url"])
                     assessments = (data.get("researchWindow") or {}).get("assessments", {})
                     if "paq-research-economic-2025" in assessments:
                         assert page.goto(base + "/instituce/").ok
@@ -238,7 +238,7 @@ def main():
                     rows = page.locator("#guest-list li:visible")
                     expect(rows).to_have_count(1)
                     expect(rows.first).to_contain_text("Pavel Váňa")
-                    expect(rows.first.get_by_role("link", name="Univerzita Karlova")).to_be_visible()
+                    expect(rows.first.get_by_role("link", name="Matematicko-fyzikální fakulta Univerzity Karlovy")).to_be_visible()
                     query.fill("")
                 if page.locator('a[href="/hoste/daniela-kolenovska/"]').count():
                     row = page.locator("#guest-list li").filter(has=page.get_by_role("link", name="Daniela Kolenovská"))
@@ -425,6 +425,23 @@ def main():
                 page.get_by_role("link", name="Ověření", exact=True).click()
                 expect(page.locator("h1")).to_have_text("Jak ověřit výsledky")
                 expect(page.get_by_role("link", name="kontrolní skript")).to_have_attribute("href", "/verify_release.py")
+                if data.get("textReviews"):
+                    section = page.locator("#textove-doklady")
+                    scores = [review for review in data["textReviews"]["assessments"].values()
+                              if review["status"] == "scored"]
+                    if scores:
+                        section.locator("summary").filter(has_text="Použitelné číselné posudky").click()
+                        expect(section.locator('a[href^="/posudek/"]')).to_have_count(len(scores))
+                    for axis, name in (("economic", "Ekonomická osa"), ("cultural", "Kulturní osa")):
+                        exclusions = [row for row in data["textReviews"]["decisions"]
+                                      if row["axis"] == axis and row["status"] == "excluded"]
+                        if exclusions:
+                            summary = section.locator("summary").filter(has_text="Doklady k vyřazením").filter(has_text=name)
+                            disclosure = summary.locator("..")
+                            summary.click()
+                            expect(disclosure.get_by_role("link", name="Doklad ČRo")).to_have_count(len(exclusions))
+                            expect(disclosure.locator("q").first).not_to_be_empty()
+                            summary.click()
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
                 assert not errors,errors
                 page.close()

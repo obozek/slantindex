@@ -1,6 +1,7 @@
 ---
 import Layout from "../components/Layout.astro";
-import { axes, axisName, data, dateText, number, signed } from "../lib/data";
+import { axes, axisName, data, dateText, number, percentage, signed } from "../lib/data";
+import TextReviewAudit from "../components/TextReviewAudit.astro";
 import { pragueDay } from "../lib/days";
 const audit = data.researchWindow;
 const selected = data.views.prehled.filters.externi.summary;
@@ -40,15 +41,32 @@ WHERE external_guests > 0;`}</code></pre>
     <h2>Výpočet názorového indexu</h2>
     <p>Na každé ose vynásobíme schválené skóre přiděleným časem. Součet těchto součinů vydělíme
       celkovým časem se skóre. Pro zveřejnění kontrolujeme také úplnost programu, počet hostů, premiérových vystoupení a pokrytí.</p>
-    <div class="tablebox"><table><thead><tr><th>Osa</th><th>Minuty se skóre</th><th>Přidělené minuty</th><th>Veřejný index</th></tr></thead>
-      <tbody>{axes.map(axis => {
-        const m = selected.axes[axis].time;
-        return <tr><th>{axisName[axis]}</th><td>{number(Object.values(m.bins).reduce((a,b) => a + b, 0) / 60)}</td>
-          <td>{number(m.total / 60)}</td><td>{m.index === null ? "Neurčen" : signed(m.index)}</td></tr>;
-      })}</tbody></table></div>
-    <p class="note">Jmenovatelem pokrytí je součet přidělených minut. Čas s neznámou délkou příspěvku se do něj nezapočítá.</p>
+    <div class="tablebox"><table id="pokryti-os">
+      <thead><tr><th scope="col">Údaj</th>{axes.map(axis => <th scope="col">{axisName[axis]}</th>)}</tr></thead>
+      <tbody>
+        <tr><th scope="row">Přidělené minuty</th>{axes.map(axis => <td>{number(selected.axes[axis].time.total / 60)}</td>)}</tr>
+        <tr><th scope="row">Minuty mimo rozsah osy</th>{axes.map(axis => {
+          const m = selected.axes[axis].time;
+          return <td>{number(m.excluded / 60)}{m.total > 0 && <> <small>{percentage(m.excluded / m.total)}</small></>}</td>;
+        })}</tr>
+        <tr><th scope="row">Minuty v základu pokrytí</th>{axes.map(axis => <td>{number(selected.axes[axis].time.eligible / 60)}</td>)}</tr>
+        <tr><th scope="row">Minuty se skóre</th>{axes.map(axis =>
+          <td>{number(Object.values(selected.axes[axis].time.bins).reduce((a, b) => a + b, 0) / 60)}</td>)}</tr>
+        <tr><th scope="row">Pokrytí skórem</th>{axes.map(axis => {
+          const m = selected.axes[axis].time;
+          return <td>{m.total > 0 && m.eligible === 0 ? "Žádné relevantní příspěvky" : percentage(m.coverage)}</td>;
+        })}</tr>
+        <tr><th scope="row">Veřejný index</th>{axes.map(axis => {
+          const {index} = selected.axes[axis].time;
+          return <td>{index === null ? "Neurčen" : signed(index)}</td>;
+        })}</tr>
+      </tbody>
+    </table></div>
+    <p>Pokrytí je podíl minut se skóre z přidělených minut po odečtení doložených vyřazení na dané ose. V základu pokrytí zůstávají přidělené minuty bez skóre i s neověřenou relevancí. Pomlčka označuje chybějící základ pro výpočet.</p>
+    {audit?.decisions?.some(decision => decision.status === "excluded") && <p>Doklady k vyřazeným příspěvkům jsou v podkladech <a href="/#detail-economic">ekonomické osy</a> a <a href="/#detail-cultural">kulturní osy</a>.</p>}
     <p><a href="/metodika/">Pravidla hodnocení</a> · <a href="/summary.json">Hodnoty hlavní stránky v JSON</a></p>
   </section>
+  <TextReviewAudit/>
   <section>
     <h2>Nezávislý přepočet</h2>
     {audioExample && <p>U pořadu <a href={audioExample.ep.source}>{audioExample.ep.show}</a> z {dateText(audioExample.slot.start)}
@@ -77,4 +95,8 @@ WHERE external_guests > 0;`}</code></pre>
 </Layout>
 <style>
 section{max-width:52rem}pre{overflow:auto;max-width:100%;background:var(--wash);padding:1rem;font-size:.9rem}.facts{max-width:40rem}.facts dd{font-weight:650}
+#pokryti-os td,#pokryti-os thead th:not(:first-child){text-align:right}
+#pokryti-os td{font-variant-numeric:tabular-nums}
+#pokryti-os td small{display:block;color:var(--muted)}
+@media(max-width:36rem){#pokryti-os tr>*{padding:.45rem .32rem;font-size:.875rem}}
 </style>

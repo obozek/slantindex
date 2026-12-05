@@ -30,6 +30,11 @@ def example():
     ep["made"] = str(LAST)
     ep["appearances"].pop("m")
     ep["appearances"]["c"].update(capacity="independent", represents=None)
+    ep["appearances"]["b"]["exclusions"] = {"cultural": {
+        "reason": "Modelový příspěvek řeší pouze hospodářská pravidla.",
+        "source": "#doklad-model", "quote": "Syntetický údaj pro kontrolu výpočtu.",
+        "author": "Modelový dokument", "date": str(LAST), "ruleVersion": "fixture-1", "origin": "synthetic",
+    }}
     pack["episode"] = [ep]
     pack["assessment"] = [a for a in pack["assessment"] if a["id"] != "d-economic"]
     disputed = next(a for a in demo_pack(LAST)["assessment"] if a["id"] == "d-economic")
@@ -73,8 +78,13 @@ def main():
                     page.get_by_role("link",name="Detail · Ekonomická osa").click()
                     detail = page.locator("#detail-economic")
                     expect(detail).to_contain_text("Skórem pokryto 80 %, redakčně posouzeno 90 %")
-                    expect(detail).to_contain_text("méně než 3 zařazení hosté")
-                    expect(detail).to_contain_text("méně než 10 zařazených vystoupení")
+                    expect(detail).to_contain_text("méně než 3 hosté se skóre")
+                    expect(detail).to_contain_text("méně než 10 vystoupení se skóre v premiérách")
+                    page.get_by_role("link", name="Ověření", exact=True).click()
+                    coverage = page.locator("#pokryti-os")
+                    expect(coverage.get_by_role("row", name="Minuty mimo rozsah osy").get_by_role("cell")).to_have_text(["0 0 %", "20 20 %"])
+                    expect(coverage.get_by_role("row", name="Minuty v základu pokrytí").get_by_role("cell")).to_have_text(["100", "80"])
+                    expect(coverage.get_by_role("row", name="Pokrytí skórem").get_by_role("cell")).to_have_text(["80 %", "75 %"])
                     browser.close()
             finally:
                 server.shutdown()
