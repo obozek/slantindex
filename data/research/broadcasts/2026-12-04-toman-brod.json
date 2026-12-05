@@ -1,0 +1,52 @@
+[
+  {
+    "show": "Návraty časem",
+    "date": "2026-11-27",
+    "topic": "Životní příběh historika a svědka holocaustu Tomana Broda (1/2)",
+    "source": "https://www.mujrozhlas.cz/navraty-casem/poslechnete-si-1-dil-pribehu-tomana-broda",
+    "creditSource": "https://www.mujrozhlas.cz/navraty-casem/poslechnete-si-1-dil-pribehu-tomana-broda",
+    "guestCredits": [
+      {
+        "name": "Toman Brod",
+        "capacity": "pamětník a historik"
+      }
+    ],
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21384009,
+        "start": "2026-11-27T21:10:00+01:00",
+        "end": "2026-11-27T22:00:00+01:00",
+        "repeat": true
+      },
+      {
+        "id": 21384039,
+        "start": "2026-11-28T05:05:00+01:00",
+        "end": "2026-11-28T06:00:00+01:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Návraty časem",
+    "date": "2026-12-04",
+    "topic": "Životní příběh historika a svědka holocaustu Tomana Broda (2/2)",
+    "source": "https://www.mujrozhlas.cz/navraty-casem/poslechnete-si-2-dil-pribehu-tomana-broda",
+    "creditSource": "https://www.mujrozhlas.cz/navraty-casem/poslechnete-si-2-dil-pribehu-tomana-broda",
+    "guestCredits": [
+      {
+        "name": "Toman Brod",
+        "capacity": "pamětník a historik"
+      }
+    ],
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21441035,
+        "start": "2026-12-04T21:10:00+01:00",
+        "end": "2026-12-04T22:00:00+01:00",
+        "repeat": true
+      }
+    ]
+  }
+]

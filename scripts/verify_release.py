@@ -254,6 +254,7 @@ def verify_sample(data, slots, lower, upper):
     check(sum(audit["organizationMinutes"].values()), audit["representedMinutes"], "represented minutes")
     check(audit["scheduleSlots"], data["slots"], "audited schedule")
     scheduled = {row["id"]: row for rows in (data.get("scheduleEntries") or {}).values() for row in rows}
+    editions = {ep["source"]: ep for ep in data["broadcasts"]}
     ledger_by_edition = defaultdict(list)
     for row in data["airtime"]:
         check(row.get("kind", "unknown") in ("first", "repeat", "unknown"), True, "audited transmission kind")
@@ -285,10 +286,19 @@ def verify_sample(data, slots, lower, upper):
         for decision in audit.get("decisions", []):
             if decision["axis"] != axis:
                 continue
-            terms = ledger_by_edition[decision["recording"]]
+            terms = [row for row in ledger_by_edition[decision["recording"]] if row["externalGuests"]]
             check(sorted(decision["slots"]), sorted(t["slotId"] for t in terms), "reviewed transmissions")
             premiere = premiere_slots.get(decision["recording"])
-            check(decision.get("premiereSlot"), premiere, "reviewed premiere")
+            check(decision.get("premiereSlot"), premiere if premiere in decision["slots"] else None, "reviewed premiere")
+            if episode := editions.get(decision["recording"]):
+                check(decision["source"], episode["creditSource"], "edition evidence")
+                check(decision["date"], episode["date"], "edition date")
+            if not all(decision[k] for k in ("person", "quote", "reason", "author")):
+                raise ValueError("Incomplete relevance evidence")
+            if decision["status"] in ("excluded", "awaiting"):
+                check(decision.get("assessment"), None, "unscored relevance assessment")
+            else:
+                check(decision["status"], "relevant", "contribution relevance")
             for term in terms:
                 slot = term["slotId"]
                 ep, _ = slots[slot]
@@ -305,19 +315,12 @@ def verify_sample(data, slots, lower, upper):
                 if covered_slots[slot] + share > 1:
                     raise ValueError("Reviewed shares exceed transmission weight")
                 covered_slots[slot] += share
-                check(decision["source"], ep["creditSource"], "edition evidence")
-                check(decision["date"], ep["date"], "edition date")
-                if not all(decision[k] for k in ("person", "quote", "reason", "author")):
-                    raise ValueError("Incomplete relevance evidence")
                 if decision["status"] == "excluded":
-                    check(decision.get("assessment"), None, "excluded assessment")
                     excluded += Fraction(str(term["minutes"])) / divisor
                     continue
                 if decision["status"] == "awaiting":
-                    check(decision.get("assessment"), None, "pending relevance assessment")
                     reviewed_missing["awaiting"] += Fraction(str(term["minutes"])) * 60 / divisor
                     continue
-                check(decision["status"], "relevant", "contribution relevance")
                 weight = Fraction(str(term["minutes"])) * 60 / divisor
                 if decision["assessment"] is None:
                     reviewed_missing["insufficient"] += weight

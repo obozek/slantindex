@@ -103,6 +103,24 @@ class PublicVerificationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Invalid unmatched text review edition"):
             verify(data)
 
+    def test_matched_documentary_repeats_keep_text_decisions_without_guest_weight(self):
+        data = edition("observed", end=date(2026, 12, 4))
+        parts = sorted((ep for ep in data["broadcasts"] if "tomana-broda" in ep["source"]),
+                       key=lambda ep: ep["date"])
+        self.assertEqual([[slot["id"] for slot in ep["slots"]] for ep in parts],
+                         [[21384009, 21384039], [21441035]])
+        self.assertTrue(all(slot["repeat"] for ep in parts for slot in ep["slots"]))
+        for data, bundle, expected in ((data, data["textReviews"], 4),
+                                       (self.observed, self.observed["researchWindow"], 2)):
+            recording_ids = {ep["source"] for ep in parts}
+            decisions = [d for d in bundle["decisions"] if d["recording"] in recording_ids]
+            self.assertEqual(len(decisions), expected)
+            for decision in decisions:
+                self.assertEqual((decision["status"], decision["assessment"], decision["slots"]),
+                                 ("excluded", None, []))
+                self.assertNotIn("premiereSlot", decision)
+            verify(data)
+
     def test_institution_decision_replays_from_published_guest_credits(self):
         data = deepcopy(self.observed)
         axes = data["views"]["prehled"]["filters"]["externi"]["summary"]["axes"]

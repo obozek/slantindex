@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-05",
+  "guestProfiles": [
+    {
+      "id": "toman-brod",
+      "name": "Toman Brod",
+      "description": "Český historik a spisovatel (1929–2026), přeživší holocaustu. Zabýval se novodobými dějinami a československým odbojem. V dokumentu Milana Hanuše vypráví svůj životní příběh.",
+      "appearances": [
+        {
+          "date": "2026-12-04",
+          "show": "Návraty časem",
+          "topic": "Životní příběh historika a svědka holocaustu Tomana Broda (2/2)",
+          "url": "https://www.mujrozhlas.cz/navraty-casem/poslechnete-si-2-dil-pribehu-tomana-broda",
+          "institution": null,
+          "roleNote": "ČRo uvádí Broda jako pamětníka, který vypráví vlastní příběh. Milan Hanuš svědectví v roce 2004 zaznamenal a dokument připravil. Anotace neuvádí zastupovanou instituci. Program označuje vysílání jako reprízu.",
+          "professionalSource": {
+            "label": "ČRo Plus – autor dokumentu a Brodova historická práce",
+            "url": "https://plus.rozhlas.cz/hruzy-holocaustu-prezil-jako-jediny-z-rodiny-pribeh-historika-tomana-broda-9619646"
+          },
+          "economic": "Anotace vymezuje celý dokument jako osobní vzpomínky. Tématem nejsou daně, veřejné výdaje ani přerozdělování, proto je toto vystoupení mimo ekonomickou osu.",
+          "economicEvidence": {
+            "author": "Český rozhlas Plus",
+            "date": "2026-12-04",
+            "locator": "Anotace reprízy v programu ČRo Plus",
+            "quote": "vyprávěl svůj obsáhlý životní příběh publicistovi Milanu Hanušovi",
+            "url": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json"
+          },
+          "cultural": "Brod vzpomíná jako svědek nacistického pronásledování. Anotace vymezuje příspěvek jako historické svědectví, které podle metodiky samo o sobě nevyjadřuje postoj k dnešním právům nebo společenským pravidlům.",
+          "culturalEvidence": {
+            "author": "Český rozhlas Plus",
+            "date": "2026-12-04",
+            "locator": "Anotace reprízy v programu ČRo Plus",
+            "quote": "vyprávěl svůj obsáhlý životní příběh publicistovi Milanu Hanušovi",
+            "url": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json"
+          }
+        },
+        {
+          "date": "2026-11-27",
+          "show": "Návraty časem",
+          "topic": "Životní příběh historika a svědka holocaustu Tomana Broda (1/2)",
+          "url": "https://www.mujrozhlas.cz/navraty-casem/poslechnete-si-1-dil-pribehu-tomana-broda",
+          "institution": null,
+          "roleNote": "ČRo uvádí Broda jako pamětníka, který vypráví vlastní příběh. Milan Hanuš svědectví v roce 2004 zaznamenal a dokument připravil. Anotace neuvádí zastupovanou instituci. Program označuje vysílání jako reprízu.",
+          "professionalSource": {
+            "label": "ČRo Plus – autor dokumentu a Brodova historická práce",
+            "url": "https://plus.rozhlas.cz/hruzy-holocaustu-prezil-jako-jediny-z-rodiny-pribeh-historika-tomana-broda-9619646"
+          },
+          "economic": "Anotace vymezuje celý dokument jako osobní vzpomínky. Tématem nejsou daně, veřejné výdaje ani přerozdělování, proto je toto vystoupení mimo ekonomickou osu.",
+          "economicEvidence": {
+            "author": "Český rozhlas Plus",
+            "date": "2026-11-27",
+            "locator": "Anotace reprízy v programu ČRo Plus",
+            "quote": "vyprávěl svůj obsáhlý životní příběh publicistovi Milanu Hanušovi",
+            "url": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/27/plus.json"
+          },
+          "cultural": "Brod vzpomíná jako svědek nacistického pronásledování. Anotace vymezuje příspěvek jako historické svědectví, které podle metodiky samo o sobě nevyjadřuje postoj k dnešním právům nebo společenským pravidlům.",
+          "culturalEvidence": {
+            "author": "Český rozhlas Plus",
+            "date": "2026-11-27",
+            "locator": "Anotace reprízy v programu ČRo Plus",
+            "quote": "vyprávěl svůj obsáhlý životní příběh publicistovi Milanu Hanušovi",
+            "url": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/27/plus.json"
+          }
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://www.mujrozhlas.cz/navraty-casem/poslechnete-si-1-dil-pribehu-tomana-broda": {
+      "guests": [
+        "Toman Brod"
+      ],
+      "preparedBy": "Milan Hanuš",
+      "preparedBySource": "https://plus.rozhlas.cz/hruzy-holocaustu-prezil-jako-jediny-z-rodiny-pribeh-historika-tomana-broda-9619646",
+      "byline": [
+        "Milan Hanuš"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/hruzy-holocaustu-prezil-jako-jediny-z-rodiny-pribeh-historika-tomana-broda-9619646",
+      "creditSource": "https://www.mujrozhlas.cz/navraty-casem/poslechnete-si-1-dil-pribehu-tomana-broda"
+    },
+    "https://www.mujrozhlas.cz/navraty-casem/poslechnete-si-2-dil-pribehu-tomana-broda": {
+      "guests": [
+        "Toman Brod"
+      ],
+      "preparedBy": "Milan Hanuš",
+      "preparedBySource": "https://plus.rozhlas.cz/hruzy-holocaustu-prezil-jako-jediny-z-rodiny-pribeh-historika-tomana-broda-9619646",
+      "byline": [
+        "Milan Hanuš"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/hruzy-holocaustu-prezil-jako-jediny-z-rodiny-pribeh-historika-tomana-broda-9619646",
+      "creditSource": "https://www.mujrozhlas.cz/navraty-casem/poslechnete-si-2-dil-pribehu-tomana-broda"
+    }
+  },
+  "images": {
+    "toman-brod": {
+      "source": "https://commons.wikimedia.org/wiki/File:Toman.Brod.(nar.1929).rok.2007.cb.gif",
+      "credit": "Mojmir Churavy",
+      "license": "CC BY-SA 4.0",
+      "alt": "Historik Toman Brod v roce 2007",
+      "image": "/profily/toman-brod.webp"
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/navraty-casem/poslechnete-si-1-dil-pribehu-tomana-broda",
+      "date": "2026-11-27",
+      "person": "Toman Brod",
+      "subject": "toman-brod",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.mujrozhlas.cz/navraty-casem/poslechnete-si-1-dil-pribehu-tomana-broda",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/27/plus.json",
+      "quote": "vyprávěl svůj obsáhlý životní příběh publicistovi Milanu Hanušovi",
+      "reason": "Anotace vymezuje celý dokument jako osobní vzpomínky. Tématem nejsou daně, veřejné výdaje ani přerozdělování, proto je toto vystoupení mimo ekonomickou osu.",
+      "author": "Český rozhlas Plus",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "d1d25d1",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/navraty-casem/poslechnete-si-1-dil-pribehu-tomana-broda",
+      "date": "2026-11-27",
+      "person": "Toman Brod",
+      "subject": "toman-brod",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.mujrozhlas.cz/navraty-casem/poslechnete-si-1-dil-pribehu-tomana-broda",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/11/27/plus.json",
+      "quote": "vyprávěl svůj obsáhlý životní příběh publicistovi Milanu Hanušovi",
+      "reason": "Brod vzpomíná jako svědek nacistického pronásledování. Anotace vymezuje příspěvek jako historické svědectví, které podle metodiky samo o sobě nevyjadřuje postoj k dnešním právům nebo společenským pravidlům.",
+      "author": "Český rozhlas Plus",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "d1d25d1",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/navraty-casem/poslechnete-si-2-dil-pribehu-tomana-broda",
+      "date": "2026-12-04",
+      "person": "Toman Brod",
+      "subject": "toman-brod",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.mujrozhlas.cz/navraty-casem/poslechnete-si-2-dil-pribehu-tomana-broda",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json",
+      "quote": "vyprávěl svůj obsáhlý životní příběh publicistovi Milanu Hanušovi",
+      "reason": "Anotace vymezuje celý dokument jako osobní vzpomínky. Tématem nejsou daně, veřejné výdaje ani přerozdělování, proto je toto vystoupení mimo ekonomickou osu.",
+      "author": "Český rozhlas Plus",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "d1d25d1",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/navraty-casem/poslechnete-si-2-dil-pribehu-tomana-broda",
+      "date": "2026-12-04",
+      "person": "Toman Brod",
+      "subject": "toman-brod",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.mujrozhlas.cz/navraty-casem/poslechnete-si-2-dil-pribehu-tomana-broda",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json",
+      "quote": "vyprávěl svůj obsáhlý životní příběh publicistovi Milanu Hanušovi",
+      "reason": "Brod vzpomíná jako svědek nacistického pronásledování. Anotace vymezuje příspěvek jako historické svědectví, které podle metodiky samo o sobě nevyjadřuje postoj k dnešním právům nebo společenským pravidlům.",
+      "author": "Český rozhlas Plus",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "d1d25d1",
+      "origin": "automated"
+    }
+  ]
+}

@@ -39,7 +39,7 @@ const publishedDays = new Set(dayPackets.map(packet => packet.date));
 })}
 {publicDecisions.filter(d=>d.person===person.name && d.date===a.date &&
   (d.recording===a.archiveUrl || d.source===a.url || d.scopeSource===a.url) && !d.assessment).map(d=><p>{axisName[d.axis]} · {relevanceLabels[d.status]}. {d.status === "relevant" ?
-    <a href={"#osa-"+d.axis}>Důvod a doklad</a> : <>{d.reason} <a href={d.source}>Doklad k posouzení</a></>}</p>)}
+    <a href={"#osa-"+d.axis}>Důvod a doklad</a> : <>{d.reason} <a href={d.scopeSource ?? d.source}>Doklad k posouzení</a></>}</p>)}
 {a.roleNote && <p>{a.roleNote}</p>}
 {a.professionalSource && <p><a href={a.professionalSource.url}>{a.professionalSource.label}</a></p>}
 {a.slots.length > 0 && <ul aria-label="Termíny v programu ČRo">{a.slots.map(slot =>

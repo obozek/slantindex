@@ -136,9 +136,9 @@ def reviewed_window(directory, audit, broadcasts, timings, summary, complete, sc
         terms = []
         premiere_slot = premieres.get(ep["source"])
         for term in timings:
-            if term["recording"] != ep["source"]:
+            if term["recording"] != ep["source"] or not term["externalGuests"]:
                 continue
-            require(term["externalGuests"] > 0 and term["slotId"] in slots, "Guest timing required")
+            require(term["slotId"] in slots, "Guest timing required")
             if term["externalGuests"] == 1:
                 require("creditMethod" not in claim and "participantCount" not in claim,
                         "Single-guest contribution must use the whole credit")
