@@ -1,0 +1,67 @@
+[
+  {
+    "show": "Hlavní zprávy – rozhovory a komentáře",
+    "date": "2026-12-03",
+    "topic": "Dialog vlády s občanskou společností a ceny vody",
+    "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/debata-milionu-chvilek-pro-demokracii-komunikace-vlady-s",
+    "creditSource": "https://radiozurnal.rozhlas.cz/debata-milionu-chvilek-pro-demokracii-komunikace-vlady-s-verejnosti-rostouci-9660747",
+    "organizations": [
+      "Milion chvilek pro demokracii",
+      "ANO"
+    ],
+    "guestCredits": [
+      {
+        "name": "Mikuláš Minář",
+        "capacity": "předseda spolku Milion chvilek pro demokracii"
+      },
+      {
+        "name": "Patrik Nacher",
+        "capacity": "místopředseda Poslanecké sněmovny za hnutí ANO"
+      },
+      {
+        "name": "Vilém Žák",
+        "capacity": "ředitel a člen představenstva SOVAK ČR"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21440876,
+        "start": "2026-12-03T12:10:00+01:00",
+        "end": "2026-12-03T12:30:00+01:00",
+        "repeat": false
+      }
+    ]
+  },
+  {
+    "show": "Hlavní zprávy – rozhovory a komentáře",
+    "date": "2026-12-03",
+    "topic": "Superdávka, přechod na nové šifrování a povolební jednání ve Španělsku",
+    "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni",
+    "creditSource": "https://radiozurnal.rozhlas.cz/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni-vyjednavani-ve-9660866",
+    "organizations": [
+      "Národní úřad pro kybernetickou a informační bezpečnost"
+    ],
+    "guestCredits": [
+      {
+        "name": "Jana Boudníková Ďurišová",
+        "capacity": "poradkyně organizace GOPALA"
+      },
+      {
+        "name": "Martin Smrčka",
+        "capacity": "náměstek ředitele NÚKIB"
+      },
+      {
+        "name": "Martin Mejstřík",
+        "capacity": "politolog z IMS Fakulty sociálních věd UK"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21440910,
+        "start": "2026-12-03T18:10:00+01:00",
+        "end": "2026-12-03T18:30:00+01:00",
+        "repeat": false
+      }
+    ]
+  }
+]

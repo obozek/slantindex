@@ -1,0 +1,626 @@
+{
+  "date": "2026-12-05",
+  "guestProfiles": [
+    {
+      "id": "vilem-zak",
+      "name": "Vilém Žák",
+      "description": "Ředitel a člen představenstva SOVAK ČR. V Hlavních zprávách vysvětloval, co ovlivňuje ceny vodného a stočného.",
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí.",
+        "url": "https://www.sovak.cz/vilem-zak-0",
+        "label": "Oficiální profesní údaje"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-03",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Ceny vodného a stočného a poplatek za odběr podzemní vody",
+          "url": "https://radiozurnal.rozhlas.cz/debata-milionu-chvilek-pro-demokracii-komunikace-vlady-s-verejnosti-rostouci-9660747",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/debata-milionu-chvilek-pro-demokracii-komunikace-vlady-s",
+          "institution": "sovak-cr",
+          "roleNote": "Radiožurnál uvádí Žáka jako ředitele a člena představenstva SOVAK ČR. V článku popisuje tvorbu ceny jako odborník; text neuvádí, že by předkládal schválený návrh sdružení.",
+          "affiliationRole": "Ředitel a člen představenstva",
+          "professionalSource": {
+            "label": "Profesní role v době vydání",
+            "url": "https://www.sovak.cz/vilem-zak-0"
+          },
+          "economic": "V rozhovoru vysvětluje dopad navržené změny poplatku za odběr podzemní vody. Rozhovor dokládá relevanci veřejného poplatku, jeho odpověď však neříká, jak má stát jako celek vybírat nebo přerozdělovat peníze.",
+          "economicEvidence": {
+            "author": "Vilém Žák",
+            "date": "2026-12-03",
+            "quote": "zatím se to tam nepromítá",
+            "locator": "Odpověď k poplatku za odběr podzemní vody",
+            "url": "https://www.irozhlas.cz/zpravy-domov/vodne-a-stocne-zdrazi-zvyseni-cen-energii-se-promita-i-do-ceny-pitne-vody-rika_2612031228_elv"
+          },
+          "cultural": "Vilém Žák vysvětluje tvorbu cen a náklady vodáren. Rozhovor se nedotýká změn osobních svobod, práv ani společenských pravidel.",
+          "culturalEvidence": {
+            "author": "Vilém Žák",
+            "date": "2026-12-03",
+            "quote": "výroba pitné vody a čištění odpadních vod jsou procesy, které jsou energeticky velmi náročné",
+            "locator": "Odpověď k příčinám růstu cen vody",
+            "url": "https://www.irozhlas.cz/zpravy-domov/vodne-a-stocne-zdrazi-zvyseni-cen-energii-se-promita-i-do-ceny-pitne-vody-rika_2612031228_elv"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jana-boudnikova-durisova",
+      "name": "Jana Boudníková Ďurišová",
+      "description": "Pracuje v dluhovém a právním poradenství GOPALA. Zaměřuje se zejména na sociální dávky.",
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí.",
+        "url": "https://www.gopala-ops.cz/kontakty/",
+        "label": "Oficiální profesní údaje"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-03",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Odpolední publicistika s tématem nové sociální dávky",
+          "url": "https://radiozurnal.rozhlas.cz/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni-vyjednavani-ve-9660866",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni",
+          "institution": "gopala",
+          "roleNote": "Jmenný seznam uvádí poradkyni z organizace GOPALA. Organizace potvrzuje její zaměření na sociální dávky. Anotace shrnuje vydání, ale neuvádí přesné znění její odpovědi ani stanovisko GOPALA.",
+          "affiliationRole": "Poradkyně pro sociální dávky",
+          "professionalSource": {
+            "label": "Profesní role v době vydání",
+            "url": "https://www.gopala-ops.cz/kontakty/"
+          },
+          "economic": "Téma dávky je ekonomicky relevantní. Chybí však přímý textový doklad o rozsahu a konkrétním obsahu jejího příspěvku.",
+          "economicEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-12-03",
+            "quote": "největší nedostatky nové superdávky",
+            "locator": "Anotace odpoledního vydání",
+            "url": "https://radiozurnal.rozhlas.cz/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni-vyjednavani-ve-9660866"
+          },
+          "cultural": "Anotace neuvádí, zda se poradkyně věnovala také právům žadatelů. Pro tuto osu chybí její vlastní výrok.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-12-03",
+            "quote": "Jana Boudníková Ďurišová z organizace Gopala",
+            "locator": "Seznam hostů",
+            "url": "https://radiozurnal.rozhlas.cz/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni-vyjednavani-ve-9660866"
+          }
+        }
+      ]
+    },
+    {
+      "id": "martin-smrcka",
+      "name": "Martin Smrčka",
+      "description": "Náměstek ředitele NÚKIB pro řízení sekce informační bezpečnosti. V Hlavních zprávách vysvětloval doporučení úřadu pro přípravu na změnu šifrování.",
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí.",
+        "url": "https://nukib.gov.cz/cs/o-nukib/vedeni-uradu/",
+        "label": "Oficiální profesní údaje"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-03",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Doporučení NÚKIB k přechodu na postkvantové šifrování",
+          "url": "https://radiozurnal.rozhlas.cz/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni-vyjednavani-ve-9660866",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni",
+          "institution": "nukib",
+          "roleNote": "ČRo uvádí Smrčku jako náměstka ředitele. Smrčka vysvětluje doporučení NÚKIB a odkazuje na ně jako na doporučení vlastního úřadu. Zmíněná americká agentura není účastníkem pořadu.",
+          "affiliationRole": "Náměstek ředitele a zástupce NÚKIB",
+          "professionalSource": {
+            "label": "Profesní role v době vydání",
+            "url": "https://nukib.gov.cz/cs/o-nukib/vedeni-uradu/"
+          },
+          "economic": "Smrčka vysvětluje přípravu výměny šifrování v úřadech a podnicích. Z rozhovoru nevyplývá rozhodování o zdanění, veřejných výdajích nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Martin Smrčka",
+            "date": "2026-12-03",
+            "quote": "Naše doporučení zní nepanikařit a s přechodem na postkvantovou kryptografii neotálet.",
+            "locator": "Odpověď k doporučením NÚKIB",
+            "url": "https://www.irozhlas.cz/veda-technologie/technologie/smrcka-urychleny-prechod-na-postkvantove-sifrovani-znamena-nejpozdeji-do-roku_2612032101_vsn"
+          },
+          "cultural": "Příspěvek představuje technické doporučení k ochraně dat a obnově šifrování. Rozhovor neřeší změnu práv uživatelů, dohled nad nimi ani právní pravidla pro přístup k jejich datům.",
+          "culturalEvidence": {
+            "author": "Martin Smrčka",
+            "date": "2026-12-03",
+            "quote": "Běžný uživatel si toho ani nevšimne při běžném provozu.",
+            "locator": "Odpověď k dopadu na běžného uživatele",
+            "url": "https://www.irozhlas.cz/veda-technologie/technologie/smrcka-urychleny-prechod-na-postkvantove-sifrovani-znamena-nejpozdeji-do-roku_2612032101_vsn"
+          }
+        }
+      ]
+    },
+    {
+      "id": "martin-mejstrik-politolog",
+      "name": "Martin Mejstřík",
+      "description": "Politolog působící na Katedře evropských studií Institutu mezinárodních studií FSV UK. Zabývá se politikou jihoevropských zemí.",
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí.",
+        "url": "https://ims.fsv.cuni.cz/contacts/institute-members/64628807",
+        "label": "Oficiální profesní údaje"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-03",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Odpolední publicistika s tématem povolebního vyjednávání ve Španělsku",
+          "url": "https://radiozurnal.rozhlas.cz/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni-vyjednavani-ve-9660866",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni",
+          "institution": "fsv-uk",
+          "roleNote": "Radiožurnál hosta výslovně identifikuje podle pracoviště na FSV UK. Zastupování fakulty nedokládá. Santiago Abascal je zobrazen a jmenován v souvislosti se stranou Vox, mezi hosty uveden není.",
+          "affiliationRole": "Politolog na Institutu mezinárodních studií FSV UK",
+          "professionalSource": {
+            "label": "Profesní role v době vydání",
+            "url": "https://ims.fsv.cuni.cz/contacts/institute-members/64628807"
+          },
+          "workplace": "Katedra evropských studií, Institut mezinárodních studií FSV UK",
+          "economic": "Anotace zmiňuje povolební vyjednávání. Bez Mejstříkových odpovědí nelze určit, zda probíral ekonomické návrhy stran.",
+          "economicEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-12-03",
+            "quote": "si mezi evropskými krajně pravicovými stranami stojí španělský Vox",
+            "locator": "Anotace odpoledního vydání",
+            "url": "https://radiozurnal.rozhlas.cz/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni-vyjednavani-ve-9660866"
+          },
+          "cultural": "Samotná zmínka o Voxu nedokládá, která témata osobních práv v odpovědi zazněla a zda Mejstřík vyjádřil stanovisko.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-12-03",
+            "quote": "politolog z Institutu mezinárodních studií",
+            "locator": "Seznam hostů",
+            "url": "https://radiozurnal.rozhlas.cz/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni-vyjednavani-ve-9660866"
+          }
+        }
+      ]
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "mikulas-minar",
+      "appearances": [
+        {
+          "date": "2026-12-03",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Pozvání vlády k veřejné debatě Dialog 4:36",
+          "url": "https://radiozurnal.rozhlas.cz/debata-milionu-chvilek-pro-demokracii-komunikace-vlady-s-verejnosti-rostouci-9660747",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/debata-milionu-chvilek-pro-demokracii-komunikace-vlady-s",
+          "institution": "milion-chvilek",
+          "roleNote": "ČRo uvádí Mináře jako předsedu spolku. V rozhovoru popisuje pozvání a další kroky jménem organizátorů. Věra Štechrová byla moderátorkou a spoluautorkou podrobného textu.",
+          "affiliationRole": "Předseda a zástupce spolku",
+          "professionalSource": {
+            "label": "Profesní role v době vydání",
+            "url": "https://milionchvilek.cz/clanek/dialog-4-36"
+          },
+          "economic": "Jednání o státním rozpočtu Minář zmiňuje kvůli kolizi termínů. V příspěvku neobhajuje změnu daní, výdajů ani přerozdělování.",
+          "economicEvidence": {
+            "author": "Mikuláš Minář",
+            "date": "2026-12-03",
+            "quote": "bude hlasování o rozpočtu",
+            "locator": "Odpověď k termínu debaty",
+            "url": "https://www.irozhlas.cz/zpravy-domov/usporadame-dalsi-svandovo-divadlo-rika-minar-nacher-kdyz-budu-mit-prostor-a-cas_2612031806_aru"
+          },
+          "cultural": "Minář za spolek vyzývá vládu k veřejnému dialogu a nabízí, aby sama zvolila formát. K účasti na veřejném rozhodování se vztahuje platný kulturní posudek spolku.",
+          "culturalEvidence": {
+            "author": "Mikuláš Minář",
+            "date": "2026-12-03",
+            "quote": "o navázání toho kontaktu",
+            "locator": "Odpověď k reakci vlády na pozvání",
+            "url": "https://www.irozhlas.cz/zpravy-domov/usporadame-dalsi-svandovo-divadlo-rika-minar-nacher-kdyz-budu-mit-prostor-a-cas_2612031806_aru"
+          }
+        }
+      ]
+    },
+    {
+      "id": "patrik-nacher",
+      "appearances": [
+        {
+          "date": "2026-12-03",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Parlamentní dialog a reakce vlády na pozvání Milionu chvilek",
+          "url": "https://radiozurnal.rozhlas.cz/debata-milionu-chvilek-pro-demokracii-komunikace-vlady-s-verejnosti-rostouci-9660747",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/debata-milionu-chvilek-pro-demokracii-komunikace-vlady-s",
+          "institution": "ano",
+          "roleNote": "ČRo uvádí Nachera jako místopředsedu Sněmovny z ANO a dává mu prostor reagovat za vládní stranu. Rozhovor jej cituje odděleně od Mináře. Andrej Babiš je v této části zmíněn.",
+          "affiliationRole": "Místopředseda Sněmovny za hnutí ANO",
+          "professionalSource": {
+            "label": "Profesní role v době vydání",
+            "url": "https://www.psp.cz/sqw/detail.sqw?id=6487&o=10&s=1"
+          },
+          "economic": "Jednání o rozpočtu slouží Nacherovi jako vysvětlení, proč se vládní politici debaty nezúčastnili. Vystoupení neřeší obsah rozpočtu ani změnu státního přerozdělování.",
+          "economicEvidence": {
+            "author": "Patrik Nacher",
+            "date": "2026-12-03",
+            "quote": "ten termín byl jasný skutečně od září",
+            "locator": "Odpověď k datu debaty",
+            "url": "https://www.irozhlas.cz/zpravy-domov/usporadame-dalsi-svandovo-divadlo-rika-minar-nacher-kdyz-budu-mit-prostor-a-cas_2612031806_aru"
+          },
+          "cultural": "Nacher popisuje, jak má vláda jednat s opozicí i veřejností. Vyjadřuje se k občanské účasti, ale nerozpracovává změnu práv nebo pravidel veřejné diskuse, která by sama umožnila doložit číselné skóre.",
+          "culturalEvidence": {
+            "author": "Patrik Nacher",
+            "date": "2026-12-03",
+            "quote": "vede dialog v parlamentu s opozicí",
+            "locator": "Odpověď k otázce na dialog s občanskou společností",
+            "url": "https://www.irozhlas.cz/zpravy-domov/usporadame-dalsi-svandovo-divadlo-rika-minar-nacher-kdyz-budu-mit-prostor-a-cas_2612031806_aru"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "sovak-cr",
+      "name": "Sdružení oboru vodovodů a kanalizací ČR",
+      "kind": "Oborový spolek",
+      "description": "Profesní sdružení vlastníků a provozovatelů vodovodů a kanalizací. Připravuje odborná stanoviska a školení.",
+      "about": "https://www.sovak.cz/",
+      "finding": "Vilém Žák je ředitelem a členem představenstva. Na semináři sdružení 1. prosince 2026 uvedl tvorbu cen do souvislosti s regulací provozu vodovodů a kanalizací.",
+      "publication": "https://www.sovak.cz/seminar-sovak-cr-priblizil-pravidla-cenove-regulace-pripravu-kalkulaci-vodneho-stocneho-na-rok-2027",
+      "example": {
+        "date": "2026-12-03",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "url": "https://radiozurnal.rozhlas.cz/debata-milionu-chvilek-pro-demokracii-komunikace-vlady-s-verejnosti-rostouci-9660747",
+        "topic": "Ceny vodného a stočného"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-03",
+          "reason": "Sdružení se věnuje cenové regulaci odvětví. Seminář nedokládá vlastní návrh sdružení na změnu celkové daňové zátěže, výdajů či přerozdělování.",
+          "document": "Seminář SOVAK ČR o cenové regulaci",
+          "url": "https://www.sovak.cz/seminar-sovak-cr-priblizil-pravidla-cenove-regulace-pripravu-kalkulaci-vodneho-stocneho-na-rok-2027"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-03",
+          "reason": "Vysílání o cenách vody nedokládá postoj sdružení k občanským právům ani změně pravidel osobního života.",
+          "document": "Rozhovor s Vilémem Žákem",
+          "url": "https://www.irozhlas.cz/zpravy-domov/vodne-a-stocne-zdrazi-zvyseni-cen-energii-se-promita-i-do-ceny-pitne-vody-rika_2612031228_elv"
+        }
+      ],
+      "logoRules": "https://www.sovak.cz/logo"
+    },
+    {
+      "id": "gopala",
+      "name": "GOPALA o.p.s.",
+      "kind": "Obecně prospěšná společnost",
+      "description": "Organizace poskytuje odborné sociální, dluhové a právní poradenství, mimo jiné v Karlovarském kraji.",
+      "about": "https://www.gopala-ops.cz/odborne-socialni-poradenstvi/",
+      "finding": "Kontakty poradny dokládají, že Jana Boudníková Ďurišová se specializuje mimo jiné na sociální dávky.",
+      "publication": "https://www.gopala-ops.cz/kontakty/",
+      "example": {
+        "date": "2026-12-03",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "url": "https://radiozurnal.rozhlas.cz/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni-vyjednavani-ve-9660866",
+        "topic": "Praktické potíže spojené se sociální dávkou"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-03",
+          "reason": "Poradenství pomáhá s dávkami. Samotný popis služby nedokládá, že GOPALA navrhuje změnu celkového přerozdělování.",
+          "document": "Popis odborného sociálního poradenství",
+          "url": "https://www.gopala-ops.cz/odborne-socialni-poradenstvi/"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-03",
+          "reason": "Anotace uvádí pracovnici mezi hosty. Neobsahuje tvrzení jménem GOPALA o právní ochraně žadatelů o dávky.",
+          "document": "Seznam hostů ČRo",
+          "url": "https://radiozurnal.rozhlas.cz/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni-vyjednavani-ve-9660866"
+        }
+      ]
+    },
+    {
+      "id": "nukib",
+      "name": "Národní úřad pro kybernetickou a informační bezpečnost",
+      "kind": "Státní úřad",
+      "description": "Ústřední správní úřad odpovědný za kybernetickou a informační bezpečnost.",
+      "about": "https://nukib.gov.cz/cs/o-nukib/",
+      "finding": "Náměstek Martin Smrčka v odpoledním vydání vysvětluje doporučení úřadu k přechodu na postkvantovou kryptografii.",
+      "publication": "https://www.irozhlas.cz/veda-technologie/technologie/smrcka-urychleny-prechod-na-postkvantove-sifrovani-znamena-nejpozdeji-do-roku_2612032101_vsn",
+      "example": {
+        "date": "2026-12-03",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "url": "https://radiozurnal.rozhlas.cz/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni-vyjednavani-ve-9660866",
+        "topic": "Technické doporučení k obnově šifrování"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-03",
+          "reason": "Smrčka vysvětluje přípravu výměny šifrování v úřadech a podnicích. Z rozhovoru nevyplývá rozhodování o zdanění, veřejných výdajích nebo přerozdělování.",
+          "document": "Vystoupení náměstka NÚKIB",
+          "url": "https://www.irozhlas.cz/veda-technologie/technologie/smrcka-urychleny-prechod-na-postkvantove-sifrovani-znamena-nejpozdeji-do-roku_2612032101_vsn"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-03",
+          "reason": "Příspěvek představuje technické doporučení k ochraně dat a obnově šifrování. Rozhovor neřeší změnu práv uživatelů, dohled nad nimi ani právní pravidla pro přístup k jejich datům.",
+          "document": "Vystoupení náměstka NÚKIB",
+          "url": "https://www.irozhlas.cz/veda-technologie/technologie/smrcka-urychleny-prechod-na-postkvantove-sifrovani-znamena-nejpozdeji-do-roku_2612032101_vsn"
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://radiozurnal.rozhlas.cz/debata-milionu-chvilek-pro-demokracii-komunikace-vlady-s-verejnosti-rostouci-9660747": {
+      "presenter": "Věra Štechrová",
+      "presenterSource": "https://radiozurnal.rozhlas.cz/debata-milionu-chvilek-pro-demokracii-komunikace-vlady-s-verejnosti-rostouci-9660747",
+      "byline": [
+        "Věra Štechrová"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/debata-milionu-chvilek-pro-demokracii-komunikace-vlady-s-verejnosti-rostouci-9660747",
+      "guests": [
+        "Mikuláš Minář",
+        "Patrik Nacher",
+        "Vilém Žák"
+      ],
+      "creditSource": "https://radiozurnal.rozhlas.cz/debata-milionu-chvilek-pro-demokracii-komunikace-vlady-s-verejnosti-rostouci-9660747",
+      "simulcast": {
+        "station": "Radiožurnál",
+        "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/03/radiozurnal.json",
+        "slotId": 21458430,
+        "policy": "https://rada.rozhlas.cz/sites/default/files/documents/99e376b3a2b84d1c2fa0e51d8b74ad87.pdf#page=151"
+      }
+    },
+    "https://radiozurnal.rozhlas.cz/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni-vyjednavani-ve-9660866": {
+      "presenter": "Věra Štechrová",
+      "presenterSource": "https://radiozurnal.rozhlas.cz/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni-vyjednavani-ve-9660866",
+      "byline": [
+        "Věra Štechrová"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni-vyjednavani-ve-9660866",
+      "guests": [
+        "Jana Boudníková Ďurišová",
+        "Martin Smrčka",
+        "Martin Mejstřík"
+      ],
+      "creditSource": "https://radiozurnal.rozhlas.cz/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni-vyjednavani-ve-9660866",
+      "simulcast": {
+        "station": "Radiožurnál",
+        "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/03/radiozurnal.json",
+        "slotId": 21458475,
+        "policy": "https://rada.rozhlas.cz/sites/default/files/documents/99e376b3a2b84d1c2fa0e51d8b74ad87.pdf#page=151"
+      }
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/debata-milionu-chvilek-pro-demokracii-komunikace-vlady-s",
+      "date": "2026-12-03",
+      "person": "Mikuláš Minář",
+      "subject": "mikulas-minar",
+      "capacity": "institution",
+      "organization": "Milion chvilek pro demokracii",
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/debata-milionu-chvilek-pro-demokracii-komunikace-vlady-s-verejnosti-rostouci-9660747",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/usporadame-dalsi-svandovo-divadlo-rika-minar-nacher-kdyz-budu-mit-prostor-a-cas_2612031806_aru",
+      "quote": "bude hlasování o rozpočtu",
+      "reason": "Jednání o státním rozpočtu Minář zmiňuje kvůli kolizi termínů. V příspěvku neobhajuje změnu daní, výdajů ani přerozdělování.",
+      "author": "Mikuláš Minář",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "6b845a8",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/debata-milionu-chvilek-pro-demokracii-komunikace-vlady-s",
+      "date": "2026-12-03",
+      "person": "Mikuláš Minář",
+      "subject": "mikulas-minar",
+      "capacity": "institution",
+      "organization": "Milion chvilek pro demokracii",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "milion-chvilek-cultural-2026",
+      "source": "https://radiozurnal.rozhlas.cz/debata-milionu-chvilek-pro-demokracii-komunikace-vlady-s-verejnosti-rostouci-9660747",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/usporadame-dalsi-svandovo-divadlo-rika-minar-nacher-kdyz-budu-mit-prostor-a-cas_2612031806_aru",
+      "quote": "o navázání toho kontaktu",
+      "reason": "Minář za spolek vyzývá vládu k veřejnému dialogu a nabízí, aby sama zvolila formát. K účasti na veřejném rozhodování se vztahuje platný kulturní posudek spolku.",
+      "author": "Mikuláš Minář",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "6b845a8",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/debata-milionu-chvilek-pro-demokracii-komunikace-vlady-s",
+      "date": "2026-12-03",
+      "person": "Patrik Nacher",
+      "subject": "patrik-nacher",
+      "capacity": "politician",
+      "organization": "ANO",
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/debata-milionu-chvilek-pro-demokracii-komunikace-vlady-s-verejnosti-rostouci-9660747",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/usporadame-dalsi-svandovo-divadlo-rika-minar-nacher-kdyz-budu-mit-prostor-a-cas_2612031806_aru",
+      "quote": "ten termín byl jasný skutečně od září",
+      "reason": "Jednání o rozpočtu slouží Nacherovi jako vysvětlení, proč se vládní politici debaty nezúčastnili. Vystoupení neřeší obsah rozpočtu ani změnu státního přerozdělování.",
+      "author": "Patrik Nacher",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "6b845a8",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/debata-milionu-chvilek-pro-demokracii-komunikace-vlady-s",
+      "date": "2026-12-03",
+      "person": "Patrik Nacher",
+      "subject": "patrik-nacher",
+      "capacity": "politician",
+      "organization": "ANO",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/debata-milionu-chvilek-pro-demokracii-komunikace-vlady-s-verejnosti-rostouci-9660747",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/usporadame-dalsi-svandovo-divadlo-rika-minar-nacher-kdyz-budu-mit-prostor-a-cas_2612031806_aru",
+      "quote": "vede dialog v parlamentu s opozicí",
+      "reason": "Nacher popisuje, jak má vláda jednat s opozicí i veřejností. Vyjadřuje se k občanské účasti, ale nerozpracovává změnu práv nebo pravidel veřejné diskuse, která by sama umožnila doložit číselné skóre.",
+      "author": "Patrik Nacher",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "6b845a8",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/debata-milionu-chvilek-pro-demokracii-komunikace-vlady-s",
+      "date": "2026-12-03",
+      "person": "Vilém Žák",
+      "subject": "vilem-zak",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/debata-milionu-chvilek-pro-demokracii-komunikace-vlady-s-verejnosti-rostouci-9660747",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/vodne-a-stocne-zdrazi-zvyseni-cen-energii-se-promita-i-do-ceny-pitne-vody-rika_2612031228_elv",
+      "quote": "zatím se to tam nepromítá",
+      "reason": "V rozhovoru vysvětluje dopad navržené změny poplatku za odběr podzemní vody. Rozhovor dokládá relevanci veřejného poplatku, jeho odpověď však neříká, jak má stát jako celek vybírat nebo přerozdělovat peníze.",
+      "author": "Vilém Žák",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "6b845a8",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/debata-milionu-chvilek-pro-demokracii-komunikace-vlady-s",
+      "date": "2026-12-03",
+      "person": "Vilém Žák",
+      "subject": "vilem-zak",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/debata-milionu-chvilek-pro-demokracii-komunikace-vlady-s-verejnosti-rostouci-9660747",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/vodne-a-stocne-zdrazi-zvyseni-cen-energii-se-promita-i-do-ceny-pitne-vody-rika_2612031228_elv",
+      "quote": "výroba pitné vody a čištění odpadních vod jsou procesy, které jsou energeticky velmi náročné",
+      "reason": "Vilém Žák vysvětluje tvorbu cen a náklady vodáren. Rozhovor se nedotýká změn osobních svobod, práv ani společenských pravidel.",
+      "author": "Vilém Žák",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "6b845a8",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni",
+      "date": "2026-12-03",
+      "person": "Jana Boudníková Ďurišová",
+      "subject": "jana-boudnikova-durisova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni-vyjednavani-ve-9660866",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni-vyjednavani-ve-9660866",
+      "quote": "největší nedostatky nové superdávky",
+      "reason": "Téma dávky je ekonomicky relevantní. Chybí však přímý textový doklad o rozsahu a konkrétním obsahu jejího příspěvku.",
+      "author": "Věra Štechrová (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "6b845a8",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni",
+      "date": "2026-12-03",
+      "person": "Jana Boudníková Ďurišová",
+      "subject": "jana-boudnikova-durisova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni-vyjednavani-ve-9660866",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni-vyjednavani-ve-9660866",
+      "quote": "Jana Boudníková Ďurišová z organizace Gopala",
+      "reason": "Anotace neuvádí, zda se poradkyně věnovala také právům žadatelů. Pro tuto osu chybí její vlastní výrok.",
+      "author": "Věra Štechrová (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "6b845a8",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni",
+      "date": "2026-12-03",
+      "person": "Martin Smrčka",
+      "subject": "martin-smrcka",
+      "capacity": "institution",
+      "organization": "Národní úřad pro kybernetickou a informační bezpečnost",
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni-vyjednavani-ve-9660866",
+      "scopeSource": "https://www.irozhlas.cz/veda-technologie/technologie/smrcka-urychleny-prechod-na-postkvantove-sifrovani-znamena-nejpozdeji-do-roku_2612032101_vsn",
+      "quote": "Naše doporučení zní nepanikařit a s přechodem na postkvantovou kryptografii neotálet.",
+      "reason": "Smrčka vysvětluje přípravu výměny šifrování v úřadech a podnicích. Z rozhovoru nevyplývá rozhodování o zdanění, veřejných výdajích nebo přerozdělování.",
+      "author": "Martin Smrčka",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "6b845a8",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni",
+      "date": "2026-12-03",
+      "person": "Martin Smrčka",
+      "subject": "martin-smrcka",
+      "capacity": "institution",
+      "organization": "Národní úřad pro kybernetickou a informační bezpečnost",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni-vyjednavani-ve-9660866",
+      "scopeSource": "https://www.irozhlas.cz/veda-technologie/technologie/smrcka-urychleny-prechod-na-postkvantove-sifrovani-znamena-nejpozdeji-do-roku_2612032101_vsn",
+      "quote": "Běžný uživatel si toho ani nevšimne při běžném provozu.",
+      "reason": "Příspěvek představuje technické doporučení k ochraně dat a obnově šifrování. Rozhovor neřeší změnu práv uživatelů, dohled nad nimi ani právní pravidla pro přístup k jejich datům.",
+      "author": "Martin Smrčka",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "6b845a8",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni",
+      "date": "2026-12-03",
+      "person": "Martin Mejstřík",
+      "subject": "martin-mejstrik-politolog",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni-vyjednavani-ve-9660866",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni-vyjednavani-ve-9660866",
+      "quote": "si mezi evropskými krajně pravicovými stranami stojí španělský Vox",
+      "reason": "Anotace zmiňuje povolební vyjednávání. Bez Mejstříkových odpovědí nelze určit, zda probíral ekonomické návrhy stran.",
+      "author": "Věra Štechrová (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "6b845a8",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni",
+      "date": "2026-12-03",
+      "person": "Martin Mejstřík",
+      "subject": "martin-mejstrik-politolog",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni-vyjednavani-ve-9660866",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni-vyjednavani-ve-9660866",
+      "quote": "politolog z Institutu mezinárodních studií",
+      "reason": "Samotná zmínka o Voxu nedokládá, která témata osobních práv v odpovědi zazněla a zda Mejstřík vyjádřil stanovisko.",
+      "author": "Věra Štechrová (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "6b845a8",
+      "origin": "automated"
+    }
+  ]
+}

@@ -103,14 +103,16 @@ class PublicVerificationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Invalid unmatched text review edition"):
             verify(data)
 
-    def test_shared_news_editions_publish_distinct_guests_and_apply_the_institutional_score(self):
+    def test_shared_news_editions_publish_distinct_guests_and_apply_institutional_scores(self):
         data = edition("observed", end=date(2026, 12, 4))
-        editions = {slot["id"]: ep for ep in data["broadcasts"] for slot in ep["slots"]
-                    if slot["id"] in (21440989, 21441023)}
         by_slot = {
+            21440876: {"Mikuláš Minář", "Patrik Nacher", "Vilém Žák"},
+            21440910: {"Jana Boudníková Ďurišová", "Martin Smrčka", "Martin Mejstřík"},
             21440989: {"Štěpán Kochánek", "Lukáš Jelínek", "Dalibor Roháč"},
             21441023: {"Magda Faltová", "Libor Juha", "Pavel Ryjáček"},
         }
+        editions = {slot["id"]: ep for ep in data["broadcasts"] for slot in ep["slots"]
+                    if slot["id"] in by_slot}
         bundle = data["textReviews"]
         for slot, people in by_slot.items():
             episode = editions[slot]
@@ -126,6 +128,12 @@ class PublicVerificationTests(unittest.TestCase):
         applications = [d for d in bundle["decisions"] if d.get("assessment") == review_id]
         self.assertEqual({(d["person"], d["date"], d["capacity"]) for d in applications}, {
             ("Magda Faltová", "2026-11-30", "institution"), ("Magda Faltová", "2026-12-04", "institution")})
+        poledni = editions[21440876]["source"]
+        decisions = {d["person"]: d for d in bundle["decisions"]
+                     if d["recording"] == poledni and d["axis"] == "cultural"}
+        self.assertEqual(decisions["Mikuláš Minář"]["assessment"], "milion-chvilek-cultural-2026")
+        self.assertEqual(decisions["Patrik Nacher"]["status"], "relevant")
+        self.assertIsNone(decisions["Patrik Nacher"]["assessment"])
         self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
 
     def test_matched_documentary_repeats_keep_text_decisions_without_guest_weight(self):

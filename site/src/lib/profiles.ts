@@ -87,7 +87,7 @@ export const guests = data.mode === "observed" && !namedRelease
         const excerpt = clip?.show === appearance.show && clip.date === appearance.date ? clip : undefined;
         const excerptBlock = excerpt && guestExcerptBlock(excerpt, appearance.excerptSlotId);
         return {...appearance, slots: appearanceSlots(appearance), programmeCandidates: appearanceCandidates(appearance), excerpt, excerptBlock};
-      })
+      }).sort((a, b) => b.date.localeCompare(a.date))
     }))
   : [];
 
