@@ -108,8 +108,9 @@ def station_credits(data, lower, upper):
         episode, people = identities.pop()
         owner = min(claims, key=lambda a: (records["airing"][a]["kind"] != "first", a))
         apps = records["episode"][episode]["appearances"]
-        # METHODOLOGY.md: a sole guest receives the whole interview. No presenter is a divisor.
-        speakers = {p for p in people if "presenter" not in apps[p]["roles"]}
+        presenters = {p for p in people if "presenter" in apps[p]["roles"]
+                      and not any(role in apps[p]["roles"] for role in ("guest", "commentator"))}
+        speakers = people - presenters
         for person in people:
             divisor = len(speakers) if person in speakers else 1
             amount = Fraction(right - left, divisor)

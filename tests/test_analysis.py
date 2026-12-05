@@ -116,6 +116,20 @@ class EditorialIntegration(unittest.TestCase):
         self.assertEqual(replay[air["id"], "a"]["seconds"], 1500)
         self.assertEqual(replay[air["id"], "a"]["estimated"], 0)
 
+        # When both participants have an external role, they share the segment.
+        episode = deepcopy(self.pack["episode"][0])
+        episode["revision"] = 2
+        episode["appearances"]["m"]["roles"] = ["presenter", "commentator"]
+        air["revision"] = 3
+        air["segments"] = air["segments"][:1]
+        import_pack(self.db, {"mode": "demo", "episode": [episode], "airing": [air]})
+        guests = window_rows(self.rows(), lower, upper, ("guest", "commentator"))
+        expected = {"a": (750, 750), "m": (750, 750)}
+        self.assertEqual({r["person"]: (r["seconds"], r["estimated"]) for r in guests if r["seconds"]}, expected)
+        replay = station_credits({"station": "cro-plus", "records": catalog(self.db)}, lower, upper)
+        self.assertEqual({p: (replay[air["id"], p]["seconds"], replay[air["id"], p]["estimated"])
+                          for p in expected}, expected)
+
     def test_overlap_with_another_episode_with_unknown_participants(self):
         first = self.pack["airing"][0]
         episode = dict(self.pack["episode"][0], id="other-episode", appearances={})

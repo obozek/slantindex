@@ -51,9 +51,11 @@ def allocate(air, ep):
         if not active or any(not s["complete"] for s in active):
             continue
         people = {p for s in active for p in s["people"]}
-        # Roles are per episode. A presenter who also has a staff role elsewhere in the
-        # episode still presents here and must not divide a guest's interview time.
-        speakers = {p for p in people if "presenter" not in ep["appearances"][p]["roles"]}
+        # A presenting credit with only staff roles does not divide the external guests' share.
+        # Preserve a documented guest or external commentator role on the same appearance.
+        speakers = {p for p in people
+                    if set(ep["appearances"][p]["roles"]) - {"presenter", "staff"}
+                    or "presenter" not in ep["appearances"][p]["roles"]}
         for p in sorted(people):
             share = len(speakers) if p in speakers else 1
             estimated = share > 1 or any(s["estimated"] for s in active if p in s["people"])
