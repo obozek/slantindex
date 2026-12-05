@@ -3,6 +3,7 @@ import {data, number, dateText, timeText, axes, axisName, ends, signed, name, en
 import {anchor, organizations as broadcastOrgs, slotCount} from "../lib/broadcasts";
 import {pragueDay} from "../lib/days";
 import {institutionRows} from "../lib/institutions";
+import {relevanceLabels} from "../lib/reviews";
 import Layout from "./Layout.astro";
 import Dial from "./Dial.astro";
 import Distribution from "./Distribution.astro";
@@ -136,7 +137,7 @@ const examples = data.institutions.map(profile => profile.example)
 {audit.approved[axis].scoredMinutes === 0 && <p>V každém pásmu od −2 do +2 je 0 schválených minut. Bez skóre zůstává {number(summary.axes[axis].time.eligible/60)} minut. <a href="/minuty/">Vysílání a zdroje ↗</a></p>}
 {audit.decisions?.filter(d=>d.axis===axis).map(d=><p>{d.person} · <a href={d.source}>{dateText(d.date)}</a>
   {d.premiereSlot !== undefined && <> · <a href={"/den/"+d.date+"/#termin-"+d.premiereSlot}>Premiéra v programu</a></>}
-  {" · "}{d.assessment ? <><a href={"/posudek/"+d.assessment+"/"}>Posudek</a>{d.creditMethod === "equal-share" && <> · odhad rovným dílem mezi {d.participantCount} hosty</>}</> : <>{d.status === "awaiting" ? "Relevance neověřena" : "Mimo rozsah osy"} · {d.reason} <q>{d.quote}</q> {d.scopeSource && <a href={d.scopeSource}>Vymezení tématu v programu</a>}</>}</p>)}
+  {" · "}{d.assessment ? <><a href={"/posudek/"+d.assessment+"/"}>Posudek</a>{d.creditMethod === "equal-share" && <> · odhad rovným dílem mezi {d.participantCount} hosty</>}</> : <>{relevanceLabels[d.status]} · {d.reason} <q>{d.quote}</q> {d.scopeSource && <a href={d.scopeSource}>Vymezení tématu v programu</a>}</>}</p>)}
 <dl class="facts"><dt>Minuty se schváleným skóre</dt><dd>{number(audit.approved[axis].scoredMinutes)} min</dd>
 <dt>Minuty po případném schválení všech současných návrhů</dt><dd>{number(audit.includingProposals[axis].scoredMinutes)} min</dd>
 <dt>Do hranice 60 % by potom zbývalo</dt><dd>{number(audit.includingProposals[axis].missingMinutes)} min</dd></dl>

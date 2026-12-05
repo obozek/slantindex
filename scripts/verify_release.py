@@ -318,6 +318,10 @@ def verify_sample(data, slots, lower, upper):
                     reviewed_missing["awaiting"] += Fraction(str(term["minutes"])) * 60 / divisor
                     continue
                 check(decision["status"], "relevant", "contribution relevance")
+                weight = Fraction(str(term["minutes"])) * 60 / divisor
+                if decision["assessment"] is None:
+                    reviewed_missing["insufficient"] += weight
+                    continue
                 review = audit["assessments"][decision["assessment"]]
                 represented = (decision["capacity"] in ("politician", "institution")
                                and review["organization"] == decision["organization"]
@@ -329,7 +333,6 @@ def verify_sample(data, slots, lower, upper):
                         and review["axis"] == axis and (represented or personal)
                         and review["since"] <= ep["date"] and (not review["until"] or ep["date"] < review["until"])):
                     raise ValueError("Inapplicable assessment owner")
-                weight = Fraction(str(term["minutes"])) * 60 / divisor
                 if review["status"] == "scored":
                     bins[str(review["score"])] += weight
                     if slot == premiere:
@@ -589,6 +592,8 @@ def verify_text_reviews(data):
             check(assessment, None, "unscored text review assessment")
             continue
         check(decision["status"], "relevant", "text review status")
+        if "assessment" in decision and assessment is None:
+            continue
         if assessment not in assessments:
             raise ValueError("Missing linked text assessment")
         referenced.add(assessment)

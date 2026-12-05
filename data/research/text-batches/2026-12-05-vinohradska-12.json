@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-05",
+  "guestProfiles": [
+    {
+      "id": "michaela-rysava",
+      "name": "Michaela Ryšavá",
+      "description": "Novinářka, zástupkyně šéfredaktora a vedoucí domácího oddělení Hospodářských novin.",
+      "portraitNote": {
+        "text": "Hospodářské noviny zveřejňují její portrét. Oprávnění k převzetí fotografie chybí.",
+        "url": "https://hn.cz/autori/michaela-rysava-19617760",
+        "label": "Autorský profil a portrét v HN"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-01",
+          "show": "Vinohradská 12",
+          "topic": "Pravidla školního stravování a náklady jídelen",
+          "url": "https://www.irozhlas.cz/zpravy-domov/vrchni-uzenar-vs-progresivisticke-zlo-jak-vznikla-bramboracka-s-jidelnami-a-kdo_2612010600_jkd",
+          "archiveUrl": "https://www.mujrozhlas.cz/vinohradska-12/vrchni-uzenar-vs-progresivisticke-zlo-jak-vznikla-bramboracka-s-jidelnami-kdo-v-ni",
+          "institution": "hospodarske-noviny",
+          "workplace": "Hospodářské noviny",
+          "roleNote": "ČRo uvádí Ryšavou jako novinářku, která téma sleduje pro HN. Zastoupení redakce jako instituce není doloženo. Matěj Skalický vede rozhovor a je podepsaný pod článkem. Boris Šťastný, Renáta Černá a Martina Bulánková jsou v textu citováni z jiných pořadů.",
+          "professionalSource": {
+            "label": "Hospodářské noviny – autorský profil",
+            "url": "https://hn.cz/autori/michaela-rysava-19617760"
+          },
+          "economic": "Rozhovor řeší veřejné financování jedné služby a úspory v jídelnách. Text nedokládá změnu celkové daňové zátěže ani přerozdělování.",
+          "economicEvidence": {
+            "author": "Michaela Ryšavá",
+            "date": "2026-12-01",
+            "locator": "Část rozhovoru o nákladech před oddílem Jak do toho promlouvá byznys?",
+            "quote": "ochrana jídelen před tím, aby byly pod tlakem finančních úspor",
+            "url": "https://www.irozhlas.cz/zpravy-domov/vrchni-uzenar-vs-progresivisticke-zlo-jak-vznikla-bramboracka-s-jidelnami-a-kdo_2612010600_jkd"
+          },
+          "cultural": "Rozhovor řeší hranici mezi volbou rodičů a závaznými pravidly pro školní stravu. Vyjádření k výživovým standardům v tomto sporu nedokládá spolehlivé zařazení na kulturní ose.",
+          "culturalEvidence": {
+            "author": "Michaela Ryšavá",
+            "date": "2026-12-01",
+            "locator": "Odpověď na otázku, kdo má rozhodovat o stravě dětí",
+            "quote": "rodinu musíme také vidět jako klíčový prvek",
+            "url": "https://www.irozhlas.cz/zpravy-domov/vrchni-uzenar-vs-progresivisticke-zlo-jak-vznikla-bramboracka-s-jidelnami-a-kdo_2612010600_jkd"
+          }
+        }
+      ]
+    },
+    {
+      "id": "traian-urban",
+      "name": "Traian Urban",
+      "description": "Hispanista působící na Metropolitní univerzitě Praha. V ČRo komentoval španělské volby, programy stran i možnosti jejich spolupráce.",
+      "portraitNote": {
+        "text": "Ověřený portrét s doloženým oprávněním k převzetí chybí."
+      },
+      "appearances": [
+        {
+          "date": "2026-12-02",
+          "show": "Vinohradská 12",
+          "topic": "Španělské volby, ekonomické programy a migrační politika",
+          "url": "https://www.irozhlas.cz/zpravy-svet/mene-statu-a-migrantu-vetsi-vazba-s-usa-hispanista-popisuje-jak-moc-doprava-se_2612020600_nob",
+          "archiveUrl": "https://www.mujrozhlas.cz/vinohradska-12/mene-statu-migrantu-vetsi-vazba-s-usa-hispanista-popisuje-jak-moc-doprava-se-ted",
+          "institution": "metropolitni-univerzita-praha",
+          "workplace": "Metropolitní univerzita Praha",
+          "roleNote": "Matěj Skalický vede rozhovor a je podepsaný pod článkem. ČRo uvedl Urbana jako hispanistu z MUP. Zastoupení MUP ani konkrétní katedry v rozhovoru nedokládá. Pedro Sánchez, Alberto Núñez Feijóo a Santiago Abascal jsou předmětem rozhovoru.",
+          "professionalSource": {
+            "label": "Metropolitní univerzita Praha – kurz USA a Latinská Amerika",
+            "url": "https://moodle.mup.cz/course/info.php?id=1119"
+          },
+          "economic": "Rozhovor zahrnuje veřejné dávky a ekonomické dopady migrace. Urban vysvětluje dopady a popisuje program Voxu. Text nedokládá, jakou změnu celkového přerozdělování by navrhoval on sám.",
+          "economicEvidence": {
+            "author": "Traian Urban",
+            "date": "2026-12-02",
+            "locator": "Odpověď na otázku o vztahu migrace a ekonomiky",
+            "quote": "vy jim platíte dávky, které stát umožňuje",
+            "url": "https://www.irozhlas.cz/zpravy-svet/mene-statu-a-migrantu-vetsi-vazba-s-usa-hispanista-popisuje-jak-moc-doprava-se_2612020600_nob"
+          },
+          "cultural": "Rozhovor se přímo týká práv menšin a migračních pravidel. Urban popisuje postoje politických stran a dopady migrace. Popis sám nedokládá, které konkrétní změny práv host prosazuje.",
+          "culturalEvidence": {
+            "author": "Traian Urban",
+            "date": "2026-12-02",
+            "locator": "Odpověď o ministerstvu rovnosti a postojích Voxu",
+            "quote": "Další téma jsou práva menšin",
+            "url": "https://www.irozhlas.cz/zpravy-svet/mene-statu-a-migrantu-vetsi-vazba-s-usa-hispanista-popisuje-jak-moc-doprava-se_2612020600_nob"
+          }
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://www.irozhlas.cz/zpravy-domov/vrchni-uzenar-vs-progresivisticke-zlo-jak-vznikla-bramboracka-s-jidelnami-a-kdo_2612010600_jkd": {
+      "guests": [
+        "Michaela Ryšavá"
+      ],
+      "presenters": [
+        "Matěj Skalický"
+      ],
+      "byline": [
+        "Matěj Skalický"
+      ],
+      "creditSource": "https://www.irozhlas.cz/zpravy-domov/vrchni-uzenar-vs-progresivisticke-zlo-jak-vznikla-bramboracka-s-jidelnami-a-kdo_2612010600_jkd"
+    },
+    "https://www.irozhlas.cz/zpravy-svet/mene-statu-a-migrantu-vetsi-vazba-s-usa-hispanista-popisuje-jak-moc-doprava-se_2612020600_nob": {
+      "guests": [
+        "Traian Urban"
+      ],
+      "presenters": [
+        "Matěj Skalický"
+      ],
+      "byline": [
+        "Matěj Skalický"
+      ],
+      "creditSource": "https://www.irozhlas.cz/zpravy-svet/mene-statu-a-migrantu-vetsi-vazba-s-usa-hispanista-popisuje-jak-moc-doprava-se_2612020600_nob"
+    }
+  },
+  "images": {
+    "hospodarske-noviny": {
+      "source": "https://commons.wikimedia.org/wiki/File:Hospod%C3%A1%C5%99sk%C3%A9-noviny-Logo.svg",
+      "credit": "Hospodářské noviny / Wikimedia Commons",
+      "license": "Public domain",
+      "image": "/profily/hospodarske-noviny.svg",
+      "original": true
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.irozhlas.cz/zpravy-domov/vrchni-uzenar-vs-progresivisticke-zlo-jak-vznikla-bramboracka-s-jidelnami-a-kdo_2612010600_jkd",
+      "date": "2026-12-01",
+      "person": "Michaela Ryšavá",
+      "subject": "michaela-rysava",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zpravy-domov/vrchni-uzenar-vs-progresivisticke-zlo-jak-vznikla-bramboracka-s-jidelnami-a-kdo_2612010600_jkd",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/01/plus.json",
+      "quote": "ochrana jídelen před tím, aby byly pod tlakem finančních úspor",
+      "reason": "Rozhovor řeší veřejné financování jedné služby a úspory v jídelnách. Text nedokládá změnu celkové daňové zátěže ani přerozdělování.",
+      "author": "Michaela Ryšavá",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "21856f8",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.irozhlas.cz/zpravy-domov/vrchni-uzenar-vs-progresivisticke-zlo-jak-vznikla-bramboracka-s-jidelnami-a-kdo_2612010600_jkd",
+      "date": "2026-12-01",
+      "person": "Michaela Ryšavá",
+      "subject": "michaela-rysava",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zpravy-domov/vrchni-uzenar-vs-progresivisticke-zlo-jak-vznikla-bramboracka-s-jidelnami-a-kdo_2612010600_jkd",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/01/plus.json",
+      "quote": "rodinu musíme také vidět jako klíčový prvek",
+      "reason": "Rozhovor řeší hranici mezi volbou rodičů a závaznými pravidly pro školní stravu. Vyjádření k výživovým standardům v tomto sporu nedokládá spolehlivé zařazení na kulturní ose.",
+      "author": "Michaela Ryšavá",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "21856f8",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.irozhlas.cz/zpravy-svet/mene-statu-a-migrantu-vetsi-vazba-s-usa-hispanista-popisuje-jak-moc-doprava-se_2612020600_nob",
+      "date": "2026-12-02",
+      "person": "Traian Urban",
+      "subject": "traian-urban",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zpravy-svet/mene-statu-a-migrantu-vetsi-vazba-s-usa-hispanista-popisuje-jak-moc-doprava-se_2612020600_nob",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/plus.json",
+      "quote": "vy jim platíte dávky, které stát umožňuje",
+      "reason": "Rozhovor zahrnuje veřejné dávky a ekonomické dopady migrace. Urban vysvětluje dopady a popisuje program Voxu. Text nedokládá, jakou změnu celkového přerozdělování by navrhoval on sám.",
+      "author": "Traian Urban",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "21856f8",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.irozhlas.cz/zpravy-svet/mene-statu-a-migrantu-vetsi-vazba-s-usa-hispanista-popisuje-jak-moc-doprava-se_2612020600_nob",
+      "date": "2026-12-02",
+      "person": "Traian Urban",
+      "subject": "traian-urban",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zpravy-svet/mene-statu-a-migrantu-vetsi-vazba-s-usa-hispanista-popisuje-jak-moc-doprava-se_2612020600_nob",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/plus.json",
+      "quote": "Další téma jsou práva menšin",
+      "reason": "Rozhovor se přímo týká práv menšin a migračních pravidel. Urban popisuje postoje politických stran a dopady migrace. Popis sám nedokládá, které konkrétní změny práv host prosazuje.",
+      "author": "Traian Urban",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "21856f8",
+      "origin": "automated"
+    }
+  ],
+  "institutions": [
+    {
+      "id": "hospodarske-noviny",
+      "name": "Hospodářské noviny",
+      "kind": "Deník",
+      "description": "Český zpravodajský deník vydavatelství Economia se zaměřením na ekonomiku, podnikání a veřejnou politiku.",
+      "about": "https://www.economia.cz/tistene/",
+      "finding": "ČRo v rozhovoru o školních jídelnách uvedl Hospodářské noviny jako pracoviště Michaely Ryšavé. Autorský profil HN dokládá její redakční funkci.",
+      "publication": "https://hn.cz/autori/michaela-rysava-19617760",
+      "logoRules": "https://www.economia.cz/loga-produktu-ke-stazeni/",
+      "example": {
+        "date": "2026-12-01",
+        "show": "Vinohradská 12",
+        "topic": "Pravidla školního stravování a náklady jídelen",
+        "url": "https://www.irozhlas.cz/zpravy-domov/vrchni-uzenar-vs-progresivisticke-zlo-jak-vznikla-bramboracka-s-jidelnami-a-kdo_2612010600_jkd"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-01",
+          "reason": "Rozhovor pojednává o nákladech školního stravování a komentuje je novinářka. Doložený návrh redakce na změnu celkového zdanění nebo přerozdělování chybí.",
+          "document": "iROZHLAS – část rozhovoru o nákladech",
+          "url": "https://www.irozhlas.cz/zpravy-domov/vrchni-uzenar-vs-progresivisticke-zlo-jak-vznikla-bramboracka-s-jidelnami-a-kdo_2612010600_jkd"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-01",
+          "reason": "Konkrétní střet o pravidla pro školní jídelny je v rozhovoru popsán jako téma zpravodajství. Doložené institucionální stanovisko redakce k právům či osobní volbě v tomto sporu chybí.",
+          "document": "iROZHLAS – část rozhovoru o odpovědnosti rodičů a školy",
+          "url": "https://www.irozhlas.cz/zpravy-domov/vrchni-uzenar-vs-progresivisticke-zlo-jak-vznikla-bramboracka-s-jidelnami-a-kdo_2612010600_jkd"
+        }
+      ]
+    }
+  ]
+}

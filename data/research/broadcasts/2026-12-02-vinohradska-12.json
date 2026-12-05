@@ -1,0 +1,70 @@
+[
+  {
+    "show": "Vinohradská 12",
+    "date": "2026-12-01",
+    "topic": "Pravidla školního stravování a náklady jídelen",
+    "source": "https://www.mujrozhlas.cz/vinohradska-12/vrchni-uzenar-vs-progresivisticke-zlo-jak-vznikla-bramboracka-s-jidelnami-kdo-v-ni",
+    "creditSource": "https://www.irozhlas.cz/zpravy-domov/vrchni-uzenar-vs-progresivisticke-zlo-jak-vznikla-bramboracka-s-jidelnami-a-kdo_2612010600_jkd",
+    "guestCredits": [
+      {
+        "name": "Michaela Ryšavá",
+        "capacity": "zástupkyně šéfredaktora Hospodářských novin"
+      }
+    ],
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21440639,
+        "start": "2026-12-01T10:10:00+01:00",
+        "end": "2026-12-01T10:30:00+01:00",
+        "repeat": false
+      },
+      {
+        "id": 21440689,
+        "start": "2026-12-01T19:05:00+01:00",
+        "end": "2026-12-01T19:30:00+01:00",
+        "repeat": true
+      },
+      {
+        "id": 21440709,
+        "start": "2026-12-02T00:36:00+01:00",
+        "end": "2026-12-02T01:00:00+01:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Vinohradská 12",
+    "date": "2026-12-02",
+    "topic": "Španělské volby, ekonomické programy a migrační politika",
+    "source": "https://www.mujrozhlas.cz/vinohradska-12/mene-statu-migrantu-vetsi-vazba-s-usa-hispanista-popisuje-jak-moc-doprava-se-ted",
+    "creditSource": "https://www.irozhlas.cz/zpravy-svet/mene-statu-a-migrantu-vetsi-vazba-s-usa-hispanista-popisuje-jak-moc-doprava-se_2612020600_nob",
+    "guestCredits": [
+      {
+        "name": "Traian Urban",
+        "capacity": "hispanista z Metropolitní univerzity Praha"
+      }
+    ],
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21440752,
+        "start": "2026-12-02T10:10:00+01:00",
+        "end": "2026-12-02T10:30:00+01:00",
+        "repeat": false
+      },
+      {
+        "id": 21440802,
+        "start": "2026-12-02T19:05:00+01:00",
+        "end": "2026-12-02T19:30:00+01:00",
+        "repeat": true
+      },
+      {
+        "id": 21440820,
+        "start": "2026-12-03T00:36:00+01:00",
+        "end": "2026-12-03T01:00:00+01:00",
+        "repeat": true
+      }
+    ]
+  }
+]

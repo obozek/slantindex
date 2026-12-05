@@ -3,6 +3,12 @@ import {data} from "./data";
 import {mergeEditorialAssessments} from "./assessment-selection";
 import {batchItems} from "./text-batches";
 
+export const relevanceLabels = {
+  awaiting: "Relevance neověřena",
+  excluded: "Mimo rozsah osy",
+  relevant: "Relevantní, bez použitelného skóre",
+} as const;
+
 const editorialObserved = data.mode === "observed" && Object.keys(data.records.entity).length === 0;
 const editorialReviews = {
   assessments: [...reviewed.assessments, ...batchItems("assessments")],

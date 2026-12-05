@@ -114,6 +114,8 @@ def reviewed_window(directory, audit, broadcasts, timings, summary, complete, sc
         if claim["status"] in ("excluded", "awaiting"):
             require(claim.get("assessment") is None, "Unscored contribution carries an assessment")
             applied = dict(score=None, status=claim["status"])
+        elif claim["status"] == "relevant" and "assessment" in claim and claim["assessment"] is None:
+            applied = dict(score=None, status="insufficient")
         else:
             represented = (review and claim["capacity"] in ("politician", "institution")
                            and claim["organization"] == review["organization"] in ep["organizations"])
