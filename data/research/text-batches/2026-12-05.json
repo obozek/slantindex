@@ -326,6 +326,47 @@
           }
         }
       ]
+    },
+    {
+      "id": "ondrej-stratilik",
+      "name": "Ondřej Stratilík",
+      "description": "Redaktor Aktuálně.cz zaměřený na českou armádu. Ve Vinohradské 12 analyzoval spor prezidenta s ministrem obrany, stav armády a řízení resortu.",
+      "portraitNote": {
+        "text": "iROZHLAS v textovém přepisu publikuje ověřitelnou fotografii Ondřeje Stratilíka s kreditem Matěj Skalický / Vinohradská 12, ale licenci k převzetí snímku neuvádí. Fotografii proto nekopírujeme.",
+        "url": "https://www.irozhlas.cz/zpravy-domov/pavlovi-dosla-trpelivost-zuna-je-fackovaci-panak-podle-novinare-ceske-obrane_2612040600_cen",
+        "label": "iROZHLAS – fotografie a kredit Ondřeje Stratilíka"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-04",
+          "show": "Vinohradská 12",
+          "topic": "Spor prezidenta s ministrem obrany a řízení Ministerstva obrany",
+          "url": "https://www.irozhlas.cz/zpravy-domov/pavlovi-dosla-trpelivost-zuna-je-fackovaci-panak-podle-novinare-ceske-obrane_2612040600_cen",
+          "institution": "aktualne-cz",
+          "affiliationRole": "Redaktor",
+          "roleNote": "ČRo uvádí Ondřeje Stratilíka jako jediného hosta a redaktora Aktuálně.cz; Matěj Skalický se ptá a je autorem pořadu, Kristýna Vašíčková editovala a Miroslav Tomek dělal rešerši. Program dokládá premiéru a jednu reprízu. Profesní titul dokládá pracoviště, nikoli pověření mluvit jménem Aktuálně.cz, proto se jeho výroky na instituci nepřenášejí.",
+          "professionalSource": {
+            "label": "iROZHLAS – host a profesní role ve Vinohradské 12",
+            "url": "https://www.irozhlas.cz/zpravy-domov/pavlovi-dosla-trpelivost-zuna-je-fackovaci-panak-podle-novinare-ceske-obrane_2612040600_cen"
+          },
+          "economic": "Stratilík výslovně hodnotí zastavení růstu obranného rozpočtu a nedostatečnost dvou procent HDP pro rozvoj armády. Příspěvek je ekonomicky relevantní, ale týká se jedné výdajové oblasti a neurčuje celkovou úroveň veřejných výdajů, daní ani přerozdělování. Osobní číselné skóre proto zůstává nedostatečné.",
+          "economicEvidence": {
+            "author": "Ondřej Stratilík",
+            "date": "2026-12-04",
+            "locator": "Hodnocení výdajů na obranu",
+            "quote": "Byl fakticky zastaven růst rozpočtu. Myslím, že se to vyhrotilo na nedávném velitelském shromáždění, kdy i generál Hlaváč velmi jasně řekl, že 2 % nedovolí žádný rozvoj české armády.",
+            "url": "https://www.irozhlas.cz/zpravy-domov/pavlovi-dosla-trpelivost-zuna-je-fackovaci-panak-podle-novinare-ceske-obrane_2612040600_cen"
+          },
+          "cultural": "Analýza bojeschopnosti armády, služebních cest a rozhodování na ministerstvu neobsahuje návrh změny osobních práv, rovnosti ani závazných pravidel soukromého života. Příspěvek je na kulturní ose mimo rozsah a nevytváří neutrální skóre 0.",
+          "culturalEvidence": {
+            "author": "Ondřej Stratilík",
+            "date": "2026-12-04",
+            "locator": "Hodnocení politizace služební cesty náčelníka generálního štábu",
+            "quote": "Myslím, že cesty na Ukrajinu za kolegy jsou dneska pro vojáky naprosto automatickou věcí a dělat z toho politikum je prostě špatně.",
+            "url": "https://www.irozhlas.cz/zpravy-domov/pavlovi-dosla-trpelivost-zuna-je-fackovaci-panak-podle-novinare-ceske-obrane_2612040600_cen"
+          }
+        }
+      ]
     }
   ],
   "guestProfilePatches": [
@@ -530,6 +571,38 @@
           "url": "https://plus.rozhlas.cz/je-vzdycky-hezke-videt-ze-pomoc-chudym-detem-stoji-lidem-za-rika-zakladatelka-9660905"
         }
       ]
+    },
+    {
+      "id": "aktualne-cz",
+      "name": "Aktuálně.cz",
+      "kind": "Zpravodajský web",
+      "description": "Český internetový zpravodajský web vydavatelství Economia.",
+      "about": "https://www.economia.cz/wp-content/uploads/2025/11/Mediakit_AKTUALNE_2026-2-1.pdf",
+      "finding": "ČRo uvádí Ondřeje Stratilíka jako redaktora Aktuálně.cz a mediakit vydavatele popisuje značku i její zpravodajské zaměření. Ve Vinohradské 12 vystupuje jako odborný novinář, nikoli jako pověřený mluvčí redakce; jeho výroky proto neurčují institucionální skóre. Mediakit obsahuje logo, ale neudává licenci k jeho převzetí, proto je nekopírujeme.",
+      "publication": "https://www.irozhlas.cz/zpravy-domov/pavlovi-dosla-trpelivost-zuna-je-fackovaci-panak-podle-novinare-ceske-obrane_2612040600_cen",
+      "example": {
+        "date": "2026-12-04",
+        "show": "Vinohradská 12",
+        "topic": "Spor prezidenta s ministrem obrany a řízení Ministerstva obrany",
+        "url": "https://www.irozhlas.cz/zpravy-domov/pavlovi-dosla-trpelivost-zuna-je-fackovaci-panak-podle-novinare-ceske-obrane_2612040600_cen"
+      },
+      "logoRules": "https://www.economia.cz/wp-content/uploads/2025/11/Mediakit_AKTUALNE_2026-2-1.pdf",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-04",
+          "reason": "Stratilík hodnotí obranné výdaje osobně jako odborný novinář a podklad nedokládá, že mluví jménem Aktuálně.cz. Institucionální ekonomické skóre proto zůstává nedoložené.",
+          "document": "iROZHLAS – Vinohradská 12",
+          "url": "https://www.irozhlas.cz/zpravy-domov/pavlovi-dosla-trpelivost-zuna-je-fackovaci-panak-podle-novinare-ceske-obrane_2612040600_cen"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-04",
+          "reason": "Analýza řízení armády neobsahuje stanovisko Aktuálně.cz k osobním právům nebo závazným společenským pravidlům. Institucionální kulturní skóre zůstává nedoložené.",
+          "document": "iROZHLAS – Vinohradská 12",
+          "url": "https://www.irozhlas.cz/zpravy-domov/pavlovi-dosla-trpelivost-zuna-je-fackovaci-panak-podle-novinare-ceske-obrane_2612040600_cen"
+        }
+      ]
     }
   ],
   "affiliations": [
@@ -564,6 +637,14 @@
       "checked": "2026-12-05",
       "source": "https://www.komora.cz/o-nas/vedeni-hkcr/",
       "label": "Hospodářská komora ČR – vedení"
+    },
+    {
+      "guest": "ondrej-stratilik",
+      "institution": "aktualne-cz",
+      "role": "Redaktor",
+      "checked": "2026-12-05",
+      "source": "https://www.irozhlas.cz/zpravy-domov/pavlovi-dosla-trpelivost-zuna-je-fackovaci-panak-podle-novinare-ceske-obrane_2612040600_cen",
+      "label": "iROZHLAS – host a profesní role ve Vinohradské 12"
     }
   ],
   "credits": {
@@ -608,6 +689,14 @@
       "guests": ["Zdeněk Zajíček"],
       "byline": ["Martina Mašková", "esta"],
       "creditSource": "https://plus.rozhlas.cz/stojime-o-pracujici-ukrajince-administrativa-mela-byt-jednoducha-zada-9660998"
+    },
+    "https://www.irozhlas.cz/zpravy-domov/pavlovi-dosla-trpelivost-zuna-je-fackovaci-panak-podle-novinare-ceske-obrane_2612040600_cen": {
+      "presenters": ["Matěj Skalický"],
+      "guests": ["Ondřej Stratilík"],
+      "byline": ["Matěj Skalický"],
+      "editor": "Kristýna Vašíčková",
+      "research": "Miroslav Tomek",
+      "creditSource": "https://www.irozhlas.cz/zpravy-domov/pavlovi-dosla-trpelivost-zuna-je-fackovaci-panak-podle-novinare-ceske-obrane_2612040600_cen"
     }
   },
   "assessments": [
@@ -745,6 +834,33 @@
         "locator": "Návrh přechodu na dlouhodobější pobyt"
       },
       "evidenceHash": "08179184e2e9bd1ca511eb440ee8cda180907db6e25d26fdcfd5078bdb61e5fa"
+    },
+    {
+      "id": "ondrej-stratilik-economic-insufficient-2026-12",
+      "subject": "ondrej-stratilik",
+      "organization": null,
+      "axis": "economic",
+      "score": null,
+      "since": "2026-12-04",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "393c67f",
+      "reviewedAt": "2026-12-05",
+      "reason": "Stratilík kritizuje zastavení růstu obranného rozpočtu a uvádí, že dvě procenta HDP neumožňují rozvoj armády. Příspěvek je ekonomicky relevantní, ale týká se jedné výdajové oblasti a neurčuje směr celkové úrovně veřejných výdajů, daní ani přerozdělování, proto se číselné skóre nevytváří.",
+      "counterevidence": "Podpora vyšších výdajů v jedné rozpočtové kapitole může být financována snížením jiných výdajů nebo změnou příjmů. Bez celkového fiskálního směru nelze rozlišit +1, 0 ani −1. Skóre patří Stratilíkovi osobně; profesní vazba na Aktuálně.cz se nepřenáší.",
+      "evidence": {
+        "author": "Ondřej Stratilík",
+        "date": "2026-12-04",
+        "url": "https://www.irozhlas.cz/zpravy-domov/pavlovi-dosla-trpelivost-zuna-je-fackovaci-panak-podle-novinare-ceske-obrane_2612040600_cen",
+        "quote": "Byl fakticky zastaven růst rozpočtu. Myslím, že se to vyhrotilo na nedávném velitelském shromáždění, kdy i generál Hlaváč velmi jasně řekl, že 2 % nedovolí žádný rozvoj české armády.",
+        "locator": "Hodnocení výdajů na obranu"
+      },
+      "evidenceHash": "71bbdc8704ea8e6a805dc3cd4556e939f85b26b94729f51bcbe381c0f7cf61f3"
     }
   ],
   "reviewedAppearances": [
@@ -1211,6 +1327,46 @@
       "quote": "Pokud najdeme cestu, jak dočasný pobyt převést na dlouhodobější, tak to české firmy přivítají. A my za Hospodářskou komoru budeme určitě nápomocni takové cestě, která to maximálně zjednoduší.",
       "reason": "Zajíček výslovně jménem komory podporuje jednodušší přechod k časově omezenému dlouhodobějšímu pobytu. Pro příspěvek se použije institucionální kulturní skóre +1, nikoli osobní skóre hosta.",
       "author": "Zdeněk Zajíček za Hospodářskou komoru ČR",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "393c67f",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.irozhlas.cz/zpravy-domov/pavlovi-dosla-trpelivost-zuna-je-fackovaci-panak-podle-novinare-ceske-obrane_2612040600_cen",
+      "date": "2026-12-04",
+      "person": "Ondřej Stratilík",
+      "subject": "ondrej-stratilik",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "ondrej-stratilik-economic-insufficient-2026-12",
+      "source": "https://www.irozhlas.cz/zpravy-domov/pavlovi-dosla-trpelivost-zuna-je-fackovaci-panak-podle-novinare-ceske-obrane_2612040600_cen",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json",
+      "quote": "Byl fakticky zastaven růst rozpočtu. Myslím, že se to vyhrotilo na nedávném velitelském shromáždění, kdy i generál Hlaváč velmi jasně řekl, že 2 % nedovolí žádný rozvoj české armády.",
+      "reason": "Výrok je relevantní k veřejným výdajům, ale pouze v jedné rozpočtové oblasti. Posudek je zveřejněn jako nedostatečný bez číselného skóre; Stratilík nevystupuje jménem Aktuálně.cz.",
+      "author": "Ondřej Stratilík",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "393c67f",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.irozhlas.cz/zpravy-domov/pavlovi-dosla-trpelivost-zuna-je-fackovaci-panak-podle-novinare-ceske-obrane_2612040600_cen",
+      "date": "2026-12-04",
+      "person": "Ondřej Stratilík",
+      "subject": "ondrej-stratilik",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zpravy-domov/pavlovi-dosla-trpelivost-zuna-je-fackovaci-panak-podle-novinare-ceske-obrane_2612040600_cen",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json",
+      "quote": "Myslím, že cesty na Ukrajinu za kolegy jsou dneska pro vojáky naprosto automatickou věcí a dělat z toho politikum je prostě špatně.",
+      "reason": "Analýza služební cesty vojáka a rozhodování na ministerstvu neobsahuje návrh změny osobních práv, rovnosti ani závazných pravidel soukromého života.",
+      "author": "Ondřej Stratilík",
       "revision": 1,
       "reviewedAt": "2026-12-05",
       "ruleVersion": "393c67f",

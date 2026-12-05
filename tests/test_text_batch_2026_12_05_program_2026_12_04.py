@@ -15,6 +15,7 @@ GUESTS = {
     "Petr Koubský",
     "Kateřina Chauveau",
     "Zdeněk Zajíček",
+    "Ondřej Stratilík",
 }
 NEW_PROFILE_IDS = {
     "kristina-rohackova",
@@ -24,6 +25,7 @@ NEW_PROFILE_IDS = {
     "lubomir-hladik",
     "katerina-chauveau",
     "zdenek-zajicek",
+    "ondrej-stratilik",
 }
 
 
@@ -41,12 +43,12 @@ class TextBatch20261205Program20261204Test(unittest.TestCase):
         ) as handle:
             cls.schedule = list(csv.DictReader(handle))
 
-    def test_six_editions_cover_ten_certain_program_terms_and_five_reprises(self):
-        self.assertEqual(len(self.broadcasts), 6)
+    def test_seven_editions_cover_twelve_certain_program_terms_and_six_reprises(self):
+        self.assertEqual(len(self.broadcasts), 7)
         slots = [slot for item in self.broadcasts for slot in item["slots"]]
-        self.assertEqual(len(slots), 10)
-        self.assertEqual(sum(slot["repeat"] for slot in slots), 5)
-        self.assertEqual(len({slot["id"] for slot in slots}), 10)
+        self.assertEqual(len(slots), 12)
+        self.assertEqual(sum(slot["repeat"] for slot in slots), 6)
+        self.assertEqual(len({slot["id"] for slot in slots}), 12)
         schedule_ids = {int(row["id"]) for row in self.schedule}
         self.assertTrue({slot["id"] for slot in slots}.issubset(schedule_ids))
         ranní = next(item for item in self.broadcasts if item["show"] == "Ranní Plus")
@@ -81,6 +83,7 @@ class TextBatch20261205Program20261204Test(unittest.TestCase):
         institutions = {item["id"] for item in self.batch["institutions"]}
         self.assertIn("herzlovo-centrum-izraelskych-studii", institutions)
         self.assertIn("bwindi-orphans", institutions)
+        self.assertIn("aktualne-cz", institutions)
         affiliation = next(
             item for item in self.batch["affiliations"]
             if item["guest"] == "irena-kalhousova"
@@ -99,24 +102,31 @@ class TextBatch20261205Program20261204Test(unittest.TestCase):
         }
         self.assertEqual(affiliations["katerina-chauveau"], "bwindi-orphans")
         self.assertEqual(affiliations["zdenek-zajicek"], "hospodarska-komora-cr")
+        self.assertEqual(affiliations["ondrej-stratilik"], "aktualne-cz")
 
-    def test_sixteen_axis_decisions_distinguish_relevance_and_exclusion(self):
+    def test_eighteen_axis_decisions_distinguish_relevance_and_exclusion(self):
         reviews = [
             item for item in self.batch["reviewedAppearances"]
             if item["date"] == DATE
         ]
-        self.assertEqual(len(reviews), 16)
+        self.assertEqual(len(reviews), 18)
         self.assertEqual({item["person"] for item in reviews}, GUESTS)
         self.assertEqual({item["axis"] for item in reviews}, {"economic", "cultural"})
         relevant = [item for item in reviews if item["status"] == "relevant"]
         excluded = [item for item in reviews if item["status"] == "excluded"]
-        self.assertEqual(len(relevant), 1)
-        self.assertEqual(len(excluded), 15)
-        self.assertEqual(relevant[0]["subject"], "hospodarska-komora-cr")
-        self.assertEqual(relevant[0]["axis"], "cultural")
-        self.assertEqual(
-            relevant[0]["assessment"],
-            "hospodarska-komora-cultural-2026-12",
+        self.assertEqual(len(relevant), 2)
+        self.assertEqual(len(excluded), 16)
+        relevant_pairs = {
+            (item["subject"], item["axis"], item["assessment"])
+            for item in relevant
+        }
+        self.assertIn(
+            ("hospodarska-komora-cr", "cultural", "hospodarska-komora-cultural-2026-12"),
+            relevant_pairs,
+        )
+        self.assertIn(
+            ("ondrej-stratilik", "economic", "ondrej-stratilik-economic-insufficient-2026-12"),
+            relevant_pairs,
         )
         self.assertTrue(all(item["assessment"] is None for item in excluded))
         self.assertTrue(all(
@@ -130,7 +140,26 @@ class TextBatch20261205Program20261204Test(unittest.TestCase):
         )
         self.assertEqual(assessment["score"], 1)
         self.assertEqual(assessment["organization"], "Hospodářská komora ČR")
+        insufficient = next(
+            item for item in self.batch["assessments"]
+            if item["id"] == "ondrej-stratilik-economic-insufficient-2026-12"
+        )
+        self.assertEqual(insufficient["status"], "insufficient")
+        self.assertIsNone(insufficient["score"])
+        self.assertIsNone(insufficient["organization"])
         self.assertFalse(any(item.get("score") == 0 for item in self.batch["assessments"]))
+
+    def test_new_roles_and_reprise_are_textually_traceable(self):
+        by_show = {item["show"]: item for item in self.broadcasts}
+        vinohradska = by_show["Vinohradská 12"]
+        self.assertEqual([slot["repeat"] for slot in vinohradska["slots"]], [False, True])
+        self.assertEqual([slot["id"] for slot in vinohradska["slots"]], [21440977, 21441027])
+        source = vinohradska["creditSource"]
+        credits = self.batch["credits"][source]
+        self.assertEqual(credits["presenters"], ["Matěj Skalický"])
+        self.assertEqual(credits["guests"], ["Ondřej Stratilík"])
+        self.assertEqual(credits["editor"], "Kristýna Vašíčková")
+        self.assertEqual(credits["research"], "Miroslav Tomek")
 
     def test_multi_guest_editions_use_equal_share_but_single_guest_editions_do_not(self):
         reviews = [
