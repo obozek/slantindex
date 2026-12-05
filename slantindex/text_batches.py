@@ -6,4 +6,5 @@ def text_batches(directory):
     folder = directory / "text-batches"
     if not folder.exists():
         return []
-    return [json.loads(path.read_text()) for path in sorted(folder.glob("????-??-??.json"))]
+    # Separate batches from the same day may carry a descriptive filename suffix.
+    return [json.loads(path.read_text()) for path in sorted(folder.glob("????-??-??*.json"))]

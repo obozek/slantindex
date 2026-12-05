@@ -5,6 +5,7 @@ from pathlib import Path
 import unittest
 
 from slantindex.reviewed_contributions import reviewed_window
+from slantindex.text_batches import text_batches
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -46,12 +47,12 @@ class TextBatch20261205Program20261204Test(unittest.TestCase):
         ) as handle:
             cls.schedule = list(csv.DictReader(handle))
 
-    def test_eight_editions_cover_fourteen_certain_program_terms_and_seven_reprises(self):
-        self.assertEqual(len(self.broadcasts), 8)
+    def test_twelve_editions_cover_eighteen_program_terms_and_eight_reprises(self):
+        self.assertEqual(len(self.broadcasts), 12)
         slots = [slot for item in self.broadcasts for slot in item["slots"]]
-        self.assertEqual(len(slots), 14)
-        self.assertEqual(sum(slot["repeat"] for slot in slots), 7)
-        self.assertEqual(len({slot["id"] for slot in slots}), 14)
+        self.assertEqual(len(slots), 18)
+        self.assertEqual(sum(slot["repeat"] for slot in slots), 8)
+        self.assertEqual(len({slot["id"] for slot in slots}), 18)
         schedule_ids = {int(row["id"]) for row in self.schedule}
         self.assertTrue({slot["id"] for slot in slots}.issubset(schedule_ids))
         ranní = next(item for item in self.broadcasts if item["show"] == "Ranní Plus")
@@ -68,7 +69,7 @@ class TextBatch20261205Program20261204Test(unittest.TestCase):
             for item in self.broadcasts
             for credit in item.get("guestCredits", [])
         }
-        self.assertEqual(guests, GUESTS)
+        self.assertEqual(guests, GUESTS | {"Jan Sobotka", "Lenka Víchová"})
         source_urls = {item["creditSource"] for item in self.broadcasts}
         editorial = {
             name
@@ -77,6 +78,36 @@ class TextBatch20261205Program20261204Test(unittest.TestCase):
             for name in [*credits["presenters"], *credits["byline"]]
         }
         self.assertTrue(guests.isdisjoint(editorial))
+
+    def test_supplement_pairs_exact_terms_and_separates_credit_roles(self):
+        supplement, = [
+            batch for batch in text_batches(ROOT / "data/research")
+            if "jan-sobotka" in batch.get("images", {})
+        ]
+        credits = supplement["credits"]
+        added = {item["show"]: item for item in self.broadcasts if item["creditSource"] in credits}
+        self.assertEqual({show: (item["slots"][0]["id"], item["slots"][0]["repeat"])
+                          for show, item in added.items()},
+                         {"Jak to vidí...": (21440995, True),
+                          "Kniha dne": (21441014, False),
+                          "Dvacet minut Radiožurnálu": (21441018, False),
+                          "Archiv Plus": (21441031, False)})
+        authors_only = [added[show] for show in ("Kniha dne", "Archiv Plus")]
+        self.assertTrue(all("guestCredits" not in edition for edition in authors_only))
+        vichova = credits[added["Jak to vidí..."]["creditSource"]]
+        self.assertEqual(vichova["guests"], ["Lenka Víchová"])
+        self.assertEqual(vichova["presenters"], ["Zita Senková"])
+        self.assertIn("Lenka Víchová", vichova["byline"])
+        self.assertEqual(added["Dvacet minut Radiožurnálu"]["organizations"], [])
+        self.assertEqual({(d["subject"], d["axis"], d["status"], d["assessment"])
+                          for d in supplement["reviewedAppearances"]},
+                         {("jan-sobotka", "economic", "awaiting", None),
+                          ("jan-sobotka", "cultural", "awaiting", None),
+                          ("lenka-vichova", "economic", "awaiting", None),
+                          ("lenka-vichova", "cultural", "excluded", None)})
+        for guest_id, image in supplement["images"].items():
+            self.assertTrue(image["license"].startswith("CC BY"))
+            self.assertTrue((ROOT / "site/public/profily" / f"{guest_id}.webp").is_file())
 
     def test_new_profiles_patch_and_exact_institution_are_public(self):
         profile_ids = {item["id"] for item in self.batch["guestProfiles"]}

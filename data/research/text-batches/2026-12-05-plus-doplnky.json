@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-05",
+  "guestProfiles": [
+    {
+      "id": "jan-sobotka",
+      "name": "Jan Sobotka",
+      "description": "Senátor za Trutnovsko a předseda senátorského klubu STAN. V prosinci 2026 jako starosta Vrchlabí a jeden z navrhovatelů vysvětloval podání skupiny senátorů ke stavebnímu zákonu.",
+      "appearances": [
+        {
+          "date": "2026-12-04",
+          "show": "Dvacet minut Radiožurnálu",
+          "topic": "Napadení novely stavebního zákona u Ústavního soudu",
+          "url": "https://radiozurnal.rozhlas.cz/chceme-zrusit-zestatneni-stavebnich-uredniku-napadame-transparentnost-prijeti-9661151",
+          "archiveUrl": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/chceme-zrusit-zestatneni-stavebnich-uredniku-napadame-transparentnost",
+          "institution": "stan",
+          "affiliationRole": "Senátor a předseda senátorského klubu STAN",
+          "roleNote": "Sobotka popisuje podání skupiny senátorů napříč stranami a vlastní názor na dostupné bydlení. ČRo dokládá jeho funkci ve STAN, skupinové podání však neoznačuje za stanovisko hnutí. Moderuje Tomáš Pancíř.",
+          "professionalSource": {
+            "label": "Senát STAN – profil Jana Sobotky",
+            "url": "https://senat-stan.cz/sen%C3%A1to%C5%99i/ing-jan-sobotka/"
+          },
+          "economic": "Výrok se týká úlohy obcí při zajišťování dostupného bydlení. Z textu nelze určit, zda host prosazuje změnu celkové úrovně veřejných výdajů nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Jan Sobotka",
+            "date": "2026-12-04",
+            "locator": "Vlastní názor na dostupné bydlení v popisku fotografie",
+            "quote": "bydlení, které je pro lidi dostupné, může budovat pouze město",
+            "url": "https://radiozurnal.rozhlas.cz/chceme-zrusit-zestatneni-stavebnich-uredniku-napadame-transparentnost-prijeti-9661151"
+          },
+          "cultural": "Host namítá nerovnost účastníků stavebního řízení. Text nestačí k určení postoje k osobním právům v rozsahu kulturní osy.",
+          "culturalEvidence": {
+            "author": "Jan Sobotka",
+            "date": "2026-12-04",
+            "locator": "Meritum věci – práva účastníků stavebního řízení",
+            "quote": "Jsou to nerovná práva, jak účastníků řízení",
+            "url": "https://radiozurnal.rozhlas.cz/chceme-zrusit-zestatneni-stavebnich-uredniku-napadame-transparentnost-prijeti-9661151"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lenka-vichova",
+      "name": "Lenka Víchová",
+      "description": "Ukrajinistka se zaměřením na soudobé dějiny Ukrajiny a zakladatelka Ukrajinského žurnálu.",
+      "appearances": [
+        {
+          "date": "2026-12-04",
+          "show": "Jak to vidí...",
+          "topic": "Ruský tlak na Ukrajinu a její evropské spojence",
+          "url": "https://dvojka.rozhlas.cz/ukrajinistka-lenka-vichova-rusku-se-nepodarilo-primet-ukrajinu-ke-kapitulaci-ted-9660954",
+          "archiveUrl": "https://www.mujrozhlas.cz/jak-vidi/ukrajinistka-lenka-vichova-rusku-se-nepodarilo-primet-ukrajinu-ke-kapitulaci-ted-tlaci-na",
+          "institution": null,
+          "roleNote": "Dvojka Víchovou uvádí jako hostku a Zitu Senkovou jako moderátorku. Víchová je zároveň uvedena u autorů článku. ČRo Plus tentýž rozhovor uvádí v programu jako reprízu. Vystupuje jako odbornice bez doloženého zastoupení instituce.",
+          "professionalSource": {
+            "label": "Knihovna Václava Havla – medailon Lenky Víchové",
+            "url": "https://www.vaclavhavel.cz/cs/index/kalendar/2819/svobodna-akademie-lenka-vichova"
+          },
+          "economic": "Víchová odhaduje důsledky zastavení zahraniční pomoci. Výrok se týká konkrétního výdaje a neposkytuje dostatečný podklad k posouzení ekonomické osy.",
+          "economicEvidence": {
+            "author": "Lenka Víchová",
+            "date": "2026-12-04",
+            "locator": "Odhad dopadů případného ukončení podpory",
+            "quote": "Pokud by totiž Evropa přestala Ukrajině pomáhat vojensky i finančně",
+            "url": "https://dvojka.rozhlas.cz/ukrajinistka-lenka-vichova-rusku-se-nepodarilo-primet-ukrajinu-ke-kapitulaci-ted-9660954"
+          },
+          "cultural": "Rozhovor rozebírá mezinárodní bezpečnost, vyjednávání a podporu Ukrajiny. Jeho doložené téma je mimo kulturní osu.",
+          "culturalEvidence": {
+            "author": "Lenka Víchová",
+            "date": "2026-12-04",
+            "locator": "Vysvětlení ruského tlaku během diplomatických jednání",
+            "quote": "zatlačit ukrajinskou stranu do kouta a vynutit si lepší místo u jednacího stolu",
+            "url": "https://dvojka.rozhlas.cz/ukrajinistka-lenka-vichova-rusku-se-nepodarilo-primet-ukrajinu-ke-kapitulaci-ted-9660954"
+          }
+        }
+      ]
+    }
+  ],
+  "images": {
+    "jan-sobotka": {
+      "source": "https://commons.wikimedia.org/wiki/File:Jan_Sobotka_in_2018.jpg",
+      "credit": "Martin Vlček, Kancelář Senátu",
+      "license": "CC BY-SA 3.0",
+      "retrievalSource": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Jan_Sobotka_in_2018.jpg"
+    },
+    "lenka-vichova": {
+      "source": "https://commons.wikimedia.org/wiki/File:Lenka_V%C3%ADchov%C3%A1_(2026).jpg",
+      "credit": "Jindřich Nosek (NoJin)",
+      "license": "CC BY 4.0",
+      "retrievalSource": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Lenka_V%C3%ADchov%C3%A1_(2026).jpg"
+    }
+  },
+  "credits": {
+    "https://radiozurnal.rozhlas.cz/chceme-zrusit-zestatneni-stavebnich-uredniku-napadame-transparentnost-prijeti-9661151": {
+      "guests": ["Jan Sobotka"],
+      "presenters": ["Tomáš Pancíř"],
+      "byline": ["Tomáš Pancíř", "jkh"],
+      "creditSource": "https://radiozurnal.rozhlas.cz/chceme-zrusit-zestatneni-stavebnich-uredniku-napadame-transparentnost-prijeti-9661151"
+    },
+    "https://dvojka.rozhlas.cz/ukrajinistka-lenka-vichova-rusku-se-nepodarilo-primet-ukrajinu-ke-kapitulaci-ted-9660954": {
+      "guests": ["Lenka Víchová"],
+      "presenters": ["Zita Senková"],
+      "byline": ["Zita Senková", "Lenka Víchová", "opa"],
+      "creditSource": "https://dvojka.rozhlas.cz/ukrajinistka-lenka-vichova-rusku-se-nepodarilo-primet-ukrajinu-ke-kapitulaci-ted-9660954"
+    },
+    "https://www.mujrozhlas.cz/kniha-dne/heike-b-gortemakerova-hitleruv-dvur-argo": {
+      "author": "Heike B. Görtemakerová",
+      "preparedBy": "Ivan Malý",
+      "creditSource": "https://www.mujrozhlas.cz/kniha-dne/heike-b-gortemakerova-hitleruv-dvur-argo"
+    },
+    "https://plus.rozhlas.cz/vazny-humorista-vladimir-rencin-dokazal-vystihnout-absurditu-doby-nekolika-slovy-9661024": {
+      "preparedBy": "Jan Sedmidubský",
+      "byline": ["Jan Sedmidubský"],
+      "subject": "Vladimír Renčín",
+      "creditSource": "https://plus.rozhlas.cz/vazny-humorista-vladimir-rencin-dokazal-vystihnout-absurditu-doby-nekolika-slovy-9661024"
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://radiozurnal.rozhlas.cz/chceme-zrusit-zestatneni-stavebnich-uredniku-napadame-transparentnost-prijeti-9661151",
+      "date": "2026-12-04",
+      "person": "Jan Sobotka",
+      "subject": "jan-sobotka",
+      "capacity": "politician",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/chceme-zrusit-zestatneni-stavebnich-uredniku-napadame-transparentnost-prijeti-9661151",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json",
+      "quote": "bydlení, které je pro lidi dostupné, může budovat pouze město",
+      "reason": "Sobotka vyjadřuje vlastní názor na roli města v jedné výdajové oblasti. Text neumožňuje rozhodnout o celkovém směru veřejných výdajů či přerozdělování. Vystoupení nedokládá stanovisko STAN.",
+      "author": "Jan Sobotka",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "fe6d45c",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://radiozurnal.rozhlas.cz/chceme-zrusit-zestatneni-stavebnich-uredniku-napadame-transparentnost-prijeti-9661151",
+      "date": "2026-12-04",
+      "person": "Jan Sobotka",
+      "subject": "jan-sobotka",
+      "capacity": "politician",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/chceme-zrusit-zestatneni-stavebnich-uredniku-napadame-transparentnost-prijeti-9661151",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json",
+      "quote": "Jsou to nerovná práva, jak účastníků řízení",
+      "reason": "Zdroj zachycuje námitku k procesním právům v jedné novele. Nelze z něj určit, zda host navrhuje změnu osobních práv ve smyslu kulturní osy.",
+      "author": "Jan Sobotka",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "fe6d45c",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://dvojka.rozhlas.cz/ukrajinistka-lenka-vichova-rusku-se-nepodarilo-primet-ukrajinu-ke-kapitulaci-ted-9660954",
+      "date": "2026-12-04",
+      "person": "Lenka Víchová",
+      "subject": "lenka-vichova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://dvojka.rozhlas.cz/ukrajinistka-lenka-vichova-rusku-se-nepodarilo-primet-ukrajinu-ke-kapitulaci-ted-9660954",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json",
+      "quote": "Pokud by totiž Evropa přestala Ukrajině pomáhat vojensky i finančně",
+      "reason": "Finanční pomoc zaznívá ve scénáři možného vývoje války. Zdroj neposkytuje dostatečný podklad k určení postoje hostky ani k vyřazení příspěvku z osy.",
+      "author": "Lenka Víchová",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "fe6d45c",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://dvojka.rozhlas.cz/ukrajinistka-lenka-vichova-rusku-se-nepodarilo-primet-ukrajinu-ke-kapitulaci-ted-9660954",
+      "date": "2026-12-04",
+      "person": "Lenka Víchová",
+      "subject": "lenka-vichova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://dvojka.rozhlas.cz/ukrajinistka-lenka-vichova-rusku-se-nepodarilo-primet-ukrajinu-ke-kapitulaci-ted-9660954",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json",
+      "quote": "zatlačit ukrajinskou stranu do kouta a vynutit si lepší místo u jednacího stolu",
+      "reason": "Tématem rozhovoru jsou vojenské a diplomatické kroky během války. Popis mezinárodní bezpečnosti je v tomto vydání mimo kulturní osu.",
+      "author": "Lenka Víchová",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "fe6d45c",
+      "origin": "automated"
+    }
+  ]
+}
