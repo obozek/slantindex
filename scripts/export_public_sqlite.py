@@ -90,6 +90,9 @@ CREATE TABLE public_assessment(id TEXT PRIMARY KEY, subject TEXT NOT NULL, axis 
 CREATE TABLE reviewed_edition(source TEXT PRIMARY KEY, matched_recording TEXT REFERENCES recording(source),
                               published TEXT NOT NULL, show TEXT NOT NULL, topic TEXT NOT NULL, credit_source TEXT NOT NULL,
                               CHECK(matched_recording IS NULL OR matched_recording = source));
+CREATE TABLE reviewed_programme_candidate(recording TEXT NOT NULL REFERENCES reviewed_edition(source),
+    day TEXT NOT NULL, slot INTEGER NOT NULL, quote TEXT NOT NULL, PRIMARY KEY(recording,slot),
+    FOREIGN KEY(day,slot) REFERENCES schedule_entry(day,id));
 CREATE TABLE reviewed_appearance(recording TEXT NOT NULL REFERENCES reviewed_edition(source), person TEXT NOT NULL,
                                  axis TEXT NOT NULL, assessment TEXT REFERENCES public_assessment(id),
                                  document TEXT NOT NULL, PRIMARY KEY(recording,person,axis));
@@ -205,6 +208,10 @@ def populate(db, data):
         db.executemany("INSERT INTO reviewed_edition VALUES(?,?,?,?,?,?)", [
             (ep["source"], ep["source"] if matched else None, ep["date"], ep["show"], ep["topic"], ep["creditSource"])
             for ep in catalogue if ep["source"] in reviewed_sources])
+    db.executemany("INSERT INTO reviewed_programme_candidate VALUES(?,?,?,?)", [
+        (ep["source"], ep["date"], candidate["id"], candidate["quote"])
+        for ep in reviews.get("unmatchedEditions", []) if ep["source"] in reviewed_sources
+        for candidate in ep.get("programmeCandidates", [])])
     for key, review in reviews.get("assessments", {}).items():
         db.execute("INSERT INTO public_assessment VALUES(?,?,?,?)", (key, review["subject"], review["axis"],
                    json.dumps(review, ensure_ascii=False)))

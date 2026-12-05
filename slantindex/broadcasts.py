@@ -217,6 +217,16 @@ def observed_broadcasts(directory, first, last, *, include_untimed=False):
             orgs = meta["organizations"]
             require(isinstance(orgs, list) and all(isinstance(org, str) and org.strip() for org in orgs)
                     and len(set(orgs)) == len(orgs), "Invalid organization credits")
+            if "programmeCandidates" in record:
+                candidates = record["programmeCandidates"]
+                require(not record["slots"] and isinstance(candidates, list) and candidates
+                        and all(isinstance(candidate, dict) and set(candidate) == {"id", "quote"}
+                                and type(candidate["id"]) is int and candidate["id"] > 0
+                                and isinstance(candidate["quote"], str) and candidate["quote"].strip()
+                                for candidate in candidates)
+                        and len({candidate["id"] for candidate in candidates}) == len(candidates),
+                        "Invalid programme candidates for an unmatched edition")
+                meta["programmeCandidates"] = candidates
             existing = episodes.setdefault(url, {**meta, "slots": []})
             require({k: v for k, v in existing.items() if k != "slots"} == meta, "Conflicting episode metadata")
             for slot in record["slots"]:

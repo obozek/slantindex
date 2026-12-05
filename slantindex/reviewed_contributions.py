@@ -164,12 +164,21 @@ def reviewed_window(directory, audit, broadcasts, timings, summary, complete, sc
     if audit is None:
         referenced = {decision.get("assessment") for decision in decisions}
         reviewed_recordings = {decision["recording"] for decision in decisions}
+        unmatched = []
+        for episode in episodes.values():
+            if episode["slots"] or episode["source"] not in reviewed_recordings:
+                continue
+            edition = {key: episode[key] for key in (
+                "source", "creditSource", "date", "show", "topic", "listedGuestCount", "organizations")}
+            if candidates := episode.get("programmeCandidates"):
+                entries = {entry["id"]: entry for entry in (schedule or {}).get(episode["date"], [])}
+                require(all(candidate["id"] in entries and entries[candidate["id"]]["title"] == episode["show"]
+                            for candidate in candidates), "Programme candidate does not match the daily schedule")
+                edition["programmeCandidates"] = sorted(candidates, key=lambda row: entries[row["id"]]["start"])
+            unmatched.append(edition)
         return {"decisions": decisions, "assessments": {
             key: review for key, review in reviews.items() if key in referenced},
-            "unmatchedEditions": [
-                {key: ep[key] for key in ("source", "creditSource", "date", "show", "topic", "listedGuestCount", "organizations")}
-                for ep in episodes.values() if not ep["slots"] and ep["source"] in reviewed_recordings
-            ]}
+            "unmatchedEditions": unmatched}
 
     audit["decisions"] = decisions
     audit["assessments"] = reviews

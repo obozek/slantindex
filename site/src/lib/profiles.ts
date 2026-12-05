@@ -30,6 +30,17 @@ export const photos: Record<string, {source:string; credit:string; license:strin
 type Appearance = (typeof editorialGuestProfiles)[number]["appearances"][number];
 const airings = dayPackets.flatMap(day => day.airings);
 const byRecording = Map.groupBy(airings, airing => airing.recording);
+const programmeByDate = new Map(dayPackets.map(day => [day.date, new Map(day.entries?.map(entry => [entry.id, entry]))]));
+const unmatchedBySource = new Map((data.textReviews?.unmatchedEditions ?? []).map(edition =>
+  [edition.date + "\n" + edition.creditSource, edition.programmeCandidates]));
+
+function appearanceCandidates(appearance: Appearance) {
+  const programme = programmeByDate.get(appearance.date);
+  return (unmatchedBySource.get(appearance.date + "\n" + appearance.url) ?? []).flatMap(candidate => {
+    const entry = programme?.get(candidate.id);
+    return entry ? [{...candidate, start: entry.start}] : [];
+  });
+}
 
 function appearanceSlots(appearance: Appearance) {
   const matchesSource = (row: {show: string; creditSource?: string | null}, source: string) =>
@@ -75,7 +86,7 @@ export const guests = data.mode === "observed" && !namedRelease
         const clip = excerptBySource.get(appearance.url);
         const excerpt = clip?.show === appearance.show && clip.date === appearance.date ? clip : undefined;
         const excerptBlock = excerpt && guestExcerptBlock(excerpt, appearance.excerptSlotId);
-        return {...appearance, slots: appearanceSlots(appearance), excerpt, excerptBlock};
+        return {...appearance, slots: appearanceSlots(appearance), programmeCandidates: appearanceCandidates(appearance), excerpt, excerptBlock};
       })
     }))
   : [];

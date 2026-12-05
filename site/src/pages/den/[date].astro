@@ -42,6 +42,10 @@ const clock = new Intl.DateTimeFormat("cs-CZ", {timeZone: "Europe/Prague", hour:
     <ul>{untimedGuests.map(({guest, appearance}) => <li>
       <a href={"/hoste/" + guest.id + "/"}>{guest.name}</a> · {appearance.show}<br/>
       <a href={appearance.url}>{appearance.topic}</a>
+      {appearance.programmeCandidates.length > 0 && <div class="programme-candidates">
+        <p>Možné bloky podle programu ČRo. Anotace sama nepotvrzuje účast v konkrétním bloku.</p>
+        <ul>{appearance.programmeCandidates.map(candidate => <li><time datetime={candidate.start}>{clock.format(new Date(candidate.start))}</time> · <q>{candidate.quote}</q></li>)}</ul>
+      </div>}
     </li>)}</ul>
   </section>}
   {packet.entries && <details class="schedule" open={packet.outsideWindow}><summary>Celý denní rozpis · {packet.entries.length} záznamů</summary>
@@ -77,5 +81,6 @@ const clock = new Intl.DateTimeFormat("cs-CZ", {timeZone: "Europe/Prague", hour:
   </section>}
 </Layout>
 <style>
+.programme-candidates{margin:.5rem 0 1rem}.programme-candidates p{margin:0 0 .25rem;color:var(--muted)}
 .schedule{margin-top:1.5rem}.airings{list-style:none;padding:0}.airings li{display:grid;grid-template-columns:4rem 1fr;gap:.7rem;border-top:1px solid var(--line);padding:.9rem 0}.airings time{font-variant-numeric:tabular-nums;color:var(--muted)}.airings p{margin:.1rem 0}.airings li:target{background:var(--wash)}
 </style>

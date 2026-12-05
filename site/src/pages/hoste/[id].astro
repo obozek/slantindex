@@ -27,7 +27,7 @@ const publishedDays = new Set(dayPackets.map(packet => packet.date));
 {a.institution ? <p>{a.affiliationRole ? a.affiliationRole + ": " : a.workplace ? "Pracoviště v době vysílání: " : "ČRo uvádí hosta za "}<a href={"/instituce/"+a.institution+"/"}>{a.workplace ?? institutions.find(i=>i.id===a.institution)?.name}</a>.</p> : null}
 {a.otherAffiliation && <p>{a.otherAffiliation.role}: <a href={"/instituce/" + a.otherAffiliation.institution + "/"}>{institutions.find(i => i.id === a.otherAffiliation.institution)?.name}</a>.</p>}
 {a.excerpt && <p><a href={"/porady/#ukazka-" + encodeURIComponent(a.excerpt.source)}>Doložená část pořadu</a>{a.excerptBlock && <> · <a href={"/den/" + a.date + "/#cast-" + a.excerptBlock.id}>Začátek bloku podle programu: {timeText(a.excerptBlock.start)}</a></>}</p>}
-{a.exactSlotUnknown && <p>Přesný čas rozhovoru není ověřen.{publishedDays.has(a.date) && <> <a href={"/den/" + a.date + "/#hoste-bez-casu"}>Denní program ČRo Plus</a>.</>}</p>}
+{a.exactSlotUnknown && <p>Přesný čas rozhovoru není ověřen.{publishedDays.has(a.date) && <> <a href={"/den/" + a.date + "/#hoste-bez-casu"}>{a.programmeCandidates.length ? "Porovnat s anotacemi programu" : "Denní program ČRo Plus"}</a>.</>}</p>}
 {publicDecisions.filter(d=>d.person===person.name && d.date===a.date &&
   (d.recording===a.archiveUrl || d.source===a.url || d.scopeSource===a.url) && d.assessment).map(d=>{
   const review = publicAssessments[d.assessment!];

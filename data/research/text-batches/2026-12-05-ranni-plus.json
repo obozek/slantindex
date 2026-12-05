@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-05",
+  "guestProfiles": [
+    {
+      "id": "lubos-komarek",
+      "name": "Luboš Komárek",
+      "description": "Ekonom a člen Národní rozpočtové rady od ledna 2026. V Ranním Plusu mluvil o návrhu státního rozpočtu na rok 2027 a možných úsporách.",
+      "portraitNote": {
+        "text": "Národní rozpočtová rada zveřejnila fotografii s kreditem KPS / Lukáš Janičina. Oprávnění k převzetí snímku chybí.",
+        "url": "https://www.rozpoctovarada.cz/lubos-komarek-se-ujima-funkce-clena-narodni-rozpoctove-rady/",
+        "label": "Národní rozpočtová rada – nástup do funkce a fotografie"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-02",
+          "show": "Ranní Plus",
+          "topic": "Návrh rozpočtu na rok 2027, schodek a možné úspory",
+          "url": "https://plus.rozhlas.cz/ekonom-pozor-na-priklad-francie-nebo-rumunska-nerikejme-si-ze-vyssi-vydaje-9660477",
+          "archiveUrl": "https://www.mujrozhlas.cz/ranni-plus/ekonom-pozor-na-priklad-francie-nebo-rumunska-nerikejme-si-ze-vyssi-vydaje-ufinancujeme",
+          "institution": "narodni-rozpoctova-rada",
+          "affiliationRole": "Člen rady v době rozhovoru",
+          "exactSlotUnknown": true,
+          "roleNote": "ČRo uvádí Komárka jako hosta a ekonoma z Národní rozpočtové rady. Vedla s ním rozhovor Daniela Vrbová, která je pod článkem podepsaná spolu s redakční značkou dci. Ministryně Alena Schillerová je v otázce zmíněna. Text připisuje doporučení Komárkovi, zastoupení rady v tomto rozhovoru z něj nelze doložit.",
+          "professionalSource": {
+            "label": "Národní rozpočtová rada – nástup do funkce 27. ledna 2026",
+            "url": "https://www.rozpoctovarada.cz/lubos-komarek-se-ujima-funkce-clena-narodni-rozpoctove-rady/"
+          },
+          "economic": "Rozhovor se týká rozpočtu, sektorových daní a důchodových výdajů. Komárek doporučuje držet se zákonné valorizace. Uvedené dílčí opatření nedokládá jeho návrh na změnu celkového zdanění nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Luboš Komárek",
+            "date": "2026-12-02",
+            "locator": "Odpověď na otázku, kde lze ušetřit",
+            "quote": "Příspěvek 2000 korun mi připadá jako zbytečný a zatěžující veřejné finance",
+            "url": "https://plus.rozhlas.cz/ekonom-pozor-na-priklad-francie-nebo-rumunska-nerikejme-si-ze-vyssi-vydaje-9660477"
+          },
+          "cultural": "Doložený rozhovor řeší výdaje rozpočtu, daňové prostředí a valorizaci důchodů. Záznam rozhovoru v článku vymezuje toto vystoupení mimo kulturní osu. Rozhodnutí se vztahuje pouze na Komárkův příspěvek.",
+          "culturalEvidence": {
+            "author": "Daniela Vrbová, dci (ČRo)",
+            "date": "2026-12-02",
+            "locator": "Úvod k rozhovoru o rozpočtu",
+            "quote": "Sněmovna ale může rozhodovat o přesunech peněz mezi jednotlivými kapitolami.",
+            "url": "https://plus.rozhlas.cz/ekonom-pozor-na-priklad-francie-nebo-rumunska-nerikejme-si-ze-vyssi-vydaje-9660477"
+          }
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/ekonom-pozor-na-priklad-francie-nebo-rumunska-nerikejme-si-ze-vyssi-vydaje-9660477": {
+      "guests": ["Luboš Komárek"],
+      "presenters": ["Daniela Vrbová"],
+      "byline": ["Daniela Vrbová", "dci"],
+      "creditSource": "https://plus.rozhlas.cz/ekonom-pozor-na-priklad-francie-nebo-rumunska-nerikejme-si-ze-vyssi-vydaje-9660477"
+    }
+  },
+  "images": {
+    "zdenek-zajicek": {
+      "source": "https://commons.wikimedia.org/wiki/File:Podpis_memoranda_s_%C3%BA%C5%99adem_pr%C3%A1ce_a_panelov%C3%A1_diskuse_21._06._2024_01.jpg",
+      "credit": "Zuzana Homolka Fedorová / Národní knihovna ČR",
+      "license": "CC BY-SA 4.0",
+      "alt": "Zdeněk Zajíček při podpisu memoranda s Úřadem práce v červnu 2024",
+      "image": "/profily/zdenek-zajicek.webp"
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/ranni-plus/ekonom-pozor-na-priklad-francie-nebo-rumunska-nerikejme-si-ze-vyssi-vydaje-ufinancujeme",
+      "date": "2026-12-02",
+      "person": "Luboš Komárek",
+      "subject": "lubos-komarek",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/ekonom-pozor-na-priklad-francie-nebo-rumunska-nerikejme-si-ze-vyssi-vydaje-9660477",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/plus.json",
+      "quote": "Příspěvek 2000 korun mi připadá jako zbytečný a zatěžující veřejné finance",
+      "reason": "Rozhovor se týká rozpočtu, sektorových daní a důchodových výdajů. Komárek doporučuje držet se zákonné valorizace. Uvedené dílčí opatření nedokládá jeho návrh na změnu celkového zdanění nebo přerozdělování.",
+      "author": "Luboš Komárek",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "bc44d1b",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/ranni-plus/ekonom-pozor-na-priklad-francie-nebo-rumunska-nerikejme-si-ze-vyssi-vydaje-ufinancujeme",
+      "date": "2026-12-02",
+      "person": "Luboš Komárek",
+      "subject": "lubos-komarek",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/ekonom-pozor-na-priklad-francie-nebo-rumunska-nerikejme-si-ze-vyssi-vydaje-9660477",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/plus.json",
+      "quote": "Sněmovna ale může rozhodovat o přesunech peněz mezi jednotlivými kapitolami.",
+      "reason": "Doložený rozhovor řeší výdaje rozpočtu, daňové prostředí a valorizaci důchodů. Rozhodnutí o kulturní nerelevanci se vztahuje pouze na Komárkův příspěvek v magazínu.",
+      "author": "Daniela Vrbová, dci (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "bc44d1b",
+      "origin": "automated"
+    }
+  ]
+}

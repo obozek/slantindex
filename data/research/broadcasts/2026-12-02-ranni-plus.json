@@ -1,0 +1,31 @@
+[
+  {
+    "show": "Ranní Plus",
+    "date": "2026-12-02",
+    "topic": "Návrh rozpočtu na rok 2027, schodek a možné úspory",
+    "source": "https://www.mujrozhlas.cz/ranni-plus/ekonom-pozor-na-priklad-francie-nebo-rumunska-nerikejme-si-ze-vyssi-vydaje-ufinancujeme",
+    "creditSource": "https://plus.rozhlas.cz/ekonom-pozor-na-priklad-francie-nebo-rumunska-nerikejme-si-ze-vyssi-vydaje-9660477",
+    "guestCredits": [
+      {
+        "name": "Luboš Komárek",
+        "capacity": "ekonom a člen Národní rozpočtové rady"
+      }
+    ],
+    "organizations": [],
+    "programmeCandidates": [
+      {
+        "id": 21440736,
+        "quote": "rozpočet, který jde dnes ve Sněmovně do 3. čtení"
+      },
+      {
+        "id": 21440741,
+        "quote": "schválení rozpočtu se schodkem 386 miliard korun"
+      },
+      {
+        "id": 21440746,
+        "quote": "Jaké výtky k rozpočtu má opozice"
+      }
+    ],
+    "slots": []
+  }
+]

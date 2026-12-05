@@ -108,6 +108,8 @@ A decision with `status: "relevant"` and `assessment: null` documents relevance 
 
 The same export includes `textReviews.unmatchedEditions` for dated, reviewed interviews with a public guest credit and an unknown station slot. Join their `source` to `textReviews.decisions[].recording`. In SQLite, join through `reviewed_edition.source`. A null `matched_recording` means the edition appears only among text reviews. It has no row in `recording` or `airing` and contributes nothing to the schedule match counts.
 
+An unmatched edition may include `programmeCandidates`, each with the schedule entry `id` and a passage from its description. Join each candidate to `scheduleEntries[edition.date]` or the SQLite table `reviewed_programme_candidate`. These entries identify possible programme blocks for further verification. They give no evidence of an original airing, repeat or airtime weight.
+
 To compare with ČRo directly, request one date. To replay the source comparison offline, pass a saved original daily response, or a directory of `YYYY-MM-DD.json` responses for all recovered dates. A mismatch can reflect a subsequent broadcaster update or an accepted editorial correction. The verifier exits nonzero and reports the differing field.
 
 ```sh

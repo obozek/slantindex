@@ -64,7 +64,15 @@ class PublicVerificationTests(unittest.TestCase):
     def test_interview_without_a_programme_slot_is_exported_as_text_evidence(self):
         data = edition("observed", end=date(2026, 12, 4))
         bundle = data["textReviews"]
-        interview, = [item for item in bundle["unmatchedEditions"] if item["show"] == "Ranní Plus"]
+        interviews = {item["date"]: item for item in bundle["unmatchedEditions"] if item["show"] == "Ranní Plus"}
+        interview = interviews["2026-12-04"]
+        komarek = interviews["2026-12-02"]
+        self.assertEqual([item["id"] for item in interview["programmeCandidates"]], [21440966])
+        self.assertEqual([item["id"] for item in komarek["programmeCandidates"]], [21440736, 21440741, 21440746])
+        self.assertEqual({(item["person"], item["axis"], item["status"], item["assessment"], tuple(item["slots"]))
+                          for item in bundle["decisions"] if item["recording"] == komarek["source"]},
+                         {("Luboš Komárek", "economic", "relevant", None, ()),
+                          ("Luboš Komárek", "cultural", "excluded", None, ())})
         recording = interview["source"]
         self.assertNotIn(recording, {item["source"] for item in data["broadcasts"]})
         decisions = [item for item in bundle["decisions"] if item["recording"] == recording]
@@ -83,7 +91,14 @@ class PublicVerificationTests(unittest.TestCase):
             self.assertIsNone(db.execute("SELECT source FROM recording WHERE source = ?", (recording,)).fetchone())
             self.assertEqual(db.execute("SELECT count(*) FROM reviewed_appearance WHERE recording = ?",
                                         (recording,)).fetchone(), (2,))
+            self.assertEqual(db.execute("SELECT slot FROM reviewed_programme_candidate WHERE recording = ?",
+                                        (recording,)).fetchall(), [(21440966,)])
             self.assertEqual(db.execute("PRAGMA foreign_key_check").fetchall(), [])
+        invalid = deepcopy(data)
+        invalid_edition = next(item for item in invalid["textReviews"]["unmatchedEditions"] if item["source"] == recording)
+        invalid_edition["programmeCandidates"][0]["id"] = 1
+        with self.assertRaisesRegex(ValueError, "Invalid programme candidates"):
+            verify(invalid)
         interview["slots"] = [{"id": 21440966}]
         with self.assertRaisesRegex(ValueError, "Invalid unmatched text review edition"):
             verify(data)

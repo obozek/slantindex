@@ -562,7 +562,7 @@ def verify_text_reviews(data):
         source = edition["source"]
         if source in recordings:
             raise ValueError("Duplicate text review edition")
-        if (set(edition) != {"source", "creditSource", "date", "show", "topic", "listedGuestCount", "organizations"}
+        if (set(edition) - {"programmeCandidates"} != {"source", "creditSource", "date", "show", "topic", "listedGuestCount", "organizations"}
                 or not data["first"] <= date.fromisoformat(edition["date"]).isoformat() <= data["last"]
                 or not edition["show"] or not edition["topic"]
                 or type(edition["listedGuestCount"]) is not int or edition["listedGuestCount"] < 1):
@@ -571,6 +571,17 @@ def verify_text_reviews(data):
             url = urlsplit(edition[field])
             if url.scheme != "https" or not url.netloc:
                 raise ValueError("Invalid unmatched edition source")
+        if "programmeCandidates" in edition:
+            entries = {e["id"]: e for e in (data.get("scheduleEntries") or {}).get(edition["date"], [])}
+            candidates = edition["programmeCandidates"]
+            if (not isinstance(candidates, list) or not candidates
+                    or any(not isinstance(c, dict) or set(c) != {"id", "quote"}
+                           or type(c["id"]) is not int or c["id"] not in entries
+                           or entries[c["id"]]["title"] != edition["show"]
+                           or not isinstance(c["quote"], str) or not c["quote"].strip() for c in candidates)):
+                raise ValueError("Invalid programme candidates")
+            ids = [c["id"] for c in candidates]
+            check(ids, sorted(set(ids), key=lambda slot: entries[slot]["start"]), "programme candidate order")
         unmatched.add(source)
         recordings[source] = edition
     assessments = bundle["assessments"]
