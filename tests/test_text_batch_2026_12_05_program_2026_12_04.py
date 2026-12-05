@@ -13,6 +13,8 @@ GUESTS = {
     "Eva Hladíková",
     "Lubomír Hladík",
     "Petr Koubský",
+    "Kateřina Chauveau",
+    "Zdeněk Zajíček",
 }
 NEW_PROFILE_IDS = {
     "kristina-rohackova",
@@ -20,6 +22,8 @@ NEW_PROFILE_IDS = {
     "irena-kalhousova",
     "eva-hladikova",
     "lubomir-hladik",
+    "katerina-chauveau",
+    "zdenek-zajicek",
 }
 
 
@@ -37,14 +41,21 @@ class TextBatch20261205Program20261204Test(unittest.TestCase):
         ) as handle:
             cls.schedule = list(csv.DictReader(handle))
 
-    def test_four_editions_cover_nine_program_terms_and_five_reprises(self):
-        self.assertEqual(len(self.broadcasts), 4)
+    def test_six_editions_cover_ten_certain_program_terms_and_five_reprises(self):
+        self.assertEqual(len(self.broadcasts), 6)
         slots = [slot for item in self.broadcasts for slot in item["slots"]]
-        self.assertEqual(len(slots), 9)
+        self.assertEqual(len(slots), 10)
         self.assertEqual(sum(slot["repeat"] for slot in slots), 5)
-        self.assertEqual(len({slot["id"] for slot in slots}), 9)
+        self.assertEqual(len({slot["id"] for slot in slots}), 10)
         schedule_ids = {int(row["id"]) for row in self.schedule}
         self.assertTrue({slot["id"] for slot in slots}.issubset(schedule_ids))
+        ranní = next(item for item in self.broadcasts if item["show"] == "Ranní Plus")
+        self.assertEqual(ranní["slots"], [])
+        zajicek = next(
+            item for item in self.batch["guestProfiles"]
+            if item["id"] == "zdenek-zajicek"
+        )
+        self.assertTrue(zajicek["appearances"][0]["exactSlotUnknown"])
 
     def test_guests_are_separate_from_presenters_and_authors(self):
         guests = {
@@ -69,6 +80,7 @@ class TextBatch20261205Program20261204Test(unittest.TestCase):
         self.assertIn("petr-koubsky", patch_ids)
         institutions = {item["id"] for item in self.batch["institutions"]}
         self.assertIn("herzlovo-centrum-izraelskych-studii", institutions)
+        self.assertIn("bwindi-orphans", institutions)
         affiliation = next(
             item for item in self.batch["affiliations"]
             if item["guest"] == "irena-kalhousova"
@@ -81,27 +93,44 @@ class TextBatch20261205Program20261204Test(unittest.TestCase):
             item["guest"] in {"eva-hladikova", "lubomir-hladik"}
             for item in self.batch["affiliations"]
         ))
+        affiliations = {
+            item["guest"]: item["institution"]
+            for item in self.batch["affiliations"]
+        }
+        self.assertEqual(affiliations["katerina-chauveau"], "bwindi-orphans")
+        self.assertEqual(affiliations["zdenek-zajicek"], "hospodarska-komora-cr")
 
-    def test_twelve_axis_decisions_are_evidenced_exclusions_not_neutral_scores(self):
+    def test_sixteen_axis_decisions_distinguish_relevance_and_exclusion(self):
         reviews = [
             item for item in self.batch["reviewedAppearances"]
             if item["date"] == DATE
         ]
-        self.assertEqual(len(reviews), 12)
+        self.assertEqual(len(reviews), 16)
         self.assertEqual({item["person"] for item in reviews}, GUESTS)
         self.assertEqual({item["axis"] for item in reviews}, {"economic", "cultural"})
-        self.assertTrue(all(item["status"] == "excluded" for item in reviews))
-        self.assertTrue(all(item["assessment"] is None for item in reviews))
+        relevant = [item for item in reviews if item["status"] == "relevant"]
+        excluded = [item for item in reviews if item["status"] == "excluded"]
+        self.assertEqual(len(relevant), 1)
+        self.assertEqual(len(excluded), 15)
+        self.assertEqual(relevant[0]["subject"], "hospodarska-komora-cr")
+        self.assertEqual(relevant[0]["axis"], "cultural")
+        self.assertEqual(
+            relevant[0]["assessment"],
+            "hospodarska-komora-cultural-2026-12",
+        )
+        self.assertTrue(all(item["assessment"] is None for item in excluded))
         self.assertTrue(all(
             item["reason"] and item["source"] and item["quote"]
             and item["author"] and item["date"]
             for item in reviews
         ))
-        self.assertFalse(any(
-            item.get("score") == 0
-            for item in self.batch["assessments"]
-            if item.get("date") == DATE
-        ))
+        assessment = next(
+            item for item in self.batch["assessments"]
+            if item["id"] == "hospodarska-komora-cultural-2026-12"
+        )
+        self.assertEqual(assessment["score"], 1)
+        self.assertEqual(assessment["organization"], "Hospodářská komora ČR")
+        self.assertFalse(any(item.get("score") == 0 for item in self.batch["assessments"]))
 
     def test_multi_guest_editions_use_equal_share_but_single_guest_editions_do_not(self):
         reviews = [
@@ -125,6 +154,29 @@ class TextBatch20261205Program20261204Test(unittest.TestCase):
             "creditMethod" not in item and "participantCount" not in item
             for item in single
         ))
+
+    def test_images_are_verified_but_not_copied_without_transfer_rights(self):
+        profiles = {
+            item["id"]: item for item in self.batch["guestProfiles"]
+        }
+        for profile_id in ("katerina-chauveau", "zdenek-zajicek"):
+            note = profiles[profile_id]["portraitNote"]
+            self.assertIn("nekopírujeme", note["text"])
+            self.assertTrue(note["url"].startswith("https://"))
+        institution = next(
+            item for item in self.batch["institutions"]
+            if item["id"] == "bwindi-orphans"
+        )
+        self.assertIn("licenci", institution["finding"])
+
+    def test_complete_december_third_schedule_is_archived(self):
+        with (ROOT / "data/research/schedules/daily/2026-12-03.csv").open(
+            newline=""
+        ) as handle:
+            schedule = list(csv.DictReader(handle))
+        self.assertEqual(len(schedule), 88)
+        archive = json.loads((ROOT / "data/archive/2026-12.json").read_text())
+        self.assertEqual(archive["2026-12-03"]["counts"][0], 88)
 
 
 if __name__ == "__main__":

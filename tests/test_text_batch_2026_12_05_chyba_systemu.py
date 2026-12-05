@@ -56,9 +56,9 @@ class TextBatch20261205ChybaSystemuTest(unittest.TestCase):
         self.assertEqual(economic["status"], "insufficient")
         self.assertIsNone(economic["score"])
 
-    def test_three_new_scores_are_evidenced_and_no_neutral_score_is_invented(self):
+    def test_four_new_scores_are_evidenced_and_no_neutral_score_is_invented(self):
         scored = [item for item in self.batch["assessments"] if item["status"] == "scored"]
-        self.assertEqual(len(scored), 3)
+        self.assertEqual(len(scored), 4)
         self.assertEqual({item["score"] for item in scored}, {1})
         self.assertTrue(
             all(item["reason"] and item["counterevidence"] and item["evidence"]["quote"] for item in scored)

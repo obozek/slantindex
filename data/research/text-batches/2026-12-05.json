@@ -243,6 +243,89 @@
           }
         }
       ]
+    },
+    {
+      "id": "katerina-chauveau",
+      "name": "Kateřina Chauveau",
+      "description": "Zakladatelka a vedoucí organizace Bwindi Orphans, která podporuje děti a rodiny v ugandském regionu Bwindi. V Hovorech popsala fungování projektu a jeho financování.",
+      "portraitNote": {
+        "text": "Oficiální web Bwindi Orphans Kateřinu Chauveau uvádí a publikuje fotografie, ale neudává licenci k jejich převzetí. Fotografii proto nekopírujeme.",
+        "url": "https://www.bwindiorphans.org/?page_id=11",
+        "label": "Bwindi Orphans – lidé projektu"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-04",
+          "show": "Hovory",
+          "topic": "Pomoc dětem v ugandském Bwindi a provoz organizace Bwindi Orphans",
+          "url": "https://plus.rozhlas.cz/je-vzdycky-hezke-videt-ze-pomoc-chudym-detem-stoji-lidem-za-rika-zakladatelka-9660905",
+          "institution": "bwindi-orphans",
+          "affiliationRole": "Zakladatelka a vedoucí organizace",
+          "roleNote": "ČRo uvádí Kateřinu Chauveau jako jedinou hostku a zakladatelku organizace Bwindi Orphans. Vladimír Kroc je moderátor a autor, dci je redakční spoluautor. Program dokládá premiéru 4. prosince; ranní vysílání téhož dne patří předchozímu vydání, proto se jako repríza této účasti nepočítá.",
+          "professionalSource": {
+            "label": "Bwindi Orphans – lidé projektu",
+            "url": "https://www.bwindiorphans.org/?page_id=11"
+          },
+          "economic": "Chauveau popisuje úsporný provoz soukromé dobročinné organizace a využití výnosů z místních výrobků. Nenavrhuje změnu celkových daní, veřejných výdajů ani přerozdělování, proto je příspěvek ekonomicky mimo rozsah.",
+          "economicEvidence": {
+            "author": "Kateřina Chauveau",
+            "date": "2026-12-04",
+            "locator": "Popis provozu organizace",
+            "quote": "Snažíme se hlavně hodně šetřit, mít minimum nákladů.",
+            "url": "https://plus.rozhlas.cz/je-vzdycky-hezke-videt-ze-pomoc-chudym-detem-stoji-lidem-za-rika-zakladatelka-9660905"
+          },
+          "cultural": "Propojování dárců s potřebnými dětmi je popisem dobročinné činnosti, nikoli návrhem změny osobních práv, rovnosti nebo závazných pravidel soukromého života. Příspěvek je na kulturní ose mimo rozsah a nevytváří skóre 0.",
+          "culturalEvidence": {
+            "author": "Kateřina Chauveau",
+            "date": "2026-12-04",
+            "locator": "Poslání projektu",
+            "quote": "Spojujeme dva světy, a to je svět potřebných dětí v Bwindi a svět dobrých duší, které pomáhají.",
+            "url": "https://plus.rozhlas.cz/je-vzdycky-hezke-videt-ze-pomoc-chudym-detem-stoji-lidem-za-rika-zakladatelka-9660905"
+          }
+        }
+      ]
+    },
+    {
+      "id": "zdenek-zajicek",
+      "name": "Zdeněk Zajíček",
+      "description": "Prezident Hospodářské komory ČR. V Ranním Plus jménem komory podpořil jednodušší přechod pracujících ukrajinských uprchlíků na časově omezený dlouhodobější pobyt.",
+      "portraitNote": {
+        "text": "Oficiální stránka vedení Hospodářské komory ČR ověřuje osobu i funkci a publikuje portrét, ale licenci k převzetí snímku neuvádí. Fotografii proto nekopírujeme.",
+        "url": "https://www.komora.cz/o-nas/vedeni-hkcr/",
+        "label": "Hospodářská komora ČR – vedení"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-04",
+          "show": "Ranní Plus",
+          "topic": "Přechod pracujících ukrajinských uprchlíků na dlouhodobější pobyt",
+          "url": "https://plus.rozhlas.cz/stojime-o-pracujici-ukrajince-administrativa-mela-byt-jednoducha-zada-9660998",
+          "institution": "hospodarska-komora-cr",
+          "affiliationRole": "Prezident",
+          "exactSlotUnknown": true,
+          "roleNote": "ČRo uvádí Zdeňka Zajíčka jako hosta a prezidenta Hospodářské komory ČR; Martina Mašková je moderátorka a spolu s redakční značkou esta autorka textu. Zajíček výslovně mluví za komoru. Text však neumožňuje spolehlivě určit jeden z několika programových bloků Ranního Plus ani reprízu, proto konkrétní čas bez důkazu nepřiřazujeme.",
+          "professionalSource": {
+            "label": "Hospodářská komora ČR – vedení",
+            "url": "https://www.komora.cz/o-nas/vedeni-hkcr/"
+          },
+          "economic": "Rozhovor zmiňuje potřeby trhu práce a veřejné odvody, ale Zajíček v doložené pasáži nenavrhuje změnu celkové úrovně daní, veřejných výdajů nebo přerozdělování. Konkrétní příspěvek je proto ekonomicky mimo rozsah, i když má komora samostatně doložené ekonomické skóre.",
+          "economicEvidence": {
+            "author": "Zdeněk Zajíček za Hospodářskou komoru ČR",
+            "date": "2026-12-04",
+            "locator": "Návrh administrativního postupu",
+            "quote": "Podmínky splnit musí, ale udělejme to pro ně co nejpříjemnější.",
+            "url": "https://plus.rozhlas.cz/stojime-o-pracujici-ukrajince-administrativa-mela-byt-jednoducha-zada-9660998"
+          },
+          "cultural": "Zajíček jménem komory podporuje jednodušší přechod pracujících uprchlíků k časově omezenému pětiletému pobytu. Jde o omezené rozšíření právní možnosti pobytu v jedné oblasti, proto institucionální kulturní skóre činí +1; zachování podmínek a časového omezení nedokládá +2.",
+          "culturalEvidence": {
+            "author": "Zdeněk Zajíček za Hospodářskou komoru ČR",
+            "date": "2026-12-04",
+            "locator": "Návrh přechodu na dlouhodobější pobyt",
+            "quote": "Pokud najdeme cestu, jak dočasný pobyt převést na dlouhodobější, tak to české firmy přivítají. A my za Hospodářskou komoru budeme určitě nápomocni takové cestě, která to maximálně zjednoduší.",
+            "url": "https://plus.rozhlas.cz/stojime-o-pracujici-ukrajince-administrativa-mela-byt-jednoducha-zada-9660998"
+          }
+        }
+      ]
     }
   ],
   "guestProfilePatches": [
@@ -415,6 +498,38 @@
           "url": "https://plus.rozhlas.cz/kalhousova-netanjahu-skodil-tim-ze-neumel-odejit-i-pro-cesko-bude-lepsi-kdyz-v-9660997"
         }
       ]
+    },
+    {
+      "id": "bwindi-orphans",
+      "name": "Bwindi Orphans",
+      "kind": "Dobročinná organizace",
+      "description": "Česko-ugandský dobročinný projekt podporující vzdělávání, zdravotní péči a obživu dětí a rodin v regionu Bwindi v Ugandě.",
+      "about": "https://www.bwindiorphans.org/?page_id=375",
+      "finding": "ČRo uvádí Kateřinu Chauveau jako zakladatelku organizace a oficiální web ji uvádí mezi lidmi projektu. V Hovorech popisuje provoz a poslání organizace; ani jedna osa však v tomto vydání neobsahuje návrh veřejné politiky v rozsahu metodiky. Oficiální web publikuje logo, ale licenci k jeho převzetí neuvádí, proto je nekopírujeme.",
+      "publication": "https://www.bwindiorphans.org/?page_id=11",
+      "example": {
+        "date": "2026-12-04",
+        "show": "Hovory",
+        "topic": "Pomoc dětem v ugandském Bwindi a provoz organizace Bwindi Orphans",
+        "url": "https://plus.rozhlas.cz/je-vzdycky-hezke-videt-ze-pomoc-chudym-detem-stoji-lidem-za-rika-zakladatelka-9660905"
+      },
+      "logoRules": "https://www.bwindiorphans.org/?page_id=375",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-04",
+          "reason": "Popis úsporného provozu soukromé charity a využití výnosů z výrobků neobsahuje návrh změny celkových daní, veřejných výdajů nebo přerozdělování. Příspěvek je na ekonomické ose mimo rozsah.",
+          "document": "ČRo Plus – Hovory",
+          "url": "https://plus.rozhlas.cz/je-vzdycky-hezke-videt-ze-pomoc-chudym-detem-stoji-lidem-za-rika-zakladatelka-9660905"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-04",
+          "reason": "Dobročinné poslání organizace není bez návrhu změny osobních práv, rovnosti nebo závazných společenských pravidel kulturním skóre. Příspěvek je mimo rozsah.",
+          "document": "ČRo Plus – Hovory",
+          "url": "https://plus.rozhlas.cz/je-vzdycky-hezke-videt-ze-pomoc-chudym-detem-stoji-lidem-za-rika-zakladatelka-9660905"
+        }
+      ]
     }
   ],
   "affiliations": [
@@ -433,6 +548,22 @@
       "checked": "2026-12-05",
       "source": "https://ims.fsv.cuni.cz/institut/lide-na-ims/herzlovo-centrum-izraelskych-studii",
       "label": "FSV UK – Herzlovo centrum a jeho vedení"
+    },
+    {
+      "guest": "katerina-chauveau",
+      "institution": "bwindi-orphans",
+      "role": "Zakladatelka a vedoucí organizace",
+      "checked": "2026-12-05",
+      "source": "https://www.bwindiorphans.org/?page_id=11",
+      "label": "Bwindi Orphans – lidé projektu"
+    },
+    {
+      "guest": "zdenek-zajicek",
+      "institution": "hospodarska-komora-cr",
+      "role": "Prezident",
+      "checked": "2026-12-05",
+      "source": "https://www.komora.cz/o-nas/vedeni-hkcr/",
+      "label": "Hospodářská komora ČR – vedení"
     }
   ],
   "credits": {
@@ -465,6 +596,18 @@
       "guests": ["Petr Koubský"],
       "byline": ["David Slížek", "jud"],
       "creditSource": "https://plus.rozhlas.cz/koubsky-o-kyberutoku-na-portal-obcana-je-prekvapive-jak-snadno-jde-vypadku-muze-9660949"
+    },
+    "https://plus.rozhlas.cz/je-vzdycky-hezke-videt-ze-pomoc-chudym-detem-stoji-lidem-za-rika-zakladatelka-9660905": {
+      "presenters": ["Vladimír Kroc"],
+      "guests": ["Kateřina Chauveau"],
+      "byline": ["Vladimír Kroc", "dci"],
+      "creditSource": "https://plus.rozhlas.cz/je-vzdycky-hezke-videt-ze-pomoc-chudym-detem-stoji-lidem-za-rika-zakladatelka-9660905"
+    },
+    "https://plus.rozhlas.cz/stojime-o-pracujici-ukrajince-administrativa-mela-byt-jednoducha-zada-9660998": {
+      "presenters": ["Martina Mašková"],
+      "guests": ["Zdeněk Zajíček"],
+      "byline": ["Martina Mašková", "esta"],
+      "creditSource": "https://plus.rozhlas.cz/stojime-o-pracujici-ukrajince-administrativa-mela-byt-jednoducha-zada-9660998"
     }
   },
   "assessments": [
@@ -575,6 +718,33 @@
         "locator": "Úvodní teze k roli umění"
       },
       "evidenceHash": "ef6b89b63f08eb3af4c9612b61f1005296a2871d5477f3f8146c580b6875fa37"
+    },
+    {
+      "id": "hospodarska-komora-cultural-2026-12",
+      "subject": "hospodarska-komora-cr",
+      "organization": "Hospodářská komora ČR",
+      "axis": "cultural",
+      "score": 1,
+      "since": "2026-12-04",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "393c67f",
+      "reviewedAt": "2026-12-05",
+      "reason": "Prezident Hospodářské komory jménem komory podporuje jednodušší přechod pracujících ukrajinských uprchlíků z dočasné ochrany na časově omezený dlouhodobější pobyt. Omezené rozšíření právní možnosti pobytu v jedné oblasti odpovídá institucionálnímu kulturnímu skóre +1.",
+      "counterevidence": "Komora trvá na splnění podmínek a Zajíček uvádí časově omezené povolení, například na pět let. Podklad proto nedokládá široké rozšíření osobních práv ve více oblastech potřebné pro +2. Skóre patří komoře, nikoli Zajíčkovi osobně.",
+      "evidence": {
+        "author": "Zdeněk Zajíček za Hospodářskou komoru ČR",
+        "date": "2026-12-04",
+        "url": "https://plus.rozhlas.cz/stojime-o-pracujici-ukrajince-administrativa-mela-byt-jednoducha-zada-9660998",
+        "quote": "Pokud najdeme cestu, jak dočasný pobyt převést na dlouhodobější, tak to české firmy přivítají. A my za Hospodářskou komoru budeme určitě nápomocni takové cestě, která to maximálně zjednoduší.",
+        "locator": "Návrh přechodu na dlouhodobější pobyt"
+      },
+      "evidenceHash": "08179184e2e9bd1ca511eb440ee8cda180907db6e25d26fdcfd5078bdb61e5fa"
     }
   ],
   "reviewedAppearances": [
@@ -964,6 +1134,86 @@
       "revision": 1,
       "reviewedAt": "2026-12-05",
       "ruleVersion": "f7bc36c",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/je-vzdycky-hezke-videt-ze-pomoc-chudym-detem-stoji-lidem-za-rika-zakladatelka-9660905",
+      "date": "2026-12-04",
+      "person": "Kateřina Chauveau",
+      "subject": "katerina-chauveau",
+      "capacity": "institution",
+      "organization": "Bwindi Orphans",
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/je-vzdycky-hezke-videt-ze-pomoc-chudym-detem-stoji-lidem-za-rika-zakladatelka-9660905",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json",
+      "quote": "Snažíme se hlavně hodně šetřit, mít minimum nákladů.",
+      "reason": "Popis úsporného provozu soukromé dobročinné organizace neobsahuje návrh změny celkových daní, veřejných výdajů ani přerozdělování.",
+      "author": "Kateřina Chauveau za Bwindi Orphans",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "393c67f",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/je-vzdycky-hezke-videt-ze-pomoc-chudym-detem-stoji-lidem-za-rika-zakladatelka-9660905",
+      "date": "2026-12-04",
+      "person": "Kateřina Chauveau",
+      "subject": "katerina-chauveau",
+      "capacity": "institution",
+      "organization": "Bwindi Orphans",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/je-vzdycky-hezke-videt-ze-pomoc-chudym-detem-stoji-lidem-za-rika-zakladatelka-9660905",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json",
+      "quote": "Spojujeme dva světy, a to je svět potřebných dětí v Bwindi a svět dobrých duší, které pomáhají.",
+      "reason": "Popis dobročinného poslání neformuluje změnu osobních práv, rovnosti ani závazných pravidel soukromého života.",
+      "author": "Kateřina Chauveau za Bwindi Orphans",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "393c67f",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/stojime-o-pracujici-ukrajince-administrativa-mela-byt-jednoducha-zada-9660998",
+      "date": "2026-12-04",
+      "person": "Zdeněk Zajíček",
+      "subject": "hospodarska-komora-cr",
+      "capacity": "institution",
+      "organization": "Hospodářská komora ČR",
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/stojime-o-pracujici-ukrajince-administrativa-mela-byt-jednoducha-zada-9660998",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json",
+      "quote": "Podmínky splnit musí, ale udělejme to pro ně co nejpříjemnější.",
+      "reason": "Návrh zjednodušit pobytovou administrativu neurčuje změnu celkové úrovně daní, veřejných výdajů ani přerozdělování. Dřívější ekonomické skóre komory se proto na tento příspěvek nepoužije.",
+      "author": "Zdeněk Zajíček za Hospodářskou komoru ČR",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "393c67f",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/stojime-o-pracujici-ukrajince-administrativa-mela-byt-jednoducha-zada-9660998",
+      "date": "2026-12-04",
+      "person": "Zdeněk Zajíček",
+      "subject": "hospodarska-komora-cr",
+      "capacity": "institution",
+      "organization": "Hospodářská komora ČR",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "hospodarska-komora-cultural-2026-12",
+      "source": "https://plus.rozhlas.cz/stojime-o-pracujici-ukrajince-administrativa-mela-byt-jednoducha-zada-9660998",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json",
+      "quote": "Pokud najdeme cestu, jak dočasný pobyt převést na dlouhodobější, tak to české firmy přivítají. A my za Hospodářskou komoru budeme určitě nápomocni takové cestě, která to maximálně zjednoduší.",
+      "reason": "Zajíček výslovně jménem komory podporuje jednodušší přechod k časově omezenému dlouhodobějšímu pobytu. Pro příspěvek se použije institucionální kulturní skóre +1, nikoli osobní skóre hosta.",
+      "author": "Zdeněk Zajíček za Hospodářskou komoru ČR",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "393c67f",
       "origin": "automated"
     }
   ]

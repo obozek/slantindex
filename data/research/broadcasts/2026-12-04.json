@@ -128,5 +128,46 @@
         "repeat": true
       }
     ]
+  },
+  {
+    "show": "Hovory",
+    "date": "2026-12-04",
+    "topic": "Pomoc dětem v ugandském Bwindi a provoz organizace Bwindi Orphans",
+    "source": "https://www.mujrozhlas.cz/hovory/je-vzdycky-hezke-videt-ze-pomoc-chudym-detem-stoji-lidem-za-rika-zakladatelka-organizace",
+    "creditSource": "https://plus.rozhlas.cz/je-vzdycky-hezke-videt-ze-pomoc-chudym-detem-stoji-lidem-za-rika-zakladatelka-9660905",
+    "guestCredits": [
+      {
+        "name": "Kateřina Chauveau",
+        "capacity": "zakladatelka a vedoucí organizace Bwindi Orphans"
+      }
+    ],
+    "organizations": [
+      "Bwindi Orphans"
+    ],
+    "slots": [
+      {
+        "id": 21441037,
+        "start": "2026-12-04T22:05:00+01:00",
+        "end": "2026-12-04T22:30:00+01:00",
+        "repeat": false
+      }
+    ]
+  },
+  {
+    "show": "Ranní Plus",
+    "date": "2026-12-04",
+    "topic": "Přechod pracujících ukrajinských uprchlíků na dlouhodobější pobyt",
+    "source": "https://plus.rozhlas.cz/stojime-o-pracujici-ukrajince-administrativa-mela-byt-jednoducha-zada-9660998",
+    "creditSource": "https://plus.rozhlas.cz/stojime-o-pracujici-ukrajince-administrativa-mela-byt-jednoducha-zada-9660998",
+    "guestCredits": [
+      {
+        "name": "Zdeněk Zajíček",
+        "capacity": "prezident Hospodářské komory ČR"
+      }
+    ],
+    "organizations": [
+      "Hospodářská komora ČR"
+    ],
+    "slots": []
   }
 ]

@@ -276,7 +276,7 @@
     "kind": "Podnikatelská samospráva",
     "description": "Hospodářská komora České republiky zastupuje podnikatele a vyjadřuje se k pravidlům, která se týkají jejich činnosti.",
     "about": "https://www.komora.cz/app/uploads/2026/06/statut-hk-cr_260501-1.pdf",
-    "finding": "V listopadu 2026 komora podpořila návrh upřesnit definici závislé práce. Podle jejího stanoviska by změna usnadnila rozlišení podnikání od zaměstnání při kontrolách.",
+    "finding": "Komora má doložené ekonomické skóre −1 za požadavek snížit odvody z práce. V prosinci 2026 její prezident jménem komory podpořil jednodušší přechod pracujících ukrajinských uprchlíků na časově omezený dlouhodobější pobyt; tento omezený návrh odpovídá kulturnímu skóre +1.",
     "publication": "https://www.komora.cz/blog/tiskova-zprava/hospodarska-komora-cr-vita-prisnejsi-boj-s-nelegalnim-zamestnavanim-odmita-manipulace-o-zpresneni-definice-zavisle-prace/",
     "example": {
       "date": "2026-09-30",
@@ -294,10 +294,10 @@
       },
       {
         "axis": "cultural",
-        "reason": "Doložená účast řeší definici závislé práce, nelegální zaměstnávání a právní jistotu OSVČ. Text neobsahuje postoj komory k osobním svobodám, rovným právům ani tradičním pravidlům soukromého života, proto se pro kulturní osu nepoužije skóre.",
-        "document": "ČRo Plus, Pro a proti",
-        "date": "2026-09-30",
-        "url": "https://plus.rozhlas.cz/osvc-nebo-zamestnanec-podnikatele-vitaji-upresneni-je-legalizace-svarcystemu-9646425"
+        "reason": "Prezident komory výslovně podpořil jednodušší přechod pracujících ukrajinských uprchlíků k časově omezenému pětiletému pobytu. Jde o omezené rozšíření právní možnosti pobytu v jedné oblasti, proto schválené institucionální kulturní skóre od 4. prosince 2026 činí +1; zachování podmínek a časového omezení nedokládá +2.",
+        "document": "ČRo Plus, Ranní Plus",
+        "date": "2026-12-04",
+        "url": "https://plus.rozhlas.cz/stojime-o-pracujici-ukrajince-administrativa-mela-byt-jednoducha-zada-9660998"
       }
     ]
   },
