@@ -100,6 +100,8 @@ The archive also links reviewed daily schedules outside the monthly edition. The
 
 The monthly station figures use the edition dates. For other reviewed days in SQLite, query `additional_day`, `additional_schedule_entry` and `additional_recording_match`. Join the latter two on `(day, id)` to trace a recording to its schedule entry. Guest minutes require a separate airtime review.
 
+A reviewed appearance can carry `premiereSlot`, a link to the original Plus transmission. `airtime[].kind` preserves the audit's broadcast type. The verifier checks the unique `first` marker against the earliest documented transmission of the recording, the dated edition credit and an explicit non-repeat flag in the public schedule. A programme ID can recur across editions, so the join uses the matched transmission ID. Only appearances with an applicable published score count towards the premiere threshold, once per guest and edition on each axis.
+
 To compare with ČRo directly, request one date. To replay the source comparison offline, pass a saved original daily response, or a directory of `YYYY-MM-DD.json` responses for all recovered dates. A mismatch can reflect a subsequent broadcaster update or an accepted editorial correction. The verifier exits nonzero and reports the differing field.
 
 ```sh

@@ -8,10 +8,11 @@ import {institutionAssessment as assessmentForSubject} from "../../lib/instituti
 import {publicAssessments, publicDecisions} from "../../lib/reviews";
 import {assessmentOwnership} from "../../lib/assessment-selection";
 import {signed, statuses} from "../../lib/data";
-import {pragueDay} from "../../lib/days";
+import {dayPackets, pragueDay} from "../../lib/days";
 import {data,axes,axisName,dateText,timeText} from "../../lib/data";
 export const getStaticPaths = () => guests.map(person => ({params:{id:person.id},props:{person}}));
 const {person} = Astro.props;
+const publishedDays = new Set(dayPackets.map(packet => packet.date));
 ---
 <Layout title={person.name}><div class="profile-page">
 <p class="crumb"><a href="/hoste/">Hosté</a> / {person.name}</p>
@@ -26,7 +27,7 @@ const {person} = Astro.props;
 {a.institution ? <p>{a.affiliationRole ? a.affiliationRole + ": " : a.workplace ? "Pracoviště v době vysílání: " : "ČRo uvádí hosta za "}<a href={"/instituce/"+a.institution+"/"}>{a.workplace ?? institutions.find(i=>i.id===a.institution)?.name}</a>.</p> : null}
 {a.otherAffiliation && <p>{a.otherAffiliation.role}: <a href={"/instituce/" + a.otherAffiliation.institution + "/"}>{institutions.find(i => i.id === a.otherAffiliation.institution)?.name}</a>.</p>}
 {a.excerpt && <p><a href={"/porady/#ukazka-" + encodeURIComponent(a.excerpt.source)}>Doložená část pořadu</a>{a.excerptBlock && <> · <a href={"/den/" + a.date + "/#cast-" + a.excerptBlock.id}>Začátek bloku podle programu: {timeText(a.excerptBlock.start)}</a></>}</p>}
-{a.exactSlotUnknown && <p><a href={"/den/" + a.date + "/#hoste-bez-casu"}>Denní program ČRo Plus</a> · přesný čas rozhovoru není ověřen.</p>}
+{a.exactSlotUnknown && <p>Přesný čas rozhovoru není ověřen.{publishedDays.has(a.date) && <> <a href={"/den/" + a.date + "/#hoste-bez-casu"}>Denní program ČRo Plus</a>.</>}</p>}
 {publicDecisions.filter(d=>d.person===person.name &&
   (d.recording===a.archiveUrl || d.source===a.url || d.scopeSource===a.url) && d.assessment).map(d=>{
   const review = publicAssessments[d.assessment!];

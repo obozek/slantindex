@@ -1,16 +1,47 @@
 """Apply published edition-level decisions to documented guest credits."""
 from collections import defaultdict
-from datetime import date
+from datetime import date, datetime
 from fractions import Fraction
 import hashlib
 import json
 
 from .axis_scoring import public_measure
 from .editorial import AXES, require, source
+from .schedule import PRAGUE, timestamp
 from .text_batches import text_batches
 
 
-def reviewed_window(directory, audit, broadcasts, timings, summary, complete):
+def station_premieres(episodes, timings, schedule):
+    if not schedule:
+        return {}
+    entries = {row["id"]: row for day in schedule.values() for row in day}
+    candidates = defaultdict(list)
+    earliest = {}
+    for term in timings:
+        key, start = term["recording"], timestamp(term["start"])
+        earliest[key] = min(earliest.get(key, start), start)
+        if term.get("kind") == "first":
+            candidates[key].append(term)
+    premieres = {}
+    for recording, terms in candidates.items():
+        episode = episodes.get(recording)
+        if len(terms) != 1 or not episode or not episode.get("creditSource"):
+            continue
+        term, = terms
+        slot = episode["slots"][0]
+        entry = entries.get(term["slotId"])
+        start = timestamp(slot["start"])
+        if (slot["id"] == term["slotId"] and slot["repeat"] is False and entry
+                and entry["repeat"] is False
+                and timestamp(entry["start"]) == start and timestamp(entry["end"]) == timestamp(slot["end"])
+                and earliest.get(recording) == start
+                and not any(timestamp(other["start"]) <= start for other in episode["slots"][1:])
+                and datetime.fromtimestamp(start, PRAGUE).date().isoformat() == episode["date"]):
+            premieres[recording] = slot["id"]
+    return premieres
+
+
+def reviewed_window(directory, audit, broadcasts, timings, summary, complete, schedule=None):
     path = directory / "reviewed-contributions.json"
     if not path.exists():
         return
@@ -22,6 +53,7 @@ def reviewed_window(directory, audit, broadcasts, timings, summary, complete):
                                               if key != "edition"},
                                            "recording": claim["edition"]})
     episodes = {ep["source"]: ep for ep in broadcasts}
+    premieres = station_premieres(episodes, timings, schedule)
     reviews = {}
     for review in bundle["assessments"]:
         evidence = review["evidence"]
@@ -89,6 +121,7 @@ def reviewed_window(directory, audit, broadcasts, timings, summary, complete):
         if "scopeSource" in claim:
             source(claim["scopeSource"], False)
         terms = []
+        premiere_slot = premieres.get(ep["source"])
         for term in timings:
             if term["recording"] != ep["source"]:
                 continue
@@ -108,9 +141,12 @@ def reviewed_window(directory, audit, broadcasts, timings, summary, complete):
             require(assigned[slot_key] <= 1, "Reviewed shares exceed transmission weight")
             terms.append(term["slotId"])
             rows[axis].append(dict(seconds=Fraction(str(term["minutes"]))*60*share, axes={axis: applied},
-                                   original=False, person=claim["person"], episode=ep["source"]))
-        # An unmarked slot alone is not proof of a station premiere.
-        decisions.append({**claim, "slots": terms})
+                                   original=term["slotId"] == premiere_slot,
+                                   person=claim["person"], episode=ep["source"]))
+        decision = {**claim, "slots": terms}
+        if premiere_slot in terms:
+            decision["premiereSlot"] = premiere_slot
+        decisions.append(decision)
 
     audit["decisions"] = decisions
     audit["assessments"] = reviews

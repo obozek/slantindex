@@ -252,17 +252,42 @@ def verify_sample(data, slots, lower, upper):
     compare([r for group in by_show.values() for r in group], audit, "audited sample")
     check(sum(audit["organizationMinutes"].values()), audit["representedMinutes"], "represented minutes")
     check(audit["scheduleSlots"], data["slots"], "audited schedule")
+    scheduled = {row["id"]: row for rows in (data.get("scheduleEntries") or {}).values() for row in rows}
+    ledger_by_edition = defaultdict(list)
+    for row in data["airtime"]:
+        check(row.get("kind", "unknown") in ("first", "repeat", "unknown"), True, "audited transmission kind")
+        ledger_by_edition[row["recording"]].append(row)
+    premiere_slots = {}
+    for recording, terms in ledger_by_edition.items():
+        firsts = [row for row in terms if row.get("kind") == "first"]
+        if len(firsts) != 1 or firsts[0]["slotId"] is None:
+            continue
+        first, = firsts
+        ep, slot = slots[first["slotId"]]
+        entry = scheduled.get(slot["id"])
+        start = instant(slot["start"])
+        if (not ep.get("creditSource") or slot["repeat"] is not False or not entry
+                or entry["repeat"] is not False
+                or (instant(entry["start"]), instant(entry["end"])) != (start, instant(slot["end"]))
+                or any(s["id"] != slot["id"] and instant(s["start"]) <= start for s in ep["slots"])
+                or any(instant(t["start"]) < start for t in terms)
+                or datetime.fromtimestamp(start, PRAGUE).date().isoformat() != ep["date"]):
+            continue
+        premiere_slots[recording] = slot["id"]
     for axis in AXES:
         bins = {str(k): 0 for k in range(-2, 3)}
         reviewed_missing = defaultdict(Fraction)
-        excluded = 0
+        excluded = Fraction()
         people = set()
+        originals = set()
         covered_slots = defaultdict(Fraction)
         for decision in audit.get("decisions", []):
             if decision["axis"] != axis:
                 continue
-            terms = [t for t in data["airtime"] if t["recording"] == decision["recording"]]
+            terms = ledger_by_edition[decision["recording"]]
             check(sorted(decision["slots"]), sorted(t["slotId"] for t in terms), "reviewed transmissions")
+            premiere = premiere_slots.get(decision["recording"])
+            check(decision.get("premiereSlot"), premiere, "reviewed premiere")
             for term in terms:
                 slot = term["slotId"]
                 ep, _ = slots[slot]
@@ -285,7 +310,7 @@ def verify_sample(data, slots, lower, upper):
                     raise ValueError("Incomplete relevance evidence")
                 if decision["status"] == "excluded":
                     check(decision.get("assessment"), None, "excluded assessment")
-                    excluded += term["minutes"] / divisor
+                    excluded += Fraction(str(term["minutes"])) / divisor
                     continue
                 check(decision["status"], "relevant", "contribution relevance")
                 review = audit["assessments"][decision["assessment"]]
@@ -302,6 +327,8 @@ def verify_sample(data, slots, lower, upper):
                 weight = Fraction(str(term["minutes"])) * 60 / divisor
                 if review["status"] == "scored":
                     bins[str(review["score"])] += weight
+                    if slot == premiere:
+                        originals.add((decision["recording"], decision["person"]))
                     if term["minutes"]:
                         people.add(decision["person"])
                 else:
@@ -314,7 +341,7 @@ def verify_sample(data, slots, lower, upper):
         scored = sum(bins.values()) / 60
         check(approved["scoredMinutes"], scored, "approved minutes")
         check(approved["scoredGuests"], len(people), "scored guests")
-        check(approved["firstAppearances"], 0, "documented premieres")
+        check(approved["firstAppearances"], len(originals), "documented premieres")
         for scenario in ("approved", "includingProposals"):
             result = audit[scenario][axis]
             denominator = eligible if scenario == "approved" else audit["minutes"]
@@ -324,9 +351,25 @@ def verify_sample(data, slots, lower, upper):
             check(result["coverage"], minutes / denominator if denominator else None, scenario + ".coverage")
             check(result["missingMinutes"], max(0, 0.6 * denominator - minutes), scenario + ".missing")
         reading = data["views"]["prehled"]["filters"]["externi"]["summary"]["axes"][axis]["time"]
-        for field, value in (("total", audit["minutes"] * 60), ("index", None), ("coverage", approved["coverage"]),
-                             ("guests", len(people)), ("appearances", 0), ("reviewed", None), ("sensitivity", None)):
+        reasons = [] if len(people) >= 3 else ["guests"]
+        if len(originals) < 10:
+            reasons.append("appearances")
+        if not eligible or 5 * scored < 3 * eligible:
+            reasons.append("coverage")
+        if data["recovered"] != len(data["days"]):
+            reasons.append("schedule")
+        weighted = sum(int(value) * seconds for value, seconds in bins.items())
+        index = None if reasons else weighted / (scored * 60)
+        limit = eligible * 60
+        sensitivity = None if reasons else [(weighted + bound * (limit - scored * 60)) / limit for bound in (-2, 2)]
+        for field, value in (("total", audit["minutes"] * 60), ("index", index), ("coverage", approved["coverage"]),
+                             ("guests", len(people)), ("appearances", len(originals)), ("reviewed", None)):
             check(reading[field], value, f"{axis}.time.{field}")
+        if sensitivity is None:
+            check(reading["sensitivity"], None, f"{axis}.time.sensitivity")
+        else:
+            for actual, expected in zip(reading["sensitivity"], sensitivity, strict=True):
+                check(actual, expected, f"{axis}.time.sensitivity")
         for key, weight in bins.items():
             check(reading["bins"][key], weight, f"{axis}.bin.{key}")
         for status, weight in reviewed_missing.items():
@@ -338,11 +381,6 @@ def verify_sample(data, slots, lower, upper):
             check(reading["eligible"], eligible*60, "eligible weight")
         if "excluded" in reading:
             check(reading["excluded"], excluded*60, "displayed excluded weight")
-        reasons = ([] if len(people) >= 3 else ["guests"]) + ["appearances"]
-        if not eligible or scored < 0.6 * eligible:
-            reasons.append("coverage")
-        if data["recovered"] != len(data["days"]):
-            reasons.append("schedule")
         check(reading["reasons"], reasons, f"{axis}.time.reasons")
     return {"airingsWithExternalGuests": audit["airings"],
             "airingsWithPositiveMinutes": sum(r["minutes"] > 0 for r in data["airtime"]),

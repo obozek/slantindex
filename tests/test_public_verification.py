@@ -52,6 +52,16 @@ class PublicVerificationTests(unittest.TestCase):
         self.assertEqual(axes["cultural"]["time"]["bins"]["-2"], 50 * 60)
         self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredMinutes"], 525.5)
         self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredGuests"], 10)
+        # Two scored guests in the refinery debate count separately. Adding its repeats
+        # to their airtime does not create another original appearance for either guest.
+        self.assertEqual(data["researchWindow"]["approved"]["economic"]["firstAppearances"], 17)
+        self.assertEqual(data["researchWindow"]["approved"]["cultural"]["firstAppearances"], 10)
+        self.assertEqual(axes["economic"]["time"]["reasons"], ["coverage"])
+        self.assertEqual(axes["cultural"]["time"]["reasons"], ["coverage"])
+        refinery = [d for d in data["researchWindow"]["decisions"] if d["person"] in ("Jan Hrnčíř", "Jan Jakob")
+                    and d["axis"] == "economic"]
+        self.assertEqual(len(refinery), 2)
+        self.assertTrue(all(d["premiereSlot"] == 21383202 and len(d["slots"]) > 1 for d in refinery))
         kdu = data["researchWindow"]["assessments"]["kdu-csl-economic-2025"]
         self.assertEqual((kdu["status"], kdu["score"]), ("scored", -1))
         ods = next(d for d in data["researchWindow"]["decisions"] if d["person"] == "Renáta Zajíčková")
@@ -324,6 +334,21 @@ class PublicVerificationTests(unittest.TestCase):
         reading["excluded"] = 0
         with self.assertRaisesRegex(ValueError, "displayed excluded weight"):
             verify(sample)
+
+    def test_scored_premiere_requires_the_original_slot_and_both_sources(self):
+        for change in ("repeat", "programme", "unknown"):
+            with self.subTest(change=change):
+                sample = deepcopy(self.observed)
+                decision = next(d for d in sample["researchWindow"]["decisions"] if d["person"] == "Patrik Nacher")
+                if change == "repeat":
+                    decision["premiereSlot"] = next(slot for slot in decision["slots"] if slot != decision["premiereSlot"])
+                elif change == "programme":
+                    del sample["scheduleEntries"][decision["date"]]
+                else:
+                    term = next(row for row in sample["airtime"] if row["slotId"] == decision["premiereSlot"])
+                    term["kind"] = "unknown"
+                with self.assertRaisesRegex(ValueError, "reviewed premiere"):
+                    verify(sample)
 
     def test_independent_checker_rejects_changes_to_editorial_weights_and_applied_scores(self):
         self.assertIsNotNone(verify(self.demo)["axes"]["economic"])

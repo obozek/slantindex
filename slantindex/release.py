@@ -264,9 +264,10 @@ def build(db, last, mode, monthly, *, approvals=None, research_dir=RESEARCH):
                 position_sources.append(dict(organization=item["organization"], axis=item["axis"],
                                              **{k: evidence[k] for k in ("date", "quote", "url", "locator")}))
     airtime = public_airtime(research_window, research_dir, observed)
-    if research_window:
-        reviewed_window(research_dir, research_window, observed, airtime, sample, len(available) == WINDOW)
     schedule_entries = {key: item["entries"] for key, item in projections.items() if str(first) <= key <= str(last)} or None
+    if research_window:
+        reviewed_window(research_dir, research_window, observed, airtime, sample, len(available) == WINDOW,
+                        schedule_entries)
     extra_days = additional_schedules(research_dir, projections, first, last)
     full_evidence = schedule_entries if schedule_entries and len(schedule_entries) == len(available) else None
     return dict(version=1,mode=mode,station=STATION,first=str(first),last=str(last),days=month_days,

@@ -144,7 +144,8 @@ def public_airtime(audit, directory, broadcasts):
                         f"Recording catalogue disagrees with timing evidence for {row['airing']}")
             timings.append(dict(show=row["show"], start=row["start"], end=row["end"], minutes=minutes,
                                 externalGuests=guests, slotId=match[1]["id"] if match else None,
-                                recording=recording, schedule=schedule))
+                                recording=recording, schedule=schedule, kind=row.get("kind") or "unknown"))
+            require(timings[-1]["kind"] in ("first", "repeat", "unknown"), "Invalid audited transmission kind")
     grouped = defaultdict(list)
     for row in timings:
         if row["externalGuests"]:
