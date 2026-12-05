@@ -167,7 +167,10 @@ def build(db, last, mode, monthly, *, approvals=None, research_dir=RESEARCH):
     scopes = [("prehled", "station", "Český rozhlas Plus", {})]
     scopes.extend(("porad/"+k, "show",v["name"],{"show":k}) for k,v in records["show"].items())
     broadcast_path = research_dir / "broadcasts"
-    observed = observed_broadcasts(broadcast_path, first, last) if mode == "observed" else []
+    review_editions = observed_broadcasts(
+        broadcast_path, first, last, include_untimed=not collection and research_window is None,
+    ) if mode == "observed" else []
+    observed = [episode for episode in review_editions if episode["slots"]]
     reviewed_shows = {}
     if mode == "observed" and not collection:
         by_title = {title: [] for title in (research_window or {}).get("shows", {})}
@@ -267,7 +270,7 @@ def build(db, last, mode, monthly, *, approvals=None, research_dir=RESEARCH):
     schedule_entries = {key: item["entries"] for key, item in projections.items() if str(first) <= key <= str(last)} or None
     text_reviews = None
     if mode == "observed" and not collection:
-        text_reviews = reviewed_window(research_dir, research_window, observed, airtime,
+        text_reviews = reviewed_window(research_dir, research_window, review_editions, airtime,
                                        sample if research_window else None,
                                        len(available) == WINDOW, schedule_entries)
     extra_days = additional_schedules(research_dir, projections, first, last)

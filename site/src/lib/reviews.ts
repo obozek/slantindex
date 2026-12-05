@@ -14,7 +14,8 @@ const rawAssessments = Object.fromEntries(editorialReviews.assessments
   .map(review => [review.id, review]));
 const releaseReviews = data.researchWindow ?? data.textReviews;
 const releaseDecisions = releaseReviews?.decisions ?? [];
-const releasedEditions = new Set(data.broadcasts.map(ep => (ep.creditSource ?? ep.source) + "\n" + ep.date));
+const releasedEditions = new Set([...data.broadcasts, ...(data.textReviews?.unmatchedEditions ?? [])]
+  .map(ep => (ep.creditSource ?? ep.source) + "\n" + ep.date));
 
 export const publicAssessments = editorialObserved
   ? mergeEditorialAssessments(releaseReviews?.assessments, rawAssessments)

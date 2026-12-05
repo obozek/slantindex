@@ -10,6 +10,7 @@ import math
 from pathlib import Path
 import sys
 from urllib.request import Request, urlopen
+from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
 PRAGUE = ZoneInfo("Europe/Prague")
@@ -553,6 +554,22 @@ def verify_text_reviews(data):
     if data["mode"] != "observed" or data["researchWindow"] is not None or data["records"]["entity"]:
         raise ValueError("Text reviews require an observed catalogue without an airtime audit")
     recordings = {item["source"]: item for item in data["broadcasts"]}
+    unmatched = set()
+    for edition in bundle.get("unmatchedEditions", []):
+        source = edition["source"]
+        if source in recordings:
+            raise ValueError("Duplicate text review edition")
+        if (set(edition) != {"source", "creditSource", "date", "show", "topic", "listedGuestCount", "organizations"}
+                or not data["first"] <= date.fromisoformat(edition["date"]).isoformat() <= data["last"]
+                or not edition["show"] or not edition["topic"]
+                or type(edition["listedGuestCount"]) is not int or edition["listedGuestCount"] < 1):
+            raise ValueError("Invalid unmatched text review edition")
+        for field in ("source", "creditSource"):
+            url = urlsplit(edition[field])
+            if url.scheme != "https" or not url.netloc:
+                raise ValueError("Invalid unmatched edition source")
+        unmatched.add(source)
+        recordings[source] = edition
     assessments = bundle["assessments"]
     referenced = set()
     seen = set()
@@ -598,7 +615,9 @@ def verify_text_reviews(data):
         elif review["status"] not in ("insufficient", "disputed") or review["score"] is not None:
             raise ValueError("Invalid unscored text assessment")
     check(set(assessments), referenced, "referenced text assessments")
-    return {"decisions": len(seen), "assessments": len(referenced)}
+    if not unmatched.issubset({key[0] for key in seen}):
+        raise ValueError("Unreviewed edition in the unmatched export")
+    return {"decisions": len(seen), "assessments": len(referenced), "unmatchedEditions": len(unmatched)}
 
 
 def verify(data):

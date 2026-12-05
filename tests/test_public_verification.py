@@ -61,6 +61,33 @@ class PublicVerificationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "unweighted text review slots"):
             verify(data)
 
+    def test_interview_without_a_programme_slot_is_exported_as_text_evidence(self):
+        data = edition("observed", end=date(2026, 12, 4))
+        bundle = data["textReviews"]
+        interview, = [item for item in bundle["unmatchedEditions"] if item["show"] == "Ranní Plus"]
+        recording = interview["source"]
+        self.assertNotIn(recording, {item["source"] for item in data["broadcasts"]})
+        decisions = [item for item in bundle["decisions"] if item["recording"] == recording]
+        self.assertEqual({(item["person"], item["axis"], item["status"], tuple(item["slots"]))
+                          for item in decisions},
+                         {("Zdeněk Zajíček", "economic", "excluded", ()),
+                          ("Zdeněk Zajíček", "cultural", "relevant", ())})
+        cultural = next(item for item in decisions if item["axis"] == "cultural")
+        review = bundle["assessments"][cultural["assessment"]]
+        self.assertEqual((review["organization"], review["score"]), ("Hospodářská komora ČR", 1))
+        self.assertEqual(verify(data)["textReviews"]["unmatchedEditions"], len(bundle["unmatchedEditions"]))
+        with closing(sqlite3.connect(":memory:")) as db:
+            populate(db, data)
+            self.assertEqual(db.execute("SELECT matched_recording FROM reviewed_edition WHERE source = ?",
+                                        (recording,)).fetchone(), (None,))
+            self.assertIsNone(db.execute("SELECT source FROM recording WHERE source = ?", (recording,)).fetchone())
+            self.assertEqual(db.execute("SELECT count(*) FROM reviewed_appearance WHERE recording = ?",
+                                        (recording,)).fetchone(), (2,))
+            self.assertEqual(db.execute("PRAGMA foreign_key_check").fetchall(), [])
+        interview["slots"] = [{"id": 21440966}]
+        with self.assertRaisesRegex(ValueError, "Invalid unmatched text review edition"):
+            verify(data)
+
     def test_institution_decision_replays_from_published_guest_credits(self):
         data = deepcopy(self.observed)
         axes = data["views"]["prehled"]["filters"]["externi"]["summary"]["axes"]

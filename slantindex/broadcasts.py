@@ -166,8 +166,9 @@ def clip_credits(record, directory, bundles):
     return audio, result
 
 
-def observed_broadcasts(directory, first, last):
+def observed_broadcasts(directory, first, last, *, include_untimed=False):
     episodes = {}
+    scheduled_recordings = set()
     seen_slots = set()
     cue_files = {}
     credit_files = {}
@@ -219,6 +220,7 @@ def observed_broadcasts(directory, first, last):
             existing = episodes.setdefault(url, {**meta, "slots": []})
             require({k: v for k, v in existing.items() if k != "slots"} == meta, "Conflicting episode metadata")
             for slot in record["slots"]:
+                scheduled_recordings.add(url)
                 key = slot["id"]
                 require(type(key) is int and key > 0 and key not in seen_slots, "Duplicate or invalid slot ID")
                 seen_slots.add(key)
@@ -239,10 +241,17 @@ def observed_broadcasts(directory, first, last):
                         require(key in cue_files[name], "No interview cues for this slot")
                         public["interviewCues"] = interview_cues(cue_files[name][key], meta.get("creditSource"))
                     existing["slots"].append(public)
-    result = [ep for ep in episodes.values() if ep["slots"]]
-    for ep in result:
+    matched = [ep for ep in episodes.values() if ep["slots"]]
+    for ep in matched:
         ep["slots"].sort(key=lambda s: timestamp(s["start"]))
-    return sorted(result, key=lambda ep: ep["slots"][-1]["start"], reverse=True)
+    matched.sort(key=lambda ep: ep["slots"][-1]["start"], reverse=True)
+    if not include_untimed:
+        return matched
+    return matched + [
+        ep for ep in episodes.values()
+        if ep["source"] not in scheduled_recordings and ep.get("listedGuestCount")
+        and ep.get("creditSource") and str(first) <= ep["date"] <= str(last)
+    ]
 
 
 def excerpt_aircheck_windows(matches, start, end):

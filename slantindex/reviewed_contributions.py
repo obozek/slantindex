@@ -161,8 +161,13 @@ def reviewed_window(directory, audit, broadcasts, timings, summary, complete, sc
 
     if audit is None:
         referenced = {decision.get("assessment") for decision in decisions}
+        reviewed_recordings = {decision["recording"] for decision in decisions}
         return {"decisions": decisions, "assessments": {
-            key: review for key, review in reviews.items() if key in referenced}}
+            key: review for key, review in reviews.items() if key in referenced},
+            "unmatchedEditions": [
+                {key: ep[key] for key in ("source", "creditSource", "date", "show", "topic", "listedGuestCount", "organizations")}
+                for ep in episodes.values() if not ep["slots"] and ep["source"] in reviewed_recordings
+            ]}
 
     audit["decisions"] = decisions
     audit["assessments"] = reviews

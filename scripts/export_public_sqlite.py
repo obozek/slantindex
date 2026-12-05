@@ -87,7 +87,10 @@ CREATE TABLE programme_inventory(schedule_title TEXT PRIMARY KEY, scheduled INTE
 CREATE TABLE axis(name TEXT PRIMARY KEY, score REAL CHECK(score BETWEEN -2 AND 2),
                   coverage REAL CHECK(coverage BETWEEN 0 AND 1), reasons_json TEXT NOT NULL);
 CREATE TABLE public_assessment(id TEXT PRIMARY KEY, subject TEXT NOT NULL, axis TEXT NOT NULL, document TEXT NOT NULL);
-CREATE TABLE reviewed_appearance(recording TEXT NOT NULL REFERENCES recording(source), person TEXT NOT NULL,
+CREATE TABLE reviewed_edition(source TEXT PRIMARY KEY, matched_recording TEXT REFERENCES recording(source),
+                              published TEXT NOT NULL, show TEXT NOT NULL, topic TEXT NOT NULL, credit_source TEXT NOT NULL,
+                              CHECK(matched_recording IS NULL OR matched_recording = source));
+CREATE TABLE reviewed_appearance(recording TEXT NOT NULL REFERENCES reviewed_edition(source), person TEXT NOT NULL,
                                  axis TEXT NOT NULL, assessment TEXT REFERENCES public_assessment(id),
                                  document TEXT NOT NULL, PRIMARY KEY(recording,person,axis));
 CREATE TABLE sample(guests INTEGER NOT NULL, recordings INTEGER NOT NULL, airings INTEGER NOT NULL,
@@ -196,10 +199,16 @@ def populate(db, data):
         db.execute("INSERT INTO axis VALUES(?,?,?,?)", (key, m["index"], m["coverage"], json.dumps(m["reasons"])))
     audit = data["researchWindow"]
     reviews = audit or data.get("textReviews", {})
+    decisions = reviews.get("decisions", [])
+    reviewed_sources = {decision["recording"] for decision in decisions}
+    for catalogue, matched in ((data["broadcasts"], True), (reviews.get("unmatchedEditions", []), False)):
+        db.executemany("INSERT INTO reviewed_edition VALUES(?,?,?,?,?,?)", [
+            (ep["source"], ep["source"] if matched else None, ep["date"], ep["show"], ep["topic"], ep["creditSource"])
+            for ep in catalogue if ep["source"] in reviewed_sources])
     for key, review in reviews.get("assessments", {}).items():
         db.execute("INSERT INTO public_assessment VALUES(?,?,?,?)", (key, review["subject"], review["axis"],
                    json.dumps(review, ensure_ascii=False)))
-    for decision in reviews.get("decisions", []):
+    for decision in decisions:
         db.execute("INSERT INTO reviewed_appearance VALUES(?,?,?,?,?)", (decision["recording"], decision["person"],
                    decision["axis"], decision.get("assessment"), json.dumps(decision, ensure_ascii=False)))
     if audit:
