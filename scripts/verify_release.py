@@ -626,6 +626,16 @@ def verify_text_reviews(data):
         elif (review["subject"] != decision["subject"]
               or decision["capacity"] not in ("independent", "politician", "public-official", "expert")):
             raise ValueError("Text assessment subject does not match the contribution")
+    institutional = {item["id"]: item["name"] for item in data["institutions"]}
+    for assessment_id, review in assessments.items():
+        check(review["id"], assessment_id, "text assessment ID")
+        if review["axis"] not in AXES or review["decision"] != "approved" or review["publishable"] is not True:
+            raise ValueError("Invalid public text assessment")
+        if assessment_id not in referenced and (
+                not review["organization"] or institutional.get(review["subject"]) != review["organization"]
+                or max(review["since"], review["evidence"]["date"]) > data["last"]
+                or review["until"] and data["last"] >= review["until"]):
+            raise ValueError("Unlinked text assessment must belong to a current public institution")
         evidence = json.dumps(review["evidence"], sort_keys=True, ensure_ascii=False, separators=(",", ":"))
         check(sha256(evidence.encode()).hexdigest(), review["evidenceHash"], "text assessment evidence digest")
         if review["status"] == "scored":
@@ -633,10 +643,9 @@ def verify_text_reviews(data):
                 raise ValueError("Invalid text assessment score")
         elif review["status"] not in ("insufficient", "disputed") or review["score"] is not None:
             raise ValueError("Invalid unscored text assessment")
-    check(set(assessments), referenced, "referenced text assessments")
     if not unmatched.issubset({key[0] for key in seen}):
         raise ValueError("Unreviewed edition in the unmatched export")
-    return {"decisions": len(seen), "assessments": len(referenced), "unmatchedEditions": len(unmatched)}
+    return {"decisions": len(seen), "assessments": len(assessments), "unmatchedEditions": len(unmatched)}
 
 
 def verify(data):

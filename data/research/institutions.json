@@ -133,7 +133,23 @@
       "show": "Hlavní zprávy – rozhovory a komentáře",
       "topic": "Spory o víceletý rozpočet Evropské unie",
       "url": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531"
-    }
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2025-03-28",
+        "reason": "Doporučení Národního konventu vznikla s odbornou garancí EUROPEUM a VŠE. Dokládají priority pro rozdělení zdrojů. Dokument nedává podklad pro celkovou změnu daňové zátěže či přerozdělování, kterou by bylo možné připsat přímo institutu.",
+        "document": "Národní konvent o EU – doporučení k víceletému finančnímu rámci",
+        "url": "https://www.europeum.org/en/articles-and-publications/recommendations-of-the-national-convent-on-the-eu-czech-republic-and-the-priorities-of-the-new-multiannual-financial-framework-2028-2034-2/"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-11-27",
+        "reason": "Tato debata o unijním rozpočtu dokládá účast analytika. V dostupné anotaci chybí stanovisko institutu ke změně osobních nebo občanských práv.",
+        "document": "Věra Štechrová – anotace vydání",
+        "url": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531"
+      }
+    ]
   },
   {
     "id": "dtest",
@@ -148,7 +164,23 @@
       "show": "Hlavní zprávy – rozhovory a komentáře",
       "topic": "Zavádějící slevy v internetových obchodech",
       "url": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531"
-    }
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-07-27",
+        "reason": "dTest upozorňuje na náklady hromadných žalob a pravidla odměny žalující organizace. Změnu celkových daní ani veřejného přerozdělování zdroj nedokládá.",
+        "document": "ČRo – rozhovor o hromadných žalobách",
+        "url": "https://radiozurnal.rozhlas.cz/za-dva-roky-jen-dve-hromadne-zaloby-zakon-podle-dtestu-nenaplnuje-svuj-ucel-9632737"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-06-08",
+        "reason": "Ministerstvo průmyslu a obchodu eviduje dTest mezi oprávněnými subjekty. Publikovaný posudek vychází z doloženého návrhu organizace, jak zpřístupnit soudní ochranu většímu okruhu poškozených spotřebitelů.",
+        "document": "MPO – seznam oprávněných osob",
+        "url": "https://mpo.gov.cz/cz/ochrana-spotrebitele/hromadne-rizeni/seznam-opravnenych-osob/seznam-opravnenych-osob--281743/"
+      }
+    ]
   },
   {
     "id": "platforma-pro-socialni-bydleni",

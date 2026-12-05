@@ -155,6 +155,32 @@ class PublicVerificationTests(unittest.TestCase):
         self.assertEqual(holub["scopeSource"], "https://centrumverejnychfinanci.cz/jsme_videt_a_slyset/")
         self.assertEqual(sum(row["status"] == "excluded" for row in rows), 4)
 
+    def test_noon_news_keeps_institutional_profile_scores_outside_excluded_contributions(self):
+        data = edition("observed", end=date(2026, 12, 4))
+        episode = next(item for item in data["broadcasts"] if item.get("creditSource", "").endswith("-9659531"))
+        self.assertEqual(episode["listedGuestCount"], 3)
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]], [(21383963, False)])
+        bundle = data["textReviews"]
+        rows = [row for row in bundle["decisions"] if row["recording"] == episode["source"]]
+        self.assertEqual({(row["person"], row["axis"]) for row in rows if row["status"] == "relevant"},
+                         {("Leo Steiner", "economic"), ("Filip Křenek", "economic")})
+        self.assertEqual(sum(row["status"] == "excluded" for row in rows), 4)
+        self.assertTrue(all(not row["slots"] and row["assessment"] is None and row["organization"] is None
+                            for row in rows))
+        review_id = "dtest-cultural-2026-07"
+        review = bundle["assessments"][review_id]
+        self.assertEqual((review["subject"], review["organization"], review["axis"], review["score"]),
+                         ("dtest", "dTest", "cultural", 1))
+        self.assertTrue(all(row.get("assessment") != review_id for row in bundle["decisions"]))
+        result = verify(data)
+        self.assertEqual(result["axes"], {"economic": None, "cultural": None})
+        self.assertEqual(result["textReviews"]["assessments"], len(bundle["assessments"]))
+        for change in ({"subject": "jan-sura"}, {"until": "2026-12-04"}, {"since": "2026-12-05"}):
+            with self.subTest(change=change):
+                bundle["assessments"][review_id] = review | change
+                with self.assertRaisesRegex(ValueError, "current public institution"):
+                    verify(data)
+
     def test_shared_news_editions_publish_distinct_guests_and_apply_institutional_scores(self):
         data = edition("observed", end=date(2026, 12, 4))
         by_slot = {

@@ -268,18 +268,21 @@ def build(db, last, mode, monthly, *, approvals=None, research_dir=RESEARCH):
                                              **{k: evidence[k] for k in ("date", "quote", "url", "locator")}))
     airtime = public_airtime(research_window, research_dir, observed)
     schedule_entries = {key: item["entries"] for key, item in projections.items() if str(first) <= key <= str(last)} or None
+    extra_days = additional_schedules(research_dir, projections, first, last)
+    institution_profiles = institutions(research_dir, max([str(last), *extra_days])) if mode == "observed" else []
     text_reviews = None
     if mode == "observed" and not collection:
         text_reviews = reviewed_window(research_dir, research_window, review_editions, airtime,
                                        sample if research_window else None,
-                                       len(available) == WINDOW, schedule_entries)
-    extra_days = additional_schedules(research_dir, projections, first, last)
+                                       len(available) == WINDOW, schedule_entries,
+                                       public_institutions=institution_profiles, as_of=str(last))
     full_evidence = schedule_entries if schedule_entries and len(schedule_entries) == len(available) else None
     return dict(version=1,mode=mode,station=STATION,first=str(first),last=str(last),days=month_days,
                 positionSources=position_sources, airtime=airtime,
                 scheduleEntries=schedule_entries,
                 **({"additionalSchedules": extra_days} if extra_days else {}),
-                **({"textReviews": text_reviews} if text_reviews and text_reviews["decisions"] else {}),
+                **({"textReviews": text_reviews} if text_reviews and
+                   (text_reviews["decisions"] or text_reviews["assessments"]) else {}),
                 programmeInventory=programme_inventory(research_window, research_dir, observed, airtime, full_evidence),
                 researchWindow=research_window, emptyTrends=empty_trends,
                 archive=list(sorted((d for d in archive.values() if d["date"]<=str(last)),key=lambda d:d["date"])),
@@ -290,7 +293,7 @@ def build(db, last, mode, monthly, *, approvals=None, research_dir=RESEARCH):
                 broadcasts=observed,
                 stationCues=observed_station_cues(research_dir / "airtime", first, last) if mode == "observed" else [],
                 excerpts=observed_excerpts(research_dir / "excerpts", first, last) if mode == "observed" else [],
-                institutions=institutions(research_dir, max([str(last), *extra_days])) if mode=="observed" else [],
+                institutions=institution_profiles,
                 ledger={r["airing"]+"/"+r["person"]:dict(axes=r["axes"], roles=r["roles"],
                         seconds=sum((Fraction(b-a,n) for a,b,n,e in r["spans"]), Fraction()),
                         estimated=sum((Fraction(b-a,n) for a,b,n,e in r["spans"] if e), Fraction()))

@@ -1,0 +1,302 @@
+{
+  "date": "2026-12-06",
+  "guestProfiles": [
+    {
+      "id": "leo-steiner",
+      "name": "Leo Steiner",
+      "description": "Odborník na veřejné dotace. Dříve řídil sekci národních a evropských programů na Ministerstvu pro místní rozvoj.",
+      "portraitNote": {
+        "text": "Archivní portrét u iROZHLASu nemá uvedené oprávnění k převzetí.",
+        "label": "Archivní snímek a kredit iROZHLASu",
+        "url": "https://www.irozhlas.cz/zpravy-domov/zarazil-platby-agrofertu-babisova-vlada-ho-ted-odstavila-z-posledni-funkce-jde_2601141613_hrk"
+      },
+      "appearances": [
+        {
+          "date": "2026-11-27",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Rozhodnutí státu zastavit vymáhání dotace pro Penam",
+          "url": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black",
+          "roleNote": "ČRo ho pozvalo jako dotačního experta a výslovně uvedlo, že funkce na ministerstvu je minulá. Dostupná anotace nezakládá zastupování ministerstva.",
+          "professionalSource": {
+            "label": "iROZHLAS o dřívějším vedení sekce na MMR",
+            "url": "https://www.irozhlas.cz/zpravy-domov/zarazil-platby-agrofertu-babisova-vlada-ho-ted-odstavila-z-posledni-funkce-jde_2601141613_hrk"
+          },
+          "economic": "Rozhodnutí o vrácení dotace se týká veřejných prostředků. Otázka k jednomu případu nedokládá vlastní stanovisko hosta k celkové úrovni daní, výdajů či přerozdělování.",
+          "cultural": "Anotace vymezuje samostatný příspěvek jako rozbor postupu při vymáhání konkrétní dotace. Téma je mimo kulturní osu.",
+          "economicEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-11-27",
+            "locator": "Otázka k prvnímu hostovi v anotaci ČRo",
+            "quote": "zastavil stát vymáhání dotace",
+            "url": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531"
+          },
+          "culturalEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-11-27",
+            "locator": "Otázka k prvnímu hostovi v anotaci ČRo",
+            "quote": "zastavil stát vymáhání dotace",
+            "url": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531"
+          }
+        }
+      ]
+    },
+    {
+      "id": "filip-krenek",
+      "name": "Filip Křenek",
+      "description": "Analytik evropské ekonomiky, rozpočtu EU a konkurenceschopnosti. Je výzkumným spolupracovníkem Institutu pro evropskou politiku EUROPEUM.",
+      "portraitNote": {
+        "text": "EUROPEUM hosta identifikuje portrétem. Oprávnění k převzetí fotografie zatím chybí.",
+        "label": "Medailon a fotografie EUROPEUM",
+        "url": "https://www.europeum.org/autor/filip-krenek/"
+      },
+      "appearances": [
+        {
+          "date": "2026-11-27",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Vyjednávání o dlouhodobém rozpočtu Evropské unie",
+          "url": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black",
+          "roleNote": "Anotace ČRo uvádí jeho tehdejší roli v EUROPEUM. Příspěvek je odborný rozbor vyjednávání. Doklad o tom, že v tomto vydání předkládal oficiální stanovisko institutu, chybí.",
+          "professionalSource": {
+            "label": "EUROPEUM o odborném zaměření a historii role",
+            "url": "https://www.europeum.org/autor/filip-krenek/"
+          },
+          "economic": "Křenek veřejně popsal přesun peněz mezi oblastmi unijního rozpočtu. Jeho vyjádření k prioritám neurčuje celkovou změnu daní ani přerozdělování. Ekonomická relevance je doložena, číselné skóre chybí.",
+          "cultural": "Podle anotace jde o příspěvek k vyjednávání o financování EU. Samostatnou debatu k osobním právům nebo společenským pravidlům anotace tomuto hostovi nepřipisuje.",
+          "economicEvidence": {
+            "author": "Filip Křenek",
+            "date": "2025-10-12",
+            "locator": "Vyjádření k přesunu peněz mezi rozpočtovými programy",
+            "quote": "tak jinde je třeba ubrat",
+            "url": "https://www.europeum.org/v-mediich/euractiv-evropa-zblizka-ceska-priprava-na-novy-rozpocet-eu/"
+          },
+          "culturalEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-11-27",
+            "locator": "Otázka k druhému hostovi v anotaci ČRo",
+            "quote": "bruselský summit o dlouhodobém unijním rozpočtu",
+            "url": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531"
+          },
+          "institution": "europeum",
+          "affiliationRole": "Pracoviště uvedené při vysílání",
+          "workplace": "Institut pro evropskou politiku EUROPEUM"
+        }
+      ]
+    },
+    {
+      "id": "jan-sura",
+      "name": "Jan Šůra",
+      "description": "Právník věnující se ochraně spotřebitelů. ČRo jej v době vysílání uváděl jako vedoucího právního oddělení dTestu.",
+      "portraitNote": {
+        "text": "Česká televize zveřejnila portrét u odborného chatu. Oprávnění k jeho převzetí zatím chybí.",
+        "label": "Profil hosta v chatu České televize",
+        "url": "https://www.ceskatelevize.cz/porady/1148499747-sama-doma/225562220600124/chat/12174-jan-sura/"
+      },
+      "appearances": [
+        {
+          "date": "2026-11-27",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Jak poznat zavádějící slevy a nekalé praktiky e-shopů",
+          "url": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black",
+          "roleNote": "ČRo jej v tomto vydání uvedl funkcí v dTestu. Doložena je profesní vazba. Samostatné stanovisko dTestu ke změně hromadných žalob má vlastní zdroj a patří instituci.",
+          "professionalSource": {
+            "label": "ČT: odborný chat o Black Friday pod hlavičkou dTestu",
+            "url": "https://www.ceskatelevize.cz/porady/1148499747-sama-doma/225562220600124/chat/12174-jan-sura/"
+          },
+          "economic": "Anotace popisuje praktické rady k nákupu a zavádějícím slevám. Příspěvek se netýká veřejných příjmů, výdajů ani přerozdělování.",
+          "cultural": "Příspěvek je podle anotace spotřebitelskou poradou k chování e-shopů. Zabývá se rozpoznáním existujících nekalých praktik. Samostatný návrh dTestu k hromadným žalobám se k tomuto příspěvku nevztahuje.",
+          "economicEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-11-27",
+            "locator": "Otázka k třetímu hostovi v anotaci ČRo",
+            "quote": "nekalé praktiky některých e-shopů",
+            "url": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531"
+          },
+          "culturalEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-11-27",
+            "locator": "Otázka k třetímu hostovi v anotaci ČRo",
+            "quote": "nekalé praktiky některých e-shopů",
+            "url": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531"
+          },
+          "institution": "dtest",
+          "affiliationRole": "Vedoucí právního oddělení",
+          "workplace": "dTest"
+        }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "leo-steiner",
+      "institution": "ministerstvo-pro-mistni-rozvoj",
+      "role": "Dřívější funkce: vrchní ředitel sekce národních a evropských programů",
+      "checked": "2026-12-06",
+      "source": "https://www.irozhlas.cz/zpravy-domov/zarazil-platby-agrofertu-babisova-vlada-ho-ted-odstavila-z-posledni-funkce-jde_2601141613_hrk",
+      "label": "iROZHLAS o odchodu z MMR"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "dtest-cultural-2026-07",
+      "subject": "dtest",
+      "organization": "dTest",
+      "axis": "cultural",
+      "score": 1,
+      "since": "2026-07-27",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "1d52897",
+      "reviewedAt": "2026-12-06",
+      "reason": "dTest prosazuje širší praktický přístup poškozených spotřebitelů k soudu i u drobných nároků, které se jednotlivě nevyplatí vymáhat. Podporuje automatické zahrnutí do řízení s možností vystoupit. Jde o zpřístupnění právního prostředku v jedné oblasti.",
+      "counterevidence": "Platný zákon již hromadné žaloby umožňuje a ministerstvo změny nepředjímá. Hodnocení se vztahuje k doloženému návrhu dTestu rozšířit faktický dosah existujícího prostředku, nikoli k zavedení tohoto prostředku. O financování řízení mluví dTest samostatně. Zveřejněná anotace listopadového rozhovoru o slevách změnu zákona o hromadných žalobách neobsahuje.",
+      "evidence": {
+        "author": "Jan Šůra za dTest",
+        "date": "2026-07-27",
+        "locator": "Odpověď na otázku, zda platné nastavení hromadných žalob plní účel",
+        "quote": "které by se nevyplatilo řešit individuálním soudním řízením",
+        "url": "https://radiozurnal.rozhlas.cz/za-dva-roky-jen-dve-hromadne-zaloby-zakon-podle-dtestu-nenaplnuje-svuj-ucel-9632737"
+      },
+      "evidenceHash": "434178cfbfec963f26b549e3ba6f0707fee51506bd7800cb791e938e438b4816"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black",
+      "date": "2026-11-27",
+      "person": "Leo Steiner",
+      "subject": "leo-steiner",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531",
+      "quote": "zastavil stát vymáhání dotace",
+      "reason": "Rozhodnutí o vrácení dotace se týká veřejných prostředků. Otázka k jednomu případu nedokládá vlastní stanovisko hosta k celkové úrovni daní, výdajů či přerozdělování.",
+      "author": "Věra Štechrová (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "1d52897",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black",
+      "date": "2026-11-27",
+      "person": "Leo Steiner",
+      "subject": "leo-steiner",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531",
+      "quote": "zastavil stát vymáhání dotace",
+      "reason": "Anotace vymezuje samostatný příspěvek jako rozbor postupu při vymáhání konkrétní dotace. Téma je mimo kulturní osu.",
+      "author": "Věra Štechrová (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "1d52897",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black",
+      "date": "2026-11-27",
+      "person": "Filip Křenek",
+      "subject": "filip-krenek",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531",
+      "quote": "bruselský summit o dlouhodobém unijním rozpočtu",
+      "reason": "Křenek veřejně popsal přesun peněz mezi oblastmi unijního rozpočtu. Jeho vyjádření k prioritám neurčuje celkovou změnu daní ani přerozdělování. Ekonomická relevance je doložena, číselné skóre chybí.",
+      "author": "Věra Štechrová (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "1d52897",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black",
+      "date": "2026-11-27",
+      "person": "Filip Křenek",
+      "subject": "filip-krenek",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531",
+      "quote": "bruselský summit o dlouhodobém unijním rozpočtu",
+      "reason": "Podle anotace jde o příspěvek k vyjednávání o financování EU. Samostatnou debatu k osobním právům nebo společenským pravidlům anotace tomuto hostovi nepřipisuje.",
+      "author": "Věra Štechrová (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "1d52897",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black",
+      "date": "2026-11-27",
+      "person": "Jan Šůra",
+      "subject": "jan-sura",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531",
+      "quote": "nekalé praktiky některých e-shopů",
+      "reason": "Anotace popisuje praktické rady k nákupu a zavádějícím slevám. Příspěvek se netýká veřejných příjmů, výdajů ani přerozdělování.",
+      "author": "Věra Štechrová (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "1d52897",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black",
+      "date": "2026-11-27",
+      "person": "Jan Šůra",
+      "subject": "jan-sura",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531",
+      "quote": "nekalé praktiky některých e-shopů",
+      "reason": "Příspěvek je podle anotace spotřebitelskou poradou k chování e-shopů. Zabývá se rozpoznáním existujících nekalých praktik. Samostatný návrh dTestu k hromadným žalobám se k tomuto příspěvku nevztahuje.",
+      "author": "Věra Štechrová (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "1d52897",
+      "origin": "automated"
+    }
+  ],
+  "credits": {
+    "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531": {
+      "presenter": "Věra Štechrová",
+      "presenterSource": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531",
+      "byline": [
+        "Věra Štechrová"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/konec-vymahani-dotace-pro-penam-neshody-ohledne-rozpoctu-eu-black-friday-a-9659531"
+    }
+  }
+}

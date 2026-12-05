@@ -41,7 +41,8 @@ def station_premieres(episodes, timings, schedule):
     return premieres
 
 
-def reviewed_window(directory, audit, broadcasts, timings, summary, complete, schedule=None):
+def reviewed_window(directory, audit, broadcasts, timings, summary, complete, schedule=None, *,
+                    public_institutions=(), as_of=None):
     """Validate public episode evidence and apply weights only in an audited window."""
     path = directory / "reviewed-contributions.json"
     if not path.exists():
@@ -176,8 +177,15 @@ def reviewed_window(directory, audit, broadcasts, timings, summary, complete, sc
                             for candidate in candidates), "Programme candidate does not match the daily schedule")
                 edition["programmeCandidates"] = sorted(candidates, key=lambda row: entries[row["id"]]["start"])
             unmatched.append(edition)
+        institutions_by_id = {profile["id"]: profile["name"] for profile in public_institutions}
+        current_institutional = {
+            key for key, review in reviews.items()
+            if as_of and review["organization"] and institutions_by_id.get(review["subject"]) == review["organization"]
+            and max(review["since"], review["evidence"]["date"]) <= as_of
+            and (not review["until"] or as_of < review["until"])
+        }
         return {"decisions": decisions, "assessments": {
-            key: review for key, review in reviews.items() if key in referenced},
+            key: review for key, review in reviews.items() if key in referenced | current_institutional},
             "unmatchedEditions": unmatched}
 
     audit["decisions"] = decisions
