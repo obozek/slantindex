@@ -66,7 +66,10 @@ class TextBatch20261205ChybaSystemuTest(unittest.TestCase):
         self.assertNotIn(0, {item["score"] for item in self.batch["assessments"] if item["score"] is not None})
 
     def test_all_six_axis_decisions_are_relevant_and_traceable(self):
-        reviews = self.batch["reviewedAppearances"]
+        reviews = [
+            item for item in self.batch["reviewedAppearances"]
+            if item["source"] == SOURCE
+        ]
         self.assertEqual(len(reviews), 6)
         self.assertTrue(all(item["status"] == "relevant" for item in reviews))
         self.assertTrue(all(item["assessment"] for item in reviews))

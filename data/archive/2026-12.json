@@ -1,0 +1,12 @@
+{
+  "2026-12-04": {
+    "counts": [
+      88,
+      23,
+      0,
+      20,
+      85080
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json"
+  }
+}

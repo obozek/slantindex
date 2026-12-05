@@ -41,6 +41,208 @@
           }
         }
       ]
+    },
+    {
+      "id": "kristina-rohackova",
+      "name": "Kristina Roháčková",
+      "description": "Filmová a televizní publicistka a externistka iROZHLAS.cz. V Pro a proti hodnotila obsazení a tvůrčí směr nové bondovky.",
+      "portraitNote": {
+        "text": "Autorský profil iROZHLAS.cz osobu a profesní roli ověřuje, ale neuvádí licenci k převzetí portrétu. Fotografii proto nekopírujeme.",
+        "url": "https://www.irozhlas.cz/kristina-rohackova-5343720",
+        "label": "iROZHLAS.cz – profil Kristiny Roháčkové"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-04",
+          "show": "Pro a proti",
+          "topic": "Budoucnost filmové série James Bond pod studiem Amazon MGM",
+          "url": "https://plus.rozhlas.cz/z-pattisona-a-villeneuva-jsem-nadsena-rika-o-novem-bondovi-publicistka-novinar-9660910",
+          "institution": null,
+          "roleNote": "ČRo uvádí Kristinu Roháčkovou a Jakuba Červinku jako dva hosty. Lucie Vopálenská debatu moderovala a je autorkou archivního záznamu. Program dokládá jednu premiéru a dvě reprízy. Kritika filmové tvorby není bez návrhu změny práv či závazných společenských pravidel kulturním skóre.",
+          "professionalSource": {
+            "label": "iROZHLAS.cz – Kristina Roháčková",
+            "url": "https://www.irozhlas.cz/kristina-rohackova-5343720"
+          },
+          "economic": "Rozhovor hodnotí tvůrčí kontrolu studia Amazon MGM nad bondovkami. Neobsahuje návrh změny celkových daní, veřejných výdajů ani přerozdělování, proto je na ekonomické ose doloženě mimo rozsah.",
+          "economicEvidence": {
+            "author": "Kristina Roháčková",
+            "date": "2026-12-04",
+            "locator": "Úvodní hodnocení spojení bondovky se studiem Amazon MGM",
+            "quote": "Tam, kde pro mě začíná lehká absurdita, je spojení s Amazonem, protože jak se často shodují i komentátoři, v tuto chvíli je majitel Amazonu Jeff Bezos bondovský záporák.",
+            "url": "https://plus.rozhlas.cz/z-pattisona-a-villeneuva-jsem-nadsena-rika-o-novem-bondovi-publicistka-novinar-9660910"
+          },
+          "cultural": "Debata se týká filmové estetiky, maskulinity a kontinuity fikční série. Roháčková nenavrhuje měnit osobní práva, rovnost ani závazná pravidla soukromého života; příspěvek je na kulturní ose mimo rozsah a nevytváří neutrální skóre 0.",
+          "culturalEvidence": {
+            "author": "Kristina Roháčková",
+            "date": "2026-12-04",
+            "locator": "Hodnocení režijního pojetí nové bondovky",
+            "quote": "Denis Villeneuve ukázal, že se rád babrá takovou tou niternou maskulinitou, která ne vždy je jenom přehlídka šarmu, ale ukazuje i zranitelnost a černé stránky.",
+            "url": "https://plus.rozhlas.cz/z-pattisona-a-villeneuva-jsem-nadsena-rika-o-novem-bondovi-publicistka-novinar-9660910"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jakub-cervinka",
+      "name": "Jakub Červinka",
+      "description": "Herní žurnalista a spolumajitel projektu Indiana. V Pro a proti rozebíral historii bondovek a rizika tvůrčího řízení série studiem Amazon MGM.",
+      "portraitNote": {
+        "text": "Redakční profil projektu Indiana osobu a profesní roli ověřuje, ale licenci k převzetí fotografie neuvádí. Snímek proto nekopírujeme.",
+        "url": "https://indian-tv.cz/redakce",
+        "label": "Indiana – redakce"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-04",
+          "show": "Pro a proti",
+          "topic": "Budoucnost filmové série James Bond pod studiem Amazon MGM",
+          "url": "https://plus.rozhlas.cz/z-pattisona-a-villeneuva-jsem-nadsena-rika-o-novem-bondovi-publicistka-novinar-9660910",
+          "institution": null,
+          "roleNote": "ČRo uvádí Jakuba Červinku a Kristinu Roháčkovou jako dva hosty. Lucie Vopálenská byla moderátorka a autorka archivního záznamu. Program dokládá jednu premiéru a dvě reprízy. Červinka vystupuje jako herní žurnalista a znalec série, nikoli za organizaci.",
+          "professionalSource": {
+            "label": "Indiana – Jakub Červinka",
+            "url": "https://indian-tv.cz/redakce"
+          },
+          "economic": "Červinka posuzuje vliv filmového studia na kvalitu a originalitu série. Neformuluje stanovisko k celkovým daním, veřejným výdajům nebo přerozdělování, proto je příspěvek ekonomicky mimo rozsah.",
+          "economicEvidence": {
+            "author": "Jakub Červinka",
+            "date": "2026-12-04",
+            "locator": "Odpověď k tvůrčí kontrole studia",
+            "quote": "Z 90 procent záleží na tom, jak to pojme to studio a jak moc si do toho nechají kecat režisér se scenáristou.",
+            "url": "https://plus.rozhlas.cz/z-pattisona-a-villeneuva-jsem-nadsena-rika-o-novem-bondovi-publicistka-novinar-9660910"
+          },
+          "cultural": "Názor na originalitu blockbusterů a návrat fikčního Bonda do 60. let není návrhem měnit osobní volbu, rovná práva ani závazná společenská pravidla. Příspěvek je mimo kulturní osu a nevytváří skóre 0.",
+          "culturalEvidence": {
+            "author": "Jakub Červinka",
+            "date": "2026-12-04",
+            "locator": "Obava z podbízení blockbusteru všem skupinám publika",
+            "quote": "Snaží se zalíbit všem ve všem. Proto má třeba seriál o Pánovi prstenů mezi fanoušky takový ohlas, jaký má.",
+            "url": "https://plus.rozhlas.cz/z-pattisona-a-villeneuva-jsem-nadsena-rika-o-novem-bondovi-publicistka-novinar-9660910"
+          }
+        }
+      ]
+    },
+    {
+      "id": "irena-kalhousova",
+      "name": "Irena Kalhousová",
+      "description": "Politoložka a ředitelka Herzlova centra izraelských studií na FSV UK. V Interview Plus analyzovala povolební vyjednávání o nové izraelské vládě.",
+      "portraitNote": {
+        "text": "Oficiální profil FSV UK obsahuje ověřitelný portrét, ale neuvádí licenci k jeho převzetí. Fotografii proto nekopírujeme.",
+        "url": "https://ims.fsv.cuni.cz/contacts/institute-members/83715725",
+        "label": "FSV UK – profil Ireny Kalhousové"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-04",
+          "show": "Interview Plus",
+          "topic": "Sestavování izraelské vlády po parlamentních volbách",
+          "url": "https://plus.rozhlas.cz/kalhousova-netanjahu-skodil-tim-ze-neumel-odejit-i-pro-cesko-bude-lepsi-kdyz-v-9660997",
+          "institution": "herzlovo-centrum-izraelskych-studii",
+          "workplace": "Herzlovo centrum izraelských studií na FSV UK",
+          "affiliationRole": "Ředitelka centra",
+          "roleNote": "ČRo uvádí Irenu Kalhousovou jako jedinou hostku a ředitelku Herzlova centra. Petr Vizina byl moderátor a autor archivního záznamu. Program dokládá premiéru a jednu reprízu. Titul dokládá odbornou afiliaci, nikoli pověření mluvit jménem centra; její analytické výroky se proto na instituci nepřenášejí.",
+          "professionalSource": {
+            "label": "Herzlovo centrum – vedení centra",
+            "url": "https://ims.fsv.cuni.cz/institut/lide-na-ims/herzlovo-centrum-izraelskych-studii"
+          },
+          "economic": "Rozhovor analyzuje parlamentní většiny, vojenskou službu a zahraniční politiku Izraele. Neobsahuje Kalhousové návrh na změnu celkových daní, veřejných výdajů ani přerozdělování, proto je ekonomicky mimo rozsah.",
+          "economicEvidence": {
+            "author": "Irena Kalhousová",
+            "date": "2026-12-04",
+            "locator": "Popis vyjednávání o parlamentní většině",
+            "quote": "Většina nemusí být absolutní, k ustavení stačí mít nadpoloviční počet přítomných poslanců.",
+            "url": "https://plus.rozhlas.cz/kalhousova-netanjahu-skodil-tim-ze-neumel-odejit-i-pro-cesko-bude-lepsi-kdyz-v-9660997"
+          },
+          "cultural": "Kalhousová popisuje koaliční vyjednávání, výjimky z vojenské služby a přechod od války k diplomacii. Text nedokládá její normativní návrh změny osobních práv nebo závazných pravidel soukromého života; příspěvek je mimo kulturní osu a není skórem 0.",
+          "culturalEvidence": {
+            "author": "Irena Kalhousová",
+            "date": "2026-12-04",
+            "locator": "Analýza jednání s ultraortodoxní stranou",
+            "quote": "Výjimky v nějaké podobě zřejmě zůstanou v platnosti, ale nebudou už plošné.",
+            "url": "https://plus.rozhlas.cz/kalhousova-netanjahu-skodil-tim-ze-neumel-odejit-i-pro-cesko-bude-lepsi-kdyz-v-9660997"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eva-hladikova",
+      "name": "Eva Hladíková",
+      "description": "Bývalá diplomatka a spoluautorka knihy Teror pod Andami. V Osobnosti Plus vzpomínala na přepadení japonského velvyslanectví v Limě a zajetí rukojmích.",
+      "portraitNote": {
+        "text": "ČRo u vydání publikuje ověřitelnou fotografii Jany Přinosilové s kreditem Českého rozhlasu, ale licenci k převzetí neuvádí. Fotografii proto nekopírujeme.",
+        "url": "https://plus.rozhlas.cz/pred-30-lety-je-unesli-teroriste-v-peru-snazili-jsme-se-neztracet-nadeji-9661035",
+        "label": "ČRo Plus – fotografie Evy a Lubomíra Hladíkových"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-04",
+          "show": "Osobnost Plus",
+          "topic": "Vzpomínky na únos rukojmích na japonském velvyslanectví v Limě",
+          "url": "https://plus.rozhlas.cz/pred-30-lety-je-unesli-teroriste-v-peru-snazili-jsme-se-neztracet-nadeji-9661035",
+          "institution": null,
+          "roleNote": "ČRo uvádí Evu a Lubomíra Hladíkovy jako dva hosty a spoluautory knihy. Světlana Witowská rozhovor vedla a s redakční značkou esta je autorkou textu. Program dokládá premiéru a jednu reprízu. Historická diplomatická role není aktuálním zastupováním Ministerstva zahraničních věcí.",
+          "professionalSource": {
+            "label": "Nakladatelství Zeď – Teror pod Andami",
+            "url": "https://www.knihyzed.cz/teror-pod-andami/"
+          },
+          "economic": "Osobní svědectví popisuje únos, vyjednávání a následky zajetí. Neobsahuje návrh změny daní, celkových veřejných výdajů ani přerozdělování, proto je na ekonomické ose mimo rozsah.",
+          "economicEvidence": {
+            "author": "Eva Hladíková",
+            "date": "2026-12-04",
+            "locator": "Vzpomínka na nejistotu po propuštění",
+            "quote": "I po propuštění jsme se bály, ale pořád jsme doufaly, že úřady budou jednat.",
+            "url": "https://plus.rozhlas.cz/pred-30-lety-je-unesli-teroriste-v-peru-snazili-jsme-se-neztracet-nadeji-9661035"
+          },
+          "cultural": "Svědectví o teroristickém únosu a profesní cti neformuluje návrh změny osobních práv, rovnosti ani závazných pravidel soukromého života. Příspěvek je mimo kulturní osu a nevytváří skóre 0.",
+          "culturalEvidence": {
+            "author": "Eva Hladíková",
+            "date": "2026-12-04",
+            "locator": "Rozhodnutí dokončit diplomatickou misi",
+            "quote": "Máme misi, kterou musíme splnit, a kdybychom požádali o odvolání, tak by nám třeba ministerstvo zahraničí vyhovělo, ale naše profesionální čest by nám to nedovolila.",
+            "url": "https://plus.rozhlas.cz/pred-30-lety-je-unesli-teroriste-v-peru-snazili-jsme-se-neztracet-nadeji-9661035"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lubomir-hladik",
+      "name": "Lubomír Hladík",
+      "description": "Bývalý diplomat a spoluautor knihy Teror pod Andami. V Osobnosti Plus popsal zajetí rukojmích v Limě a dokončení diplomatické mise po osvobození.",
+      "portraitNote": {
+        "text": "ČRo u vydání publikuje ověřitelnou fotografii Jany Přinosilové s kreditem Českého rozhlasu, ale licenci k převzetí neuvádí. Fotografii proto nekopírujeme.",
+        "url": "https://plus.rozhlas.cz/pred-30-lety-je-unesli-teroriste-v-peru-snazili-jsme-se-neztracet-nadeji-9661035",
+        "label": "ČRo Plus – fotografie Evy a Lubomíra Hladíkových"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-04",
+          "show": "Osobnost Plus",
+          "topic": "Vzpomínky na únos rukojmích na japonském velvyslanectví v Limě",
+          "url": "https://plus.rozhlas.cz/pred-30-lety-je-unesli-teroriste-v-peru-snazili-jsme-se-neztracet-nadeji-9661035",
+          "institution": null,
+          "roleNote": "ČRo uvádí Lubomíra a Evu Hladíkovy jako dva hosty a spoluautory knihy. Světlana Witowská byla moderátorka a spolu s redakční značkou esta autorka textu. Program dokládá premiéru a jednu reprízu. Bývalá diplomatická funkce není dokladem současného zastupování ministerstva.",
+          "professionalSource": {
+            "label": "Nakladatelství Zeď – Teror pod Andami",
+            "url": "https://www.knihyzed.cz/teror-pod-andami/"
+          },
+          "economic": "Hladík vzpomíná na bezpečnostní situaci, únos a osvobozovací operaci. Text neobsahuje jeho návrh změny celkových daní, veřejných výdajů ani přerozdělování, proto je ekonomicky mimo rozsah.",
+          "economicEvidence": {
+            "author": "Lubomír Hladík",
+            "date": "2026-12-04",
+            "locator": "Popis očekávání před cestou do Peru",
+            "quote": "Země byla v krizi, operovaly tam dvě velké teroristické organizace, takže jsme tak nějak počítali s tím, že se tam může něco dít.",
+            "url": "https://plus.rozhlas.cz/pred-30-lety-je-unesli-teroriste-v-peru-snazili-jsme-se-neztracet-nadeji-9661035"
+          },
+          "cultural": "Hodnocení taktiky záchranné operace a osobní svědectví o zajetí není návrhem měnit osobní práva ani závazná společenská pravidla. Příspěvek je mimo kulturní osu a nevytváří neutrální skóre.",
+          "culturalEvidence": {
+            "author": "Lubomír Hladík",
+            "date": "2026-12-04",
+            "locator": "Hodnocení ozbrojeného řešení únosu",
+            "quote": "Prezident Alberto Fujimori od samého počátku věděl, že připravuje ozbrojené řešení. Nehodlal ustoupit vůbec v ničem.",
+            "url": "https://plus.rozhlas.cz/pred-30-lety-je-unesli-teroriste-v-peru-snazili-jsme-se-neztracet-nadeji-9661035"
+          }
+        }
+      ]
     }
   ],
   "guestProfilePatches": [
@@ -112,6 +314,41 @@
           }
         }
       ]
+    },
+    {
+      "id": "petr-koubsky",
+      "appearances": [
+        {
+          "date": "2026-12-04",
+          "show": "Online Plus",
+          "topic": "Kyberútok na Portál občana a komunikace státu",
+          "url": "https://plus.rozhlas.cz/koubsky-o-kyberutoku-na-portal-obcana-je-prekvapive-jak-snadno-jde-vypadku-muze-9660949",
+          "institution": "denik-n",
+          "workplace": "Deník N",
+          "affiliationRole": "Vědecký redaktor",
+          "roleNote": "ČRo uvádí Petra Koubského jako jediného hosta a vědeckého redaktora Deníku N. David Slížek pořad moderoval a spolu s redakční značkou jud je autorem článku. Program dokládá jednu premiéru a jednu reprízu. Pracovní afiliace není zastupováním redakce a postoje se na Deník N nepřenášejí.",
+          "professionalSource": {
+            "label": "Deník N – Petr Koubský",
+            "url": "https://denikn.cz/autor/petr-koubsky/"
+          },
+          "economic": "Koubský rozebírá technický průběh kyberútoku a komunikaci Digitální a informační agentury. Neformuluje návrh změny celkových daní, veřejných výdajů ani přerozdělování, proto je příspěvek ekonomicky mimo rozsah.",
+          "economicEvidence": {
+            "author": "Petr Koubský",
+            "date": "2026-12-04",
+            "locator": "Přirovnání rozsahu preventivního odstavení systémů",
+            "quote": "Je to trochu jako když někdo poškrábe mincí auto a vy ho pak dáte na generálku, protože si nejste jistí, jestli se něco nestalo s motorem a s brzdami.",
+            "url": "https://plus.rozhlas.cz/koubsky-o-kyberutoku-na-portal-obcana-je-prekvapive-jak-snadno-jde-vypadku-muze-9660949"
+          },
+          "cultural": "Kritika zabezpečení a komunikace státu se netýká změny osobních práv, rovnosti ani závazných pravidel soukromého života. Příspěvek je na kulturní ose doloženě mimo rozsah a nevytváří skóre 0.",
+          "culturalEvidence": {
+            "author": "Petr Koubský",
+            "date": "2026-12-04",
+            "locator": "Hodnocení komunikace státu po kyberútoku",
+            "quote": "Musí se naučit tyhle věci komunikovat směrem k veřejnosti podstatně lépe, protože tímhle vyvolávají především podezření, že je situace vážnější, než ve skutečnosti nejspíš je.",
+            "url": "https://plus.rozhlas.cz/koubsky-o-kyberutoku-na-portal-obcana-je-prekvapive-jak-snadno-jde-vypadku-muze-9660949"
+          }
+        }
+      ]
     }
   ],
   "institutions": [
@@ -146,6 +383,38 @@
           "url": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060"
         }
       ]
+    },
+    {
+      "id": "herzlovo-centrum-izraelskych-studii",
+      "name": "Herzlovo centrum izraelských studií",
+      "kind": "Univerzitní výzkumné a výukové centrum",
+      "description": "Interdisciplinární centrum Fakulty sociálních věd Univerzity Karlovy zaměřené na moderní Izrael, izraelskou společnost, politiku a vztahy se střední Evropou.",
+      "about": "https://ims.fsv.cuni.cz/institut/lide-na-ims/herzlovo-centrum-izraelskych-studii",
+      "finding": "ČRo uvádí Irenu Kalhousovou jako ředitelku centra a oficiální stránka tuto funkci potvrzuje. V Interview Plus však vystupuje jako analytička povolební situace, nikoli jako pověřená mluvčí centra. Její osobní výroky proto neurčují institucionální skóre. Oficiální materiály centrum označují vlastním logem, ale nepřipojují licenci k jeho převzetí; logo nekopírujeme.",
+      "publication": "https://ims.fsv.cuni.cz/contacts/institute-members/83715725",
+      "example": {
+        "date": "2026-12-04",
+        "show": "Interview Plus",
+        "topic": "Sestavování izraelské vlády po parlamentních volbách",
+        "url": "https://plus.rozhlas.cz/kalhousova-netanjahu-skodil-tim-ze-neumel-odejit-i-pro-cesko-bude-lepsi-kdyz-v-9660997"
+      },
+      "logoRules": "https://fsv.cuni.cz/pro-zamestnance/prezentace-fakulty/logo-design-manual",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-04",
+          "reason": "Rozhovor o sestavování izraelské vlády neobsahuje stanovisko centra k celkovým daním, veřejným výdajům nebo přerozdělování. Kalhousová navíc nevystupuje jménem centra.",
+          "document": "ČRo Plus – Interview Plus",
+          "url": "https://plus.rozhlas.cz/kalhousova-netanjahu-skodil-tim-ze-neumel-odejit-i-pro-cesko-bude-lepsi-kdyz-v-9660997"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-04",
+          "reason": "Analýza koaličního vyjednávání, vojenské služby a zahraniční politiky není stanoviskem centra k osobním právům nebo závazným společenským pravidlům. Institucionální kulturní skóre zůstává nedoložené.",
+          "document": "ČRo Plus – Interview Plus",
+          "url": "https://plus.rozhlas.cz/kalhousova-netanjahu-skodil-tim-ze-neumel-odejit-i-pro-cesko-bude-lepsi-kdyz-v-9660997"
+        }
+      ]
     }
   ],
   "affiliations": [
@@ -156,6 +425,14 @@
       "checked": "2026-12-05",
       "source": "https://www.hudbaznojmo.cz/kontakt",
       "label": "Hudební festival Znojmo – kontakt a vedení"
+    },
+    {
+      "guest": "irena-kalhousova",
+      "institution": "herzlovo-centrum-izraelskych-studii",
+      "role": "Ředitelka centra",
+      "checked": "2026-12-05",
+      "source": "https://ims.fsv.cuni.cz/institut/lide-na-ims/herzlovo-centrum-izraelskych-studii",
+      "label": "FSV UK – Herzlovo centrum a jeho vedení"
     }
   ],
   "credits": {
@@ -164,6 +441,30 @@
       "guests": ["Apolena Rychlíková", "David Klimeš", "Jiří Ludvík"],
       "editor": "Iva Vokurková",
       "creditSource": "https://plus.rozhlas.cz/koho-chleba-jis-toho-pisen-zpivej-kultura-a-umeni-maji-prinaset-konflikt-9659060"
+    },
+    "https://plus.rozhlas.cz/z-pattisona-a-villeneuva-jsem-nadsena-rika-o-novem-bondovi-publicistka-novinar-9660910": {
+      "presenters": ["Lucie Vopálenská"],
+      "guests": ["Kristina Roháčková", "Jakub Červinka"],
+      "byline": ["Lucie Vopálenská"],
+      "creditSource": "https://www.mujrozhlas.cz/pro-proti/z-pattisona-villeneuva-jsem-nadsena-rika-o-novem-bondovi-publicistka-novinar-zalezi-na"
+    },
+    "https://plus.rozhlas.cz/kalhousova-netanjahu-skodil-tim-ze-neumel-odejit-i-pro-cesko-bude-lepsi-kdyz-v-9660997": {
+      "presenters": ["Petr Vizina"],
+      "guests": ["Irena Kalhousová"],
+      "byline": ["Petr Vizina"],
+      "creditSource": "https://www.mujrozhlas.cz/interview-plus/kalhousova-netanjahu-skodil-tim-ze-neumel-odejit-i-pro-cesko-bude-lepsi-kdyz-v"
+    },
+    "https://plus.rozhlas.cz/pred-30-lety-je-unesli-teroriste-v-peru-snazili-jsme-se-neztracet-nadeji-9661035": {
+      "presenters": ["Světlana Witowská"],
+      "guests": ["Eva Hladíková", "Lubomír Hladík"],
+      "byline": ["Světlana Witowská", "esta"],
+      "creditSource": "https://plus.rozhlas.cz/pred-30-lety-je-unesli-teroriste-v-peru-snazili-jsme-se-neztracet-nadeji-9661035"
+    },
+    "https://plus.rozhlas.cz/koubsky-o-kyberutoku-na-portal-obcana-je-prekvapive-jak-snadno-jde-vypadku-muze-9660949": {
+      "presenters": ["David Slížek"],
+      "guests": ["Petr Koubský"],
+      "byline": ["David Slížek", "jud"],
+      "creditSource": "https://plus.rozhlas.cz/koubsky-o-kyberutoku-na-portal-obcana-je-prekvapive-jak-snadno-jde-vypadku-muze-9660949"
     }
   },
   "assessments": [
@@ -407,6 +708,262 @@
       "revision": 1,
       "reviewedAt": "2026-12-05",
       "ruleVersion": "acd1510",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/z-pattisona-a-villeneuva-jsem-nadsena-rika-o-novem-bondovi-publicistka-novinar-9660910",
+      "date": "2026-12-04",
+      "person": "Kristina Roháčková",
+      "subject": "kristina-rohackova",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/z-pattisona-a-villeneuva-jsem-nadsena-rika-o-novem-bondovi-publicistka-novinar-9660910",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json",
+      "quote": "Tam, kde pro mě začíná lehká absurdita, je spojení s Amazonem, protože jak se často shodují i komentátoři, v tuto chvíli je majitel Amazonu Jeff Bezos bondovský záporák.",
+      "reason": "Hodnocení majitele práv a tvůrčí kontroly filmového studia neobsahuje návrh změny celkových daní, veřejných výdajů ani přerozdělování.",
+      "author": "Kristina Roháčková",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "f7bc36c",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/z-pattisona-a-villeneuva-jsem-nadsena-rika-o-novem-bondovi-publicistka-novinar-9660910",
+      "date": "2026-12-04",
+      "person": "Kristina Roháčková",
+      "subject": "kristina-rohackova",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/z-pattisona-a-villeneuva-jsem-nadsena-rika-o-novem-bondovi-publicistka-novinar-9660910",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json",
+      "quote": "Denis Villeneuve ukázal, že se rád babrá takovou tou niternou maskulinitou, která ne vždy je jenom přehlídka šarmu, ale ukazuje i zranitelnost a černé stránky.",
+      "reason": "Filmová estetika a zobrazení fikční postavy nejsou bez návrhu změny osobních práv nebo závazných společenských pravidel kulturním skóre.",
+      "author": "Kristina Roháčková",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "f7bc36c",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/z-pattisona-a-villeneuva-jsem-nadsena-rika-o-novem-bondovi-publicistka-novinar-9660910",
+      "date": "2026-12-04",
+      "person": "Jakub Červinka",
+      "subject": "jakub-cervinka",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/z-pattisona-a-villeneuva-jsem-nadsena-rika-o-novem-bondovi-publicistka-novinar-9660910",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json",
+      "quote": "Z 90 procent záleží na tom, jak to pojme to studio a jak moc si do toho nechají kecat režisér se scenáristou.",
+      "reason": "Výrok se týká tvůrčího řízení filmu, nikoli změny daní, celkových veřejných výdajů nebo přerozdělování.",
+      "author": "Jakub Červinka",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "f7bc36c",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/z-pattisona-a-villeneuva-jsem-nadsena-rika-o-novem-bondovi-publicistka-novinar-9660910",
+      "date": "2026-12-04",
+      "person": "Jakub Červinka",
+      "subject": "jakub-cervinka",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/z-pattisona-a-villeneuva-jsem-nadsena-rika-o-novem-bondovi-publicistka-novinar-9660910",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json",
+      "quote": "Snaží se zalíbit všem ve všem. Proto má třeba seriál o Pánovi prstenů mezi fanoušky takový ohlas, jaký má.",
+      "reason": "Názor na originalitu blockbusteru a očekávání fanoušků neobsahuje návrh změny osobní volby, rovných práv ani závazných pravidel soukromého života.",
+      "author": "Jakub Červinka",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "f7bc36c",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/kalhousova-netanjahu-skodil-tim-ze-neumel-odejit-i-pro-cesko-bude-lepsi-kdyz-v-9660997",
+      "date": "2026-12-04",
+      "person": "Irena Kalhousová",
+      "subject": "irena-kalhousova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/kalhousova-netanjahu-skodil-tim-ze-neumel-odejit-i-pro-cesko-bude-lepsi-kdyz-v-9660997",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json",
+      "quote": "Většina nemusí být absolutní, k ustavení stačí mít nadpoloviční počet přítomných poslanců.",
+      "reason": "Analýza parlamentní většiny a povolebního vyjednávání neobsahuje návrh změny daní, celkových veřejných výdajů nebo přerozdělování.",
+      "author": "Irena Kalhousová",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "f7bc36c",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/kalhousova-netanjahu-skodil-tim-ze-neumel-odejit-i-pro-cesko-bude-lepsi-kdyz-v-9660997",
+      "date": "2026-12-04",
+      "person": "Irena Kalhousová",
+      "subject": "irena-kalhousova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/kalhousova-netanjahu-skodil-tim-ze-neumel-odejit-i-pro-cesko-bude-lepsi-kdyz-v-9660997",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json",
+      "quote": "Výjimky v nějaké podobě zřejmě zůstanou v platnosti, ale nebudou už plošné.",
+      "reason": "Popis pravděpodobného výsledku koaličního vyjednávání není normativním návrhem Kalhousové na změnu osobních práv nebo závazných společenských pravidel.",
+      "author": "Irena Kalhousová",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "f7bc36c",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/pred-30-lety-je-unesli-teroriste-v-peru-snazili-jsme-se-neztracet-nadeji-9661035",
+      "date": "2026-12-04",
+      "person": "Eva Hladíková",
+      "subject": "eva-hladikova",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/pred-30-lety-je-unesli-teroriste-v-peru-snazili-jsme-se-neztracet-nadeji-9661035",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json",
+      "quote": "I po propuštění jsme se bály, ale pořád jsme doufaly, že úřady budou jednat.",
+      "reason": "Osobní svědectví o únosu a jednání úřadů neobsahuje návrh změny celkových daní, veřejných výdajů nebo přerozdělování.",
+      "author": "Eva Hladíková",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "f7bc36c",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/pred-30-lety-je-unesli-teroriste-v-peru-snazili-jsme-se-neztracet-nadeji-9661035",
+      "date": "2026-12-04",
+      "person": "Eva Hladíková",
+      "subject": "eva-hladikova",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/pred-30-lety-je-unesli-teroriste-v-peru-snazili-jsme-se-neztracet-nadeji-9661035",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json",
+      "quote": "Máme misi, kterou musíme splnit, a kdybychom požádali o odvolání, tak by nám třeba ministerstvo zahraničí vyhovělo, ale naše profesionální čest by nám to nedovolila.",
+      "reason": "Vzpomínka na profesní čest a dokončení diplomatické mise neformuluje změnu osobních práv ani závazných pravidel soukromého života.",
+      "author": "Eva Hladíková",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "f7bc36c",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/pred-30-lety-je-unesli-teroriste-v-peru-snazili-jsme-se-neztracet-nadeji-9661035",
+      "date": "2026-12-04",
+      "person": "Lubomír Hladík",
+      "subject": "lubomir-hladik",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/pred-30-lety-je-unesli-teroriste-v-peru-snazili-jsme-se-neztracet-nadeji-9661035",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json",
+      "quote": "Země byla v krizi, operovaly tam dvě velké teroristické organizace, takže jsme tak nějak počítali s tím, že se tam může něco dít.",
+      "reason": "Historické svědectví o bezpečnostní situaci a únosu neobsahuje návrh změny daní, celkových veřejných výdajů ani přerozdělování.",
+      "author": "Lubomír Hladík",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "f7bc36c",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/pred-30-lety-je-unesli-teroriste-v-peru-snazili-jsme-se-neztracet-nadeji-9661035",
+      "date": "2026-12-04",
+      "person": "Lubomír Hladík",
+      "subject": "lubomir-hladik",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/pred-30-lety-je-unesli-teroriste-v-peru-snazili-jsme-se-neztracet-nadeji-9661035",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json",
+      "quote": "Prezident Alberto Fujimori od samého počátku věděl, že připravuje ozbrojené řešení. Nehodlal ustoupit vůbec v ničem.",
+      "reason": "Popis ozbrojeného řešení únosu není návrhem měnit osobní volbu, rovná práva ani závazná společenská pravidla.",
+      "author": "Lubomír Hladík",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "f7bc36c",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/koubsky-o-kyberutoku-na-portal-obcana-je-prekvapive-jak-snadno-jde-vypadku-muze-9660949",
+      "date": "2026-12-04",
+      "person": "Petr Koubský",
+      "subject": "petr-koubsky",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/koubsky-o-kyberutoku-na-portal-obcana-je-prekvapive-jak-snadno-jde-vypadku-muze-9660949",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json",
+      "quote": "Je to trochu jako když někdo poškrábe mincí auto a vy ho pak dáte na generálku, protože si nejste jistí, jestli se něco nestalo s motorem a s brzdami.",
+      "reason": "Technické hodnocení kyberútoku a preventivního odstavení systémů neobsahuje návrh změny daní, celkových veřejných výdajů ani přerozdělování.",
+      "author": "Petr Koubský",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "f7bc36c",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/koubsky-o-kyberutoku-na-portal-obcana-je-prekvapive-jak-snadno-jde-vypadku-muze-9660949",
+      "date": "2026-12-04",
+      "person": "Petr Koubský",
+      "subject": "petr-koubsky",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/koubsky-o-kyberutoku-na-portal-obcana-je-prekvapive-jak-snadno-jde-vypadku-muze-9660949",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json",
+      "quote": "Musí se naučit tyhle věci komunikovat směrem k veřejnosti podstatně lépe, protože tímhle vyvolávají především podezření, že je situace vážnější, než ve skutečnosti nejspíš je.",
+      "reason": "Kritika zabezpečení a komunikace státu se netýká změny osobních práv, rovnosti ani závazných pravidel soukromého života.",
+      "author": "Petr Koubský",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "f7bc36c",
       "origin": "automated"
     }
   ]

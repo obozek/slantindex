@@ -1,0 +1,132 @@
+[
+  {
+    "show": "Pro a proti",
+    "date": "2026-12-04",
+    "topic": "Budoucnost filmové série James Bond pod studiem Amazon MGM",
+    "source": "https://www.mujrozhlas.cz/pro-proti/z-pattisona-villeneuva-jsem-nadsena-rika-o-novem-bondovi-publicistka-novinar-zalezi-na",
+    "creditSource": "https://plus.rozhlas.cz/z-pattisona-a-villeneuva-jsem-nadsena-rika-o-novem-bondovi-publicistka-novinar-9660910",
+    "guestCredits": [
+      {
+        "name": "Kristina Roháčková",
+        "capacity": "filmová publicistka"
+      },
+      {
+        "name": "Jakub Červinka",
+        "capacity": "herní žurnalista a znalec bondovek"
+      }
+    ],
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21440974,
+        "start": "2026-12-04T09:34:00+01:00",
+        "end": "2026-12-04T10:00:00+01:00",
+        "repeat": false
+      },
+      {
+        "id": 21441004,
+        "start": "2026-12-04T14:33:00+01:00",
+        "end": "2026-12-04T15:00:00+01:00",
+        "repeat": true
+      },
+      {
+        "id": 21441039,
+        "start": "2026-12-04T22:35:00+01:00",
+        "end": "2026-12-04T23:00:00+01:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Interview Plus",
+    "date": "2026-12-04",
+    "topic": "Sestavování izraelské vlády po parlamentních volbách",
+    "source": "https://www.mujrozhlas.cz/interview-plus/kalhousova-netanjahu-skodil-tim-ze-neumel-odejit-i-pro-cesko-bude-lepsi-kdyz-v",
+    "creditSource": "https://plus.rozhlas.cz/kalhousova-netanjahu-skodil-tim-ze-neumel-odejit-i-pro-cesko-bude-lepsi-kdyz-v-9660997",
+    "guestCredits": [
+      {
+        "name": "Irena Kalhousová",
+        "capacity": "ředitelka Herzlova centra izraelských studií na FSV UK"
+      }
+    ],
+    "organizations": [
+      "Herzlovo centrum izraelských studií"
+    ],
+    "slots": [
+      {
+        "id": 21440986,
+        "start": "2026-12-04T11:34:00+01:00",
+        "end": "2026-12-04T12:00:00+01:00",
+        "repeat": false
+      },
+      {
+        "id": 21441010,
+        "start": "2026-12-04T15:33:00+01:00",
+        "end": "2026-12-04T16:00:00+01:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Osobnost Plus",
+    "date": "2026-12-04",
+    "topic": "Vzpomínky na únos rukojmích na japonském velvyslanectví v Limě",
+    "source": "https://www.mujrozhlas.cz/osobnost-plus/pred-30-lety-je-unesli-teroriste-v-peru-snazili-jsme-se-neztracet-nadeji-vzpominaji",
+    "creditSource": "https://plus.rozhlas.cz/pred-30-lety-je-unesli-teroriste-v-peru-snazili-jsme-se-neztracet-nadeji-9661035",
+    "guestCredits": [
+      {
+        "name": "Eva Hladíková",
+        "capacity": "spoluautorka knihy Teror pod Andami a bývalá diplomatka"
+      },
+      {
+        "name": "Lubomír Hladík",
+        "capacity": "spoluautor knihy Teror pod Andami a bývalý diplomat"
+      }
+    ],
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21440980,
+        "start": "2026-12-04T10:34:00+01:00",
+        "end": "2026-12-04T11:00:00+01:00",
+        "repeat": false
+      },
+      {
+        "id": 21441021,
+        "start": "2026-12-04T17:33:00+01:00",
+        "end": "2026-12-04T18:00:00+01:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Online Plus",
+    "date": "2026-12-04",
+    "topic": "Kyberútok na Portál občana a komunikace státu",
+    "source": "https://www.mujrozhlas.cz/online-plus/koubsky-o-kyberutoku-na-portal-obcana-je-prekvapive-jak-snadno-jde-vypadku-muze-byt-vic",
+    "creditSource": "https://plus.rozhlas.cz/koubsky-o-kyberutoku-na-portal-obcana-je-prekvapive-jak-snadno-jde-vypadku-muze-9660949",
+    "guestCredits": [
+      {
+        "name": "Petr Koubský",
+        "capacity": "vědecký redaktor Deníku N"
+      }
+    ],
+    "organizations": [
+      "Deník N"
+    ],
+    "slots": [
+      {
+        "id": 21440983,
+        "start": "2026-12-04T11:10:00+01:00",
+        "end": "2026-12-04T11:30:00+01:00",
+        "repeat": false
+      },
+      {
+        "id": 21441033,
+        "start": "2026-12-04T20:34:00+01:00",
+        "end": "2026-12-04T21:00:00+01:00",
+        "repeat": true
+      }
+    ]
+  }
+]
