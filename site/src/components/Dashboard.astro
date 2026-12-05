@@ -1,5 +1,5 @@
 ---
-import {data, number, dateText, timeText, axes, axisName, ends, signed, name, entityUrl, viewUrl, filters, kinds} from "../lib/data";
+import {data, number, dateText, timeText, axes, axisName, ends, signed, name, entityUrl, viewUrl, filters, kinds, reasons} from "../lib/data";
 import {anchor, organizations as broadcastOrgs, slotCount} from "../lib/broadcasts";
 import {pragueDay} from "../lib/days";
 import {institutionRows} from "../lib/institutions";
@@ -29,6 +29,7 @@ const showPaths = new Map(shows.map(([key, show]) => [show.title, viewUrl(key)])
 const journalists = Object.entries(data.views).filter(([,v]) => v.kind === "journalist");
 const catalogueShow = view.recordings !== undefined;
 const showSample = view.kind === "show" && filter === "externi" ? data.researchWindow?.shows[view.title] : null;
+const hasIndexData = Boolean(audit) || selected.credits.length > 0;
 const programmeAirtime = view.kind === "show" && filter === "externi" ? data.airtime.filter(r => r.show === view.title) : [];
 const directories = [{label: "Pořady", entries: catalogue ? [] : shows}, {label: "Redaktoři", entries: journalists}]
   .filter(directory => directory.entries.length);
@@ -53,7 +54,8 @@ const examples = data.institutions.map(profile => profile.example)
   {filter !== "externi" && <p>{filters[filter]} · <a href={viewUrl(slug)}>Základní pohled</a></p>}
 </header>
 <div class="instrument-grid">{axes.map(axis => {
-  const value = summary.axes[axis].time.index;
+  const reading = summary.axes[axis].time;
+  const value = reading.index;
   return <article class="instrument" aria-labelledby={"label-"+axis}>
     <div class="instrument-title"><h2 id={"label-"+axis}>{axisName[axis]}</h2>
       <a href={"#detail-"+axis} aria-label={"Podklady · "+axisName[axis]}>Podklady ↘</a></div>
@@ -61,7 +63,12 @@ const examples = data.institutions.map(profile => profile.example)
       <Dial axis={axis} value={value} id={"face-"+axis}/>
     </a>
     <div class="reading"><a href={"#detail-"+axis} aria-label={"Podklady k hodnotě · "+axisName[axis]}>{value === null ? "Skóre neurčeno" : signed(value)}</a></div>
-    {audit && <p class="gauge-coverage">Schválené skóre pokrývá {number(audit.approved[axis].scoredMinutes)} z {number(summary.axes[axis].time.eligible/60)} relevantních min.</p>}
+    {audit && reading.eligible > 0 && <p class="gauge-coverage">Schválené skóre pokrývá {number(audit.approved[axis].scoredMinutes)} z {number(reading.eligible/60)} relevantních min.</p>}
+    {value === null && <p class="gauge-coverage">{reading.total > 0 && reading.eligible === 0
+      ? "Žádné relevantní příspěvky."
+      : hasIndexData
+        ? reading.reasons.map(reason => reasons[reason]).join(" · ")
+        : "Pro toto období chybějí podklady pro výpočet indexu."}</p>}
     <div class="poles"><span>{ends[axis][0]}</span><span>{ends[axis][1]}</span></div>
   </article>;
 })}</div>
@@ -120,7 +127,6 @@ const examples = data.institutions.map(profile => profile.example)
 {view.commentary && <section><h2>Vlastní redakční komentáře</h2><Credits rows={view.commentary}/></section>}
 <details><summary>Filtrovat podle role · {filters[filter]}</summary><nav aria-label="Role ve vysílání" class="filters">
 {Object.entries(filters).map(([key,label]) => <a href={viewUrl(slug,key)} aria-current={filter===key?"page":undefined}>{label}</a>)}</nav></details>
-{!selected.credits.length && !audit && !catalogueShow && <p>Pro tento výběr chybějí zveřejněné údaje o jednotlivých vystoupeních.</p>}
 <section class="evidence"><div class="sectionHeading"><h2>Podklady k indexu</h2><a href="/metodika/">Metodika ↗</a></div>
 {axes.map(axis => <details id={"detail-"+axis}><summary>{axisName[axis]} · rozložení minut a zdroje</summary>
 {audit ? <div>

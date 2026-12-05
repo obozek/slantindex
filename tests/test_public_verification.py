@@ -14,6 +14,7 @@ from slantindex.archive import connect
 from slantindex.demo import demo_pack
 from slantindex.editorial import import_pack
 from slantindex.release import ROOT, build, json_value
+from slantindex.reviewed_contributions import reviewed_window
 from slantindex.schedule import source_url
 from slantindex.schedule_evidence import write_evidence
 
@@ -300,6 +301,28 @@ class PublicVerificationTests(unittest.TestCase):
         sample = deepcopy(self.observed)
         sample["views"]["prehled"]["filters"]["externi"]["summary"]["axes"]["economic"]["time"]["index"] = 0
         with self.assertRaisesRegex(ValueError, "index"):
+            verify(sample)
+
+    def test_reviewed_claims_cannot_reuse_one_guests_credit(self):
+        day = "2026-11-27"
+        url = "https://plus.rozhlas.cz/test"
+        episode = dict(source=url, creditSource=url, date=day, slots=[{"id": 1}])
+        claim = dict(recording=url, axis="economic", source=url, date=day, quote="Fixture quotation",
+                     reason="Fixture scope", author="Fixture author", origin="test", ruleVersion="test",
+                     reviewedAt=day, status="excluded")
+        contributions = dict(assessments=[], appearances=[dict(claim, person=person) for person in ("A", "B")])
+        timings = [dict(recording=url, externalGuests=1, slotId=1, minutes=1)]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "reviewed-contributions.json").write_text(json.dumps(contributions))
+            with self.assertRaisesRegex(ValueError, "Reviewed shares exceed transmission weight"):
+                reviewed_window(root, {"minutes": 100}, [episode], timings, {}, complete=True)
+
+    def test_independent_checker_rejects_wrong_displayed_excluded_weight(self):
+        sample = deepcopy(self.observed)
+        reading = sample["views"]["prehled"]["filters"]["externi"]["summary"]["axes"]["economic"]["time"]
+        reading["excluded"] = 0
+        with self.assertRaisesRegex(ValueError, "displayed excluded weight"):
             verify(sample)
 
     def test_independent_checker_rejects_changes_to_editorial_weights_and_applied_scores(self):

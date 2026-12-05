@@ -60,7 +60,7 @@ export const ends = {economic:["Menší přerozdělování","Větší přerozdě
 export const roleNames:Record<string,string>={guest:"host", commentator:"externí komentář", staff:"redakční komentář", presenter:"moderování"};
 export const filters:Record<string,string>={externi:"Hosté a externí komentáře",hoste:"Hosté",komentatori:"Externí komentáře",
   redakce:"Redakční komentáře",moderatori:"Moderování",vsichni:"Všechny role"};
-export const reasons:Record<string,string>={guests:"méně než 3 zařazení hosté",appearances:"méně než 10 zařazených vystoupení v premiérách",
+export const reasons:Record<string,string>={guests:"méně než 3 hosté se skóre",appearances:"méně než 10 vystoupení se skóre v premiérách",
   schedule:"neúplný program za období", coverage:"pokrytí skórem pod 60 % nebo chybí jmenovatel"};
 export const statuses:Record<string,string>={unclassified:"stav revize není zveřejněn",scored:"zařazeno",disputed:"rozporné podklady",insufficient:"nedostatek podkladů",
   excluded:"Mimo rozsah osy",inapplicable:"osa se neuplatní",awaiting:"čeká na posouzení"};

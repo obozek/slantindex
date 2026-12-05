@@ -1,4 +1,4 @@
-"""Apply published edition-level decisions to documented single-guest credits."""
+"""Apply published edition-level decisions to documented guest credits."""
 from collections import defaultdict
 from datetime import date
 from fractions import Fraction
@@ -54,6 +54,7 @@ def reviewed_window(directory, audit, broadcasts, timings, summary, complete):
 
     decisions = []
     rows = defaultdict(list)
+    assigned = defaultdict(Fraction)
     used = set()
     for claim in bundle["appearances"]:
         ep = episodes.get(claim["recording"])
@@ -101,8 +102,12 @@ def reviewed_window(directory, audit, broadcasts, timings, summary, complete):
                         and claim.get("participantCount") == term["externalGuests"],
                         "Multi-guest contribution requires a published equal-share method")
                 divisor = term["externalGuests"]
+            slot_key = (axis, term["slotId"])
+            share = Fraction(1, divisor)
+            assigned[slot_key] += share
+            require(assigned[slot_key] <= 1, "Reviewed shares exceed transmission weight")
             terms.append(term["slotId"])
-            rows[axis].append(dict(seconds=Fraction(str(term["minutes"]))*60/divisor, axes={axis: applied},
+            rows[axis].append(dict(seconds=Fraction(str(term["minutes"]))*60*share, axes={axis: applied},
                                    original=False, person=claim["person"], episode=ep["source"]))
         # An unmarked slot alone is not proof of a station premiere.
         decisions.append({**claim, "slots": terms})

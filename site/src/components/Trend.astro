@@ -24,7 +24,7 @@ function line(axis: "economic" | "cultural") {
 ---
 <section class="history" aria-labelledby="trend"><div class="sectionHeading"><h2 id="trend">Vývoj v čase</h2>
 {hasValues && <div class="legend"><span>Ekonomická osa</span><span>Kulturní osa</span></div>}</div>
-{points.length > 0 && <p class="muted">Každý bod shrnuje předchozích {points[0].length} dní včetně uvedeného data.</p>}
+{hasValues && <p class="muted">Každý bod shrnuje předchozích {points[0].length} dní včetně uvedeného data.</p>}
 {hasValues ? <div class="plot">
 <svg viewBox="0 0 720 178" role="img" aria-label="Vývoj ekonomického a kulturního indexu od −2 do +2. Hodnoty jsou také v tabulce.">
   {[-2,-1,0,1,2].map(t => <g><line x1="38" x2="694" y1={y(t)} y2={y(t)} stroke={t===0?"#8c9c98":"#dfe3da"} stroke-dasharray={t===0?"4 3":undefined}/>
@@ -37,7 +37,7 @@ function line(axis: "economic" | "cultural") {
   </g>)}
 </svg>
 </div> : <p>Pro žádné z těchto časových oken zatím nelze zveřejnit skóre.</p>}
-{points.length>0 && <div class="dates"><span>{dateText(points[0].end)}</span><span>{dateText(points[points.length-1].end)}</span></div>}
+{hasValues && <div class="dates"><span>{dateText(points[0].end)}</span><span>{dateText(points[points.length-1].end)}</span></div>}
 {incomplete > 0 && <p>U {incomplete} koncových dat chybí část denních programů potřebných pro celé okno.</p>}
 {hasValues && <details><summary>Hodnoty po dnech a jejich podklady</summary><div class="tablebox"><table><thead><tr><th>Konec období</th><th>Ekonomická osa</th><th>Kulturní osa</th><th>Dnů programu v okně</th></tr></thead><tbody>
 {points.slice().reverse().map(p=><tr><th>{p.credits?<a href={url(p)}>{dateText(p.end)}</a>:dateText(p.end)}</th><td>{signed(p.economic)}</td><td>{signed(p.cultural)}</td><td>{p.days} / {p.length}</td></tr>)}</tbody></table></div></details>}

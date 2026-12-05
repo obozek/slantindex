@@ -336,6 +336,8 @@ def verify_sample(data, slots, lower, upper):
         check(reading["missing"].get("excluded", 0), excluded*60, "excluded weight")
         if "eligible" in reading:
             check(reading["eligible"], eligible*60, "eligible weight")
+        if "excluded" in reading:
+            check(reading["excluded"], excluded*60, "displayed excluded weight")
         reasons = ([] if len(people) >= 3 else ["guests"]) + ["appearances"]
         if not eligible or scored < 0.6 * eligible:
             reasons.append("coverage")
