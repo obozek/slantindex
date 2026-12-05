@@ -153,12 +153,12 @@
             "quote": "Většina nemusí být absolutní, k ustavení stačí mít nadpoloviční počet přítomných poslanců.",
             "url": "https://plus.rozhlas.cz/kalhousova-netanjahu-skodil-tim-ze-neumel-odejit-i-pro-cesko-bude-lepsi-kdyz-v-9660997"
           },
-          "cultural": "Kalhousová popisuje koaliční vyjednávání, výjimky z vojenské služby a přechod od války k diplomacii. Text nedokládá její normativní návrh změny osobních práv nebo závazných pravidel soukromého života; příspěvek je mimo kulturní osu a není skórem 0.",
+          "cultural": "Rozhovor se dotýká výjimek z povinné vojenské služby. ČRo zachycuje odhad výsledku jednání; k posouzení relevance vystoupení a vlastního postoje hostky podklad nestačí.",
           "culturalEvidence": {
-            "author": "Irena Kalhousová",
+            "author": "Petr Vizina, ert (ČRo)",
             "date": "2026-12-04",
-            "locator": "Analýza jednání s ultraortodoxní stranou",
-            "quote": "Výjimky v nějaké podobě zřejmě zůstanou v platnosti, ale nebudou už plošné.",
+            "locator": "Redakční shrnutí jednání o výjimkách z vojenské služby",
+            "quote": "Druhou štěpící linií jsou výjimky z vojenské služby",
             "url": "https://plus.rozhlas.cz/kalhousova-netanjahu-skodil-tim-ze-neumel-odejit-i-pro-cesko-bude-lepsi-kdyz-v-9660997"
           }
         }
@@ -198,7 +198,7 @@
             "author": "Eva Hladíková",
             "date": "2026-12-04",
             "locator": "Rozhodnutí dokončit diplomatickou misi",
-            "quote": "Máme misi, kterou musíme splnit, a kdybychom požádali o odvolání, tak by nám třeba ministerstvo zahraničí vyhovělo, ale naše profesionální čest by nám to nedovolila.",
+            "quote": "naše profesionální čest by nám to nedovolila",
             "url": "https://plus.rozhlas.cz/pred-30-lety-je-unesli-teroriste-v-peru-snazili-jsme-se-neztracet-nadeji-9661035"
           }
         }
@@ -279,7 +279,7 @@
             "author": "Kateřina Chauveau",
             "date": "2026-12-04",
             "locator": "Poslání projektu",
-            "quote": "Spojujeme dva světy, a to je svět potřebných dětí v Bwindi a svět dobrých duší, které pomáhají.",
+            "quote": "svět dobrých duší, které pomáhají a jsou ochotny pomoct",
             "url": "https://plus.rozhlas.cz/je-vzdycky-hezke-videt-ze-pomoc-chudym-detem-stoji-lidem-za-rika-zakladatelka-9660905"
           }
         }
@@ -1112,14 +1112,14 @@
       "capacity": "expert",
       "organization": null,
       "axis": "cultural",
-      "status": "excluded",
+      "status": "awaiting",
       "assessment": null,
       "source": "https://plus.rozhlas.cz/kalhousova-netanjahu-skodil-tim-ze-neumel-odejit-i-pro-cesko-bude-lepsi-kdyz-v-9660997",
       "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json",
-      "quote": "Výjimky v nějaké podobě zřejmě zůstanou v platnosti, ale nebudou už plošné.",
-      "reason": "Popis pravděpodobného výsledku koaličního vyjednávání není normativním návrhem Kalhousové na změnu osobních práv nebo závazných společenských pravidel.",
-      "author": "Irena Kalhousová",
-      "revision": 1,
+      "quote": "Druhou štěpící linií jsou výjimky z vojenské služby",
+      "reason": "ČRo zmiňuje výjimky z povinné vojenské služby. Redakční shrnutí dokládá předmět jednání, ale nestačí k určení postoje hostky ani k vyřazení příspěvku z osy.",
+      "author": "Petr Vizina, ert (ČRo)",
+      "revision": 2,
       "reviewedAt": "2026-12-05",
       "ruleVersion": "f7bc36c",
       "origin": "automated"
@@ -1158,12 +1158,12 @@
       "assessment": null,
       "source": "https://plus.rozhlas.cz/pred-30-lety-je-unesli-teroriste-v-peru-snazili-jsme-se-neztracet-nadeji-9661035",
       "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json",
-      "quote": "Máme misi, kterou musíme splnit, a kdybychom požádali o odvolání, tak by nám třeba ministerstvo zahraničí vyhovělo, ale naše profesionální čest by nám to nedovolila.",
+      "quote": "naše profesionální čest by nám to nedovolila",
       "reason": "Vzpomínka na profesní čest a dokončení diplomatické mise neformuluje změnu osobních práv ani závazných pravidel soukromého života.",
       "author": "Eva Hladíková",
       "creditMethod": "equal-share",
       "participantCount": 2,
-      "revision": 1,
+      "revision": 2,
       "reviewedAt": "2026-12-05",
       "ruleVersion": "f7bc36c",
       "origin": "automated"
@@ -1284,10 +1284,10 @@
       "assessment": null,
       "source": "https://plus.rozhlas.cz/je-vzdycky-hezke-videt-ze-pomoc-chudym-detem-stoji-lidem-za-rika-zakladatelka-9660905",
       "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/plus.json",
-      "quote": "Spojujeme dva světy, a to je svět potřebných dětí v Bwindi a svět dobrých duší, které pomáhají.",
+      "quote": "svět dobrých duší, které pomáhají a jsou ochotny pomoct",
       "reason": "Popis dobročinného poslání neformuluje změnu osobních práv, rovnosti ani závazných pravidel soukromého života.",
       "author": "Kateřina Chauveau za Bwindi Orphans",
-      "revision": 1,
+      "revision": 2,
       "reviewedAt": "2026-12-05",
       "ruleVersion": "393c67f",
       "origin": "automated"

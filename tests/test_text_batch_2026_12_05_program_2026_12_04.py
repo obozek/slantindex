@@ -1,7 +1,10 @@
 import csv
+from fractions import Fraction
 import json
 from pathlib import Path
 import unittest
+
+from slantindex.reviewed_contributions import reviewed_window
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -115,7 +118,10 @@ class TextBatch20261205Program20261204Test(unittest.TestCase):
         relevant = [item for item in reviews if item["status"] == "relevant"]
         excluded = [item for item in reviews if item["status"] == "excluded"]
         self.assertEqual(len(relevant), 2)
-        self.assertEqual(len(excluded), 16)
+        self.assertEqual(len(excluded), 15)
+        pending, = [item for item in reviews if item["status"] == "awaiting"]
+        self.assertEqual((pending["person"], pending["axis"], pending["assessment"]),
+                         ("Irena Kalhousová", "cultural", None))
         relevant_pairs = {
             (item["subject"], item["axis"], item["assessment"])
             for item in relevant
@@ -148,6 +154,33 @@ class TextBatch20261205Program20261204Test(unittest.TestCase):
         self.assertIsNone(insufficient["score"])
         self.assertIsNone(insufficient["organization"])
         self.assertFalse(any(item.get("score") == 0 for item in self.batch["assessments"]))
+
+    def test_text_source_resolves_to_the_same_edition_for_public_arithmetic(self):
+        episode = next(item for item in self.broadcasts if item["show"] == "Interview Plus")
+        self.assertNotEqual(episode["source"], episode["creditSource"])
+        axes = ("economic", "cultural")
+        audit = {"minutes": 100, "approved": {axis: {} for axis in axes}}
+        summary = {"axes": {axis: {} for axis in axes}}
+        # Synthetic weights isolate the join and the relevance rules.
+        timings = [dict(recording=episode["source"], slotId=slot["id"],
+                        externalGuests=1, minutes=minutes)
+                   for slot, minutes in zip(episode["slots"], (10, 20), strict=True)]
+        reviewed_window(ROOT / "data/research", audit, [episode], timings, summary, True)
+        self.assertEqual(len(audit["decisions"]), 2)
+        for decision in audit["decisions"]:
+            self.assertEqual(decision["recording"], episode["source"])
+            self.assertEqual(decision["source"], episode["creditSource"])
+            self.assertEqual(decision["slots"], [slot["id"] for slot in episode["slots"]])
+        economic = summary["axes"]["economic"]["time"]
+        cultural = summary["axes"]["cultural"]["time"]
+        self.assertEqual((economic["eligible"], economic["excluded"]), (4200, 1800))
+        self.assertEqual((cultural["eligible"], cultural["excluded"]), (6000, 0))
+        self.assertEqual(cultural["missing"]["awaiting"], Fraction(1800))
+        self.assertIsNone(cultural["index"])
+
+        collision = dict(episode, source=episode["source"] + "-other")
+        with self.assertRaisesRegex(ValueError, "Ambiguous edition evidence"):
+            reviewed_window(ROOT / "data/research", audit, [episode, collision], timings, summary, True)
 
     def test_new_roles_and_reprise_are_textually_traceable(self):
         by_show = {item["show"]: item for item in self.broadcasts}

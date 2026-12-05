@@ -312,6 +312,10 @@ def verify_sample(data, slots, lower, upper):
                     check(decision.get("assessment"), None, "excluded assessment")
                     excluded += Fraction(str(term["minutes"])) / divisor
                     continue
+                if decision["status"] == "awaiting":
+                    check(decision.get("assessment"), None, "pending relevance assessment")
+                    reviewed_missing["awaiting"] += Fraction(str(term["minutes"])) * 60 / divisor
+                    continue
                 check(decision["status"], "relevant", "contribution relevance")
                 review = audit["assessments"][decision["assessment"]]
                 represented = (decision["capacity"] in ("politician", "institution")

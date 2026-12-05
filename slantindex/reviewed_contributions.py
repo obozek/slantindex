@@ -53,6 +53,10 @@ def reviewed_window(directory, audit, broadcasts, timings, summary, complete, sc
                                               if key != "edition"},
                                            "recording": claim["edition"]})
     episodes = {ep["source"]: ep for ep in broadcasts}
+    editions_by_credit = defaultdict(list)
+    for episode in episodes.values():
+        if episode.get("creditSource"):
+            editions_by_credit[episode["creditSource"], episode["date"]].append(episode)
     premieres = station_premieres(episodes, timings, schedule)
     reviews = {}
     for review in bundle["assessments"]:
@@ -89,9 +93,14 @@ def reviewed_window(directory, audit, broadcasts, timings, summary, complete, sc
     assigned = defaultdict(Fraction)
     used = set()
     for claim in bundle["appearances"]:
-        ep = episodes.get(claim["recording"])
-        if not ep:
-            continue
+        recording = claim["recording"]
+        ep = episodes.get(recording)
+        if ep is None:
+            candidates = editions_by_credit.get((recording, claim["date"]), [])
+            if not candidates:
+                continue
+            require(len(candidates) == 1, "Ambiguous edition evidence")
+            ep, = candidates
         axis = claim["axis"]
         key = ep["source"], axis, claim["person"]
         require(axis in AXES and key not in used, "Ambiguous guest decision")
@@ -101,9 +110,9 @@ def reviewed_window(directory, audit, broadcasts, timings, summary, complete, sc
                 "Missing edition evidence")
         source(claim["source"], False)
         review = reviews.get(claim.get("assessment"))
-        if claim["status"] == "excluded":
-            require(claim.get("assessment") is None, "Excluded contribution carries a score")
-            applied = dict(score=None, status="excluded")
+        if claim["status"] in ("excluded", "awaiting"):
+            require(claim.get("assessment") is None, "Unscored contribution carries an assessment")
+            applied = dict(score=None, status=claim["status"])
         else:
             represented = (review and claim["capacity"] in ("politician", "institution")
                            and claim["organization"] == review["organization"] in ep["organizations"])
@@ -143,7 +152,7 @@ def reviewed_window(directory, audit, broadcasts, timings, summary, complete, sc
             rows[axis].append(dict(seconds=Fraction(str(term["minutes"]))*60*share, axes={axis: applied},
                                    original=term["slotId"] == premiere_slot,
                                    person=claim["person"], episode=ep["source"]))
-        decision = {**claim, "slots": terms}
+        decision = {**claim, "recording": ep["source"], "slots": terms}
         if premiere_slot in terms:
             decision["premiereSlot"] = premiere_slot
         decisions.append(decision)
