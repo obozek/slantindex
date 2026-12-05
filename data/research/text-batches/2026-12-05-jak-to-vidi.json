@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-05",
+  "guestProfiles": [
+    {
+      "id": "milan-pospisil",
+      "name": "Milan Pospíšil",
+      "description": "Rektor VŠCHT Praha a předseda České konference rektorů. V pořadu Jak to vidí… vysvětloval dopady financování vysokých škol na výuku a mzdy.",
+      "portraitNote": {
+        "text": "ČRo zveřejnil ověřitelný portrét Reného Volfíka. U fotografie chybí licence pro převzetí.",
+        "url": "https://dvojka.rozhlas.cz/rektor-vscht-milan-pospisil-vysoke-skoly-jsou-prioritou-jen-na-papire-kvuli-9660201",
+        "label": "ČRo Dvojka – portrét a fotografický kredit"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-01",
+          "show": "Jak to vidí...",
+          "topic": "Financování veřejných vysokých škol a občanská angažovanost studentů",
+          "url": "https://dvojka.rozhlas.cz/rektor-vscht-milan-pospisil-vysoke-skoly-jsou-prioritou-jen-na-papire-kvuli-9660201",
+          "archiveUrl": "https://www.mujrozhlas.cz/jak-vidi/rektor-vscht-milan-pospisil-vysoke-skoly-jsou-prioritou-jen-na-papire-kvuli-podfinancovani",
+          "institution": "ceska-konference-rektoru",
+          "affiliationRole": "Předseda České konference rektorů",
+          "roleNote": "Věra Štechrová vede rozhovor s Pospíšilem, kterého program uvádí jako předsedu ČKR. Vystoupení o financování se odvolává na společný postoj rektorů. VŠCHT Praha ČRo uvádí jako jeho pracoviště. Vysílání na Plus je v obou případech označeno jako repríza Dvojky.",
+          "professionalSource": {
+            "label": "ČKR – předsednictvo",
+            "url": "https://www.crc.muni.cz/struktura/predsednictvo"
+          },
+          "economic": "ČKR žádá vyšší financování veřejných vysokých škol. Doklad pokrývá jednu rozpočtovou oblast a neurčuje změnu celkových výdajů, daní ani přerozdělování.",
+          "economicEvidence": {
+            "author": "Milan Pospíšil",
+            "date": "2026-12-01",
+            "locator": "Rozdíl vůči průměru OECD",
+            "quote": "Pět desetin procentního bodu je 10 miliard korun",
+            "url": "https://dvojka.rozhlas.cz/rektor-vscht-milan-pospisil-vysoke-skoly-jsou-prioritou-jen-na-papire-kvuli-9660201"
+          },
+          "cultural": "Anotace zmiňuje občanskou angažovanost studentů a akademickou svobodu. Text rozhovoru nezachycuje odpověď k těmto otázkám, takže relevanci konkrétní účasti nelze uzavřít.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová, krt (ČRo)",
+            "date": "2026-12-01",
+            "locator": "Otázky v úvodu článku",
+            "quote": "Jak rektoři vnímají občanskou angažovanost studentů?",
+            "url": "https://dvojka.rozhlas.cz/rektor-vscht-milan-pospisil-vysoke-skoly-jsou-prioritou-jen-na-papire-kvuli-9660201"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vit-hradil",
+      "name": "Vít Hradil",
+      "description": "Ekonom zaměřený na makroekonomiku. V pořadu Jak to vidí… komentoval schvalování státního rozpočtu a pravidla pro státní dluh.",
+      "portraitNote": {
+        "text": "ČRo zveřejnil ověřitelný portrét Eleny Horálkové. U fotografie chybí licence pro převzetí.",
+        "url": "https://dvojka.rozhlas.cz/ekonom-vit-hradil-mame-deficity-ktere-vedou-do-zdi-cechum-ale-prestalo-vadit-9660448",
+        "label": "ČRo Dvojka – portrét a fotografický kredit"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-02",
+          "show": "Jak to vidí...",
+          "topic": "Státní rozpočet, deficity a dluhová brzda",
+          "url": "https://dvojka.rozhlas.cz/ekonom-vit-hradil-mame-deficity-ktere-vedou-do-zdi-cechum-ale-prestalo-vadit-9660448",
+          "archiveUrl": "https://www.mujrozhlas.cz/jak-vidi/ekonom-vit-hradil-mame-deficity-ktere-vedou-do-zdi-cechum-ale-prestalo-vadit",
+          "institution": null,
+          "roleNote": "ČRo uvádí Hradila jako hosta v roli ekonoma bez doloženého zastoupení instituce. Vladimír Kroc rozhovor moderoval. Byline článku uvádí oba spolu s redakční značkou opa. Na Plus je doložena repríza Dvojky.",
+          "professionalSource": {
+            "label": "INVESTIKA – autorský komentář Víta Hradila ze září 2026",
+            "url": "https://www.investika.cz/novinky/podminky-ve-zpracovatelskem-sektoru-se-znovu-prudce-zlepsily"
+          },
+          "economic": "Kritika deficitu dokládá ekonomické téma. Z textu nelze určit, zda host doporučuje snížit celkové výdaje nebo zvýšit příjmy. Osobní ani institucionální skóre z tohoto vystoupení neplyne.",
+          "economicEvidence": {
+            "author": "Vít Hradil",
+            "date": "2026-12-02",
+            "locator": "Čechům přestaly dluhy vadit",
+            "quote": "Máme deficity, které skutečně vedou do zdi",
+            "url": "https://dvojka.rozhlas.cz/ekonom-vit-hradil-mame-deficity-ktere-vedou-do-zdi-cechum-ale-prestalo-vadit-9660448"
+          },
+          "cultural": "Program i text vymezují rozhovor rozpočtem, dluhovou brzdou, inflací a dluhopisy. V tomto vydání jde o ekonomickou analýzu mimo kulturní osu.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, Vít Hradil, opa (ČRo)",
+            "date": "2026-12-02",
+            "locator": "Otázky v úvodu článku",
+            "quote": "Proč Čechům přestaly vadit dluhy? A nakolik účinná může být zákonná dluhová brzda?",
+            "url": "https://dvojka.rozhlas.cz/ekonom-vit-hradil-mame-deficity-ktere-vedou-do-zdi-cechum-ale-prestalo-vadit-9660448"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "ceska-konference-rektoru",
+      "name": "Česká konference rektorů",
+      "kind": "Reprezentace vysokých škol",
+      "description": "Konference sdružuje rektory českých vysokých škol a zastupuje jejich zájmy při jednáních o vysokoškolské politice.",
+      "about": "https://www.crc.muni.cz/struktura/predsednictvo",
+      "finding": "V pořadu Jak to vidí… byl Milan Pospíšil uveden jako předseda konference. Vystoupení dokumentuje požadavek na financování vysokých škol. Oficiální materiály konference uvádějí její znak. Podmínky pro převzetí loga se nepodařilo doložit.",
+      "publication": "https://www.crc.muni.cz/dokumenty/usneseni/tiskova-zprava-ckr-k-rozpoctu-verejnych-vs-2027-2028",
+      "example": {
+        "date": "2026-12-01",
+        "show": "Jak to vidí...",
+        "topic": "Financování veřejných vysokých škol a občanská angažovanost studentů",
+        "url": "https://dvojka.rozhlas.cz/rektor-vscht-milan-pospisil-vysoke-skoly-jsou-prioritou-jen-na-papire-kvuli-9660201"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-08-04",
+          "reason": "ČKR žádá vyšší financování veřejných vysokých škol. Doklad pokrývá jednu rozpočtovou oblast a neurčuje změnu celkových výdajů, daní ani přerozdělování.",
+          "document": "ČKR a RVŠ – tisková zpráva k rozpočtu veřejných VŠ 2027–2028",
+          "url": "https://www.crc.muni.cz/dokumenty/usneseni/tiskova-zprava-ckr-k-rozpoctu-verejnych-vs-2027-2028"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-10-23",
+          "reason": "Předsednictvo žádá zachování nezávislosti médií veřejné služby a předvídatelného financování. Jde o doložený postoj instituce. Zveřejněná část rozhovoru z 1. prosince nedokládá stanovisko přednesené v této části pořadu.",
+          "document": "Předsednictvo ČKR – prohlášení k financování médií veřejné služby",
+          "url": "https://www.crc.muni.cz/dokumenty/usneseni/prohlaseni-predsednictva-ckr-k-financovani-medii-verejne-sluzby"
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://dvojka.rozhlas.cz/rektor-vscht-milan-pospisil-vysoke-skoly-jsou-prioritou-jen-na-papire-kvuli-9660201": {
+      "guests": [
+        "Milan Pospíšil"
+      ],
+      "presenters": [
+        "Věra Štechrová"
+      ],
+      "byline": [
+        "Věra Štechrová",
+        "krt"
+      ],
+      "creditSource": "https://dvojka.rozhlas.cz/rektor-vscht-milan-pospisil-vysoke-skoly-jsou-prioritou-jen-na-papire-kvuli-9660201"
+    },
+    "https://dvojka.rozhlas.cz/ekonom-vit-hradil-mame-deficity-ktere-vedou-do-zdi-cechum-ale-prestalo-vadit-9660448": {
+      "guests": [
+        "Vít Hradil"
+      ],
+      "presenters": [
+        "Vladimír Kroc"
+      ],
+      "byline": [
+        "Vladimír Kroc",
+        "Vít Hradil",
+        "opa"
+      ],
+      "creditSource": "https://dvojka.rozhlas.cz/ekonom-vit-hradil-mame-deficity-ktere-vedou-do-zdi-cechum-ale-prestalo-vadit-9660448"
+    }
+  },
+  "assessments": [
+    {
+      "id": "ceska-konference-rektoru-economic-insufficient-2026-08",
+      "subject": "ceska-konference-rektoru",
+      "organization": "Česká konference rektorů",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-08-04",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "b8cedfd",
+      "reviewedAt": "2026-12-05",
+      "reason": "ČKR žádá vyšší financování veřejných vysokých škol. Doklad pokrývá jednu rozpočtovou oblast a neurčuje změnu celkových výdajů, daní ani přerozdělování.",
+      "counterevidence": "Společné stanovisko doporučuje zachovat financování na studenta při růstu počtu zapsaných. Z něj nelze určit, zda mají vyšší výdaje v této kapitole vyvážit úspory jinde.",
+      "evidence": {
+        "author": "Česká konference rektorů a Rada vysokých škol",
+        "date": "2026-08-04",
+        "locator": "Vyšší počet studentů musí být zohledněn ve financování",
+        "quote": "Vysoké školy podporují návrh rozpočtu pro oblast vzdělávání na rok 2027 připravený MŠMT.",
+        "url": "https://www.crc.muni.cz/dokumenty/usneseni/tiskova-zprava-ckr-k-rozpoctu-verejnych-vs-2027-2028"
+      },
+      "evidenceHash": "31fef40f6d2f757497386a22ca269640a76370d8325ba377bae9bbb5b96daa43"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://dvojka.rozhlas.cz/rektor-vscht-milan-pospisil-vysoke-skoly-jsou-prioritou-jen-na-papire-kvuli-9660201",
+      "date": "2026-12-01",
+      "person": "Milan Pospíšil",
+      "subject": "ceska-konference-rektoru",
+      "capacity": "institution",
+      "organization": "Česká konference rektorů",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "ceska-konference-rektoru-economic-insufficient-2026-08",
+      "source": "https://dvojka.rozhlas.cz/rektor-vscht-milan-pospisil-vysoke-skoly-jsou-prioritou-jen-na-papire-kvuli-9660201",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/01/plus.json",
+      "quote": "Pět desetin procentního bodu je 10 miliard korun",
+      "reason": "ČKR žádá vyšší financování veřejných vysokých škol. Doklad pokrývá jednu rozpočtovou oblast a neurčuje změnu celkových výdajů, daní ani přerozdělování.",
+      "author": "Milan Pospíšil",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "b8cedfd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://dvojka.rozhlas.cz/rektor-vscht-milan-pospisil-vysoke-skoly-jsou-prioritou-jen-na-papire-kvuli-9660201",
+      "date": "2026-12-01",
+      "person": "Milan Pospíšil",
+      "subject": "ceska-konference-rektoru",
+      "capacity": "institution",
+      "organization": "Česká konference rektorů",
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://dvojka.rozhlas.cz/rektor-vscht-milan-pospisil-vysoke-skoly-jsou-prioritou-jen-na-papire-kvuli-9660201",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/01/plus.json",
+      "quote": "Jak rektoři vnímají občanskou angažovanost studentů?",
+      "reason": "Anotace zmiňuje občanskou angažovanost studentů a akademickou svobodu. Text rozhovoru nezachycuje odpověď k těmto otázkám, takže relevanci konkrétní účasti nelze uzavřít.",
+      "author": "Věra Štechrová, krt (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "b8cedfd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://dvojka.rozhlas.cz/ekonom-vit-hradil-mame-deficity-ktere-vedou-do-zdi-cechum-ale-prestalo-vadit-9660448",
+      "date": "2026-12-02",
+      "person": "Vít Hradil",
+      "subject": "vit-hradil",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://dvojka.rozhlas.cz/ekonom-vit-hradil-mame-deficity-ktere-vedou-do-zdi-cechum-ale-prestalo-vadit-9660448",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/plus.json",
+      "quote": "Máme deficity, které skutečně vedou do zdi",
+      "reason": "Kritika deficitu dokládá ekonomické téma. Z textu nelze určit, zda host doporučuje snížit celkové výdaje nebo zvýšit příjmy. Osobní ani institucionální skóre z tohoto vystoupení neplyne.",
+      "author": "Vít Hradil",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "b8cedfd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://dvojka.rozhlas.cz/ekonom-vit-hradil-mame-deficity-ktere-vedou-do-zdi-cechum-ale-prestalo-vadit-9660448",
+      "date": "2026-12-02",
+      "person": "Vít Hradil",
+      "subject": "vit-hradil",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://dvojka.rozhlas.cz/ekonom-vit-hradil-mame-deficity-ktere-vedou-do-zdi-cechum-ale-prestalo-vadit-9660448",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/02/plus.json",
+      "quote": "Proč Čechům přestaly vadit dluhy? A nakolik účinná může být zákonná dluhová brzda?",
+      "reason": "Program i text vymezují rozhovor rozpočtem, dluhovou brzdou, inflací a dluhopisy. V tomto vydání jde o ekonomickou analýzu mimo kulturní osu.",
+      "author": "Vladimír Kroc, Vít Hradil, opa (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "b8cedfd",
+      "origin": "automated"
+    }
+  ]
+}
