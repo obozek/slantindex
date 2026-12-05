@@ -25,7 +25,7 @@ class TextBatch2026120203Test(unittest.TestCase):
             }
         ]
 
-    def test_fourteen_editions_cover_thirty_five_schedule_terms(self):
+    def test_fourteen_editions_cover_forty_three_schedule_terms(self):
         new_sources = {item["source"] for item in self.broadcasts}
         self.assertEqual(len(new_sources), 14)
         slots = [
@@ -34,8 +34,8 @@ class TextBatch2026120203Test(unittest.TestCase):
             if item["source"] in new_sources
             for slot in item["slots"]
         ]
-        self.assertEqual(len(slots), 35)
-        self.assertEqual(sum(slot["repeat"] for slot in slots), 22)
+        self.assertEqual(len(slots), 43)
+        self.assertEqual(sum(slot["repeat"] for slot in slots), 30)
 
     def test_guests_are_distinct_from_presenters(self):
         guests = {

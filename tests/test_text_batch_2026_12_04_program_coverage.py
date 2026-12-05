@@ -40,7 +40,10 @@ class TextBatch20261204ProgramCoverageTest(unittest.TestCase):
             if item["show"] == "Portréty"
         )
         self.assertEqual(portrait["date"], "2024-10-31")
-        self.assertEqual([slot["id"] for slot in portrait["slots"]], [21440918])
+        self.assertEqual(
+            [slot["id"] for slot in portrait["slots"]],
+            [21440918, 21440944],
+        )
         self.assertNotIn("guestCredits", portrait)
         roles = self.credits[portrait["creditSource"]]
         self.assertEqual(roles["preparedBy"], "Petr Blažek")

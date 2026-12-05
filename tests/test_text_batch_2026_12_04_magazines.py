@@ -19,7 +19,7 @@ class TextBatch20261204MagazinesTest(unittest.TestCase):
             for day in ("2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03")
         }
 
-    def test_four_series_add_fifteen_program_terms(self):
+    def test_four_series_add_sixteen_program_terms(self):
         selected = [
             item
             for day in self.days.values()
@@ -28,9 +28,9 @@ class TextBatch20261204MagazinesTest(unittest.TestCase):
             and any(slot["id"] >= 21440610 for slot in item["slots"])
         ]
         slots = [slot for item in selected for slot in item["slots"] if slot["id"] >= 21440610]
-        self.assertEqual(len(slots), 15)
-        self.assertEqual(len({slot["id"] for slot in slots}), 15)
-        self.assertEqual(sum(slot["repeat"] for slot in slots), 7)
+        self.assertEqual(len(slots), 16)
+        self.assertEqual(len({slot["id"] for slot in slots}), 16)
+        self.assertEqual(sum(slot["repeat"] for slot in slots), 8)
 
     def test_guests_are_separate_from_authors_presenters_and_subjects(self):
         editions = [item for day in self.days.values() for item in day]

@@ -17,16 +17,16 @@ class TextBatch20261203ExtensionTest(unittest.TestCase):
         )
         cls.by_show = {item["show"]: item for item in cls.broadcasts}
 
-    def test_three_editions_add_six_schedule_terms(self):
+    def test_three_editions_cover_ten_schedule_terms_across_two_days(self):
         selected = [
             self.by_show["Jak to vidí..."],
             self.by_show["Hovory"],
             self.by_show["Názory a argumenty"],
         ]
         slots = [slot for item in selected for slot in item["slots"]]
-        self.assertEqual(len(slots), 6)
-        self.assertEqual(len({slot["id"] for slot in slots}), 6)
-        self.assertEqual(sum(slot["repeat"] for slot in slots), 4)
+        self.assertEqual(len(slots), 10)
+        self.assertEqual(len({slot["id"] for slot in slots}), 10)
+        self.assertEqual(sum(slot["repeat"] for slot in slots), 8)
 
     def test_guests_are_not_presenters_or_commentators(self):
         self.assertEqual(
