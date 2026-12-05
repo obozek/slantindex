@@ -85,6 +85,10 @@ def institutions(research_dir):
 
 def check_publication(db, approvals):
     """An editor must approve every current revision for both rendered pages and bulk JSON."""
+    # A non-boolean flag would skip the approval below but still publish through catalog().
+    malformed = db.execute("""SELECT kind||'/'||id FROM current_record
+        WHERE json_type(document,'$.withdrawn') NOT IN ('true','false')""").fetchall()
+    require(not malformed, "withdrawn must be true or false: " + ", ".join(row[0] for row in malformed))
     for row in db.execute("""SELECT kind,id,digest FROM current_record
         WHERE coalesce(json_extract(document,'$.withdrawn'),0)=0
         AND (kind!='assessment' OR (json_extract(document,'$.publishable')=1

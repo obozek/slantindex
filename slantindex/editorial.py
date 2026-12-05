@@ -158,6 +158,8 @@ def write_pack(db, pack, *, allow_identifiable=False):
         for doc in pack.get(kind, []):
             key, rev = doc["id"], doc["revision"]
             require(re.fullmatch(r"[a-z0-9][a-z0-9-]{0,90}", key), "Invalid record ID")
+            # catalog() and check_publication() read this flag differently for "", [] or {}.
+            require(type(doc.get("withdrawn", False)) is bool, f"{kind}/{key}: withdrawn must be true or false")
             require(type(rev) is int and rev > 0, "Invalid revision")
             payload = json.dumps(doc, ensure_ascii=False, sort_keys=True, separators=(",",":"))
             digest = hashlib.sha256(payload.encode()).hexdigest()
