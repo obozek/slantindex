@@ -9,6 +9,8 @@ from threading import Thread
 
 from playwright.sync_api import expect, sync_playwright
 
+from check_portraits import images
+
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
@@ -18,6 +20,11 @@ def main():
                         help="Exercise the isolated HTTPS deployment directly")
     args=parser.parse_args()
     data = None if args.url else json.loads((args.directory/"data.json").read_text())
+    if not args.url:
+        # A portrait that no page shows would stay reachable by direct URL (PRIVACY.md).
+        shipped, referenced = images(args.directory)
+        assert shipped == referenced, ("profily/ images shown on no page or missing; run "
+                                       "scripts/check_portraits.py", sorted(shipped ^ referenced))
     args.screenshots.mkdir(parents=True,exist_ok=True)
     server=ThreadingHTTPServer(("127.0.0.1",0),partial(SimpleHTTPRequestHandler,directory=str(args.directory)))
     Thread(target=server.serve_forever,daemon=True).start()
