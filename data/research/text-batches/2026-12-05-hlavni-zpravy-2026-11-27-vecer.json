@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-05",
+  "guestProfiles": [
+    {
+      "id": "jakub-janovsky",
+      "name": "Jakub Janovský",
+      "description": "Spolupracovník blogu Oryx. Pracuje s veřejně dostupnými podklady o ozbrojených konfliktech.",
+      "portraitNote": {
+        "text": "Ověřený snímek s oprávněním k převzetí zatím chybí.",
+        "label": "Profesní vazba v rozhovoru pro iROZHLAS",
+        "url": "https://www.irozhlas.cz/zpravy-svet/v-ruskych-skladech-uz-je-jen-technika-v-nejhorsim-stavu-rika-expert-ktery-pocita_2502060615_pj"
+      },
+      "appearances": [
+        {
+          "date": "2026-11-27",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Vývoj vojenské techniky ve válce na Ukrajině",
+          "url": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai",
+          "institution": "oryx",
+          "affiliationRole": "Spolupracovník blogu",
+          "workplace": "Oryx",
+          "roleNote": "ČRo Janovského uvádí jako spolupracovníka Oryxu. Text dokládá profesní vazbu. Moderátorkou a autorkou doprovodné anotace je Věra Štechrová.",
+          "professionalSource": {
+            "label": "ČRo o jeho práci pro Oryx",
+            "url": "https://www.irozhlas.cz/zpravy-svet/v-ruskych-skladech-uz-je-jen-technika-v-nejhorsim-stavu-rika-expert-ktery-pocita_2502060615_pj"
+          },
+          "economic": "Věra Štechrová vymezuje toto téma jako vysvětlení vojenské techniky. Otázka k dani z rafinerií patří samostatnému vstupu Tomáše Holuba. Janovského příspěvek podle anotace neřeší veřejné příjmy, výdaje ani přerozdělování.",
+          "cultural": "Anotace spojuje Janovského příspěvek s vysvětlením vojenské techniky. Podklad v tomto příspěvku neuvádí téma osobních práv ani změnu společenských pravidel.",
+          "economicEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-11-27",
+            "locator": "Anotace příspěvku v Hlavních zprávách",
+            "quote": "Jak funguje ukrajinská laserová zbraň",
+            "url": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620"
+          },
+          "culturalEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-11-27",
+            "locator": "Anotace příspěvku v Hlavních zprávách",
+            "quote": "Jak funguje ukrajinská laserová zbraň",
+            "url": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jan-ruzicka",
+      "name": "Jan Růžička",
+      "description": "Vývojář a autor webu Co se peče, který upozorňuje na změny ve sněmovních návrzích a jejich projednávání.",
+      "portraitNote": {
+        "text": "U rozhovoru je ilustrační fotografie. Ověřený portrét s oprávněním k převzetí zatím chybí.",
+        "label": "Rozhovor a obrazový kredit iROZHLAS",
+        "url": "https://www.irozhlas.cz/zpravy-domov/umela-inteligence-v-roli-hlidace-zakonu-rychle-odhali-kdyz-se-nedodrzuje-bezny_2611272103_jor"
+      },
+      "appearances": [
+        {
+          "date": "2026-11-27",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Vyhledávání přílepků a dalších změn v návrzích zákonů",
+          "url": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai",
+          "institution": "co-se-pece",
+          "affiliationRole": "Autor projektu",
+          "workplace": "Co se peče – Hlídač zákonů",
+          "roleNote": "V Hlavních zprávách je hostem a představuje vlastní projekt. Věra Štechrová moderovala a podepsala anotaci vydání. Doplňující otázky a odpovědi zveřejnil iROZHLAS.",
+          "professionalSource": {
+            "label": "Text rozhovoru s autorem projektu",
+            "url": "https://www.irozhlas.cz/zpravy-domov/umela-inteligence-v-roli-hlidace-zakonu-rychle-odhali-kdyz-se-nedodrzuje-bezny_2611272103_jor"
+          },
+          "economic": "Příspěvek představuje vyhledávání změn a přílepků v návrzích zákonů. Podle anotace jde o práci nástroje s legislativními dokumenty. Otázka k výši příjmů rozpočtu patří jinému hostovi.",
+          "cultural": "Růžička se zabývá dohledatelností změn zákonů a veřejnou kontrolou jejich projednávání. Popsaný nástroj zpřístupňuje informace. Doložený návrh právní změny nebo rozšíření občanských práv v textu chybí.",
+          "economicEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-11-27",
+            "locator": "Anotace Hlavních zpráv",
+            "quote": "vyhledávat schované změny a přílepky u chystaných zákonů",
+            "url": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620"
+          },
+          "culturalEvidence": {
+            "author": "Jan Růžička",
+            "date": "2026-11-27",
+            "locator": "Text rozhovoru k projektu na iROZHLASu",
+            "quote": "upozorní na odchylky od běžného postupu",
+            "url": "https://www.irozhlas.cz/zpravy-domov/umela-inteligence-v-roli-hlidace-zakonu-rychle-odhali-kdyz-se-nedodrzuje-bezny_2611272103_jor"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "oryx",
+      "name": "Oryx",
+      "kind": "Analytický blog",
+      "description": "Analytický blog, který z veřejně dostupných zdrojů dokumentuje ozbrojené konflikty.",
+      "about": "https://www.oryxspioenkop.com/2020/",
+      "publication": "https://www.irozhlas.cz/zpravy-svet/v-ruskych-skladech-uz-je-jen-technika-v-nejhorsim-stavu-rika-expert-ktery-pocita_2502060615_pj",
+      "finding": "Český rozhlas v únoru 2025 představil Janovského jako administrátora blogu. V listopadových Hlavních zprávách vystoupil s vazbou na Oryx.",
+      "example": {
+        "date": "2026-11-27",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Vývoj vojenské techniky ve válce na Ukrajině",
+        "url": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-27",
+          "reason": "V anotaci je Oryx uveden u samostatného příspěvku k vojenské technice. Institucionální fiskální návrh chybí.",
+          "document": "Věra Štechrová, anotace vydání",
+          "url": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-27",
+          "reason": "Text ČRo potvrzuje spolupráci s blogem. Stanovisko blogu k občanským právům nebo společenským pravidlům nedokládá.",
+          "document": "Věra Štechrová, obsazení vydání",
+          "url": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620"
+        }
+      ]
+    },
+    {
+      "id": "co-se-pece",
+      "name": "Co se peče – Hlídač zákonů",
+      "kind": "Projekt občanské kontroly",
+      "description": "Web sleduje sněmovní tisky, pozměňovací návrhy a změny v délce jejich projednávání.",
+      "about": "https://cosepece.cz/metodika",
+      "publication": "https://www.irozhlas.cz/zpravy-domov/umela-inteligence-v-roli-hlidace-zakonu-rychle-odhali-kdyz-se-nedodrzuje-bezny_2611272103_jor",
+      "finding": "Jan Růžička pro Český rozhlas popsal práci s otevřenými daty a upozorňování na nestandardní postupy ve Sněmovně.",
+      "example": {
+        "date": "2026-11-27",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Vyhledávání přílepků a dalších změn v návrzích zákonů",
+        "url": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-27",
+          "reason": "Popis nástroje k dohledávání sněmovních změn nedokládá fiskální návrh projektu.",
+          "document": "Věra Štechrová a jor, text rozhovoru s Janem Růžičkou",
+          "url": "https://www.irozhlas.cz/zpravy-domov/umela-inteligence-v-roli-hlidace-zakonu-rychle-odhali-kdyz-se-nedodrzuje-bezny_2611272103_jor"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-27",
+          "reason": "Projekt usnadňuje veřejnou kontrolu projednávání. Rozhovor dokládá vývoj a provoz nástroje; případný návrh změny závazných pravidel zůstává nedoložený.",
+          "document": "Věra Štechrová a jor, text rozhovoru s Janem Růžičkou",
+          "url": "https://www.irozhlas.cz/zpravy-domov/umela-inteligence-v-roli-hlidace-zakonu-rychle-odhali-kdyz-se-nedodrzuje-bezny_2611272103_jor"
+        }
+      ]
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai",
+      "date": "2026-11-27",
+      "person": "Tomáš Holub",
+      "subject": "tomas-holub",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620",
+      "scopeSource": "https://centrumverejnychfinanci.cz/jsme_videt_a_slyset/",
+      "quote": "komentoval mimořádnou daň pro rafinerie",
+      "reason": "Anotace se ptá na dopad sektorové daně na státní rozpočet. Centrum ve vlastním přehledu dokládá Holubovu účast z pozice experta; dostupné texty neuvádějí, že mluvil jménem centra. Platné ekonomické skóre centra proto na tuto účast nepřechází a chybí podklad pro osobní skóre.",
+      "author": "Centrum veřejných financí",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "5d77105",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai",
+      "date": "2026-11-27",
+      "person": "Tomáš Holub",
+      "subject": "tomas-holub",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620",
+      "quote": "Jak ovlivní státní rozpočet mimořádná daň pro rafinerie",
+      "reason": "Anotace ČRo i přehled centra shodně popisují jeho samostatný příspěvek k dopadu mimořádné daně na rozpočet. Příspěvek je tedy mimo kulturní osu.",
+      "author": "Věra Štechrová (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "5d77105",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai",
+      "date": "2026-11-27",
+      "person": "Jakub Janovský",
+      "subject": "jakub-janovsky",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620",
+      "quote": "Jak funguje ukrajinská laserová zbraň",
+      "reason": "Věra Štechrová vymezuje toto téma jako vysvětlení vojenské techniky. Otázka k dani z rafinerií patří samostatnému vstupu Tomáše Holuba. Janovského příspěvek podle anotace neřeší veřejné příjmy, výdaje ani přerozdělování.",
+      "author": "Věra Štechrová (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "5d77105",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai",
+      "date": "2026-11-27",
+      "person": "Jakub Janovský",
+      "subject": "jakub-janovsky",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620",
+      "quote": "Jak funguje ukrajinská laserová zbraň",
+      "reason": "Anotace spojuje Janovského příspěvek s vysvětlením vojenské techniky. Podklad v tomto příspěvku neuvádí téma osobních práv ani změnu společenských pravidel.",
+      "author": "Věra Štechrová (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "5d77105",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai",
+      "date": "2026-11-27",
+      "person": "Jan Růžička",
+      "subject": "jan-ruzicka",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620",
+      "quote": "vyhledávat schované změny a přílepky u chystaných zákonů",
+      "reason": "Příspěvek představuje vyhledávání změn a přílepků v návrzích zákonů. Podle anotace jde o práci nástroje s legislativními dokumenty. Otázka k výši příjmů rozpočtu patří jinému hostovi.",
+      "author": "Věra Štechrová (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "5d77105",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai",
+      "date": "2026-11-27",
+      "person": "Jan Růžička",
+      "subject": "jan-ruzicka",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/umela-inteligence-v-roli-hlidace-zakonu-rychle-odhali-kdyz-se-nedodrzuje-bezny_2611272103_jor",
+      "quote": "upozorní na odchylky od běžného postupu",
+      "reason": "Růžička se zabývá dohledatelností změn zákonů a veřejnou kontrolou jejich projednávání. Popsaný nástroj zpřístupňuje informace. Doložený návrh právní změny nebo rozšíření občanských práv v textu chybí.",
+      "author": "Jan Růžička",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "5d77105",
+      "origin": "automated"
+    }
+  ],
+  "credits": {
+    "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620": {
+      "presenter": "Věra Štechrová",
+      "presenterSource": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620",
+      "byline": [
+        "Věra Štechrová"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620"
+    }
+  }
+}

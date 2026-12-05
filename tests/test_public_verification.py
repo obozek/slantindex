@@ -140,6 +140,21 @@ class PublicVerificationTests(unittest.TestCase):
                          {"Věra Kovářová", "Vojtěch Munzar", "Jana Murová"})
         self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
 
+    def test_evening_news_keeps_distinct_guest_topics_unweighted(self):
+        data = edition("observed", end=date(2026, 12, 4))
+        episode = next(row for row in data["broadcasts"] if row.get("creditSource", "").endswith("-9659620"))
+        self.assertEqual(episode["listedGuestCount"], 3)
+        self.assertEqual([slot["id"] for slot in episode["slots"]], [21383997])
+        rows = [row for row in data["textReviews"]["decisions"] if row["recording"] == episode["source"]]
+        self.assertEqual(len(rows), 6)
+        self.assertTrue(all(not row["slots"] and row["assessment"] is None for row in rows))
+        self.assertEqual({(row["person"], row["axis"]) for row in rows if row["status"] == "relevant"},
+                         {("Tomáš Holub", "economic"), ("Jan Růžička", "cultural")})
+        holub = next(row for row in rows if row["person"] == "Tomáš Holub" and row["axis"] == "economic")
+        self.assertEqual((holub["capacity"], holub["organization"]), ("expert", None))
+        self.assertEqual(holub["scopeSource"], "https://centrumverejnychfinanci.cz/jsme_videt_a_slyset/")
+        self.assertEqual(sum(row["status"] == "excluded" for row in rows), 4)
+
     def test_shared_news_editions_publish_distinct_guests_and_apply_institutional_scores(self):
         data = edition("observed", end=date(2026, 12, 4))
         by_slot = {

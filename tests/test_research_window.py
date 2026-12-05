@@ -372,9 +372,9 @@ class ResearchWindowTests(unittest.TestCase):
         profile = next(item for item in profiles if item["name"] == "Tomáš Holub")
         appearance = profile["appearances"][0]
         self.assertEqual(appearance["institution"], "centrum-verejnych-financi")
-        self.assertIn("nejde o osobní skóre", appearance["economic"])
-        self.assertIn("do výpočtu zatím nepřenášejí", appearance["economic"])
-        self.assertIn("se z jmenovatele kulturní osy neodečítá", appearance["cultural"])
+        self.assertIn("Skóre +1 patří Centru veřejných financí", appearance["economic"])
+        self.assertIn("zastupování centra zůstává nedoložené", appearance["economic"])
+        self.assertIn("nemá přidělenou časovou váhu", appearance["cultural"])
         self.assertIn("oprávnění k jejímu převzetí", profile["portraitNote"]["text"])
 
     def test_kdu_economic_revision_is_consistent_across_guest_profiles(self):

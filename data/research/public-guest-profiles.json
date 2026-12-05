@@ -168,20 +168,20 @@
         "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai",
         "institution": "centrum-verejnych-financi",
         "affiliationRole": "Expert",
-        "roleNote": "ČRo uvádí Tomáše Holuba jako jednoho ze tří hostů publicistiky a výslovně jej představuje za Centrum veřejných financí. Věra Štechrová je autorkou a moderátorkou vydání; Jakub Janovský a Jan Růžička jsou další samostatní hosté.",
+        "roleNote": "ČRo představuje Tomáše Holuba jako experta z Centra veřejných financí při IES FSV UK. Tato profesní vazba je doložená. V dostupných textech chybí doklad, že v rozhovoru mluvil jménem centra. Moderovala Věra Štechrová, která je podepsaná i pod článkem. Dalšími hosty byli Jakub Janovský a Jan Růžička.",
         "professionalSource": {
           "label": "Profil experta Centra veřejných financí",
           "url": "https://centrumverejnychfinanci.cz/o-nas/"
         },
-        "economic": "Téma sektorové daně a jejího dopadu na státní rozpočet je pro ekonomickou osu relevantní a Centrum veřejných financí má schválené skóre +1. Textový zdroj však nerozděluje magazínové vydání mezi tři hosty, takže se Holubova účast ani institucionální skóre do výpočtu zatím nepřenášejí; nejde o osobní skóre Tomáše Holuba.",
+        "economic": "Dopad sektorové daně na státní rozpočet je relevantní. Postoj hosta k celkové výši daní nebo přerozdělování z anotace určit nelze. Skóre +1 patří Centru veřejných financí a pro tuto účast se nepoužije, protože zastupování centra zůstává nedoložené.",
         "economicEvidence": {
-          "quote": "o 73 mld. Kč navíc vůči roku 2024",
-          "author": "PAQ Research, Centrum veřejných financí a IDEA při CERGE-EI",
-          "date": "2025-09-11",
-          "url": "https://chytrejsidane.cz/Studie_Chytrejsi_dane.pdf#page=51",
-          "locator": "Chytřejší daně, s. 50, oddíl 1.5.4"
+          "quote": "komentoval mimořádnou daň pro rafinerie",
+          "author": "Centrum veřejných financí",
+          "date": "2026-11-27",
+          "url": "https://centrumverejnychfinanci.cz/jsme_videt_a_slyset/",
+          "locator": "Mediální přehled centra z 27. listopadu"
         },
-        "cultural": "Text vymezuje Holubův příspěvek dopadem mimořádné daně na rozpočet a nedokládá postoj k osobním svobodám ani rovným právům. Bez textově doloženého časového podílu se ale nevytváří samostatné vyřazení a účast se z jmenovatele kulturní osy neodečítá.",
+        "cultural": "Anotace ČRo i přehled centra vymezují příspěvek dopadem mimořádné daně na rozpočet. Tento příspěvek je mimo rozsah kulturní osy. Rozhodnutí je textové a nemá přidělenou časovou váhu.",
         "culturalEvidence": {
           "quote": "Jak ovlivní státní rozpočet mimořádná daň pro rafinerie, kterou dnes schválila sněmovna?",
           "author": "Český rozhlas Radiožurnál",

@@ -109,7 +109,16 @@
       "show": "Hlavní zprávy – rozhovory a komentáře",
       "topic": "Dopad navržené daně z rafinerií na rozpočet",
       "url": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-ukrajinsky-protidronovy-laser-ai-mapujici-prilepky-9659620"
-    }
+    },
+    "axisNotes": [
+      {
+        "axis": "cultural",
+        "date": "2026-11-27",
+        "reason": "Centrum v mediálním přehledu dokládá Holubův komentář k dani z rafinerií. Tento zdroj nedokládá stanovisko instituce k osobním právům nebo společenským pravidlům.",
+        "document": "Centrum veřejných financí, mediální přehled z 27. listopadu",
+        "url": "https://centrumverejnychfinanci.cz/jsme_videt_a_slyset/"
+      }
+    ]
   },
   {
     "id": "europeum",
