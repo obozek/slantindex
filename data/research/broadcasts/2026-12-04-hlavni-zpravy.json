@@ -1,0 +1,66 @@
+[
+  {
+    "show": "Hlavní zprávy – rozhovory a komentáře",
+    "date": "2026-12-04",
+    "topic": "Incident v ruském jaderném středisku, kritika ministra obrany a slyšení šéfa Nvidie",
+    "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/havarie-v-ruskem-jadernem-stredisku-prezidentova-kritika-ministra",
+    "creditSource": "https://radiozurnal.rozhlas.cz/havarie-v-ruskem-jadernem-stredisku-prezidentova-kritika-ministra-zuny-slyseni-9661041",
+    "organizations": [
+      "Státní úřad pro jadernou bezpečnost"
+    ],
+    "guestCredits": [
+      {
+        "name": "Štěpán Kochánek",
+        "capacity": "předseda Státního úřadu pro jadernou bezpečnost"
+      },
+      {
+        "name": "Lukáš Jelínek",
+        "capacity": "politolog"
+      },
+      {
+        "name": "Dalibor Roháč",
+        "capacity": "ředitel výzkumu GLOBSEC"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21440989,
+        "start": "2026-12-04T12:10:00+01:00",
+        "end": "2026-12-04T12:30:00+01:00",
+        "repeat": false
+      }
+    ]
+  },
+  {
+    "show": "Hlavní zprávy – rozhovory a komentáře",
+    "date": "2026-12-04",
+    "topic": "Lex Ukrajina, ruský jaderný výzkum a železniční most na Výtoni",
+    "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/lex-ukrajina-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy",
+    "creditSource": "https://radiozurnal.rozhlas.cz/lex-ukrajina-a-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy-most-na-vytoni-9661162",
+    "organizations": [
+      "Sdružení pro integraci a migraci"
+    ],
+    "guestCredits": [
+      {
+        "name": "Magda Faltová",
+        "capacity": "ředitelka Sdružení pro integraci a migraci"
+      },
+      {
+        "name": "Libor Juha",
+        "capacity": "vedoucí oddělení radiační a chemické fyziky Fyzikálního ústavu AV ČR"
+      },
+      {
+        "name": "Pavel Ryjáček",
+        "capacity": "vedoucí Katedry ocelových a dřevěných konstrukcí Fakulty stavební ČVUT"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21441023,
+        "start": "2026-12-04T18:10:00+01:00",
+        "end": "2026-12-04T18:30:00+01:00",
+        "repeat": false
+      }
+    ]
+  }
+]

@@ -13,7 +13,7 @@ interface EditionCredits {
   byline?: string[];
   bylineSource?: string;
   additionalGuests?: string[];
-  simulcast?: {station: string; schedule: string; slotId: number};
+  simulcast?: {station: string; schedule: string; slotId: number; policy?: string};
 }
 const rolesBySource: Record<string, EditionCredits> = {...editions, ...batchRecords("credits")};
 const roles = rolesBySource[Astro.props.source ?? ""];
@@ -35,5 +35,5 @@ const sharedByline = roles?.presenter && roles.byline?.length === 1 &&
   {roles.director && <>Režie · {roles.director}. </>}
   {roles.cast && <>Hrají · {roles.cast} </>}
   {!sharedByline && roles.byline?.length && <>Podpis článku ČRo: {roles.bylineSource ? <a href={roles.bylineSource}>{roles.byline.join(", ")}</a> : roles.byline.join(", ")}.</>}
-  {roles.simulcast && <> Souběžné vysílání: <a href={roles.simulcast.schedule}>{roles.simulcast.station} · termín {roles.simulcast.slotId}</a>.</>}
+  {roles.simulcast && <> Souběžné vysílání: <a href={roles.simulcast.schedule}>{roles.simulcast.station} · termín {roles.simulcast.slotId}</a>{roles.simulcast.policy && <> · <a href={roles.simulcast.policy}>Doklad ČRo o společném vysílání</a></>}.</>}
 </small></p>}

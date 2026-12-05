@@ -1,0 +1,687 @@
+{
+  "date": "2026-12-05",
+  "guestProfiles": [
+    {
+      "id": "stepan-kochanek",
+      "name": "Štěpán Kochánek",
+      "description": "Právník a předseda Státního úřadu pro jadernou bezpečnost od 18. února 2026.",
+      "portraitNote": {
+        "text": "Oprávnění k převzetí ověřeného portrétu zatím chybí.",
+        "url": "https://www.irozhlas.cz/zpravy-svet/nic-nenasvedcuje-jaderne-havarii-unik-radiace-nepozoruji-ani-staty-okolo-ruska_2612041336_adn",
+        "label": "Portrét Michaely Danelové u rozhovoru ČRo"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-04",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Radiační monitoring po incidentu v Sarově",
+          "url": "https://radiozurnal.rozhlas.cz/havarie-v-ruskem-jadernem-stredisku-prezidentova-kritika-ministra-zuny-slyseni-9661041",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/havarie-v-ruskem-jadernem-stredisku-prezidentova-kritika-ministra",
+          "institution": "statni-urad-pro-jadernou-bezpecnost",
+          "roleNote": "V poledním vydání Kochánek představil údaje monitorovací sítě úřadu jako jeho předseda. Věra Štechrová byla moderátorkou i autorkou anotace.",
+          "professionalSource": {
+            "label": "Profesní role v době vydání",
+            "url": "https://sujb.gov.cz/aktualne/detail/predsedou-statniho-uradu-pro-jadernou-bezpecnost-byl-jmenovan-stepan-kochanek"
+          },
+          "economic": "Rozhovor je věnován radiačnímu monitoringu a povaze incidentu. SÚJB v něm neřeší daně, rozpočet ani přerozdělování.",
+          "cultural": "Kochánek popisuje radiační monitoring a výměnu údajů mezi dozorovými úřady. Příspěvek nemá předmět na kulturní ose.",
+          "affiliationRole": "Předseda a zástupce SÚJB",
+          "economicEvidence": {
+            "author": "Štěpán Kochánek",
+            "date": "2026-12-04",
+            "quote": "naše monitorovací přístroje a monitorovací síť nenaznačují v tuto chvíli nic",
+            "locator": "Odpověď o radiační situaci v Česku",
+            "url": "https://www.irozhlas.cz/zpravy-svet/nic-nenasvedcuje-jaderne-havarii-unik-radiace-nepozoruji-ani-staty-okolo-ruska_2612041336_adn"
+          },
+          "culturalEvidence": {
+            "author": "Štěpán Kochánek",
+            "date": "2026-12-04",
+            "quote": "naše monitorovací přístroje a monitorovací síť nenaznačují v tuto chvíli nic",
+            "locator": "Odpověď o radiační situaci v Česku",
+            "url": "https://www.irozhlas.cz/zpravy-svet/nic-nenasvedcuje-jaderne-havarii-unik-radiace-nepozoruji-ani-staty-okolo-ruska_2612041336_adn"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lukas-jelinek",
+      "name": "Lukáš Jelínek",
+      "description": "Politolog a komentátor české politiky. Pravidelně spolupracuje s Českým rozhlasem Plus a Dvojkou.",
+      "portraitNote": {
+        "text": "Oprávnění k převzetí ověřeného portrétu zatím chybí.",
+        "url": "https://dvojka.rozhlas.cz/lukas-jelinek-5957854",
+        "label": "Portrét Anny Rychnovské na profilu ČRo"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-04",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Spor prezidenta a ministra obrany a postup premiéra",
+          "url": "https://radiozurnal.rozhlas.cz/havarie-v-ruskem-jadernem-stredisku-prezidentova-kritika-ministra-zuny-slyseni-9661041",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/havarie-v-ruskem-jadernem-stredisku-prezidentova-kritika-ministra",
+          "institution": null,
+          "roleNote": "Polední vydání představilo Jelínka jako politologa. Pravidelná spolupráce s ČRo je profesní souvislost, v tomto rozhovoru mluví jako analytik. Jaromír Zůna je tématem rozhovoru.",
+          "professionalSource": {
+            "label": "Profesní role v době vydání",
+            "url": "https://dvojka.rozhlas.cz/lukas-jelinek-5957854"
+          },
+          "economic": "Rozhovor analyzuje personální obsazení ministerstva a vztahy v koalici. Neřeší rozsah obranných výdajů, daní ani přerozdělování.",
+          "cultural": "Jelínek rozebírá pravomoci a odpovědnost vládních aktérů při obsazení resortu. Příspěvek se nezabývá právy, osobní volbou ani příslušnými společenskými pravidly.",
+          "otherAffiliation": {
+            "institution": "cesky-rozhlas",
+            "role": "Pravidelný spolupracovník"
+          },
+          "economicEvidence": {
+            "author": "Lukáš Jelínek",
+            "date": "2026-12-04",
+            "quote": "kdo řídí resort obrany a jakým způsobem",
+            "locator": "Odpověď k odpovědnosti předsedy vlády",
+            "url": "https://www.irozhlas.cz/zpravy-domov/babis-si-nemuze-dovolit-konflikt-s-spd-proto-lici-spor-mezi-pavlem-a-zunou-jako_2612041443_kvr"
+          },
+          "culturalEvidence": {
+            "author": "Lukáš Jelínek",
+            "date": "2026-12-04",
+            "quote": "kdo řídí resort obrany a jakým způsobem",
+            "locator": "Odpověď k odpovědnosti předsedy vlády",
+            "url": "https://www.irozhlas.cz/zpravy-domov/babis-si-nemuze-dovolit-konflikt-s-spd-proto-lici-spor-mezi-pavlem-a-zunou-jako_2612041443_kvr"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dalibor-rohac",
+      "name": "Dalibor Roháč",
+      "description": "Politický ekonom a výzkumník. V prosinci 2026 ho ČRo uvedl jako ředitele výzkumu organizace GLOBSEC.",
+      "portraitNote": {
+        "text": "Oprávnění k převzetí ověřeného portrétu zatím chybí.",
+        "url": "https://www.globsec.org/who-we-are/our-people/dalibor-rohac",
+        "label": "Oficiální medailon GLOBSEC"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-04",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Polední publicistika o obraně, incidentu v Sarově a slyšení šéfa Nvidie",
+          "url": "https://radiozurnal.rozhlas.cz/havarie-v-ruskem-jadernem-stredisku-prezidentova-kritika-ministra-zuny-slyseni-9661041",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/havarie-v-ruskem-jadernem-stredisku-prezidentova-kritika-ministra",
+          "institution": "globsec",
+          "roleNote": "Jmenný seznam dokládá účast a funkci v GLOBSEC. Anotace obsahuje okruhy celého pořadu a necituje Roháčovo vlastní stanovisko ani pověření zastupovat organizaci.",
+          "professionalSource": {
+            "label": "Profesní role v době vydání",
+            "url": "https://www.globsec.org/who-we-are/our-people/dalibor-rohac"
+          },
+          "economic": "Vydání se mimo jiné ptá na vývoz čipů. Z anotace nelze určit, zda Roháč rozebíral daňovou nebo přerozdělovací politiku.",
+          "cultural": "Seznam hostů nevymezuje Roháčovu odpověď k otázce práv nebo osobní volby. Rozsah příspěvku vyžaduje další doklad.",
+          "affiliationRole": "Ředitel výzkumu GLOBSEC",
+          "economicEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-12-04",
+            "quote": "Dalibor Roháč, ředitel výzkumu nevládní organizace GLOBSEC",
+            "locator": "Seznam hostů polední publicistiky",
+            "url": "https://radiozurnal.rozhlas.cz/havarie-v-ruskem-jadernem-stredisku-prezidentova-kritika-ministra-zuny-slyseni-9661041"
+          },
+          "culturalEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-12-04",
+            "quote": "Dalibor Roháč, ředitel výzkumu nevládní organizace GLOBSEC",
+            "locator": "Seznam hostů polední publicistiky",
+            "url": "https://radiozurnal.rozhlas.cz/havarie-v-ruskem-jadernem-stredisku-prezidentova-kritika-ministra-zuny-slyseni-9661041"
+          }
+        }
+      ]
+    },
+    {
+      "id": "libor-juha",
+      "name": "Libor Juha",
+      "description": "Fyzik působící ve Fyzikálním ústavu AV ČR. Věnuje se působení intenzivního laserového záření na látku.",
+      "portraitNote": {
+        "text": "Oprávnění k převzetí ověřeného portrétu zatím chybí.",
+        "url": "https://p4f.fzu.cz/fzu_supervisor/ing-libor-juha/",
+        "label": "Profesní medailon Fyzikálního ústavu AV ČR"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-04",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Jaderné středisko v Sarově a vyhodnocení radiačních údajů",
+          "url": "https://radiozurnal.rozhlas.cz/lex-ukrajina-a-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy-most-na-vytoni-9661162",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/lex-ukrajina-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy",
+          "institution": "fyzikalni-ustav-av-cr",
+          "roleNote": "ČRo jmenuje Juhu jako hosta a vedoucího oddělení ústavu. V otištěných odpovědích vykládá odborné poznatky a vlastní zkušenost. Zastupování ústavu doloženo není.",
+          "professionalSource": {
+            "label": "Profesní role v době vydání",
+            "url": "https://p4f.fzu.cz/fzu_supervisor/ing-libor-juha/"
+          },
+          "economic": "Juha vysvětluje zaměření střediska a co lze z monitoringu zjistit o povaze incidentu. Příspěvek neřeší ekonomickou politiku.",
+          "cultural": "Rozhovor se omezuje na funkci výzkumného střediska a odborné vyhodnocení incidentu. Nediskutuje změnu práv nebo společenských pravidel.",
+          "affiliationRole": "Vedoucí oddělení radiační a chemické fyziky",
+          "economicEvidence": {
+            "author": "Libor Juha",
+            "date": "2026-12-04",
+            "quote": "Jakýkoliv únik i na velmi nízké úrovni by měla síť zaregistrovat.",
+            "locator": "Odpověď o dostupných podkladech k incidentu",
+            "url": "https://www.irozhlas.cz/zpravy-svet/pokud-doslo-k-uvolneni-radioaktivity-monitorovaci-sit-zachytila-rika-expert-o_2612042030_bod"
+          },
+          "culturalEvidence": {
+            "author": "Libor Juha",
+            "date": "2026-12-04",
+            "quote": "Jakýkoliv únik i na velmi nízké úrovni by měla síť zaregistrovat.",
+            "locator": "Odpověď o dostupných podkladech k incidentu",
+            "url": "https://www.irozhlas.cz/zpravy-svet/pokud-doslo-k-uvolneni-radioaktivity-monitorovaci-sit-zachytila-rika-expert-o_2612042030_bod"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pavel-ryjacek",
+      "name": "Pavel Ryjáček",
+      "description": "Stavební inženýr, profesor a vedoucí Katedry ocelových a dřevěných konstrukcí Fakulty stavební ČVUT.",
+      "portraitNote": {
+        "text": "Oprávnění k převzetí ověřeného portrétu zatím chybí.",
+        "url": "https://portal.fsv.cvut.cz/osoba/24231d2f-a111-43f2-b6b7-ac0fbe8c0fbf",
+        "label": "Profesní profil Fakulty stavební ČVUT"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-04",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Podvečerní publicistika s tématem železničního mostu na Výtoni",
+          "url": "https://radiozurnal.rozhlas.cz/lex-ukrajina-a-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy-most-na-vytoni-9661162",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/lex-ukrajina-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy",
+          "institution": "fakulta-stavebni-cvut",
+          "roleNote": "ČRo uvádí Ryjáčka jako hosta a vedoucího konkrétní katedry. Správa železnic je v anotaci zmíněna v souvislosti s rozhodnutím o mostu. Zastoupení fakulty nebo Správy železnic doloženo není.",
+          "professionalSource": {
+            "label": "Profesní role v době vydání",
+            "url": "https://portal.fsv.cvut.cz/osoba/24231d2f-a111-43f2-b6b7-ac0fbe8c0fbf"
+          },
+          "economic": "Anotace zmiňuje výměnu mostu. Neuvádí Ryjáčkova slova k financování nebo výdajům ani rozsah jeho odpovědi.",
+          "cultural": "Anotace nedokládá, zda host řešil pouze konstrukci, nebo také pravidla památkové ochrany. Čeká na další doklad.",
+          "affiliationRole": "Vedoucí katedry",
+          "workplace": "Katedra ocelových a dřevěných konstrukcí, Fakulta stavební ČVUT",
+          "economicEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-12-04",
+            "quote": "vedoucí katedry ocelových a dřevěných konstrukcí fakulty stavební ČVUT",
+            "locator": "Seznam hostů podvečerní publicistiky",
+            "url": "https://radiozurnal.rozhlas.cz/lex-ukrajina-a-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy-most-na-vytoni-9661162"
+          },
+          "culturalEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-12-04",
+            "quote": "vedoucí katedry ocelových a dřevěných konstrukcí fakulty stavební ČVUT",
+            "locator": "Seznam hostů podvečerní publicistiky",
+            "url": "https://radiozurnal.rozhlas.cz/lex-ukrajina-a-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy-most-na-vytoni-9661162"
+          }
+        }
+      ]
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "magda-faltova",
+      "description": "Ředitelka Sdružení pro integraci a migraci. V pořadech Českého rozhlasu vysvětluje dopady změn pobytových pravidel a podmínky právní pomoci lidem bez oprávnění k pobytu.",
+      "appearances": [
+        {
+          "date": "2026-12-04",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Dočasná ochrana, humanitární dávka a práva uprchlíků",
+          "url": "https://radiozurnal.rozhlas.cz/lex-ukrajina-a-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy-most-na-vytoni-9661162",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/lex-ukrajina-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy",
+          "institution": "sdruzeni-pro-integraci-a-migraci",
+          "roleNote": "Věra Štechrová moderovala podvečerní vydání. Faltová mluví o připomínkách sdružení v první osobě množného čísla a popisuje další kroky za klienty SIMI.",
+          "professionalSource": {
+            "label": "Profesní role v době vydání",
+            "url": "https://migrace.com/o-nas/nas-tym/"
+          },
+          "economic": "Zkrácení zvýšené humanitární dávky je otázkou cíleného přerozdělování. Odpověď rozlišuje situace příjemců, ale nedokládá změnu celkového rozsahu přerozdělování.",
+          "cultural": "Za SIMI odmítá vstup cizinecké policie do obydlí bez příkazu soudu a upozorňuje na dopady zániku dočasné ochrany. Pro tuto oblast platí doložený posudek SIMI k rozšíření pobytových oprávnění.",
+          "affiliationRole": "Ředitelka a zástupkyně SIMI",
+          "economicEvidence": {
+            "author": "Magda Faltová",
+            "date": "2026-12-04",
+            "quote": "Pro někoho, kdo tu žádné vazby nemá",
+            "locator": "Odpověď k době trvání zvýšené podpory",
+            "url": "https://www.irozhlas.cz/zpravy-domov/faltova-zkraceni-zvysene-podpory-na-90-dnu-nekomu-staci-pro-ty-kteri-zde-nikoho_2612042139_vsn"
+          },
+          "culturalEvidence": {
+            "author": "Magda Faltová",
+            "date": "2026-12-04",
+            "quote": "Považujeme to za prolomení ochrany, kterou poskytuje Listina základních práv.",
+            "locator": "Odpověď k pravomoci cizinecké policie vstupovat do obydlí",
+            "url": "https://www.irozhlas.cz/zpravy-domov/faltova-zkraceni-zvysene-podpory-na-90-dnu-nekomu-staci-pro-ty-kteri-zde-nikoho_2612042139_vsn"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "statni-urad-pro-jadernou-bezpecnost",
+      "name": "Státní úřad pro jadernou bezpečnost",
+      "kind": "Státní úřad",
+      "description": "Úřad vykonává státní dozor v oblasti jaderné bezpečnosti a radiační ochrany.",
+      "about": "https://sujb.gov.cz/o-sujb/zakladni-informace",
+      "finding": "Předseda Štěpán Kochánek informoval v poledním vydání o radiační situaci podle měření SÚJB.",
+      "publication": "https://www.irozhlas.cz/zpravy-svet/nic-nenasvedcuje-jaderne-havarii-unik-radiace-nepozoruji-ani-staty-okolo-ruska_2612041336_adn",
+      "example": {
+        "date": "2026-12-04",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "url": "https://radiozurnal.rozhlas.cz/havarie-v-ruskem-jadernem-stredisku-prezidentova-kritika-ministra-zuny-slyseni-9661041",
+        "topic": "Údaje radiačního monitoringu po incidentu v Sarově"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-04",
+          "reason": "Rozhovor je věnován radiačnímu monitoringu a povaze incidentu. SÚJB v něm neřeší daně, rozpočet ani přerozdělování.",
+          "document": "Předseda SÚJB v rozhovoru o monitoringu",
+          "url": "https://www.irozhlas.cz/zpravy-svet/nic-nenasvedcuje-jaderne-havarii-unik-radiace-nepozoruji-ani-staty-okolo-ruska_2612041336_adn"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-04",
+          "reason": "Kochánek popisuje radiační monitoring a výměnu údajů mezi dozorovými úřady. Příspěvek nemá předmět na kulturní ose.",
+          "document": "Předseda SÚJB v rozhovoru o monitoringu",
+          "url": "https://www.irozhlas.cz/zpravy-svet/nic-nenasvedcuje-jaderne-havarii-unik-radiace-nepozoruji-ani-staty-okolo-ruska_2612041336_adn"
+        }
+      ],
+      "logoRules": "https://sujb.gov.cz/o-sujb/logo-sujb"
+    },
+    {
+      "id": "fyzikalni-ustav-av-cr",
+      "name": "Fyzikální ústav AV ČR",
+      "kind": "Výzkumná instituce",
+      "description": "Ústav Akademie věd ČR věnovaný základnímu i aplikovanému výzkumu ve fyzice.",
+      "about": "https://www.fzu.cz/",
+      "finding": "Oficiální profil dokládá afiliaci Libora Juhy a jeho odborné zaměření. Ve vysílání podal odborný komentář.",
+      "publication": "https://p4f.fzu.cz/fzu_supervisor/ing-libor-juha/",
+      "example": {
+        "date": "2026-12-04",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "url": "https://radiozurnal.rozhlas.cz/lex-ukrajina-a-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy-most-na-vytoni-9661162",
+        "topic": "Odborné vyhodnocení incidentu v Sarově"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-04",
+          "reason": "Juhův komentář o monitoringu neobsahuje návrh ústavu k ekonomické politice.",
+          "document": "Rozhovor na iROZHLASu",
+          "url": "https://www.irozhlas.cz/zpravy-svet/pokud-doslo-k-uvolneni-radioaktivity-monitorovaci-sit-zachytila-rika-expert-o_2612042030_bod"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-04",
+          "reason": "Vysvětlení fyzikálních údajů a role výzkumného centra nedokládá postoj ústavu k osobním právům.",
+          "document": "Rozhovor na iROZHLASu",
+          "url": "https://www.irozhlas.cz/zpravy-svet/pokud-doslo-k-uvolneni-radioaktivity-monitorovaci-sit-zachytila-rika-expert-o_2612042030_bod"
+        }
+      ]
+    },
+    {
+      "id": "fakulta-stavebni-cvut",
+      "name": "Fakulta stavební ČVUT v Praze",
+      "kind": "Fakulta veřejné vysoké školy",
+      "description": "Fakulta ČVUT zaměřená na stavební inženýrství. Katedra ocelových a dřevěných konstrukcí se zabývá mimo jiné mosty.",
+      "about": "https://www.fsv.cvut.cz/",
+      "finding": "ČRo spojuje Pavla Ryjáčka s funkcí vedoucího katedry, což potvrzuje portál fakulty. Jde o profesní vazbu.",
+      "publication": "https://portal.fsv.cvut.cz/osoba/24231d2f-a111-43f2-b6b7-ac0fbe8c0fbf",
+      "example": {
+        "date": "2026-12-04",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "url": "https://radiozurnal.rozhlas.cz/lex-ukrajina-a-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy-most-na-vytoni-9661162",
+        "topic": "Železniční most na Výtoni"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-04",
+          "reason": "Program potvrzuje afiliaci hosta. Chybí výrok fakulty o financování mostu či o veřejných výdajích.",
+          "document": "Seznam hostů podvečerní publicistiky",
+          "url": "https://radiozurnal.rozhlas.cz/lex-ukrajina-a-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy-most-na-vytoni-9661162"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-04",
+          "reason": "Program neobsahuje stanovisko fakulty k pravidlům památkové ochrany ani k osobním právům.",
+          "document": "Seznam hostů podvečerní publicistiky",
+          "url": "https://radiozurnal.rozhlas.cz/lex-ukrajina-a-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy-most-na-vytoni-9661162"
+        }
+      ],
+      "logoRules": "https://www.cvut.cz/logo-a-graficky-manual"
+    }
+  ],
+  "credits": {
+    "https://radiozurnal.rozhlas.cz/havarie-v-ruskem-jadernem-stredisku-prezidentova-kritika-ministra-zuny-slyseni-9661041": {
+      "presenter": "Věra Štechrová",
+      "presenterSource": "https://radiozurnal.rozhlas.cz/havarie-v-ruskem-jadernem-stredisku-prezidentova-kritika-ministra-zuny-slyseni-9661041",
+      "byline": [
+        "Věra Štechrová"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/havarie-v-ruskem-jadernem-stredisku-prezidentova-kritika-ministra-zuny-slyseni-9661041",
+      "guests": [
+        "Štěpán Kochánek",
+        "Lukáš Jelínek",
+        "Dalibor Roháč"
+      ],
+      "creditSource": "https://radiozurnal.rozhlas.cz/havarie-v-ruskem-jadernem-stredisku-prezidentova-kritika-ministra-zuny-slyseni-9661041",
+      "simulcast": {
+        "station": "Radiožurnál",
+        "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/radiozurnal.json",
+        "slotId": 21458632,
+        "policy": "https://rada.rozhlas.cz/sites/default/files/documents/99e376b3a2b84d1c2fa0e51d8b74ad87.pdf#page=151"
+      }
+    },
+    "https://radiozurnal.rozhlas.cz/lex-ukrajina-a-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy-most-na-vytoni-9661162": {
+      "presenter": "Věra Štechrová",
+      "presenterSource": "https://radiozurnal.rozhlas.cz/lex-ukrajina-a-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy-most-na-vytoni-9661162",
+      "byline": [
+        "Věra Štechrová"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/lex-ukrajina-a-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy-most-na-vytoni-9661162",
+      "guests": [
+        "Magda Faltová",
+        "Libor Juha",
+        "Pavel Ryjáček"
+      ],
+      "creditSource": "https://radiozurnal.rozhlas.cz/lex-ukrajina-a-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy-most-na-vytoni-9661162",
+      "simulcast": {
+        "station": "Radiožurnál",
+        "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/04/radiozurnal.json",
+        "slotId": 21458677,
+        "policy": "https://rada.rozhlas.cz/sites/default/files/documents/99e376b3a2b84d1c2fa0e51d8b74ad87.pdf#page=151"
+      }
+    }
+  },
+  "assessments": [
+    {
+      "id": "sdruzeni-pro-integraci-a-migraci-cultural-2025",
+      "subject": "sdruzeni-pro-integraci-a-migraci",
+      "organization": "Sdružení pro integraci a migraci",
+      "axis": "cultural",
+      "score": 1,
+      "since": "2025-09-16",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "a7237ab",
+      "reviewedAt": "2026-12-05",
+      "reason": "SIMI podpisem výslovně podpořilo rozšíření možností získat oprávnění k pobytu pro lidi bez platného povolení. Jde o konkrétní rozšíření práv v jedné oblasti.",
+      "counterevidence": "Prohlášení i vystoupení z 30. listopadu a 4. prosince se týkají migračního a pobytového práva. Nedokládají podporu rozšíření práv v dalších oblastech ani názor na celkovou úroveň přerozdělování.",
+      "evidence": {
+        "author": "SIMI a další signatáři společného stanoviska",
+        "date": "2025-09-16",
+        "url": "https://www.hrw.org/news/2025/09/16/more-than-200-organisations-inhumane-deportation-rules-should-be-rejected#:~:text=expand%20avenues%20to%20a%20broad%20range%20of%20residence%20permits",
+        "quote": "expand avenues to a broad range of residence permits",
+        "locator": "Bod 9, alternativy k deportaci. Association for Integration and Migration (SIMI) je signatář č. 100."
+      },
+      "evidenceHash": "bfdb8a498ca0e41f3b39898c37e8f8a6c44ecbe9b4821b526492cb9040241499"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/havarie-v-ruskem-jadernem-stredisku-prezidentova-kritika-ministra",
+      "date": "2026-12-04",
+      "person": "Štěpán Kochánek",
+      "subject": "stepan-kochanek",
+      "capacity": "institution",
+      "organization": "Státní úřad pro jadernou bezpečnost",
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/havarie-v-ruskem-jadernem-stredisku-prezidentova-kritika-ministra-zuny-slyseni-9661041",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-svet/nic-nenasvedcuje-jaderne-havarii-unik-radiace-nepozoruji-ani-staty-okolo-ruska_2612041336_adn",
+      "quote": "naše monitorovací přístroje a monitorovací síť nenaznačují v tuto chvíli nic",
+      "reason": "Rozhovor je věnován radiačnímu monitoringu a povaze incidentu. SÚJB v něm neřeší daně, rozpočet ani přerozdělování.",
+      "author": "Štěpán Kochánek",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "a7237ab",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/havarie-v-ruskem-jadernem-stredisku-prezidentova-kritika-ministra",
+      "date": "2026-12-04",
+      "person": "Štěpán Kochánek",
+      "subject": "stepan-kochanek",
+      "capacity": "institution",
+      "organization": "Státní úřad pro jadernou bezpečnost",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/havarie-v-ruskem-jadernem-stredisku-prezidentova-kritika-ministra-zuny-slyseni-9661041",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-svet/nic-nenasvedcuje-jaderne-havarii-unik-radiace-nepozoruji-ani-staty-okolo-ruska_2612041336_adn",
+      "quote": "naše monitorovací přístroje a monitorovací síť nenaznačují v tuto chvíli nic",
+      "reason": "Kochánek popisuje radiační monitoring a výměnu údajů mezi dozorovými úřady. Příspěvek nemá předmět na kulturní ose.",
+      "author": "Štěpán Kochánek",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "a7237ab",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/havarie-v-ruskem-jadernem-stredisku-prezidentova-kritika-ministra",
+      "date": "2026-12-04",
+      "person": "Lukáš Jelínek",
+      "subject": "lukas-jelinek",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/havarie-v-ruskem-jadernem-stredisku-prezidentova-kritika-ministra-zuny-slyseni-9661041",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/babis-si-nemuze-dovolit-konflikt-s-spd-proto-lici-spor-mezi-pavlem-a-zunou-jako_2612041443_kvr",
+      "quote": "kdo řídí resort obrany a jakým způsobem",
+      "reason": "Rozhovor analyzuje personální obsazení ministerstva a vztahy v koalici. Neřeší rozsah obranných výdajů, daní ani přerozdělování.",
+      "author": "Lukáš Jelínek",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "a7237ab",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/havarie-v-ruskem-jadernem-stredisku-prezidentova-kritika-ministra",
+      "date": "2026-12-04",
+      "person": "Lukáš Jelínek",
+      "subject": "lukas-jelinek",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/havarie-v-ruskem-jadernem-stredisku-prezidentova-kritika-ministra-zuny-slyseni-9661041",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/babis-si-nemuze-dovolit-konflikt-s-spd-proto-lici-spor-mezi-pavlem-a-zunou-jako_2612041443_kvr",
+      "quote": "kdo řídí resort obrany a jakým způsobem",
+      "reason": "Jelínek rozebírá pravomoci a odpovědnost vládních aktérů při obsazení resortu. Příspěvek se nezabývá právy, osobní volbou ani příslušnými společenskými pravidly.",
+      "author": "Lukáš Jelínek",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "a7237ab",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/havarie-v-ruskem-jadernem-stredisku-prezidentova-kritika-ministra",
+      "date": "2026-12-04",
+      "person": "Dalibor Roháč",
+      "subject": "dalibor-rohac",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/havarie-v-ruskem-jadernem-stredisku-prezidentova-kritika-ministra-zuny-slyseni-9661041",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/havarie-v-ruskem-jadernem-stredisku-prezidentova-kritika-ministra-zuny-slyseni-9661041",
+      "quote": "Dalibor Roháč, ředitel výzkumu nevládní organizace GLOBSEC",
+      "reason": "Vydání se mimo jiné ptá na vývoz čipů. Z anotace nelze určit, zda Roháč rozebíral daňovou nebo přerozdělovací politiku.",
+      "author": "Věra Štechrová (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "a7237ab",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/havarie-v-ruskem-jadernem-stredisku-prezidentova-kritika-ministra",
+      "date": "2026-12-04",
+      "person": "Dalibor Roháč",
+      "subject": "dalibor-rohac",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/havarie-v-ruskem-jadernem-stredisku-prezidentova-kritika-ministra-zuny-slyseni-9661041",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/havarie-v-ruskem-jadernem-stredisku-prezidentova-kritika-ministra-zuny-slyseni-9661041",
+      "quote": "Dalibor Roháč, ředitel výzkumu nevládní organizace GLOBSEC",
+      "reason": "Seznam hostů nevymezuje Roháčovu odpověď k otázce práv nebo osobní volby. Rozsah příspěvku vyžaduje další doklad.",
+      "author": "Věra Štechrová (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "a7237ab",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/lex-ukrajina-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy",
+      "date": "2026-12-04",
+      "person": "Magda Faltová",
+      "subject": "magda-faltova",
+      "capacity": "institution",
+      "organization": "Sdružení pro integraci a migraci",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/lex-ukrajina-a-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy-most-na-vytoni-9661162",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/faltova-zkraceni-zvysene-podpory-na-90-dnu-nekomu-staci-pro-ty-kteri-zde-nikoho_2612042139_vsn",
+      "quote": "Pro někoho, kdo tu žádné vazby nemá",
+      "reason": "Zkrácení zvýšené humanitární dávky je otázkou cíleného přerozdělování. Odpověď rozlišuje situace příjemců, ale nedokládá změnu celkového rozsahu přerozdělování.",
+      "author": "Magda Faltová",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "a7237ab",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/lex-ukrajina-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy",
+      "date": "2026-12-04",
+      "person": "Magda Faltová",
+      "subject": "magda-faltova",
+      "capacity": "institution",
+      "organization": "Sdružení pro integraci a migraci",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "sdruzeni-pro-integraci-a-migraci-cultural-2025",
+      "source": "https://radiozurnal.rozhlas.cz/lex-ukrajina-a-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy-most-na-vytoni-9661162",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/faltova-zkraceni-zvysene-podpory-na-90-dnu-nekomu-staci-pro-ty-kteri-zde-nikoho_2612042139_vsn",
+      "quote": "Považujeme to za prolomení ochrany, kterou poskytuje Listina základních práv.",
+      "reason": "Za SIMI odmítá vstup cizinecké policie do obydlí bez příkazu soudu a upozorňuje na dopady zániku dočasné ochrany. Pro tuto oblast platí doložený posudek SIMI k rozšíření pobytových oprávnění.",
+      "author": "Magda Faltová",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "a7237ab",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/lex-ukrajina-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy",
+      "date": "2026-12-04",
+      "person": "Libor Juha",
+      "subject": "libor-juha",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/lex-ukrajina-a-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy-most-na-vytoni-9661162",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-svet/pokud-doslo-k-uvolneni-radioaktivity-monitorovaci-sit-zachytila-rika-expert-o_2612042030_bod",
+      "quote": "Jakýkoliv únik i na velmi nízké úrovni by měla síť zaregistrovat.",
+      "reason": "Juha vysvětluje zaměření střediska a co lze z monitoringu zjistit o povaze incidentu. Příspěvek neřeší ekonomickou politiku.",
+      "author": "Libor Juha",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "a7237ab",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/lex-ukrajina-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy",
+      "date": "2026-12-04",
+      "person": "Libor Juha",
+      "subject": "libor-juha",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/lex-ukrajina-a-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy-most-na-vytoni-9661162",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-svet/pokud-doslo-k-uvolneni-radioaktivity-monitorovaci-sit-zachytila-rika-expert-o_2612042030_bod",
+      "quote": "Jakýkoliv únik i na velmi nízké úrovni by měla síť zaregistrovat.",
+      "reason": "Rozhovor se omezuje na funkci výzkumného střediska a odborné vyhodnocení incidentu. Nediskutuje změnu práv nebo společenských pravidel.",
+      "author": "Libor Juha",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "a7237ab",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/lex-ukrajina-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy",
+      "date": "2026-12-04",
+      "person": "Pavel Ryjáček",
+      "subject": "pavel-ryjacek",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/lex-ukrajina-a-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy-most-na-vytoni-9661162",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/lex-ukrajina-a-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy-most-na-vytoni-9661162",
+      "quote": "vedoucí katedry ocelových a dřevěných konstrukcí fakulty stavební ČVUT",
+      "reason": "Anotace zmiňuje výměnu mostu. Neuvádí Ryjáčkova slova k financování nebo výdajům ani rozsah jeho odpovědi.",
+      "author": "Věra Štechrová (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "a7237ab",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/lex-ukrajina-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy",
+      "date": "2026-12-04",
+      "person": "Pavel Ryjáček",
+      "subject": "pavel-ryjacek",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/lex-ukrajina-a-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy-most-na-vytoni-9661162",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/lex-ukrajina-a-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy-most-na-vytoni-9661162",
+      "quote": "vedoucí katedry ocelových a dřevěných konstrukcí fakulty stavební ČVUT",
+      "reason": "Anotace nedokládá, zda host řešil pouze konstrukci, nebo také pravidla památkové ochrany. Čeká na další doklad.",
+      "author": "Věra Štechrová (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "a7237ab",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/bruselske-chlebicky/faltova-deportacni-hub-ve-rwande-je-problematicky-jde-spis-o-divadlo-pro-domaci",
+      "date": "2026-11-30",
+      "person": "Magda Faltová",
+      "subject": "magda-faltova",
+      "capacity": "institution",
+      "organization": "Sdružení pro integraci a migraci",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "sdruzeni-pro-integraci-a-migraci-cultural-2025",
+      "source": "https://radiozurnal.rozhlas.cz/faltova-deportacni-hub-ve-rwande-je-problematicky-jde-spis-o-divadlo-pro-domaci-9659793",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/faltova-deportacni-hub-ve-rwande-je-problematicky-jde-spis-o-divadlo-pro-domaci-9659793",
+      "quote": "otevřeli i nějaké humanitární trasy nebo cesty ve smyslu těch právních možností",
+      "reason": "Ředitelka SIMI v rozhovoru o návratech požaduje přístup k právní pomoci a otevření legálních humanitárních cest. Postoj odpovídá institucionálnímu posudku k pobytovým oprávněním.",
+      "author": "Magda Faltová",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "a7237ab",
+      "origin": "automated"
+    }
+  ]
+}

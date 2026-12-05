@@ -103,6 +103,31 @@ class PublicVerificationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Invalid unmatched text review edition"):
             verify(data)
 
+    def test_shared_news_editions_publish_distinct_guests_and_apply_the_institutional_score(self):
+        data = edition("observed", end=date(2026, 12, 4))
+        editions = {slot["id"]: ep for ep in data["broadcasts"] for slot in ep["slots"]
+                    if slot["id"] in (21440989, 21441023)}
+        by_slot = {
+            21440989: {"Štěpán Kochánek", "Lukáš Jelínek", "Dalibor Roháč"},
+            21441023: {"Magda Faltová", "Libor Juha", "Pavel Ryjáček"},
+        }
+        bundle = data["textReviews"]
+        for slot, people in by_slot.items():
+            episode = editions[slot]
+            self.assertEqual(episode["listedGuestCount"], 3)
+            decisions = [d for d in bundle["decisions"] if d["recording"] == episode["source"]]
+            self.assertEqual({(d["person"], d["axis"]) for d in decisions},
+                             {(person, axis) for person in people for axis in ("economic", "cultural")})
+            self.assertTrue(all(not d["slots"] and "premiereSlot" not in d for d in decisions))
+        review_id = "sdruzeni-pro-integraci-a-migraci-cultural-2025"
+        review = bundle["assessments"][review_id]
+        self.assertEqual((review["subject"], review["organization"], review["axis"], review["score"]),
+                         ("sdruzeni-pro-integraci-a-migraci", "Sdružení pro integraci a migraci", "cultural", 1))
+        applications = [d for d in bundle["decisions"] if d.get("assessment") == review_id]
+        self.assertEqual({(d["person"], d["date"], d["capacity"]) for d in applications}, {
+            ("Magda Faltová", "2026-11-30", "institution"), ("Magda Faltová", "2026-12-04", "institution")})
+        self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
+
     def test_matched_documentary_repeats_keep_text_decisions_without_guest_weight(self):
         data = edition("observed", end=date(2026, 12, 4))
         parts = sorted((ep for ep in data["broadcasts"] if "tomana-broda" in ep["source"]),
