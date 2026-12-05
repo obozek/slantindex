@@ -43,12 +43,12 @@ class TextBatch20261205Program20261204Test(unittest.TestCase):
         ) as handle:
             cls.schedule = list(csv.DictReader(handle))
 
-    def test_seven_editions_cover_twelve_certain_program_terms_and_six_reprises(self):
-        self.assertEqual(len(self.broadcasts), 7)
+    def test_eight_editions_cover_fourteen_certain_program_terms_and_seven_reprises(self):
+        self.assertEqual(len(self.broadcasts), 8)
         slots = [slot for item in self.broadcasts for slot in item["slots"]]
-        self.assertEqual(len(slots), 12)
-        self.assertEqual(sum(slot["repeat"] for slot in slots), 6)
-        self.assertEqual(len({slot["id"] for slot in slots}), 12)
+        self.assertEqual(len(slots), 14)
+        self.assertEqual(sum(slot["repeat"] for slot in slots), 7)
+        self.assertEqual(len({slot["id"] for slot in slots}), 14)
         schedule_ids = {int(row["id"]) for row in self.schedule}
         self.assertTrue({slot["id"] for slot in slots}.issubset(schedule_ids))
         ranní = next(item for item in self.broadcasts if item["show"] == "Ranní Plus")
@@ -63,7 +63,7 @@ class TextBatch20261205Program20261204Test(unittest.TestCase):
         guests = {
             credit["name"]
             for item in self.broadcasts
-            for credit in item["guestCredits"]
+            for credit in item.get("guestCredits", [])
         }
         self.assertEqual(guests, GUESTS)
         source_urls = {item["creditSource"] for item in self.broadcasts}

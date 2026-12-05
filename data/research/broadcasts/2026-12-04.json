@@ -199,5 +199,27 @@
         "repeat": true
       }
     ]
+  },
+  {
+    "show": "Věda Plus",
+    "date": "2026-12-04",
+    "topic": "Plýtvání potravinami generace Z, zátěž na uměleckých vysokých školách a elektronová mikroskopie",
+    "source": "https://www.mujrozhlas.cz/veda-plus/jak-generace-z-hospodari-s-jidlem",
+    "creditSource": "https://www.mujrozhlas.cz/veda-plus/jak-generace-z-hospodari-s-jidlem",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21440998,
+        "start": "2026-12-04T13:34:00+01:00",
+        "end": "2026-12-04T14:00:00+01:00",
+        "repeat": false
+      },
+      {
+        "id": 21441029,
+        "start": "2026-12-04T19:34:00+01:00",
+        "end": "2026-12-04T20:00:00+01:00",
+        "repeat": true
+      }
+    ]
   }
 ]
