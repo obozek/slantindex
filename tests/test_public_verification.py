@@ -144,6 +144,39 @@ class PublicVerificationTests(unittest.TestCase):
         self.assertIsNone(decisions["Patrik Nacher"]["assessment"])
         self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
 
+    def test_december_night_repeats_keep_edition_credits_and_unweighted_axis_reviews(self):
+        data = edition("observed", end=date(2026, 12, 4))
+        expected = {
+            21440693: (21440720, "Zdeněk Vojtíšek", "institution", "Dingir"),
+            21440699: (21440716, "Martha Issová", "independent", None),
+        }
+        broadcasts = {slot["id"]: episode for episode in data["broadcasts"] for slot in episode["slots"]}
+        bundle = data["textReviews"]
+        for premiere, (repeat, guest, capacity, organization) in expected.items():
+            episode = broadcasts[premiere]
+            self.assertEqual(episode["date"], "2026-12-01")
+            self.assertEqual(episode["listedGuestCount"], 1)
+            self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]],
+                             [(premiere, False), (repeat, True)])
+            appearance = [r for r in bundle["decisions"] if r["recording"] == episode["source"]]
+            self.assertEqual({(r["person"], r["capacity"], r["organization"]) for r in appearance},
+                             {(guest, capacity, organization)})
+            self.assertEqual({(r["axis"], r["status"]) for r in appearance},
+                             {("economic", "excluded"), ("cultural", "relevant")})
+            self.assertTrue(all(not r["slots"] for r in appearance))
+            assessments = {r["axis"]: r["assessment"] for r in appearance}
+            self.assertIsNone(assessments["economic"])
+            if organization is None:
+                self.assertIsNone(assessments["cultural"])
+            else:
+                review = bundle["assessments"][assessments["cultural"]]
+                self.assertEqual((review["subject"], review["status"], review["score"]),
+                                 ("dingir", "insufficient", None))
+        report = broadcasts[21440806]
+        self.assertNotIn("listedGuestCount", report)
+        self.assertFalse(any(r["recording"] == report["source"] for r in bundle["decisions"]))
+        self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
+
     def test_matched_documentary_repeats_keep_text_decisions_without_guest_weight(self):
         data = edition("observed", end=date(2026, 12, 4))
         parts = sorted((ep for ep in data["broadcasts"] if "tomana-broda" in ep["source"]),

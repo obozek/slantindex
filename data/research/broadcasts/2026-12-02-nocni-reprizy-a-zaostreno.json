@@ -1,0 +1,76 @@
+[
+  {
+    "show": "Hovory",
+    "date": "2026-12-01",
+    "topic": "Rodinná podpora při dospívání a veřejná debata o osobní identitě",
+    "source": "https://www.mujrozhlas.cz/hovory/gender-se-stal-tematem-verejne-diskuse-kde-proti-sobe-stekaji-dva-tabory-o-necem-co-ne-kazdy",
+    "creditSource": "https://plus.rozhlas.cz/gender-se-stal-tematem-verejne-diskuse-kde-proti-sobe-stekaji-dva-tabory-o-necem-9660134",
+    "organizations": [],
+    "guestCredits": [
+      {
+        "name": "Martha Issová",
+        "capacity": "herečka vystupující sama za sebe"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21440699,
+        "start": "2026-12-01T22:05:00+01:00",
+        "end": "2026-12-01T22:30:00+01:00",
+        "repeat": false
+      },
+      {
+        "id": 21440716,
+        "start": "2026-12-02T02:05:00+01:00",
+        "end": "2026-12-02T02:30:00+01:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Ex libris",
+    "date": "2026-12-01",
+    "topic": "Kniha Otrava Bohem a dopady náboženské výchovy",
+    "source": "https://www.mujrozhlas.cz/ex-libris/kdyz-se-buh-stane-zdrojem-strachu-otrava-bohem-jeji-celozivotni-nasledky",
+    "creditSource": "https://plus.rozhlas.cz/kdyz-se-buh-stane-zdrojem-strachu-otrava-bohem-a-jeji-celozivotni-nasledky-9660299",
+    "organizations": [
+      "Dingir"
+    ],
+    "guestCredits": [
+      {
+        "name": "Zdeněk Vojtíšek",
+        "capacity": "redaktor a vydavatel českého překladu za Dingir"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21440693,
+        "start": "2026-12-01T20:05:00+01:00",
+        "end": "2026-12-01T20:30:00+01:00",
+        "repeat": false
+      },
+      {
+        "id": 21440720,
+        "start": "2026-12-02T03:05:00+01:00",
+        "end": "2026-12-02T03:30:00+01:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Zaostřeno",
+    "date": "2026-12-02",
+    "topic": "Malta devět let od vraždy Daphne Caruanové Galiziové",
+    "source": "https://www.mujrozhlas.cz/zaostreno/ztratili-jsme-svou-nevinnost-malta-devet-let-od-vrazdy-novinarky-daphne-caruanove",
+    "creditSource": "https://plus.rozhlas.cz/ztratili-jsme-svou-nevinnost-malta-devet-let-od-vrazdy-novinarky-daphne-9660525",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21440806,
+        "start": "2026-12-02T20:05:00+01:00",
+        "end": "2026-12-02T20:32:00+01:00",
+        "repeat": false
+      }
+    ]
+  }
+]

@@ -22,6 +22,9 @@ const additionalGuests = roles?.additionalGuests ?? [];
 const sharedByline = roles?.presenter && roles.byline?.length === 1 &&
   roles.byline[0] === roles.presenter &&
   (roles.presenterSource ?? Astro.props.source) === (roles.bylineSource ?? Astro.props.source);
+const preparedAndSigned = roles?.preparedBy && roles.byline?.length === 1 &&
+  roles.byline[0] === roles.preparedBy &&
+  (roles.preparedBySource ?? Astro.props.source) === (roles.bylineSource ?? Astro.props.source);
 ---
 {credits.length > 0 && <p>{credits.length + additionalGuests.length === 1 ? "Host: " : "Hosté: "}{credits.map(({guest, institutionId, affiliationRole, workplace}, index) => {
   const institution = Astro.props.linkInstitutions && institutions.find(item => item.id === institutionId);
@@ -31,9 +34,9 @@ const sharedByline = roles?.presenter && roles.byline?.length === 1 &&
 </>; })}{additionalGuests.map(role => <> · {role}</>)}</p>}
 {roles && (roles.presenter || roles.preparedBy || roles.director || roles.cast || !!roles.byline?.length || roles.simulcast) && <p><small>
   {roles.presenter && <>{sharedByline ? "Moderování a autorství článku ČRo: " : "Moderuje "}{roles.presenterSource ? <a href={roles.presenterSource}>{roles.presenter}</a> : roles.presenter}. </>}
-  {roles.preparedBy && <>Příprava pořadu · {roles.preparedBySource ? <a href={roles.preparedBySource}>{roles.preparedBy}</a> : roles.preparedBy}. </>}
+  {roles.preparedBy && <>{preparedAndSigned ? "Příprava pořadu a autorství článku ČRo: " : "Příprava pořadu · "}{roles.preparedBySource ? <a href={roles.preparedBySource}>{roles.preparedBy}</a> : roles.preparedBy}. </>}
   {roles.director && <>Režie · {roles.director}. </>}
   {roles.cast && <>Hrají · {roles.cast} </>}
-  {!sharedByline && roles.byline?.length && <>Podpis článku ČRo: {roles.bylineSource ? <a href={roles.bylineSource}>{roles.byline.join(", ")}</a> : roles.byline.join(", ")}.</>}
+  {!sharedByline && !preparedAndSigned && roles.byline?.length && <>Podpis článku ČRo: {roles.bylineSource ? <a href={roles.bylineSource}>{roles.byline.join(", ")}</a> : roles.byline.join(", ")}.</>}
   {roles.simulcast && <> Souběžné vysílání: <a href={roles.simulcast.schedule}>{roles.simulcast.station} · termín {roles.simulcast.slotId}</a>{roles.simulcast.policy && <> · <a href={roles.simulcast.policy}>Doklad ČRo o společném vysílání</a></>}.</>}
 </small></p>}

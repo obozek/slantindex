@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-05",
+  "guestProfiles": [
+    {
+      "id": "martha-issova",
+      "name": "Martha Issová",
+      "description": "Česká filmová a divadelní herečka. Za vedlejší roli ve filmu Buko získala Českého lva.",
+      "appearances": [
+        {
+          "date": "2026-12-01",
+          "show": "Hovory",
+          "topic": "Rodinná podpora při dospívání a veřejná debata o osobní identitě",
+          "url": "https://plus.rozhlas.cz/gender-se-stal-tematem-verejne-diskuse-kde-proti-sobe-stekaji-dva-tabory-o-necem-9660134",
+          "archiveUrl": "https://www.mujrozhlas.cz/hovory/gender-se-stal-tematem-verejne-diskuse-kde-proti-sobe-stekaji-dva-tabory-o-necem-co-ne-kazdy",
+          "institution": null,
+          "roleNote": "ČRo uvádí Marthu Issovou jako hostku. Vystupuje sama za sebe a vychází z vlastní zkušenosti. Rozhovor vede Renata Kalenská, text podepsala s redakční značkou esta.",
+          "professionalSource": {
+            "label": "Filmy a ocenění v databázi České filmové a televizní akademie",
+            "url": "https://www.ceskylev.cz/cz/detail?creator=Martha+Issov%C3%A1"
+          },
+          "economic": "Rozhovor se soustředí na zkušenosti s přijetím v rodině, podporu a veřejnou debatu. Neřeší daně, veřejné výdaje nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Martha Issová",
+            "date": "2026-12-01",
+            "quote": "má každý nárok být slyšený, podporovaný a vnímaný",
+            "locator": "Pasáž o podpoře v rodině",
+            "url": "https://plus.rozhlas.cz/gender-se-stal-tematem-verejne-diskuse-kde-proti-sobe-stekaji-dva-tabory-o-necem-9660134"
+          },
+          "cultural": "Issová mluví o osobní volbě a přijímání odlišnosti a veřejně podporuje respekt k rozhodnutí jednotlivce. Jde o výpověď z vlastní zkušenosti. Pro číselné hodnocení chybí dostatečně konkrétní návrh změny práv či společenských pravidel.",
+          "culturalEvidence": {
+            "author": "Martha Issová",
+            "date": "2026-12-01",
+            "quote": "Každý má právo realizovat svůj život a svoje vztahy tak, jak cítí a potřebuje.",
+            "locator": "Úvod rozhovoru",
+            "url": "https://plus.rozhlas.cz/gender-se-stal-tematem-verejne-diskuse-kde-proti-sobe-stekaji-dva-tabory-o-necem-9660134"
+          }
+        }
+      ]
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "zdenek-vojtisek",
+      "appearances": [
+        {
+          "date": "2026-12-01",
+          "show": "Ex libris",
+          "topic": "Kniha Otrava Bohem a dopady náboženské výchovy",
+          "url": "https://plus.rozhlas.cz/kdyz-se-buh-stane-zdrojem-strachu-otrava-bohem-a-jeji-celozivotni-nasledky-9660299",
+          "archiveUrl": "https://www.mujrozhlas.cz/ex-libris/kdyz-se-buh-stane-zdrojem-strachu-otrava-bohem-jeji-celozivotni-nasledky",
+          "institution": "dingir",
+          "affiliationRole": "Redaktor a vydavatel českého překladu",
+          "professionalSource": {
+            "label": "Dingir – zakladatel a jednatel vydavatelství",
+            "url": "https://dingir.cz/index.php?co=web%2Fvydavatel"
+          },
+          "otherAffiliation": {
+            "institution": "husitska-teologicka-fakulta-uk",
+            "role": "Docent na Katedře religionistiky Husitské teologické fakulty Univerzity Karlovy"
+          },
+          "roleNote": "ČRo výslovně pozval Vojtíška jako redaktora a vydavatele českého překladu, který vydal Dingir. Představuje knihu vydavatelství. Husitská teologická fakulta je jeho další pracoviště. Jitka Schlichtsová rozhovor vede a podepsala doprovodný text. Tilmann Moser je autorem probírané knihy.",
+          "economic": "Podle popisu ČRo se rozhovor omezuje na knihu, Moserův život a psychologické důsledky náboženské výchovy. Tento příspěvek neřeší celkovou daňovou zátěž, veřejné výdaje nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Jitka Schlichtsová",
+            "date": "2026-12-01",
+            "quote": "aby s Jitkou Schlichtsovou mluvil o Moserově knize a životě",
+            "locator": "Popis rozhovoru v Ex libris",
+            "url": "https://plus.rozhlas.cz/kdyz-se-buh-stane-zdrojem-strachu-otrava-bohem-a-jeji-celozivotni-nasledky-9660299"
+          },
+          "cultural": "Rozhovor se dotýká hranic rodinných a náboženských pravidel. Anotace nepřipisuje Vojtíškovi ani vydavatelství návrh na změnu konkrétního práva nebo závazného pravidla. Vlastní postoj autora knihy nelze převzít jako skóre vydavatelství.",
+          "culturalEvidence": {
+            "author": "Jitka Schlichtsová",
+            "date": "2026-12-01",
+            "quote": "rozsah odpovědnosti rodičů a náboženských společenství",
+            "locator": "Popis témat rozhovoru",
+            "url": "https://plus.rozhlas.cz/kdyz-se-buh-stane-zdrojem-strachu-otrava-bohem-a-jeji-celozivotni-nasledky-9660299"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "dingir",
+      "name": "Dingir",
+      "kind": "Nakladatelství",
+      "description": "České nakladatelství vydávající religionistický časopis Dingir a knihy o náboženství.",
+      "about": "https://dingir.cz/index.php?co=web%2Fvydavatel",
+      "finding": "Zdeněk Vojtíšek představil v Ex libris české vydání knihy Otrava Bohem z roku 2025.",
+      "publication": "https://eshop.dingir.cz/produkt/tilmann-moser-otrava-bohem/",
+      "example": {
+        "date": "2026-12-01",
+        "show": "Ex libris",
+        "topic": "Kniha Otrava Bohem a dopady náboženské výchovy",
+        "url": "https://plus.rozhlas.cz/kdyz-se-buh-stane-zdrojem-strachu-otrava-bohem-a-jeji-celozivotni-nasledky-9660299"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-01",
+          "reason": "Katalog dokládá vydání knihy v roce 2025. Zaměření knihy na náboženskou výchovu a její následky ani vystoupení vydavatele nezakládají ekonomické skóre.",
+          "document": "Katalog českého vydání knihy Otrava Bohem",
+          "url": "https://eshop.dingir.cz/produkt/tilmann-moser-otrava-bohem/"
+        },
+        {
+          "axis": "cultural",
+          "date": "2025-02-21",
+          "reason": "Doslov vysvětluje vydavatelský záměr zpřístupnit zkušenost lidem, kteří trpí kvůli vlastní představě Boha. Nedokládá schválený institucionální návrh na změnu práv nebo pravidel náboženské výchovy.",
+          "document": "Zdeněk Vojtíšek – oznámení vydání a úryvek z doslovu",
+          "url": "https://info.dingir.cz/2025/02/dnes-vychazi-slavna-knizka-nemeckeho-psychoanalytika/"
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/gender-se-stal-tematem-verejne-diskuse-kde-proti-sobe-stekaji-dva-tabory-o-necem-9660134": {
+      "byline": [
+        "Renata Kalenská",
+        "esta"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/gender-se-stal-tematem-verejne-diskuse-kde-proti-sobe-stekaji-dva-tabory-o-necem-9660134",
+      "presenter": "Renata Kalenská",
+      "presenterSource": "https://plus.rozhlas.cz/gender-se-stal-tematem-verejne-diskuse-kde-proti-sobe-stekaji-dva-tabory-o-necem-9660134",
+      "guests": [
+        "Martha Issová"
+      ],
+      "creditSource": "https://plus.rozhlas.cz/gender-se-stal-tematem-verejne-diskuse-kde-proti-sobe-stekaji-dva-tabory-o-necem-9660134"
+    },
+    "https://plus.rozhlas.cz/kdyz-se-buh-stane-zdrojem-strachu-otrava-bohem-a-jeji-celozivotni-nasledky-9660299": {
+      "byline": [
+        "Jitka Schlichtsová"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/kdyz-se-buh-stane-zdrojem-strachu-otrava-bohem-a-jeji-celozivotni-nasledky-9660299",
+      "presenter": "Jitka Schlichtsová",
+      "presenterSource": "https://plus.rozhlas.cz/kdyz-se-buh-stane-zdrojem-strachu-otrava-bohem-a-jeji-celozivotni-nasledky-9660299",
+      "guests": [
+        "Zdeněk Vojtíšek"
+      ],
+      "creditSource": "https://plus.rozhlas.cz/kdyz-se-buh-stane-zdrojem-strachu-otrava-bohem-a-jeji-celozivotni-nasledky-9660299"
+    },
+    "https://plus.rozhlas.cz/ztratili-jsme-svou-nevinnost-malta-devet-let-od-vrazdy-novinarky-daphne-9660525": {
+      "byline": [
+        "Pavlína Nečásková"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/ztratili-jsme-svou-nevinnost-malta-devet-let-od-vrazdy-novinarky-daphne-9660525",
+      "preparedBy": "Pavlína Nečásková",
+      "preparedBySource": "https://plus.rozhlas.cz/ztratili-jsme-svou-nevinnost-malta-devet-let-od-vrazdy-novinarky-daphne-9660525"
+    }
+  },
+  "images": {
+    "martha-issova": {
+      "source": "https://commons.wikimedia.org/wiki/File:Martha_Issov%C3%A1_(2020)_II.jpg",
+      "credit": "Jindřich Nosek (NoJin)",
+      "license": "CC BY-SA 4.0",
+      "image": "/profily/martha-issova.webp",
+      "alt": "Portrét Marthy Issové z roku 2020"
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/hovory/gender-se-stal-tematem-verejne-diskuse-kde-proti-sobe-stekaji-dva-tabory-o-necem-co-ne-kazdy",
+      "date": "2026-12-01",
+      "person": "Martha Issová",
+      "subject": "martha-issova",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/gender-se-stal-tematem-verejne-diskuse-kde-proti-sobe-stekaji-dva-tabory-o-necem-9660134",
+      "scopeSource": "https://plus.rozhlas.cz/gender-se-stal-tematem-verejne-diskuse-kde-proti-sobe-stekaji-dva-tabory-o-necem-9660134",
+      "quote": "má každý nárok být slyšený, podporovaný a vnímaný",
+      "reason": "Rozhovor se soustředí na zkušenosti s přijetím v rodině, podporu a veřejnou debatu. Neřeší daně, veřejné výdaje nebo přerozdělování.",
+      "author": "Martha Issová",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "1e4f79c",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hovory/gender-se-stal-tematem-verejne-diskuse-kde-proti-sobe-stekaji-dva-tabory-o-necem-co-ne-kazdy",
+      "date": "2026-12-01",
+      "person": "Martha Issová",
+      "subject": "martha-issova",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/gender-se-stal-tematem-verejne-diskuse-kde-proti-sobe-stekaji-dva-tabory-o-necem-9660134",
+      "scopeSource": "https://plus.rozhlas.cz/gender-se-stal-tematem-verejne-diskuse-kde-proti-sobe-stekaji-dva-tabory-o-necem-9660134",
+      "quote": "Každý má právo realizovat svůj život a svoje vztahy tak, jak cítí a potřebuje.",
+      "reason": "Issová mluví o osobní volbě a přijímání odlišnosti a veřejně podporuje respekt k rozhodnutí jednotlivce. Jde o výpověď z vlastní zkušenosti. Pro číselné hodnocení chybí dostatečně konkrétní návrh změny práv či společenských pravidel.",
+      "author": "Martha Issová",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "1e4f79c",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/ex-libris/kdyz-se-buh-stane-zdrojem-strachu-otrava-bohem-jeji-celozivotni-nasledky",
+      "date": "2026-12-01",
+      "person": "Zdeněk Vojtíšek",
+      "subject": "zdenek-vojtisek",
+      "capacity": "institution",
+      "organization": "Dingir",
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/kdyz-se-buh-stane-zdrojem-strachu-otrava-bohem-a-jeji-celozivotni-nasledky-9660299",
+      "scopeSource": "https://plus.rozhlas.cz/kdyz-se-buh-stane-zdrojem-strachu-otrava-bohem-a-jeji-celozivotni-nasledky-9660299",
+      "quote": "aby s Jitkou Schlichtsovou mluvil o Moserově knize a životě",
+      "reason": "Podle popisu ČRo se rozhovor omezuje na knihu, Moserův život a psychologické důsledky náboženské výchovy. Tento příspěvek neřeší celkovou daňovou zátěž, veřejné výdaje nebo přerozdělování.",
+      "author": "Jitka Schlichtsová",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "1e4f79c",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/ex-libris/kdyz-se-buh-stane-zdrojem-strachu-otrava-bohem-jeji-celozivotni-nasledky",
+      "date": "2026-12-01",
+      "person": "Zdeněk Vojtíšek",
+      "subject": "zdenek-vojtisek",
+      "capacity": "institution",
+      "organization": "Dingir",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "dingir-cultural-2026-12-01",
+      "source": "https://plus.rozhlas.cz/kdyz-se-buh-stane-zdrojem-strachu-otrava-bohem-a-jeji-celozivotni-nasledky-9660299",
+      "scopeSource": "https://plus.rozhlas.cz/kdyz-se-buh-stane-zdrojem-strachu-otrava-bohem-a-jeji-celozivotni-nasledky-9660299",
+      "quote": "rozsah odpovědnosti rodičů a náboženských společenství",
+      "reason": "Rozhovor se dotýká hranic rodinných a náboženských pravidel. Anotace nepřipisuje Vojtíškovi ani vydavatelství návrh na změnu konkrétního práva nebo závazného pravidla. Vlastní postoj autora knihy nelze převzít jako skóre vydavatelství.",
+      "author": "Jitka Schlichtsová",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "1e4f79c",
+      "origin": "automated"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "dingir-cultural-2026-12-01",
+      "subject": "dingir",
+      "organization": "Dingir",
+      "axis": "cultural",
+      "score": null,
+      "since": "2026-12-01",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "1e4f79c",
+      "reviewedAt": "2026-12-05",
+      "reason": "Vydavatel v doslovu spojuje vydání knihy s pomocí lidem, kteří trpí kvůli své představě Boha. V Ex libris mluví o odpovědnosti rodičů a náboženských společenství. Podklady nedokládají vlastní návrh Dingiru na změnu pravidel náboženské výchovy nebo konkrétních práv.",
+      "counterevidence": "Vydání kritického svědectví o náboženské výchově dokládá výběr tématu a zájem vydavatele. Moserova kritika však patří autorovi knihy; chybí doklad, že ji vydavatel převedl do vlastního návrhu.",
+      "evidence": {
+        "author": "Zdeněk Vojtíšek za nakladatelství Dingir",
+        "date": "2025-02-21",
+        "quote": "měli na mysli ty, kdo trpí kvůli své představě Boha",
+        "locator": "Doslov českého vydání, první odstavec citované části",
+        "url": "https://info.dingir.cz/2025/02/dnes-vychazi-slavna-knizka-nemeckeho-psychoanalytika/"
+      },
+      "evidenceHash": "48fe1fb92965ebd379e7bd490c10db82e5389e3cbc233b73501c5da93840f9d2"
+    }
+  ]
+}
