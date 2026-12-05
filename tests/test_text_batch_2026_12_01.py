@@ -26,14 +26,14 @@ class TextBatch20261201Test(unittest.TestCase):
             )
         }
 
-    def test_three_editions_cover_six_schedule_terms(self):
+    def test_three_editions_cover_nine_schedule_terms(self):
         self.assertEqual(len(self.profiled_broadcasts), 3)
         slots = [
             slot for item in self.profiled_broadcasts for slot in item["slots"]
         ]
-        self.assertEqual(len(slots), 6)
-        self.assertEqual(sum(slot["repeat"] for slot in slots), 3)
-        self.assertEqual(len({slot["id"] for slot in slots}), 6)
+        self.assertEqual(len(slots), 9)
+        self.assertEqual(sum(slot["repeat"] for slot in slots), 6)
+        self.assertEqual(len({slot["id"] for slot in slots}), 9)
 
     def test_guests_are_distinct_from_presenters_and_authors(self):
         guests = {

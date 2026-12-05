@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-05",
+  "guestProfiles": [
+    {
+      "id": "jiri-sedivy-general",
+      "name": "Jiří Šedivý",
+      "description": "Armádní generál v záloze a bývalý náčelník Generálního štábu Armády ČR. Působí na Katedře bezpečnostních studií CEVRO Univerzity.",
+      "appearances": [
+        {
+          "date": "2026-12-01",
+          "show": "Dvacet minut Radiožurnálu",
+          "topic": "Zahraniční mise české armády a spor o řízení resortu obrany",
+          "url": "https://radiozurnal.rozhlas.cz/prezident-ma-v-kritice-zuny-pravdu-spd-na-ministerstvu-obrany-skodi-mini-general-9660370",
+          "archiveUrl": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/prezident-ma-v-kritice-zuny-pravdu-spd-na-ministerstvu-obrany-skodi-mini",
+          "institution": "cevro-univerzita",
+          "roleNote": "ČRo uvádí Jiřího Šedivého jako bývalého náčelníka Generálního štábu a pedagoga. Akademický profil potvrzuje katedru. Rozhovor vedl Vladimír Kroc, článek je podepsaný také redakční značkou krt. Radim Fiala a Jaromír Zůna jsou v textu zmíněni. Rozhovor nedokládá zastupování univerzity.",
+          "workplace": "Katedra bezpečnostních studií CEVRO Univerzity",
+          "professionalSource": {
+            "label": "CEVRO Univerzita – akademičtí pracovníci katedry",
+            "url": "https://www.cevro.cz/katedra-bezpecnostnich-studii/"
+          },
+          "economic": "Anotace zmiňuje půjčku Ukrajině. Zveřejněná část rozhovoru řeší především mandát misí a neobsahuje věcnou odpověď o financování půjčky. Ekonomická relevance této části zůstává otevřená.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, krt (ČRo)",
+            "date": "2026-12-01",
+            "locator": "Závěrečná otázka v anotaci",
+            "quote": "A proč se Česko nepřidalo k nové půjčce Ukrajině?",
+            "url": "https://radiozurnal.rozhlas.cz/prezident-ma-v-kritice-zuny-pravdu-spd-na-ministerstvu-obrany-skodi-mini-general-9660370"
+          },
+          "cultural": "Anotace i text vymezují rozhovor vedením obrany, parlamentním mandátem, spojeneckými závazky a zahraniční podporou. Jde o bezpečnostní politiku bez tématu osobních práv, volby či společenských pravidel.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, krt (ČRo)",
+            "date": "2026-12-01",
+            "locator": "Anotace a oddíl Zahraniční mise v ohrožení",
+            "quote": "Jaký bude další osud českých vojenských misí v zahraničí?",
+            "url": "https://radiozurnal.rozhlas.cz/prezident-ma-v-kritice-zuny-pravdu-spd-na-ministerstvu-obrany-skodi-mini-general-9660370"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Doložený portrét je u profilu katedry. Oprávnění k převzetí chybí. Popisek snímku ČRo odkazuje na stejnojmenného bývalého šéfa Evropské obranné agentury.",
+        "url": "https://www.cevro.cz/katedra-bezpecnostnich-studii/",
+        "label": "CEVRO Univerzita – portrét a akademický profil"
+      }
+    },
+    {
+      "id": "david-kraus",
+      "name": "David Kraus",
+      "description": "Český zpěvák a herec. V Klubu 40 mluvil o práci na volné noze a o tom, jak se po čtyřicítce pouští do nových tvůrčích úkolů.",
+      "appearances": [
+        {
+          "date": "2026-12-01",
+          "show": "Klub 40",
+          "topic": "Profesní cesta zpěváka a nové tvůrčí výzvy po čtyřicítce",
+          "url": "https://plus.rozhlas.cz/david-kraus-po-ctyricitce-si-muzu-dovolit-i-neuspech-9660052",
+          "archiveUrl": "https://www.mujrozhlas.cz/klub-40/david-kraus-po-ctyricitce-si-muzu-dovolit-i-neuspech",
+          "institution": null,
+          "roleNote": "David Kraus je hostem rozhovoru. Ivana Veselková kladla otázky a je podepsaná pod doprovodným článkem. Vystoupení ČRo uvádí bez zastoupení instituce.",
+          "economic": "Vyprávění o příjmech z práce na volné noze a placení vlastního nájmu zachycuje osobní profesní zkušenost. Vydání neřeší daně, veřejné výdaje ani přerozdělování.",
+          "economicEvidence": {
+            "author": "Ivana Veselková",
+            "date": "2026-12-01",
+            "locator": "Odstavec o práci na volné noze",
+            "quote": "Na volné noze dřív dělal několik věcí najednou",
+            "url": "https://plus.rozhlas.cz/david-kraus-po-ctyricitce-si-muzu-dovolit-i-neuspech-9660052"
+          },
+          "cultural": "Vydání se věnuje osobním zkušenostem se stárnutím, profesní změnou a přístupem k neúspěchu. Hraní a zpěv jsou tématem profesního vyprávění mimo osu práv a společenských pravidel.",
+          "culturalEvidence": {
+            "author": "Ivana Veselková",
+            "date": "2026-12-01",
+            "locator": "Odstavec o divadelním zkoušení",
+            "quote": "Teď zkouší divadelní hru pro dva",
+            "url": "https://plus.rozhlas.cz/david-kraus-po-ctyricitce-si-muzu-dovolit-i-neuspech-9660052"
+          }
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://radiozurnal.rozhlas.cz/prezident-ma-v-kritice-zuny-pravdu-spd-na-ministerstvu-obrany-skodi-mini-general-9660370": {
+      "guests": [
+        "Jiří Šedivý"
+      ],
+      "presenters": [
+        "Vladimír Kroc"
+      ],
+      "byline": [
+        "Vladimír Kroc",
+        "krt"
+      ],
+      "creditSource": "https://radiozurnal.rozhlas.cz/prezident-ma-v-kritice-zuny-pravdu-spd-na-ministerstvu-obrany-skodi-mini-general-9660370"
+    },
+    "https://plus.rozhlas.cz/david-kraus-po-ctyricitce-si-muzu-dovolit-i-neuspech-9660052": {
+      "guests": [
+        "David Kraus"
+      ],
+      "presenters": [
+        "Ivana Veselková"
+      ],
+      "byline": [
+        "Ivana Veselková"
+      ],
+      "creditSource": "https://plus.rozhlas.cz/david-kraus-po-ctyricitce-si-muzu-dovolit-i-neuspech-9660052"
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://radiozurnal.rozhlas.cz/prezident-ma-v-kritice-zuny-pravdu-spd-na-ministerstvu-obrany-skodi-mini-general-9660370",
+      "date": "2026-12-01",
+      "person": "Jiří Šedivý",
+      "subject": "jiri-sedivy-general",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/prezident-ma-v-kritice-zuny-pravdu-spd-na-ministerstvu-obrany-skodi-mini-general-9660370",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/01/plus.json",
+      "quote": "A proč se Česko nepřidalo k nové půjčce Ukrajině?",
+      "reason": "Anotace zmiňuje půjčku Ukrajině. Zveřejněná část rozhovoru řeší především mandát misí a neobsahuje věcnou odpověď o financování půjčky. Ekonomická relevance této části zůstává otevřená.",
+      "author": "Vladimír Kroc, krt (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "c9dffe8",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://radiozurnal.rozhlas.cz/prezident-ma-v-kritice-zuny-pravdu-spd-na-ministerstvu-obrany-skodi-mini-general-9660370",
+      "date": "2026-12-01",
+      "person": "Jiří Šedivý",
+      "subject": "jiri-sedivy-general",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/prezident-ma-v-kritice-zuny-pravdu-spd-na-ministerstvu-obrany-skodi-mini-general-9660370",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/01/plus.json",
+      "quote": "Jaký bude další osud českých vojenských misí v zahraničí?",
+      "reason": "Anotace i text vymezují rozhovor vedením obrany, parlamentním mandátem, spojeneckými závazky a zahraniční podporou. Jde o bezpečnostní politiku bez tématu osobních práv, volby či společenských pravidel.",
+      "author": "Vladimír Kroc, krt (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "c9dffe8",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/david-kraus-po-ctyricitce-si-muzu-dovolit-i-neuspech-9660052",
+      "date": "2026-12-01",
+      "person": "David Kraus",
+      "subject": "david-kraus",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/david-kraus-po-ctyricitce-si-muzu-dovolit-i-neuspech-9660052",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/01/plus.json",
+      "quote": "Na volné noze dřív dělal několik věcí najednou",
+      "reason": "Vyprávění o příjmech z práce na volné noze a placení vlastního nájmu zachycuje osobní profesní zkušenost. Vydání neřeší daně, veřejné výdaje ani přerozdělování.",
+      "author": "Ivana Veselková",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "c9dffe8",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/david-kraus-po-ctyricitce-si-muzu-dovolit-i-neuspech-9660052",
+      "date": "2026-12-01",
+      "person": "David Kraus",
+      "subject": "david-kraus",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/david-kraus-po-ctyricitce-si-muzu-dovolit-i-neuspech-9660052",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/01/plus.json",
+      "quote": "Teď zkouší divadelní hru pro dva",
+      "reason": "Vydání se věnuje osobním zkušenostem se stárnutím, profesní změnou a přístupem k neúspěchu. Hraní a zpěv jsou tématem profesního vyprávění mimo osu práv a společenských pravidel.",
+      "author": "Ivana Veselková",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "c9dffe8",
+      "origin": "automated"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "cevro-univerzita-cultural-2026",
+      "subject": "cevro-univerzita",
+      "organization": "CEVRO Univerzita",
+      "axis": "cultural",
+      "score": 1,
+      "since": "2026-02-09",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "c9dffe8",
+      "reviewedAt": "2026-12-05",
+      "reason": "Studijní řád upravuje úlevy pro studující rodiče a zavádí bezpečné kontaktní místo. Univerzita jeho prostřednictvím poskytuje důvěrnou podporu při diskriminaci či obtěžování. Hodnota +1 se týká posílení rovného přístupu ke studiu uvnitř této školy.",
+      "counterevidence": "Řád řeší přístup ke studiu a podporu v instituci. Průvodce studiem potvrzuje provoz kontaktního místa. Podklady nedokládají širší zákonné rozšíření práv ani stanovisko jednotlivých kateder.",
+      "evidence": {
+        "author": "CEVRO Univerzita, rektor Tomáš Jarmara",
+        "date": "2025-10-29",
+        "locator": "Studijní a zkušební řád, s. 20, články 31 a 32. Datum schválení je v článku 34.",
+        "quote": "naplňuje zásady ochrany bezpečného a inkluzivního prostředí ve vysokoškolském vzdělávání",
+        "url": "https://www.cevro.cz/file/2434#page=20"
+      },
+      "evidenceHash": "aa0336ee8a2fe65810966b41ab721e3d9ae0e5d6eaa293614435d5503fe3205b"
+    }
+  ],
+  "images": {
+    "david-kraus": {
+      "source": "https://commons.wikimedia.org/wiki/File:David_Kraus_KVIFF.jpg",
+      "credit": "Petr Novák, Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "alt": "David Kraus na filmovém festivalu v Karlových Varech v roce 2007",
+      "image": "/profily/david-kraus.webp"
+    },
+    "cevro-univerzita": {
+      "source": "https://www.cevro.cz/pro-media/",
+      "credit": "CEVRO Univerzita",
+      "license": "Logo z tiskové sady univerzity",
+      "image": "/profily/cevro-univerzita.webp"
+    }
+  }
+}

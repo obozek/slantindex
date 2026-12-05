@@ -2767,5 +2767,37 @@
         "url": "https://radiozurnal.rozhlas.cz/handrkovani-o-valorizaci-platu-je-nedustojne-chceme-aby-rostly-s-minimalni-mzdou-9637691"
       }
     ]
+  },
+  {
+    "id": "cevro-univerzita",
+    "name": "CEVRO Univerzita",
+    "kind": "Soukromá vysoká škola",
+    "description": "Univerzita se zaměřuje na právo, politologii, ekonomii, bezpečnost a veřejnou správu.",
+    "about": "https://www.cevro.cz/o-cevro-univerzite/",
+    "finding": "Katedra bezpečnostních studií uvádí mezi akademickými pracovníky Jiřího Šedivého. V prosincovém rozhovoru ho ČRo představil jako pedagoga a bývalého náčelníka generálního štábu.",
+    "publication": "https://www.cevro.cz/katedra-bezpecnostnich-studii/",
+    "logoRules": "https://www.cevro.cz/pro-media/",
+    "example": {
+      "date": "2026-12-01",
+      "show": "Dvacet minut Radiožurnálu",
+      "topic": "Zahraniční mise české armády a spor o řízení resortu obrany",
+      "url": "https://radiozurnal.rozhlas.cz/prezident-ma-v-kritice-zuny-pravdu-spd-na-ministerstvu-obrany-skodi-mini-general-9660370"
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-12-01",
+        "reason": "Opatření rektora Tomáše Jarmary č. 8/2026 upravuje individuální mimořádná stipendia. Univerzita při určení výše zohledňuje své finanční možnosti. Podklad stanoví použití prostředků školy, důkaz postoje k celkovým daním nebo veřejnému přerozdělování chybí.",
+        "document": "CEVRO Univerzita – doktorské stipendium, čl. 3 a 4",
+        "url": "https://www.cevro.cz/file/3042#page=2"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-02-09",
+        "reason": "Ochrana rovného přístupu platí ve škole. Průvodce potvrzuje důvěrnou podporu i při diskriminaci nebo obtěžování. Toto institucionální hodnocení se na vystoupení Jiřího Šedivého nepřenáší.",
+        "document": "CEVRO Univerzita – Bezpečné kontaktní místo v průvodci studiem",
+        "url": "https://www.cevro.cz/pruvodce-studiem/"
+      }
+    ]
   }
 ]

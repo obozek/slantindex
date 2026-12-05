@@ -1,0 +1,58 @@
+[
+  {
+    "show": "Dvacet minut Radiožurnálu",
+    "date": "2026-12-01",
+    "topic": "Zahraniční mise české armády a spor o řízení resortu obrany",
+    "source": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/prezident-ma-v-kritice-zuny-pravdu-spd-na-ministerstvu-obrany-skodi-mini",
+    "creditSource": "https://radiozurnal.rozhlas.cz/prezident-ma-v-kritice-zuny-pravdu-spd-na-ministerstvu-obrany-skodi-mini-general-9660370",
+    "guestCredits": [
+      {
+        "name": "Jiří Šedivý",
+        "capacity": "bývalý náčelník Generálního štábu AČR a pedagog"
+      }
+    ],
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21440680,
+        "start": "2026-12-01T17:06:00+01:00",
+        "end": "2026-12-01T17:30:00+01:00",
+        "repeat": false
+      },
+      {
+        "id": 21440708,
+        "start": "2026-12-02T00:10:00+01:00",
+        "end": "2026-12-02T00:36:00+01:00",
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "show": "Klub 40",
+    "date": "2026-12-01",
+    "topic": "Profesní cesta zpěváka a nové tvůrčí výzvy po čtyřicítce",
+    "source": "https://www.mujrozhlas.cz/klub-40/david-kraus-po-ctyricitce-si-muzu-dovolit-i-neuspech",
+    "creditSource": "https://plus.rozhlas.cz/david-kraus-po-ctyricitce-si-muzu-dovolit-i-neuspech-9660052",
+    "guestCredits": [
+      {
+        "name": "David Kraus",
+        "capacity": "zpěvák a herec"
+      }
+    ],
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21440666,
+        "start": "2026-12-01T14:33:00+01:00",
+        "end": "2026-12-01T15:00:00+01:00",
+        "repeat": false
+      },
+      {
+        "id": 21440691,
+        "start": "2026-12-01T19:34:00+01:00",
+        "end": "2026-12-01T20:00:00+01:00",
+        "repeat": true
+      }
+    ]
+  }
+]
