@@ -106,6 +106,8 @@ class PublicVerificationTests(unittest.TestCase):
     def test_shared_news_editions_publish_distinct_guests_and_apply_institutional_scores(self):
         data = edition("observed", end=date(2026, 12, 4))
         by_slot = {
+            21440651: {"Věnek Bonuš", "Radek Motzke", "Vendula Kazlauskas"},
+            21440685: {"Jakub Eberle", "Jan Romportl", "Pavel Šturma"},
             21440764: {"Petr Musil", "Jiří Horecký", "Iva Čermák Přivřelová"},
             21440798: {"Ondřej Leinert", "Ondřej Jonáš", "Michal Smetana"},
             21440876: {"Mikuláš Minář", "Patrik Nacher", "Vilém Žák"},
@@ -123,6 +125,16 @@ class PublicVerificationTests(unittest.TestCase):
             self.assertEqual({(d["person"], d["axis"]) for d in decisions},
                              {(person, axis) for person in people for axis in ("economic", "cultural")})
             self.assertTrue(all(not d["slots"] and "premiereSlot" not in d for d in decisions))
+        lobbio = bundle["assessments"]["lobbio-cultural-2026-09-23"]
+        self.assertEqual((lobbio["subject"], lobbio["organization"], lobbio["score"]),
+                         ("lobbio", "Lobbio", 1))
+        applications = [d for d in bundle["decisions"] if d.get("assessment") == lobbio["id"]]
+        self.assertEqual([(d["recording"], d["person"], d["capacity"]) for d in applications],
+                         [(editions[21440651]["source"], "Věnek Bonuš", "institution")])
+        business = next(e for e in data["broadcasts"] if any(s["id"] == 21440645 for s in e["slots"]))
+        self.assertEqual([(s["id"], s["repeat"]) for s in business["slots"]],
+                         [(21440645, False), (21440695, True)])
+        self.assertNotIn("listedGuestCount", business)
         musil = {d["axis"]: d for d in bundle["decisions"] if d["person"] == "Petr Musil"
                  and d["recording"] == editions[21440764]["source"]}
         self.assertEqual((musil["economic"]["status"], musil["economic"]["organization"]),

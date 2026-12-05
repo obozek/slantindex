@@ -19,8 +19,8 @@ const rolesBySource: Record<string, EditionCredits> = {...editions, ...batchReco
 const roles = rolesBySource[Astro.props.source ?? ""];
 const credits = Astro.props.slot === undefined ? [] : guestsBySlot.get(Astro.props.slot) ?? [];
 const additionalGuests = roles?.additionalGuests ?? [];
-const sharedByline = roles?.presenter && roles.byline?.length === 1 &&
-  roles.byline[0] === roles.presenter &&
+const byline = roles?.byline?.length ? new Intl.ListFormat("cs").format(roles.byline) : undefined;
+const sharedByline = roles?.presenter && byline?.replace(/\s+/g, " ") === roles.presenter.replace(/\s+/g, " ") &&
   (roles.presenterSource ?? Astro.props.source) === (roles.bylineSource ?? Astro.props.source);
 const preparedAndSigned = roles?.preparedBy && roles.byline?.length === 1 &&
   roles.byline[0] === roles.preparedBy &&

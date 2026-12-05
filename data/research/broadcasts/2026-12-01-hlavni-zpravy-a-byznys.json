@@ -1,0 +1,86 @@
+[
+  {
+    "show": "Hlavní zprávy – rozhovory a komentáře",
+    "date": "2026-12-01",
+    "topic": "Výběr předsedy ÚOHS, stavební zákon a uzavření estonské hranice",
+    "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho",
+    "creditSource": "https://radiozurnal.rozhlas.cz/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho-soudu-uzavreni-9660279",
+    "organizations": [
+      "Lobbio"
+    ],
+    "guestCredits": [
+      {
+        "name": "Věnek Bonuš",
+        "capacity": "Právník a zástupce Lobbia"
+      },
+      {
+        "name": "Radek Motzke",
+        "capacity": "Advokát se zaměřením na stavební právo"
+      },
+      {
+        "name": "Vendula Kazlauskas",
+        "capacity": "Analytička a členka správní rady AMO"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21440651,
+        "start": "2026-12-01T12:10:00+01:00",
+        "end": "2026-12-01T12:30:00+01:00",
+        "repeat": false
+      }
+    ]
+  },
+  {
+    "show": "Hlavní zprávy – rozhovory a komentáře",
+    "date": "2026-12-01",
+    "topic": "Návštěva německého prezidenta, práva ukrajinských dětí a ochrana šifrovaných dat",
+    "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym",
+    "creditSource": "https://radiozurnal.rozhlas.cz/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym-ukrajinskym-detem-ai-a-9660383",
+    "organizations": [],
+    "guestCredits": [
+      {
+        "name": "Jakub Eberle",
+        "capacity": "Docent Institutu mezinárodních studií FSV UK"
+      },
+      {
+        "name": "Jan Romportl",
+        "capacity": "Konzultant v oblasti umělé inteligence"
+      },
+      {
+        "name": "Pavel Šturma",
+        "capacity": "Profesor mezinárodního práva na Právnické fakultě UK"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21440685,
+        "start": "2026-12-01T18:10:00+01:00",
+        "end": "2026-12-01T18:30:00+01:00",
+        "repeat": false
+      }
+    ]
+  },
+  {
+    "show": "Nic osobního, prostě byznys",
+    "date": "2026-12-01",
+    "topic": "Jensen Huang v čele Nvidie a žebříček technologických firem",
+    "source": "https://www.mujrozhlas.cz/nic-osobniho-proste-byznys/trumpovo-vitezstvi-i-zisky-z-boje-o-sefa-nvidie-cesky-prodejce-ryb-v",
+    "creditSource": "https://plus.rozhlas.cz/trumpovo-vitezstvi-i-zisky-z-boje-o-sefa-nvidie-a-cesky-prodejce-ryb-v-zebricku-9659906",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21440645,
+        "start": "2026-12-01T11:10:00+01:00",
+        "end": "2026-12-01T11:30:00+01:00",
+        "repeat": false
+      },
+      {
+        "id": 21440695,
+        "start": "2026-12-01T20:34:00+01:00",
+        "end": "2026-12-01T21:00:00+01:00",
+        "repeat": true
+      }
+    ]
+  }
+]

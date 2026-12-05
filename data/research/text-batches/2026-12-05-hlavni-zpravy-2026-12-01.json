@@ -1,0 +1,653 @@
+{
+  "date": "2026-12-05",
+  "guestProfiles": [
+    {
+      "id": "venek-bonus",
+      "name": "Věnek Bonuš",
+      "description": "Právník Lobbia věnující se reformě Úřadu pro ochranu hospodářské soutěže a transparentnosti veřejného rozhodování.",
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí.",
+        "url": "https://www.lobbio.cz/o-nas/",
+        "label": "Ověření totožnosti a profesní role"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-01",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Výběr předsedy ÚOHS a reforma jeho pravomocí",
+          "url": "https://radiozurnal.rozhlas.cz/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho-soudu-uzavreni-9660279",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho",
+          "institution": "lobbio",
+          "roleNote": "Pancíř se ptá na výhrady, které Lobbio vzneslo spolu s dalšími organizacemi. Bonuš odpovídá za organizaci. Petr Mlsna je tématem rozhovoru.",
+          "affiliationRole": "Právník a zástupce Lobbia",
+          "professionalSource": {
+            "label": "Profesní role v době vydání",
+            "url": "https://www.lobbio.cz/o-nas/"
+          },
+          "economic": "Bonuš za Lobbio navrhuje změnit rozhodování o veřejných zakázkách. Změna se týká přezkumu a rozložení pravomocí. Nedokládá směr celkové úrovně veřejných výdajů, zdanění nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Věnek Bonuš za Lobbio",
+            "date": "2026-12-01",
+            "quote": "přenesla na nějaký kolegiální orgán",
+            "locator": "Odpověď k pravomocem předsedy ÚOHS",
+            "url": "https://www.irozhlas.cz/zpravy-domov/sef-antimonopolniho-uradu-je-nejmocnejsi-urednik-v-cesku-mlsna-bojoval-proti_2612011505_ako"
+          },
+          "cultural": "Bonuš za Lobbio přímo hájí otevřený výběr šéfa ÚOHS. Společný návrh dokládá, že Lobbio chce přístup veřejnosti ke slyšení finalistů a veřejné odůvodnění volby. Na kulturní ose se k účasti vztahuje institucionální posudek Lobbia.",
+          "culturalEvidence": {
+            "author": "Věnek Bonuš za Lobbio",
+            "date": "2026-12-01",
+            "quote": "ať včas vypíše otevřené výběrové řízení",
+            "locator": "Oddíl Nový nejmocnější úředník?",
+            "url": "https://www.irozhlas.cz/zpravy-domov/sef-antimonopolniho-uradu-je-nejmocnejsi-urednik-v-cesku-mlsna-bojoval-proti_2612011505_ako"
+          }
+        }
+      ]
+    },
+    {
+      "id": "radek-motzke",
+      "name": "Radek Motzke",
+      "description": "Advokát zaměřený na stavební právo a územní plánování. Spolupracuje s kanceláří Doucha Šikola advokáti v projektu DŠ Project Build.",
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí.",
+        "url": "https://www.cak.cz/firma-detail/80ea1bb3-c5e3-ef11-b812-00155deecf2e",
+        "label": "Ověření totožnosti a profesní role"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-01",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Novela stavebního zákona u Ústavního soudu",
+          "url": "https://radiozurnal.rozhlas.cz/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho-soudu-uzavreni-9660279",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho",
+          "institution": "advokatni-kancelar-radek-motzke",
+          "roleNote": "ČRo Motzkeho uvádí ve spojení s Doucha Šikola advokáti. Komora vede samostatnou advokátní kancelář Radek Motzke a podklady DŠ Project Build dokládají spolupráci obou kanceláří. Zastupování některé z nich v tomto vydání doloženo není.",
+          "affiliationRole": "Advokát se zaměřením na stavební právo",
+          "professionalSource": {
+            "label": "Profesní role v době vydání",
+            "url": "https://www.cak.cz/firma-detail/80ea1bb3-c5e3-ef11-b812-00155deecf2e"
+          },
+          "otherAffiliation": {
+            "institution": "doucha-sikola-advokati",
+            "role": "Spolupráce v projektu DŠ Project Build"
+          },
+          "economic": "Otázka k novele stavebního zákona nedokládá, zda host mluvil i o daňovém nebo rozpočtovém dopadu. Přímá odpověď chybí.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-12-01",
+            "quote": "výhrady vůči novele stavebního zákonu",
+            "locator": "Anotace poledního vydání",
+            "url": "https://radiozurnal.rozhlas.cz/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho-soudu-uzavreni-9660279"
+          },
+          "cultural": "Podání k Ústavnímu soudu samo neříká, zda se host vyjádřil k právům účastníků řízení nebo k změně osobních svobod.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-12-01",
+            "quote": "se skupina senátorů obrací na Ústavní soud",
+            "locator": "Anotace poledního vydání",
+            "url": "https://radiozurnal.rozhlas.cz/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho-soudu-uzavreni-9660279"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vendula-kazlauskas",
+      "name": "Vendula Kazlauskas",
+      "description": "Analytička Asociace pro mezinárodní otázky se zaměřením na Pobaltí a evropskou politiku.",
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí.",
+        "url": "https://amo.cz/o-amo/spravni-rada",
+        "label": "Ověření totožnosti a profesní role"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-01",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Dopady uzavření estonsko-ruských hraničních přechodů",
+          "url": "https://radiozurnal.rozhlas.cz/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho-soudu-uzavreni-9660279",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho",
+          "institution": "amo",
+          "roleNote": "Rozhlas uvádí profesionální vazbu na AMO. Kazlauskas v rozhovoru vysvětluje dopady estonského rozhodnutí jako analytička. Text nedokládá stanovisko AMO k uzavření hranic.",
+          "affiliationRole": "Analytička a členka správní rady AMO",
+          "professionalSource": {
+            "label": "Profesní role v době vydání",
+            "url": "https://amo.cz/o-amo/spravni-rada"
+          },
+          "economic": "Kazlauskas popisuje dopady na hospodářství Narvy. Rozhovor nedokládá návrh měnit veřejné výdaje, daně nebo přerozdělování. Popis regionálního hospodářství patří mimo vymezenou ekonomickou osu.",
+          "economicEvidence": {
+            "author": "Vendula Kazlauskas",
+            "date": "2026-12-01",
+            "quote": "ekonomické dopady na region a jeho obyvatelé budou ještě větší",
+            "locator": "Odpověď k praktickým dopadům uzavření přechodů",
+            "url": "https://www.irozhlas.cz/zpravy-svet/kazlauskas-panuji-obavy-ze-ekonomicke-dopady-uzavreni-hranic-na-narvu-budou_2612011332_dci"
+          },
+          "cultural": "Kazlauskas popisuje omezení pohybu a dopad na rodinné vazby přes hranici. Text nedokládá, že by sama požadovala změnu konkrétního práva nebo hraničního režimu.",
+          "culturalEvidence": {
+            "author": "Vendula Kazlauskas",
+            "date": "2026-12-01",
+            "quote": "je tam celá řada rodinných vazeb",
+            "locator": "Odpověď k praktickým dopadům uzavření přechodů",
+            "url": "https://www.irozhlas.cz/zpravy-svet/kazlauskas-panuji-obavy-ze-ekonomicke-dopady-uzavreni-hranic-na-narvu-budou_2612011332_dci"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jakub-eberle",
+      "name": "Jakub Eberle",
+      "description": "Výzkumník zahraniční a bezpečnostní politiky Česka a Německa. Působí na Institutu mezinárodních studií FSV UK a v Pražském centru pro výzkum míru.",
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí.",
+        "url": "https://ims.fsv.cuni.cz/contacts/institute-members/13768930",
+        "label": "Ověření totožnosti a profesní role"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-01",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Návštěva německého prezidenta a podpora Ukrajiny",
+          "url": "https://radiozurnal.rozhlas.cz/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym-ukrajinskym-detem-ai-a-9660383",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym",
+          "institution": "fsv-uk",
+          "roleNote": "ČRo uvádí jeho pracoviště na FSV UK. Univerzitní profil dokládá také výzkumné centrum. Anotace neuvádí zastupování ani jedné instituce. Frank-Walter Steinmeier je předmětem rozhovoru.",
+          "affiliationRole": "Docent Institutu mezinárodních studií FSV UK",
+          "professionalSource": {
+            "label": "Profesní role v době vydání",
+            "url": "https://ims.fsv.cuni.cz/contacts/institute-members/13768930"
+          },
+          "workplace": "Katedra německých a rakouských studií, IMS FSV UK",
+          "otherAffiliation": {
+            "institution": "prazske-centrum-pro-vyzkum-miru",
+            "role": "Seniorní výzkumný pracovník"
+          },
+          "economic": "Anotace uvádí podporu Ukrajiny. Bez odpovědi nelze určit, zda Eberle mluvil také o veřejných výdajích nebo rozpočtových dopadech.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-12-01",
+            "quote": "o pozici obou zemí k podpoře pro Ukrajinu",
+            "locator": "Anotace odpoledního vydání",
+            "url": "https://radiozurnal.rozhlas.cz/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym-ukrajinskym-detem-ai-a-9660383"
+          },
+          "cultural": "Anotace nedokládá, zda Eberle hodnotil též otázky osobních práv nebo občanské účasti. Přímý doklad o rozsahu jeho vystoupení chybí.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-12-01",
+            "quote": "z pražských schůzek německého prezidenta",
+            "locator": "Anotace odpoledního vydání",
+            "url": "https://radiozurnal.rozhlas.cz/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym-ukrajinskym-detem-ai-a-9660383"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jan-romportl",
+      "name": "Jan Romportl",
+      "description": "Specialista a konzultant v oblasti umělé inteligence se zkušenostmi z výzkumu a vývoje.",
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí.",
+        "url": "https://romportl.com/about/",
+        "label": "Ověření totožnosti a profesní role"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-01",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Umělá inteligence a ochrana šifrovaných dat",
+          "url": "https://radiozurnal.rozhlas.cz/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym-ukrajinskym-detem-ai-a-9660383",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym",
+          "institution": null,
+          "roleNote": "Romportla ČRo označuje za konzultanta. Rozhovor neuvádí, že zastupoval konkrétní organizaci. Anthropic je předmětem rozhovoru.",
+          "affiliationRole": "Konzultant v oblasti umělé inteligence",
+          "professionalSource": {
+            "label": "Profesní role v době vydání",
+            "url": "https://romportl.com/about/"
+          },
+          "economic": "Romportl se věnuje technickým dopadům vývoje na ochranu dat. Příspěvek neřeší veřejný rozpočet, daně ani přerozdělování.",
+          "economicEvidence": {
+            "author": "Jan Romportl",
+            "date": "2026-12-01",
+            "quote": "Internet se musí na tento moment připravit.",
+            "locator": "Odpověď k připravenosti na vývoj šifrování",
+            "url": "https://www.irozhlas.cz/veda-technologie/technologie/sifrovana-data-se-podari-prolomit-v-jednotkach-let-internet-se-na-musi-pripravit_2612012109_dns"
+          },
+          "cultural": "Ochranu informací rozebírá jako technickou otázku. Vystoupení nenavrhuje měnit osobní práva, pravidla dohledu ani oprávnění k přístupu k datům.",
+          "culturalEvidence": {
+            "author": "Jan Romportl",
+            "date": "2026-12-01",
+            "quote": "z hlediska ochrany citlivých informací důležité vědět",
+            "locator": "Odpověď o ochraně citlivých informací",
+            "url": "https://www.irozhlas.cz/veda-technologie/technologie/sifrovana-data-se-podari-prolomit-v-jednotkach-let-internet-se-na-musi-pripravit_2612012109_dns"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pavel-sturma",
+      "name": "Pavel Šturma",
+      "description": "Profesor mezinárodního práva na Právnické fakultě Univerzity Karlovy. Zabývá se odpovědností států a mezinárodní ochranou lidských práv.",
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí.",
+        "url": "https://www.prf.cuni.cz/detail-cloveka/253/1404045287?order=rok&page=5&print=&search=&sort=asc",
+        "label": "Ověření totožnosti a profesní role"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-01",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Výrok Evropského soudu pro lidská práva k odvezení ukrajinských dětí",
+          "url": "https://radiozurnal.rozhlas.cz/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym-ukrajinskym-detem-ai-a-9660383",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym",
+          "institution": "pravnicka-fakulta-uk",
+          "roleNote": "ČRo uvádí Šturmovo pracoviště na Právnické fakultě UK. Anotace nedokládá vystoupení za fakultu, univerzitu ani za Evropský soud pro lidská práva.",
+          "affiliationRole": "Profesor mezinárodního práva na Právnické fakultě UK",
+          "professionalSource": {
+            "label": "Profesní role v době vydání",
+            "url": "https://www.prf.cuni.cz/detail-cloveka/253/1404045287?order=rok&page=5&print=&search=&sort=asc"
+          },
+          "workplace": "Katedra mezinárodního práva Právnické fakulty UK",
+          "economic": "Zdroj uvádí téma soudního výroku k odvezeným dětem, ale z odpovědi hosta není doloženo, zda se týkala také veřejných výdajů či odškodnění.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-12-01",
+            "quote": "váhu a jaký reálný dopad má výrok",
+            "locator": "Anotace odpoledního vydání",
+            "url": "https://radiozurnal.rozhlas.cz/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym-ukrajinskym-detem-ai-a-9660383"
+          },
+          "cultural": "Vysvětlení soudního výroku k odvezení dětí se dotýká ochrany práv. Anotace neobsahuje Šturmův vlastní návrh na změnu práva, proto se číselné skóre nepoužije.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-12-01",
+            "quote": "výrok Evropského soudu pro lidská práva k případům dětí",
+            "locator": "Anotace odpoledního vydání",
+            "url": "https://radiozurnal.rozhlas.cz/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym-ukrajinskym-detem-ai-a-9660383"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "advokatni-kancelar-radek-motzke",
+      "name": "Advokátní kancelář Radek Motzke s.r.o.",
+      "kind": "Advokátní kancelář",
+      "about": "https://www.cak.cz/firma-detail/80ea1bb3-c5e3-ef11-b812-00155deecf2e",
+      "description": "Advokátní kancelář Radka Motzkeho se zkušenostmi v bytovém developmentu a stavebním právu.",
+      "finding": "Kanceláře společně připravují DŠ Project Build, který se zabývá dopady novely stavebního zákona. ČRo jmenuje Radka Motzkeho jako hosta. Z vydání nelze určit, zda vystupoval za některého z partnerů projektu.",
+      "publication": "https://www.dsadvokati.cz/cz/blog/aktuality/117-tiskova-zprava-blizi-se-nejvetsi-zmena-v-povolovani-staveb-za-padesat-let-developeri-maji-uz-jen-nekolik-tydnu-na-zasadni-rozhodnuti",
+      "example": {
+        "date": "2026-12-01",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Přezkum novely stavebního zákona",
+        "url": "https://radiozurnal.rozhlas.cz/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho-soudu-uzavreni-9660279"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-01",
+          "reason": "Materiály projektu vysvětlují přechod na novou úpravu povolování. Nedokládají vlastní návrh kanceláře na změnu daní, výdajů či přerozdělování.",
+          "document": "DŠ Project Build – zveřejněné odborné semináře",
+          "url": "https://www.dsadvokati.cz/cz/webinare"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-01",
+          "reason": "Anotace identifikuje Motzkeho jako odborníka na stavební právo. Nedokládá, že předkládal stanovisko kanceláře k občanským právům či účasti veřejnosti ve stavebním řízení.",
+          "document": "ČRo – anotace a jmenný seznam vydání",
+          "url": "https://radiozurnal.rozhlas.cz/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho-soudu-uzavreni-9660279"
+        }
+      ]
+    },
+    {
+      "id": "doucha-sikola-advokati",
+      "name": "Doucha Šikola advokáti s.r.o.",
+      "kind": "Advokátní kancelář",
+      "about": "https://www.cak.cz/firma-detail/3ba306f5-5323-e711-80d5-00155d040b0c",
+      "description": "Advokátní kancelář zaměřená mimo jiné na energetiku a stavební právo.",
+      "finding": "Kanceláře společně připravují DŠ Project Build, který se zabývá dopady novely stavebního zákona. ČRo jmenuje Radka Motzkeho jako hosta. Z vydání nelze určit, zda vystupoval za některého z partnerů projektu.",
+      "publication": "https://www.dsadvokati.cz/cz/blog/aktuality/117-tiskova-zprava-blizi-se-nejvetsi-zmena-v-povolovani-staveb-za-padesat-let-developeri-maji-uz-jen-nekolik-tydnu-na-zasadni-rozhodnuti",
+      "example": {
+        "date": "2026-12-01",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Přezkum novely stavebního zákona",
+        "url": "https://radiozurnal.rozhlas.cz/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho-soudu-uzavreni-9660279"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-01",
+          "reason": "Materiály projektu vysvětlují přechod na novou úpravu povolování. Nedokládají vlastní návrh kanceláře na změnu daní, výdajů či přerozdělování.",
+          "document": "DŠ Project Build – zveřejněné odborné semináře",
+          "url": "https://www.dsadvokati.cz/cz/webinare"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-01",
+          "reason": "Anotace identifikuje Motzkeho jako odborníka na stavební právo. Nedokládá, že předkládal stanovisko kanceláře k občanským právům či účasti veřejnosti ve stavebním řízení.",
+          "document": "ČRo – anotace a jmenný seznam vydání",
+          "url": "https://radiozurnal.rozhlas.cz/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho-soudu-uzavreni-9660279"
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://radiozurnal.rozhlas.cz/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho-soudu-uzavreni-9660279": {
+      "presenter": "Tomáš Pancíř",
+      "presenterSource": "https://radiozurnal.rozhlas.cz/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho-soudu-uzavreni-9660279",
+      "byline": [
+        "Tomáš Pancíř"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho-soudu-uzavreni-9660279",
+      "guests": [
+        "Věnek Bonuš",
+        "Radek Motzke",
+        "Vendula Kazlauskas"
+      ],
+      "creditSource": "https://radiozurnal.rozhlas.cz/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho-soudu-uzavreni-9660279",
+      "simulcast": {
+        "station": "Radiožurnál",
+        "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/01/radiozurnal.json",
+        "slotId": 21458027,
+        "policy": "https://rada.rozhlas.cz/sites/default/files/documents/99e376b3a2b84d1c2fa0e51d8b74ad87.pdf#page=151"
+      }
+    },
+    "https://radiozurnal.rozhlas.cz/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym-ukrajinskym-detem-ai-a-9660383": {
+      "presenter": "Tomáš Pancíř",
+      "presenterSource": "https://radiozurnal.rozhlas.cz/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym-ukrajinskym-detem-ai-a-9660383",
+      "byline": [
+        "Tomáš Pancíř"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym-ukrajinskym-detem-ai-a-9660383",
+      "guests": [
+        "Jakub Eberle",
+        "Jan Romportl",
+        "Pavel Šturma"
+      ],
+      "creditSource": "https://radiozurnal.rozhlas.cz/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym-ukrajinskym-detem-ai-a-9660383",
+      "simulcast": {
+        "station": "Radiožurnál",
+        "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/01/radiozurnal.json",
+        "slotId": 21458072,
+        "policy": "https://rada.rozhlas.cz/sites/default/files/documents/99e376b3a2b84d1c2fa0e51d8b74ad87.pdf#page=151"
+      }
+    },
+    "https://plus.rozhlas.cz/trumpovo-vitezstvi-i-zisky-z-boje-o-sefa-nvidie-a-cesky-prodejce-ryb-v-zebricku-9659906": {
+      "presenter": "Jana Klímová a Petr Šimůnek",
+      "presenterSource": "https://www.mujrozhlas.cz/nic-osobniho-proste-byznys/trumpovo-vitezstvi-i-zisky-z-boje-o-sefa-nvidie-cesky-prodejce-ryb-v",
+      "byline": [
+        "Jana Klímová",
+        "Petr Šimůnek"
+      ],
+      "bylineSource": "https://www.mujrozhlas.cz/nic-osobniho-proste-byznys/trumpovo-vitezstvi-i-zisky-z-boje-o-sefa-nvidie-cesky-prodejce-ryb-v"
+    }
+  },
+  "assessments": [
+    {
+      "id": "lobbio-cultural-2026-09-23",
+      "subject": "lobbio",
+      "organization": "Lobbio",
+      "axis": "cultural",
+      "score": 1,
+      "since": "2026-09-23",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "1fc33c6",
+      "reviewedAt": "2026-12-05",
+      "reason": "Lobbio společně s dalšími organizacemi navrhuje veřejné slyšení finalistů na předsedu ÚOHS, zveřejnění koncepce a veřejné zdůvodnění volby. Tím výslovně rozšiřuje přístup veřejnosti ke kontrole rozhodnutí v jedné oblasti.",
+      "counterevidence": "Výzva se omezuje na výběr vedení jednoho úřadu. Z následných výhrad k termínu a složení komise ani z návrhu kolegiálního přezkumu nelze vyvodit širší rozšíření občanských práv nebo směr veřejných výdajů. Skóre patří organizaci Lobbio.",
+      "evidence": {
+        "author": "Lobbio, Česko, funguj!, Datlab Institut a Transparency International ČR",
+        "date": "2026-09-23",
+        "url": "https://www.transparency.cz/za-70-dni-hrozi-uohs-paralyza-bez-predsedy-nebude-mit-kdo-rozhodovat-o-strategickych-miliardovych-zakazkach/",
+        "quote": "zveřejněnou koncepcí budoucího fungování ÚOHS",
+        "locator": "Oddíl Výběr předsedy nemůže začít na poslední chvíli, body k veřejnému slyšení, koncepci a zdůvodnění výběru"
+      },
+      "evidenceHash": "a1e3e6805029d87c7bb5187348374b7bd24a635627f75d318a636bdf90336c0a"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho",
+      "date": "2026-12-01",
+      "person": "Věnek Bonuš",
+      "subject": "venek-bonus",
+      "capacity": "institution",
+      "organization": "Lobbio",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho-soudu-uzavreni-9660279",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/sef-antimonopolniho-uradu-je-nejmocnejsi-urednik-v-cesku-mlsna-bojoval-proti_2612011505_ako",
+      "quote": "přenesla na nějaký kolegiální orgán",
+      "reason": "Bonuš za Lobbio navrhuje změnit rozhodování o veřejných zakázkách. Změna se týká přezkumu a rozložení pravomocí. Nedokládá směr celkové úrovně veřejných výdajů, zdanění nebo přerozdělování.",
+      "author": "Věnek Bonuš za Lobbio",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "1fc33c6",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho",
+      "date": "2026-12-01",
+      "person": "Věnek Bonuš",
+      "subject": "venek-bonus",
+      "capacity": "institution",
+      "organization": "Lobbio",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "lobbio-cultural-2026-09-23",
+      "source": "https://radiozurnal.rozhlas.cz/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho-soudu-uzavreni-9660279",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/sef-antimonopolniho-uradu-je-nejmocnejsi-urednik-v-cesku-mlsna-bojoval-proti_2612011505_ako",
+      "quote": "ať včas vypíše otevřené výběrové řízení",
+      "reason": "Bonuš za Lobbio přímo hájí otevřený výběr šéfa ÚOHS. Společný návrh dokládá, že Lobbio chce přístup veřejnosti ke slyšení finalistů a veřejné odůvodnění volby. Na kulturní ose se k účasti vztahuje institucionální posudek Lobbia.",
+      "author": "Věnek Bonuš za Lobbio",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "1fc33c6",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho",
+      "date": "2026-12-01",
+      "person": "Radek Motzke",
+      "subject": "radek-motzke",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho-soudu-uzavreni-9660279",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho-soudu-uzavreni-9660279",
+      "quote": "výhrady vůči novele stavebního zákonu",
+      "reason": "Otázka k novele stavebního zákona nedokládá, zda host mluvil i o daňovém nebo rozpočtovém dopadu. Přímá odpověď chybí.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "1fc33c6",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho",
+      "date": "2026-12-01",
+      "person": "Radek Motzke",
+      "subject": "radek-motzke",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho-soudu-uzavreni-9660279",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho-soudu-uzavreni-9660279",
+      "quote": "se skupina senátorů obrací na Ústavní soud",
+      "reason": "Podání k Ústavnímu soudu samo neříká, zda se host vyjádřil k právům účastníků řízení nebo k změně osobních svobod.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "1fc33c6",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho",
+      "date": "2026-12-01",
+      "person": "Vendula Kazlauskas",
+      "subject": "vendula-kazlauskas",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho-soudu-uzavreni-9660279",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-svet/kazlauskas-panuji-obavy-ze-ekonomicke-dopady-uzavreni-hranic-na-narvu-budou_2612011332_dci",
+      "quote": "ekonomické dopady na region a jeho obyvatelé budou ještě větší",
+      "reason": "Kazlauskas popisuje dopady na hospodářství Narvy. Rozhovor nedokládá návrh měnit veřejné výdaje, daně nebo přerozdělování. Popis regionálního hospodářství patří mimo vymezenou ekonomickou osu.",
+      "author": "Vendula Kazlauskas",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "1fc33c6",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho",
+      "date": "2026-12-01",
+      "person": "Vendula Kazlauskas",
+      "subject": "vendula-kazlauskas",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho-soudu-uzavreni-9660279",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-svet/kazlauskas-panuji-obavy-ze-ekonomicke-dopady-uzavreni-hranic-na-narvu-budou_2612011332_dci",
+      "quote": "je tam celá řada rodinných vazeb",
+      "reason": "Kazlauskas popisuje omezení pohybu a dopad na rodinné vazby přes hranici. Text nedokládá, že by sama požadovala změnu konkrétního práva nebo hraničního režimu.",
+      "author": "Vendula Kazlauskas",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "1fc33c6",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym",
+      "date": "2026-12-01",
+      "person": "Jakub Eberle",
+      "subject": "jakub-eberle",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym-ukrajinskym-detem-ai-a-9660383",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym-ukrajinskym-detem-ai-a-9660383",
+      "quote": "o pozici obou zemí k podpoře pro Ukrajinu",
+      "reason": "Anotace uvádí podporu Ukrajiny. Bez odpovědi nelze určit, zda Eberle mluvil také o veřejných výdajích nebo rozpočtových dopadech.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "1fc33c6",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym",
+      "date": "2026-12-01",
+      "person": "Jakub Eberle",
+      "subject": "jakub-eberle",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym-ukrajinskym-detem-ai-a-9660383",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym-ukrajinskym-detem-ai-a-9660383",
+      "quote": "z pražských schůzek německého prezidenta",
+      "reason": "Anotace nedokládá, zda Eberle hodnotil též otázky osobních práv nebo občanské účasti. Přímý doklad o rozsahu jeho vystoupení chybí.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "1fc33c6",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym",
+      "date": "2026-12-01",
+      "person": "Jan Romportl",
+      "subject": "jan-romportl",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym-ukrajinskym-detem-ai-a-9660383",
+      "scopeSource": "https://www.irozhlas.cz/veda-technologie/technologie/sifrovana-data-se-podari-prolomit-v-jednotkach-let-internet-se-na-musi-pripravit_2612012109_dns",
+      "quote": "Internet se musí na tento moment připravit.",
+      "reason": "Romportl se věnuje technickým dopadům vývoje na ochranu dat. Příspěvek neřeší veřejný rozpočet, daně ani přerozdělování.",
+      "author": "Jan Romportl",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "1fc33c6",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym",
+      "date": "2026-12-01",
+      "person": "Jan Romportl",
+      "subject": "jan-romportl",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym-ukrajinskym-detem-ai-a-9660383",
+      "scopeSource": "https://www.irozhlas.cz/veda-technologie/technologie/sifrovana-data-se-podari-prolomit-v-jednotkach-let-internet-se-na-musi-pripravit_2612012109_dns",
+      "quote": "z hlediska ochrany citlivých informací důležité vědět",
+      "reason": "Ochranu informací rozebírá jako technickou otázku. Vystoupení nenavrhuje měnit osobní práva, pravidla dohledu ani oprávnění k přístupu k datům.",
+      "author": "Jan Romportl",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "1fc33c6",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym",
+      "date": "2026-12-01",
+      "person": "Pavel Šturma",
+      "subject": "pavel-sturma",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym-ukrajinskym-detem-ai-a-9660383",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym-ukrajinskym-detem-ai-a-9660383",
+      "quote": "váhu a jaký reálný dopad má výrok",
+      "reason": "Zdroj uvádí téma soudního výroku k odvezeným dětem, ale z odpovědi hosta není doloženo, zda se týkala také veřejných výdajů či odškodnění.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "1fc33c6",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym",
+      "date": "2026-12-01",
+      "person": "Pavel Šturma",
+      "subject": "pavel-sturma",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym-ukrajinskym-detem-ai-a-9660383",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/steinmeier-na-navsteve-prahy-evropsky-soud-ke-zmizelym-ukrajinskym-detem-ai-a-9660383",
+      "quote": "výrok Evropského soudu pro lidská práva k případům dětí",
+      "reason": "Vysvětlení soudního výroku k odvezení dětí se dotýká ochrany práv. Anotace neobsahuje Šturmův vlastní návrh na změnu práva, proto se číselné skóre nepoužije.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-05",
+      "ruleVersion": "1fc33c6",
+      "origin": "automated"
+    }
+  ]
+}
