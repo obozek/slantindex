@@ -32,6 +32,47 @@ def edition(mode, pack=None, end=LAST):
 
 
 class PublicVerificationTests(unittest.TestCase):
+    def test_july_replay_distinguishes_edition_source_from_council_score_evidence(self):
+        data = edition("observed", end=date(2026, 7, 31))
+        bundle = data["textReviews"]
+        row, = [row for row in bundle["decisions"] if row["person"] == "Tomáš Kašparovský"
+                and row["date"] == "2026-06-18" and row["axis"] == "cultural"]
+        episode = next(ep for ep in data["broadcasts"] if ep["source"] == row["recording"])
+        review = bundle["assessments"][row["assessment"]]
+        self.assertEqual(row["source"], episode["creditSource"])
+        self.assertTrue(review["evidence"]["url"].startswith("https://radavs.cz/"))
+        self.assertNotEqual(review["evidence"]["url"], row["source"])
+        self.assertEqual((row["revision"], row["status"], row["slots"]), (2, "relevant", []))
+        self.assertEqual((review["subject"], review["score"]), ("rada-vysokych-skol", 0))
+        self.assertEqual(sum(slot["repeat"] for slot in episode["slots"]), 3)
+        self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
+        row["source"] = review["evidence"]["url"]
+        with self.assertRaisesRegex(ValueError, "text review source"):
+            verify(data)
+
+    def test_august_replay_keeps_distinct_scope_evidence_and_unscored_relevance(self):
+        data = edition("observed", end=date(2026, 8, 31))
+        bundle = data["textReviews"]
+        episode = next(ep for ep in data["broadcasts"] if ep.get("creditSource", "").endswith("-9637454"))
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]],
+                         [(21200119, False), (21200226, True), (21200258, True), (21200277, True)])
+        rows = [row for row in bundle["decisions"] if row["recording"] == episode["source"]]
+        self.assertEqual(len(rows), 6)
+        self.assertTrue(all(row["source"] == episode["creditSource"] and not row["slots"] for row in rows))
+        economic, = [row for row in rows if (row["person"], row["axis"]) == ("Dušan Uhlík", "economic")]
+        self.assertEqual((economic["revision"], economic["status"], economic["assessment"]), (2, "relevant", None))
+        self.assertTrue(economic["scopeSource"].endswith("_2608221852_elev"))
+        history, = economic["corrections"]
+        self.assertEqual((history["fromStatus"], history["toStatus"], history["source"]),
+                         ("excluded", "relevant", economic["scopeSource"]))
+        self.assertTrue(all(row["organization"] is None for row in rows if row["capacity"] == "independent"))
+        self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
+        with closing(sqlite3.connect(":memory:")) as db:
+            populate(db, data)
+            saved, = db.execute("SELECT document FROM reviewed_appearance WHERE recording = ? AND person = ? AND axis = ?",
+                                (episode["source"], "Dušan Uhlík", "economic")).fetchone()
+            self.assertEqual(json.loads(saved), economic)
+
     @classmethod
     def setUpClass(cls):
         cls.observed = edition("observed")
