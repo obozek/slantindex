@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-06",
+  "credits": {
+    "https://plus.rozhlas.cz/poslechnete-si-vsechny-sobotni-komentare-s-petrem-schwarzem-9661182": {
+      "presenter": "Petr Schwarz",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/05/plus.json",
+      "byline": [
+        "Petr Schwarz"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/poslechnete-si-vsechny-sobotni-komentare-s-petrem-schwarzem-9661182",
+      "commentaryAuthors": [
+        {
+          "name": "Jiří Leschtina",
+          "source": "https://plus.rozhlas.cz/jiri-leschtina-zprava-o-unaseni-deti-odhaluje-kreml-ve-vsi-zrudnosti-9661186"
+        },
+        {
+          "name": "Tereza Němečková",
+          "source": "https://plus.rozhlas.cz/tereza-nemeckova-trumpuv-mir-v-kongu-rok-pote-9661236"
+        },
+        {
+          "name": "Karel Hvížďala",
+          "source": "https://plus.rozhlas.cz/karel-hvizdala-humor-ve-verejnopravni-televizi-9661246"
+        },
+        {
+          "name": "Julie Hrstková",
+          "source": "https://plus.rozhlas.cz/julie-hrstkova-mzdy-a-platy-ceka-rust-v-ramci-evropy-se-ale-prijem-ceskych-9659972"
+        },
+        {
+          "name": "Petr Holub",
+          "source": "https://plus.rozhlas.cz/petr-holub-davka-pokusnych-kraliku-9660412"
+        },
+        {
+          "name": "Lukáš Jelínek",
+          "source": "https://plus.rozhlas.cz/lukas-jelinek-slib-ze-nam-nebudou-vladnout-nemehla-babisovi-nevysel-9660108"
+        }
+      ]
+    },
+    "https://plus.rozhlas.cz/jak-kim-cong-un-balancuje-mezi-moskvou-a-pekingem-9661032": {
+      "preparedBy": "Ondřej Čížek",
+      "preparedBySource": "https://plus.rozhlas.cz/jak-kim-cong-un-balancuje-mezi-moskvou-a-pekingem-9661032",
+      "byline": [
+        "Ondřej Čížek"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/jak-kim-cong-un-balancuje-mezi-moskvou-a-pekingem-9661032"
+    },
+    "https://www.mujrozhlas.cz/rapi/view/episode/70977bb2-3eae-384e-860f-aa098507ed5a": {
+      "preparedBy": "Tereza Chlubná",
+      "preparedBySource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/05/plus.json"
+    }
+  }
+}
