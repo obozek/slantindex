@@ -222,6 +222,28 @@ class PublicVerificationTests(unittest.TestCase):
                                     and row["person"] == "Pavel Hnát" and not row["slots"] for row in claims))
         self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
 
+    def test_school_choice_assessment_and_labour_law_participation_keep_distinct_owners(self):
+        data = edition("observed", end=date(2026, 12, 5))
+        bundle = data["textReviews"]
+        paq_id = "paq-research-cultural-2026-09-24"
+        paq = bundle["assessments"][paq_id]
+        self.assertEqual((paq["subject"], paq["organization"], paq["axis"], paq["score"], paq["since"]),
+                         ("paq-research", "PAQ Research", "cultural", 1, "2026-09-24"))
+        self.assertFalse(any(row.get("assessment") == paq_id for row in bundle["decisions"]))
+        episode = next(ep for ep in data["broadcasts"] if ep.get("creditSource", "").endswith("-9658331"))
+        self.assertEqual((episode["listedGuestCount"], episode["organizations"]), (1, []))
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]],
+                         [(21383619, False), (21383669, True), (21384127, True), (21384172, True)])
+        decisions = [row for row in bundle["decisions"] if row["recording"] == episode["source"]]
+        self.assertCountEqual(
+            [(d["person"], d["axis"], d["status"], d["assessment"], d["organization"], d["slots"]) for d in decisions],
+            [("Petr Bezouška", axis, "relevant", None, None, []) for axis in ("economic", "cultural")])
+        lobbio = next(row for row in bundle["decisions"] if row["person"] == "Věnek Bonuš" and row["axis"] == "economic")
+        self.assertEqual((lobbio["revision"], lobbio["assessment"]), (2, "lobbio-economic-insufficient-2026-04"))
+        review = bundle["assessments"][lobbio["assessment"]]
+        self.assertEqual((review["subject"], review["status"], review["score"]), ("lobbio", "insufficient", None))
+        self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
+
     def test_radiokniha_uses_broadcast_day_for_editions_published_after_midnight(self):
         data = edition("observed", end=date(2026, 12, 5))
         episodes = {slot["id"]: ep for ep in data["broadcasts"] for slot in ep["slots"]}

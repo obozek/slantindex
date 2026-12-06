@@ -68,6 +68,22 @@
     "about": "https://www.paqresearch.cz/",
     "finding": "Společně s Centrem veřejných financí a IDEA navrhuje snížit zdanění práce a zvýšit výběr z majetku a spotřeby. Vůči roku 2024 vyčíslili autoři čistý přírůstek na 73 miliard Kč.",
     "publication": "https://chytrejsidane.cz/Studie_Chytrejsi_dane.pdf#page=51",
+    "axisNotes": [
+      {
+        "axis": "cultural",
+        "date": "2024-02-14",
+        "reason": "PAQ v dřívějším doporučení navrhla upravit přijímací a maturitní zkoušky, aby nedostatečná znalost češtiny méně omezovala přístup ukrajinských žáků ke střednímu vzdělání. Doporučení se týká téže oblasti jako pozdější návrh na více přihlášek.",
+        "document": "PAQ Research – Doporučení pro integraci uprchlíků, oddíl Vzdělávání, bod 8",
+        "url": "https://www.paqresearch.cz/content/files/2024/02/PAQ_Hlas_Ukrajincu_Dva_roky_pote.pdf#page=11"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-11-18",
+        "reason": "Daniel Prokop popsal přínos více přihlášek v pořadu Život k nezaplacení. Textová karta je od Radiožurnálu. Pro toto vydání chybí doklad o termínu na ČRo Plus.",
+        "document": "Radiožurnál – rozhovor o reformě přijímaček",
+        "url": "https://radiozurnal.rozhlas.cz/prijimacky-bez-taktizovani-pet-skol-zvysi-sanci-dostat-se-tam-kam-zaci-chteji-9657242"
+      }
+    ],
     "example": {
       "date": "2026-11-18",
       "show": "Ranní Plus",

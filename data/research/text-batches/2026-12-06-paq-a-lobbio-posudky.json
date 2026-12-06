@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-06",
+  "assessments": [
+    {
+      "id": "paq-research-cultural-2026-09-24",
+      "subject": "paq-research",
+      "organization": "PAQ Research",
+      "axis": "cultural",
+      "score": 1,
+      "since": "2026-09-24",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "623fdcb",
+      "reviewedAt": "2026-12-06",
+      "reason": "PAQ Research doporučuje zvýšit povolený počet přihlášek na střední školy ze tří na nejméně pět a předřadit testy výběru školy. Tím by uchazeči získali širší možnost volby v jedné oblasti. Návrh podporuje kulturní skóre +1 pro instituci.",
+      "counterevidence": "Návrh zachovává přijímací kritéria a kapacity žádaných oborů sám nezvyšuje. Autoři navíc odmítají větší váhu školních kol, aby výsledky známé předem pomohly při výběru. Starší doporučení PAQ o jazykových překážkách se týká téže oblasti vzdělávání. Listopadový rozhovor o reformě je doložen na Radiožurnálu. Posudek nepřidělujeme Danielu Prokopovi ani termínu na ČRo Plus.",
+      "evidence": {
+        "author": "Jan Zeman a Samuel Šmíd, PAQ Research",
+        "date": "2026-09-24",
+        "url": "https://www.paqresearch.cz/post/jpz-zmeny/",
+        "quote": "Zvýšení počtu přihlášek ze tří na pět nebo více je nezbytná úprava",
+        "locator": "Zvýšení počtu přihlášek, Výhody nového řešení"
+      },
+      "evidenceHash": "954419a81dc572e5511eab43081ef9aed2acff0f804cbbd282b38ba89f6f18d3"
+    },
+    {
+      "id": "lobbio-economic-insufficient-2026-04",
+      "subject": "lobbio",
+      "organization": "Lobbio",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-04-30",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "623fdcb",
+      "reviewedAt": "2026-12-06",
+      "reason": "Lobbio navrhuje zrychlit přezkum zakázek jednoinstančním řízením a kolegiálním rozhodováním. Doporučení mění rozhodovací pravomoci a postup při nakládání s veřejnými penězi. Nedokládá směr změny celkových daní, veřejných výdajů nebo přerozdělování.",
+      "counterevidence": "Lobbio podporuje některé změny soudních poplatků a kaucí při přezkumu. Výroční zpráva za rok 2025 k tomu uvádí rychlejší investice a vyšší odolnost proti korupci. Jde o dílčí opatření a cíle, z nichž nelze odvodit celkovou změnu daní ani výdajů.",
+      "evidence": {
+        "author": "Lobbio",
+        "date": "2026-04-30",
+        "url": "https://www.lobbio.cz/nove-pravomoci-uohs-potrebuji-silnejsi-pojistky-proti-zneuziti/",
+        "quote": "přezkumu veřejných zakázek založenou na jednoinstančním rozhodování",
+        "locator": "Plná apelace by dál posílila předsedu ÚOHS, návrh Lobbia na konci oddílu"
+      },
+      "evidenceHash": "14d66eeb95ad5f22947fbaca4a3900735ab942b325c7e356ce141ba0674f5d5d"
+    }
+  ]
+}

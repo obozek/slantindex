@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-06",
+  "guestProfiles": [
+    {
+      "id": "petr-bezouska",
+      "name": "Petr Bezouška",
+      "description": "Právník zaměřený na soukromé a pracovní právo. Působí na Právnické fakultě Univerzity Palackého v Olomouci.",
+      "portraitNote": {
+        "text": "Fotografie Kateřiny Cibulkové je na stránce ČRo. Oprávnění k převzetí se nepodařilo doložit.",
+        "label": "Portrét na webu ČRo Plus",
+        "url": "https://plus.rozhlas.cz/zamestnanec-nebo-osvc-skaceme-do-toho-po-hlave-a-nevime-ani-kam-varuje-pravnik-9658331"
+      },
+      "appearances": [
+        {
+          "date": "2026-11-24",
+          "show": "Peníze a vliv",
+          "topic": "Definice závislé práce v zákoníku práce",
+          "url": "https://plus.rozhlas.cz/zamestnanec-nebo-osvc-skaceme-do-toho-po-hlave-a-nevime-ani-kam-varuje-pravnik-9658331",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/55164918-248b-3061-bad5-8bc1e424a71a",
+          "institution": "katedra-soukromeho-prava-pf-up",
+          "workplace": "Katedra soukromého práva a civilního procesu PF UP",
+          "professionalSource": {
+            "label": "Právnická fakulta UP – odborný asistent katedry",
+            "url": "https://www.pf.upol.cz/nc/kontakty/vizitka/empid/80000899/"
+          },
+          "roleNote": "ČRo uvádí jako hosta Bezoušku a jako moderátorku Janu Klímovou. Akademické pracoviště i spolupráci s PRK Partners dokládají profesní profily. ČRo mu v tomto rozhovoru nepřipisuje zastupování žádného z těchto pracovišť. PAQ Research je v textu zdrojem srovnávacího odhadu. Odbory, zaměstnavatelé a další experti jsou citováni v článku.",
+          "economic": "Rozhovor se týká návrhu, který mění hranici mezi zaměstnáním a prací na IČO a může ovlivnit daňové a pojistné odvody. Bezouška upozorňuje na nejisté dopady. Číselný odhad rozpočtového dopadu v článku patří Filipu Pertoldovi. Bezouškův výrok nedokládá vlastní návrh na změnu celkového zdanění nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Petr Bezouška",
+            "date": "2026-11-24",
+            "url": "https://www.irozhlas.cz/ekonomika/zamestnanec-nebo-osvc-skaceme-do-toho-po-hlave-a-nevime-ani-kam-varuje-pravnik_2611240900_jaf",
+            "quote": "vůbec nevíme, do čeho skáčeme",
+            "locator": "Úvod, vyjádření k dopadům změny"
+          },
+          "cultural": "Bezouška hájí pružnější pracovní vztahy v rámci zákoníku práce a zpochybňuje návrh, podle něhož by nesplnění jediného znaku umožnilo obejít celý zákoník. Jde o konkrétní pravidlo ochrany zaměstnanců. Z citovaných odpovědí nelze spolehlivě stanovit jeho číselné zařazení na kulturní ose.",
+          "culturalEvidence": {
+            "author": "Petr Bezouška",
+            "date": "2026-11-24",
+            "url": "https://www.irozhlas.cz/ekonomika/zamestnanec-nebo-osvc-skaceme-do-toho-po-hlave-a-nevime-ani-kam-varuje-pravnik_2611240900_jaf",
+            "quote": "když řekneme, že na vás se ten zákoník vůbec nepoužije",
+            "locator": "Flexibilnější zákoník, poslední odpověď"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "katedra-soukromeho-prava-pf-up",
+      "name": "Katedra soukromého práva a civilního procesu PF UP",
+      "kind": "Katedra Právnické fakulty Univerzity Palackého",
+      "description": "Pracoviště olomoucké právnické fakulty se zaměřením na soukromé právo a civilní proces.",
+      "about": "https://www.pf.upol.cz/katedry-ustavy-a-instituty/katedry/katedra-soukromeho-prava-a-civilniho-procesu/",
+      "publication": "https://www.pf.upol.cz/nc/kontakty/vizitka/empid/80000899/",
+      "finding": "Fakultní vizitka uvádí Bezoušku jako odborného asistenta této katedry. V pořadu byl uveden jako právník.",
+      "example": {
+        "date": "2026-11-24",
+        "show": "Peníze a vliv",
+        "topic": "Definice závislé práce v zákoníku práce",
+        "url": "https://plus.rozhlas.cz/zamestnanec-nebo-osvc-skaceme-do-toho-po-hlave-a-nevime-ani-kam-varuje-pravnik-9658331"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-24",
+          "reason": "Z textu vystoupení nelze doložit stanovisko tohoto pracoviště k daňovým a pojistným dopadům připravované novely.",
+          "document": "ČRo Plus – vydání a role hosta",
+          "url": "https://plus.rozhlas.cz/zamestnanec-nebo-osvc-skaceme-do-toho-po-hlave-a-nevime-ani-kam-varuje-pravnik-9658331"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-24",
+          "reason": "Výklad ochrany zaměstnanců ČRo připisuje právníkovi. Stanovisko pracoviště k rozšíření či omezení této ochrany v dokladech chybí.",
+          "document": "iROZHLAS – Flexibilnější zákoník",
+          "url": "https://www.irozhlas.cz/ekonomika/zamestnanec-nebo-osvc-skaceme-do-toho-po-hlave-a-nevime-ani-kam-varuje-pravnik_2611240900_jaf"
+        }
+      ]
+    },
+    {
+      "id": "prk-partners",
+      "name": "PRK Partners",
+      "kind": "Advokátní kancelář",
+      "description": "Advokátní kancelář poskytující poradenství mimo jiné v oblasti pracovního práva a řešení sporů.",
+      "about": "https://www.prkpartners.com/cs",
+      "publication": "https://www.prkpartners.com/cs/nas-tym/petr-bezouska",
+      "finding": "Profesní profil kanceláře uvádí, že Bezouška v ní působí od roku 2011 jako Of Counsel. V pořadu byl uveden jako právník.",
+      "example": {
+        "date": "2026-11-24",
+        "show": "Peníze a vliv",
+        "topic": "Definice závislé práce v zákoníku práce",
+        "url": "https://plus.rozhlas.cz/zamestnanec-nebo-osvc-skaceme-do-toho-po-hlave-a-nevime-ani-kam-varuje-pravnik-9658331"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-24",
+          "reason": "Z textu vystoupení nelze doložit stanovisko tohoto pracoviště k daňovým a pojistným dopadům připravované novely.",
+          "document": "ČRo Plus – vydání a role hosta",
+          "url": "https://plus.rozhlas.cz/zamestnanec-nebo-osvc-skaceme-do-toho-po-hlave-a-nevime-ani-kam-varuje-pravnik-9658331"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-24",
+          "reason": "Výklad ochrany zaměstnanců ČRo připisuje právníkovi. Stanovisko pracoviště k rozšíření či omezení této ochrany v dokladech chybí.",
+          "document": "iROZHLAS – Flexibilnější zákoník",
+          "url": "https://www.irozhlas.cz/ekonomika/zamestnanec-nebo-osvc-skaceme-do-toho-po-hlave-a-nevime-ani-kam-varuje-pravnik_2611240900_jaf"
+        }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "petr-bezouska",
+      "institution": "prk-partners",
+      "role": "Of Counsel od roku 2011",
+      "checked": "2026-12-06",
+      "source": "https://www.prkpartners.com/cs/nas-tym/petr-bezouska",
+      "label": "PRK Partners – profesní profil"
+    }
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/zamestnanec-nebo-osvc-skaceme-do-toho-po-hlave-a-nevime-ani-kam-varuje-pravnik-9658331": {
+      "presenter": "Jana Klímová",
+      "presenterSource": "https://plus.rozhlas.cz/zamestnanec-nebo-osvc-skaceme-do-toho-po-hlave-a-nevime-ani-kam-varuje-pravnik-9658331",
+      "byline": [
+        "Jana Klímová"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/zamestnanec-nebo-osvc-skaceme-do-toho-po-hlave-a-nevime-ani-kam-varuje-pravnik-9658331"
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/55164918-248b-3061-bad5-8bc1e424a71a",
+      "date": "2026-11-24",
+      "person": "Petr Bezouška",
+      "subject": "petr-bezouska",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/zamestnanec-nebo-osvc-skaceme-do-toho-po-hlave-a-nevime-ani-kam-varuje-pravnik-9658331",
+      "scopeSource": "https://www.irozhlas.cz/ekonomika/zamestnanec-nebo-osvc-skaceme-do-toho-po-hlave-a-nevime-ani-kam-varuje-pravnik_2611240900_jaf",
+      "quote": "vůbec nevíme, do čeho skáčeme",
+      "reason": "Rozhovor se týká návrhu, který mění hranici mezi zaměstnáním a prací na IČO a může ovlivnit daňové a pojistné odvody. Bezouška upozorňuje na nejisté dopady. Číselný odhad rozpočtového dopadu v článku patří Filipu Pertoldovi. Bezouškův výrok nedokládá vlastní návrh na změnu celkového zdanění nebo přerozdělování.",
+      "author": "Petr Bezouška",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "623fdcb",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/55164918-248b-3061-bad5-8bc1e424a71a",
+      "date": "2026-11-24",
+      "person": "Petr Bezouška",
+      "subject": "petr-bezouska",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/zamestnanec-nebo-osvc-skaceme-do-toho-po-hlave-a-nevime-ani-kam-varuje-pravnik-9658331",
+      "scopeSource": "https://www.irozhlas.cz/ekonomika/zamestnanec-nebo-osvc-skaceme-do-toho-po-hlave-a-nevime-ani-kam-varuje-pravnik_2611240900_jaf",
+      "quote": "když řekneme, že na vás se ten zákoník vůbec nepoužije",
+      "reason": "Bezouška hájí pružnější pracovní vztahy v rámci zákoníku práce a zpochybňuje návrh, podle něhož by nesplnění jediného znaku umožnilo obejít celý zákoník. Jde o konkrétní pravidlo ochrany zaměstnanců. Z citovaných odpovědí nelze spolehlivě stanovit jeho číselné zařazení na kulturní ose.",
+      "author": "Petr Bezouška",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "623fdcb",
+      "origin": "automated"
+    }
+  ]
+}
