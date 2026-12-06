@@ -5,7 +5,10 @@ import {anchor, organizations} from "./broadcasts";
 
 export const photos: Record<string, {source:string; credit:string; license:string}> = pictures;
 const namedRelease = Object.keys(data.records.entity).length > 0;
-export const guests = data.mode === "observed" && !namedRelease
+// DESIGN.md: publish a named listing only with a working contact for corrections or removal.
+export const correctionContact = Boolean(import.meta.env.PUBLIC_CORRECTIONS_EMAIL)
+  || import.meta.env.PUBLIC_CORRECTIONS_ENABLED === "true";
+export const guests = data.mode === "observed" && !namedRelease && correctionContact
   ? guestProfiles.map(guest => ({...guest, appearances: guest.appearances.filter(
       appearance => data.first <= appearance.date && appearance.date <= data.last
     )})).filter(guest => guest.appearances.length > 0)
