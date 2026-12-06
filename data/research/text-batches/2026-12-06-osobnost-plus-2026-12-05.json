@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-06",
+  "guestProfiles": [
+    {
+      "id": "petra-hrebickova",
+      "name": "Petra Hřebíčková",
+      "description": "Divadelní a filmová herečka. V minisérii Hec z roku 2026 ztvárnila kriminalistku Alenu Kočí.",
+      "appearances": [
+        {
+          "date": "2026-12-05",
+          "show": "Osobnost Plus",
+          "topic": "Herecká práce na minisérii Hec a návrat k natáčení",
+          "url": "https://plus.rozhlas.cz/hrebickova-o-roli-v-serialu-hec-alena-je-mnohem-silnejsi-nez-ja-nemohla-jsem-se-9660955",
+          "roleNote": "Hřebíčková vystoupila jako herečka a hovořila o své práci. Česká televize v dobovém presskitu potvrzuje její roli v minisérii. Je uvedena jako vysílatel seriálu. Zastupování České televize v rozhovoru doloženo není.",
+          "professionalSource": {
+            "label": "Česká televize – obsazení minisérie Hec, 5. října 2026",
+            "url": "https://www.ceskatelevize.cz/vse-o-ct/pro-media/presskit-hec/"
+          },
+          "economic": "Příspěvek je rozhovor o přípravě role, natáčení a herecké kariéře. Doložená témata se netýkají daní, veřejných výdajů ani přerozdělování.",
+          "economicEvidence": {
+            "author": "Světlana Witowská a esta (ČRo)",
+            "date": "2026-12-05",
+            "locator": "Text rozhovoru u popisu práce na roli",
+            "quote": "sžívání s postavou",
+            "url": "https://plus.rozhlas.cz/hrebickova-o-roli-v-serialu-hec-alena-je-mnohem-silnejsi-nez-ja-nemohla-jsem-se-9660955"
+          },
+          "cultural": "Rozhovor probírá fiktivní postavu, křivdy v příběhu a osobní zkušenost s návratem k herectví po mateřské. ČRo tato témata podává jako tvůrčí a osobní zkušenost, bez návrhu ke změně osobních práv nebo závazných společenských pravidel.",
+          "culturalEvidence": {
+            "author": "Světlana Witowská a esta (ČRo)",
+            "date": "2026-12-05",
+            "locator": "Odstavec o tématech minisérie a navazující část o herecké práci",
+            "quote": "vinu, křivdy a křehkost mezilidských vztahů",
+            "url": "https://plus.rozhlas.cz/hrebickova-o-roli-v-serialu-hec-alena-je-mnohem-silnejsi-nez-ja-nemohla-jsem-se-9660955"
+          }
+        }
+      ]
+    }
+  ],
+  "images": {
+    "petra-hrebickova": {
+      "source": "https://commons.wikimedia.org/wiki/File:Petra_H%C5%99eb%C3%AD%C4%8Dkov%C3%A1_2014.JPG",
+      "credit": "David Sedlecký, 15. listopadu 2014 (náhled Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "image": "/profily/petra-hrebickova.jpg",
+      "original": true,
+      "retrievalSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Petra_H%C5%99eb%C3%AD%C4%8Dkov%C3%A1_2014.JPG/500px-Petra_H%C5%99eb%C3%AD%C4%8Dkov%C3%A1_2014.JPG",
+      "alt": "Petra Hřebíčková v roce 2014"
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://plus.rozhlas.cz/hrebickova-o-roli-v-serialu-hec-alena-je-mnohem-silnejsi-nez-ja-nemohla-jsem-se-9660955",
+      "date": "2026-12-05",
+      "person": "Petra Hřebíčková",
+      "subject": "petra-hrebickova",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/hrebickova-o-roli-v-serialu-hec-alena-je-mnohem-silnejsi-nez-ja-nemohla-jsem-se-9660955",
+      "scopeSource": "https://plus.rozhlas.cz/hrebickova-o-roli-v-serialu-hec-alena-je-mnohem-silnejsi-nez-ja-nemohla-jsem-se-9660955",
+      "quote": "sžívání s postavou",
+      "reason": "Příspěvek je rozhovor o přípravě role, natáčení a herecké kariéře. Doložená témata se netýkají daní, veřejných výdajů ani přerozdělování.",
+      "author": "Světlana Witowská a esta (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "2fe45c5",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/hrebickova-o-roli-v-serialu-hec-alena-je-mnohem-silnejsi-nez-ja-nemohla-jsem-se-9660955",
+      "date": "2026-12-05",
+      "person": "Petra Hřebíčková",
+      "subject": "petra-hrebickova",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/hrebickova-o-roli-v-serialu-hec-alena-je-mnohem-silnejsi-nez-ja-nemohla-jsem-se-9660955",
+      "scopeSource": "https://plus.rozhlas.cz/hrebickova-o-roli-v-serialu-hec-alena-je-mnohem-silnejsi-nez-ja-nemohla-jsem-se-9660955",
+      "quote": "vinu, křivdy a křehkost mezilidských vztahů",
+      "reason": "Rozhovor probírá fiktivní postavu, křivdy v příběhu a osobní zkušenost s návratem k herectví po mateřské. ČRo tato témata podává jako tvůrčí a osobní zkušenost, bez návrhu ke změně osobních práv nebo závazných společenských pravidel.",
+      "author": "Světlana Witowská a esta (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "2fe45c5",
+      "origin": "automated"
+    }
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/hrebickova-o-roli-v-serialu-hec-alena-je-mnohem-silnejsi-nez-ja-nemohla-jsem-se-9660955": {
+      "presenter": "Světlana Witowská",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/05/plus.json",
+      "byline": [
+        "Světlana Witowská",
+        "esta"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/hrebickova-o-roli-v-serialu-hec-alena-je-mnohem-silnejsi-nez-ja-nemohla-jsem-se-9660955"
+    }
+  }
+}

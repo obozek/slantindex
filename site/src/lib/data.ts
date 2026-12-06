@@ -28,7 +28,7 @@ type Records = {
 type InstitutionProfile = {logoRules?:string; axisNotes?:{axis:Axis; reason:string; date:string; document:string; url:string}[]; verification?:{first:string; last:string; text:string; source:string}; id:string; name:string; kind:string; description:string; about:string;
   finding:string; publication:string; example:{date:string; show:string; topic:string; url:string}};
 export type Broadcast = {show:string; date:string; topic:string; source:string; creditSource?:string; listedGuestCount?:number; creditAudio?:{url:string;sha256:string}; clips?:{topic:string;source:string;archiveSeconds:number;announcementConflict?:{announcedTopic:string;intro:[number,number];exit:[number,number];content:[number,number]};authorRole?:{role:"station_commentator"|"external_commentator";source:string};editionWindows?:[number,number][];creditCues?:{kind:"author"|"reader"|"capacity";window:[number,number]}[]}[]; organizations:string[];
-  slots:{id:number;start:string;end:string;repeat:boolean;source:string;
+  slots:{id:number;start:string;end:string;repeat:boolean;source:string;programmeQuote?:string;repeatCandidateOf?:number;
     interviewCues?:{audio:string;sha256:string;windows:{intro:[number,number];exit:[number,number];recording?:{url:string;sha256:string};roles?:string[];recordedInsertWindows?:[number,number][];matchedReferenceWindows?:[number,number][];aircheck?:{url:string;sha256:string};verifiedCoreSeconds?:number}[]}}[]};
 export type Excerpt = {show:string; date:string; source:string; slotId:number; start:string; schedule:string;
   audio:{url:string;sha256:string}; aircheck:{url:string;sha256:string}; segments:{
@@ -50,7 +50,7 @@ type ScheduleEntry = {id:number; start:string; end:string; title:string; showId:
 type ProgrammeInventory = Record<string, {scheduled:number; matched:number; withExternal:number}>;
 type Timing = {slotId:number|null; externalGuests:number; show:string; start:string; end:string;
   minutes:number; recording:string; schedule:string};
-type AdditionalAiring = {id:number; start:string; end:string; repeat:boolean; show:string; topic:string; recording:string; schedule:string;
+type AdditionalAiring = {id:number; start:string; end:string; repeat:boolean; programmeQuote?:string; repeatCandidateOf?:number; show:string; topic:string; recording:string; schedule:string;
   creditSource:string|null; organizations:string[]; externalGuests:null; estimatedMinutes:null};
 type Release = {additionalSchedules?:Record<string,{schedule:Day;entries:ScheduleEntry[];airings:AdditionalAiring[]}>;station:string;stationCues:StationHour[];excerpts:Excerpt[];scheduleEntries:Record<string,ScheduleEntry[]>|null;programmeInventory:ProgrammeInventory|null;emptyTrends:Record<string,Point[]>;airtime:Timing[];positionSources:PositionSource[]; researchWindow:ResearchWindow|null; textReviews?:TextReviews; broadcasts:Broadcast[];institutions:InstitutionProfile[];mode:"demo"|"observed";first:string;last:string;days:Day[];archive:Day[];recovered:number;
   slots:number|null; repeats:number|null; coveredSeconds:number|null;knownBroadcasts:number;views:Record<string,View>;

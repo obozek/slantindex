@@ -229,6 +229,7 @@ def observed_broadcasts(directory, first, last, *, include_untimed=False):
                 meta["programmeCandidates"] = candidates
             existing = episodes.setdefault(url, {**meta, "slots": []})
             require({k: v for k, v in existing.items() if k != "slots"} == meta, "Conflicting episode metadata")
+            slot_by_id = {slot["id"]: slot for slot in record["slots"]}
             for slot in record["slots"]:
                 scheduled_recordings.add(url)
                 key = slot["id"]
@@ -237,9 +238,22 @@ def observed_broadcasts(directory, first, last, *, include_untimed=False):
                 require(timestamp(slot["end"]) > timestamp(slot["start"])
                         and type(slot["repeat"]) is bool, "Invalid scheduled slot")
                 day = datetime.fromisoformat(slot["start"]).astimezone(PRAGUE).date()
+                if "programmeQuote" in slot:
+                    quote = slot["programmeQuote"]
+                    require(isinstance(quote, str) and quote.strip(), "Missing programme match quotation")
+                if "repeatCandidateOf" in slot:
+                    earlier = slot_by_id.get(slot["repeatCandidateOf"])
+                    require(earlier and not slot["repeat"] and slot.get("programmeQuote")
+                            and slot["programmeQuote"] == earlier.get("programmeQuote")
+                            and day == datetime.fromisoformat(earlier["start"]).astimezone(PRAGUE).date()
+                            and timestamp(earlier["start"]) < timestamp(slot["start"]),
+                            "Invalid repeat candidate")
                 if first <= day <= last:
                     public = {k: slot[k] for k in ("id", "start", "end", "repeat")}
                     public["source"] = source_url(day)
+                    for field in ("programmeQuote", "repeatCandidateOf"):
+                        if field in slot:
+                            public[field] = slot[field]
                     if "interviewCueFile" in slot:
                         name = slot["interviewCueFile"]
                         require(isinstance(name, str) and Path(name).name == name and name.endswith(".json"),

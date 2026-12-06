@@ -121,8 +121,8 @@ const examples = data.institutions.map(profile => profile.example)
 {summary.voices.length ? <ol class="rank">{summary.voices.map(([p,seconds])=><li><a href={entityUrl(p)}>{name(p)}</a>
 <meter aria-label="Podíl započteného času" value={seconds} max={summary.seconds||1}></meter><b>{number(seconds/60)} min</b></li>)}</ol> : <p>Pro toto období zatím chybí doložené příspěvky.</p>}
 </section>}
-{Boolean(view.recordings?.length) && <section><h2>Ověřené nahrávky pořadu</h2>
-<p>Termíny pořadu spárované s konkrétní nahrávkou v tomto 90denním okně. Soupis zahrnuje všechny role.</p>
+{Boolean(view.recordings?.length) && <section><h2>Doložená vydání pořadu</h2>
+<p>Termíny přiřazené ke konkrétním vydáním v tomto 90denním okně.</p>
 <ul class="source-list">{view.recordings.map(ep=><li><a href={ep.source}>{ep.topic} ↗</a>
 <small>{ep.slots.length} termínů · <a href={ep.slots[0].source}>Program ČRo z {dateText(ep.slots[0].start)} ↗</a></small></li>)}</ul></section>}
 {view.commentary && <section><h2>Vlastní redakční komentáře</h2><Credits rows={view.commentary}/></section>}

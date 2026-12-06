@@ -9,7 +9,7 @@ import tempfile
 import unittest
 
 from scripts.export_public_sqlite import populate
-from scripts.verify_release import verify, verify_day, verify_interview_seconds, source_entries
+from scripts.verify_release import compare_programme_text, verify, verify_day, verify_interview_seconds, source_entries
 from slantindex.archive import connect
 from slantindex.demo import demo_pack
 from slantindex.editorial import import_pack
@@ -154,6 +154,29 @@ class PublicVerificationTests(unittest.TestCase):
         self.assertEqual((holub["capacity"], holub["organization"]), ("expert", None))
         self.assertEqual(holub["scopeSource"], "https://centrumverejnychfinanci.cz/jsme_videt_a_slyset/")
         self.assertEqual(sum(row["status"] == "excluded" for row in rows), 4)
+
+    def test_text_repeat_candidate_keeps_the_two_schedule_slots_and_one_contribution(self):
+        day = "2026-12-05"
+        data = edition("observed", end=date.fromisoformat(day))
+        episode = next(item for item in data["broadcasts"] if item["source"].endswith("-9660955"))
+        morning, evening = episode["slots"]
+        self.assertEqual((morning["id"], evening["id"], evening["repeatCandidateOf"]),
+                         (21441085, 21441129, 21441085))
+        self.assertFalse(morning["repeat"] or evening["repeat"])
+        decisions = [row for row in data["textReviews"]["decisions"] if row["recording"] == episode["source"]]
+        self.assertEqual({(row["person"], row["axis"], row["status"]) for row in decisions},
+                         {("Petra Hřebíčková", axis, "excluded") for axis in ("economic", "cultural")})
+        self.assertTrue(all(not row["slots"] and row["assessment"] is None for row in decisions))
+        self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
+        response = {"data": [{"id": slot["id"], "description": slot["programmeQuote"] + " Anotace vydání."}
+                             for slot in episode["slots"]]}
+        compare_programme_text(data, day, response)
+        response["data"][1]["description"] += " Jiné vysílání."
+        with self.assertRaisesRegex(ValueError, "matching annotation"):
+            compare_programme_text(data, day, response)
+        evening["repeatCandidateOf"] = evening["id"]
+        with self.assertRaisesRegex(ValueError, "Invalid repeat candidate"):
+            verify(data)
 
     def test_noon_news_keeps_institutional_profile_scores_outside_excluded_contributions(self):
         data = edition("observed", end=date(2026, 12, 4))

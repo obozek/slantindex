@@ -31,9 +31,9 @@ const clock = new Intl.DateTimeFormat("cs-CZ", {timeZone: "Europe/Prague", hour:
   <p class="crumb"><a href="/archiv/">Archiv vysílání</a> / Denní program</p>
   <h1>Vysílání {dateText(day.date)}</h1>
   <p class="lead">{packet.outsideWindow
-    ? `Program ČRo Plus obsahuje ${number(day.slots!)} položek, z toho ${number(day.repeatSlots!)} označených repríz. Pokrývají ${number(day.coveredSeconds! / 60)} minut. Počet termínů se spárovanou nahrávkou je ${number(packet.airings.length)}. Čas hostů se v tomto denním přehledu nevyhodnocuje.`
+    ? `Program ČRo Plus obsahuje ${number(day.slots!)} položek, z toho ${number(day.repeatSlots!)} označených repríz. Pokrývají ${number(day.coveredSeconds! / 60)} minut. Počet termínů přiřazených ke konkrétnímu vydání je ${number(packet.airings.length)}. Čas hostů se v tomto denním přehledu nevyhodnocuje.`
     : day.available
-    ? `ČRo Plus mělo v programu ${number(day.slots!)} položek. K ${number(packet.airings.length)} termínům máme spárovanou nahrávku pořadu.`
+    ? `ČRo Plus mělo v programu ${number(day.slots!)} položek. K ${number(packet.airings.length)} termínům máme přiřazené konkrétní vydání.`
     : "Pro tento den chybí uložený denní program."}</p>
   <p>{day.source && <><a href={day.source}>Původní denní program ČRo ↗</a> · </>}
     <a href={"/den/" + day.date + ".json"}>Denní data v JSON</a></p>
@@ -50,13 +50,13 @@ const clock = new Intl.DateTimeFormat("cs-CZ", {timeZone: "Europe/Prague", hour:
     </li>)}</ul>
   </section>}
   {packet.entries && <details class="schedule" open={packet.outsideWindow}><summary>Celý denní rozpis · {packet.entries.length} záznamů</summary>
-    <div class="tablebox"><table><thead><tr><th>Začátek</th><th>Název podle programu</th>{showRecordings && <th>Nahrávka</th>}</tr></thead>
+    <div class="tablebox"><table><thead><tr><th>Začátek</th><th>Název podle programu</th>{showRecordings && <th>Doložené vydání</th>}</tr></thead>
       <tbody>{packet.entries.map(slot => <tr><th><time datetime={slot.start}>{pragueDay(slot.start) === day.date
         ? clock.format(new Date(slot.start)) : timeText(slot.start)}</time></th>
         <td>{slot.title}{slot.repeat && <small> · repríza</small>}</td>
-        {showRecordings && <td>{matched.has(slot.id) && <a href={"#termin-" + slot.id}>Nahrávka pořadu</a>}
+        {showRecordings && <td>{matched.has(slot.id) && <a href={"#termin-" + slot.id}>Zobrazit vydání</a>}
           {partials.has(slot.id) && <a href={"#cast-" + slot.id}> Dílčí zvukové podklady</a>}
-          {!matched.has(slot.id) && !partials.has(slot.id) && "Bez spárované nahrávky"}</td>}</tr>)}</tbody>
+          {!matched.has(slot.id) && !partials.has(slot.id) && "Vydání nepřiřazeno"}</td>}</tr>)}</tbody>
     </table></div></details>}
   {partials.size > 0 && <section>
     <h2>Doložené části vysílání</h2>
@@ -65,7 +65,7 @@ const clock = new Intl.DateTimeFormat("cs-CZ", {timeZone: "Europe/Prague", hour:
       <time datetime={items[0].start}>{clock.format(new Date(items[0].start))}</time> · {items[0].show}<ul>{items.map(item => <li><a href={item.href}>{item.label}</a>{item.source && <> · <a href={item.source}>Karta ČRo ↗</a></>}{item.guests.map(({guest}) => <> · <a href={"/hoste/" + guest.id + "/"}>{guest.name}</a></>)}</li>)}</ul></li>)}</ul>
   </section>}
   {packet.airings.length > 0 && <section>
-    <h2>Doložené nahrávky</h2>
+    <h2>Doložená vydání</h2>
     <p>Časy jsou plánované.{!packet.outsideWindow && " Odhad minut patří všem externím hostům v termínu dohromady."}</p>
     <ol class="airings">{packet.airings.map(slot =>
       <li id={"termin-" + slot.id}>
@@ -73,6 +73,8 @@ const clock = new Intl.DateTimeFormat("cs-CZ", {timeZone: "Europe/Prague", hour:
         <div><strong>{slot.show}</strong>{slot.repeat && " · repríza"}
           <p><a href={slot.recording}>{slot.topic}{slot.creditSource === slot.recording && " · obsazení ČRo"} ↗</a></p>
           <small>Konec podle programu {timeText(slot.end)} · ID {slot.id}</small>
+          {slot.programmeQuote && <p><a href={slot.schedule}>Doklad z programu ČRo</a> · <q>{slot.programmeQuote}</q></p>}
+          {slot.repeatCandidateOf && <p>Možná repríza. Anotace se shoduje s <a href={"#termin-" + slot.repeatCandidateOf}>dřívějším termínem</a>, ale ČRo termín jako reprízu neoznačil.</p>}
           {slot.externalGuests !== null && <p>Externí účastníci se započteným vystoupením: {slot.externalGuests}.
             {" "}{slot.estimatedMinutes ? `Odhad ${number(slot.estimatedMinutes)} min.` : "Bez přidělených minut."}</p>}
           <GuestLinks linkInstitutions source={slot.creditSource ?? slot.recording} slot={slot.id}/>

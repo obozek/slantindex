@@ -13,6 +13,7 @@ function dailyPackets() {
     const timing = timings.get(slot.id);
     return {
       id: slot.id, start: slot.start, end: slot.end, repeat: slot.repeat,
+      programmeQuote: slot.programmeQuote, repeatCandidateOf: slot.repeatCandidateOf,
       show: episode.show, topic: episode.topic, recording: episode.source, schedule: slot.source,
       creditSource: episode.creditSource ?? null, organizations: episode.organizations,
       externalGuests: timing?.externalGuests ?? null, estimatedMinutes: timing?.minutes ?? null,

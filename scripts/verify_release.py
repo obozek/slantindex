@@ -648,6 +648,21 @@ def verify_text_reviews(data):
     return {"decisions": len(seen), "assessments": len(assessments), "unmatchedEditions": len(unmatched)}
 
 
+def verify_repeat_candidates(matches):
+    by_id = {slot["id"]: (edition, slot) for edition, slot in matches}
+    for slot_id, (edition, slot) in by_id.items():
+        quote = slot.get("programmeQuote")
+        if "programmeQuote" in slot and (not isinstance(quote, str) or not quote.strip()):
+            raise ValueError(f"Missing programme quotation for {slot_id}")
+        if "repeatCandidateOf" not in slot:
+            continue
+        earlier_edition, earlier = by_id.get(slot["repeatCandidateOf"], (None, {}))
+        if (earlier_edition != edition or not quote or earlier.get("programmeQuote") != quote
+                or slot["repeat"] is not False
+                or instant(earlier["start"]) >= instant(slot["start"])):
+            raise ValueError(f"Invalid repeat candidate for {slot_id}")
+
+
 def verify(data):
     check(data["version"], 1, "version")
     if data["mode"] not in ("observed", "demo"):
@@ -668,6 +683,7 @@ def verify(data):
             if slot["id"] in slots:
                 raise ValueError(f"Duplicate slot {slot['id']}")
             slots[slot["id"]] = (ep, slot)
+    verify_repeat_candidates([(ep["source"], slot) for ep, slot in slots.values()])
     summary = {"mode": data["mode"], "first": str(first), "last": str(last), "scheduled": data["slots"],
                "matchedRecordings": len(sources), "matchedAirings": len(slots)}
     station_runs = defaultdict(list)
@@ -712,6 +728,7 @@ def verify(data):
         check(item["schedule"]["available"], True, "additional schedule availability")
         if key in archive:
             check(item["schedule"], archive[key], f"{key} archived daily counts")
+        verify_repeat_candidates([(airing["recording"], airing) for airing in item["airings"]])
         additional_days.append(verify_day(data, day, item["entries"]))
     if additional_days:
         summary["additionalSchedules"] = additional_days
@@ -898,6 +915,21 @@ def compare_archived(data, days):
             check(saved[key], row, f"{day} source slot {key}")
 
 
+def compare_programme_text(data, day, response):
+    matches = [slot for episode in data["broadcasts"] for slot in episode["slots"]
+               if datetime.fromtimestamp(instant(slot["start"]), PRAGUE).date().isoformat() == day]
+    matches.extend(data.get("additionalSchedules", {}).get(day, {}).get("airings", []))
+    descriptions = {row["id"]: " ".join((row.get("description") or "").split()) for row in response["data"]}
+    for slot in matches:
+        if quote := slot.get("programmeQuote"):
+            description = descriptions.get(slot["id"], "")
+            if quote not in description:
+                raise ValueError(f"ČRo slot {slot['id']} programme quotation changed")
+            if earlier := slot.get("repeatCandidateOf"):
+                check(description, descriptions.get(earlier), f"ČRo slot {slot['id']} matching annotation")
+
+
+
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("release", help="Downloaded data.json or its HTTPS URL")
@@ -918,8 +950,11 @@ def main():
         if args.summary:
             verify_summary(data, result, json.loads(read_document(args.summary)))
         if args.schedule_dir:
-            days = {d["date"]: source_entries(json.loads((args.schedule_dir / (d["date"] + ".json")).read_bytes()))
-                    for d in data["days"] if d["available"]}
+            days = {}
+            for day in (d["date"] for d in data["days"] if d["available"]):
+                response = json.loads((args.schedule_dir / (day + ".json")).read_bytes())
+                days[day] = source_entries(response)
+                compare_programme_text(data, day, response)
             result["sourceComparison"] = verify_schedule(data, days)
             compare_archived(data, days)
         if args.day:
@@ -931,6 +966,7 @@ def main():
             entries = source_entries(response)
             result["sourceComparison"] = verify_day(data, args.day, entries)
             compare_archived(data, {str(args.day): entries})
+            compare_programme_text(data, str(args.day), response)
     except (OSError, ValueError, KeyError, TypeError, IndexError, ArithmeticError) as exc:
         print(json.dumps({"ok": False, "error": str(exc)}, ensure_ascii=False), file=sys.stderr)
         return 1

@@ -127,7 +127,8 @@ def additional_schedules(directory, projections, first, last):
                     result[day]["airings"].append(dict(id=slot["id"], start=slot["start"], end=slot["end"], repeat=slot["repeat"],
                         show=ep["show"], topic=ep["topic"], recording=ep["source"], schedule=slot["source"],
                         creditSource=ep.get("creditSource"), organizations=ep["organizations"],
-                        externalGuests=None, estimatedMinutes=None))
+                        externalGuests=None, estimatedMinutes=None,
+                        **{field: slot[field] for field in ("programmeQuote", "repeatCandidateOf") if field in slot}))
         for item in result.values():
             item["airings"].sort(key=lambda slot: (timestamp(slot["start"]), slot["id"]))
     return result

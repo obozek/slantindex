@@ -1,0 +1,33 @@
+[
+  {
+    "show": "Osobnost Plus",
+    "date": "2026-12-05",
+    "topic": "Herecká práce na minisérii Hec a návrat k natáčení",
+    "source": "https://plus.rozhlas.cz/hrebickova-o-roli-v-serialu-hec-alena-je-mnohem-silnejsi-nez-ja-nemohla-jsem-se-9660955",
+    "creditSource": "https://plus.rozhlas.cz/hrebickova-o-roli-v-serialu-hec-alena-je-mnohem-silnejsi-nez-ja-nemohla-jsem-se-9660955",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21441085,
+        "start": "2026-12-05T10:33:00+01:00",
+        "end": "2026-12-05T11:00:00+01:00",
+        "repeat": false,
+        "programmeQuote": "o své roli policistky Aleny Kočí v minisérii s názvem HEC"
+      },
+      {
+        "id": 21441129,
+        "start": "2026-12-05T22:05:00+01:00",
+        "end": "2026-12-05T22:30:00+01:00",
+        "repeat": false,
+        "programmeQuote": "o své roli policistky Aleny Kočí v minisérii s názvem HEC",
+        "repeatCandidateOf": 21441085
+      }
+    ],
+    "guestCredits": [
+      {
+        "name": "Petra Hřebíčková",
+        "capacity": "herečka a představitelka Aleny Kočí v minisérii Hec"
+      }
+    ]
+  }
+]

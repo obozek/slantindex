@@ -43,7 +43,7 @@ const publishedDays = new Set(dayPackets.map(packet => packet.date));
 {a.roleNote && <p>{a.roleNote}</p>}
 {a.professionalSource && <p><a href={a.professionalSource.url}>{a.professionalSource.label}</a></p>}
 {a.slots.length > 0 && <ul aria-label="Termíny v programu ČRo">{a.slots.map(slot =>
-  <li><a href={"/den/" + pragueDay(slot.start) + "/#termin-" + slot.id}>{timeText(slot.start)}</a> · {slot.repeat ? "repríza" : "v programu bez označení reprízy"}</li>)}</ul>}
+  <li><a href={"/den/" + pragueDay(slot.start) + "/#termin-" + slot.id}>{timeText(slot.start)}</a> · {slot.repeatCandidateOf ? "možná repríza" : slot.repeat ? "repríza" : "v programu bez označení reprízy"}</li>)}</ul>}
 </article>)}</section>
 <section><h2>Zařazení na osách</h2><div class="profile-axes">{axes.map(axis => {
   const personal = assessmentForSubject(person.id, axis);
