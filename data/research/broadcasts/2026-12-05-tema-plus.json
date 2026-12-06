@@ -1,0 +1,35 @@
+[
+  {
+    "show": "Téma Plus",
+    "date": "2026-12-05",
+    "topic": "Jak školy a knihovna učí o Václavu Havlovi",
+    "source": "https://plus.rozhlas.cz/co-se-deti-ve-skolach-dozvi-o-prvnim-ceskem-prezidentovi-maji-se-ucit-o-havlovi-9661175",
+    "creditSource": "https://plus.rozhlas.cz/co-se-deti-ve-skolach-dozvi-o-prvnim-ceskem-prezidentovi-maji-se-ucit-o-havlovi-9661175",
+    "organizations": [
+      "1. prezidentská knihovna"
+    ],
+    "guestCredits": [
+      {
+        "name": "Pavla Semeráková",
+        "capacity": "vzdělávání a výstavy knihovny"
+      },
+      {
+        "name": "Alžběta Kutilová",
+        "capacity": "lektorka workshopu příběh václava havla"
+      },
+      {
+        "name": "Nina Rutová",
+        "capacity": "lektorka workshopů knihovny"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21441123,
+        "start": "2026-12-05T20:05:00+01:00",
+        "end": "2026-12-05T21:00:00+01:00",
+        "repeat": false,
+        "programmeQuote": "Co se dozví dnešní děti ve školách o Václavu Havlovi?"
+      }
+    ]
+  }
+]

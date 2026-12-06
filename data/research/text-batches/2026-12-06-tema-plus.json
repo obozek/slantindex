@@ -1,0 +1,348 @@
+{
+  "date": "2026-12-06",
+  "guestProfiles": [
+    {
+      "id": "pavla-semerakova",
+      "name": "Pavla Semeráková",
+      "description": "Pracuje v 1. prezidentské knihovně v oblasti vzdělávání a výstav. V reportáži ČRo představila vzdělávací programy knihovny pro školy.",
+      "appearances": [
+        {
+          "date": "2026-12-05",
+          "show": "Téma Plus",
+          "topic": "Jak školy a knihovna učí o Václavu Havlovi",
+          "url": "https://plus.rozhlas.cz/co-se-deti-ve-skolach-dozvi-o-prvnim-ceskem-prezidentovi-maji-se-ucit-o-havlovi-9661175",
+          "institution": "1-prezidentska-knihovna",
+          "roleNote": "Naďa Reviláková reportáž připravila a podepsala doprovodný článek. Václav Havel je tématem vydání.",
+          "professionalSource": {
+            "label": "1. prezidentská knihovna – tým",
+            "url": "https://1prezidentska.cz/cs/o-nas/tym"
+          },
+          "economic": "Představuje obsah vzdělávacích programů a jejich cílové skupiny. Doložený příspěvek neřeší veřejné výdaje, daně ani přerozdělování.",
+          "economicEvidence": {
+            "author": "Pavla Semeráková",
+            "date": "2026-12-05",
+            "locator": "Za Havlem do knihovny, přehled vzdělávacích programů",
+            "quote": "na dějiny 20. století a na lidskoprávní tematiku",
+            "url": "https://plus.rozhlas.cz/co-se-deti-ve-skolach-dozvi-o-prvnim-ceskem-prezidentovi-maji-se-ucit-o-havlovi-9661175"
+          },
+          "cultural": "Upozorňuje na lidskoprávní zaměření části programů. Z citované pasáže nelze určit, zda probírá konkrétní právo nebo závazné pravidlo. Relevance příspěvku zůstává otevřená.",
+          "culturalEvidence": {
+            "author": "Pavla Semeráková",
+            "date": "2026-12-05",
+            "locator": "Za Havlem do knihovny, přehled vzdělávacích programů",
+            "quote": "na dějiny 20. století a na lidskoprávní tematiku",
+            "url": "https://plus.rozhlas.cz/co-se-deti-ve-skolach-dozvi-o-prvnim-ceskem-prezidentovi-maji-se-ucit-o-havlovi-9661175"
+          },
+          "affiliationRole": "Vzdělávání a výstavy knihovny"
+        }
+      ],
+      "portraitNote": {
+        "text": "Týmová stránka ověřuje profesní roli. Portrét s doloženým oprávněním k převzetí chybí.",
+        "url": "https://1prezidentska.cz/cs/o-nas/tym",
+        "label": "Tým knihovny"
+      }
+    },
+    {
+      "id": "alzbeta-kutilova",
+      "name": "Alžběta Kutilová",
+      "description": "Pedagožka a lektorka 1. prezidentské knihovny. Vede workshop, který mladším školákům přibližuje život Václava Havla a moderní dějiny Československa.",
+      "appearances": [
+        {
+          "date": "2026-12-05",
+          "show": "Téma Plus",
+          "topic": "Jak školy a knihovna učí o Václavu Havlovi",
+          "url": "https://plus.rozhlas.cz/co-se-deti-ve-skolach-dozvi-o-prvnim-ceskem-prezidentovi-maji-se-ucit-o-havlovi-9661175",
+          "institution": "1-prezidentska-knihovna",
+          "roleNote": "Naďa Reviláková reportáž připravila a podepsala doprovodný článek. Václav Havel je tématem vydání.",
+          "professionalSource": {
+            "label": "Knihovna – Příběh Václava Havla",
+            "url": "https://edu.vaclavhavel.cz/cs/workshops/11/pribeh-vaclava-havla"
+          },
+          "economic": "Ukazuje, jak děti při workshopu spolupracují ve skupinách. Popsaná výuková metoda je mimo otázky veřejných výdajů, daní a přerozdělování.",
+          "economicEvidence": {
+            "author": "Alžběta Kutilová",
+            "date": "2026-12-05",
+            "locator": "Za Havlem do knihovny, ukázka skupinové práce",
+            "quote": "umět domluvit a vytvářet kompromisy",
+            "url": "https://plus.rozhlas.cz/co-se-deti-ve-skolach-dozvi-o-prvnim-ceskem-prezidentovi-maji-se-ucit-o-havlovi-9661175"
+          },
+          "cultural": "Popisuje skupinovou práci a hledání kompromisů při výuce o Havlovi. Doložený vstup se týká výukové metody, nikoli změny osobních práv nebo závazných společenských pravidel.",
+          "culturalEvidence": {
+            "author": "Alžběta Kutilová",
+            "date": "2026-12-05",
+            "locator": "Za Havlem do knihovny, ukázka skupinové práce",
+            "quote": "umět domluvit a vytvářet kompromisy",
+            "url": "https://plus.rozhlas.cz/co-se-deti-ve-skolach-dozvi-o-prvnim-ceskem-prezidentovi-maji-se-ucit-o-havlovi-9661175"
+          },
+          "affiliationRole": "Lektorka workshopu Příběh Václava Havla"
+        }
+      ],
+      "portraitNote": {
+        "text": "Knihovna lektorku představuje na svém webu. Oprávnění k převzetí tam zveřejněného portrétu chybí.",
+        "url": "https://edu.vaclavhavel.cz/cs/o-nas/lektori",
+        "label": "Lektorský tým knihovny"
+      }
+    },
+    {
+      "id": "nina-rutova",
+      "name": "Nina Rutová",
+      "description": "Lektorka kritického myšlení a mediální výchovy. Pro knihovnu sestavila publikaci Havel v kostce a vede interaktivní semináře pro žáky a studenty.",
+      "appearances": [
+        {
+          "date": "2026-12-05",
+          "show": "Téma Plus",
+          "topic": "Jak školy a knihovna učí o Václavu Havlovi",
+          "url": "https://plus.rozhlas.cz/co-se-deti-ve-skolach-dozvi-o-prvnim-ceskem-prezidentovi-maji-se-ucit-o-havlovi-9661175",
+          "institution": "1-prezidentska-knihovna",
+          "roleNote": "Rutová v reportáži popisuje vlastní vedení semináře v knihovně. Naďa Reviláková reportáž připravila a podepsala doprovodný článek. Václav Havel je tématem vydání.",
+          "professionalSource": {
+            "label": "Knihovna – lektorský tým a publikace Havel v kostce",
+            "url": "https://edu.vaclavhavel.cz/cs/o-nas/lektori"
+          },
+          "economic": "Vysvětluje, proč potřebuje delší seminář, aby mohli studenti nad tématem pracovat. Tento vzdělávací postup se netýká daní, veřejných výdajů ani přerozdělování.",
+          "economicEvidence": {
+            "author": "Nina Rutová",
+            "date": "2026-12-05",
+            "locator": "K Havlovi se děti musí promyslet, popis semináře",
+            "quote": "promyslet se k podstatným věcem",
+            "url": "https://plus.rozhlas.cz/co-se-deti-ve-skolach-dozvi-o-prvnim-ceskem-prezidentovi-maji-se-ucit-o-havlovi-9661175"
+          },
+          "cultural": "V reportáži popisuje vlastní práci se studenty a prostor pro samostatné uvažování. Jde o výukovou metodu. Doložený příspěvek neřeší změnu osobního práva ani závazného společenského pravidla.",
+          "culturalEvidence": {
+            "author": "Nina Rutová",
+            "date": "2026-12-05",
+            "locator": "K Havlovi se děti musí promyslet, popis semináře",
+            "quote": "promyslet se k podstatným věcem",
+            "url": "https://plus.rozhlas.cz/co-se-deti-ve-skolach-dozvi-o-prvnim-ceskem-prezidentovi-maji-se-ucit-o-havlovi-9661175"
+          },
+          "workplace": "1. prezidentská knihovna"
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "1-prezidentska-knihovna",
+      "name": "1. prezidentská knihovna",
+      "kind": "Nadační fond",
+      "description": "Pražská knihovna, archiv a vzdělávací centrum zaměřené na odkaz Václava Havla a moderní dějiny.",
+      "about": "https://1prezidentska.cz/cs/o-nas",
+      "publication": "https://1prezidentska.cz/cs/index/novinky/1362/knihovna-ma-nove-jmeno-a-zve-na-tiskovou-konferenci",
+      "finding": "Knihovna Václava Havla se v září 2026 přejmenovala na 1. prezidentskou knihovnu. V reportáži její tým představuje vzdělávací programy pro školy. Aktuální znak knihovna poskytuje ke stažení v dokumentech, podmínky převzetí do profilu však nejsou doložené.",
+      "example": {
+        "date": "2026-12-05",
+        "show": "Téma Plus",
+        "topic": "Jak školy a knihovna učí o Václavu Havlovi",
+        "url": "https://plus.rozhlas.cz/co-se-deti-ve-skolach-dozvi-o-prvnim-ceskem-prezidentovi-maji-se-ucit-o-havlovi-9661175"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-09-14",
+          "reason": "Tisková zpráva popisuje organizaci workshopů a další program knihovny. Nedokládá stanovisko k celkové výši daní, veřejných výdajů nebo přerozdělování.",
+          "document": "1. prezidentská knihovna – tisková konference",
+          "url": "https://1prezidentska.cz/cs/index/novinky/1363/1-prezidentska-knihovna-doplnuje-informace-k-tiskove-konferenci"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-05",
+          "reason": "Knihovna učí o lidských právech na historických a současných příkladech. Vzdělávací program nedokládá její vlastní návrh na změnu práva.",
+          "document": "1. prezidentská knihovna – Lidská práva aneb do vězení za písničku?",
+          "url": "https://edu.vaclavhavel.cz/cs/workshops/12/lidska-prava-aneb-do-vezeni-za-pisnicku"
+        }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "pavla-semerakova",
+      "institution": "1-prezidentska-knihovna",
+      "role": "Vzdělávání a výstavy knihovny",
+      "checked": "2026-12-06",
+      "source": "https://1prezidentska.cz/cs/o-nas/tym",
+      "label": "1. prezidentská knihovna – tým"
+    },
+    {
+      "guest": "alzbeta-kutilova",
+      "institution": "1-prezidentska-knihovna",
+      "role": "Lektorka workshopu Příběh Václava Havla",
+      "checked": "2026-12-06",
+      "source": "https://edu.vaclavhavel.cz/cs/workshops/11/pribeh-vaclava-havla",
+      "label": "Knihovna – Příběh Václava Havla"
+    },
+    {
+      "guest": "nina-rutova",
+      "institution": "1-prezidentska-knihovna",
+      "role": "Lektorka workshopů knihovny",
+      "checked": "2026-12-06",
+      "source": "https://edu.vaclavhavel.cz/cs/o-nas/lektori",
+      "label": "Knihovna – lektorský tým a publikace Havel v kostce"
+    }
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/co-se-deti-ve-skolach-dozvi-o-prvnim-ceskem-prezidentovi-maji-se-ucit-o-havlovi-9661175": {
+      "reportContributors": true,
+      "preparedBy": "Naďa Reviláková",
+      "preparedBySource": "https://plus.rozhlas.cz/co-se-deti-ve-skolach-dozvi-o-prvnim-ceskem-prezidentovi-maji-se-ucit-o-havlovi-9661175",
+      "byline": [
+        "Naďa Reviláková"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/co-se-deti-ve-skolach-dozvi-o-prvnim-ceskem-prezidentovi-maji-se-ucit-o-havlovi-9661175"
+    }
+  },
+  "assessments": [
+    {
+      "id": "1-prezidentska-knihovna-cultural-insufficient-2026-09",
+      "subject": "1-prezidentska-knihovna",
+      "organization": "1. prezidentská knihovna",
+      "axis": "cultural",
+      "score": null,
+      "since": "2026-09-10",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "model": "Codex",
+      "revision": 1,
+      "origin": "automated",
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "e725275",
+      "evidence": {
+        "author": "1. prezidentská knihovna",
+        "date": "2026-09-10",
+        "url": "https://1prezidentska.cz/cs/index/novinky/1362/knihovna-ma-nove-jmeno-a-zve-na-tiskovou-konferenci",
+        "quote": "vytváření platformy pro diskusi o svobodě a demokracii",
+        "locator": "Tisková zpráva Knihovna má nové jméno, část O Knihovně"
+      },
+      "evidenceHash": "0d8e8372a7c0feab324b9c20d97f537c88807c68338ffc5a8e6b12c1a8771453",
+      "reason": "Knihovna ve svém poslání výslovně podporuje diskutování o svobodě a demokracii. Z citovaného poslání ani z popisu výuky neplyne její vlastní návrh na změnu konkrétního osobního práva nebo závazného pravidla.",
+      "counterevidence": "Oficiální workshop pracuje s historickými i současnými příklady porušování lidských práv. Studenti mají hledat vlastní postupy a podklad jim nepředkládá konkrétní reformu jako stanovisko knihovny."
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://plus.rozhlas.cz/co-se-deti-ve-skolach-dozvi-o-prvnim-ceskem-prezidentovi-maji-se-ucit-o-havlovi-9661175",
+      "date": "2026-12-05",
+      "person": "Pavla Semeráková",
+      "subject": "pavla-semerakova",
+      "capacity": "institution",
+      "organization": "1. prezidentská knihovna",
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/co-se-deti-ve-skolach-dozvi-o-prvnim-ceskem-prezidentovi-maji-se-ucit-o-havlovi-9661175",
+      "quote": "na dějiny 20. století a na lidskoprávní tematiku",
+      "reason": "Představuje obsah vzdělávacích programů a jejich cílové skupiny. Doložený příspěvek neřeší veřejné výdaje, daně ani přerozdělování.",
+      "author": "Pavla Semeráková",
+      "revision": 1,
+      "origin": "automated",
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "e725275"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/co-se-deti-ve-skolach-dozvi-o-prvnim-ceskem-prezidentovi-maji-se-ucit-o-havlovi-9661175",
+      "date": "2026-12-05",
+      "person": "Pavla Semeráková",
+      "subject": "pavla-semerakova",
+      "capacity": "institution",
+      "organization": "1. prezidentská knihovna",
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/co-se-deti-ve-skolach-dozvi-o-prvnim-ceskem-prezidentovi-maji-se-ucit-o-havlovi-9661175",
+      "quote": "na dějiny 20. století a na lidskoprávní tematiku",
+      "reason": "Upozorňuje na lidskoprávní zaměření části programů. Z citované pasáže nelze určit, zda probírá konkrétní právo nebo závazné pravidlo. Relevance příspěvku zůstává otevřená.",
+      "author": "Pavla Semeráková",
+      "revision": 1,
+      "origin": "automated",
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "e725275"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/co-se-deti-ve-skolach-dozvi-o-prvnim-ceskem-prezidentovi-maji-se-ucit-o-havlovi-9661175",
+      "date": "2026-12-05",
+      "person": "Alžběta Kutilová",
+      "subject": "alzbeta-kutilova",
+      "capacity": "institution",
+      "organization": "1. prezidentská knihovna",
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/co-se-deti-ve-skolach-dozvi-o-prvnim-ceskem-prezidentovi-maji-se-ucit-o-havlovi-9661175",
+      "quote": "umět domluvit a vytvářet kompromisy",
+      "reason": "Ukazuje, jak děti při workshopu spolupracují ve skupinách. Popsaná výuková metoda je mimo otázky veřejných výdajů, daní a přerozdělování.",
+      "author": "Alžběta Kutilová",
+      "revision": 1,
+      "origin": "automated",
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "e725275"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/co-se-deti-ve-skolach-dozvi-o-prvnim-ceskem-prezidentovi-maji-se-ucit-o-havlovi-9661175",
+      "date": "2026-12-05",
+      "person": "Alžběta Kutilová",
+      "subject": "alzbeta-kutilova",
+      "capacity": "institution",
+      "organization": "1. prezidentská knihovna",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/co-se-deti-ve-skolach-dozvi-o-prvnim-ceskem-prezidentovi-maji-se-ucit-o-havlovi-9661175",
+      "quote": "umět domluvit a vytvářet kompromisy",
+      "reason": "Popisuje skupinovou práci a hledání kompromisů při výuce o Havlovi. Doložený vstup se týká výukové metody, nikoli změny osobních práv nebo závazných společenských pravidel.",
+      "author": "Alžběta Kutilová",
+      "revision": 1,
+      "origin": "automated",
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "e725275"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/co-se-deti-ve-skolach-dozvi-o-prvnim-ceskem-prezidentovi-maji-se-ucit-o-havlovi-9661175",
+      "date": "2026-12-05",
+      "person": "Nina Rutová",
+      "subject": "nina-rutova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/co-se-deti-ve-skolach-dozvi-o-prvnim-ceskem-prezidentovi-maji-se-ucit-o-havlovi-9661175",
+      "quote": "promyslet se k podstatným věcem",
+      "reason": "Vysvětluje, proč potřebuje delší seminář, aby mohli studenti nad tématem pracovat. Tento vzdělávací postup se netýká daní, veřejných výdajů ani přerozdělování.",
+      "author": "Nina Rutová",
+      "revision": 1,
+      "origin": "automated",
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "e725275"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/co-se-deti-ve-skolach-dozvi-o-prvnim-ceskem-prezidentovi-maji-se-ucit-o-havlovi-9661175",
+      "date": "2026-12-05",
+      "person": "Nina Rutová",
+      "subject": "nina-rutova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/co-se-deti-ve-skolach-dozvi-o-prvnim-ceskem-prezidentovi-maji-se-ucit-o-havlovi-9661175",
+      "quote": "promyslet se k podstatným věcem",
+      "reason": "V reportáži popisuje vlastní práci se studenty a prostor pro samostatné uvažování. Jde o výukovou metodu. Doložený příspěvek neřeší změnu osobního práva ani závazného společenského pravidla.",
+      "author": "Nina Rutová",
+      "revision": 1,
+      "origin": "automated",
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "e725275"
+    }
+  ],
+  "images": {
+    "nina-rutova": {
+      "source": "https://commons.wikimedia.org/wiki/File:Nina_Rutova_Kota_Vidoule.jpg",
+      "credit": "Mojmir Churavy / Wikimedia Commons (zmenšená verze)",
+      "license": "CC BY-SA 4.0",
+      "image": "/profily/nina-rutova.jpg",
+      "original": true,
+      "retrievalSource": "https://upload.wikimedia.org/wikipedia/commons/9/93/Nina_Rutova_Kota_Vidoule.jpg"
+    }
+  }
+}

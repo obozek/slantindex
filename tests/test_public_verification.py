@@ -381,6 +381,31 @@ class PublicVerificationTests(unittest.TestCase):
         self.assertFalse(any(r["recording"] == report["source"] for r in bundle["decisions"]))
         self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
 
+    def test_tema_plus_keeps_library_affiliation_distinct_from_relevance(self):
+        data = edition("observed", end=date(2026, 12, 5))
+        episode = next(ep for ep in data["broadcasts"] if ep["source"].endswith("-9661175"))
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]], [(21441123, False)])
+        self.assertEqual(episode["listedGuestCount"], 3)
+        organization, = episode["organizations"]
+        self.assertEqual(organization, "1. prezidentská knihovna")
+        bundle = data["textReviews"]
+        review = bundle["assessments"]["1-prezidentska-knihovna-cultural-insufficient-2026-09"]
+        self.assertEqual((review["subject"], review["organization"], review["score"], review["status"]),
+                         ("1-prezidentska-knihovna", organization, None, "insufficient"))
+        rows = [r for r in bundle["decisions"] if r["recording"] == episode["source"]]
+        self.assertCountEqual(
+            [r["person"] for r in rows],
+            ["Alžběta Kutilová", "Nina Rutová", "Pavla Semeráková"] * 2,
+        )
+        self.assertEqual(sum(r["status"] == "excluded" for r in rows), 5)
+        pending, = [r for r in rows if r["status"] != "excluded"]
+        self.assertEqual((pending["person"], pending["axis"], pending["status"], pending["organization"]),
+                         ("Pavla Semeráková", "cultural", "awaiting", organization))
+        self.assertTrue(all(not r["slots"] and r["assessment"] is None for r in rows))
+        self.assertTrue(all(r["capacity"] == "expert" and r["organization"] is None
+                            for r in rows if r["person"] == "Nina Rutová"))
+        self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
+
     def test_december_fifth_archive_repeats_use_earlier_edition_evidence(self):
         data = edition("observed", end=date(2026, 12, 5))
         episodes = {slot["id"]: ep for ep in data["broadcasts"] for slot in ep["slots"]}
