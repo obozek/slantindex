@@ -18,7 +18,7 @@ from .research_window import public_airtime, programme_inventory
 from .reviewed_contributions import reviewed_window
 from .demo import demo_pack
 from .editorial import AXES, FILTERS, catalog, import_pack, require
-from .schedule_evidence import additional_schedules, reviewed_schedules
+from .schedule_evidence import additional_schedules, programme_presenters, reviewed_schedules
 from .schedule import PRAGUE, STATION, covered_seconds, day_bounds, source_url, timestamp
 from .text_batches import text_batches
 
@@ -270,6 +270,7 @@ def build(db, last, mode, monthly, *, approvals=None, research_dir=RESEARCH):
     schedule_entries = {key: item["entries"] for key, item in projections.items() if str(first) <= key <= str(last)} or None
     extra_days = additional_schedules(research_dir, projections, first, last)
     institution_profiles = institutions(research_dir, max([str(last), *extra_days])) if mode == "observed" else []
+    presenters = programme_presenters(research_dir, projections) if projections else {}
     text_reviews = None
     if mode == "observed" and not collection:
         text_reviews = reviewed_window(research_dir, research_window, review_editions, airtime,
@@ -280,6 +281,7 @@ def build(db, last, mode, monthly, *, approvals=None, research_dir=RESEARCH):
     return dict(version=1,mode=mode,station=STATION,first=str(first),last=str(last),days=month_days,
                 positionSources=position_sources, airtime=airtime,
                 scheduleEntries=schedule_entries,
+                **({"programmePresenters": presenters} if presenters else {}),
                 **({"additionalSchedules": extra_days} if extra_days else {}),
                 **({"textReviews": text_reviews} if text_reviews and
                    (text_reviews["decisions"] or text_reviews["assessments"]) else {}),

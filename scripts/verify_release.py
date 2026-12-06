@@ -920,6 +920,12 @@ def compare_programme_text(data, day, response):
                if datetime.fromtimestamp(instant(slot["start"]), PRAGUE).date().isoformat() == day]
     matches.extend(data.get("additionalSchedules", {}).get(day, {}).get("airings", []))
     descriptions = {row["id"]: " ".join((row.get("description") or "").split()) for row in response["data"]}
+    programme_source = "https://api.rozhlas.cz/data/v2/schedule/day/" + day.replace("-", "/") + "/plus.json"
+    for credit in data.get("programmePresenters", {}).get(day, []):
+        slot_id, quote = credit["slotId"], credit["quote"]
+        check(credit["source"], programme_source, f"ČRo slot {slot_id} presenter source")
+        if not credit["name"] or credit["name"] not in quote or quote not in descriptions.get(slot_id, ""):
+            raise ValueError(f"ČRo slot {slot_id} programme presenter quotation changed")
     for slot in matches:
         if quote := slot.get("programmeQuote"):
             description = descriptions.get(slot["id"], "")

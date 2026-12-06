@@ -15,6 +15,7 @@ const untimedGuests = guests.flatMap(guest => guest.appearances
   .filter(a => a.exactSlotUnknown && a.date === day.date)
   .map(appearance => ({guest, appearance})));
 const matched = new Set(packet.airings.map(slot => slot.id));
+const presenters = new Map(packet.programmePresenters?.map(item => [item.slotId, item]));
 const evidence = [
   ...packet.excerpts.flatMap(clip => {
     const participants = guestsByExcerpt.get(clip.source) ?? [];
@@ -49,14 +50,18 @@ const clock = new Intl.DateTimeFormat("cs-CZ", {timeZone: "Europe/Prague", hour:
       </div>}
     </li>)}</ul>
   </section>}
-  {packet.entries && <details class="schedule" open={packet.outsideWindow}><summary>Celý denní rozpis · {packet.entries.length} záznamů</summary>
+  {packet.entries && <details class="schedule" open={packet.outsideWindow}><summary>Celý denní rozpis · {packet.entries.length} záznamů{presenters.size > 0 && " · včetně moderování"}</summary>
     <div class="tablebox"><table><thead><tr><th>Začátek</th><th>Název podle programu</th>{showRecordings && <th>Doložené vydání</th>}</tr></thead>
-      <tbody>{packet.entries.map(slot => <tr><th><time datetime={slot.start}>{pragueDay(slot.start) === day.date
+      <tbody>{packet.entries.map(slot => {
+        const presenter = presenters.get(slot.id);
+        return <tr><th scope="row"><time datetime={slot.start}>{pragueDay(slot.start) === day.date
         ? clock.format(new Date(slot.start)) : timeText(slot.start)}</time></th>
-        <td>{slot.title}{slot.repeat && <small> · repríza</small>}</td>
+        <td>{slot.title}{slot.repeat && <small> · repríza</small>}
+          {presenter && <small class="programme-presenter">Podle programu moderuje <a href={presenter.source}>{presenter.name}</a></small>}</td>
         {showRecordings && <td>{matched.has(slot.id) && <a href={"#termin-" + slot.id}>Zobrazit vydání</a>}
           {partials.has(slot.id) && <a href={"#cast-" + slot.id}> Dílčí zvukové podklady</a>}
-          {!matched.has(slot.id) && !partials.has(slot.id) && "Vydání nepřiřazeno"}</td>}</tr>)}</tbody>
+          {!matched.has(slot.id) && !partials.has(slot.id) && "Vydání nepřiřazeno"}</td>}</tr>;
+      })}</tbody>
     </table></div></details>}
   {partials.size > 0 && <section>
     <h2>Doložené části vysílání</h2>
@@ -88,5 +93,6 @@ const clock = new Intl.DateTimeFormat("cs-CZ", {timeZone: "Europe/Prague", hour:
 </Layout>
 <style>
 .programme-candidates{margin:.5rem 0 1rem}.programme-candidates p{margin:0 0 .25rem;color:var(--muted)}
+.programme-presenter{display:block;color:var(--muted)}
 .schedule{margin-top:1.5rem}.airings{list-style:none;padding:0}.airings li{display:grid;grid-template-columns:4rem 1fr;gap:.7rem;border-top:1px solid var(--line);padding:.9rem 0}.airings time{font-variant-numeric:tabular-nums;color:var(--muted)}.airings p{margin:.1rem 0}.airings li:target{background:var(--wash)}
 </style>

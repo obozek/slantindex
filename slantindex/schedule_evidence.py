@@ -8,7 +8,9 @@ import json
 
 from .archive import dates
 from .broadcasts import observed_broadcasts
+from .editorial import require
 from .schedule import PRAGUE, covered_seconds, day_bounds, parse_day, source_url, timestamp
+from .text_batches import text_batches
 
 FIELDS = ("day", "id", "since", "till", "title", "edition_id", "repetition")
 
@@ -131,6 +133,29 @@ def additional_schedules(directory, projections, first, last):
                         **{field: slot[field] for field in ("programmeQuote", "repeatCandidateOf") if field in slot}))
         for item in result.values():
             item["airings"].sort(key=lambda slot: (timestamp(slot["start"]), slot["id"]))
+    return result
+
+
+def programme_presenters(directory, projections):
+    """Keep schedule credits distinct from verified edition participants."""
+    result = {}
+    seen = set()
+    for batch in text_batches(directory):
+        for credit in batch.get("programmePresenters", []):
+            day, show, name, quote, ids = (credit[key] for key in ("date", "show", "name", "quote", "slotIds"))
+            day_source = source_url(date.fromisoformat(day))
+            if day not in projections:
+                continue
+            require(all(isinstance(value, str) and value.strip() for value in (show, name, quote))
+                    and name in quote and isinstance(ids, list) and bool(ids),
+                    f"Incomplete presenter evidence for {day}")
+            entries = {row["id"]: row["title"] for row in projections[day]["entries"]}
+            for slot_id in ids:
+                key = day, slot_id
+                require(type(slot_id) is int and entries.get(slot_id) == show and key not in seen,
+                        f"Invalid or duplicate presenter credit for {day}, slot {slot_id}")
+                seen.add(key)
+                result.setdefault(day, []).append(dict(slotId=slot_id, name=name, quote=quote, source=day_source))
     return result
 
 

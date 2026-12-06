@@ -29,6 +29,7 @@ function dailyPackets() {
   return schedules.map(({schedule: day, entries, airings, outsideWindow}) => ({
     version: 1, mode: data.mode, station: data.station, date: day.date, timeZone: "Europe/Prague",
     excerpts: excerptsByDay.get(day.date) ?? [], stationCues: hoursByDay.get(day.date) ?? [],
+    ...(data.programmePresenters?.[day.date] && {programmePresenters: data.programmePresenters[day.date]}),
     schedule: day, entries, ...(outsideWindow ? {outsideWindow: true} : {}), airings: airings.sort((a, b) =>
       Date.parse(a.start) - Date.parse(b.start) || a.id - b.id),
   }));

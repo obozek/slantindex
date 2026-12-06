@@ -170,7 +170,7 @@ class PublicVerificationTests(unittest.TestCase):
         self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
         response = {"data": [{"id": slot["id"], "description": slot["programmeQuote"] + " Anotace vydání."}
                              for slot in episode["slots"]]}
-        candidate_release = {**data, "broadcasts": [episode]}
+        candidate_release = {"broadcasts": [episode]}
         compare_programme_text(candidate_release, day, response)
         response["data"][1]["description"] += " Jiné vysílání."
         with self.assertRaisesRegex(ValueError, "matching annotation"):
@@ -885,6 +885,24 @@ class PublicVerificationTests(unittest.TestCase):
 
 
 class ScheduleEvidenceTests(unittest.TestCase):
+    def test_programme_presenters_survive_without_an_edition_match_and_replay_the_source(self):
+        day = "2026-12-05"
+        result = edition("observed", end=date.fromisoformat(day))
+        credits = result["programmePresenters"][day]
+        self.assertEqual([credit["slotId"] for credit in credits],
+                         [21441072, 21441075, 21441077, 21441079])
+        matched = {slot["id"] for episode in result["broadcasts"] for slot in episode["slots"]}
+        self.assertTrue(all(credit["slotId"] not in matched for credit in credits))
+
+        # Isolate programme presenter text from unrelated episode quotations.
+        replay = {"broadcasts": [], "programmePresenters": {day: credits}}
+        source = {"data": [{"id": credit["slotId"], "description": "Ranní Plus. " + credit["quote"]}
+                           for credit in credits]}
+        compare_programme_text(replay, day, source)
+        source["data"][0]["description"] = "Ranní Plus. Hostem je Renata Kropáčková."
+        with self.assertRaisesRegex(ValueError, "programme presenter quotation changed"):
+            compare_programme_text(replay, day, source)
+
     def test_projection_is_repeatable_and_failed_refresh_preserves_previous_file(self):
         day = date(2026, 11, 22)
         with tempfile.TemporaryDirectory() as tmp:
