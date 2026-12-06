@@ -1,0 +1,59 @@
+[
+  {
+    "show": "Vertikála",
+    "date": "2026-12-06",
+    "topic": "Odpuštění a smíření v psychoterapii a katolické zpovědi",
+    "source": "https://plus.rozhlas.cz/vertikala-9661144/2",
+    "creditSource": "https://plus.rozhlas.cz/vertikala-9661144/2",
+    "organizations": [],
+    "guestCredits": [
+      {
+        "name": "Ráchel Bícová",
+        "capacity": "psychoterapeutka"
+      },
+      {
+        "name": "Josef Prokeš",
+        "capacity": "katolický kněz"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21441167,
+        "start": "2026-12-06T08:34:00+01:00",
+        "end": "2026-12-06T09:00:00+01:00",
+        "repeat": false,
+        "programmeQuote": "Z různých úhlů se těmito otázkami zabývá katolická zpověď i psychoterapie."
+      }
+    ]
+  },
+  {
+    "show": "Leonardo Plus",
+    "date": "2026-12-06",
+    "topic": "Návrat vlků, sledování smeček a ochrana hospodářských zvířat",
+    "source": "https://plus.rozhlas.cz/biolog-vlk-je-vniman-jako-zle-zvire-ne-neutralni-soucast-krajiny-nenavist-je-9660726",
+    "creditSource": "https://plus.rozhlas.cz/biolog-vlk-je-vniman-jako-zle-zvire-ne-neutralni-soucast-krajiny-nenavist-je-9660726",
+    "organizations": [],
+    "guestCredits": [
+      {
+        "name": "Miroslav Kutal",
+        "capacity": "biolog a ekolog"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21441173,
+        "start": "2026-12-06T10:07:00+01:00",
+        "end": "2026-12-06T10:30:00+01:00",
+        "repeat": false,
+        "programmeQuote": "Hostem pořadu Leonardo Plus je biolog a ekolog Miroslav Kutal z Mendelovy univerzity v Brně"
+      },
+      {
+        "id": 21441215,
+        "start": "2026-12-06T21:05:00+01:00",
+        "end": "2026-12-06T21:30:00+01:00",
+        "repeat": true,
+        "programmeQuote": "Hostem pořadu Leonardo Plus je biolog a ekolog Miroslav Kutal z Mendelovy univerzity v Brně"
+      }
+    ]
+  }
+]

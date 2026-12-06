@@ -28,5 +28,15 @@
       86220
     ],
     "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/05/plus.json"
+  },
+  "2026-12-06": {
+    "counts": [
+      87,
+      34,
+      0,
+      22,
+      85920
+    ],
+    "source": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/06/plus.json"
   }
 }

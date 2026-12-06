@@ -29,6 +29,20 @@
         "end": "2026-12-05T21:00:00+01:00",
         "repeat": false,
         "programmeQuote": "Co se dozví dnešní děti ve školách o Václavu Havlovi?"
+      },
+      {
+        "id": 21441151,
+        "start": "2026-12-06T04:05:00+01:00",
+        "end": "2026-12-06T05:00:00+01:00",
+        "repeat": true,
+        "programmeQuote": "Co se dozví dnešní děti ve školách o Václavu Havlovi?"
+      },
+      {
+        "id": 21441177,
+        "start": "2026-12-06T11:07:00+01:00",
+        "end": "2026-12-06T12:00:00+01:00",
+        "repeat": true,
+        "programmeQuote": "Co se dozví dnešní děti ve školách o Václavu Havlovi?"
       }
     ]
   }

@@ -1,0 +1,32 @@
+[
+  {
+    "show": "Hlavní zprávy – rozhovory a komentáře",
+    "date": "2026-12-06",
+    "topic": "Platformová práce v Česku, vojenská poprava v USA a experimentální archeologie",
+    "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni",
+    "creditSource": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
+    "organizations": [],
+    "guestCredits": [
+      {
+        "name": "Markéta Švarcová",
+        "capacity": "socioložka ze Sociologického ústavu AV ČR"
+      },
+      {
+        "name": "Tomáš Klvaňa",
+        "capacity": "amerikanista z New York University Prague"
+      },
+      {
+        "name": "Věra Fejtová",
+        "capacity": "historička umění a experimentální archeoložka"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21441180,
+        "start": "2026-12-06T12:10:00+01:00",
+        "end": "2026-12-06T12:30:00+01:00",
+        "repeat": false
+      }
+    ]
+  }
+]

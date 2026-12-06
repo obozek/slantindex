@@ -1,0 +1,370 @@
+{
+  "date": "2026-12-07",
+  "guestProfiles": [
+    {
+      "id": "marketa-svarcova",
+      "name": "Markéta Švarcová",
+      "description": "Socioložka. Zkoumá pracovní podmínky lidí pracujících přes digitální platformy.",
+      "appearances": [
+        {
+          "date": "2026-12-06",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Podmínky platformové práce v Česku",
+          "url": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni",
+          "institution": "sociologicky-ustav-av-cr",
+          "affiliationRole": "Výzkumnice v",
+          "roleNote": "Tomáš Pancíř vydání moderuje a je uveden jako autor. ČRo jmenuje hosta u jeho odborného pracoviště. Vyjádření jménem pracoviště doloženo není.",
+          "professionalSource": {
+            "label": "Profesní příslušnost",
+            "url": "https://www.soc.cas.cz/cz/lide/marketa-svarcova"
+          },
+          "economic": "ČRo uvádí debatu o podmínkách platformové práce a předloze ve Sněmovně. Anotace nepopisuje stanovisko hostky k daním, veřejným výdajům nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "quote": "podmínky pro takzvanou platformovou práci",
+            "locator": "Anotace tématu příslušného vstupu",
+            "url": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
+            "date": "2026-12-06"
+          },
+          "cultural": "Anotace zmiňuje předlohu k platformové práci. Z textu není patrné, zda Švarcová řešila změny práv pracovníků a jak je hodnotila.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "quote": "podmínky pro takzvanou platformovou práci",
+            "locator": "Anotace tématu příslušného vstupu",
+            "url": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
+            "date": "2026-12-06"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Oprávnění k převzetí portrétu zatím chybí.",
+        "url": "https://www.soc.cas.cz/cz/lide/marketa-svarcova",
+        "label": "Profesní profil nebo pracoviště"
+      }
+    },
+    {
+      "id": "tomas-klvana",
+      "name": "Tomáš Klvaňa",
+      "description": "Amerikanista a vyučující na New York University Prague. Zabývá se americkou politikou, médii a veřejnou komunikací.",
+      "appearances": [
+        {
+          "date": "2026-12-06",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Dozvuky vojenské popravy v USA",
+          "url": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni",
+          "institution": "new-york-university-prague",
+          "affiliationRole": "Vyučující na",
+          "roleNote": "Tomáš Pancíř vydání moderuje a je uveden jako autor. ČRo jmenuje hosta u jeho odborného pracoviště. Vyjádření jménem pracoviště doloženo není.",
+          "professionalSource": {
+            "label": "Profesní příslušnost",
+            "url": "https://itp.nyu.edu/exchange/blog/course/global-media-seminar-east-central-europe-mcc-ue-9453/"
+          },
+          "economic": "Vstup se podle anotace týká výkonu vojenského trestu smrti a reakcí v USA. Doložený rozsah se netýká daní ani přerozdělování.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "quote": "první vojenská poprava od konce druhé světové války",
+            "locator": "Anotace tématu příslušného vstupu",
+            "url": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
+            "date": "2026-12-06"
+          },
+          "cultural": "Vojenský trest smrti a reakce na jeho výkon patří na kulturní osu jako otázka mezí státního trestání. Text neuvádí Klvaňův vlastní postoj ani stanovisko NYU Prague.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "quote": "první vojenská poprava od konce druhé světové války",
+            "locator": "Anotace tématu příslušného vstupu",
+            "url": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
+            "date": "2026-12-06"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Oprávnění k převzetí portrétu zatím chybí.",
+        "url": "https://itp.nyu.edu/exchange/blog/course/global-media-seminar-east-central-europe-mcc-ue-9453/",
+        "label": "Profesní profil nebo pracoviště"
+      }
+    },
+    {
+      "id": "vera-fejtova",
+      "name": "Věra Fejtová",
+      "description": "Historička umění v Galerii a muzeu Vysočiny v Havlíčkově Brodě. Věnuje se také experimentální archeologii.",
+      "appearances": [
+        {
+          "date": "2026-12-06",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Adventní pečení v replice středověké pece",
+          "url": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni",
+          "institution": "galerie-a-muzeum-vysociny-havlickuv-brod",
+          "affiliationRole": "Historička umění v",
+          "roleNote": "Tomáš Pancíř vydání moderuje a je uveden jako autor. ČRo jmenuje hosta u jeho odborného pracoviště. Vyjádření jménem pracoviště doloženo není.",
+          "professionalSource": {
+            "label": "Profesní příslušnost",
+            "url": "https://gmvhb.cz/kontakt/"
+          },
+          "economic": "Vymezený vstup se týká obsluhy repliky pece před adventním pečením. Jde o praktický archeologický experiment.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "quote": "roztopit repliku středověké chlebové pece",
+            "locator": "Anotace tématu příslušného vstupu",
+            "url": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
+            "date": "2026-12-06"
+          },
+          "cultural": "Doloženým tématem je práce s replikou historické pece. Vysvětlení historické techniky se netýká osobních práv ani závazných společenských pravidel.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "quote": "roztopit repliku středověké chlebové pece",
+            "locator": "Anotace tématu příslušného vstupu",
+            "url": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
+            "date": "2026-12-06"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Oprávnění k převzetí portrétu zatím chybí.",
+        "url": "https://gmvhb.cz/kontakt/",
+        "label": "Profesní profil nebo pracoviště"
+      }
+    }
+  ],
+  "institutions": [
+    {
+      "id": "sociologicky-ustav-av-cr",
+      "name": "Sociologický ústav AV ČR, v. v. i.",
+      "kind": "Veřejná výzkumná instituce",
+      "description": "Výzkumný ústav Akademie věd ČR. Zkoumá českou společnost včetně pracovních podmínek lidí pracujících přes aplikace.",
+      "about": "https://www.soc.cas.cz/",
+      "publication": "https://www.soc.cas.cz/cz/projekty/pracujici-pro-digitalni-platformy-na-ceskem-trhu-prace",
+      "finding": "Text vydání a profesní zdroj potvrzují příslušnost hosta.",
+      "example": {
+        "date": "2026-12-06",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Podmínky platformové práce v Česku",
+        "url": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-06",
+          "reason": "Vydání nepřipisuje organizaci návrh k veřejným výdajům, zdanění nebo přerozdělování.",
+          "document": "ČRo – text k vydání",
+          "url": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-06",
+          "reason": "V textu vydání chybí institucionální stanovisko k osobním právům nebo závazným společenským pravidlům.",
+          "document": "ČRo – text k vydání",
+          "url": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346"
+        }
+      ]
+    },
+    {
+      "id": "new-york-university-prague",
+      "name": "New York University Prague",
+      "kind": "Pražské pracoviště americké univerzity",
+      "description": "Pražské pracoviště New York University. Nabízí výuku mimo jiné v oblasti médií a středoevropských studií.",
+      "about": "https://www.nyu.edu/prague.html",
+      "publication": "https://itp.nyu.edu/exchange/blog/course/global-media-seminar-east-central-europe-mcc-ue-9453/",
+      "finding": "Text vydání a profesní zdroj potvrzují příslušnost hosta.",
+      "example": {
+        "date": "2026-12-06",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Dozvuky vojenské popravy v USA",
+        "url": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-06",
+          "reason": "Vydání nepřipisuje organizaci návrh k veřejným výdajům, zdanění nebo přerozdělování.",
+          "document": "ČRo – text k vydání",
+          "url": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-06",
+          "reason": "V textu vydání chybí institucionální stanovisko k osobním právům nebo závazným společenským pravidlům.",
+          "document": "ČRo – text k vydání",
+          "url": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346"
+        }
+      ]
+    },
+    {
+      "id": "galerie-a-muzeum-vysociny-havlickuv-brod",
+      "name": "Galerie a muzeum Vysočiny Havlíčkův Brod",
+      "kind": "Galerie a muzeum",
+      "description": "Havlíčkobrodská kulturní instituce spravuje galerijní a muzejní sbírky a pořádá akce pro veřejnost.",
+      "about": "https://gmvhb.cz/",
+      "publication": "https://gmvhb.cz/kontakt/",
+      "finding": "Text vydání a profesní zdroj potvrzují příslušnost hosta.",
+      "example": {
+        "date": "2026-12-06",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Adventní pečení v replice středověké pece",
+        "url": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-06",
+          "reason": "Vydání nepřipisuje organizaci návrh k veřejným výdajům, zdanění nebo přerozdělování.",
+          "document": "ČRo – text k vydání",
+          "url": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-06",
+          "reason": "V textu vydání chybí institucionální stanovisko k osobním právům nebo závazným společenským pravidlům.",
+          "document": "ČRo – text k vydání",
+          "url": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346"
+        }
+      ]
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni",
+      "date": "2026-12-06",
+      "person": "Markéta Švarcová",
+      "subject": "marketa-svarcova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
+      "quote": "podmínky pro takzvanou platformovou práci",
+      "reason": "ČRo uvádí debatu o podmínkách platformové práce a předloze ve Sněmovně. Anotace nepopisuje stanovisko hostky k daním, veřejným výdajům nebo přerozdělování.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "b984155",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni",
+      "date": "2026-12-06",
+      "person": "Markéta Švarcová",
+      "subject": "marketa-svarcova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
+      "quote": "podmínky pro takzvanou platformovou práci",
+      "reason": "Anotace zmiňuje předlohu k platformové práci. Z textu není patrné, zda Švarcová řešila změny práv pracovníků a jak je hodnotila.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "b984155",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni",
+      "date": "2026-12-06",
+      "person": "Tomáš Klvaňa",
+      "subject": "tomas-klvana",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
+      "quote": "první vojenská poprava od konce druhé světové války",
+      "reason": "Vstup se podle anotace týká výkonu vojenského trestu smrti a reakcí v USA. Doložený rozsah se netýká daní ani přerozdělování.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "b984155",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni",
+      "date": "2026-12-06",
+      "person": "Tomáš Klvaňa",
+      "subject": "tomas-klvana",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
+      "quote": "první vojenská poprava od konce druhé světové války",
+      "reason": "Vojenský trest smrti a reakce na jeho výkon patří na kulturní osu jako otázka mezí státního trestání. Text neuvádí Klvaňův vlastní postoj ani stanovisko NYU Prague.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "b984155",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni",
+      "date": "2026-12-06",
+      "person": "Věra Fejtová",
+      "subject": "vera-fejtova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
+      "quote": "roztopit repliku středověké chlebové pece",
+      "reason": "Vymezený vstup se týká obsluhy repliky pece před adventním pečením. Jde o praktický archeologický experiment.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "b984155",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni",
+      "date": "2026-12-06",
+      "person": "Věra Fejtová",
+      "subject": "vera-fejtova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
+      "quote": "roztopit repliku středověké chlebové pece",
+      "reason": "Doloženým tématem je práce s replikou historické pece. Vysvětlení historické techniky se netýká osobních práv ani závazných společenských pravidel.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "b984155",
+      "origin": "automated"
+    }
+  ],
+  "credits": {
+    "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346": {
+      "presenter": "Tomáš Pancíř",
+      "presenterSource": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
+      "byline": [
+        "Tomáš Pancíř"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
+      "guests": [
+        "Markéta Švarcová",
+        "Tomáš Klvaňa",
+        "Věra Fejtová"
+      ],
+      "creditSource": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
+      "simulcast": {
+        "station": "Radiožurnál",
+        "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/06/radiozurnal.json",
+        "slotId": 21459004,
+        "policy": "https://rada.rozhlas.cz/sites/default/files/documents/99e376b3a2b84d1c2fa0e51d8b74ad87.pdf#page=151"
+      }
+    }
+  }
+}

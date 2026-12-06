@@ -162,6 +162,13 @@
         "end": "2026-12-05T17:00:00+01:00",
         "repeat": true,
         "programmeQuote": "V Řečí peněz Václava Pešičky odpoví ekonomka Jana Matesová."
+      },
+      {
+        "id": 21441137,
+        "start": "2026-12-06T00:35:00+01:00",
+        "end": "2026-12-06T01:00:00+01:00",
+        "repeat": true,
+        "programmeQuote": "Evropský rozpočet zatím marně hledá shodu v unii"
       }
     ]
   },
@@ -338,6 +345,13 @@
         "start": "2026-12-04T03:05:00+01:00",
         "end": "2026-12-04T03:30:00+01:00",
         "repeat": true
+      },
+      {
+        "id": 21441188,
+        "start": "2026-12-06T14:05:00+01:00",
+        "end": "2026-12-06T14:30:00+01:00",
+        "repeat": true,
+        "programmeQuote": "Jak v roce 1989 zasáhl do politiky"
       }
     ]
   },

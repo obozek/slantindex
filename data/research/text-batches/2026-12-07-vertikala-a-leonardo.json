@@ -1,0 +1,421 @@
+{
+  "date": "2026-12-07",
+  "guestProfiles": [
+    {
+      "id": "rachel-bicova",
+      "name": "Ráchel Bícová",
+      "description": "Psychoterapeutka a supervizorka. Pracuje s dospělými a dospívajícími.",
+      "portraitNote": {
+        "text": "Profesní portrét na stránce KT Centra je dohledatelný. Oprávnění k převzetí chybí.",
+        "url": "https://ktcentrum.cz/mgr-rachel-bicova/",
+        "label": "KT Centrum – profil a portrét"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-06",
+          "show": "Vertikála",
+          "topic": "Odpuštění a smíření v psychoterapii a katolické zpovědi",
+          "url": "https://plus.rozhlas.cz/vertikala-9661144/2",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/2a020e68-ff2c-3036-bcc1-fbb067ae9f30",
+          "institution": "kt-centrum",
+          "affiliationRole": "Psychoterapeutka v",
+          "roleNote": "ČRo ji uvádí jako psychoterapeutku. Profesní profil dokládá vazbu na KT Centrum. V debatě mluví z odborné praxe. Moderuje Karolina Antlová, uvedená také pod anotací.",
+          "professionalSource": {
+            "label": "Profesní příslušnost",
+            "url": "https://ktcentrum.cz/mgr-rachel-bicova/"
+          },
+          "economic": "Anotace vymezuje debatu odpuštěním, smířením, psychoterapií a zpovědí. K ověření vztahu celého příspěvku k fiskální politice chybí podrobnější text.",
+          "cultural": "Anotace uvádí psychologickou a duchovní praxi. K určení postoje k osobním právům nebo závazným společenským pravidlům chybí výrok hosta.",
+          "economicEvidence": {
+            "author": "Karolina Antlová (ČRo)",
+            "quote": "Z různých úhlů se těmito otázkami zabývá katolická zpověď i psychoterapie.",
+            "locator": "Anotace epizody",
+            "url": "https://plus.rozhlas.cz/vertikala-9661144/2",
+            "date": "2026-12-06"
+          },
+          "culturalEvidence": {
+            "author": "Karolina Antlová (ČRo)",
+            "quote": "Z různých úhlů se těmito otázkami zabývá katolická zpověď i psychoterapie.",
+            "locator": "Anotace epizody",
+            "url": "https://plus.rozhlas.cz/vertikala-9661144/2",
+            "date": "2026-12-06"
+          }
+        }
+      ]
+    },
+    {
+      "id": "josef-prokes",
+      "name": "Josef Prokeš",
+      "description": "Katolický kněz působící v českobudějovické diecézi. V debatě přiblížil duchovní pohled na odpuštění.",
+      "portraitNote": {
+        "text": "Portrét s ověřeným oprávněním k převzetí zatím chybí.",
+        "url": "https://www.lomec.cz/farnost",
+        "label": "Farnost Lomec"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-06",
+          "show": "Vertikála",
+          "topic": "Odpuštění a smíření v psychoterapii a katolické zpovědi",
+          "url": "https://plus.rozhlas.cz/vertikala-9661144/2",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/2a020e68-ff2c-3036-bcc1-fbb067ae9f30",
+          "institution": "rimskokatolicka-farnost-lomec",
+          "affiliationRole": "Kněz působící ve",
+          "roleNote": "ČRo jej uvádí jako katolického kněze. Diecézní přehled dokládá službu na Lomci. Anotace pořadu nepřipisuje jeho vystoupení farnosti. Moderuje Karolina Antlová, uvedená také pod anotací.",
+          "professionalSource": {
+            "label": "Profesní příslušnost",
+            "url": "https://prolidi.bcb.cz/clanek/ceskobudejovicka-dieceze-4127?sbm=438"
+          },
+          "economic": "Anotace vymezuje debatu odpuštěním, smířením, psychoterapií a zpovědí. K ověření vztahu celého příspěvku k fiskální politice chybí podrobnější text.",
+          "cultural": "Anotace uvádí psychologickou a duchovní praxi. K určení postoje k osobním právům nebo závazným společenským pravidlům chybí výrok hosta.",
+          "economicEvidence": {
+            "author": "Karolina Antlová (ČRo)",
+            "quote": "Z různých úhlů se těmito otázkami zabývá katolická zpověď i psychoterapie.",
+            "locator": "Anotace epizody",
+            "url": "https://plus.rozhlas.cz/vertikala-9661144/2",
+            "date": "2026-12-06"
+          },
+          "culturalEvidence": {
+            "author": "Karolina Antlová (ČRo)",
+            "quote": "Z různých úhlů se těmito otázkami zabývá katolická zpověď i psychoterapie.",
+            "locator": "Anotace epizody",
+            "url": "https://plus.rozhlas.cz/vertikala-9661144/2",
+            "date": "2026-12-06"
+          }
+        }
+      ]
+    },
+    {
+      "id": "miroslav-kutal",
+      "name": "Miroslav Kutal",
+      "description": "Biolog a ekolog z Ústavu ekologie lesa na Mendelově univerzitě v Brně. Zkoumá velké šelmy včetně vlka obecného.",
+      "portraitNote": {
+        "text": "Fotografii zveřejnil ČRo s kreditem Jany Přinosilové. Oprávnění k převzetí chybí.",
+        "url": "https://plus.rozhlas.cz/biolog-vlk-je-vniman-jako-zle-zvire-ne-neutralni-soucast-krajiny-nenavist-je-9660726",
+        "label": "ČRo – rozhovor a autorský kredit"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-06",
+          "show": "Leonardo Plus",
+          "topic": "Návrat vlků, sledování smeček a ochrana hospodářských zvířat",
+          "url": "https://plus.rozhlas.cz/biolog-vlk-je-vniman-jako-zle-zvire-ne-neutralni-soucast-krajiny-nenavist-je-9660726",
+          "archiveUrl": "https://plus.rozhlas.cz/biolog-vlk-je-vniman-jako-zle-zvire-ne-neutralni-soucast-krajiny-nenavist-je-9660726",
+          "institution": "lesnicka-a-drevarska-fakulta-mendelu",
+          "affiliationRole": "Výzkumník na",
+          "roleNote": "ČRo uvádí Kutala jako biologa a ekologa z MENDELU. Fakultní zdroj potvrzuje jeho pracoviště na Ústavu ekologie lesa. Vydání mu připisuje odborný výklad. Program uvádí jeden termín bez příznaku reprízy a jednu reprízu. Text připravily Lenka Vahalová a redakční tým pod značkou jud.",
+          "professionalSource": {
+            "label": "Ústav ekologie lesa – pracoviště a odbornosti",
+            "url": "https://ldf.mendelu.cz/o-fakulte/organizacni-struktura/ustav-ekologie-lesa/o-nas-ekologie/"
+          },
+          "otherAffiliation": {
+            "institution": "mendelova-univerzita-v-brne",
+            "role": "Nadřazená univerzita",
+            "source": "https://ldf.mendelu.cz/o-fakulte/organizacni-struktura/ustav-ekologie-lesa/o-nas-ekologie/"
+          },
+          "economic": "ČRo popisuje dopady návratu vlků na chovy a možnosti jejich ochrany. Popsané škody a ochranná opatření samy nedokládají postoj k celkovým veřejným výdajům nebo přerozdělování. Z dostupného textu nelze rozhodnout relevanci celého příspěvku.",
+          "cultural": "Doložená část se věnuje ekologii vlků, pytláctví, ochraně chovů a roli pohádek v postoji ke zvířeti. Jde o vztah ke zvěři a ochranu přírody. Text nedokládá část o osobních svobodách nebo rovných právech.",
+          "economicEvidence": {
+            "author": "Miroslav Kutal",
+            "quote": "Hospodářská zvířata tam, kde jsou k dispozici, pro ně vždy budou snadnější kořistí.",
+            "locator": "Oddíl o ochraně hospodářských zvířat",
+            "url": "https://plus.rozhlas.cz/biolog-vlk-je-vniman-jako-zle-zvire-ne-neutralni-soucast-krajiny-nenavist-je-9660726",
+            "date": "2026-12-06"
+          },
+          "culturalEvidence": {
+            "author": "Lenka Vahalová a jud (ČRo)",
+            "quote": "Vnímání vlků zkreslují i pohádky a jiné kulturní příběhy",
+            "locator": "Oddíl o vnímání vlka",
+            "url": "https://plus.rozhlas.cz/biolog-vlk-je-vniman-jako-zle-zvire-ne-neutralni-soucast-krajiny-nenavist-je-9660726",
+            "date": "2026-12-06"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "lesnicka-a-drevarska-fakulta-mendelu",
+      "name": "Lesnická a dřevařská fakulta Mendelovy univerzity v Brně",
+      "kind": "Fakulta veřejné vysoké školy",
+      "description": "Fakulta zaměřená na lesnictví, dřevařství a související obory. Výzkum velkých šelem vede její Ústav ekologie lesa.",
+      "about": "https://ldf.mendelu.cz/",
+      "finding": "Fakultní profil dokládá působení Miroslava Kutala na Ústavu ekologie lesa.",
+      "publication": "https://ldf.mendelu.cz/o-fakulte/organizacni-struktura/ustav-ekologie-lesa/o-nas-ekologie/",
+      "example": {
+        "date": "2026-12-06",
+        "show": "Leonardo Plus",
+        "topic": "Návrat vlků, sledování smeček a ochrana hospodářských zvířat",
+        "url": "https://plus.rozhlas.cz/biolog-vlk-je-vniman-jako-zle-zvire-ne-neutralni-soucast-krajiny-nenavist-je-9660726"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-06",
+          "reason": "Kutal popisuje ekologii a ochranu hospodářských zvířat jako výzkumník. Vydání nedokládá schválenou institucionální pozici.",
+          "document": "ČRo – text k vydání",
+          "url": "https://plus.rozhlas.cz/biolog-vlk-je-vniman-jako-zle-zvire-ne-neutralni-soucast-krajiny-nenavist-je-9660726"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-06",
+          "reason": "Kutal popisuje ekologii a ochranu hospodářských zvířat jako výzkumník. Vydání nedokládá schválenou institucionální pozici.",
+          "document": "ČRo – text k vydání",
+          "url": "https://plus.rozhlas.cz/biolog-vlk-je-vniman-jako-zle-zvire-ne-neutralni-soucast-krajiny-nenavist-je-9660726"
+        }
+      ],
+      "logoRules": "https://mendelu.cz/en/employee/documents/"
+    },
+    {
+      "id": "mendelova-univerzita-v-brne",
+      "name": "Mendelova univerzita v Brně",
+      "kind": "Veřejná vysoká škola",
+      "description": "Brněnská veřejná vysoká škola, jejíž součástí je Lesnická a dřevařská fakulta.",
+      "about": "https://mendelu.cz/",
+      "finding": "Mendelova univerzita uvádí Miroslava Kutala mezi odborníky pro média pod pracovištěm Ústav ekologie lesa.",
+      "publication": "https://mendelu.cz/o-univerzite/pro-media/",
+      "example": {
+        "date": "2026-12-06",
+        "show": "Leonardo Plus",
+        "topic": "Návrat vlků, sledování smeček a ochrana hospodářských zvířat",
+        "url": "https://plus.rozhlas.cz/biolog-vlk-je-vniman-jako-zle-zvire-ne-neutralni-soucast-krajiny-nenavist-je-9660726"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-06",
+          "reason": "Kutal popisuje ekologii a ochranu hospodářských zvířat jako výzkumník. Vydání nedokládá schválenou institucionální pozici.",
+          "document": "ČRo – text k vydání",
+          "url": "https://plus.rozhlas.cz/biolog-vlk-je-vniman-jako-zle-zvire-ne-neutralni-soucast-krajiny-nenavist-je-9660726"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-06",
+          "reason": "Kutal popisuje ekologii a ochranu hospodářských zvířat jako výzkumník. Vydání nedokládá schválenou institucionální pozici.",
+          "document": "ČRo – text k vydání",
+          "url": "https://plus.rozhlas.cz/biolog-vlk-je-vniman-jako-zle-zvire-ne-neutralni-soucast-krajiny-nenavist-je-9660726"
+        }
+      ]
+    },
+    {
+      "id": "kt-centrum",
+      "name": "KT Centrum",
+      "kind": "Psychoterapeutické centrum",
+      "description": "Poradenské pracoviště poskytující psychoterapii a další služby v oblasti duševního zdraví.",
+      "about": "https://ktcentrum.cz/",
+      "finding": "Profesní profil Ráchel Bícové uvádí její psychoterapeutickou praxi v poradně.",
+      "publication": "https://ktcentrum.cz/mgr-rachel-bicova/",
+      "example": {
+        "date": "2026-12-06",
+        "show": "Vertikála",
+        "topic": "Odpuštění a smíření v psychoterapii a katolické zpovědi",
+        "url": "https://plus.rozhlas.cz/vertikala-9661144/2"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-06",
+          "reason": "Profesní zdroj dokládá příslušnost hosta. ČRo neuvádí zastoupení organizace ani její návrh v debatě o odpuštění.",
+          "document": "ČRo – text k vydání",
+          "url": "https://plus.rozhlas.cz/vertikala-9661144/2"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-06",
+          "reason": "Profesní zdroj dokládá příslušnost hosta. ČRo neuvádí zastoupení organizace ani její návrh v debatě o odpuštění.",
+          "document": "ČRo – text k vydání",
+          "url": "https://plus.rozhlas.cz/vertikala-9661144/2"
+        }
+      ]
+    },
+    {
+      "id": "rimskokatolicka-farnost-lomec",
+      "name": "Římskokatolická farnost Lomec",
+      "kind": "Římskokatolická farnost",
+      "description": "Farnost českobudějovické diecéze při poutním kostele Jména Panny Marie na Lomci.",
+      "about": "https://www.lomec.cz/farnost",
+      "finding": "Diecézní přehled uvádí Josefa Prokeše v souvislosti se službou na Lomci.",
+      "publication": "https://prolidi.bcb.cz/clanek/ceskobudejovicka-dieceze-4127?sbm=438",
+      "example": {
+        "date": "2026-12-06",
+        "show": "Vertikála",
+        "topic": "Odpuštění a smíření v psychoterapii a katolické zpovědi",
+        "url": "https://plus.rozhlas.cz/vertikala-9661144/2"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-06",
+          "reason": "Profesní zdroj dokládá příslušnost hosta. ČRo neuvádí zastoupení organizace ani její návrh v debatě o odpuštění.",
+          "document": "ČRo – text k vydání",
+          "url": "https://plus.rozhlas.cz/vertikala-9661144/2"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-06",
+          "reason": "Profesní zdroj dokládá příslušnost hosta. ČRo neuvádí zastoupení organizace ani její návrh v debatě o odpuštění.",
+          "document": "ČRo – text k vydání",
+          "url": "https://plus.rozhlas.cz/vertikala-9661144/2"
+        }
+      ]
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://plus.rozhlas.cz/vertikala-9661144/2",
+      "date": "2026-12-06",
+      "person": "Ráchel Bícová",
+      "subject": "rachel-bicova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/vertikala-9661144/2",
+      "scopeSource": "https://api.mujrozhlas.cz/episodes/2a020e68-ff2c-3036-bcc1-fbb067ae9f30",
+      "quote": "Z různých úhlů se těmito otázkami zabývá katolická zpověď i psychoterapie.",
+      "reason": "Anotace vymezuje debatu odpuštěním, smířením, psychoterapií a zpovědí. K ověření vztahu celého příspěvku k fiskální politice chybí podrobnější text.",
+      "author": "Karolina Antlová (ČRo)",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "b984155",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/vertikala-9661144/2",
+      "date": "2026-12-06",
+      "person": "Ráchel Bícová",
+      "subject": "rachel-bicova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/vertikala-9661144/2",
+      "scopeSource": "https://api.mujrozhlas.cz/episodes/2a020e68-ff2c-3036-bcc1-fbb067ae9f30",
+      "quote": "Z různých úhlů se těmito otázkami zabývá katolická zpověď i psychoterapie.",
+      "reason": "Anotace uvádí psychologickou a duchovní praxi. K určení postoje k osobním právům nebo závazným společenským pravidlům chybí výrok hosta.",
+      "author": "Karolina Antlová (ČRo)",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "b984155",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/vertikala-9661144/2",
+      "date": "2026-12-06",
+      "person": "Josef Prokeš",
+      "subject": "josef-prokes",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/vertikala-9661144/2",
+      "scopeSource": "https://api.mujrozhlas.cz/episodes/2a020e68-ff2c-3036-bcc1-fbb067ae9f30",
+      "quote": "Z různých úhlů se těmito otázkami zabývá katolická zpověď i psychoterapie.",
+      "reason": "Anotace vymezuje debatu odpuštěním, smířením, psychoterapií a zpovědí. K ověření vztahu celého příspěvku k fiskální politice chybí podrobnější text.",
+      "author": "Karolina Antlová (ČRo)",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "b984155",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/vertikala-9661144/2",
+      "date": "2026-12-06",
+      "person": "Josef Prokeš",
+      "subject": "josef-prokes",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/vertikala-9661144/2",
+      "scopeSource": "https://api.mujrozhlas.cz/episodes/2a020e68-ff2c-3036-bcc1-fbb067ae9f30",
+      "quote": "Z různých úhlů se těmito otázkami zabývá katolická zpověď i psychoterapie.",
+      "reason": "Anotace uvádí psychologickou a duchovní praxi. K určení postoje k osobním právům nebo závazným společenským pravidlům chybí výrok hosta.",
+      "author": "Karolina Antlová (ČRo)",
+      "creditMethod": "equal-share",
+      "participantCount": 2,
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "b984155",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/biolog-vlk-je-vniman-jako-zle-zvire-ne-neutralni-soucast-krajiny-nenavist-je-9660726",
+      "date": "2026-12-06",
+      "person": "Miroslav Kutal",
+      "subject": "miroslav-kutal",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/biolog-vlk-je-vniman-jako-zle-zvire-ne-neutralni-soucast-krajiny-nenavist-je-9660726",
+      "scopeSource": "https://plus.rozhlas.cz/biolog-vlk-je-vniman-jako-zle-zvire-ne-neutralni-soucast-krajiny-nenavist-je-9660726",
+      "quote": "Hospodářská zvířata tam, kde jsou k dispozici, pro ně vždy budou snadnější kořistí.",
+      "reason": "ČRo popisuje dopady návratu vlků na chovy a možnosti jejich ochrany. Popsané škody a ochranná opatření samy nedokládají postoj k celkovým veřejným výdajům nebo přerozdělování. Z dostupného textu nelze rozhodnout relevanci celého příspěvku.",
+      "author": "Miroslav Kutal",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "b984155",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/biolog-vlk-je-vniman-jako-zle-zvire-ne-neutralni-soucast-krajiny-nenavist-je-9660726",
+      "date": "2026-12-06",
+      "person": "Miroslav Kutal",
+      "subject": "miroslav-kutal",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/biolog-vlk-je-vniman-jako-zle-zvire-ne-neutralni-soucast-krajiny-nenavist-je-9660726",
+      "scopeSource": "https://plus.rozhlas.cz/biolog-vlk-je-vniman-jako-zle-zvire-ne-neutralni-soucast-krajiny-nenavist-je-9660726",
+      "quote": "Vnímání vlků zkreslují i pohádky a jiné kulturní příběhy",
+      "reason": "Doložená část se věnuje ekologii vlků, pytláctví, ochraně chovů a roli pohádek v postoji ke zvířeti. Jde o vztah ke zvěři a ochranu přírody. Text nedokládá část o osobních svobodách nebo rovných právech.",
+      "author": "Lenka Vahalová a jud (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "b984155",
+      "origin": "automated"
+    }
+  ],
+  "images": {
+    "mendelova-univerzita-v-brne": {
+      "source": "https://commons.wikimedia.org/wiki/File:Mendelu_logo_2019.jpg",
+      "credit": "Brebta (Wikimedia Commons), logo MENDELU 2019",
+      "license": "Public domain (PD-textlogo), označení instituce",
+      "image": "/profily/mendelova-univerzita-v-brne.jpg",
+      "original": true,
+      "retrievalSource": "https://upload.wikimedia.org/wikipedia/commons/9/90/Mendelu_logo_2019.jpg",
+      "alt": "Logo Mendelovy univerzity v Brně"
+    }
+  },
+  "credits": {
+    "https://plus.rozhlas.cz/vertikala-9661144/2": {
+      "presenter": "Karolina Antlová",
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/06/plus.json",
+      "byline": [
+        "Karolina Antlová"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/vertikala-9661144/2"
+    },
+    "https://plus.rozhlas.cz/biolog-vlk-je-vniman-jako-zle-zvire-ne-neutralni-soucast-krajiny-nenavist-je-9660726": {
+      "byline": [
+        "Lenka Vahalová",
+        "jud"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/biolog-vlk-je-vniman-jako-zle-zvire-ne-neutralni-soucast-krajiny-nenavist-je-9660726"
+    }
+  }
+}
