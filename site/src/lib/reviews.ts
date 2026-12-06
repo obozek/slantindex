@@ -31,3 +31,20 @@ export const publicDecisions = editorialObserved
   ? [...releaseDecisions, ...editorialReviews.appearances.filter(
     decision => !releasedEditions.has(decision.source + "\n" + decision.date))]
   : releaseDecisions;
+
+type PublicDecision = (typeof publicDecisions)[number];
+type AppearanceEvidence = {date: string; url: string; archiveUrl?: string};
+
+const appearanceKey = (person: string, date: string) => JSON.stringify([person, date]);
+const decisionsByPersonDate = Map.groupBy(publicDecisions, row => appearanceKey(row.person, row.date));
+
+export function decisionMatchesAppearance(decision: PublicDecision, appearance: AppearanceEvidence) {
+  return decision.date === appearance.date && (
+    decision.recording === appearance.archiveUrl || decision.source === appearance.url || decision.scopeSource === appearance.url
+  );
+}
+
+export function appearanceDecisions(person: string, appearance: AppearanceEvidence) {
+  return (decisionsByPersonDate.get(appearanceKey(person, appearance.date)) ?? [])
+    .filter(row => decisionMatchesAppearance(row, appearance));
+}

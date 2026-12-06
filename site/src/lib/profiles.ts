@@ -5,6 +5,7 @@ import institutionProfiles from "../../../data/research/institutions.json";
 import {data} from "./data";
 import {dayPackets, pragueDay} from "./days";
 import {anchor, organizations} from "./broadcasts";
+import {decisionMatchesAppearance} from "./reviews";
 import {batchItems, batchRecords} from "./text-batches";
 
 type ProfilePatch = {id:string; description?:string; appearances?:unknown[]};
@@ -28,6 +29,15 @@ const editorialAffiliationFacts = [
 
 export const photos: Record<string, {source:string; credit:string; license:string; alt?:string; image?:string; original?:boolean; retrievalSource?:string}> = {...pictures, ...batchRecords("images")};
 type Appearance = (typeof editorialGuestProfiles)[number]["appearances"][number];
+
+export function appearanceAnchor(appearance: Pick<Appearance, "date" | "show" | "url">) {
+  return "vystoupeni-" + appearance.date + "-" + anchor(appearance.show) + "-" + appearance.url;
+}
+
+export function appearanceHref(guestId: string, appearance: Pick<Appearance, "date" | "show" | "url">) {
+  return "/hoste/" + guestId + "/#" + encodeURIComponent(appearanceAnchor(appearance));
+}
+
 const airings = dayPackets.flatMap(day => day.airings);
 const byRecording = Map.groupBy(airings, airing => airing.recording);
 const programmeByDate = new Map(dayPackets.map(day => [day.date, new Map(day.entries?.map(entry => [entry.id, entry]))]));
@@ -90,6 +100,15 @@ export const guests = data.mode === "observed" && !namedRelease
       }).sort((a, b) => b.date.localeCompare(a.date))
     }))
   : [];
+
+const guestsByName = Map.groupBy(guests, guest => guest.name);
+
+export function appearanceHrefForDecision(decision: Parameters<typeof decisionMatchesAppearance>[0]) {
+  const matches = (guestsByName.get(decision.person) ?? []).flatMap(guest =>
+    guest.appearances.filter(appearance => decisionMatchesAppearance(decision, appearance))
+      .map(appearance => appearanceHref(guest.id, appearance)));
+  if (matches.length === 1) return matches[0];
+}
 
 export const guestsByExcerpt = Map.groupBy(
   guests.flatMap(guest => guest.appearances.filter(a => a.excerpt).map(a => ({source: a.url, guest, blockId: a.excerptBlock?.id}))),
@@ -162,6 +181,7 @@ export function guestsAtInstitution(id: string) {
 }
 
 const guestSlots = guests.flatMap(guest => guest.appearances.flatMap(appearance =>
-  appearance.slots.map(slot => ({id: slot.id, guest, institutionId: appearance.institution, affiliationRole: appearance.affiliationRole, workplace: appearance.workplace}))
+  appearance.slots.map(slot => ({id: slot.id, guest, href: appearanceHref(guest.id, appearance),
+    institutionId: appearance.institution, affiliationRole: appearance.affiliationRole, workplace: appearance.workplace}))
 ));
 export const guestsBySlot = Map.groupBy(guestSlots, row => row.id);

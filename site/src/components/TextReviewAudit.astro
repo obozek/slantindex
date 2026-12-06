@@ -1,6 +1,6 @@
 ---
 import {axes, axisName, data, dateText, number, signed} from "../lib/data";
-import {guests} from "../lib/profiles";
+import {appearanceHrefForDecision, guests} from "../lib/profiles";
 
 const review = data.textReviews;
 const decisions = review?.decisions ?? [];
@@ -51,8 +51,9 @@ const summaries = axes.map(axis => {
       <summary>Doklady k vyřazením · {axisName[axis]} ({number(excluded.length)})</summary>
       <ul>{excluded.map(row => {
         const id = guestIds.get(row.person);
+        const href = appearanceHrefForDecision(row) ?? (id && "/hoste/" + id + "/");
         return <li>
-          <strong>{id ? <a href={"/hoste/" + id + "/"}>{row.person}</a> : row.person}</strong> · <time datetime={row.date}>{dateText(row.date)}</time>
+          <strong>{href ? <a href={href}>{row.person}</a> : row.person}</strong> · <time datetime={row.date}>{dateText(row.date)}</time>
           <p>{row.reason}</p>
           <p><q>{row.quote}</q> · {row.author} · <a href={row.source}>Doklad ČRo ↗</a>
             {row.scopeSource && row.scopeSource !== row.source && <> · <a href={row.scopeSource}>Doklad k rozsahu ↗</a></>}</p>

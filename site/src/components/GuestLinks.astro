@@ -45,10 +45,10 @@ const dramaturgyAndSigned = roles?.dramaturgy && roles.byline?.length === 1 &&
   roles.byline[0] === roles.dramaturgy &&
   (roles.creditSource ?? Astro.props.source) === (roles.bylineSource ?? Astro.props.source);
 ---
-{credits.length > 0 && <p>{roles?.reportContributors ? "Doložení účastníci reportáže: " : credits.length + additionalGuests.length === 1 ? "Host: " : "Hosté: "}{credits.map(({guest, institutionId, affiliationRole, workplace}, index) => {
+{credits.length > 0 && <p>{roles?.reportContributors ? "Doložení účastníci reportáže: " : credits.length + additionalGuests.length === 1 ? "Host: " : "Hosté: "}{credits.map(({guest, href, institutionId, affiliationRole, workplace}, index) => {
   const institution = Astro.props.linkInstitutions && institutions.find(item => item.id === institutionId);
   return <>
-  {index > 0 && " · "}<a href={"/hoste/" + guest.id + "/"}>{guest.name}</a>
+  {index > 0 && " · "}<a href={href}>{guest.name}</a>
   {institution && <> ({affiliationRole ? affiliationRole.toLocaleLowerCase("cs") + " · " : workplace && "pracoviště: "}<a href={"/instituce/" + institution.id + "/"}>{institution.name}</a>)</>}
 </>; })}{additionalGuests.map(role => <> · {role}</>)}</p>}
 {roles && (presenter || roles.textBy || roles.archivalVoice || roles.interviewer || roles.preparedBy || roles.bookAuthor || roles.dramaturgy || roles.director || roles.cast || !!roles.byline?.length || roles.studentCoParticipant || roles.simulcast) && <p><small>

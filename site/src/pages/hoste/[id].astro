@@ -3,9 +3,9 @@ import GuestAffiliations from "../../components/GuestAffiliations.astro";
 import Layout from "../../components/Layout.astro";
 import ProfileImage from "../../components/ProfileImage.astro";
 import Dial from "../../components/Dial.astro";
-import {guests, institutions, photos} from "../../lib/profiles";
+import {appearanceAnchor, guests, institutions, photos} from "../../lib/profiles";
 import {institutionAssessment as assessmentForSubject} from "../../lib/institutions";
-import {publicAssessments, publicDecisions, relevanceLabels} from "../../lib/reviews";
+import {appearanceDecisions, publicAssessments, relevanceLabels} from "../../lib/reviews";
 import {assessmentOwnership} from "../../lib/assessment-selection";
 import {signed, statuses} from "../../lib/data";
 import {dayPackets, pragueDay} from "../../lib/days";
@@ -21,28 +21,32 @@ const publishedDays = new Set(dayPackets.map(packet => packet.date));
 <ProfileImage id={person.id} name={person.name}/></header>
 <section aria-labelledby="instituce-hosta"><h2 id="instituce-hosta">Vazby na instituce</h2>
 <GuestAffiliations guest={person.id}/></section>
-<section><h2>Doložená vystoupení</h2>{person.appearances.map((a, appearanceIndex) => <article>
+<section><h2>Doložená vystoupení</h2>{person.appearances.map((a, appearanceIndex) => <article class="appearance" id={appearanceAnchor(a)}>
 <p class="kicker">{a.show} · {dateText(a.date)}</p><h3><a href={a.url}>{a.topic} ↗</a></h3>
 {(a.date < data.first || a.date > data.last) && a.slots.length === 0 && <p>Toto textově doložené historické vystoupení leží mimo aktuální výpočetní okno {dateText(data.first)}–{dateText(data.last)}. Do současných ukazatelů ani pokrytí se nezapočítává.</p>}
 {a.institution ? <p>{a.affiliationRole ? a.affiliationRole + ": " : a.workplace ? "Pracoviště v době vysílání: " : "ČRo uvádí hosta za "}<a href={"/instituce/"+a.institution+"/"}>{a.workplace ?? institutions.find(i=>i.id===a.institution)?.name}</a>.</p> : null}
 {a.otherAffiliation && <p>{a.otherAffiliation.role}: <a href={"/instituce/" + a.otherAffiliation.institution + "/"}>{institutions.find(i => i.id === a.otherAffiliation.institution)?.name}</a>.</p>}
 {a.excerpt && <p><a href={"/porady/#ukazka-" + encodeURIComponent(a.excerpt.source)}>Doložená část pořadu</a>{a.excerptBlock && <> · <a href={"/den/" + a.date + "/#cast-" + a.excerptBlock.id}>Začátek bloku podle programu: {timeText(a.excerptBlock.start)}</a></>}</p>}
 {a.exactSlotUnknown && <p>Přesný čas rozhovoru není ověřen.{publishedDays.has(a.date) && <> <a href={"/den/" + a.date + "/#hoste-bez-casu"}>{a.programmeCandidates.length ? "Porovnat s anotacemi programu" : "Denní program ČRo Plus"}</a>.</>}</p>}
-{publicDecisions.filter(d=>d.person===person.name && d.date===a.date &&
-  (d.recording===a.archiveUrl || d.source===a.url || d.scopeSource===a.url) && d.assessment).map(d=>{
-  const review = publicAssessments[d.assessment!];
-  const institutionName = review?.organization
-    ? institutions.find(institution => institution.id === review.organization)?.name
-    : undefined;
-  const {owner} = assessmentOwnership(review, person, institutionName);
-  return review && <p>{axisName[d.axis]} · {review.status === "scored" ? "Doložené skóre" : "Dokončené posouzení"} {owner}: <a href={"/posudek/"+d.assessment+"/"}>{review.score === null ? statuses[review.status] : signed(review.score)}</a>{d.creditMethod === "equal-share" && <> · metodický podíl rovným dílem mezi {d.participantCount} hosty</>}</p>;
-})}
-{publicDecisions.filter(d=>d.person===person.name && d.date===a.date &&
-  (d.recording===a.archiveUrl || d.source===a.url || d.scopeSource===a.url) && !d.assessment).map(d => {
+{appearanceDecisions(person.name, a).map(d => {
     const source = d.scopeSource ?? d.source;
     const profileEvidence = d.axis === "economic" ? a.economicEvidence : a.culturalEvidence;
     const profileSource = profileEvidence?.url ?? a.url;
     const sameReason = d.reason === a[d.axis];
+    const review = d.assessment ? publicAssessments[d.assessment] : undefined;
+    if (review) {
+      const {owner} = assessmentOwnership(review, person);
+      return <div class="appearance-review">
+        <p>{axisName[d.axis]} · <a href={"/posudek/" + d.assessment + "/"}>{review.score === null ? statuses[review.status] : signed(review.score)} · Posouzení {owner}</a></p>
+        <details>
+          <summary>Důvod a doklad k účasti</summary>
+          <p>{d.reason}</p>
+          <p><q>{d.quote}</q> · {d.author} · {dateText(d.date)} · <a href={d.source}>Zdroj vydání</a>
+            {source !== d.source && <> · <a href={source}>Podklad k relevanci</a></>}</p>
+          {d.creditMethod === "equal-share" && <p>Metodický podíl rovným dílem mezi {d.participantCount} hosty.</p>}
+        </details>
+      </div>;
+    }
     return <p>{axisName[d.axis]} · {relevanceLabels[d.status]}. {sameReason ? <>
       <a href={`#osa-${d.axis}-vystoupeni-${appearanceIndex}`}>Důvod a doklad</a>
       {source !== profileSource && <> · <a href={source}>Zdroj rozhodnutí</a></>}
@@ -72,3 +76,9 @@ const publishedDays = new Set(dayPackets.map(packet => packet.date));
 })}</article>;
 })}</div></section>
 </div></Layout>
+<style>
+.appearance {scroll-margin-top: 1rem}
+.appearance:target {background: var(--wash)}
+.appearance-review > p {margin-bottom: .25rem}
+.appearance-review summary {cursor: pointer}
+</style>
