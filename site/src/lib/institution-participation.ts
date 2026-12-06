@@ -73,7 +73,10 @@ const ledgerRows: Participation[] = Object.values(data.records.episode).flatMap(
 
 const allRows = [...profileRows, ...ledgerRows];
 const last = [data.last, ...Object.keys(data.additionalSchedules ?? {})].sort().at(-1)!;
-const first = [data.first, ...allRows.flatMap(row => [row.date, ...row.slots.map(slot => slot.day)])].sort()[0];
+// The participation window follows documented transmissions. An archival
+// premiere outside the tracked schedules is provenance, not another airing.
+const participationDays = allRows.flatMap(row => row.slots.length ? row.slots.map(slot => slot.day) : [row.date]);
+const first = [data.first, ...participationDays].sort()[0];
 const names = new Map(institutions.map(it => [it.id, {name: it.name, href: "/instituce/" + it.id + "/"}]));
 for (const entity of Object.values(data.records.entity)) {
   if (entity.type !== "person") names.set(entity.id, {name: entity.name, href: entityUrl(entity.id)});

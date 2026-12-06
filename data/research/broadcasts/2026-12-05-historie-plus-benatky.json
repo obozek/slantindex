@@ -1,0 +1,33 @@
+[
+  {
+    "show": "Historie Plus",
+    "date": "2021-03-20",
+    "topic": "Založení Benátek a vzestup jejich námořního obchodu",
+    "source": "https://www.mujrozhlas.cz/historie-plus/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka",
+    "creditSource": "https://plus.rozhlas.cz/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka-8449725",
+    "organizations": [],
+    "guestCredits": [
+      {
+        "name": "Eva Doležalová",
+        "capacity": "historička Historického ústavu AV ČR"
+      },
+      {
+        "name": "Marie Buňatová",
+        "capacity": "historička Historického ústavu AV ČR"
+      },
+      {
+        "name": "Roman Zaoral",
+        "capacity": "historik Fakulty humanitních studií Univerzity Karlovy"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21441114,
+        "start": "2026-12-05T17:33:00+01:00",
+        "end": "2026-12-05T18:00:00+01:00",
+        "repeat": true,
+        "programmeQuote": "Benátky vyrostly z bažin a rákosových chatrčí"
+      }
+    ]
+  }
+]

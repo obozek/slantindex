@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-06",
+  "guestProfiles": [
+    {
+      "id": "eva-dolezalova",
+      "name": "Eva Doležalová",
+      "description": "Medievistka Historického ústavu Akademie věd ČR. Věnuje se středověkým církevním a kulturním dějinám.",
+      "appearances": [
+        {
+          "date": "2021-03-20",
+          "show": "Historie Plus",
+          "topic": "Založení Benátek a vzestup jejich námořního obchodu",
+          "url": "https://plus.rozhlas.cz/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka-8449725",
+          "archiveUrl": "https://www.mujrozhlas.cz/historie-plus/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka",
+          "institution": "historicky-ustav-av-cr",
+          "affiliationRole": "Odborné pracoviště při premiéře",
+          "roleNote": "Premiéru z 20. března 2021 uvádí ČRo. Program ČRo Plus dokládá reprízu 5. prosince 2026. Uvedená příslušnost popisuje odborné pracoviště při premiéře.",
+          "professionalSource": {
+            "label": "Profesní profil pracoviště",
+            "url": "https://www.hiu.cas.cz/seznam-pracovniku/9"
+          },
+          "economic": "V pořadu vykládá datování prvního osídlení a legendu o založení města. Z textu je doložen historický výklad bez postoje k současným daním, veřejným výdajům nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Milena Štráfeldová",
+            "date": "2026-12-05",
+            "locator": "Text ČRo Plus k repríze, výklad účinkujícího",
+            "quote": "Skutečný počátek Benátek je tak třeba hledat později",
+            "url": "https://plus.rozhlas.cz/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka-8449725"
+          },
+          "cultural": "V pořadu vykládá datování prvního osídlení a legendu o založení města. Jde o historický výklad bez postoje k současným osobním svobodám, rovným právům nebo závazným společenským pravidlům.",
+          "culturalEvidence": {
+            "author": "Milena Štráfeldová",
+            "date": "2026-12-05",
+            "locator": "Text ČRo Plus k repríze, výklad účinkujícího",
+            "quote": "Skutečný počátek Benátek je tak třeba hledat později",
+            "url": "https://plus.rozhlas.cz/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka-8449725"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marie-bunatova",
+      "name": "Marie Buňatová",
+      "description": "Historička Historického ústavu Akademie věd ČR. Zkoumá hospodářské a sociální dějiny raného novověku, zejména obchod a dějiny židovských komunit.",
+      "appearances": [
+        {
+          "date": "2021-03-20",
+          "show": "Historie Plus",
+          "topic": "Založení Benátek a vzestup jejich námořního obchodu",
+          "url": "https://plus.rozhlas.cz/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka-8449725",
+          "archiveUrl": "https://www.mujrozhlas.cz/historie-plus/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka",
+          "institution": "historicky-ustav-av-cr",
+          "affiliationRole": "Odborné pracoviště při premiéře",
+          "roleNote": "Premiéru z 20. března 2021 uvádí ČRo. Program ČRo Plus dokládá reprízu 5. prosince 2026. Uvedená příslušnost popisuje odborné pracoviště při premiéře.",
+          "professionalSource": {
+            "label": "Profesní profil pracoviště",
+            "url": "https://www.hiu.cas.cz/seznam-pracovniku/18"
+          },
+          "economic": "V pořadu vykládá dovoz a místní výrobu obchodovaného zboží ve středověku. Z textu je doložen historický výklad bez postoje k současným daním, veřejným výdajům nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Milena Štráfeldová",
+            "date": "2026-12-05",
+            "locator": "Text ČRo Plus k repríze, výklad účinkujícího",
+            "quote": "postupně naučili toto zboží i vyrábět",
+            "url": "https://plus.rozhlas.cz/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka-8449725"
+          },
+          "cultural": "V pořadu vykládá dovoz a místní výrobu obchodovaného zboží ve středověku. Jde o historický výklad bez postoje k současným osobním svobodám, rovným právům nebo závazným společenským pravidlům.",
+          "culturalEvidence": {
+            "author": "Milena Štráfeldová",
+            "date": "2026-12-05",
+            "locator": "Text ČRo Plus k repríze, výklad účinkujícího",
+            "quote": "postupně naučili toto zboží i vyrábět",
+            "url": "https://plus.rozhlas.cz/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka-8449725"
+          }
+        }
+      ]
+    },
+    {
+      "id": "roman-zaoral",
+      "name": "Roman Zaoral",
+      "description": "Historik a numismatik. Na Fakultě humanitních studií Univerzity Karlovy se věnuje hospodářským dějinám, dějinám každodennosti a česko-italským vztahům.",
+      "appearances": [
+        {
+          "date": "2021-03-20",
+          "show": "Historie Plus",
+          "topic": "Založení Benátek a vzestup jejich námořního obchodu",
+          "url": "https://plus.rozhlas.cz/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka-8449725",
+          "archiveUrl": "https://www.mujrozhlas.cz/historie-plus/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka",
+          "institution": "fakulta-humanitnich-studii-uk",
+          "affiliationRole": "Odborné pracoviště při premiéře",
+          "roleNote": "Premiéru z 20. března 2021 uvádí ČRo. Program ČRo Plus dokládá reprízu 5. prosince 2026. Uvedená příslušnost popisuje odborné pracoviště při premiéře. Ve výčtu účinkujících ČRo píše Zavoral, v samotném výkladu používá Zaoral. Správný tvar potvrzuje životopis fakulty.",
+          "professionalSource": {
+            "label": "Profesní profil pracoviště",
+            "url": "https://bakalar.fhs.cuni.cz/SHV-355-version1.pdf#page=1"
+          },
+          "economic": "V pořadu vykládá zeměpisný dosah středověkých benátských obchodních tras. Z textu je doložen historický výklad bez postoje k současným daním, veřejným výdajům nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Milena Štráfeldová",
+            "date": "2026-12-05",
+            "locator": "Text ČRo Plus k repríze, výklad účinkujícího",
+            "quote": "přepravovali zboží od Azovského moře",
+            "url": "https://plus.rozhlas.cz/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka-8449725"
+          },
+          "cultural": "V pořadu vykládá zeměpisný dosah středověkých benátských obchodních tras. Jde o historický výklad bez postoje k současným osobním svobodám, rovným právům nebo závazným společenským pravidlům.",
+          "culturalEvidence": {
+            "author": "Milena Štráfeldová",
+            "date": "2026-12-05",
+            "locator": "Text ČRo Plus k repríze, výklad účinkujícího",
+            "quote": "přepravovali zboží od Azovského moře",
+            "url": "https://plus.rozhlas.cz/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka-8449725"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Dohledaný portrét zatím nemá ověřené oprávnění k převzetí.",
+        "url": "https://www.descart.cz/lektor/4532/",
+        "label": "Zdroj portrétu"
+      }
+    }
+  ],
+  "institutions": [
+    {
+      "id": "fakulta-humanitnich-studii-uk",
+      "name": "Fakulta humanitních studií Univerzity Karlovy",
+      "kind": "Vysokoškolská fakulta",
+      "description": "Fakulta Univerzity Karlovy s humanitními a společenskovědními programy. Rozvíjí mimo jiné výzkum v historii, filosofii, sociologii a antropologii.",
+      "about": "https://fhs.cuni.cz/",
+      "publication": "https://veda.fhs.cuni.cz/FHSVEDA-25.html",
+      "finding": "Fakulta uvádí interdisciplinární výzkum propojený s výukou. Roman Zaoral v Historii Plus vykládá dějiny benátského obchodu jako historik s doloženým pracovištěm na fakultě.",
+      "logoRules": "https://pr.cuni.cz/PR-75.html",
+      "example": {
+        "date": "2026-12-05",
+        "show": "Historie Plus",
+        "topic": "Založení Benátek a vzestup jejich námořního obchodu",
+        "url": "https://plus.rozhlas.cz/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka-8449725"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-05",
+          "reason": "Rozhlasový výklad popisuje středověké obchodní trasy. Nedokládá stanovisko fakulty k dnešním daním, výdajům nebo přerozdělování.",
+          "document": "ČRo Plus, Historie Plus – repríza pořadu o Benátkách",
+          "url": "https://plus.rozhlas.cz/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka-8449725"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-05",
+          "reason": "Text dokládá Zaoralův odborný výklad v historickém pořadu. Chybí stanovisko fakulty k současným právům nebo společenským pravidlům.",
+          "document": "ČRo Plus, Historie Plus – repríza pořadu o Benátkách",
+          "url": "https://plus.rozhlas.cz/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka-8449725"
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka-8449725": {
+      "guests": [
+        "Eva Doležalová",
+        "Marie Buňatová",
+        "Roman Zaoral"
+      ],
+      "creditSource": "https://plus.rozhlas.cz/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka-8449725",
+      "preparedBy": "Milena Štráfeldová",
+      "preparedBySource": "https://plus.rozhlas.cz/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka-8449725",
+      "byline": [
+        "Milena Štráfeldová"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka-8449725"
+    }
+  },
+  "images": {
+    "eva-dolezalova": {
+      "source": "https://commons.wikimedia.org/wiki/File:Eva_Dole%C5%BEalov%C3%A1_AV_%C4%8CR_(cropped).jpg",
+      "credit": "Jana Plavec, Akademie věd ČR (původní výřez Sintakso)",
+      "license": "CC BY-SA 3.0",
+      "alt": "Portrét historičky Evy Doležalové"
+    },
+    "marie-bunatova": {
+      "source": "https://commons.wikimedia.org/wiki/File:Marie_Bu%C5%88atov%C3%A1_2022_(Czech_Academy_of_Sciences_27).jpg",
+      "credit": "Jana Plavec / Akademie věd ČR",
+      "license": "CC BY-SA 3.0",
+      "alt": "Portrét historičky Marie Buňatové"
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/historie-plus/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka",
+      "date": "2021-03-20",
+      "person": "Eva Doležalová",
+      "subject": "eva-dolezalova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka-8449725",
+      "scopeSource": "https://plus.rozhlas.cz/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka-8449725",
+      "quote": "Skutečný počátek Benátek je tak třeba hledat později",
+      "reason": "V pořadu vykládá datování prvního osídlení a legendu o založení města. Z textu je doložen historický výklad bez postoje k současným daním, veřejným výdajům nebo přerozdělování.",
+      "author": "Milena Štráfeldová",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "eaed65e",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/historie-plus/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka",
+      "date": "2021-03-20",
+      "person": "Eva Doležalová",
+      "subject": "eva-dolezalova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka-8449725",
+      "scopeSource": "https://plus.rozhlas.cz/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka-8449725",
+      "quote": "Skutečný počátek Benátek je tak třeba hledat později",
+      "reason": "V pořadu vykládá datování prvního osídlení a legendu o založení města. Jde o historický výklad bez postoje k současným osobním svobodám, rovným právům nebo závazným společenským pravidlům.",
+      "author": "Milena Štráfeldová",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "eaed65e",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/historie-plus/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka",
+      "date": "2021-03-20",
+      "person": "Marie Buňatová",
+      "subject": "marie-bunatova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka-8449725",
+      "scopeSource": "https://plus.rozhlas.cz/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka-8449725",
+      "quote": "postupně naučili toto zboží i vyrábět",
+      "reason": "V pořadu vykládá dovoz a místní výrobu obchodovaného zboží ve středověku. Z textu je doložen historický výklad bez postoje k současným daním, veřejným výdajům nebo přerozdělování.",
+      "author": "Milena Štráfeldová",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "eaed65e",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/historie-plus/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka",
+      "date": "2021-03-20",
+      "person": "Marie Buňatová",
+      "subject": "marie-bunatova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka-8449725",
+      "scopeSource": "https://plus.rozhlas.cz/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka-8449725",
+      "quote": "postupně naučili toto zboží i vyrábět",
+      "reason": "V pořadu vykládá dovoz a místní výrobu obchodovaného zboží ve středověku. Jde o historický výklad bez postoje k současným osobním svobodám, rovným právům nebo závazným společenským pravidlům.",
+      "author": "Milena Štráfeldová",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "eaed65e",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/historie-plus/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka",
+      "date": "2021-03-20",
+      "person": "Roman Zaoral",
+      "subject": "roman-zaoral",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka-8449725",
+      "scopeSource": "https://plus.rozhlas.cz/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka-8449725",
+      "quote": "přepravovali zboží od Azovského moře",
+      "reason": "V pořadu vykládá zeměpisný dosah středověkých benátských obchodních tras. Z textu je doložen historický výklad bez postoje k současným daním, veřejným výdajům nebo přerozdělování.",
+      "author": "Milena Štráfeldová",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "eaed65e",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/historie-plus/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka",
+      "date": "2021-03-20",
+      "person": "Roman Zaoral",
+      "subject": "roman-zaoral",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka-8449725",
+      "scopeSource": "https://plus.rozhlas.cz/o-zalozeni-benatek-v-roce-421-existuji-pochybnosti-pripousti-historicka-8449725",
+      "quote": "přepravovali zboží od Azovského moře",
+      "reason": "V pořadu vykládá zeměpisný dosah středověkých benátských obchodních tras. Jde o historický výklad bez postoje k současným osobním svobodám, rovným právům nebo závazným společenským pravidlům.",
+      "author": "Milena Štráfeldová",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "eaed65e",
+      "origin": "automated"
+    }
+  ]
+}

@@ -2640,7 +2640,8 @@
     "kind": "Veřejná výzkumná instituce",
     "description": "Historický ústav AV ČR uskutečňuje základní výzkum českých, československých a obecných dějin. Jaroslav Šebek v něm působí jako vedoucí vědecký pracovník.",
     "about": "https://www.hiu.cas.cz/o-nas",
-    "finding": "Oficiální profil potvrzuje Šebkovo zaměstnání a odborné zaměření na politické, sociální a církevní dějiny. ČRo jej uvádí jako historika, nikoli jako zástupce ústavu, a jeho popis současného katolicismu není schváleným institucionálním stanoviskem. Logo nezveřejňujeme: ústav sice nabízí soubory ke stažení, ale dohledaná stránka neuvádí podmínky dalšího užití.",
+    "logoRules": "https://www.hiu.cas.cz/loga-ke-stazeni",
+    "finding": "Oficiální profil potvrzuje Šebkovo zaměstnání a odborné zaměření na politické, sociální a církevní dějiny. ČRo jej uvádí jako historika, nikoli jako zástupce ústavu, a jeho popis současného katolicismu není schváleným institucionálním stanoviskem. Logo nezveřejňujeme bez ověřeného oprávnění podle pravidel ústavu.",
     "publication": "https://plus.rozhlas.cz/instituce-dalajlamy-nebo-debata-o-vztahu-lefebvristu-s-vatikanem-poslouchejte-9638103",
     "example": {
       "date": "2026-08-23",
