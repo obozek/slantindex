@@ -50,7 +50,7 @@
           "url": "https://dvojka.rozhlas.cz/ukrajinistka-lenka-vichova-rusku-se-nepodarilo-primet-ukrajinu-ke-kapitulaci-ted-9660954",
           "archiveUrl": "https://www.mujrozhlas.cz/jak-vidi/ukrajinistka-lenka-vichova-rusku-se-nepodarilo-primet-ukrajinu-ke-kapitulaci-ted-tlaci-na",
           "institution": null,
-          "roleNote": "Dvojka Víchovou uvádí jako hostku a Zitu Senkovou jako moderátorku. Víchová je zároveň uvedena u autorů článku. ČRo Plus tentýž rozhovor uvádí v programu jako reprízu. Vystupuje jako odbornice bez doloženého zastoupení instituce.",
+          "roleNote": "Dvojka Víchovou uvádí jako hostku a Zitu Senkovou jako moderátorku. Víchová je zároveň uvedena u autorů článku. ČRo Plus uvádí tentýž rozhovor jako reprízu 4. a 5. prosince. Moderování a obsazení dokládá článek Dvojky. Vystupuje jako odbornice bez doloženého zastoupení instituce.",
           "professionalSource": {
             "label": "Knihovna Václava Havla – medailon Lenky Víchové",
             "url": "https://www.vaclavhavel.cz/cs/index/kalendar/2819/svobodna-akademie-lenka-vichova"
@@ -111,6 +111,7 @@
       "preparedBy": "Jan Sedmidubský",
       "byline": ["Jan Sedmidubský"],
       "subject": "Vladimír Renčín",
+      "archivalVoice": "Vladimír Renčín",
       "creditSource": "https://plus.rozhlas.cz/vazny-humorista-vladimir-rencin-dokazal-vystihnout-absurditu-doby-nekolika-slovy-9661024"
     }
   },

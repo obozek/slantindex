@@ -381,6 +381,35 @@ class PublicVerificationTests(unittest.TestCase):
         self.assertFalse(any(r["recording"] == report["source"] for r in bundle["decisions"]))
         self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
 
+    def test_december_fifth_archive_repeats_use_earlier_edition_evidence(self):
+        data = edition("observed", end=date(2026, 12, 5))
+        episodes = {slot["id"]: ep for ep in data["broadcasts"] for slot in ep["slots"]}
+        for earlier, repeat in (
+            (21440995, 21441049), (21441031, 21441057), (21440974, 21441059),
+            (21441035, 21441065), (21440806, 21441081), (21384300, 21441102),
+            (21440693, 21441108), (21440693, 21441125),
+        ):
+            with self.subTest(repeat=repeat):
+                episode = episodes[earlier]
+                self.assertIs(episodes[repeat], episode)
+                source = next(slot for slot in episode["slots"] if slot["id"] == earlier)
+                aired = next(slot for slot in episode["slots"] if slot["id"] == repeat)
+                self.assertTrue(aired["repeat"])
+                self.assertTrue(source["programmeQuote"])
+                self.assertEqual(aired["programmeQuote"], source["programmeQuote"])
+        bundle = data["textReviews"]
+        ex_libris = episodes[21440693]
+        claims = [row for row in bundle["decisions"] if row["recording"] == ex_libris["source"]]
+        self.assertCountEqual([(row["axis"], row["status"], row["assessment"]) for row in claims],
+                              [("economic", "excluded", None),
+                               ("cultural", "relevant", "dingir-cultural-2026-12-01")])
+        self.assertTrue(all(row["organization"] == "Dingir" and row["person"] == "Zdeněk Vojtíšek"
+                            and row["date"] == "2026-12-01" and not row["slots"] for row in claims))
+        for repeat in (21441057, 21441081):
+            self.assertNotIn("listedGuestCount", episodes[repeat])
+            self.assertFalse(any(row["recording"] == episodes[repeat]["source"] for row in bundle["decisions"]))
+        self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
+
     def test_matched_documentary_repeats_keep_text_decisions_without_guest_weight(self):
         data = edition("observed", end=date(2026, 12, 4))
         parts = sorted((ep for ep in data["broadcasts"] if "tomana-broda" in ep["source"]),

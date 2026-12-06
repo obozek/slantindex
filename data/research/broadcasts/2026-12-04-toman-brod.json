@@ -45,7 +45,15 @@
         "id": 21441035,
         "start": "2026-12-04T21:10:00+01:00",
         "end": "2026-12-04T22:00:00+01:00",
-        "repeat": true
+        "repeat": true,
+        "programmeQuote": "vyprávěl svůj obsáhlý životní příběh publicistovi Milanu Hanušovi"
+      },
+      {
+        "id": 21441065,
+        "start": "2026-12-05T05:05:00+01:00",
+        "end": "2026-12-05T06:00:00+01:00",
+        "repeat": true,
+        "programmeQuote": "vyprávěl svůj obsáhlý životní příběh publicistovi Milanu Hanušovi"
       }
     ]
   }

@@ -35,16 +35,17 @@ function dailyPackets() {
 }
 export const dayPackets = dailyPackets();
 
-const evidencedOriginals = dayPackets.flatMap(day => day.airings.filter(slot =>
-  slot.programmeQuote && !slot.repeat && !slot.repeatCandidateOf));
-const originalsByEdition = Map.groupBy(evidencedOriginals, slot => JSON.stringify([slot.show, slot.recording]));
+const evidencedTerms = dayPackets.flatMap(day => day.airings.filter(slot =>
+  slot.programmeQuote && !slot.repeatCandidateOf))
+  .sort((left, right) => Date.parse(left.start) - Date.parse(right.start));
+const termsByEdition = Map.groupBy(evidencedTerms, slot => JSON.stringify([slot.show, slot.recording]));
 
-export function originalTerm(repeat: (typeof dayPackets)[number]["airings"][number]) {
+export function earlierTerm(repeat: (typeof dayPackets)[number]["airings"][number]) {
   if (!repeat.repeat || !repeat.programmeQuote) return;
-  const originals = originalsByEdition.get(JSON.stringify([repeat.show, repeat.recording]));
-  if (originals?.length !== 1) return;
-  const [original] = originals;
-  if (original.programmeQuote === repeat.programmeQuote && Date.parse(original.start) < Date.parse(repeat.start)) {
-    return original;
-  }
+  const terms = termsByEdition.get(JSON.stringify([repeat.show, repeat.recording])) ?? [];
+  const matches = terms.filter(slot => slot.programmeQuote === repeat.programmeQuote &&
+    Date.parse(slot.start) < Date.parse(repeat.start));
+  const originals = matches.filter(slot => !slot.repeat);
+  if (originals.length === 1) return originals[0];
+  return matches.findLast(slot => slot.repeat);
 }

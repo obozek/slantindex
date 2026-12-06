@@ -58,7 +58,7 @@
           "topic": "Budoucnost filmové série James Bond pod studiem Amazon MGM",
           "url": "https://plus.rozhlas.cz/z-pattisona-a-villeneuva-jsem-nadsena-rika-o-novem-bondovi-publicistka-novinar-9660910",
           "institution": null,
-          "roleNote": "ČRo uvádí Kristinu Roháčkovou a Jakuba Červinku jako dva hosty. Lucie Vopálenská debatu moderovala a je autorkou archivního záznamu. Program dokládá jednu premiéru a dvě reprízy. Kritika filmové tvorby není bez návrhu změny práv či závazných společenských pravidel kulturním skóre.",
+          "roleNote": "ČRo uvádí Kristinu Roháčkovou a Jakuba Červinku jako dva hosty. Lucie Vopálenská debatu moderovala a je autorkou archivního záznamu. Program dokládá první termín 4. prosince a tři reprízy, poslední doloženou 5. prosince ve 03:33. Kritika filmové tvorby není bez návrhu změny práv či závazných společenských pravidel kulturním skóre.",
           "professionalSource": {
             "label": "iROZHLAS.cz – Kristina Roháčková",
             "url": "https://www.irozhlas.cz/kristina-rohackova-5343720"
@@ -98,7 +98,7 @@
           "topic": "Budoucnost filmové série James Bond pod studiem Amazon MGM",
           "url": "https://plus.rozhlas.cz/z-pattisona-a-villeneuva-jsem-nadsena-rika-o-novem-bondovi-publicistka-novinar-9660910",
           "institution": null,
-          "roleNote": "ČRo uvádí Jakuba Červinku a Kristinu Roháčkovou jako dva hosty. Lucie Vopálenská byla moderátorka a autorka archivního záznamu. Program dokládá jednu premiéru a dvě reprízy. Červinka vystupuje jako herní žurnalista a znalec série, nikoli za organizaci.",
+          "roleNote": "ČRo uvádí Jakuba Červinku a Kristinu Roháčkovou jako dva hosty. Lucie Vopálenská byla moderátorka a autorka archivního záznamu. Program dokládá první termín 4. prosince a tři reprízy, poslední doloženou 5. prosince ve 03:33. Červinka vystupuje jako herní žurnalista a znalec série, nikoli za organizaci.",
           "professionalSource": {
             "label": "Indiana – Jakub Červinka",
             "url": "https://indian-tv.cz/redakce"
@@ -656,7 +656,8 @@
     "https://plus.rozhlas.cz/z-pattisona-a-villeneuva-jsem-nadsena-rika-o-novem-bondovi-publicistka-novinar-9660910": {
       "presenters": ["Lucie Vopálenská"],
       "guests": ["Kristina Roháčková", "Jakub Červinka"],
-      "byline": ["Lucie Vopálenská"],
+      "byline": ["Lucie Vopálenská", "dci"],
+      "bylineSource": "https://plus.rozhlas.cz/z-pattinsona-a-villeneuva-jsem-nadsena-rika-o-novem-bondovi-publicistka-novinar-9660910",
       "creditSource": "https://www.mujrozhlas.cz/pro-proti/z-pattisona-villeneuva-jsem-nadsena-rika-o-novem-bondovi-publicistka-novinar-zalezi-na"
     },
     "https://plus.rozhlas.cz/kalhousova-netanjahu-skodil-tim-ze-neumel-odejit-i-pro-cesko-bude-lepsi-kdyz-v-9660997": {

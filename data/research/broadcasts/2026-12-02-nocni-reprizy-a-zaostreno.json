@@ -56,13 +56,29 @@
         "id": 21440693,
         "start": "2026-12-01T20:05:00+01:00",
         "end": "2026-12-01T20:30:00+01:00",
-        "repeat": false
+        "repeat": false,
+        "programmeQuote": "Tilmann Moser popisuje své zkušenosti v knize Otrava Bohem"
       },
       {
         "id": 21440720,
         "start": "2026-12-02T03:05:00+01:00",
         "end": "2026-12-02T03:30:00+01:00",
-        "repeat": true
+        "repeat": true,
+        "programmeQuote": "Tilmann Moser popisuje své zkušenosti v knize Otrava Bohem"
+      },
+      {
+        "id": 21441108,
+        "start": "2026-12-05T16:07:00+01:00",
+        "end": "2026-12-05T16:30:00+01:00",
+        "repeat": true,
+        "programmeQuote": "Tilmann Moser popisuje své zkušenosti v knize Otrava Bohem"
+      },
+      {
+        "id": 21441125,
+        "start": "2026-12-05T21:05:00+01:00",
+        "end": "2026-12-05T21:30:00+01:00",
+        "repeat": true,
+        "programmeQuote": "Tilmann Moser popisuje své zkušenosti v knize Otrava Bohem"
       }
     ]
   },
@@ -78,7 +94,15 @@
         "id": 21440806,
         "start": "2026-12-02T20:05:00+01:00",
         "end": "2026-12-02T20:32:00+01:00",
-        "repeat": false
+        "repeat": false,
+        "programmeQuote": "Jak ovlivnila smrt Daphne maltskou žurnalistiku?"
+      },
+      {
+        "id": 21441081,
+        "start": "2026-12-05T09:33:00+01:00",
+        "end": "2026-12-05T10:00:00+01:00",
+        "repeat": true,
+        "programmeQuote": "Jak ovlivnila smrt Daphne maltskou žurnalistiku?"
       }
     ]
   }
