@@ -261,7 +261,7 @@
           "url": "https://plus.rozhlas.cz/je-vzdycky-hezke-videt-ze-pomoc-chudym-detem-stoji-lidem-za-rika-zakladatelka-9660905",
           "institution": "bwindi-orphans",
           "affiliationRole": "Zakladatelka a vedoucí organizace",
-          "roleNote": "ČRo uvádí Kateřinu Chauveau jako jedinou hostku a zakladatelku organizace Bwindi Orphans. Vladimír Kroc je moderátor a autor, dci je redakční spoluautor. Program dokládá premiéru 4. prosince; ranní vysílání téhož dne patří předchozímu vydání, proto se jako repríza této účasti nepočítá.",
+          "roleNote": "ČRo uvádí Kateřinu Chauveau jako jedinou hostku a zakladatelku organizace Bwindi Orphans. Vladimír Kroc je moderátor a autor, dci je redakční spoluautor. Program dokládá premiéru v pátek 4. prosince ve 22:05 a reprízu v sobotu 5. prosince ve 02:05. Ranní termín 4. prosince patří předchozímu vydání.",
           "professionalSource": {
             "label": "Bwindi Orphans – lidé projektu",
             "url": "https://www.bwindiorphans.org/?page_id=11"
@@ -554,7 +554,6 @@
         "topic": "Pomoc dětem v ugandském Bwindi a provoz organizace Bwindi Orphans",
         "url": "https://plus.rozhlas.cz/je-vzdycky-hezke-videt-ze-pomoc-chudym-detem-stoji-lidem-za-rika-zakladatelka-9660905"
       },
-      "logoRules": "https://www.bwindiorphans.org/?page_id=375",
       "axisNotes": [
         {
           "axis": "economic",
@@ -679,9 +678,11 @@
       "creditSource": "https://plus.rozhlas.cz/koubsky-o-kyberutoku-na-portal-obcana-je-prekvapive-jak-snadno-jde-vypadku-muze-9660949"
     },
     "https://plus.rozhlas.cz/je-vzdycky-hezke-videt-ze-pomoc-chudym-detem-stoji-lidem-za-rika-zakladatelka-9660905": {
-      "presenters": ["Vladimír Kroc"],
+      "presenter": "Vladimír Kroc",
+      "presenterSource": "https://plus.rozhlas.cz/je-vzdycky-hezke-videt-ze-pomoc-chudym-detem-stoji-lidem-za-rika-zakladatelka-9660905",
       "guests": ["Kateřina Chauveau"],
       "byline": ["Vladimír Kroc", "dci"],
+      "bylineSource": "https://plus.rozhlas.cz/je-vzdycky-hezke-videt-ze-pomoc-chudym-detem-stoji-lidem-za-rika-zakladatelka-9660905",
       "creditSource": "https://plus.rozhlas.cz/je-vzdycky-hezke-videt-ze-pomoc-chudym-detem-stoji-lidem-za-rika-zakladatelka-9660905"
     },
     "https://plus.rozhlas.cz/stojime-o-pracujici-ukrajince-administrativa-mela-byt-jednoducha-zada-9660998": {

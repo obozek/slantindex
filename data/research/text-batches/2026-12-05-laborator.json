@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-05",
+  "guestProfiles": [
+    {
+      "id": "viktor-zarsky",
+      "name": "Viktor Žárský",
+      "description": "Rostlinný biolog, který na Přírodovědecké fakultě Univerzity Karlovy vyučuje fyziologii a buněčnou biologii rostlin.",
+      "portraitNote": {
+        "text": "ČRo uvádí Viktora Žárského v popisu skupinové fotografie Kláry Holečkové. Oprávnění k převzetí fotografie není doložené.",
+        "url": "https://plus.rozhlas.cz/evrope-chybeji-kone-ne-jeleni-vedci-nasli-prekvapivy-recept-proti-pozarum-9661087",
+        "label": "ČRo Plus – skupinová fotografie a obrazový kredit vydání"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-05",
+          "show": "Laboratoř",
+          "topic": "Velcí býložravci, požáry a druhová rozmanitost v evropské krajině",
+          "url": "https://plus.rozhlas.cz/evrope-chybeji-kone-ne-jeleni-vedci-nasli-prekvapivy-recept-proti-pozarum-9661087",
+          "institution": null,
+          "otherAffiliation": {
+            "institution": "katedra-experimentalni-biologie-rostlin-prf-uk",
+            "role": "Pracoviště doložené Univerzitou Karlovou"
+          },
+          "roleNote": "ČRo uvádí hosta jako rostlinného biologa. Text dokládá vystoupení v odborné roli. Příslušnost k pracovišti dokládá univerzita. Moderuje Martina Mašková, která také podepsala článek. Jeden student je uveden jako spoluúčinkující. Program dokládá premiéru v 10:05 a reprízu ve 21:33.",
+          "professionalSource": {
+            "label": "Univerzita Karlova – pracoviště a výuka 2026/2027",
+            "url": "https://is.cuni.cz/studium/predmety/index.php?do=ucit&kod=08634&skr=2026"
+          },
+          "economic": "Žárský popisuje přínos střídání zemědělských a přírodních ploch pro biologickou rozmanitost. V doloženém odborném příspěvku neřeší celkovou výši daní, veřejných výdajů ani jejich přerozdělení.",
+          "economicEvidence": {
+            "author": "Viktor Žárský",
+            "date": "2026-12-05",
+            "locator": "Vliv zemědělské krajiny na rozmanitost",
+            "quote": "Může to podpořit biodiverzitu",
+            "url": "https://plus.rozhlas.cz/evrope-chybeji-kone-ne-jeleni-vedci-nasli-prekvapivy-recept-proti-pozarum-9661087"
+          },
+          "cultural": "Žárského příspěvek vysvětluje výskyt požárů a vliv pastvy na přírodu. Témata se týkají přírodních procesů a způsobu péče o krajinu, bez vztahu k osobním právům nebo závazným společenským pravidlům.",
+          "culturalEvidence": {
+            "author": "Viktor Žárský",
+            "date": "2026-12-05",
+            "locator": "Vývoj vegetace a požárů",
+            "quote": "začaly požáry",
+            "url": "https://plus.rozhlas.cz/evrope-chybeji-kone-ne-jeleni-vedci-nasli-prekvapivy-recept-proti-pozarum-9661087"
+          }
+        }
+      ]
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "vojtech-kotecky",
+      "appearances": [
+        {
+          "date": "2026-12-05",
+          "show": "Laboratoř",
+          "topic": "Velcí býložravci, požáry a druhová rozmanitost v evropské krajině",
+          "url": "https://plus.rozhlas.cz/evrope-chybeji-kone-ne-jeleni-vedci-nasli-prekvapivy-recept-proti-pozarum-9661087",
+          "institution": null,
+          "otherAffiliation": {
+            "institution": "centrum-pro-otazky-zivotniho-prostredi-uk",
+            "role": "Pracoviště doložené Univerzitou Karlovou"
+          },
+          "roleNote": "ČRo uvádí hosta jako odborníka na životní prostředí. Text dokládá vystoupení v odborné roli. Příslušnost k pracovišti dokládá univerzita. Moderuje Martina Mašková, která také podepsala článek. Jeden student je uveden jako spoluúčinkující. Program dokládá premiéru v 10:05 a reprízu ve 21:33.",
+          "professionalSource": {
+            "label": "Centrum pro otázky životního prostředí UK – odborná debata ze září 2026",
+            "url": "https://www.czp.cuni.cz/cz/novinky/zveme-vas-na-panelovou-diskusi-jak-cesku-vratit-prirodu-streda-16-9-11-45-13-00"
+          },
+          "economic": "Kotecký vykládá výsledek studie o ekologické funkci zvířat spásajících trávu a popisuje vznik projektů pastvy. V tomto příspěvku neřeší celkovou výši daní, veřejných výdajů ani přerozdělování.",
+          "economicEvidence": {
+            "author": "Vojtěch Kotecký",
+            "date": "2026-12-05",
+            "locator": "Výklad studie o velkých býložravcích",
+            "quote": "chybí, jsou spásači, typicky koně",
+            "url": "https://plus.rozhlas.cz/evrope-chybeji-kone-ne-jeleni-vedci-nasli-prekvapivy-recept-proti-pozarum-9661087"
+          },
+          "cultural": "Přehled vzniku evropských projektů pastvy a jejich ekologického významu neřeší osobní práva, rovnost ani závazná společenská pravidla.",
+          "culturalEvidence": {
+            "author": "Vojtěch Kotecký",
+            "date": "2026-12-05",
+            "locator": "Vznik projektů pastvy v Evropě",
+            "quote": "Podobné projekty začaly vznikat už v 80. letech",
+            "url": "https://plus.rozhlas.cz/evrope-chybeji-kone-ne-jeleni-vedci-nasli-prekvapivy-recept-proti-pozarum-9661087"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "katedra-experimentalni-biologie-rostlin-prf-uk",
+      "name": "Katedra experimentální biologie rostlin PřF UK",
+      "kind": "Katedra Přírodovědecké fakulty Univerzity Karlovy",
+      "description": "Katedra zajišťuje výuku a výzkum v biologii rostlin, od buněčné biologie po ekofyziologii.",
+      "about": "https://natur.cuni.cz/biologie/katedry-a-pracoviste/katedra-experimentalni-biologie-rostlin/o-katedre",
+      "publication": "https://is.cuni.cz/studium/predmety/index.php?do=ucit&kod=08634&skr=2026",
+      "finding": "Univerzita uvádí Viktora Žárského u výuky na této katedře v akademickém roce 2026/2027. ČRo jej představuje v odborné roli. Text vydání nedokládá zastupování katedry, fakulty ani univerzity. Pro samostatné logo katedry chybí doklad o oprávnění k převzetí.",
+      "example": {
+        "date": "2026-12-05",
+        "show": "Laboratoř",
+        "topic": "Velcí býložravci, požáry a druhová rozmanitost v evropské krajině",
+        "url": "https://plus.rozhlas.cz/evrope-chybeji-kone-ne-jeleni-vedci-nasli-prekvapivy-recept-proti-pozarum-9661087"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-05",
+          "reason": "Popis výuky a výzkumu nedokládá stanovisko katedry k veřejným výdajům, daním ani přerozdělování.",
+          "document": "PřF UK – O katedře",
+          "url": "https://natur.cuni.cz/biologie/katedry-a-pracoviste/katedra-experimentalni-biologie-rostlin/o-katedre"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-05",
+          "reason": "Popis odborných oborů katedry nedokládá její stanovisko k osobním právům, rovnosti ani závazným společenským pravidlům.",
+          "document": "PřF UK – O katedře",
+          "url": "https://natur.cuni.cz/biologie/katedry-a-pracoviste/katedra-experimentalni-biologie-rostlin/o-katedre"
+        }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "viktor-zarsky",
+      "institution": "katedra-experimentalni-biologie-rostlin-prf-uk",
+      "role": "Výuka fyziologie a buněčné biologie rostlin v akademickém roce 2026/2027",
+      "checked": "2026-12-06",
+      "source": "https://is.cuni.cz/studium/predmety/index.php?do=ucit&kod=08634&skr=2026",
+      "label": "Univerzita Karlova – výuka a pracoviště"
+    }
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/evrope-chybeji-kone-ne-jeleni-vedci-nasli-prekvapivy-recept-proti-pozarum-9661087": {
+      "presenter": "Martina Mašková",
+      "presenterSource": "https://plus.rozhlas.cz/evrope-chybeji-kone-ne-jeleni-vedci-nasli-prekvapivy-recept-proti-pozarum-9661087",
+      "byline": [
+        "Martina Mašková"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/evrope-chybeji-kone-ne-jeleni-vedci-nasli-prekvapivy-recept-proti-pozarum-9661087",
+      "studentCoParticipant": true
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://plus.rozhlas.cz/evrope-chybeji-kone-ne-jeleni-vedci-nasli-prekvapivy-recept-proti-pozarum-9661087",
+      "date": "2026-12-05",
+      "person": "Viktor Žárský",
+      "subject": "viktor-zarsky",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/evrope-chybeji-kone-ne-jeleni-vedci-nasli-prekvapivy-recept-proti-pozarum-9661087",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/05/plus.json",
+      "quote": "Může to podpořit biodiverzitu",
+      "reason": "Žárský popisuje přínos střídání zemědělských a přírodních ploch pro biologickou rozmanitost. V doloženém odborném příspěvku neřeší celkovou výši daní, veřejných výdajů ani jejich přerozdělení.",
+      "author": "Viktor Žárský",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "330909c",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/evrope-chybeji-kone-ne-jeleni-vedci-nasli-prekvapivy-recept-proti-pozarum-9661087",
+      "date": "2026-12-05",
+      "person": "Viktor Žárský",
+      "subject": "viktor-zarsky",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/evrope-chybeji-kone-ne-jeleni-vedci-nasli-prekvapivy-recept-proti-pozarum-9661087",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/05/plus.json",
+      "quote": "začaly požáry",
+      "reason": "Žárského příspěvek vysvětluje výskyt požárů a vliv pastvy na přírodu. Témata se týkají přírodních procesů a způsobu péče o krajinu, bez vztahu k osobním právům nebo závazným společenským pravidlům.",
+      "author": "Viktor Žárský",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "330909c",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/evrope-chybeji-kone-ne-jeleni-vedci-nasli-prekvapivy-recept-proti-pozarum-9661087",
+      "date": "2026-12-05",
+      "person": "Vojtěch Kotecký",
+      "subject": "vojtech-kotecky",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/evrope-chybeji-kone-ne-jeleni-vedci-nasli-prekvapivy-recept-proti-pozarum-9661087",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/05/plus.json",
+      "quote": "chybí, jsou spásači, typicky koně",
+      "reason": "Kotecký vykládá výsledek studie o ekologické funkci zvířat spásajících trávu a popisuje vznik projektů pastvy. V tomto příspěvku neřeší celkovou výši daní, veřejných výdajů ani přerozdělování.",
+      "author": "Vojtěch Kotecký",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "330909c",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/evrope-chybeji-kone-ne-jeleni-vedci-nasli-prekvapivy-recept-proti-pozarum-9661087",
+      "date": "2026-12-05",
+      "person": "Vojtěch Kotecký",
+      "subject": "vojtech-kotecky",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/evrope-chybeji-kone-ne-jeleni-vedci-nasli-prekvapivy-recept-proti-pozarum-9661087",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/05/plus.json",
+      "quote": "Podobné projekty začaly vznikat už v 80. letech",
+      "reason": "Přehled vzniku evropských projektů pastvy a jejich ekologického významu neřeší osobní práva, rovnost ani závazná společenská pravidla.",
+      "author": "Vojtěch Kotecký",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "330909c",
+      "origin": "automated"
+    }
+  ]
+}

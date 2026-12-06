@@ -15,6 +15,7 @@ interface EditionCredits {
   byline?: string[];
   bylineSource?: string;
   additionalGuests?: string[];
+  studentCoParticipant?: boolean;
   simulcast?: {station: string; schedule: string; slotId: number; policy?: string};
 }
 const rolesBySource: Record<string, EditionCredits> = {...editions, ...batchRecords("credits")};
@@ -34,12 +35,13 @@ const preparedAndSigned = roles?.preparedBy && roles.byline?.length === 1 &&
   {index > 0 && " · "}<a href={"/hoste/" + guest.id + "/"}>{guest.name}</a>
   {institution && <> ({affiliationRole ? affiliationRole.toLocaleLowerCase("cs") + " · " : workplace && "pracoviště: "}<a href={"/instituce/" + institution.id + "/"}>{institution.name}</a>)</>}
 </>; })}{additionalGuests.map(role => <> · {role}</>)}</p>}
-{roles && (roles.presenter || roles.interviewer || roles.preparedBy || roles.director || roles.cast || !!roles.byline?.length || roles.simulcast) && <p><small>
+{roles && (roles.presenter || roles.interviewer || roles.preparedBy || roles.director || roles.cast || !!roles.byline?.length || roles.studentCoParticipant || roles.simulcast) && <p><small>
   {roles.presenter && <>{sharedByline ? "Moderování a autorství článku ČRo: " : "Moderuje "}{roles.presenterSource ? <a href={roles.presenterSource}>{roles.presenter}</a> : roles.presenter}. </>}
   {roles.interviewer && <>Rozhovor vede {roles.interviewerSource ? <a href={roles.interviewerSource}>{roles.interviewer}</a> : roles.interviewer}. </>}
   {roles.preparedBy && <>{preparedAndSigned ? "Příprava pořadu a autorství článku ČRo: " : "Příprava pořadu · "}{roles.preparedBySource ? <a href={roles.preparedBySource}>{roles.preparedBy}</a> : roles.preparedBy}. </>}
   {roles.director && <>Režie · {roles.director}. </>}
   {roles.cast && <>Hrají · {roles.cast} </>}
   {!sharedByline && !preparedAndSigned && roles.byline?.length && <>Podpis článku ČRo: {roles.bylineSource ? <a href={roles.bylineSource}>{roles.byline.join(", ")}</a> : roles.byline.join(", ")}.</>}
+  {roles.studentCoParticipant && <>Spoluúčinkuje student. </>}
   {roles.simulcast && <> Souběžné vysílání: <a href={roles.simulcast.schedule}>{roles.simulcast.station} · termín {roles.simulcast.slotId}</a>{roles.simulcast.policy && <> · <a href={roles.simulcast.policy}>Doklad ČRo o společném vysílání</a></>}.</>}
 </small></p>}

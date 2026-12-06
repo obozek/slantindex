@@ -170,13 +170,37 @@ class PublicVerificationTests(unittest.TestCase):
         self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
         response = {"data": [{"id": slot["id"], "description": slot["programmeQuote"] + " Anotace vydání."}
                              for slot in episode["slots"]]}
-        compare_programme_text(data, day, response)
+        candidate_release = {**data, "broadcasts": [episode]}
+        compare_programme_text(candidate_release, day, response)
         response["data"][1]["description"] += " Jiné vysílání."
         with self.assertRaisesRegex(ValueError, "matching annotation"):
-            compare_programme_text(data, day, response)
+            compare_programme_text(candidate_release, day, response)
         evening["repeatCandidateOf"] = evening["id"]
         with self.assertRaisesRegex(ValueError, "Invalid repeat candidate"):
             verify(data)
+
+    def test_documented_repeats_keep_attributions_on_the_original_edition(self):
+        data = edition("observed", end=date(2026, 12, 5))
+        episodes = {row["creditSource"].rsplit("-", 1)[-1]: row for row in data["broadcasts"]
+                    if row.get("creditSource")}
+        for source, slots, people, organization in (
+            ("9660905", [21441037, 21441053], {"Kateřina Chauveau"}, "Bwindi Orphans"),
+            ("9661087", [21441083, 21441127], {"Viktor Žárský", "Vojtěch Kotecký"}, None),
+        ):
+            with self.subTest(source=source):
+                episode = episodes[source]
+                self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]],
+                                 list(zip(slots, [False, True])))
+                self.assertEqual(episode["listedGuestCount"], len(people))
+                self.assertEqual(episode["organizations"], [organization] if organization else [])
+                decisions = [row for row in data["textReviews"]["decisions"]
+                             if row["recording"] == episode["source"]]
+                self.assertCountEqual([(row["person"], row["axis"]) for row in decisions],
+                                      [(person, axis) for person in people for axis in ("economic", "cultural")])
+                self.assertTrue(all(row["status"] == "excluded" and row["assessment"] is None
+                                    and row["organization"] == organization and not row["slots"]
+                                    for row in decisions))
+        self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
 
     def test_film_incentives_review_belongs_to_the_producers_association(self):
         data = edition("observed", end=date(2026, 12, 5))

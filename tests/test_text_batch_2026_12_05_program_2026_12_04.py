@@ -49,7 +49,7 @@ class TextBatch20261205Program20261204Test(unittest.TestCase):
 
     def test_twelve_editions_cover_eighteen_program_terms_and_eight_reprises(self):
         self.assertEqual(len(self.broadcasts), 12)
-        slots = [slot for item in self.broadcasts for slot in item["slots"]]
+        slots = [slot for item in self.broadcasts for slot in item["slots"] if slot["start"][:10] == DATE]
         self.assertEqual(len(slots), 18)
         self.assertEqual(sum(slot["repeat"] for slot in slots), 8)
         self.assertEqual(len({slot["id"] for slot in slots}), 18)
@@ -75,7 +75,8 @@ class TextBatch20261205Program20261204Test(unittest.TestCase):
             name
             for url, credits in self.batch["credits"].items()
             if url in source_urls
-            for name in [*credits["presenters"], *credits["byline"]]
+            for name in [*credits.get("presenters", []), credits.get("presenter"), *credits["byline"]]
+            if name
         }
         self.assertTrue(guests.isdisjoint(editorial))
 

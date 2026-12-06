@@ -1,0 +1,36 @@
+[
+  {
+    "show": "Laboratoř",
+    "date": "2026-12-05",
+    "topic": "Velcí býložravci, požáry a druhová rozmanitost v evropské krajině",
+    "source": "https://plus.rozhlas.cz/evrope-chybeji-kone-ne-jeleni-vedci-nasli-prekvapivy-recept-proti-pozarum-9661087",
+    "creditSource": "https://plus.rozhlas.cz/evrope-chybeji-kone-ne-jeleni-vedci-nasli-prekvapivy-recept-proti-pozarum-9661087",
+    "guestCredits": [
+      {
+        "name": "Viktor Žárský",
+        "capacity": "rostlinný biolog"
+      },
+      {
+        "name": "Vojtěch Kotecký",
+        "capacity": "odborník na životní prostředí"
+      }
+    ],
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21441083,
+        "start": "2026-12-05T10:05:00+01:00",
+        "end": "2026-12-05T10:30:00+01:00",
+        "repeat": false,
+        "programmeQuote": "Jak velcí býložravci prospívají evropské krajině?"
+      },
+      {
+        "id": 21441127,
+        "start": "2026-12-05T21:33:00+01:00",
+        "end": "2026-12-05T22:00:00+01:00",
+        "repeat": true,
+        "programmeQuote": "Jak velcí býložravci prospívají evropské krajině?"
+      }
+    ]
+  }
+]
