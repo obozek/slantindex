@@ -3,7 +3,7 @@ import {guests, guestsByExcerpt, excerptBlocks} from "../../lib/profiles";
 import GuestLinks from "../../components/GuestLinks.astro";
 import Layout from "../../components/Layout.astro";
 import { dateText, number, timeText } from "../../lib/data";
-import { dayPackets, pragueDay } from "../../lib/days";
+import { dayPackets, originalTerm, pragueDay } from "../../lib/days";
 
 export function getStaticPaths() {
   return dayPackets.map(packet => ({ params: { date: packet.date }, props: { packet } }));
@@ -67,20 +67,23 @@ const clock = new Intl.DateTimeFormat("cs-CZ", {timeZone: "Europe/Prague", hour:
   {packet.airings.length > 0 && <section>
     <h2>Doložená vydání</h2>
     <p>Časy jsou plánované.{!packet.outsideWindow && " Odhad minut patří všem externím hostům v termínu dohromady."}</p>
-    <ol class="airings">{packet.airings.map(slot =>
-      <li id={"termin-" + slot.id}>
+    <ol class="airings">{packet.airings.map(slot => {
+      const original = originalTerm(slot);
+      return <li id={"termin-" + slot.id}>
         <time datetime={slot.start}>{clock.format(new Date(slot.start))}</time>
         <div><strong>{slot.show}</strong>{slot.repeat && " · repríza"}
           <p><a href={slot.recording}>{slot.topic}{slot.creditSource === slot.recording && " · obsazení ČRo"} ↗</a></p>
           <small>Konec podle programu {timeText(slot.end)} · ID {slot.id}</small>
           {slot.programmeQuote && <p><a href={slot.schedule}>Doklad z programu ČRo</a> · <q>{slot.programmeQuote}</q></p>}
+          {original && <p><a href={"/den/" + pragueDay(original.start) + "/#termin-" + original.id}>První doložený termín · {timeText(original.start)}</a></p>}
           {slot.repeatCandidateOf && <p>Možná repríza. Anotace se shoduje s <a href={"#termin-" + slot.repeatCandidateOf}>dřívějším termínem</a>, ale ČRo termín jako reprízu neoznačil.</p>}
           {slot.externalGuests !== null && <p>Externí účastníci se započteným vystoupením: {slot.externalGuests}.
             {" "}{slot.estimatedMinutes ? `Odhad ${number(slot.estimatedMinutes)} min.` : "Bez přidělených minut."}</p>}
           <GuestLinks linkInstitutions source={slot.creditSource ?? slot.recording} slot={slot.id}/>
           {slot.creditSource && slot.creditSource !== slot.recording && <a href={slot.creditSource}>Obsazení podle ČRo ↗</a>}
         </div>
-      </li>)}</ol>
+      </li>;
+    })}</ol>
   </section>}
 </Layout>
 <style>

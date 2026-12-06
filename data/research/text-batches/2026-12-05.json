@@ -140,7 +140,7 @@
           "institution": "herzlovo-centrum-izraelskych-studii",
           "workplace": "Herzlovo centrum izraelských studií na FSV UK",
           "affiliationRole": "Ředitelka centra",
-          "roleNote": "ČRo uvádí Irenu Kalhousovou jako jedinou hostku a ředitelku Herzlova centra. Petr Vizina byl moderátor a autor archivního záznamu. Program dokládá premiéru a jednu reprízu. Titul dokládá odbornou afiliaci, nikoli pověření mluvit jménem centra; její analytické výroky se proto na instituci nepřenášejí.",
+          "roleNote": "ČRo uvádí Irenu Kalhousovou jako jedinou hostku a ředitelku Herzlova centra. Petr Vizina rozhovor vedl a s redakční značkou ert podepsal článek. Program dokládá první termín 4. prosince a dvě reprízy včetně ranního vysílání 5. prosince. Titul dokládá odbornou afiliaci, nikoli pověření mluvit jménem centra; její analytické výroky se proto na instituci nepřenášejí.",
           "professionalSource": {
             "label": "Herzlovo centrum – vedení centra",
             "url": "https://ims.fsv.cuni.cz/institut/lide-na-ims/herzlovo-centrum-izraelskych-studii"
@@ -180,7 +180,7 @@
           "topic": "Vzpomínky na únos rukojmích na japonském velvyslanectví v Limě",
           "url": "https://plus.rozhlas.cz/pred-30-lety-je-unesli-teroriste-v-peru-snazili-jsme-se-neztracet-nadeji-9661035",
           "institution": null,
-          "roleNote": "ČRo uvádí Evu a Lubomíra Hladíkovy jako dva hosty a spoluautory knihy. Světlana Witowská rozhovor vedla a s redakční značkou esta je autorkou textu. Program dokládá premiéru a jednu reprízu. Historická diplomatická role není aktuálním zastupováním Ministerstva zahraničních věcí.",
+          "roleNote": "ČRo uvádí Evu a Lubomíra Hladíkovy jako dva hosty a spoluautory knihy. Světlana Witowská rozhovor vedla a s redakční značkou esta je autorkou textu. Program dokládá první termín 4. prosince a dvě reprízy včetně nočního vysílání 5. prosince. Historická diplomatická role není aktuálním zastupováním Ministerstva zahraničních věcí.",
           "professionalSource": {
             "label": "Nakladatelství Zeď – Teror pod Andami",
             "url": "https://www.knihyzed.cz/teror-pod-andami/"
@@ -220,7 +220,7 @@
           "topic": "Vzpomínky na únos rukojmích na japonském velvyslanectví v Limě",
           "url": "https://plus.rozhlas.cz/pred-30-lety-je-unesli-teroriste-v-peru-snazili-jsme-se-neztracet-nadeji-9661035",
           "institution": null,
-          "roleNote": "ČRo uvádí Lubomíra a Evu Hladíkovy jako dva hosty a spoluautory knihy. Světlana Witowská byla moderátorka a spolu s redakční značkou esta autorka textu. Program dokládá premiéru a jednu reprízu. Bývalá diplomatická funkce není dokladem současného zastupování ministerstva.",
+          "roleNote": "ČRo uvádí Lubomíra a Evu Hladíkovy jako dva hosty a spoluautory knihy. Světlana Witowská byla moderátorka a spolu s redakční značkou esta autorka textu. Program dokládá první termín 4. prosince a dvě reprízy včetně nočního vysílání 5. prosince. Bývalá diplomatická funkce není dokladem současného zastupování ministerstva.",
           "professionalSource": {
             "label": "Nakladatelství Zeď – Teror pod Andami",
             "url": "https://www.knihyzed.cz/teror-pod-andami/"
@@ -344,7 +344,7 @@
           "url": "https://www.irozhlas.cz/zpravy-domov/pavlovi-dosla-trpelivost-zuna-je-fackovaci-panak-podle-novinare-ceske-obrane_2612040600_cen",
           "institution": "aktualne-cz",
           "affiliationRole": "Redaktor",
-          "roleNote": "ČRo uvádí Ondřeje Stratilíka jako jediného hosta a redaktora Aktuálně.cz; Matěj Skalický se ptá a je autorem pořadu, Kristýna Vašíčková editovala a Miroslav Tomek dělal rešerši. Program dokládá premiéru a jednu reprízu. Profesní titul dokládá pracoviště, nikoli pověření mluvit jménem Aktuálně.cz, proto se jeho výroky na instituci nepřenášejí.",
+          "roleNote": "ČRo uvádí Ondřeje Stratilíka jako jediného hosta a redaktora Aktuálně.cz; Matěj Skalický se ptá a je autorem pořadu, Kristýna Vašíčková editovala, Miroslav Tomek dělal rešerši a Tereza Velebilová je uvedená u textové verze. Program dokládá první termín 4. prosince a dvě reprízy včetně nočního vysílání 5. prosince. Profesní titul dokládá pracoviště, nikoli pověření mluvit jménem Aktuálně.cz, proto se jeho výroky na instituci nepřenášejí.",
           "professionalSource": {
             "label": "iROZHLAS – host a profesní role ve Vinohradské 12",
             "url": "https://www.irozhlas.cz/zpravy-domov/pavlovi-dosla-trpelivost-zuna-je-fackovaci-panak-podle-novinare-ceske-obrane_2612040600_cen"
@@ -662,7 +662,8 @@
     "https://plus.rozhlas.cz/kalhousova-netanjahu-skodil-tim-ze-neumel-odejit-i-pro-cesko-bude-lepsi-kdyz-v-9660997": {
       "presenters": ["Petr Vizina"],
       "guests": ["Irena Kalhousová"],
-      "byline": ["Petr Vizina"],
+      "byline": ["Petr Vizina", "ert"],
+      "bylineSource": "https://plus.rozhlas.cz/kalhousova-netanjahu-skodil-tim-ze-neumel-odejit-i-pro-cesko-bude-lepsi-kdyz-v-9660997",
       "creditSource": "https://www.mujrozhlas.cz/interview-plus/kalhousova-netanjahu-skodil-tim-ze-neumel-odejit-i-pro-cesko-bude-lepsi-kdyz-v"
     },
     "https://plus.rozhlas.cz/pred-30-lety-je-unesli-teroriste-v-peru-snazili-jsme-se-neztracet-nadeji-9661035": {
@@ -696,7 +697,7 @@
     "https://www.irozhlas.cz/zpravy-domov/pavlovi-dosla-trpelivost-zuna-je-fackovaci-panak-podle-novinare-ceske-obrane_2612040600_cen": {
       "presenters": ["Matěj Skalický"],
       "guests": ["Ondřej Stratilík"],
-      "byline": ["Matěj Skalický"],
+      "textBy": "Tereza Velebilová",
       "editor": "Kristýna Vašíčková",
       "research": "Miroslav Tomek",
       "creditSource": "https://www.irozhlas.cz/zpravy-domov/pavlovi-dosla-trpelivost-zuna-je-fackovaci-panak-podle-novinare-ceske-obrane_2612040600_cen"

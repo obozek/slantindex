@@ -34,3 +34,17 @@ function dailyPackets() {
   }));
 }
 export const dayPackets = dailyPackets();
+
+const evidencedOriginals = dayPackets.flatMap(day => day.airings.filter(slot =>
+  slot.programmeQuote && !slot.repeat && !slot.repeatCandidateOf));
+const originalsByEdition = Map.groupBy(evidencedOriginals, slot => JSON.stringify([slot.show, slot.recording]));
+
+export function originalTerm(repeat: (typeof dayPackets)[number]["airings"][number]) {
+  if (!repeat.repeat || !repeat.programmeQuote) return;
+  const originals = originalsByEdition.get(JSON.stringify([repeat.show, repeat.recording]));
+  if (originals?.length !== 1) return;
+  const [original] = originals;
+  if (original.programmeQuote === repeat.programmeQuote && Date.parse(original.start) < Date.parse(repeat.start)) {
+    return original;
+  }
+}

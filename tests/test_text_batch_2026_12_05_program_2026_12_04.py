@@ -75,7 +75,7 @@ class TextBatch20261205Program20261204Test(unittest.TestCase):
             name
             for url, credits in self.batch["credits"].items()
             if url in source_urls
-            for name in [*credits.get("presenters", []), credits.get("presenter"), *credits["byline"]]
+            for name in [*credits.get("presenters", []), credits.get("presenter"), *credits.get("byline", []), credits.get("textBy")]
             if name
         }
         self.assertTrue(guests.isdisjoint(editorial))
@@ -194,6 +194,7 @@ class TextBatch20261205Program20261204Test(unittest.TestCase):
         audit = {"minutes": 100, "approved": {axis: {} for axis in axes}}
         summary = {"axes": {axis: {} for axis in axes}}
         # Synthetic weights isolate the join and the relevance rules.
+        episode = {**episode, "slots": [slot for slot in episode["slots"] if slot["start"][:10] == DATE]}
         timings = [dict(recording=episode["source"], slotId=slot["id"],
                         externalGuests=1, minutes=minutes)
                    for slot, minutes in zip(episode["slots"], (10, 20), strict=True)]
@@ -217,8 +218,8 @@ class TextBatch20261205Program20261204Test(unittest.TestCase):
     def test_new_roles_and_reprise_are_textually_traceable(self):
         by_show = {item["show"]: item for item in self.broadcasts}
         vinohradska = by_show["Vinohradská 12"]
-        self.assertEqual([slot["repeat"] for slot in vinohradska["slots"]], [False, True])
-        self.assertEqual([slot["id"] for slot in vinohradska["slots"]], [21440977, 21441027])
+        self.assertEqual([slot["repeat"] for slot in vinohradska["slots"]], [False, True, True])
+        self.assertEqual([slot["id"] for slot in vinohradska["slots"]], [21440977, 21441027, 21441046])
         source = vinohradska["creditSource"]
         credits = self.batch["credits"][source]
         self.assertEqual(credits["presenters"], ["Matěj Skalický"])

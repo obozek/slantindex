@@ -17,13 +17,22 @@
         "id": 21440699,
         "start": "2026-12-01T22:05:00+01:00",
         "end": "2026-12-01T22:30:00+01:00",
-        "repeat": false
+        "repeat": false,
+        "programmeQuote": "Zásadní je, jak funguje rodina."
       },
       {
         "id": 21440716,
         "start": "2026-12-02T02:05:00+01:00",
         "end": "2026-12-02T02:30:00+01:00",
-        "repeat": true
+        "repeat": true,
+        "programmeQuote": "Zásadní je, jak funguje rodina."
+      },
+      {
+        "id": 21441112,
+        "start": "2026-12-05T17:10:00+01:00",
+        "end": "2026-12-05T17:30:00+01:00",
+        "repeat": true,
+        "programmeQuote": "Zásadní je, jak funguje rodina."
       }
     ]
   },

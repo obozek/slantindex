@@ -57,13 +57,22 @@
         "id": 21440986,
         "start": "2026-12-04T11:34:00+01:00",
         "end": "2026-12-04T12:00:00+01:00",
-        "repeat": false
+        "repeat": false,
+        "programmeQuote": "vyhlídky k překonání povolební patové situace"
       },
       {
         "id": 21441010,
         "start": "2026-12-04T15:33:00+01:00",
         "end": "2026-12-04T16:00:00+01:00",
-        "repeat": true
+        "repeat": true,
+        "programmeQuote": "vyhlídky k překonání povolební patové situace"
+      },
+      {
+        "id": 21441068,
+        "start": "2026-12-05T06:05:00+01:00",
+        "end": "2026-12-05T06:30:00+01:00",
+        "repeat": true,
+        "programmeQuote": "vyhlídky k překonání povolební patové situace"
       }
     ]
   },
@@ -89,13 +98,22 @@
         "id": 21440980,
         "start": "2026-12-04T10:34:00+01:00",
         "end": "2026-12-04T11:00:00+01:00",
-        "repeat": false
+        "repeat": false,
+        "programmeQuote": "Teror pod Andami"
       },
       {
         "id": 21441021,
         "start": "2026-12-04T17:33:00+01:00",
         "end": "2026-12-04T18:00:00+01:00",
-        "repeat": true
+        "repeat": true,
+        "programmeQuote": "Teror pod Andami"
+      },
+      {
+        "id": 21441051,
+        "start": "2026-12-05T01:33:00+01:00",
+        "end": "2026-12-05T02:00:00+01:00",
+        "repeat": true,
+        "programmeQuote": "Teror pod Andami"
       }
     ]
   },
@@ -204,13 +222,22 @@
         "id": 21440977,
         "start": "2026-12-04T10:10:00+01:00",
         "end": "2026-12-04T10:30:00+01:00",
-        "repeat": false
+        "repeat": false,
+        "programmeQuote": "Co Pavlovi na armádě vadí?"
       },
       {
         "id": 21441027,
         "start": "2026-12-04T19:05:00+01:00",
         "end": "2026-12-04T19:30:00+01:00",
-        "repeat": true
+        "repeat": true,
+        "programmeQuote": "Co Pavlovi na armádě vadí?"
+      },
+      {
+        "id": 21441046,
+        "start": "2026-12-05T00:36:00+01:00",
+        "end": "2026-12-05T01:00:00+01:00",
+        "repeat": true,
+        "programmeQuote": "Co Pavlovi na armádě vadí?"
       }
     ]
   },
@@ -263,7 +290,22 @@
     "creditSource": "https://radiozurnal.rozhlas.cz/chceme-zrusit-zestatneni-stavebnich-uredniku-napadame-transparentnost-prijeti-9661151",
     "guestCredits": [{"name": "Jan Sobotka", "capacity": "senátor za STAN, předseda senátorského klubu STAN a starosta Vrchlabí"}],
     "organizations": [],
-    "slots": [{"id": 21441018, "start": "2026-12-04T17:06:00+01:00", "end": "2026-12-04T17:30:00+01:00", "repeat": false}]
+    "slots": [
+      {
+        "id": 21441018,
+        "start": "2026-12-04T17:06:00+01:00",
+        "end": "2026-12-04T17:30:00+01:00",
+        "repeat": false,
+        "programmeQuote": "Bezmála padesátka senátorů napříč politickými stranami"
+      },
+      {
+        "id": 21441045,
+        "start": "2026-12-05T00:10:00+01:00",
+        "end": "2026-12-05T00:36:00+01:00",
+        "repeat": true,
+        "programmeQuote": "Bezmála padesátka senátorů napříč politickými stranami"
+      }
+    ]
   },
   {
     "show": "Archiv Plus",

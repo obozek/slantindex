@@ -202,6 +202,33 @@ class PublicVerificationTests(unittest.TestCase):
                                     for row in decisions))
         self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
 
+    def test_december_fifth_reprises_share_one_edition_and_its_reviews(self):
+        data = edition("observed", end=date(2026, 12, 5))
+        episodes = {slot["id"]: ep for ep in data["broadcasts"] for slot in ep["slots"]}
+        for earlier, repeat, guests, expected_statuses in (
+            (21441018, 21441045, {"Jan Sobotka"}, ("awaiting", "awaiting")),
+            (21440977, 21441046, {"Ondřej Stratilík"}, ("relevant", "excluded")),
+            (21440980, 21441051, {"Eva Hladíková", "Lubomír Hladík"}, ("excluded", "excluded")),
+            (21440986, 21441068, {"Irena Kalhousová"}, ("excluded", "awaiting")),
+            (21440699, 21441112, {"Martha Issová"}, ("excluded", "relevant")),
+        ):
+            with self.subTest(repeat=repeat):
+                original = episodes[earlier]
+                self.assertIs(episodes[repeat], original)
+                first, *_, replay = original["slots"]
+                self.assertEqual((first["id"], replay["id"], replay["repeat"]), (earlier, repeat, True))
+                self.assertTrue(first["programmeQuote"])
+                self.assertEqual(replay["programmeQuote"], first["programmeQuote"])
+                self.assertEqual(original["listedGuestCount"], len(guests))
+                decisions = [row for row in data["textReviews"]["decisions"]
+                             if row["recording"] == original["source"]]
+                self.assertCountEqual(
+                    [(row["person"], row["axis"], row["status"]) for row in decisions],
+                    [(person, axis, status) for person in guests for axis, status in
+                     zip(("economic", "cultural"), expected_statuses, strict=True)])
+                self.assertTrue(all(not row["slots"] and "premiereSlot" not in row for row in decisions))
+        self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
+
     def test_film_incentives_review_belongs_to_the_producers_association(self):
         data = edition("observed", end=date(2026, 12, 5))
         episode = next(item for item in data["broadcasts"] if item.get("creditSource", "").endswith("-9661242"))
