@@ -4,6 +4,7 @@ import Dashboard from "../components/Dashboard.astro";
 import Credits from "../components/Credits.astro";
 import {axes,axisName,airKinds,data,dateText,entityUrl,evidenceUrl,filters,name,number,roleNames,signed,statuses,timeText,viewUrl} from "../lib/data";
 import type {Credit,Point} from "../lib/data";
+import type {AssessmentCorrection} from "../lib/assessment-selection";
 import {publicAssessments, publicDecisions} from "../lib/reviews";
 import {appearanceHrefForDecision, guests, institutions} from "../lib/profiles";
 
@@ -30,6 +31,10 @@ const air=type==="airing"?rec.airing[id]:null;
 const ep=air?rec.episode[air.episode]:type==="episode"?rec.episode[id]:null;
 const institutional = type==="assessment" ? publicAssessments[id] : undefined;
 const review=type==="assessment"?institutional ?? rec.assessment[id]:null;
+const revisionScore = (snapshot: AssessmentCorrection["from"]) =>
+  snapshot.score === null ? statuses[snapshot.status] : signed(snapshot.score);
+const revisionPeriod = (snapshot: AssessmentCorrection["from"]) =>
+  "od " + dateText(snapshot.since) + (snapshot.until ? " do " + dateText(snapshot.until) + " (mimo tento den)" : "");
 const reviewGuest=review && institutional
   ? guests.find(guest=>guest.id===review.subject) : undefined;
 const reviewOrganization=institutional?.organization
@@ -84,5 +89,14 @@ return <article class="person" id={p}><h3><a href={entityUrl(p)}>{name(p)}</a></
 {(review.evidence || supportingNotes.length > 0) && <section><h2>Podklady hodnocení</h2>
 {review.evidence && <><blockquote>{review.evidence.quote}</blockquote><p>{review.evidence.author} · {dateText(review.evidence.date)} · {review.evidence.locator}</p><a href={evidenceUrl(review.evidence.url)}>Otevřít hlavní doklad ↗</a></>}
 {supportingNotes.length > 0 && <><h3>Další věcné doklady</h3>{supportingNotes.map(note=><p>{note.reason} <a href={evidenceUrl(note.url)}>{note.document} · {dateText(note.date)} ↗</a></p>)}</>}
-</section>}</>}
+</section>}
+{!!institutional?.corrections?.length && <details>
+  <summary>Historie posudku</summary>
+  <ol>{institutional.corrections.map(change => <li>
+    <p><strong>Revize {change.from.revision} → {change.to.revision}</strong> · {dateText(change.date)}</p>
+    <p>{revisionScore(change.from)} ({revisionPeriod(change.from)}) → {revisionScore(change.to)} ({revisionPeriod(change.to)})</p>
+    <p>{change.reason} <a href={evidenceUrl(change.source)}>Doklad k revizi {change.to.revision}</a></p>
+    <p>{change.origin === "automated" ? "Automatické posouzení" : change.origin} · {change.model} · <a href={"https://github.com/obozek/slantindex/blob/"+change.ruleVersion+"/METHODOLOGY.md"}>Verze metodiky {change.ruleVersion}</a></p>
+  </li>)}</ol>
+</details>}</>}
 </Layout>}

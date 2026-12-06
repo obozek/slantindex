@@ -1,6 +1,6 @@
 import reviewed from "../../../data/research/reviewed-contributions.json";
 import {data, type ReviewedContribution} from "./data";
-import {mergeEditorialAssessments} from "./assessment-selection";
+import {currentEditorialAssessments, mergeEditorialAssessments, type EditorialAssessment} from "./assessment-selection";
 import {batchItems} from "./text-batches";
 
 export const relevanceLabels = {
@@ -38,9 +38,9 @@ const editorialReviews = {
   appearances: [...reviewed.appearances, ...(batchItems("reviewedAppearances") as Array<Record<string, unknown> & {edition:string}>).map(
     ({edition, ...appearance}) => ({...appearance, recording: edition}))],
 } as unknown as typeof reviewed;
-const rawAssessments = Object.fromEntries(editorialReviews.assessments
-  .filter(review => review.decision === "approved" && review.publishable)
-  .map(review => [review.id, review]));
+const rawAssessments = currentEditorialAssessments(
+  editorialReviews.assessments as Array<(typeof reviewed.assessments)[number] & EditorialAssessment>,
+);
 const releaseReviews = data.researchWindow ?? data.textReviews;
 const releaseDecisions = releaseReviews?.decisions ?? [];
 const releasedEditions = new Set([...data.broadcasts, ...(data.textReviews?.unmatchedEditions ?? [])]

@@ -215,6 +215,8 @@ def compare_measure(reading, expected, path):
 
 def verify_sample(data, slots, lower, upper):
     audit = data["researchWindow"]
+    for review in audit.get("assessments", {}).values():
+        verify_assessment_corrections(review)
     by_show = defaultdict(list)
     used = set()
     for row in data["airtime"]:
@@ -589,6 +591,47 @@ def verify_contribution_corrections(decision):
           "latest contribution correction")
 
 
+def verify_assessment_corrections(review):
+    if "corrections" not in review:
+        return
+    chain = review["corrections"]
+    if not isinstance(chain, list) or not chain:
+        raise ValueError("Missing assessment correction history")
+    fields = {"revision", "status", "score", "since", "until"}
+    metadata = {"date", "origin", "model", "ruleVersion"}
+    previous = None
+    for change in chain:
+        if (not isinstance(change, dict)
+                or set(change) != metadata | {"from", "to", "reason", "source"}
+                or any(not isinstance(change[k], str) or not change[k].strip()
+                       for k in ("reason", "origin", "model", "ruleVersion", "source"))
+                or (witness := urlsplit(change["source"])).scheme != "https"
+                or not witness.hostname or witness.username):
+            raise ValueError("Invalid assessment correction")
+        for snapshot in (change["from"], change["to"]):
+            if (not isinstance(snapshot, dict) or set(snapshot) != fields
+                    or type(snapshot["revision"]) is not int or snapshot["revision"] < 1):
+                raise ValueError("Invalid assessment correction snapshot")
+            since = date.fromisoformat(snapshot["since"])
+            if snapshot["until"] is not None and date.fromisoformat(snapshot["until"]) <= since:
+                raise ValueError("Invalid assessment correction interval")
+            status, score = snapshot["status"], snapshot["score"]
+            if not (status == "scored" and type(score) is int and score in range(-2, 3)
+                    or status in ("insufficient", "disputed") and score is None):
+                raise ValueError("Invalid assessment correction score")
+        check(change["to"]["revision"], change["from"]["revision"] + 1, "assessment correction revision")
+        changed_at = date.fromisoformat(change["date"])
+        if previous is not None:
+            check(change["from"], previous["to"], "assessment correction continuity")
+            if changed_at < date.fromisoformat(previous["date"]):
+                raise ValueError("Assessment correction date order")
+        previous = change
+    check(previous["to"], {field: review[field] for field in fields}, "latest assessment correction")
+    check(tuple(previous[field] for field in ("date", "origin", "model", "ruleVersion")),
+          tuple(review[field] for field in ("reviewedAt", "origin", "model", "ruleVersion")),
+          "latest assessment correction attribution")
+
+
 def verify_text_reviews(data):
     bundle = data["textReviews"]
     if data["mode"] != "observed" or data["researchWindow"] is not None or data["records"]["entity"]:
@@ -664,6 +707,7 @@ def verify_text_reviews(data):
     institutional = {item["id"]: item["name"] for item in data["institutions"]}
     for assessment_id, review in assessments.items():
         check(review["id"], assessment_id, "text assessment ID")
+        verify_assessment_corrections(review)
         if review["axis"] not in AXES or review["decision"] != "approved" or review["publishable"] is not True:
             raise ValueError("Invalid public text assessment")
         if assessment_id not in referenced and (

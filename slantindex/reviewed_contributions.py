@@ -79,6 +79,81 @@ def current_appearances(claims):
         yield {field: value for field, value in claim.items() if field not in editorial_fields}, history[key]
 
 
+def current_assessments(records):
+    """Keep the original assessment rows and expose only the applicable revision."""
+    editorial_fields = {"previousRevision", "correctionReason", "correctionSource"}
+    snapshot_fields = ("revision", "status", "score", "since", "until")
+    reviews = {}
+    history = defaultdict(list)
+    accepted = {}
+    for record in records:
+        review = {key: value for key, value in record.items() if key not in editorial_fields}
+        key, revision = review["id"], review["revision"]
+        require(type(revision) is int and revision > 0, "Invalid assessment revision")
+        version = key, revision
+        if version in accepted:
+            require(accepted[version] == record, "An assessment revision is immutable")
+            continue
+        prior = reviews.get(key)
+        if "previousRevision" in record:
+            previous = record["previousRevision"]
+            require(type(previous) is int and previous > 0 and revision == previous + 1,
+                    "Invalid assessment revision")
+            require(prior is not None and prior["revision"] == previous, "Stale assessment correction")
+            require(all(review[field] == prior[field] for field in ("subject", "organization", "axis")),
+                    "Assessment correction changes its owner or axis")
+            require(isinstance(record.get("correctionReason"), str) and record["correctionReason"].strip(),
+                    "Missing assessment correction reason")
+            source(record.get("correctionSource"), False)
+            require(date.fromisoformat(review["reviewedAt"]) >= date.fromisoformat(prior["reviewedAt"]),
+                    "Invalid assessment correction date")
+        else:
+            require(prior is None and not editorial_fields.intersection(record), "Invalid assessment identity")
+        evidence = review["evidence"]
+        digest = hashlib.sha256(json.dumps(evidence, ensure_ascii=False, sort_keys=True,
+                                           separators=(",", ":")).encode()).hexdigest()
+        require(digest == review["evidenceHash"], "Invalid assessment evidence digest")
+        require(review["decision"] == "approved" and review["publishable"] is True
+                and review["status"] in ("scored", "disputed", "insufficient")
+                and ((type(review["score"]) is int and review["score"] in range(-2, 3))
+                     if review["status"] == "scored" else review["score"] is None),
+                "Unpublishable assessment")
+        require(review["axis"] in AXES and all(review[k] for k in (
+            "counterevidence", "reason", "subject", "ruleVersion", "origin", "model", "revision")), "Incomplete assessment")
+        require(all(evidence[k] for k in ("author", "locator", "quote")), "Incomplete quotation")
+        source(evidence["url"], False)
+        for day in (review["reviewedAt"], review["since"], evidence["date"]):
+            date.fromisoformat(day)
+        require(set(review) == {"id", "subject", "organization", "axis", "score", "since", "until", "decision",
+                "status", "publishable", "revision", "origin", "model", "ruleVersion", "reviewedAt", "reason",
+                "counterevidence", "evidence", "evidenceHash"} and
+                set(evidence) == {"author", "date", "url", "quote", "locator"}, "Unexpected public review fields")
+        since = date.fromisoformat(review["since"])
+        until = date.fromisoformat(review["until"]) if review["until"] else date.max
+        require(since < until, "Empty review interval")
+        if prior is not None:
+            history[key].append({
+                "from": {field: prior[field] for field in snapshot_fields},
+                "to": {field: review[field] for field in snapshot_fields},
+                "date": review["reviewedAt"], "origin": review["origin"], "model": review["model"],
+                "ruleVersion": review["ruleVersion"], "reason": record["correctionReason"],
+                "source": record["correctionSource"],
+            })
+        accepted[version] = record
+        reviews[key] = review
+
+    intervals = defaultdict(list)
+    for key, review in reviews.items():
+        intervals[review["subject"], review["axis"]].append(review)
+        if history[key]:
+            review["corrections"] = history[key]
+    for periods in intervals.values():
+        periods.sort(key=lambda review: review["since"])
+        for earlier, later in zip(periods, periods[1:]):
+            require(earlier["until"] and earlier["until"] <= later["since"], "Overlapping assessments")
+    return reviews
+
+
 def reviewed_window(directory, audit, broadcasts, timings, summary, complete, schedule=None, *,
                     public_institutions=(), as_of=None):
     """Validate public episode evidence and apply weights only in an audited window."""
@@ -98,35 +173,7 @@ def reviewed_window(directory, audit, broadcasts, timings, summary, complete, sc
         if episode.get("creditSource"):
             editions_by_credit[episode["creditSource"], episode["date"]].append(episode)
     premieres = station_premieres(episodes, timings, schedule)
-    reviews = {}
-    for review in bundle["assessments"]:
-        evidence = review["evidence"]
-        digest = hashlib.sha256(json.dumps(evidence, ensure_ascii=False, sort_keys=True,
-                                           separators=(",", ":")).encode()).hexdigest()
-        require(review["id"] not in reviews and digest == review["evidenceHash"], "Invalid assessment identity")
-        require(review["decision"] == "approved" and review["publishable"] is True
-                and review["status"] in ("scored", "disputed", "insufficient")
-                and ((type(review["score"]) is int and review["score"] in range(-2, 3))
-                     if review["status"] == "scored" else review["score"] is None),
-                "Unpublishable assessment")
-        require(review["axis"] in AXES and all(review[k] for k in (
-            "counterevidence", "reason", "subject", "ruleVersion", "origin", "model", "revision")), "Incomplete assessment")
-        require(all(evidence[k] for k in ("author", "locator", "quote")), "Incomplete quotation")
-        source(evidence["url"], False)
-        for day in (review["reviewedAt"], review["since"], evidence["date"]):
-            date.fromisoformat(day)
-        require(set(review) == {"id", "subject", "organization", "axis", "score", "since", "until", "decision",
-                "status", "publishable", "revision", "origin", "model", "ruleVersion", "reviewedAt", "reason",
-                "counterevidence", "evidence", "evidenceHash"} and
-                set(evidence) == {"author", "date", "url", "quote", "locator"}, "Unexpected public review fields")
-        since = date.fromisoformat(review["since"])
-        until = date.fromisoformat(review["until"]) if review["until"] else date.max
-        require(since < until, "Empty review interval")
-        for old in reviews.values():
-            if (old["subject"], old["axis"]) == (review["subject"], review["axis"]):
-                require((old["until"] and old["until"] <= review["since"]) or
-                        (review["until"] and review["until"] <= old["since"]), "Overlapping assessments")
-        reviews[review["id"]] = review
+    reviews = current_assessments(bundle["assessments"])
 
     decisions = []
     rows = defaultdict(list)

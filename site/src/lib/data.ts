@@ -35,7 +35,8 @@ export type Excerpt = {show:string; date:string; source:string; slotId:number; s
     kind:"interview"|"sequential_interview"|"joint_interview"|"correspondent_report";
     intro:[number,number];exit:[number,number];coreSeconds:number;aircheckWindows?:[number,number][];aircheck?:{url:string;sha256:string;slotId:number;start:string}}[]};
 type Coverage = {scoredMinutes:number; scoredGuests:number; firstAppearances:number; coverage:number|null; missingMinutes:number};
-type ReviewedPosition = Records["assessment"][string] & {organization:string|null; counterevidence:string; origin:string; ruleVersion:string};
+type ReviewedPosition = Records["assessment"][string] & {organization:string|null; counterevidence:string; origin:string;
+  ruleVersion:string; corrections?:import("./assessment-selection").AssessmentCorrection[]};
 type Relevance = "excluded" | "awaiting" | "relevant";
 type ContributionCorrection = {fromRevision:number; toRevision:number; fromStatus:Relevance; toStatus:Relevance;
   fromAssessment:string|null; toAssessment:string|null; date:string; origin:string; ruleVersion:string; reason:string; source:string};

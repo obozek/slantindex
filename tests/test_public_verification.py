@@ -14,7 +14,7 @@ from slantindex.archive import connect
 from slantindex.demo import demo_pack
 from slantindex.editorial import import_pack
 from slantindex.release import ROOT, build, json_value
-from slantindex.reviewed_contributions import reviewed_window
+from slantindex.reviewed_contributions import current_assessments, reviewed_window
 from slantindex.schedule import source_url
 from slantindex.schedule_evidence import write_evidence
 
@@ -262,6 +262,27 @@ class PublicVerificationTests(unittest.TestCase):
             self.assertEqual(json.loads(saved)["corrections"], [history])
         history["toStatus"] = "excluded"
         with self.assertRaisesRegex(ValueError, "latest contribution correction"):
+            verify(data)
+
+    def test_alarm_assessment_history_is_public_but_only_current_scores_are_applicable(self):
+        data = edition("observed", end=date(2026, 12, 5))
+        assessments = data["textReviews"]["assessments"]
+        keys = [f"alarm-{axis}-2026-11" for axis in ("economic", "cultural")]
+        for key in keys:
+            review = assessments[key]
+            changes = review["corrections"]
+            self.assertEqual([(c["from"]["score"], c["to"]["score"]) for c in changes], [(None, 1), (1, 2)])
+            self.assertEqual((review["revision"], review["score"], review["subject"]), (3, 2, "alarm"))
+            self.assertEqual(changes[0]["to"], changes[1]["from"])
+            self.assertEqual(changes[1]["to"]["since"], review["since"])
+            self.assertFalse(any(row.get("assessment") == key for row in data["textReviews"]["decisions"]))
+        self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
+        with closing(sqlite3.connect(":memory:")) as db:
+            populate(db, data)
+            saved, = db.execute("SELECT document FROM public_assessment WHERE id = ?", (keys[0],)).fetchone()
+            self.assertEqual(json.loads(saved), assessments[keys[0]])
+        assessments[keys[0]]["corrections"][-1]["to"]["score"] = 0
+        with self.assertRaisesRegex(ValueError, "latest assessment correction"):
             verify(data)
 
     def test_radiokniha_uses_broadcast_day_for_editions_published_after_midnight(self):
@@ -854,6 +875,48 @@ class PublicVerificationTests(unittest.TestCase):
                 measure([prior, dict(current, revision=3, previousRevision=2)])
             with self.assertRaisesRegex(ValueError, "A contribution revision is immutable"):
                 measure([prior, current, dict(current, correctionReason="Different explanation")])
+
+    def test_assessment_correction_recalculates_same_credits_without_changing_eligibility(self):
+        day = "2026-11-27"
+        url = "https://plus.rozhlas.cz/test"
+        rows = json.loads((ROOT / "data/research/text-batches/2026-11-24.json").read_text())["assessments"]
+        original, revised = [row for row in rows if row["axis"] == "economic"][-2:]
+        # A synthetic edition documents institutional representation on existing test weights.
+        original = {key: value for key, value in original.items()
+                    if key not in ("previousRevision", "correctionReason", "correctionSource")}
+        episode = dict(source=url, creditSource=url, date=day, organizations=["Alarm"],
+                       slots=[{"id": 1}, {"id": 2}])
+        claim = dict(recording=url, axis="economic", source=url, date=day, quote="Fixture quotation",
+                     reason="Fixture scope", author="Fixture author", origin="test", ruleVersion="test",
+                     person="A", reviewedAt=day, status="relevant", revision=1,
+                     capacity="institution", organization="Alarm", assessment=original["id"])
+        timings = [dict(recording=url, externalGuests=1, slotId=slot, minutes=20) for slot in (1, 2)]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = root / "reviewed-contributions.json"
+
+            def measure(assessments):
+                path.write_text(json.dumps(dict(assessments=assessments, appearances=[claim])))
+                audit = dict(minutes=100, approved={"economic": {}})
+                summary = dict(axes={"economic": {}})
+                reviewed_window(root, audit, [episode], timings, summary, complete=True)
+                return summary["axes"]["economic"]["time"]
+
+            initial = measure([original])
+            corrected = measure([original, revised, original, revised])
+            self.assertEqual((initial["bins"][1], corrected["bins"][1], corrected["bins"][2]), (2400, 0, 2400))
+            for field in ("coverage", "eligible", "excluded", "guests"):
+                self.assertEqual(initial[field], corrected[field])
+            with self.assertRaisesRegex(ValueError, "Stale assessment correction"):
+                measure([original, dict(revised, previousRevision=3, revision=4)])
+            with self.assertRaisesRegex(ValueError, "immutable"):
+                measure([original, revised, dict(revised, correctionReason="Different explanation")])
+            with self.assertRaisesRegex(ValueError, "changes its owner or axis"):
+                measure([original, dict(revised, subject="another")])
+            with self.assertRaisesRegex(ValueError, "Assessment does not apply"):
+                measure([original, dict(revised, since="2026-11-28")])
+            with self.assertRaisesRegex(ValueError, "Unpublishable assessment"):
+                current_assessments([original, dict(revised, publishable=False)])
 
     def test_independent_checker_rejects_wrong_displayed_excluded_weight(self):
         sample = deepcopy(self.observed)

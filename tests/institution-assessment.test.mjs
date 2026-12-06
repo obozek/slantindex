@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import test from "node:test";
 import {
-  assessmentAt, assessmentOwnedBy, assessmentOwnership, mergeEditorialAssessments,
+  assessmentAt, assessmentOwnedBy, assessmentOwnership, currentEditorialAssessments, mergeEditorialAssessments,
 } from "../site/src/lib/assessment-selection.ts";
 
 const assessments = [
@@ -42,12 +42,14 @@ test("Alarm cards resolve both approved +2 assessments from editorial data", () 
   const batch = JSON.parse(readFileSync(
     new URL("../data/research/text-batches/2026-11-24.json", import.meta.url), "utf8",
   ));
-  const editorial = batch.assessments.map(review => [review.id, review]);
+  const editorial = Object.entries(currentEditorialAssessments(batch.assessments));
   for (const axis of ["economic", "cultural"]) {
     const current = assessmentAt(editorial, "alarm", axis, "2026-12-03");
     assert.equal(current?.[1].decision, "approved");
     assert.equal(current?.[1].publishable, true);
     assert.equal(current?.[1].score, 2);
+    assert.deepEqual(current[1].corrections.map(({from, to}) => [from.score, to.score]), [[null, 1], [1, 2]]);
+    assert.equal(current[1].corrections.at(-1).to.since, current[1].since);
   }
 });
 
