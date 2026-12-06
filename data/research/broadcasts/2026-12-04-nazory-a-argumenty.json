@@ -1,0 +1,47 @@
+[
+  {
+    "show": "Názory a argumenty",
+    "date": "2026-12-04",
+    "topic": "Jednání prezidenta s premiérem, evropské peníze a postavení Německa v Evropě",
+    "source": "https://www.mujrozhlas.cz/nazory-argumenty/poslechnete-si-vsechny-patecni-komentare-s-petrem-schwarzem-3709751",
+    "creditSource": "https://plus.rozhlas.cz/poslechnete-si-vsechny-patecni-komentare-s-petrem-schwarzem-9660912",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21440992,
+        "start": "2026-12-04T12:34:00+01:00",
+        "end": "2026-12-04T13:00:00+01:00",
+        "repeat": false,
+        "programmeQuote": "česká a polská cesta k evropským penězům"
+      },
+      {
+        "id": 21441025,
+        "start": "2026-12-04T18:33:00+01:00",
+        "end": "2026-12-04T19:00:00+01:00",
+        "repeat": true,
+        "programmeQuote": "česká a polská cesta k evropským penězům"
+      },
+      {
+        "id": 21441041,
+        "start": "2026-12-04T23:04:00+01:00",
+        "end": "2026-12-04T23:30:00+01:00",
+        "repeat": true,
+        "programmeQuote": "česká a polská cesta k evropským penězům"
+      },
+      {
+        "id": 21441055,
+        "start": "2026-12-05T02:33:00+01:00",
+        "end": "2026-12-05T03:00:00+01:00",
+        "repeat": true,
+        "programmeQuote": "česká a polská cesta k evropským penězům"
+      },
+      {
+        "id": 21441070,
+        "start": "2026-12-05T06:33:00+01:00",
+        "end": "2026-12-05T07:00:00+01:00",
+        "repeat": true,
+        "programmeQuote": "česká a polská cesta k evropským penězům"
+      }
+    ]
+  }
+]

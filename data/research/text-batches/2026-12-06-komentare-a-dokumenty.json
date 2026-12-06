@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-06",
+  "credits": {
+    "https://plus.rozhlas.cz/do-transportu-jsem-se-prihlasila-sama-vzpominky-lydie-tischlerove-1929-2026-9659809": {
+      "archivalVoice": "Lydia Tischlerová",
+      "archivalVoiceSource": "https://plus.rozhlas.cz/do-transportu-jsem-se-prihlasila-sama-vzpominky-lydie-tischlerove-1929-2026-9659809",
+      "preparedBy": "Adam Drda",
+      "preparedBySource": "https://plus.rozhlas.cz/do-transportu-jsem-se-prihlasila-sama-vzpominky-lydie-tischlerove-1929-2026-9659809",
+      "byline": [
+        "Adam Drda"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/do-transportu-jsem-se-prihlasila-sama-vzpominky-lydie-tischlerove-1929-2026-9659809"
+    },
+    "https://www.mujrozhlas.cz/epsteinuv-ostrov/e3-lady-ghislaine-maxwellova-pomahala-budovat-epsteinovu-sit": {
+      "preparedBy": "Eduard Birke a Adam Miklica",
+      "preparedBySource": "https://www.mujrozhlas.cz/epsteinuv-ostrov/e3-lady-ghislaine-maxwellova-pomahala-budovat-epsteinovu-sit"
+    },
+    "https://plus.rozhlas.cz/poslechnete-si-vsechny-patecni-komentare-s-petrem-schwarzem-9660912": {
+      "presenter": "Petr Schwarz",
+      "presenterSource": "https://plus.rozhlas.cz/poslechnete-si-vsechny-patecni-komentare-s-petrem-schwarzem-9660912",
+      "byline": [
+        "Petr Schwarz"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/poslechnete-si-vsechny-patecni-komentare-s-petrem-schwarzem-9660912",
+      "commentaryAuthors": [
+        {
+          "name": "Lída Rakušanová",
+          "source": "https://plus.rozhlas.cz/lida-rakusanova-o-cem-sni-andrej-babis-doopravdy-9660911"
+        },
+        {
+          "name": "Luboš Palata",
+          "source": "https://plus.rozhlas.cz/lubos-palata-polska-cesta-k-evropskym-penezum-vede-pres-ukrajinu-ta-ceska-take-9660985"
+        },
+        {
+          "name": "Alexandr Mitrofanov",
+          "source": "https://plus.rozhlas.cz/alexandr-mitrofanov-kobyla-ma-vetsi-cenu-nez-clovek-9660976"
+        },
+        {
+          "name": "Ivan Štern",
+          "source": "https://plus.rozhlas.cz/ivan-stern-je-evropa-opravdu-nemecka-9660959"
+        },
+        {
+          "name": "Eva Turnová",
+          "source": "https://plus.rozhlas.cz/poslechnete-si-vsechny-patecni-komentare-s-petrem-schwarzem-9660912"
+        }
+      ]
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/74b026b5-f481-3e1a-aabb-965f3f12b597",
+      "date": "2026-11-02",
+      "person": "Michal Stehlík",
+      "subject": "michal-stehlik",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/1",
+      "scopeSource": "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/1",
+      "quote": "střety uvnitř ní tam byly přítomny od samého začátku",
+      "reason": "Stehlík vysvětluje historické spory v komunistické straně, včetně vlivu hospodářské krize roku 1929. Doložený historický výklad se netýká současného nastavení daní nebo přerozdělování.",
+      "author": "Michal Stehlík",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "5ecce48",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/74b026b5-f481-3e1a-aabb-965f3f12b597",
+      "date": "2026-11-02",
+      "person": "Michal Stehlík",
+      "subject": "michal-stehlik",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/1",
+      "scopeSource": "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/1",
+      "quote": "střety uvnitř ní tam byly přítomny od samého začátku",
+      "reason": "Historik popisuje spory o stranickou pravověrnost a poslušnost Moskvě. Tyto dějiny nevyjadřují jeho současný postoj k osobní volbě, rovným právům ani závazným společenským pravidlům.",
+      "author": "Michal Stehlík",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "5ecce48",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/5",
+      "date": "2026-11-30",
+      "person": "Michal Stehlík",
+      "subject": "michal-stehlik",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/5",
+      "scopeSource": "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/5",
+      "quote": "nefungovaly v normalizované společnosti",
+      "reason": "Stehlík vykládá příběhy disidentů během normalizace. Téma se netýká současných daní, veřejných výdajů ani přerozdělování.",
+      "author": "Michal Stehlík",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "5ecce48",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/5",
+      "date": "2026-11-30",
+      "person": "Michal Stehlík",
+      "subject": "michal-stehlik",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/5",
+      "scopeSource": "https://plus.rozhlas.cz/jak-idealisty-ovlivnuji-ideologie-poslouchejte-ve-specialni-serii-jak-bylo-9654012/5",
+      "quote": "nefungovaly v normalizované společnosti",
+      "reason": "Stehlík porovnává životní podmínky za normalizace s dneškem a vykládá konkrétní osudy disidentů. Citovaný historický výklad sám nevyjadřuje postoj ke změně současných práv či možností osobní volby.",
+      "author": "Michal Stehlík",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "5ecce48",
+      "origin": "automated"
+    }
+  ]
+}

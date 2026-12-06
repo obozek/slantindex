@@ -497,7 +497,13 @@ class PublicVerificationTests(unittest.TestCase):
             ("economic", "excluded", (21383613, 21383663, 21383683)),
             ("cultural", "excluded", (21383613, 21383663, 21383683)),
         })
-        edition_weight = (20 + 25 + 24) * 60
+        # The November 2 history episode and its two repeats already have audited weights.
+        stehlik = [d for d in data["researchWindow"]["decisions"] if d["person"] == "Michal Stehlík"]
+        self.assertEqual({(d["axis"], d["status"], tuple(d["slots"])) for d in stehlik}, {
+            ("economic", "excluded", (21381316, 21419658, 21381838)),
+            ("cultural", "excluded", (21381316, 21419658, 21381838)),
+        })
+        edition_weight = (20 + 25 + 24 + 25 + 25 + 27) * 60
         self.assertEqual(axes["cultural"]["time"]["excluded"], 1070.5 * 60 + edition_weight)
         self.assertEqual(axes["economic"]["time"]["excluded"], 718 * 60 + edition_weight)
         self.assertAlmostEqual(data["researchWindow"]["approved"]["economic"]["coverage"],
