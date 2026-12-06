@@ -1,0 +1,29 @@
+[
+  {
+    "show": "Mezi námi",
+    "date": "2026-12-05",
+    "topic": "Přechod Bulharska na euro a vývoj po parlamentních volbách",
+    "source": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3710591",
+    "creditSource": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3710591",
+    "organizations": [],
+    "guestCredits": [
+      {
+        "name": "Georgi Bečev",
+        "capacity": "etnolog a zástupce bulharské menšiny v Radě vlády"
+      },
+      {
+        "name": "Pavel Krejčí",
+        "capacity": "balkanista a docent Ústavu slavistiky FF MU"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21441104,
+        "start": "2026-12-05T15:05:00+01:00",
+        "end": "2026-12-05T15:30:00+01:00",
+        "repeat": false,
+        "programmeQuote": "Hosté ve studiu: Georgi Bečev"
+      }
+    ]
+  }
+]

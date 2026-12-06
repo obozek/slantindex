@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-06",
+  "guestProfiles": [
+    {
+      "id": "pavel-krejci",
+      "name": "Pavel Krejčí",
+      "description": "Balkanista a docent Ústavu slavistiky Filozofické fakulty Masarykovy univerzity. Vyučuje jihoslovanské jazyky a věnuje se současnému Bulharsku a jazykům Balkánu.",
+      "appearances": [
+        {
+          "date": "2026-12-05",
+          "show": "Mezi námi",
+          "topic": "Přechod Bulharska na euro a vývoj po parlamentních volbách",
+          "url": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3710591",
+          "institution": "ustav-slavistiky-ff-mu",
+          "affiliationRole": "Docent na Ústavu slavistiky FF MU",
+          "workplace": "Ústav slavistiky FF MU",
+          "roleNote": "ČRo zve Krejčího jako balkanistu a dokládá jeho pracoviště na úrovni ústavu. Vystupování jménem ústavu, fakulty či univerzity není doloženo.",
+          "professionalSource": {
+            "label": "Masarykova univerzita · životopis a pracovní zařazení",
+            "url": "https://www.muni.cz/lide/23013-pavel-krejci/zivotopis"
+          },
+          "economic": "Tématem debaty je bulharská zkušenost s eurem. Anotace neurčuje, zda se Krejčího vlastní příspěvek týkal veřejných výdajů, daní nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Český rozhlas Plus",
+            "date": "2026-12-05",
+            "locator": "Anotace vydání Mezi námi",
+            "quote": "bulharská zkušenost z přechodu na euro",
+            "url": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3710591"
+          },
+          "cultural": "ČRo avizuje debatu o výsledku voleb. U Krejčího neuvádí stanovisko ke konkrétním právům ani obsah, který by otevřenou relevanci dovolil rozhodnout.",
+          "culturalEvidence": {
+            "author": "Český rozhlas Plus",
+            "date": "2026-12-05",
+            "locator": "Anotace vydání Mezi námi",
+            "quote": "hnutí Progresivní Bulharsko",
+            "url": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3710591"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Ověřený portrét s oprávněním k převzetí se nepodařilo doložit.",
+        "url": "https://www.muni.cz/lide/23013-pavel-krejci",
+        "label": "Akademický profil"
+      }
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "georgi-becev",
+      "appearances": [
+        {
+          "date": "2026-12-05",
+          "show": "Mezi námi",
+          "topic": "Přechod Bulharska na euro a vývoj po parlamentních volbách",
+          "url": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3710591",
+          "institution": "rada-vlady-pro-narodnostni-mensiny",
+          "affiliationRole": "Člen Rady za bulharskou menšinu",
+          "workplace": "Rada vlády pro národnostní menšiny",
+          "roleNote": "ČRo uvádí Bečeva jako hosta a občanského zástupce bulharské menšiny v Radě. Zastupování Rady jako celku ani stanovisko Rady k bulharským volbám není doloženo.",
+          "professionalSource": {
+            "label": "Úřad vlády · zápis z jednání 30. září 2026",
+            "url": "https://vlada.gov.cz/assets/ppov/rnm/jednani-rady/Zapis-z-RVNM-30-09-2026.pdf#page=1"
+          },
+          "economic": "Otázka k přijetí eura vymezuje téma debaty. Anotace Bečevovi nepřipisuje příspěvek o veřejných výdajích nebo přerozdělování ani osobní stanovisko k nim.",
+          "economicEvidence": {
+            "author": "Český rozhlas Plus",
+            "date": "2026-12-05",
+            "locator": "Anotace vydání Mezi námi",
+            "quote": "bulharská zkušenost z přechodu na euro",
+            "url": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3710591"
+          },
+          "cultural": "Anotace zmiňuje výsledek voleb. Neuvádí, zda Bečev mluvil o konkrétních osobních právech nebo o změně závazného pravidla. Členství v Radě samo o sobě kulturní postoj nedokládá.",
+          "culturalEvidence": {
+            "author": "Český rozhlas Plus",
+            "date": "2026-12-05",
+            "locator": "Anotace vydání Mezi námi",
+            "quote": "hnutí Progresivní Bulharsko",
+            "url": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3710591"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "ustav-slavistiky-ff-mu",
+      "name": "Ústav slavistiky FF MU",
+      "kind": "Akademické pracoviště",
+      "description": "Pracoviště Filozofické fakulty Masarykovy univerzity v Brně. Zkoumá slovanské jazyky, literatury a kultury a zajišťuje mimo jiné výuku jihoslovanských a balkánských studií.",
+      "about": "https://slavistika.phil.muni.cz/",
+      "publication": "https://slavistika.phil.muni.cz/aktualne/kalendar-akci/brnenska-slavisticka-setkani",
+      "logoRules": "https://is.muni.cz/do/phil/uredni_deska/predpisyFFMU/ostatni_dokumenty/metodika/some/METODICKY_LIST_socialni_site.pdf#page=3",
+      "finding": "Vazbu Pavla Krejčího na ústav potvrzuje anotace ČRo i univerzitní životopis, který uvádí docenturu od roku 2021. Anotace dokládá odbornou účast a pracoviště. Zastupování ústavu v pořadu není doloženo.",
+      "example": {
+        "date": "2026-12-05",
+        "show": "Mezi námi",
+        "topic": "Přechod Bulharska na euro a vývoj po parlamentních volbách",
+        "url": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3710591"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-18",
+          "document": "Ústav slavistiky · Brněnská slavistická setkání",
+          "url": "https://slavistika.phil.muni.cz/aktualne/kalendar-akci/brnenska-slavisticka-setkani",
+          "reason": "Ústav v pozvánce popisuje pořádání odborné konference. Pozvánka nedokládá doporučení k celkové úrovni daní, veřejných výdajů ani přerozdělování."
+        },
+        {
+          "axis": "cultural",
+          "date": "2022-02-28",
+          "document": "Zaměstnanci ústavu · Prohlášení k dění na Ukrajině",
+          "url": "https://slavistika.phil.muni.cz/aktualne/aktuality/prohlaseni-zamestnancu-ustavu-slavistiky-ff-mu-k-soucasnemu-deni-na-ukrajine",
+          "reason": "Zaměstnanci odsoudili ruskou agresi a vyjádřili solidaritu s Ukrajinou. Jejich prohlášení nepředkládá konkrétní návrh k osobním právům v posuzované oblasti."
+        }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "georgi-becev",
+      "institution": "rada-vlady-pro-narodnostni-mensiny",
+      "role": "Člen Rady za bulharskou menšinu",
+      "checked": "2026-12-06",
+      "source": "https://vlada.gov.cz/assets/ppov/rnm/jednani-rady/Zapis-z-RVNM-30-09-2026.pdf#page=1",
+      "label": "Úřad vlády · zápis z jednání 30. září 2026"
+    },
+    {
+      "guest": "pavel-krejci",
+      "institution": "ustav-slavistiky-ff-mu",
+      "role": "Docent na Ústavu slavistiky FF MU",
+      "checked": "2026-12-06",
+      "source": "https://www.muni.cz/lide/23013-pavel-krejci/zivotopis",
+      "label": "Masarykova univerzita · životopis a pracovní zařazení"
+    }
+  ],
+  "credits": {
+    "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3710591": {
+      "presenter": "Libor Kukal",
+      "presenterSource": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3710591",
+      "preparedBy": "Tajana Mančalová a Libor Kukal",
+      "preparedBySource": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3710591"
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3710591",
+      "date": "2026-12-05",
+      "person": "Georgi Bečev",
+      "subject": "georgi-becev",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3710591",
+      "quote": "bulharská zkušenost z přechodu na euro",
+      "reason": "Otázka k přijetí eura vymezuje téma debaty. Anotace Bečevovi nepřipisuje příspěvek o veřejných výdajích nebo přerozdělování ani osobní stanovisko k nim.",
+      "author": "Český rozhlas Plus",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "48e9450",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3710591",
+      "date": "2026-12-05",
+      "person": "Georgi Bečev",
+      "subject": "georgi-becev",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3710591",
+      "quote": "hnutí Progresivní Bulharsko",
+      "reason": "Anotace zmiňuje výsledek voleb. Neuvádí, zda Bečev mluvil o konkrétních osobních právech nebo o změně závazného pravidla. Členství v Radě samo o sobě kulturní postoj nedokládá.",
+      "author": "Český rozhlas Plus",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "48e9450",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3710591",
+      "date": "2026-12-05",
+      "person": "Pavel Krejčí",
+      "subject": "pavel-krejci",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3710591",
+      "quote": "bulharská zkušenost z přechodu na euro",
+      "reason": "Tématem debaty je bulharská zkušenost s eurem. Anotace neurčuje, zda se Krejčího vlastní příspěvek týkal veřejných výdajů, daní nebo přerozdělování.",
+      "author": "Český rozhlas Plus",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "48e9450",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3710591",
+      "date": "2026-12-05",
+      "person": "Pavel Krejčí",
+      "subject": "pavel-krejci",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://www.mujrozhlas.cz/mezi-nami/magazin-o-narodnostnich-mensinach-v-cesku-3710591",
+      "quote": "hnutí Progresivní Bulharsko",
+      "reason": "ČRo avizuje debatu o výsledku voleb. U Krejčího neuvádí stanovisko ke konkrétním právům ani obsah, který by otevřenou relevanci dovolil rozhodnout.",
+      "author": "Český rozhlas Plus",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "48e9450",
+      "origin": "automated"
+    }
+  ],
+  "images": {
+    "jana-matesova": {
+      "source": "https://commons.wikimedia.org/wiki/File:Jana_Matesov%C3%A1_(2025).jpg",
+      "credit": "Jindřich Nosek (NoJin) / Wikimedia Commons (zmenšená verze)",
+      "license": "CC BY 4.0",
+      "image": "/profily/jana-matesova.jpg",
+      "original": true,
+      "retrievalSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/Jana_Matesov%C3%A1_%282025%29.jpg"
+    }
+  }
+}
