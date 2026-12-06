@@ -240,9 +240,29 @@ class PublicVerificationTests(unittest.TestCase):
             [("Petr Bezouška", axis, "relevant", None, None, []) for axis in ("economic", "cultural")])
         lobbio = next(row for row in bundle["decisions"] if row["person"] == "Věnek Bonuš" and row["axis"] == "economic")
         self.assertEqual((lobbio["revision"], lobbio["assessment"]), (2, "lobbio-economic-insufficient-2026-04"))
+        correction, = lobbio["corrections"]
+        self.assertEqual((correction["fromAssessment"], correction["toAssessment"]), (None, lobbio["assessment"]))
         review = bundle["assessments"][lobbio["assessment"]]
         self.assertEqual((review["subject"], review["status"], review["score"]), ("lobbio", "insufficient", None))
         self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
+
+    def test_public_relevance_correction_can_be_traced_to_its_source(self):
+        data = edition("observed", end=date(2026, 12, 5))
+        decision, = [row for row in data["textReviews"]["decisions"]
+                     if row["person"] == "Jan Sobotka" and row["axis"] == "economic"]
+        history, = decision["corrections"]
+        self.assertEqual((decision["status"], decision["assessment"], decision["slots"]), ("relevant", None, []))
+        self.assertEqual((history["fromStatus"], history["toStatus"], history["source"]),
+                         ("awaiting", "relevant", decision["source"]))
+        self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
+        with closing(sqlite3.connect(":memory:")) as db:
+            populate(db, data)
+            saved, = db.execute("SELECT document FROM reviewed_appearance WHERE person = ? AND axis = ?",
+                                ("Jan Sobotka", "economic")).fetchone()
+            self.assertEqual(json.loads(saved)["corrections"], [history])
+        history["toStatus"] = "excluded"
+        with self.assertRaisesRegex(ValueError, "latest contribution correction"):
+            verify(data)
 
     def test_radiokniha_uses_broadcast_day_for_editions_published_after_midnight(self):
         data = edition("observed", end=date(2026, 12, 5))
@@ -268,7 +288,7 @@ class PublicVerificationTests(unittest.TestCase):
         data = edition("observed", end=date(2026, 12, 5))
         episodes = {slot["id"]: ep for ep in data["broadcasts"] for slot in ep["slots"]}
         for earlier, repeat, guests, expected_statuses in (
-            (21441018, 21441045, {"Jan Sobotka"}, ("awaiting", "awaiting")),
+            (21441018, 21441045, {"Jan Sobotka"}, ("relevant", "awaiting")),
             (21440977, 21441046, {"Ondřej Stratilík"}, ("relevant", "excluded")),
             (21440980, 21441051, {"Eva Hladíková", "Lubomír Hladík"}, ("excluded", "excluded")),
             (21440986, 21441068, {"Irena Kalhousová"}, ("excluded", "awaiting")),
@@ -800,6 +820,40 @@ class PublicVerificationTests(unittest.TestCase):
             (root / "reviewed-contributions.json").write_text(json.dumps(contributions))
             with self.assertRaisesRegex(ValueError, "Reviewed shares exceed transmission weight"):
                 reviewed_window(root, {"minutes": 100}, [episode], timings, {}, complete=True)
+
+    def test_relevance_correction_replaces_weight_once_including_repeats(self):
+        day = "2026-11-27"
+        url = "https://plus.rozhlas.cz/test"
+        episode = dict(source=url, creditSource=url, date=day, slots=[{"id": 1}, {"id": 2}])
+        prior = dict(recording=url, axis="economic", source=url, date=day, quote="Original quotation",
+                     reason="Original scope", author="Fixture author", origin="test", ruleVersion="test",
+                     person="A", reviewedAt=day, status="excluded", revision=1)
+        current = dict(prior, quote="Another quotation", correctionReason="Additional published context",
+                       status="relevant", assessment=None, revision=2, previousRevision=1)
+        timings = [dict(recording=url, externalGuests=1, slotId=slot, minutes=20) for slot in (1, 2)]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = root / "reviewed-contributions.json"
+
+            def measure(appearances):
+                path.write_text(json.dumps(dict(assessments=[], appearances=appearances)))
+                audit = dict(minutes=100, approved={"economic": {}})
+                summary = dict(axes={"economic": {}})
+                reviewed_window(root, audit, [episode], timings, summary, complete=True)
+                return audit["decisions"], summary["axes"]["economic"]["time"]
+
+            _, initial = measure([prior])
+            self.assertEqual((initial["eligible"], initial["excluded"]), (3600, 2400))
+            decisions, corrected = measure([prior, current, current])
+            self.assertEqual((corrected["eligible"], corrected["excluded"]), (6000, 0))
+            self.assertEqual(corrected["missing"]["insufficient"], 2400)
+            decision, = decisions
+            self.assertEqual(decision["slots"], [1, 2])
+            self.assertEqual(len(decision["corrections"]), 1)
+            with self.assertRaisesRegex(ValueError, "Stale contribution correction"):
+                measure([prior, dict(current, revision=3, previousRevision=2)])
+            with self.assertRaisesRegex(ValueError, "A contribution revision is immutable"):
+                measure([prior, current, dict(current, correctionReason="Different explanation")])
 
     def test_independent_checker_rejects_wrong_displayed_excluded_weight(self):
         sample = deepcopy(self.observed)

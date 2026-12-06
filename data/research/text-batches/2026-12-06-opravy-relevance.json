@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-06",
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho",
+      "date": "2026-12-01",
+      "person": "Věnek Bonuš",
+      "subject": "venek-bonus",
+      "capacity": "institution",
+      "organization": "Lobbio",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "lobbio-economic-insufficient-2026-04",
+      "source": "https://radiozurnal.rozhlas.cz/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho-soudu-uzavreni-9660279",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/sef-antimonopolniho-uradu-je-nejmocnejsi-urednik-v-cesku-mlsna-bojoval-proti_2612011505_ako",
+      "quote": "přenesla na nějaký kolegiální orgán",
+      "reason": "Bonuš za Lobbio navrhuje změnit rozhodování o veřejných zakázkách. Změna se týká přezkumu a rozložení pravomocí. Nedokládá směr celkové úrovně veřejných výdajů, zdanění nebo přerozdělování.",
+      "author": "Věnek Bonuš za Lobbio",
+      "revision": 2,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "623fdcb",
+      "origin": "automated",
+      "previousRevision": 1,
+      "correctionReason": "Stanovisko Lobbia k přezkumu zakázek umožnilo doplnit institucionální posudek. Ekonomická relevance je potvrzena a číselné skóre zůstává otevřené.",
+      "correctionSource": "https://www.lobbio.cz/nove-pravomoci-uohs-potrebuji-silnejsi-pojistky-proti-zneuziti/"
+    },
+    {
+      "edition": "https://radiozurnal.rozhlas.cz/chceme-zrusit-zestatneni-stavebnich-uredniku-napadame-transparentnost-prijeti-9661151",
+      "date": "2026-12-04",
+      "person": "Jan Sobotka",
+      "subject": "jan-sobotka",
+      "capacity": "politician",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/chceme-zrusit-zestatneni-stavebnich-uredniku-napadame-transparentnost-prijeti-9661151",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/chceme-zrusit-zestatneni-stavebnich-uredniku-napadame-transparentnost-prijeti-9661151",
+      "quote": "bydlení, které je pro lidi dostupné, může budovat pouze město",
+      "reason": "Sobotka popisuje roli města jako investora do dostupného bydlení. Jde o veřejnou intervenci do trhu s bydlením. Výrok uvádí jako svůj názor. Podklad pro osobní skóre nebo stanovisko STAN chybí.",
+      "author": "Jan Sobotka",
+      "revision": 2,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "17282a0",
+      "origin": "automated",
+      "previousRevision": 1,
+      "correctionReason": "ČRo přímo cituje Sobotkův návrh role města v dostupném bydlení. Citace stačí k určení ekonomické relevance příspěvku."
+    }
+  ]
+}

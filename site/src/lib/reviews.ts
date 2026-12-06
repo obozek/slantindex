@@ -1,5 +1,5 @@
 import reviewed from "../../../data/research/reviewed-contributions.json";
-import {data} from "./data";
+import {data, type ReviewedContribution} from "./data";
 import {mergeEditorialAssessments} from "./assessment-selection";
 import {batchItems} from "./text-batches";
 
@@ -8,6 +8,29 @@ export const relevanceLabels = {
   excluded: "Mimo rozsah osy",
   relevant: "Relevantní, bez použitelného skóre",
 } as const;
+
+type EditorialAppearance = Omit<ReviewedContribution, "slots" | "corrections"> & {
+  revision: number; reviewedAt: string; origin: string; ruleVersion: string;
+  previousRevision?: number; correctionReason?: string; correctionSource?: string;
+};
+
+function currentEditorialAppearances(appearances: EditorialAppearance[]) {
+  const current = new Map<string, ReviewedContribution>();
+  for (const {previousRevision, correctionReason, correctionSource, ...claim} of appearances) {
+    const key = JSON.stringify([claim.recording, claim.date, claim.person, claim.axis]);
+    const previous = current.get(key);
+    if (previous?.revision !== undefined && previous.revision >= claim.revision) continue;
+    const corrections = previous && previousRevision && correctionReason ? [...(previous.corrections ?? []), {
+      fromRevision: previousRevision, toRevision: claim.revision,
+      fromStatus: previous.status, toStatus: claim.status,
+      fromAssessment: previous.assessment ?? null, toAssessment: claim.assessment ?? null,
+      date: claim.reviewedAt, origin: claim.origin, ruleVersion: claim.ruleVersion,
+      reason: correctionReason, source: correctionSource ?? claim.scopeSource ?? claim.source,
+    }] : undefined;
+    current.set(key, {...claim, slots: [], ...(corrections && {corrections})});
+  }
+  return [...current.values()];
+}
 
 const editorialObserved = data.mode === "observed" && Object.keys(data.records.entity).length === 0;
 const editorialReviews = {
@@ -28,7 +51,7 @@ export const publicAssessments = editorialObserved
   : (releaseReviews?.assessments ?? {});
 
 export const publicDecisions = editorialObserved
-  ? [...releaseDecisions, ...editorialReviews.appearances.filter(
+  ? [...releaseDecisions, ...currentEditorialAppearances(editorialReviews.appearances as EditorialAppearance[]).filter(
     decision => !releasedEditions.has(decision.source + "\n" + decision.date))]
   : releaseDecisions;
 

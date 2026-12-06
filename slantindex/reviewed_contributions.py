@@ -41,6 +41,44 @@ def station_premieres(episodes, timings, schedule):
     return premieres
 
 
+def current_appearances(claims):
+    """Resolve append-only corrections before assigning a contribution any weight."""
+    editorial_fields = {"previousRevision", "correctionReason", "correctionSource"}
+    current = {}
+    accepted = {}
+    history = defaultdict(list)
+    for claim in claims:
+        key = tuple(claim[field] for field in ("recording", "date", "person", "axis"))
+        prior = current.get(key)
+        if "previousRevision" not in claim:
+            require(prior is None and not editorial_fields.intersection(claim), "Ambiguous guest decision")
+        else:
+            revision, previous = claim.get("revision"), claim["previousRevision"]
+            require(type(previous) is int and previous > 0 and type(revision) is int and revision == previous + 1,
+                    "Invalid contribution revision")
+            version = key, revision
+            if version in accepted:
+                require(accepted[version] == claim, "A contribution revision is immutable")
+                continue
+            require(prior is not None and prior.get("revision") == previous, "Stale contribution correction")
+            require(isinstance(claim.get("correctionReason"), str) and claim["correctionReason"].strip(),
+                    "Missing correction reason")
+            reviewed_on = date.fromisoformat(claim["reviewedAt"])
+            require(reviewed_on >= max(date.fromisoformat(prior["reviewedAt"]), date.fromisoformat(claim["date"])),
+                    "Invalid correction date")
+            witness = claim.get("correctionSource", claim.get("scopeSource", claim["source"]))
+            source(witness, False)
+            history[key].append(dict(fromRevision=previous, toRevision=revision,
+                fromStatus=prior["status"], toStatus=claim["status"],
+                fromAssessment=prior.get("assessment"), toAssessment=claim.get("assessment"),
+                date=claim["reviewedAt"], origin=claim["origin"], ruleVersion=claim["ruleVersion"],
+                reason=claim["correctionReason"], source=witness))
+            accepted[version] = claim
+        current[key] = claim
+    for key, claim in current.items():
+        yield {field: value for field, value in claim.items() if field not in editorial_fields}, history[key]
+
+
 def reviewed_window(directory, audit, broadcasts, timings, summary, complete, schedule=None, *,
                     public_institutions=(), as_of=None):
     """Validate public episode evidence and apply weights only in an audited window."""
@@ -94,7 +132,7 @@ def reviewed_window(directory, audit, broadcasts, timings, summary, complete, sc
     rows = defaultdict(list)
     assigned = defaultdict(Fraction)
     used = set()
-    for claim in bundle["appearances"]:
+    for claim, corrections in current_appearances(bundle["appearances"]):
         recording = claim["recording"]
         ep = episodes.get(recording)
         if ep is None:
@@ -158,6 +196,8 @@ def reviewed_window(directory, audit, broadcasts, timings, summary, complete, sc
                                    original=term["slotId"] == premiere_slot,
                                    person=claim["person"], episode=ep["source"]))
         decision = {**claim, "recording": ep["source"], "slots": terms}
+        if corrections:
+            decision["corrections"] = corrections
         if premiere_slot in terms:
             decision["premiereSlot"] = premiere_slot
         decisions.append(decision)

@@ -36,7 +36,13 @@ export type Excerpt = {show:string; date:string; source:string; slotId:number; s
     intro:[number,number];exit:[number,number];coreSeconds:number;aircheckWindows?:[number,number][];aircheck?:{url:string;sha256:string;slotId:number;start:string}}[]};
 type Coverage = {scoredMinutes:number; scoredGuests:number; firstAppearances:number; coverage:number|null; missingMinutes:number};
 type ReviewedPosition = Records["assessment"][string] & {organization:string|null; counterevidence:string; origin:string; ruleVersion:string};
-type ReviewedContribution = {scopeSource?:string; assessment?:string|null; subject?:string; status:"excluded"|"awaiting"|"relevant"; axis:Axis; person:string; reason:string; source:string; quote:string; author:string; date:string; slots:number[]; recording:string; premiereSlot?:number; creditMethod?:"equal-share"; participantCount?:number};
+type Relevance = "excluded" | "awaiting" | "relevant";
+type ContributionCorrection = {fromRevision:number; toRevision:number; fromStatus:Relevance; toStatus:Relevance;
+  fromAssessment:string|null; toAssessment:string|null; date:string; origin:string; ruleVersion:string; reason:string; source:string};
+export type ReviewedContribution = {scopeSource?:string; assessment?:string|null; subject?:string; status:Relevance;
+  axis:Axis; person:string; reason:string; source:string; quote:string; author:string; date:string; slots:number[];
+  recording:string; premiereSlot?:number; creditMethod?:"equal-share"; participantCount?:number;
+  revision?:number; reviewedAt?:string; origin?:string; ruleVersion?:string; corrections?:ContributionCorrection[]};
 type TextReviews = {assessments:Record<string,ReviewedPosition>; decisions:ReviewedContribution[];
   unmatchedEditions?:(Pick<Broadcast,"source"|"creditSource"|"date"|"show"|"topic"|"listedGuestCount"|"organizations">
     & {programmeCandidates?:{id:number; quote:string}[]})[]};

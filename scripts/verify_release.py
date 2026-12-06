@@ -295,6 +295,7 @@ def verify_sample(data, slots, lower, upper):
                 check(decision["date"], episode["date"], "edition date")
             if not all(decision[k] for k in ("person", "quote", "reason", "author")):
                 raise ValueError("Incomplete relevance evidence")
+            verify_contribution_corrections(decision)
             if decision["status"] in ("excluded", "awaiting"):
                 check(decision.get("assessment"), None, "unscored relevance assessment")
             else:
@@ -555,6 +556,39 @@ def verify_interview_seconds(window):
     return total
 
 
+def verify_contribution_corrections(decision):
+    if "corrections" not in decision:
+        return
+    chain = decision["corrections"]
+    if not isinstance(chain, list) or not chain:
+        raise ValueError("Missing contribution correction history")
+    previous = None
+    states = {"awaiting", "excluded", "relevant"}
+    for change in chain:
+        if (not isinstance(change, dict)
+                or set(change) != {"fromRevision", "toRevision", "fromStatus", "toStatus", "fromAssessment",
+                           "toAssessment", "date", "source", "origin", "ruleVersion", "reason"}
+                or type(change["fromRevision"]) is not int or change["fromRevision"] < 1
+                or type(change["toRevision"]) is not int or change["toRevision"] != change["fromRevision"] + 1
+                or not {change["fromStatus"], change["toStatus"]} <= states
+                or any(not isinstance(change[k], str) or not change[k].strip()
+                       for k in ("reason", "origin", "ruleVersion"))
+                or date.fromisoformat(change["date"]) < date.fromisoformat(decision["date"])
+                or not (url := urlsplit(change["source"])).netloc or url.scheme != "https"):
+            raise ValueError("Invalid contribution correction")
+        if previous is not None:
+            check((change["fromRevision"], change["fromStatus"], change["fromAssessment"]),
+                  (previous["toRevision"], previous["toStatus"], previous["toAssessment"]), "correction history continuity")
+            if change["date"] < previous["date"]:
+                raise ValueError("Correction history date order")
+        previous = change
+    check((previous["toRevision"], previous["toStatus"], previous["toAssessment"], previous["date"],
+           previous["origin"], previous["ruleVersion"]),
+          (decision["revision"], decision["status"], decision.get("assessment"), decision["reviewedAt"],
+           decision["origin"], decision["ruleVersion"]),
+          "latest contribution correction")
+
+
 def verify_text_reviews(data):
     bundle = data["textReviews"]
     if data["mode"] != "observed" or data["researchWindow"] is not None or data["records"]["entity"]:
@@ -601,6 +635,7 @@ def verify_text_reviews(data):
         check(decision["slots"], [], "unweighted text review slots")
         if "premiereSlot" in decision or not all(decision[k] for k in ("person", "quote", "reason", "author")):
             raise ValueError("Invalid text review evidence")
+        verify_contribution_corrections(decision)
         assessment = decision.get("assessment")
         if decision["status"] in ("awaiting", "excluded"):
             check(assessment, None, "unscored text review assessment")

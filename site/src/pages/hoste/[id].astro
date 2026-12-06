@@ -34,6 +34,20 @@ const publishedDays = new Set(dayPackets.map(packet => packet.date));
     const profileSource = profileEvidence?.url ?? a.url;
     const sameReason = d.reason === a[d.axis];
     const review = d.assessment ? publicAssessments[d.assessment] : undefined;
+    const historyState = (status: typeof d.status, assessment: string | null) => {
+      const position = assessment && publicAssessments[assessment];
+      return position
+        ? <>Posudek <a href={"/posudek/" + assessment + "/"}>{position.score === null ? statuses[position.status] : signed(position.score)}</a></>
+        : assessment ? "Příspěvek s posudkem" : relevanceLabels[status];
+    };
+    const history = d.corrections?.length && <details class="appearance-review">
+      <summary>Historie posouzení</summary>
+      <ul>{d.corrections.map(change => <li>
+        <p>Revize {change.fromRevision} → {change.toRevision} · {dateText(change.date)} · {change.origin === "automated" ? "automatické posouzení" : change.origin}</p>
+        <p>{historyState(change.fromStatus, change.fromAssessment)} → {historyState(change.toStatus, change.toAssessment)}</p>
+        <p>{change.reason} <a href={change.source}>Doklad k opravě</a></p>
+      </li>)}</ul>
+    </details>;
     if (review) {
       const {owner} = assessmentOwnership(review, person);
       return <div class="appearance-review">
@@ -45,12 +59,13 @@ const publishedDays = new Set(dayPackets.map(packet => packet.date));
             {source !== d.source && <> · <a href={source}>Podklad k relevanci</a></>}</p>
           {d.creditMethod === "equal-share" && <p>Metodický podíl rovným dílem mezi {d.participantCount} hosty.</p>}
         </details>
+        {history}
       </div>;
     }
-    return <p>{axisName[d.axis]} · {relevanceLabels[d.status]}. {sameReason ? <>
+    return <><p>{axisName[d.axis]} · {relevanceLabels[d.status]}. {sameReason ? <>
       <a href={`#osa-${d.axis}-vystoupeni-${appearanceIndex}`}>Důvod a doklad</a>
       {source !== profileSource && <> · <a href={source}>Zdroj rozhodnutí</a></>}
-    </> : <>{d.reason} <a href={source}>Doklad k posouzení</a></>}</p>;
+    </> : <>{d.reason} <a href={source}>Doklad k posouzení</a></>}</p>{history}</>;
   })}
 {a.roleNote && <p>{a.roleNote}</p>}
 {a.professionalSource && <p><a href={a.professionalSource.url}>{a.professionalSource.label}</a></p>}
