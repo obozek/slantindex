@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-06",
+  "assessments": [
+    {
+      "id": "pirati-economic-2026-11",
+      "subject": "pirati",
+      "organization": "Piráti",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-11-25",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "02c016b",
+      "reviewedAt": "2026-12-06",
+      "reason": "Piráti navrhují přesunout více než 24 miliard korun z firemních dotací a jednorázového příspěvku seniorům do bydlení, sociálních služeb, vysokých škol a daňového zvýhodnění na první dítě. Návrh ukazuje, komu má rozpočet pomoci. Stejný schodek sám o sobě neprokazuje stejnou míru zdanění a přerozdělování. Posudek se týká strany a ponechává ekonomickou hodnotu neurčenou.",
+      "counterevidence": "V říjnu strana požadovala snížit schodek alespoň o 40 miliard korun. Polovinu chtěla získat omezením vybraných dotací a polovinu zvýšením daní z alkoholu a tabáku. V prosinci zopakovala cílené rozpočtové přesuny bez zvýšení schodku. Podklady dokládají různá opatření v jednotlivých fázích projednávání. Jejich celkový dopad na míru zdanění a přerozdělování z nich nelze určit.",
+      "evidence": {
+        "author": "Vendula Svobodová za Českou pirátskou stranu",
+        "date": "2026-11-25",
+        "url": "https://www.pirati.cz/jak-pirati-pracuji/pirati-navrhuji-presunout-v-rozpoctu-24-miliard-na-bydleni-rodiny-a-vzdelani-penize-vezmou-z-jednorazovych-darku-a-dotaci/",
+        "locator": "Stanovisko Pirátů před druhým čtením rozpočtu na rok 2027",
+        "quote": "Pirátské návrhy nezvyšují schodek, jen měníme priority."
+      },
+      "evidenceHash": "2f205a633f6f4ae98f63f1ba9f516fedf5b0e6dae96903db40237331436047ab"
+    }
+  ]
+}

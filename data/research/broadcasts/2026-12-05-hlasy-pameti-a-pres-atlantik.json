@@ -1,0 +1,36 @@
+[
+  {
+    "show": "Hlasy paměti",
+    "date": "2026-12-04",
+    "topic": "A co Katyň? Norimberské paradoxy aneb když Sověti soudili nacisty",
+    "source": "https://plus.rozhlas.cz/a-co-katyn-norimberske-paradoxy-aneb-kdyz-soveti-soudili-nacisty-9660877",
+    "creditSource": "https://plus.rozhlas.cz/a-co-katyn-norimberske-paradoxy-aneb-kdyz-soveti-soudili-nacisty-9660877",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21441087,
+        "start": "2026-12-05T11:07:00+01:00",
+        "end": "2026-12-05T11:30:00+01:00",
+        "repeat": false,
+        "programmeQuote": "O průběhu norimberského procesu a paradoxech, které ho doprovázely"
+      }
+    ]
+  },
+  {
+    "show": "Přes Atlantik - bonus",
+    "date": "2026-12-02",
+    "topic": "Amerika na baterky. Elektromobilita se rozvíjí i v éře Donalda Trumpa",
+    "source": "https://www.mujrozhlas.cz/pres-atlantik/amerika-na-baterky-elektromobilita-se-rozviji-i-v-ere-donalda-trumpa",
+    "creditSource": "https://www.mujrozhlas.cz/pres-atlantik/amerika-na-baterky-elektromobilita-se-rozviji-i-v-ere-donalda-trumpa",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21441089,
+        "start": "2026-12-05T11:33:00+01:00",
+        "end": "2026-12-05T12:00:00+01:00",
+        "repeat": false,
+        "programmeQuote": "bonusová epizoda podcastu Přes Atlantik Jany Ciglerové a Jana Kaliby"
+      }
+    ]
+  }
+]

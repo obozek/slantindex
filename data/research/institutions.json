@@ -725,6 +725,20 @@
         "url": "https://www.pirati.cz/jak-pirati-pracuji/pirati-jednali-s-potravinovym-ombudsmanem-o-ferovych-cenach-potravin-navrhuji-silnejsi-pravomoci-antimonopolniho-uradu/"
       },
       {
+        "axis": "economic",
+        "reason": "Před prvním čtením rozpočtu strana chtěla omezit vybrané dotace a zvýšit daň z alkoholu a tabáku. Obojí mělo snížit schodek o 40 miliard korun.",
+        "date": "2026-10-20",
+        "document": "Piráti, stanovisko před prvním čtením rozpočtu",
+        "url": "https://www.pirati.cz/jak-pirati-pracuji/vlada-projida-budoucnost-mlade-generace-navrh-rozpoctu-vykazuje-deficit-az-440-miliard-korun-varuji-pirati/"
+      },
+      {
+        "axis": "economic",
+        "reason": "Před třetím čtením strana zopakovala návrh přesunout více než 24 miliard korun mimo jiné na bydlení, rodiny a péči. Zveřejněné přesuny vyjadřují priority konkrétního rozpočtu.",
+        "date": "2026-12-02",
+        "document": "Piráti, pozměňovací návrhy před třetím čtením",
+        "url": "https://www.pirati.cz/jak-pirati-pracuji/pirati-nepodpori-rozpocet-s-druhym-nejvyssim-schodkem-v-historii-navrhuji-presunout-24-miliard-na-bydleni-rodiny-a-peci/"
+      },
+      {
         "axis": "cultural",
         "reason": "Plán prvních 100 dnů vlády navrhuje rovné manželství a regulovaný trh s konopím. Jde o rozšíření rovných práv a osobní volby ve dvou odlišných oblastech; regulace, zdanění a ochrana nezletilých současně zůstávají zachovány.",
         "date": "2025-09-02",
