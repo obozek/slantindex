@@ -3520,7 +3520,7 @@
           "label": "Národní rozpočtová rada – členové a funkční období",
           "url": "https://www.rozpoctovarada.cz/nrr/clenove-nrr/"
         },
-        "economic": "Pro tuto účast se používá institucionální skóre Národní rozpočtové rady +1, nikoli Hamplovo osobní skóre. Rada na svém webu zveřejnila jeho návrh vrátit vybrané daně do stavu před covidem; jde o omezené zvýšení celkového zdanění, ne o široké zvýšení daní i přerozdělování.",
+        "economic": "Hampl zastupuje Národní rozpočtovou radu při hodnocení rozpočtu, schodku, investic a dluhu. Příspěvek je na ekonomické ose relevantní. Posudek rady uvádí nedostatek podkladů pro číselné skóre. Návrh vrátit zdanění před covid uvedl Hampl v květnovém rozhovoru jako vlastní řešení.",
         "economicEvidence": {
           "author": "Mojmír Hampl",
           "date": "2026-05-19",
@@ -4141,17 +4141,17 @@
         "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/mela-se-snizit-podpora-v-nezamestnanosti",
         "institution": "clovek-v-tisni",
         "affiliationRole": "Vedoucí programu dluhového poradenství",
-        "roleNote": "ČRo uvádí jako hosty Daniela Hůleho a Martina Pánka. Lukáš Matoška je moderátor a spolu s redakční značkou esta autor textu, nikoli host. Program dokládá jeden první termín a dvě reprízy. Hůleho ekonomické skóre je osobní a nepřenáší se automaticky na Člověka v tísni.",
+        "roleNote": "ČRo uvádí jako hosty Daniela Hůleho a Martina Pánka. Lukáš Matoška pořad moderuje a s redakční značkou esta připravil text. Program dokládá jeden první termín a dvě reprízy. Člověk v tísni je Hůleho pracoviště.",
         "professionalSource": {
           "label": "Člověk v tísni – vedení programu dluhového poradenství",
           "url": "https://www.clovekvtisni.cz/kontakty/socialni-prace-v-cr-37"
         },
-        "economic": "Hůle hájí vyšší počáteční podporu v nezaměstnanosti a odmítá její snížení po šesti měsících u obtížně zaměstnatelných lidí. Jde o jeho vlastní omezený návrh zachovat vyšší přerozdělování v jedné dávce; použije se schválené osobní skóre +1, nikoli skóre Člověka v tísni.",
+        "economic": "Hůle obhajuje stávající rozložení podpory v nezaměstnanosti a žádá vyhodnocení změny před další úpravou. Z textu nelze určit, zda chce proti současnému stavu zvýšit celkový rozsah přerozdělování.",
         "economicEvidence": {
           "author": "Daniel Hůle",
           "date": "2026-09-14",
-          "locator": "Oddíl Chybí důvěra v systém",
-          "quote": "To, že po šesti měsících podpora zásadně klesne, je podle mě správná motivace. Ale pak by neměla být nižší, než je nyní.",
+          "locator": "První Hůleho odpověď k navrhovanému snížení podpory",
+          "quote": "To je jedna z významných změn, která proběhla v minulém funkčním období.",
           "url": "https://plus.rozhlas.cz/nizsi-podpora-motivuje-k-hledani-prace-rika-panek-trh-prace-ma-sezonni-charakter-9642954"
         },
         "cultural": "Debata se týká podpory v nezaměstnanosti, zdanění práce, sociálních dávek a dopadů na rozpočet. Nedokládá Hůleho návrh měnit osobní práva, rovnost ani tradiční společenská pravidla; jeho podíl je proto doloženě mimo kulturní osu.",
@@ -4191,12 +4191,12 @@
           "quote": "Obecně menší a kratší podpora motivuje lidi najít si práci.",
           "url": "https://plus.rozhlas.cz/nizsi-podpora-motivuje-k-hledani-prace-rika-panek-trh-prace-ma-sezonni-charakter-9642954"
         },
-        "cultural": "Debata se týká podpory v nezaměstnanosti, zdanění práce, sociálních dávek a dopadů na rozpočet. Nedokládá Pánkův návrh měnit osobní práva, rovnost ani tradiční společenská pravidla; jeho podíl je proto doloženě mimo kulturní osu.",
+        "cultural": "Pánek se vyslovil pro uvolnění migračních kvót, aby bylo možné zaměstnat více cizinců. Tato část debaty patří na kulturní osu. Pro uvedenou účast chybí použitelné osobní kulturní skóre.",
         "culturalEvidence": {
-          "author": "Lukáš Matoška",
+          "author": "Martin Pánek",
           "date": "2026-09-14",
-          "locator": "Úvod a otázka vydání",
-          "quote": "Měla by se snížit podpora v nezaměstnanosti?",
+          "locator": "Odpověď na otázku o nastavení českého sociálního systému",
+          "quote": "uvolnil migrační kvóty, abychom zde mohli zaměstnávat více cizinců",
           "url": "https://plus.rozhlas.cz/nizsi-podpora-motivuje-k-hledani-prace-rika-panek-trh-prace-ma-sezonni-charakter-9642954"
         }
       }

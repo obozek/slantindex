@@ -44,7 +44,9 @@ const publishedDays = new Set(dayPackets.map(packet => packet.date));
       <summary>Historie posouzení</summary>
       <ul>{d.corrections.map(change => <li>
         <p>Revize {change.fromRevision} → {change.toRevision} · {dateText(change.date)} · {change.origin === "automated" ? "automatické posouzení" : change.origin}</p>
-        <p>{historyState(change.fromStatus, change.fromAssessment)} → {historyState(change.toStatus, change.toAssessment)}</p>
+        <p>{historyState(change.fromStatus, change.fromAssessment)}
+          {(change.fromStatus !== change.toStatus || change.fromAssessment !== change.toAssessment) &&
+            <> → {historyState(change.toStatus, change.toAssessment)}</>}</p>
         <p>{change.reason} <a href={change.source}>Doklad k opravě</a></p>
       </li>)}</ul>
     </details>;

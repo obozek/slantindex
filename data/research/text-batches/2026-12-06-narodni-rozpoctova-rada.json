@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-06",
+  "assessments": [
+    {
+      "id": "narodni-rozpoctova-rada-economic-2026",
+      "subject": "narodni-rozpoctova-rada",
+      "organization": "Národní rozpočtová rada",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-05-19",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 2,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "f42ee75",
+      "reviewedAt": "2026-12-06",
+      "reason": "V dubnu a září rada schválila výpočet výdajových rámců a upozornila na dopady pro schodek. Potřeba konsolidace sama neurčuje daňový ani výdajový postup. Dostupné kolektivní podklady nedokládají výsledný směr celkového zdanění nebo přerozdělování.",
+      "counterevidence": "Hamplův návrh je konkrétní, ale v rozhovoru jej uvádí jako vlastní odpověď. V říjnu rada upozornila na rozpočtovou rezervu u penzí a trvalé zvýšení plateb za státní pojištěnce. Přehled jednotlivých položek ani požadavek snížit schodek nedokládají společný návrh změny celkových daní či přerozdělování.",
+      "evidence": {
+        "author": "Národní rozpočtová rada",
+        "date": "2026-04-30",
+        "url": "https://www.rozpoctovarada.cz/publikace/stanovisko-nrr-c-3-2026-ke-stanoveni-vydajovych-ramcu-statniho-rozpoctu-a-statnich-fondu-na-leta-2027-az-2029/",
+        "quote": "Odvození výdajových rámců státního rozpočtu a státních fondů bylo provedeno v souladu se schválenou metodikou",
+        "locator": "Stanovisko č. 3/2026, bod I"
+      },
+      "evidenceHash": "28198cc6a52997965f4c880d0448f7b054a6c6ec8aeb24fee9dc98496ab35efd",
+      "previousRevision": 1,
+      "correctionReason": "Květnový návrh vrátit zdanění před covid předložil v odpovědi za sebe Mojmír Hampl. Zveřejnění rozhovoru v rubrice NRR v médiích nedokládá schválení návrhu radou.",
+      "correctionSource": "https://plus.rozhlas.cz/hampl-stacilo-vratit-dane-do-stavu-pred-covidem-a-velka-cast-problemu-verejnych-9617098"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "date": "2026-09-24",
+      "person": "Mojmír Hampl",
+      "capacity": "institution",
+      "organization": "Národní rozpočtová rada",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "narodni-rozpoctova-rada-economic-2026",
+      "source": "https://plus.rozhlas.cz/investicni-rozpocet-jedina-opravdova-investice-na-pristi-rok-jsou-dukovany-9645237",
+      "quote": "I nás, kteří jsme ty diskuse sledovali, mírně překvapilo, jak moc je rozpočet expanzivní. V moderní historii České republiky to v nekrizových časech nemá srovnání.",
+      "reason": "Hampl zastupuje Národní rozpočtovou radu při hodnocení rozpočtu, schodku, investic a dluhu. Příspěvek je na ekonomické ose relevantní. Posudek rady uvádí nedostatek podkladů pro číselné skóre.",
+      "author": "Mojmír Hampl",
+      "revision": 2,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "f42ee75",
+      "origin": "automated",
+      "edition": "https://www.mujrozhlas.cz/reci-penez/investicni-rozpocet-jedina-opravdova-investice-na-pristi-rok-jsou-dukovany-varuje-ekonom",
+      "previousRevision": 1,
+      "correctionReason": "Květnový návrh vrátit zdanění před covid předložil v odpovědi za sebe Mojmír Hampl. Zveřejnění rozhovoru v rubrice NRR v médiích nedokládá schválení návrhu radou.",
+      "correctionSource": "https://plus.rozhlas.cz/hampl-stacilo-vratit-dane-do-stavu-pred-covidem-a-velka-cast-problemu-verejnych-9617098"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/snemovna-o-duchodech-trh-prace-mzdy-herec-michael-caine",
+      "date": "2026-12-02",
+      "person": "Petr Musil",
+      "subject": "petr-musil",
+      "capacity": "institution",
+      "organization": "Národní rozpočtová rada",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "narodni-rozpoctova-rada-economic-2026",
+      "source": "https://radiozurnal.rozhlas.cz/snemovna-o-duchodech-trh-prace-a-mzdy-herec-michael-caine-9660513",
+      "scopeSource": "https://www.irozhlas.cz/ekonomika/ekonom-duchody-uz-dnes-ostou-v-zavislosti-na-inflaci-zmeny-v-penzich-jen_2612021325_ntu",
+      "quote": "kde by se daly výdaje ušetřit",
+      "reason": "Musil odpovídá za Národní rozpočtovou radu na otázku o nadsazených výdajích. Možné úspory na obnovitelných zdrojích a platbách za státní pojištěnce jsou pro ekonomickou osu relevantní. Posudek rady uvádí nedostatek podkladů pro číselné skóre.",
+      "author": "Petr Musil za Národní rozpočtovou radu",
+      "revision": 2,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "f42ee75",
+      "origin": "automated",
+      "previousRevision": 1,
+      "correctionReason": "Vystoupení má doložené zastoupení rady. Odkazujeme na její revidovaný posudek, který vysvětluje chybějící skóre.",
+      "correctionSource": "https://www.rozpoctovarada.cz/publikace/vyjadreni-nrr-k-navrhu-statniho-rozpoctu-na-rok-2027/"
+    }
+  ]
+}

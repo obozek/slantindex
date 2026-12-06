@@ -1434,7 +1434,7 @@
     {
       "id": "martin-panek-economic-2026",
       "subject": "martin-panek",
-      "organization": "Institut liberálních studií",
+      "organization": null,
       "axis": "economic",
       "score": -1,
       "since": "2026-09-14",
@@ -1461,7 +1461,7 @@
     {
       "id": "daniel-hule-economic-2026",
       "subject": "daniel-hule",
-      "organization": "Člověk v tísni",
+      "organization": null,
       "axis": "economic",
       "score": 1,
       "since": "2026-09-14",

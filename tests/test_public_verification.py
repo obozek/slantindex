@@ -285,6 +285,44 @@ class PublicVerificationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "latest assessment correction"):
             verify(data)
 
+    def test_public_nrr_correction_links_both_appearances_without_transferring_personal_scores(self):
+        key = "narodni-rozpoctova-rada-economic-2026"
+        for day, person, slots in (
+            (date(2026, 9, 27), "Mojmír Hampl", [21258686, 21258735, 21258924, 21258951]),
+            (date(2026, 12, 5), "Petr Musil", [21440764]),
+        ):
+            with self.subTest(person=person):
+                data = edition("observed", end=day)
+                bundle = data["textReviews"]
+                review = bundle["assessments"][key]
+                self.assertEqual((review["subject"], review["status"], review["score"]),
+                                 ("narodni-rozpoctova-rada", "insufficient", None))
+                decision, = [row for row in bundle["decisions"] if row["person"] == person and row.get("assessment") == key]
+                self.assertEqual((decision["status"], decision["revision"], decision["slots"]), ("relevant", 2, []))
+                self.assertEqual(decision["capacity"], "institution")
+                self.assertEqual(decision["organization"], review["organization"])
+                episode = next(ep for ep in data["broadcasts"] if ep["source"] == decision["recording"])
+                self.assertEqual([slot["id"] for slot in episode["slots"]], slots)
+                self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
+
+    def test_september_labour_debate_keeps_affiliation_out_of_scores_and_only_excludes_evidenced_axis(self):
+        data = edition("observed", end=date(2026, 9, 27))
+        bundle = data["textReviews"]
+        rows = [row for row in bundle["decisions"] if row["recording"].endswith("/mela-se-snizit-podpora-v-nezamestnanosti")]
+        self.assertCountEqual(
+            [(row["person"], row["axis"], row["status"], row.get("assessment")) for row in rows],
+            [("Martin Pánek", "economic", "relevant", "martin-panek-economic-2026"),
+             ("Martin Pánek", "cultural", "relevant", None),
+             ("Daniel Hůle", "economic", "relevant", "daniel-hule-economic-2026"),
+             ("Daniel Hůle", "cultural", "excluded", None)],
+        )
+        self.assertTrue(all(row["organization"] is None and not row["slots"] for row in rows))
+        for key, subject, score in (("martin-panek-economic-2026", "martin-panek", -1),
+                                    ("daniel-hule-economic-2026", "daniel-hule", None)):
+            review = bundle["assessments"][key]
+            self.assertEqual((review["subject"], review["organization"], review["score"]), (subject, None, score))
+        self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
+
     def test_radiokniha_uses_broadcast_day_for_editions_published_after_midnight(self):
         data = edition("observed", end=date(2026, 12, 5))
         episodes = {slot["id"]: ep for ep in data["broadcasts"] for slot in ep["slots"]}
@@ -414,7 +452,9 @@ class PublicVerificationTests(unittest.TestCase):
                  and d["recording"] == editions[21440764]["source"]}
         self.assertEqual((musil["economic"]["status"], musil["economic"]["organization"]),
                          ("relevant", "Národní rozpočtová rada"))
-        self.assertIsNone(musil["economic"]["assessment"])
+        nrr = bundle["assessments"][musil["economic"]["assessment"]]
+        self.assertEqual((nrr["subject"], nrr["status"], nrr["score"]),
+                         ("narodni-rozpoctova-rada", "insufficient", None))
         self.assertEqual(musil["cultural"]["status"], "excluded")
         review_id = "sdruzeni-pro-integraci-a-migraci-cultural-2025"
         review = bundle["assessments"][review_id]

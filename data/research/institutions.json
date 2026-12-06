@@ -648,7 +648,7 @@
     "kind": "Humanitární a sociální organizace",
     "description": "Člověk v tísni poskytuje humanitární pomoc a v Česku provozuje sociální a dluhové poradenství. Daniel Hůle v organizaci vede program dluhového poradenství.",
     "about": "https://www.clovekvtisni.cz/",
-    "finding": "V říjnu 2026 organizace popsala přípravy na zimu na Ukrajině: dodávky paliva, pomoc s jeho nákupem a opravy poškozených domů a vytápění. Daniel Hůle v Pro a proti formuloval vlastní stanovisko k podpoře v nezaměstnanosti; osobní skóre +1 se na instituci automaticky nepřenáší.",
+    "finding": "V říjnu 2026 organizace popsala dodávky a nákup paliva a opravy poškozených domů a vytápění před zimou na Ukrajině. V Pro a proti mluvil Daniel Hůle o podpoře v nezaměstnanosti. ČRo uvedl Člověka v tísni jako jeho pracoviště.",
     "publication": "https://www.clovekvtisni.cz/ukrajinu-ceka-dalsi-valecna-zima-pomahame-rodinam-zajistit-teplo-opravujeme-domy-i-vytapeni-13804gp",
     "example": {
       "date": "2026-11-05",
@@ -1953,8 +1953,8 @@
     "kind": "Nezávislý odborný orgán",
     "description": "Nezávislý orgán zřízený zákonem k hodnocení rozpočtových pravidel, dluhu a dlouhodobé udržitelnosti veřejných financí. V Řečí peněz ji zastupoval předseda Mojmír Hampl.",
     "about": "https://www.rozpoctovarada.cz/nrr/o-nrr/",
-    "finding": "Rada zveřejnila Hamplův návrh vrátit zdanění fyzických osob a rozpočtové určení daní do stavu před covidem. Podle metodiky jde o omezené zvýšení celkového zdanění (+1); podklad neprokazuje široké zvýšení daní i přerozdělování (+2).",
-    "publication": "https://www.rozpoctovarada.cz/cro-plus-podcast-penize-a-vliv-hostem-m-hampl-stacilo-by-vratit-dane-do-stavu-pred-covidem-a-velka-cast-verejnych-financi-je-vyresena/",
+    "finding": "Rada posuzuje výdajové rámce a doporučuje konsolidaci veřejných financí. Její stanoviska nedokládají jednotný návrh na změnu celkového zdanění nebo přerozdělování.",
+    "publication": "https://www.rozpoctovarada.cz/publikace/stanovisko-nrr-c-6-2026-ke-stanoveni-vydajovych-ramcu-statniho-rozpoctu-a-statnich-fondu-na-leta-2027-az-2029/",
     "example": {
       "date": "2026-09-24",
       "show": "Řečí peněz",
@@ -1965,7 +1965,7 @@
       {
         "axis": "economic",
         "date": "2026-05-19",
-        "reason": "Předseda rady na jejím oficiálním webu navrhl návrat zdanění fyzických osob a rozpočtového určení daní do stavu před covidem. Jde o omezené zvýšení celkového zdanění odpovídající +1. Současně mluví o úpravě výdajů a nedokládá široké zvýšení daní i přerozdělování, proto se nepoužije +2.",
+        "reason": "Mojmír Hampl uvedl návrat k předcovidovému zdanění jako vlastní řešení. Web rady tento rozhovor zveřejnil v rubrice NRR v médiích.",
         "document": "ČRo Plus / Peníze a vliv – přepis odpovědi Mojmíra Hampla zveřejněný NRR",
         "url": "https://www.rozpoctovarada.cz/cro-plus-podcast-penize-a-vliv-hostem-m-hampl-stacilo-by-vratit-dane-do-stavu-pred-covidem-a-velka-cast-verejnych-financi-je-vyresena/"
       },
@@ -1979,7 +1979,7 @@
       {
         "axis": "economic",
         "date": "2026-12-02",
-        "reason": "Musil za radu popisuje možné snížení dvou výdajových položek rozpočtu na rok 2027. Návrh posuzujeme odděleně od Hamplova staršího návrhu zvýšit zdanění. Prosincové stanovisko rady k rozpočtové politice nedokládá výsledný směr celkového zdanění nebo přerozdělování, proto se k vystoupení z 2. prosince číselné skóre nepřiřazuje.",
+        "reason": "Musil za radu popisuje možné snížení dvou výdajových položek rozpočtu na rok 2027. Pro posouzení výsledného směru celkových daní nebo přerozdělování chybí podklad, proto účast nemá číselné skóre.",
         "document": "ČRo – Petr Musil k rozpočtu. Viz také prosincové stanovisko Národní rozpočtové rady.",
         "url": "https://www.irozhlas.cz/ekonomika/ekonom-duchody-uz-dnes-ostou-v-zavislosti-na-inflaci-zmeny-v-penzich-jen_2612021325_ntu"
       },
@@ -2210,9 +2210,9 @@
       {
         "axis": "cultural",
         "date": "2026-09-14",
-        "reason": "Obecná zmínka o osobní svobodě bez konkrétního návrhu rozšířit nebo omezit právo nestačí pro kulturní skóre. Samotné vydání kulturní otázku neřeší.",
-        "document": "Institut liberálních studií – O nás; ČRo Plus – Pro a proti",
-        "url": "https://inlist.cz/o-nas/"
+        "reason": "V debatě navrhl Martin Pánek uvolnit migrační kvóty pro zahraniční pracovníky. ČRo připisuje návrh Pánkovi a uvádí institut jako jeho pracoviště. Ke skóre institutu chybí doklad o jeho vlastním návrhu.",
+        "document": "ČRo Plus – Pro a proti, odpověď k nastavení sociálního systému",
+        "url": "https://plus.rozhlas.cz/nizsi-podpora-motivuje-k-hledani-prace-rika-panek-trh-prace-ma-sezonni-charakter-9642954"
       }
     ]
   },

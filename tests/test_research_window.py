@@ -13,7 +13,7 @@ from slantindex.demo import demo_pack
 from slantindex.editorial import catalog, import_pack
 from slantindex.release import ROOT
 from slantindex.research_window import axis_totals, projected_rows
-from slantindex.reviewed_contributions import reviewed_window
+from slantindex.reviewed_contributions import current_appearances, current_assessments, reviewed_window
 from slantindex.schedule import STATION, day_bounds
 
 
@@ -754,7 +754,7 @@ class ResearchWindowTests(unittest.TestCase):
                     "kanarci-v-siti"):
             self.assertNotIn(key, images)
 
-    def test_september_budget_repeat_applies_nrr_score_and_excludes_cultural_axis(self):
+    def test_september_budget_repeat_remains_relevant_after_nrr_score_correction(self):
         source = ROOT / "data/research"
         recording = ("https://www.mujrozhlas.cz/reci-penez/"
                      "investicni-rozpocet-jedina-opravdova-investice-na-pristi-rok-jsou-"
@@ -770,17 +770,19 @@ class ResearchWindowTests(unittest.TestCase):
         ])
 
         reviewed = json.loads((source / "reviewed-contributions.json").read_text())
-        assessment = next(item for item in reviewed["assessments"]
-                          if item["id"] == "narodni-rozpoctova-rada-economic-2026")
+        correction = json.loads((source / "text-batches" / "2026-12-06-narodni-rozpoctova-rada.json").read_text())
+        key = "narodni-rozpoctova-rada-economic-2026"
+        assessment = current_assessments(reviewed["assessments"] + correction["assessments"])[key]
         self.assertEqual((assessment["subject"], assessment["axis"], assessment["score"],
                           assessment["decision"], assessment["status"]),
-                         ("narodni-rozpoctova-rada", "economic", 1,
-                          "approved", "scored"))
-        self.assertIn("před covid", assessment["evidence"]["quote"])
-        self.assertIn("není +2", assessment["counterevidence"])
-
-        decisions = [item for item in reviewed["appearances"]
-                     if item["recording"] == recording]
+                         ("narodni-rozpoctova-rada", "economic", None,
+                          "approved", "insufficient"))
+        history, = assessment["corrections"]
+        self.assertEqual((history["from"]["score"], history["to"]["score"]), (1, None))
+        revised = [dict(recording=item["edition"], **{key: value for key, value in item.items() if key != "edition"})
+                   for item in correction["reviewedAppearances"] if item["edition"] == recording]
+        decisions = [item for item, _ in current_appearances(
+            [row for row in reviewed["appearances"] if row["recording"] == recording] + revised)]
         self.assertEqual({(item["axis"], item["status"], item["assessment"])
                           for item in decisions}, {
             ("economic", "relevant", "narodni-rozpoctova-rada-economic-2026"),
@@ -801,8 +803,7 @@ class ResearchWindowTests(unittest.TestCase):
         profile = next(item for item in profiles if item["id"] == "mojmir-hampl")
         self.assertEqual(profile["appearances"][0]["institution"],
                          "narodni-rozpoctova-rada")
-        self.assertIn("nikoli Hamplovo osobní skóre",
-                      profile["appearances"][0]["economic"])
+        self.assertIn("nedostatek podkladů pro číselné skóre", profile["appearances"][0]["economic"])
         self.assertIn("tři reprízy", profile["appearances"][0]["roleNote"])
 
         affiliations = json.loads((source / "guest-affiliations.json").read_text())
