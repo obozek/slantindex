@@ -222,6 +222,26 @@ class PublicVerificationTests(unittest.TestCase):
                                     and row["person"] == "Pavel Hnát" and not row["slots"] for row in claims))
         self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
 
+    def test_radiokniha_uses_broadcast_day_for_editions_published_after_midnight(self):
+        data = edition("observed", end=date(2026, 12, 5))
+        episodes = {slot["id"]: ep for ep in data["broadcasts"] for slot in ep["slots"]}
+        for day, slot_id, archive_id, title in (
+            ("2026-12-04", 21441042, "3709328", "Co je psáno, to je dáno"),
+            ("2026-12-05", 21441133, "3710177", "Fantom ulice"),
+        ):
+            with self.subTest(day=day):
+                episode = episodes[slot_id]
+                slot, = episode["slots"]
+                self.assertEqual((episode["date"], episode["show"], episode["listedGuestCount"]),
+                                 (day, "Radiokniha", 0))
+                self.assertTrue(episode["source"].endswith("-" + archive_id))
+                self.assertEqual((slot["start"], slot["repeat"], slot["programmeQuote"]),
+                                 (day + "T23:33:00+01:00", False, title))
+        recordings = {episodes[slot_id]["source"] for slot_id in (21440816, 21440929, 21441042, 21441133)}
+        self.assertEqual(len(recordings), 4)
+        self.assertFalse(any(row["recording"] in recordings for row in data["textReviews"]["decisions"]))
+        self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
+
     def test_december_fifth_reprises_share_one_edition_and_its_reviews(self):
         data = edition("observed", end=date(2026, 12, 5))
         episodes = {slot["id"]: ep for ep in data["broadcasts"] for slot in ep["slots"]}

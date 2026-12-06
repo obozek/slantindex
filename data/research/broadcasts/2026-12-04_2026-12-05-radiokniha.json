@@ -1,0 +1,38 @@
+[
+  {
+    "show": "Radiokniha",
+    "date": "2026-12-04",
+    "topic": "Radek Galaš: Otilie Vranská (3/10) – Co je psáno, to je dáno",
+    "source": "https://www.mujrozhlas.cz/radiokniha/otilie-vranska-jak-bylo-doopravdy-s-jeji-vrazdou-3709328",
+    "creditSource": "https://www.mujrozhlas.cz/radiokniha/radek-galas-otilie-vranska-jak-bylo-doopravdy-s-jeji-vrazdou",
+    "organizations": [],
+    "guestCredits": [],
+    "slots": [
+      {
+        "id": 21441042,
+        "start": "2026-12-04T23:33:00+01:00",
+        "end": "2026-12-05T00:00:00+01:00",
+        "repeat": false,
+        "programmeQuote": "Co je psáno, to je dáno"
+      }
+    ]
+  },
+  {
+    "show": "Radiokniha",
+    "date": "2026-12-05",
+    "topic": "Radek Galaš: Otilie Vranská (4/10) – Fantom ulice",
+    "source": "https://www.mujrozhlas.cz/radiokniha/otilie-vranska-jak-bylo-doopravdy-s-jeji-vrazdou-3710177",
+    "creditSource": "https://www.mujrozhlas.cz/radiokniha/radek-galas-otilie-vranska-jak-bylo-doopravdy-s-jeji-vrazdou",
+    "organizations": [],
+    "guestCredits": [],
+    "slots": [
+      {
+        "id": 21441133,
+        "start": "2026-12-05T23:33:00+01:00",
+        "end": "2026-12-06T00:00:00+01:00",
+        "repeat": false,
+        "programmeQuote": "Fantom ulice"
+      }
+    ]
+  }
+]
