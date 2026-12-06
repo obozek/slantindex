@@ -1,0 +1,32 @@
+[
+  {
+    "show": "Reportáže zahraničních zpravodajů",
+    "date": "2026-12-05",
+    "topic": "Magda Vášáryová na přehlídce československých filmů v New Yorku",
+    "source": "https://www.mujrozhlas.cz/rapi/view/episode/602022d6-14e8-3c55-a85e-31424083098c",
+    "creditSource": "https://www.mujrozhlas.cz/rapi/view/episode/602022d6-14e8-3c55-a85e-31424083098c",
+    "organizations": [],
+    "guestCredits": [
+      {
+        "name": "Magda Vášáryová",
+        "capacity": "pozvaná herečka na filmové přehlídce"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21441100,
+        "start": "2026-12-05T14:05:00+01:00",
+        "end": "2026-12-05T14:30:00+01:00",
+        "repeat": false,
+        "programmeQuote": "s herečkou a diplomatkou Magdou Vášáryovou"
+      },
+      {
+        "id": 21441119,
+        "start": "2026-12-05T19:07:00+01:00",
+        "end": "2026-12-05T19:30:00+01:00",
+        "repeat": true,
+        "programmeQuote": "s herečkou a diplomatkou Magdou Vášáryovou"
+      }
+    ]
+  }
+]

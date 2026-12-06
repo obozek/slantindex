@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-06",
+  "guestProfiles": [
+    {
+      "id": "magda-vasaryova",
+      "name": "Magda Vášáryová",
+      "description": "Slovenská herečka a bývalá diplomatka. V listopadu 2026 uvedla v newyorském Muzeu moderního umění několik filmů, v nichž hrála, včetně Postřižin.",
+      "appearances": [
+        {
+          "date": "2026-12-05",
+          "show": "Reportáže zahraničních zpravodajů",
+          "topic": "Magda Vášáryová na přehlídce československých filmů v New Yorku",
+          "url": "https://www.mujrozhlas.cz/rapi/view/episode/602022d6-14e8-3c55-a85e-31424083098c",
+          "roleNote": "Anotace ČRo ji představuje jako účastnici newyorské reportáže. Na filmové přehlídce vystoupila jako pozvaná herečka. Zastupování pořadatelů při vystoupení ČRo není doloženo. Jana Ciglerová je autorkou samostatného rozhovoru pro iROZHLAS z 29. listopadu.",
+          "professionalSource": {
+            "label": "České centrum New York · program filmové přehlídky",
+            "url": "https://new-york.czechcentres.gov.cz/program/shadows-of-the-spring"
+          },
+          "economic": "Anotace potvrzuje účast na filmové přehlídce. Neuvádí obsah příspěvku k daním, veřejným výdajům ani přerozdělování. Ekonomická relevance vydání zůstává u jejího příspěvku otevřená.",
+          "economicEvidence": {
+            "author": "Český rozhlas Plus",
+            "date": "2026-12-05",
+            "locator": "Anotace vysílání 5. prosince ve 14:05 a reprízy v 19:07",
+            "quote": "s herečkou a diplomatkou Magdou Vášáryovou",
+            "url": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/05/plus.json"
+          },
+          "cultural": "V samostatném rozhovoru na iROZHLASu Vášáryová kritizovala politickou cenzuru a autocenzuru. Z anotace prosincového vydání nelze ověřit, zda v něm zazněl tento výrok nebo konkrétní stanovisko k pravidlům pro média.",
+          "culturalEvidence": {
+            "author": "Magda Vášáryová (rozhovor vedla Jana Ciglerová)",
+            "date": "2026-11-29",
+            "locator": "Rozhovor iROZHLASu, odpověď na otázku o návratu cenzury",
+            "quote": "Nejhorší cenzura je ale autocenzura.",
+            "url": "https://www.irozhlas.cz/zpravy-svet/nejhorsi-je-autocenzura-protoze-je-nakazliva-ja-uz-se-nikdy-nebudu-bat-rika-v_2611290950_bod"
+          }
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://www.mujrozhlas.cz/rapi/view/episode/602022d6-14e8-3c55-a85e-31424083098c": {
+      "reportContributors": true
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/602022d6-14e8-3c55-a85e-31424083098c",
+      "date": "2026-12-05",
+      "person": "Magda Vášáryová",
+      "subject": "magda-vasaryova",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://www.mujrozhlas.cz/rapi/view/episode/602022d6-14e8-3c55-a85e-31424083098c",
+      "quote": "s herečkou a diplomatkou Magdou Vášáryovou",
+      "reason": "Anotace potvrzuje účast na filmové přehlídce. Neuvádí obsah příspěvku k daním, veřejným výdajům ani přerozdělování. Ekonomická relevance vydání zůstává u jejího příspěvku otevřená.",
+      "author": "Český rozhlas Plus",
+      "revision": 1,
+      "origin": "automated",
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "8a62fbb"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/602022d6-14e8-3c55-a85e-31424083098c",
+      "date": "2026-12-05",
+      "person": "Magda Vášáryová",
+      "subject": "magda-vasaryova",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://www.mujrozhlas.cz/rapi/view/episode/602022d6-14e8-3c55-a85e-31424083098c",
+      "quote": "s herečkou a diplomatkou Magdou Vášáryovou",
+      "reason": "V samostatném rozhovoru na iROZHLASu Vášáryová kritizovala politickou cenzuru a autocenzuru. Z anotace prosincového vydání nelze ověřit, zda v něm zazněl tento výrok nebo konkrétní stanovisko k pravidlům pro média.",
+      "author": "Český rozhlas Plus",
+      "revision": 1,
+      "origin": "automated",
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "8a62fbb"
+    }
+  ],
+  "images": {
+    "magda-vasaryova": {
+      "source": "https://commons.wikimedia.org/wiki/File:Magda_V%C3%A1%C5%A1%C3%A1ryov%C3%A1_(2022).jpg",
+      "credit": "Jindřich Nosek (NoJin) / Wikimedia Commons (zmenšená verze)",
+      "license": "CC BY-SA 4.0",
+      "image": "/profily/magda-vasaryova.jpg",
+      "original": true,
+      "retrievalSource": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Magda_V%C3%A1%C5%A1%C3%A1ryov%C3%A1_%282022%29.jpg"
+    }
+  }
+}
