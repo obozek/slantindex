@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-06",
+  "assessments": [
+    {
+      "id": "ano-cultural-2025",
+      "subject": "ano",
+      "organization": "ANO",
+      "axis": "cultural",
+      "score": 1,
+      "since": "2025-09-04",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "9a65689",
+      "reviewedAt": "2026-12-06",
+      "reason": "ANO chce rodičům dětí do tří let přidat dohodnutý režim kombinující péči a práci. Bez dohody se zaměstnavatelem by zůstala klasická rodičovská dovolená. Program rozšiřuje volbu v jedné oblasti, proto odpovídá hodnotě +1. Podkladem je navržená volba způsobu péče, nikoli výše příspěvku.",
+      "counterevidence": "Vláda převzala rodičovský režim do prohlášení z 5. ledna 2026. Totéž prohlášení upřednostňuje manželství v demografických opatřeních, konkrétní omezení práva v této pasáži neuvádí. Jde o výrok koaliční vlády. Návrh ANO sám nedokládá širší rozšíření práv ve více oblastech.",
+      "evidence": {
+        "author": "Hnutí ANO",
+        "date": "2025-09-04",
+        "url": "https://www.anobudelip.cz/file/edee/ke-stazeni/volebni-program-2025.pdf#page=10",
+        "locator": "Volební program 2025, s. 10, Rodičovská 400 000 Kč a větší flexibilita při péči o děti",
+        "quote": "možnost volby mezi klasickou rodičovskou dovolenou a „rodičovským režimem“"
+      },
+      "evidenceHash": "6d9cfb64ad61d663708ace16c5c50e4b6ade4563c40490e2dbf5551b84b4f191"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/69c34aa1-3a89-3a73-9df8-aa1431e649e8",
+      "date": "2026-11-27",
+      "person": "Patrik Nacher",
+      "subject": "patrik-nacher",
+      "capacity": "politician",
+      "organization": "ANO",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "ano-cultural-2025",
+      "source": "https://plus.rozhlas.cz/nacher-o-ruseni-poplatku-jsou-zastarale-plnime-predvolebni-slib-a-jsme-biti-za-9659428",
+      "quote": "Samotná změna financování neovlivňuje obsah ani nezvyšuje vliv politiků.",
+      "reason": "Nacher obhajuje návrh ANO na změnu financování veřejnoprávních médií a vyjadřuje se k možnosti politických zásahů do jejich obsahu. Příspěvek je na kulturní ose relevantní kvůli nezávislosti médií. Použije se tehdy platný posudek ANO +1. Ten vychází z programu hnutí, nikoli z Nacherova osobního postoje k financování médií.",
+      "author": "Patrik Nacher",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "9a65689",
+      "origin": "automated"
+    }
+  ]
+}

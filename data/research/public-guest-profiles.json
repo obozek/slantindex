@@ -2388,9 +2388,17 @@
         "affiliationRole": "Místopředseda Sněmovny za hnutí ANO",
         "roleNote": "ČRo uvádí Nachera jako místopředsedu Sněmovny z hnutí ANO. Ekonomické skóre −1 patří hnutí, nikoli jeho osobnímu profilu.",
         "economic": "Nacher obhajuje zrušení individuálních poplatků a přechod k financování ze státního rozpočtu. Rozhovor je proto na ekonomické ose relevantní; použité skóre popisuje doložený program hnutí ANO.",
-        "cultural": "Rozhovor se dotýká nezávislosti médií a pojistek proti politickým zásahům. Z textu nelze poctivě odvodit Nacherovo obecné osobní skóre na kulturní ose ani příspěvek doloženě vyřadit.",
+        "cultural": "Nacher obhajuje návrh ANO na změnu financování veřejnoprávních médií a vyjadřuje se k možnosti politických zásahů do jejich obsahu. Příspěvek je na kulturní ose relevantní kvůli nezávislosti médií. Použije se tehdy platný posudek ANO +1. Ten vychází z programu hnutí, nikoli z Nacherova osobního postoje k financování médií.",
         "professionalSource": {
           "label": "Představení hosta v textu ČRo Plus",
+          "url": "https://plus.rozhlas.cz/nacher-o-ruseni-poplatku-jsou-zastarale-plnime-predvolebni-slib-a-jsme-biti-za-9659428"
+        },
+        "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/69c34aa1-3a89-3a73-9df8-aa1431e649e8",
+        "culturalEvidence": {
+          "author": "Patrik Nacher",
+          "date": "2026-11-27",
+          "locator": "Odpověď k dopadu změny financování na nezávislost médií",
+          "quote": "Samotná změna financování neovlivňuje obsah ani nezvyšuje vliv politiků.",
           "url": "https://plus.rozhlas.cz/nacher-o-ruseni-poplatku-jsou-zastarale-plnime-predvolebni-slib-a-jsme-biti-za-9659428"
         }
       }

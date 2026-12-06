@@ -345,7 +345,13 @@ class PublicVerificationTests(unittest.TestCase):
                      if d["recording"] == poledni and d["axis"] == "cultural"}
         self.assertEqual(decisions["Mikuláš Minář"]["assessment"], "milion-chvilek-cultural-2026")
         self.assertEqual(decisions["Patrik Nacher"]["status"], "relevant")
-        self.assertIsNone(decisions["Patrik Nacher"]["assessment"])
+        ano = bundle["assessments"]["ano-cultural-2025"]
+        self.assertEqual((ano["subject"], ano["organization"], ano["axis"], ano["score"]),
+                         ("ano", "ANO", "cultural", 1))
+        self.assertEqual(decisions["Patrik Nacher"]["assessment"], "ano-cultural-2025")
+        applications = [d for d in bundle["decisions"] if d.get("assessment") == ano["id"]]
+        self.assertEqual({(d["person"], d["date"], d["revision"]) for d in applications},
+                         {("Patrik Nacher", "2026-11-27", 1), ("Patrik Nacher", "2026-12-03", 2)})
         self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
 
     def test_december_night_repeats_keep_edition_credits_and_unweighted_axis_reviews(self):
@@ -462,16 +468,19 @@ class PublicVerificationTests(unittest.TestCase):
         self.assertEqual(axes["economic"]["time"]["bins"]["2"], 13.5 * 60)
         self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredMinutes"], 794.0)
         self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredGuests"], 18)
-        self.assertEqual(axes["cultural"]["time"]["bins"]["1"], 282.5 * 60)
+        # The audited fixture already contains the November 27 premiere and same-day repeat.
+        nacher_weight = (26 + 27) * 60
+        self.assertEqual(axes["cultural"]["time"]["bins"]["1"], 282.5 * 60 + nacher_weight)
         self.assertEqual(axes["cultural"]["time"]["bins"]["-1"], 154 * 60)
         self.assertEqual(axes["cultural"]["time"]["bins"]["2"], 39 * 60)
         self.assertEqual(axes["cultural"]["time"]["bins"]["-2"], 50 * 60)
-        self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredMinutes"], 525.5)
-        self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredGuests"], 10)
+        self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredMinutes"],
+                         525.5 + nacher_weight / 60)
+        self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredGuests"], 11)
         # Two scored guests in the refinery debate count separately. Adding its repeats
         # to their airtime does not create another original appearance for either guest.
         self.assertEqual(data["researchWindow"]["approved"]["economic"]["firstAppearances"], 17)
-        self.assertEqual(data["researchWindow"]["approved"]["cultural"]["firstAppearances"], 10)
+        self.assertEqual(data["researchWindow"]["approved"]["cultural"]["firstAppearances"], 11)
         self.assertEqual(axes["economic"]["time"]["reasons"], ["coverage"])
         self.assertEqual(axes["cultural"]["time"]["reasons"], ["coverage"])
         refinery = [d for d in data["researchWindow"]["decisions"] if d["person"] in ("Jan Hrnčíř", "Jan Jakob")
@@ -494,11 +503,11 @@ class PublicVerificationTests(unittest.TestCase):
         self.assertAlmostEqual(data["researchWindow"]["approved"]["economic"]["coverage"],
                                794 * 60 / (721364 - edition_weight))
         self.assertAlmostEqual(data["researchWindow"]["approved"]["cultural"]["coverage"],
-                               525.5 * 60 / (700214 - edition_weight))
+                               (525.5 * 60 + nacher_weight) / (700214 - edition_weight))
         self.assertAlmostEqual(data["researchWindow"]["approved"]["economic"]["missingMinutes"],
                                6419.64 - 0.6 * edition_weight / 60)
         self.assertAlmostEqual(data["researchWindow"]["approved"]["cultural"]["missingMinutes"],
-                               6476.64 - 0.6 * edition_weight / 60)
+                               6476.64 - 0.6 * edition_weight / 60 - nacher_weight / 60)
         self.assertEqual(axes["economic"]["time"]["missing"]["insufficient"], 137 * 60)
         verify(data)
         referendum_decisions = [d for d in data["researchWindow"]["decisions"]

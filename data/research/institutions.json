@@ -201,7 +201,7 @@
     "id": "ano",
     "name": "ANO",
     "kind": "Politické hnutí",
-    "description": "Hnutí ANO 2011 zveřejňuje program pro sněmovní volby. Část věnovaná veřejným financím obsahuje konkrétní návrhy změn daní.",
+    "description": "Politické hnutí ANO 2011. Jeho sněmovní program obsahuje návrhy změn daní a pravidel péče o děti.",
     "about": "https://www.anobudelip.cz/",
     "finding": "V programu pro volby v roce 2025 hnutí navrhlo snížit daň z příjmů firem z 21 na 19 procent a obnovit daňovou slevu pro pracující studenty.",
     "publication": "https://www.anobudelip.cz/file/edee/ke-stazeni/volebni-program-2025.pdf",
@@ -225,6 +225,13 @@
         "date": "2026-11-25",
         "document": "ČRo Plus, výběr předsedy ÚOHS",
         "url": "https://plus.rozhlas.cz/vyberove-rizeni-na-sefa-uohs-bylo-vyhlaseno-pozde-vadi-piratum-vse-probiha-9658835"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-01-05",
+        "document": "Programové prohlášení vlády · Rodiny s dětmi",
+        "url": "https://vlada.gov.cz/cz/vlada/programove-prohlaseni/programove-prohlaseni-vlady-224629",
+        "reason": "Vláda do programového prohlášení převzala návrh na volbu mezi stávající rodičovskou dovolenou a dohodnutým rodičovským režimem. Tatáž kapitola uvádí preferenci manželství v demografické politice bez konkrétního omezení práva."
       }
     ]
   },

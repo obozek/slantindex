@@ -72,7 +72,12 @@ return <article class="person" id={p}><h3><a href={entityUrl(p)}>{name(p)}</a></
 {reviewGuest && reviewOrganization && <p>Skóre patří osobě. V posuzované účasti zastupovala <a href={"/instituce/"+reviewOrganization.id+"/"}>{reviewOrganization.name}</a>; nejde o skóre této instituce.</p>}
 <p>{review.reason}</p><p>Platí od {dateText(review.since)}{review.until && " do "+dateText(review.until)+" (mimo tento den)"} · revize {review.revision} z {dateText(review.reviewedAt)}</p>
 {institutional && <><p>{institutional.counterevidence}</p><p>Automatické posouzení podle metodiky <a href={"https://github.com/obozek/slantindex/blob/"+institutional.ruleVersion+"/METHODOLOGY.md"}>{institutional.ruleVersion}</a>.</p>
-{publicDecisions.filter(d=>d.assessment===id).map(d=><p>{d.person} · {dateText(d.date)} · {d.reason}{d.creditMethod === "equal-share" && <> Podíl vydání je metodicky přidělen rovným dílem mezi {d.participantCount} hosty; nejde o měření řeči.</>}{" "}<a href={d.source}>Doklad ČRo</a></p>)}
+{publicDecisions.filter(d => d.assessment === id).map(d => <p>
+  {d.person} · {dateText(d.date)} · {d.reason}
+  {d.creditMethod === "equal-share" && <> Podíl vydání je metodicky přidělen rovným dílem mezi {d.participantCount} hosty; nejde o měření řeči.</>}
+  {" "}<a href={d.source}>Doklad o účasti</a>
+  {d.scopeSource && d.scopeSource !== d.source && <> · <a href={d.scopeSource}>Doklad k relevanci</a></>}
+</p>)}
 <a href="/opravy/">Navrhnout opravu</a></>}
 {(review.evidence || supportingNotes.length > 0) && <section><h2>Podklady hodnocení</h2>
 {review.evidence && <><blockquote>{review.evidence.quote}</blockquote><p>{review.evidence.author} · {dateText(review.evidence.date)} · {review.evidence.locator}</p><a href={evidenceUrl(review.evidence.url)}>Otevřít hlavní doklad ↗</a></>}

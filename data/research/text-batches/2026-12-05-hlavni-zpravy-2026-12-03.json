@@ -231,7 +231,7 @@
             "locator": "Odpověď k datu debaty",
             "url": "https://www.irozhlas.cz/zpravy-domov/usporadame-dalsi-svandovo-divadlo-rika-minar-nacher-kdyz-budu-mit-prostor-a-cas_2612031806_aru"
           },
-          "cultural": "Nacher popisuje, jak má vláda jednat s opozicí i veřejností. Vyjadřuje se k občanské účasti, ale nerozpracovává změnu práv nebo pravidel veřejné diskuse, která by sama umožnila doložit číselné skóre.",
+          "cultural": "Nacher v roli představitele ANO popisuje přístup vlády k občanské účasti a dialogu s opozicí i veřejností. Nově je doloženo, že v době debaty platil kulturní posudek zastoupeného hnutí +1. Ten nahrazuje předchozí stav bez použitelného skóre. Jde o programové skóre ANO.",
           "culturalEvidence": {
             "author": "Patrik Nacher",
             "date": "2026-12-03",
@@ -451,15 +451,15 @@
       "organization": "ANO",
       "axis": "cultural",
       "status": "relevant",
-      "assessment": null,
+      "assessment": "ano-cultural-2025",
       "source": "https://radiozurnal.rozhlas.cz/debata-milionu-chvilek-pro-demokracii-komunikace-vlady-s-verejnosti-rostouci-9660747",
       "scopeSource": "https://www.irozhlas.cz/zpravy-domov/usporadame-dalsi-svandovo-divadlo-rika-minar-nacher-kdyz-budu-mit-prostor-a-cas_2612031806_aru",
       "quote": "vede dialog v parlamentu s opozicí",
-      "reason": "Nacher popisuje, jak má vláda jednat s opozicí i veřejností. Vyjadřuje se k občanské účasti, ale nerozpracovává změnu práv nebo pravidel veřejné diskuse, která by sama umožnila doložit číselné skóre.",
+      "reason": "Nacher v roli představitele ANO popisuje přístup vlády k občanské účasti a dialogu s opozicí i veřejností. Nově je doloženo, že v době debaty platil kulturní posudek zastoupeného hnutí +1. Ten nahrazuje předchozí stav bez použitelného skóre. Jde o programové skóre ANO.",
       "author": "Patrik Nacher",
-      "revision": 1,
-      "reviewedAt": "2026-12-05",
-      "ruleVersion": "6b845a8",
+      "revision": 2,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "9a65689",
       "origin": "automated"
     },
     {
