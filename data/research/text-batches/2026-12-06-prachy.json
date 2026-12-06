@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-06",
+  "guestProfilePatches": [
+    {
+      "id": "pavel-hnat",
+      "appearances": [
+        {
+          "date": "2026-12-05",
+          "show": "Vinohradská 12",
+          "topic": "PRACHY – Dluhy a krize",
+          "url": "https://www.irozhlas.cz/ekonomika/kazda-krize-je-z-velke-casti-o-penezich-vyrovnany-rozpocet-je-realny-ale-boli_2612050600_jkd",
+          "archiveUrl": "https://www.mujrozhlas.cz/vinohradska-12/kazda-krize-je-z-velke-casti-o-penezich-vyrovnany-rozpocet-je-realny-ale-boli",
+          "institution": "vysoka-skola-ekonomicka-v-praze",
+          "workplace": "Vysoká škola ekonomická v Praze",
+          "otherAffiliation": {
+            "institution": "katedra-mezinarodnich-ekonomickych-vztahu-fmv-vse",
+            "role": "Pracoviště doložené VŠE"
+          },
+          "roleNote": "ČRo uvádí Hnáta jako jediného hosta a ekonoma z VŠE. V textu vysvětluje své pojetí hospodářské politiky a nevystupuje jménem VŠE ani její katedry. Rozhovor vede Matěj Skalický. Za rešerši a textovou verzi je uvedena Tereza Velebilová. Termín ČRo Plus 5. prosince v 15:34 je v programu bez označení reprízy.",
+          "professionalSource": {
+            "label": "VŠE – profesní profil, funkce a zaměstnání od roku 2021",
+            "url": "https://www.vse.cz/informace-o-vse/profil-skoly/vedeni-vse/prorektor-pro-pedagogickou-cinnost-a-rizeni-kvality-statutarni-zastupce-rektora/"
+          },
+          "economic": "Hnát obhajuje zadlužení ve slabé ekonomice a tvorbu rezerv v dobrých letech. Cíl nižšího schodku může znamenat různou kombinaci příjmů a výdajů, proto z něj samotného nelze stanovit číselné skóre.",
+          "cultural": "Vydání vysvětluje finanční krize, dluhopisy a rozpočtovou politiku. Zmínka o biblickém příběhu ilustruje tvorbu rezerv. Text se nezabývá právy jednotlivce ani závaznými společenskými pravidly.",
+          "economicEvidence": {
+            "author": "Pavel Hnát",
+            "date": "2026-12-05",
+            "url": "https://www.irozhlas.cz/ekonomika/kazda-krize-je-z-velke-casti-o-penezich-vyrovnany-rozpocet-je-realny-ale-boli_2612050600_jkd",
+            "quote": "když je špatně, tak se zadlužuješ, ale když je dobře, tak si na ty špatné doby šetříš",
+            "locator": "Příjmy vs. výdaje, odpověď na otázku o vyrovnaném rozpočtu"
+          },
+          "culturalEvidence": {
+            "author": "Pavel Hnát",
+            "date": "2026-12-05",
+            "url": "https://www.irozhlas.cz/ekonomika/kazda-krize-je-z-velke-casti-o-penezich-vyrovnany-rozpocet-je-realny-ale-boli_2612050600_jkd",
+            "quote": "Stát si půjčuje tak, že vydá dluhopisy.",
+            "locator": "Úvod, otázka o držitelích vládních dluhopisů"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "katedra-mezinarodnich-ekonomickych-vztahu-fmv-vse",
+      "name": "Katedra mezinárodních ekonomických vztahů FMV VŠE",
+      "kind": "Katedra Fakulty mezinárodních vztahů VŠE",
+      "description": "Katedra vyučuje světovou ekonomiku, mezinárodní ekonomické vztahy a evropskou ekonomickou integraci.",
+      "about": "https://kmev.vse.cz/vedlejsi-specializace/evropska-ekonomicka-integrace/",
+      "publication": "https://kmev.vse.cz/zamestnanci-katedry/odborne-zivotopisy/",
+      "finding": "Profesní životopis dokládá Pavla Hnáta jako docenta této katedry. Katedru evidujeme jako pracoviště doložených hostů. Pro její samostatné logo chybí doklad o oprávnění k převzetí.",
+      "example": {
+        "date": "2026-12-05",
+        "show": "Vinohradská 12",
+        "topic": "PRACHY – Dluhy a krize",
+        "url": "https://www.irozhlas.cz/ekonomika/kazda-krize-je-z-velke-casti-o-penezich-vyrovnany-rozpocet-je-realny-ale-boli_2612050600_jkd"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-05",
+          "reason": "Rozhovor zachycuje odborný výklad Pavla Hnáta. Nedokládá schválené stanovisko katedry k daním, výdajům nebo přerozdělování.",
+          "document": "iROZHLAS – PRACHY: Dluhy a krize",
+          "url": "https://www.irozhlas.cz/ekonomika/kazda-krize-je-z-velke-casti-o-penezich-vyrovnany-rozpocet-je-realny-ale-boli_2612050600_jkd"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-05",
+          "reason": "Studijní specializace popisuje obsah výuky. Nedokládá stanovisko katedry k osobním právům, rovnosti ani závazným společenským pravidlům.",
+          "document": "KMEV – Evropská ekonomická integrace",
+          "url": "https://kmev.vse.cz/vedlejsi-specializace/evropska-ekonomicka-integrace/"
+        }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "pavel-hnat",
+      "institution": "katedra-mezinarodnich-ekonomickych-vztahu-fmv-vse",
+      "role": "Docent katedry",
+      "checked": "2026-12-06",
+      "source": "https://kmev.vse.cz/zamestnanci-katedry/odborne-zivotopisy/",
+      "label": "KMEV – odborný životopis"
+    }
+  ],
+  "credits": {
+    "https://www.irozhlas.cz/ekonomika/koruna-bude-cim-dal-silnejsi-mame-ji-radi-a-dluh-neni-sproste-slovo-rika-ekonom_2611280600_cen": {
+      "interviewer": "Matěj Skalický",
+      "interviewerSource": "https://www.irozhlas.cz/ekonomika/koruna-bude-cim-dal-silnejsi-mame-ji-radi-a-dluh-neni-sproste-slovo-rika-ekonom_2611280600_cen",
+      "byline": [
+        "Matěj Skalický"
+      ],
+      "bylineSource": "https://www.irozhlas.cz/ekonomika/koruna-bude-cim-dal-silnejsi-mame-ji-radi-a-dluh-neni-sproste-slovo-rika-ekonom_2611280600_cen",
+      "textBy": "Tea Veseláková",
+      "creditSource": "https://www.irozhlas.cz/ekonomika/koruna-bude-cim-dal-silnejsi-mame-ji-radi-a-dluh-neni-sproste-slovo-rika-ekonom_2611280600_cen"
+    },
+    "https://www.irozhlas.cz/ekonomika/kazda-krize-je-z-velke-casti-o-penezich-vyrovnany-rozpocet-je-realny-ale-boli_2612050600_jkd": {
+      "interviewer": "Matěj Skalický",
+      "interviewerSource": "https://www.irozhlas.cz/ekonomika/kazda-krize-je-z-velke-casti-o-penezich-vyrovnany-rozpocet-je-realny-ale-boli_2612050600_jkd",
+      "byline": [
+        "Matěj Skalický"
+      ],
+      "bylineSource": "https://www.irozhlas.cz/ekonomika/kazda-krize-je-z-velke-casti-o-penezich-vyrovnany-rozpocet-je-realny-ale-boli_2612050600_jkd",
+      "textBy": "Tereza Velebilová",
+      "creditSource": "https://www.irozhlas.cz/ekonomika/kazda-krize-je-z-velke-casti-o-penezich-vyrovnany-rozpocet-je-realny-ale-boli_2612050600_jkd"
+    }
+  },
+  "assessments": [
+    {
+      "id": "pavel-hnat-economic-insufficient-2026-11",
+      "subject": "pavel-hnat",
+      "organization": null,
+      "axis": "economic",
+      "score": null,
+      "since": "2026-11-28",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "model": "Codex",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "e98a309",
+      "origin": "automated",
+      "reason": "Obě vydání dokládají odborný názor Pavla Hnáta na dluh a rozpočtový cyklus. Z preferovaného výsledku rozpočtu nelze vyvodit jeho postoj k celkové výši daní, veřejných výdajů nebo přerozdělování.",
+      "counterevidence": "V listopadovém dílu Hnát připouští přínos dluhu. V prosincovém dílu považuje vyrovnaný rozpočet za rozumný a podporuje zadlužení ve slabé ekonomice. Výroky řeší časování a účel dluhu, takže je nelze použít jako důkaz pro vyšší či nižší přerozdělování.",
+      "evidence": {
+        "author": "Pavel Hnát",
+        "date": "2026-11-28",
+        "url": "https://www.irozhlas.cz/ekonomika/koruna-bude-cim-dal-silnejsi-mame-ji-radi-a-dluh-neni-sproste-slovo-rika-ekonom_2611280600_cen",
+        "quote": "tak bych hlavně chtěl dlužit méně",
+        "locator": "Závěr rozhovoru, otázka o měně státního dluhu"
+      },
+      "evidenceHash": "dd90e14428c5d366daf387e9ba67bf98fe96827155155f7c5c4fbf8e0be3cbcf"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.irozhlas.cz/ekonomika/koruna-bude-cim-dal-silnejsi-mame-ji-radi-a-dluh-neni-sproste-slovo-rika-ekonom_2611280600_cen",
+      "date": "2026-11-28",
+      "person": "Pavel Hnát",
+      "subject": "pavel-hnat",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "pavel-hnat-economic-insufficient-2026-11",
+      "source": "https://www.irozhlas.cz/ekonomika/koruna-bude-cim-dal-silnejsi-mame-ji-radi-a-dluh-neni-sproste-slovo-rika-ekonom_2611280600_cen",
+      "quote": "tak bych hlavně chtěl dlužit méně",
+      "reason": "Hnát dává přednost menšímu dluhu a mluví o vazbě schodku na kurz koruny. Rozhovor dokládá ekonomickou relevanci, ale neudává, zda by volil jiné daně, výdaje nebo přerozdělování.",
+      "author": "Pavel Hnát",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "e98a309",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.irozhlas.cz/ekonomika/koruna-bude-cim-dal-silnejsi-mame-ji-radi-a-dluh-neni-sproste-slovo-rika-ekonom_2611280600_cen",
+      "date": "2026-11-28",
+      "person": "Pavel Hnát",
+      "subject": "pavel-hnat",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/ekonomika/koruna-bude-cim-dal-silnejsi-mame-ji-radi-a-dluh-neni-sproste-slovo-rika-ekonom_2611280600_cen",
+      "quote": "Česká republika je zatím schopna své tranše umisťovat",
+      "reason": "Vydání se věnuje koruně, úrokům, financování státního dluhu a případnému přijetí eura. Vztah Čechů ke koruně je součástí výkladu o měně. V textu nejde o změnu osobních práv nebo závazných společenských pravidel.",
+      "author": "Pavel Hnát",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "e98a309",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.irozhlas.cz/ekonomika/kazda-krize-je-z-velke-casti-o-penezich-vyrovnany-rozpocet-je-realny-ale-boli_2612050600_jkd",
+      "date": "2026-12-05",
+      "person": "Pavel Hnát",
+      "subject": "pavel-hnat",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "pavel-hnat-economic-insufficient-2026-11",
+      "source": "https://www.irozhlas.cz/ekonomika/kazda-krize-je-z-velke-casti-o-penezich-vyrovnany-rozpocet-je-realny-ale-boli_2612050600_jkd",
+      "quote": "když je špatně, tak se zadlužuješ, ale když je dobře, tak si na ty špatné doby šetříš",
+      "reason": "Hnát obhajuje zadlužení ve slabé ekonomice a tvorbu rezerv v dobrých letech. Cíl nižšího schodku může znamenat různou kombinaci příjmů a výdajů, proto z něj samotného nelze stanovit číselné skóre.",
+      "author": "Pavel Hnát",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "e98a309",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.irozhlas.cz/ekonomika/kazda-krize-je-z-velke-casti-o-penezich-vyrovnany-rozpocet-je-realny-ale-boli_2612050600_jkd",
+      "date": "2026-12-05",
+      "person": "Pavel Hnát",
+      "subject": "pavel-hnat",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/ekonomika/kazda-krize-je-z-velke-casti-o-penezich-vyrovnany-rozpocet-je-realny-ale-boli_2612050600_jkd",
+      "quote": "Stát si půjčuje tak, že vydá dluhopisy.",
+      "reason": "Vydání vysvětluje finanční krize, dluhopisy a rozpočtovou politiku. Zmínka o biblickém příběhu ilustruje tvorbu rezerv. Text se nezabývá právy jednotlivce ani závaznými společenskými pravidly.",
+      "author": "Pavel Hnát",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "e98a309",
+      "origin": "automated"
+    }
+  ]
+}

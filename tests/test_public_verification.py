@@ -202,6 +202,26 @@ class PublicVerificationTests(unittest.TestCase):
                                     for row in decisions))
         self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
 
+    def test_prachy_uses_an_unscored_personal_review_and_edition_specific_exclusions(self):
+        data = edition("observed", end=date(2026, 12, 5))
+        bundle = data["textReviews"]
+        review_id = "pavel-hnat-economic-insufficient-2026-11"
+        review = bundle["assessments"][review_id]
+        self.assertEqual((review["subject"], review["organization"], review["score"], review["status"]),
+                         ("pavel-hnat", None, None, "insufficient"))
+        self.assertEqual(review["since"], "2026-11-28")
+        for day, slot_id in (("2026-11-28", 21384080), ("2026-12-05", 21441106)):
+            with self.subTest(day=day):
+                episode = next(ep for ep in data["broadcasts"] if any(slot["id"] == slot_id for slot in ep["slots"]))
+                self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]], [(slot_id, False)])
+                self.assertEqual((episode["date"], episode["listedGuestCount"], episode["organizations"]), (day, 1, []))
+                claims = [row for row in bundle["decisions"] if row["recording"] == episode["source"]]
+                self.assertCountEqual([(row["axis"], row["status"], row["assessment"]) for row in claims],
+                                      [("economic", "relevant", review_id), ("cultural", "excluded", None)])
+                self.assertTrue(all(row["source"] == episode["creditSource"] and row["organization"] is None
+                                    and row["person"] == "Pavel Hnát" and not row["slots"] for row in claims))
+        self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
+
     def test_december_fifth_reprises_share_one_edition_and_its_reviews(self):
         data = edition("observed", end=date(2026, 12, 5))
         episodes = {slot["id"]: ep for ep in data["broadcasts"] for slot in ep["slots"]}

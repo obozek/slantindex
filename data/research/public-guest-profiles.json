@@ -2432,21 +2432,34 @@
         "date": "2026-11-28",
         "show": "Vinohradská 12",
         "topic": "Česká koruna a možné přijetí eura",
-        "url": "https://www.mujrozhlas.cz/vinohradska-12/koruna-bude-cim-dal-silnejsi-mame-ji-radi-dluh-neni-sproste-slovo-rika-ekonom",
+        "url": "https://www.irozhlas.cz/ekonomika/koruna-bude-cim-dal-silnejsi-mame-ji-radi-a-dluh-neni-sproste-slovo-rika-ekonom_2611280600_cen",
         "institution": "vysoka-skola-ekonomicka-v-praze",
         "workplace": "Vysoká škola ekonomická v Praze",
-        "economic": "Na otázku o měně státního dluhu odpovídá, že by dal přednost nižšímu dluhu. Výrok neurčuje, zda by volil vyšší daně, nebo nižší výdaje.",
-        "cultural": "Vztah Čechů ke koruně popisuje při debatě o měně. Z toho neplyne vlastní postoj k osobním svobodám.",
+        "economic": "Hnát dává přednost menšímu dluhu a mluví o vazbě schodku na kurz koruny. Rozhovor dokládá ekonomickou relevanci, ale neudává, zda by volil jiné daně, výdaje nebo přerozdělování.",
+        "cultural": "Vydání se věnuje koruně, úrokům, financování státního dluhu a případnému přijetí eura. Vztah Čechů ke koruně je součástí výkladu o měně. V textu nejde o změnu osobních práv nebo závazných společenských pravidel.",
         "professionalSource": {
-          "label": "Funkce a období podle VŠE",
+          "label": "VŠE – profesní profil, funkce a zaměstnání od roku 2021",
           "url": "https://www.vse.cz/informace-o-vse/profil-skoly/vedeni-vse/prorektor-pro-pedagogickou-cinnost-a-rizeni-kvality-statutarni-zastupce-rektora/"
         },
         "economicEvidence": {
-          "url": "https://www.irozhlas.cz/ekonomika/koruna-bude-cim-dal-silnejsi-mame-ji-radi-a-dluh-neni-sproste-slovo-rika-ekonom_2611280600_cen",
-          "date": "2026-11-28",
-          "locator": "iROZHLAS, závěrečná otázka o měně dluhu",
           "author": "Pavel Hnát",
-          "quote": "tak bych hlavně chtěl dlužit méně"
+          "date": "2026-11-28",
+          "url": "https://www.irozhlas.cz/ekonomika/koruna-bude-cim-dal-silnejsi-mame-ji-radi-a-dluh-neni-sproste-slovo-rika-ekonom_2611280600_cen",
+          "quote": "tak bych hlavně chtěl dlužit méně",
+          "locator": "Závěr rozhovoru, otázka o měně státního dluhu"
+        },
+        "archiveUrl": "https://www.mujrozhlas.cz/vinohradska-12/koruna-bude-cim-dal-silnejsi-mame-ji-radi-dluh-neni-sproste-slovo-rika-ekonom",
+        "otherAffiliation": {
+          "institution": "katedra-mezinarodnich-ekonomickych-vztahu-fmv-vse",
+          "role": "Pracoviště doložené VŠE"
+        },
+        "roleNote": "ČRo uvádí Pavla Hnáta jako prorektora VŠE. V rozhovoru mluví jako ekonom a svou preferenci nižšího dluhu vyjadřuje v první osobě. Rozhovor vede Matěj Skalický, za textovou verzi je uvedena Tea Veseláková.",
+        "culturalEvidence": {
+          "author": "Pavel Hnát",
+          "date": "2026-11-28",
+          "url": "https://www.irozhlas.cz/ekonomika/koruna-bude-cim-dal-silnejsi-mame-ji-radi-a-dluh-neni-sproste-slovo-rika-ekonom_2611280600_cen",
+          "quote": "Česká republika je zatím schopna své tranše umisťovat",
+          "locator": "Úvěrový rating a schodek státního rozpočtu, výnosy dluhopisů"
         }
       },
       {

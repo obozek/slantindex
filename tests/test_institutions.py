@@ -38,7 +38,8 @@ class InstitutionalBaselineTests(TestCase):
                     self.assertTrue(any(ep["source"] == example["url"] and ep["show"] == example["show"]
                                         for ep in episodes))
                     guests = json.loads((ROOT / "data/research/public-guest-profiles.json").read_text())
-                    self.assertTrue(any(a["institution"] == p["id"] and a["url"] == example["url"]
+                    self.assertTrue(any(a.get("institution") == p["id"] and
+                                        (a["url"] == example["url"] or a.get("archiveUrl") == example["url"])
                                         and a["date"] == example["date"] and a["show"] == example["show"]
                                         for guest in guests for a in guest["appearances"]))
                 if hostname == "radiozurnal.rozhlas.cz":

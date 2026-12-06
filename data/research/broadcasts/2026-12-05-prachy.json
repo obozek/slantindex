@@ -1,0 +1,25 @@
+[
+  {
+    "show": "Vinohradská 12",
+    "date": "2026-12-05",
+    "topic": "PRACHY – Dluhy a krize",
+    "source": "https://www.mujrozhlas.cz/vinohradska-12/kazda-krize-je-z-velke-casti-o-penezich-vyrovnany-rozpocet-je-realny-ale-boli",
+    "creditSource": "https://www.irozhlas.cz/ekonomika/kazda-krize-je-z-velke-casti-o-penezich-vyrovnany-rozpocet-je-realny-ale-boli_2612050600_jkd",
+    "guestCredits": [
+      {
+        "name": "Pavel Hnát",
+        "capacity": "ekonom z VŠE"
+      }
+    ],
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21441106,
+        "start": "2026-12-05T15:34:00+01:00",
+        "end": "2026-12-05T16:00:00+01:00",
+        "repeat": false,
+        "programmeQuote": "Drahé tulipány, levné hypotéky."
+      }
+    ]
+  }
+]
