@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-06",
+  "guestProfiles": [
+    {
+      "id": "javier-bardem",
+      "name": "Javier Bardem",
+      "description": "Španělský herec a držitel Oscara za film Tahle země není pro starý. V soutěžním filmu Milovaný na festivalu v Cannes v roce 2026 ztvárnil režiséra Estebana.",
+      "appearances": [
+        {
+          "date": "2026-12-05",
+          "show": "Kultura Plus",
+          "topic": "Rozhovor s Javierem Bardemem v kulturním magazínu",
+          "url": "https://www.mujrozhlas.cz/rapi/view/episode/b7f32145-610d-3298-a622-77df48616ecb",
+          "roleNote": "Anotace dokládá Bardema jako zpovídaného hosta a Michaelu Veteškovou jako průvodkyni pořadem. Milena Jesenská a Vladimír Kokolia jsou v anotaci předmětem dalších příspěvků. Zastupování instituce ani totožnost tazatele u Bardemova rozhovoru nejsou doloženy.",
+          "professionalSource": {
+            "label": "Festival v Cannes · obsazení filmu Milovaný",
+            "url": "https://www.festival-cannes.com/en/f/el-ser-querido/"
+          },
+          "economic": "Anotace potvrzuje rozhovor s hercem. Jeho téma neupřesňuje natolik, aby šlo rozhodnout, zda se jeho příspěvek týkal daní, veřejných výdajů nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Český rozhlas Plus",
+            "date": "2026-12-05",
+            "locator": "Anotace vydání Kultura Plus",
+            "quote": "nabídne rozhovor s legendárním španělským hercem Javierem Bardemem",
+            "url": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/05/plus.json"
+          },
+          "cultural": "Anotace potvrzuje rozhovor s hercem, jeho téma však neuvádí. V samostatném rozhovoru pro Radiožurnál Bardem mluvil o machismu při popisu filmové postavy. Z textu Kultury Plus nelze ověřit, zda zazněla stejná pasáž nebo stanovisko ke konkrétním právům.",
+          "culturalEvidence": {
+            "author": "Javier Bardem",
+            "date": "2026-12-02",
+            "locator": "Samostatný rozhovor pro Radiožurnál o filmu Milovaný",
+            "quote": "Asi se to dá označit za machismus",
+            "url": "https://www.irozhlas.cz/kultura/film/jsem-ze-spanelska-o-machismu-neco-vim-rika-javier-bardem-ke-sve-roli-ve-snimku_2612021004_dns"
+          }
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://www.mujrozhlas.cz/rapi/view/episode/b7f32145-610d-3298-a622-77df48616ecb": {
+      "presenter": "Michaela Vetešková",
+      "presenterSource": "https://www.mujrozhlas.cz/rapi/view/episode/b7f32145-610d-3298-a622-77df48616ecb"
+    }
+  },
+  "assessments": [
+    {
+      "id": "javier-bardem-economic-2026-11",
+      "subject": "javier-bardem",
+      "organization": null,
+      "axis": "economic",
+      "score": null,
+      "since": "2026-11-17",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "7d1b065",
+      "reviewedAt": "2026-12-06",
+      "reason": "Bardem před španělskými volbami žádal ochranu veřejných prostředků. Výrok neobsahuje doporučení k celkové výši daní, výdajů či přerozdělování.",
+      "counterevidence": "Výzva k důstojnému životu lidí s menšími prostředky může naznačovat podporu sociální politiky. Bez určení nástroje nebo rozsahu neurčuje konkrétní hodnotu na ose.",
+      "evidence": {
+        "author": "Javier Bardem",
+        "date": "2026-11-17",
+        "url": "https://cadenaser.com/nacional/2026/11/17/javier-bardem-apela-al-voto-util-para-proteger-los-derechos-sociales-y-publicos-espero-que-gane-un-gobierno-progresista-cadena-ser/",
+        "quote": "un voto útil que defienda los recursos públicos",
+        "locator": "Cadena SER · vyjádření k využití hlasu ve volbách"
+      },
+      "evidenceHash": "c63627d6910f88ba322435614777259727cd53694171549510e99e4c6d3c3ae6"
+    },
+    {
+      "id": "javier-bardem-cultural-2026-11",
+      "subject": "javier-bardem",
+      "organization": null,
+      "axis": "cultural",
+      "score": null,
+      "since": "2026-11-17",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "7d1b065",
+      "reviewedAt": "2026-12-06",
+      "reason": "Bardem před španělskými volbami žádal vládu respektující práva žen. Z výroku nelze určit, o kterém právu mluví ani zda navrhuje jeho rozšíření.",
+      "counterevidence": "V rozhovoru pro Radiožurnál se kriticky vyjádřil k machismu při rozboru filmové postavy. Jde o kritiku společenského chování bez konkrétního návrhu pravidla.",
+      "evidence": {
+        "author": "Javier Bardem",
+        "date": "2026-11-17",
+        "url": "https://cadenaser.com/nacional/2026/11/17/javier-bardem-apela-al-voto-util-para-proteger-los-derechos-sociales-y-publicos-espero-que-gane-un-gobierno-progresista-cadena-ser/",
+        "quote": "que respete los derechos de las mujeres",
+        "locator": "Cadena SER · vyjádření k příští vládě"
+      },
+      "evidenceHash": "108e193965c0d65a7074bf6a082a576e8b155e8dd7d1b35f03d80565763e2c92"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/b7f32145-610d-3298-a622-77df48616ecb",
+      "date": "2026-12-05",
+      "person": "Javier Bardem",
+      "subject": "javier-bardem",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://www.mujrozhlas.cz/rapi/view/episode/b7f32145-610d-3298-a622-77df48616ecb",
+      "quote": "nabídne rozhovor s legendárním španělským hercem Javierem Bardemem",
+      "reason": "Anotace potvrzuje rozhovor s hercem. Jeho téma neupřesňuje natolik, aby šlo rozhodnout, zda se jeho příspěvek týkal daní, veřejných výdajů nebo přerozdělování.",
+      "author": "Český rozhlas Plus",
+      "revision": 1,
+      "origin": "automated",
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "7d1b065"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/b7f32145-610d-3298-a622-77df48616ecb",
+      "date": "2026-12-05",
+      "person": "Javier Bardem",
+      "subject": "javier-bardem",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://www.mujrozhlas.cz/rapi/view/episode/b7f32145-610d-3298-a622-77df48616ecb",
+      "quote": "nabídne rozhovor s legendárním španělským hercem Javierem Bardemem",
+      "reason": "Anotace potvrzuje rozhovor s hercem, jeho téma však neuvádí. V samostatném rozhovoru pro Radiožurnál Bardem mluvil o machismu při popisu filmové postavy. Z textu Kultury Plus nelze ověřit, zda zazněla stejná pasáž nebo stanovisko ke konkrétním právům.",
+      "author": "Český rozhlas Plus",
+      "revision": 1,
+      "origin": "automated",
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "7d1b065"
+    }
+  ],
+  "images": {
+    "javier-bardem": {
+      "source": "https://commons.wikimedia.org/wiki/File:Javier_Bardem_at_TIFF_2026_04.jpg",
+      "credit": "Marlene Landu / Wikimedia Commons (Toronto 2026, zmenšená verze)",
+      "license": "CC BY-SA 4.0",
+      "image": "/profily/javier-bardem.jpg",
+      "original": true,
+      "retrievalSource": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Javier_Bardem_at_TIFF_2026_04.jpg"
+    }
+  }
+}

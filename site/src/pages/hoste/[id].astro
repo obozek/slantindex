@@ -21,7 +21,7 @@ const publishedDays = new Set(dayPackets.map(packet => packet.date));
 <ProfileImage id={person.id} name={person.name}/></header>
 <section aria-labelledby="instituce-hosta"><h2 id="instituce-hosta">Vazby na instituce</h2>
 <GuestAffiliations guest={person.id}/></section>
-<section><h2>Doložená vystoupení</h2>{person.appearances.map(a => <article>
+<section><h2>Doložená vystoupení</h2>{person.appearances.map((a, appearanceIndex) => <article>
 <p class="kicker">{a.show} · {dateText(a.date)}</p><h3><a href={a.url}>{a.topic} ↗</a></h3>
 {(a.date < data.first || a.date > data.last) && a.slots.length === 0 && <p>Toto textově doložené historické vystoupení leží mimo aktuální výpočetní okno {dateText(data.first)}–{dateText(data.last)}. Do současných ukazatelů ani pokrytí se nezapočítává.</p>}
 {a.institution ? <p>{a.affiliationRole ? a.affiliationRole + ": " : a.workplace ? "Pracoviště v době vysílání: " : "ČRo uvádí hosta za "}<a href={"/instituce/"+a.institution+"/"}>{a.workplace ?? institutions.find(i=>i.id===a.institution)?.name}</a>.</p> : null}
@@ -38,8 +38,16 @@ const publishedDays = new Set(dayPackets.map(packet => packet.date));
   return review && <p>{axisName[d.axis]} · {review.status === "scored" ? "Doložené skóre" : "Dokončené posouzení"} {owner}: <a href={"/posudek/"+d.assessment+"/"}>{review.score === null ? statuses[review.status] : signed(review.score)}</a>{d.creditMethod === "equal-share" && <> · metodický podíl rovným dílem mezi {d.participantCount} hosty</>}</p>;
 })}
 {publicDecisions.filter(d=>d.person===person.name && d.date===a.date &&
-  (d.recording===a.archiveUrl || d.source===a.url || d.scopeSource===a.url) && !d.assessment).map(d=><p>{axisName[d.axis]} · {relevanceLabels[d.status]}. {d.status === "relevant" ?
-    <a href={"#osa-"+d.axis}>Důvod a doklad</a> : <>{d.reason} <a href={d.scopeSource ?? d.source}>Doklad k posouzení</a></>}</p>)}
+  (d.recording===a.archiveUrl || d.source===a.url || d.scopeSource===a.url) && !d.assessment).map(d => {
+    const source = d.scopeSource ?? d.source;
+    const profileEvidence = d.axis === "economic" ? a.economicEvidence : a.culturalEvidence;
+    const profileSource = profileEvidence?.url ?? a.url;
+    const sameReason = d.reason === a[d.axis];
+    return <p>{axisName[d.axis]} · {relevanceLabels[d.status]}. {sameReason ? <>
+      <a href={`#osa-${d.axis}-vystoupeni-${appearanceIndex}`}>Důvod a doklad</a>
+      {source !== profileSource && <> · <a href={source}>Zdroj rozhodnutí</a></>}
+    </> : <>{d.reason} <a href={source}>Doklad k posouzení</a></>}</p>;
+  })}
 {a.roleNote && <p>{a.roleNote}</p>}
 {a.professionalSource && <p><a href={a.professionalSource.url}>{a.professionalSource.label}</a></p>}
 {a.slots.length > 0 && <ul aria-label="Termíny v programu ČRo">{a.slots.map(slot =>
@@ -56,11 +64,11 @@ const publishedDays = new Set(dayPackets.map(packet => packet.date));
   return <article id={"osa-"+axis}>
 <div class="axis-heading"><Dial compact axis={axis} value={personal?.[1].score ?? null} id={person.id+"-"+axis}/><div>
 <h3>{axisName[axis]}</h3><small>{personal ? <a href={"/posudek/" + personal[0] + "/"}>{personal[1].score === null ? statuses[personal[1].status] : scoreLabel + " " + signed(personal[1].score)}</a> : "Bez schváleného skóre"}</small></div></div>
-{person.appearances.map(a => {
+{person.appearances.map((a, appearanceIndex) => {
   const evidence = axis === "cultural" ? a.culturalEvidence : a.economicEvidence;
-  return <><p>{a[axis]}</p>{evidence
+  return <div id={`osa-${axis}-vystoupeni-${appearanceIndex}`}><p>{a[axis]}</p>{evidence
     ? <p>{evidence.quote && <><q>{evidence.quote}</q> — {evidence.author}. </>}<a href={evidence.url}>{evidence.locator}</a> · {dateText(evidence.date)}</p>
-    : <a href={a.url}>{a.show} · {dateText(a.date)}</a>}</>;
+    : <a href={a.url}>{a.show} · {dateText(a.date)}</a>}</div>;
 })}</article>;
 })}</div></section>
 </div></Layout>

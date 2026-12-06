@@ -1,0 +1,32 @@
+[
+  {
+    "show": "Kultura Plus",
+    "date": "2026-12-05",
+    "topic": "Rozhovor s Javierem Bardemem v kulturním magazínu",
+    "source": "https://www.mujrozhlas.cz/rapi/view/episode/b7f32145-610d-3298-a622-77df48616ecb",
+    "creditSource": "https://www.mujrozhlas.cz/rapi/view/episode/b7f32145-610d-3298-a622-77df48616ecb",
+    "organizations": [],
+    "guestCredits": [
+      {
+        "name": "Javier Bardem",
+        "capacity": "herec v rozhovoru kulturního magazínu"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21441098,
+        "start": "2026-12-05T13:33:00+01:00",
+        "end": "2026-12-05T14:00:00+01:00",
+        "repeat": false,
+        "programmeQuote": "nabídne rozhovor s legendárním španělským hercem Javierem Bardemem"
+      },
+      {
+        "id": 21441121,
+        "start": "2026-12-05T19:33:00+01:00",
+        "end": "2026-12-05T20:00:00+01:00",
+        "repeat": true,
+        "programmeQuote": "nabídne rozhovor s legendárním španělským hercem Javierem Bardemem"
+      }
+    ]
+  }
+]
