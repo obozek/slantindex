@@ -1,0 +1,481 @@
+{
+  "date": "2026-12-06",
+  "guestProfiles": [
+    {
+      "id": "vratislav-slajer",
+      "name": "Vratislav Šlajer",
+      "description": "Filmový a televizní producent. V době rozhovoru vedl Asociaci producentů v audiovizi a působil jako místopředseda představenstva Státního fondu audiovize.",
+      "portraitNote": {
+        "text": "U oznámení o volbě předsedy nejsou uvedena práva k převzetí portrétu.",
+        "label": "APA – zpráva o volbě předsedy",
+        "url": "https://asociaceproducentu.cz/novinka/vratislav-slajer-bude-pokracovat-jako-predseda-apa-ta-ma-aktualne-177-clenu-rozrostla-se-o-sekci-digitalni-produkce"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-05",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Zastavení příjmu žádostí o filmové pobídky",
+          "url": "https://radiozurnal.rozhlas.cz/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky-jarmek-ve-9661242",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky",
+          "roleNote": "Anotace ČRo uvádí dvě funkce. Doprovodný text Tomáše Pancíře jej v rozhovoru představuje jako předsedu APA a zachycuje jeho argumenty z pohledu producentů. Místopředsednictví ve fondu je profesní vazba. Ministerstvo kultury je zmíněno v otázce moderátora.",
+          "professionalSource": {
+            "label": "iROZHLAS – text rozhovoru a uvedení předsedy APA",
+            "url": "https://www.irozhlas.cz/kultura/film/zastaveni-prijmu-zadosti-je-pro-filmare-problem-hrozi-odchod-zahranicnich_2612051445_bva"
+          },
+          "institution": "asociace-producentu-v-audiovizi",
+          "workplace": "Asociace producentů v audiovizi",
+          "affiliationRole": "Vystoupení v roli předsedy",
+          "otherAffiliation": {
+            "institution": "statni-fond-audiovize",
+            "role": "Místopředseda představenstva uvedený v anotaci"
+          },
+          "economic": "V textu stejného rozhovoru ČRo označuje Šlajera jako předsedu APA a on mluví o potřebách filmových společností a o předvídatelném financování. Platí doložený ekonomický posudek APA s nedostatkem podkladů pro číselné skóre.",
+          "economicEvidence": {
+            "author": "Vratislav Šlajer jako předseda APA",
+            "date": "2026-12-05",
+            "locator": "Rozhovor k obnovení zápisu filmových pobídek",
+            "quote": "systém průběžně otevřený bez omezení",
+            "url": "https://www.irozhlas.cz/kultura/film/zastaveni-prijmu-zadosti-je-pro-filmare-problem-hrozi-odchod-zahranicnich_2612051445_bva"
+          },
+          "cultural": "Šlajer se věnuje správě a rozpočtu filmových pobídek a plánování výroby. Právní stát zmiňuje v souvislosti s postupem ministerstva při schvalování prostředků; text debaty nedokládá návrh na změnu osobních práv nebo společenských pravidel.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-12-05",
+            "locator": "Úvodní otázka k filmovým pobídkám",
+            "quote": "spor mezi Státním fondem audiovize a ministerstvem kultury",
+            "url": "https://radiozurnal.rozhlas.cz/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky-jarmek-ve-9661242"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bohdana-brizova",
+      "name": "Bohdana Břízová",
+      "description": "V době vydání byla předsedkyní Národní asociace dobrovolnictví, která zastřešuje dobrovolnické organizace v Česku.",
+      "portraitNote": {
+        "text": "Národní asociace zveřejňuje ověřený portrét předsedkyně. Oprávnění k převzetí zatím chybí.",
+        "label": "Profil předsedkyně na webu NAD",
+        "url": "https://www.nadobrovolnictvi.cz/kontakty/"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-05",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Podoby dobrovolnictví a jistota financování programů",
+          "url": "https://radiozurnal.rozhlas.cz/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky-jarmek-ve-9661242",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky",
+          "roleNote": "ČRo uvádí funkci předsedkyně a téma financování. Národní asociace své požadavky doložila vlastním dopisem. Anotace neuvádí výrok, který by v tomto vydání spojoval její vystoupení přímo s konkrétním bodem dopisu.",
+          "professionalSource": {
+            "label": "Národní asociace dobrovolnictví – otevřený dopis k financování",
+            "url": "https://www.nadobrovolnictvi.cz/o-dobrovolnictvi/clanky/stat-riskuje-drahou-chybu-kvuli-zpozdenym-dotacim-hrozi-od-ledna-omezeni-dobrovolnicke-pomoci/"
+          },
+          "institution": "narodni-asociace-dobrovolnictvi",
+          "workplace": "Národní asociace dobrovolnictví",
+          "affiliationRole": "Předsedkyně uvedená při vysílání",
+          "economic": "Anotace klade otázku k financování dobrovolnických programů. Asociace zveřejnila vlastní požadavky k dotacím. Dostupná anotace neobsahuje Břízové odpověď ani doložené stanovisko k celkovému přerozdělování.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-12-05",
+            "locator": "Anotace příspěvku o dobrovolnictví",
+            "quote": "ohrožené jejich finanční zajištění pro příští rok",
+            "url": "https://radiozurnal.rozhlas.cz/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky-jarmek-ve-9661242"
+          },
+          "cultural": "Anotace popisuje společenské zapojení dobrovolníků a finanční zajištění. Bez podrobnějšího textu zůstává otevřené, zda příspěvek obsahoval také stanovisko ke změně práv nebo pravidel.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-12-05",
+            "locator": "Otázka k druhému příspěvku",
+            "quote": "Jakou podobu mají nejčastěji dobrovolnické aktivity v Česku",
+            "url": "https://radiozurnal.rozhlas.cz/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky-jarmek-ve-9661242"
+          }
+        }
+      ]
+    },
+    {
+      "id": "petr-odehnal",
+      "name": "Petr Odehnal",
+      "description": "Historik Městského muzea Valašské Klobouky. Věnuje se regionálním dějinám a publikuje o obcích a tradicích Valašska.",
+      "portraitNote": {
+        "text": "Ověřený portrét s oprávněním k převzetí zatím chybí.",
+        "label": "Nakladatelství Jota – profesní medailon",
+        "url": "https://www.jota.cz/autor/petr-odehnal"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-05",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Program valašského mikulášského jarmeku",
+          "url": "https://radiozurnal.rozhlas.cz/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky-jarmek-ve-9661242",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky",
+          "roleNote": "ČRo ho uvádí jako historika městského muzea. Muzeum zveřejnilo vlastní nabídku jarmeku. Host je v anotaci uveden profesní funkcí.",
+          "professionalSource": {
+            "label": "Městské muzeum – program 33. valašského mikulášského jarmeku",
+            "url": "https://www.muzeum-valasskeklobouky.cz/vystavy-a-akce/33-valassky-mikulassky-jarmek-304cs.html"
+          },
+          "institution": "mestske-muzeum-valasske-klobouky",
+          "workplace": "Městské muzeum Valašské Klobouky",
+          "affiliationRole": "Historik muzea",
+          "economic": "ČRo vymezuje příspěvek jako představení programu místního jarmeku. V této části se neřeší daně, veřejné výdaje nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-12-05",
+            "locator": "Otázka k závěrečnému příspěvku",
+            "quote": "co všechno nabízí dnešní valašský mikulášský jarmek",
+            "url": "https://radiozurnal.rozhlas.cz/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky-jarmek-ve-9661242"
+          },
+          "cultural": "V příspěvku jde o nabídku a místní tradici jarmeku. Dobový program muzea dokládá řemesla, výstavu a další doprovodné aktivity. Představení kulturní akce leží mimo osu práv a závazných společenských pravidel.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-12-05",
+            "locator": "Otázka k závěrečnému příspěvku",
+            "quote": "co všechno nabízí dnešní valašský mikulášský jarmek",
+            "url": "https://radiozurnal.rozhlas.cz/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky-jarmek-ve-9661242"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "asociace-producentu-v-audiovizi",
+      "name": "Asociace producentů v audiovizi",
+      "kind": "Profesní asociace",
+      "description": "Sdružuje producenty a produkční společnosti. Ve veřejné debatě zastupuje zájmy audiovizuálního odvětví.",
+      "about": "https://asociaceproducentu.cz/",
+      "finding": "V říjnu 2026 podepsala společné prohlášení na obranu dosavadního financování filmových pobídek.",
+      "publication": "https://asociaceproducentu.cz/novinka/tiskove-prohlaseni",
+      "example": {
+        "date": "2026-12-05",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Rozpočet a dostupnost filmových pobídek",
+        "url": "https://radiozurnal.rozhlas.cz/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky-jarmek-ve-9661242"
+      },
+      "axisNotes": [
+        {
+          "axis": "cultural",
+          "date": "2026-12-05",
+          "reason": "Květnové aktuality dokládají podporu autonomie kulturního sektoru. Obecná formulace sama neurčuje konkrétní změnu práv nebo závazných pravidel.",
+          "document": "APA – přehled její činnosti z května 2026",
+          "url": "https://asociaceproducentu.cz/novinka/apa-aktuality-pro-audiovizi-2026-kveten"
+        }
+      ],
+      "logoRules": "https://asociaceproducentu.cz/pro-media"
+    },
+    {
+      "id": "statni-fond-audiovize",
+      "name": "Státní fond audiovize",
+      "kind": "Veřejný fond",
+      "description": "Spravuje výzvy na podporu audiovizuálních děl a systém filmových pobídek.",
+      "about": "https://sfa.gov.cz/",
+      "finding": "Ředitelka 4. prosince rozhodla pozastavit příjem nových žádostí o zápis projektů do systému filmových pobídek.",
+      "publication": "https://sfa.gov.cz/data/article/2026/12/Pobidky-zastaveni-prijmu-zadosti-041226.pdf#page=1",
+      "example": {
+        "date": "2026-12-05",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Pobídky a funkce místopředsedy představenstva",
+        "url": "https://radiozurnal.rozhlas.cz/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky-jarmek-ve-9661242"
+      },
+      "axisNotes": [
+        {
+          "axis": "cultural",
+          "date": "2026-12-05",
+          "reason": "Doložené rozhodnutí se týká příjmu žádostí a finanční kapacity. Samostatnou pozici fondu k osobním právům v tomto dokladu nelze určit.",
+          "document": "Veronika Slámová – sdělení ředitelky z 4. prosince",
+          "url": "https://sfa.gov.cz/data/article/2026/12/Pobidky-zastaveni-prijmu-zadosti-041226.pdf#page=1"
+        }
+      ],
+      "logoRules": "https://sfa.gov.cz/logo"
+    },
+    {
+      "id": "narodni-asociace-dobrovolnictvi",
+      "name": "Národní asociace dobrovolnictví",
+      "kind": "Zastřešující nezisková organizace",
+      "description": "Sdružuje organizace, které se věnují dobrovolnictví. Podporuje dobrovolnické programy, mentoring a spolupráci členských organizací.",
+      "about": "https://www.nadobrovolnictvi.cz/o-nas/",
+      "finding": "V otevřeném dopise z 19. listopadu vyzvala ministerstvo vnitra k vyjasnění dotací na rok 2027 a zjednodušení řízení.",
+      "publication": "https://www.nadobrovolnictvi.cz/o-dobrovolnictvi/clanky/stat-riskuje-drahou-chybu-kvuli-zpozdenym-dotacim-hrozi-od-ledna-omezeni-dobrovolnicke-pomoci/",
+      "example": {
+        "date": "2026-12-05",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Dobrovolnictví a financování programů",
+        "url": "https://radiozurnal.rozhlas.cz/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky-jarmek-ve-9661242"
+      },
+      "axisNotes": [
+        {
+          "axis": "cultural",
+          "date": "2026-12-05",
+          "reason": "Popis činnosti uvádí sociální začleňování a vzdělávání. Nedokládá konkrétní návrh změny osobních práv nebo společenských pravidel.",
+          "document": "NAD – vymezení účelu a činnosti",
+          "url": "https://www.nadobrovolnictvi.cz/o-nas/"
+        }
+      ]
+    },
+    {
+      "id": "mestske-muzeum-valasske-klobouky",
+      "name": "Městské muzeum Valašské Klobouky",
+      "kind": "Městské muzeum",
+      "description": "Dokumentuje regionální historii Valašskokloboucka, pořádá výstavy a vydává vlastivědné publikace.",
+      "about": "https://www.muzeum-valasskeklobouky.cz/",
+      "finding": "U příležitosti jarmeku zveřejnilo program ukázek tradičních řemesel, muzejních publikací a výstavy betlémů.",
+      "publication": "https://www.muzeum-valasskeklobouky.cz/vystavy-a-akce/33-valassky-mikulassky-jarmek-304cs.html",
+      "example": {
+        "date": "2026-12-05",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Program valašského mikulášského jarmeku",
+        "url": "https://radiozurnal.rozhlas.cz/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky-jarmek-ve-9661242"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-03",
+          "reason": "Muzejní pozvánka popisuje jednotlivé aktivity a žádný návrh změny veřejných příjmů ani přerozdělování.",
+          "document": "Městské muzeum – 33. valašský mikulášský jarmek",
+          "url": "https://www.muzeum-valasskeklobouky.cz/vystavy-a-akce/33-valassky-mikulassky-jarmek-304cs.html"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-03",
+          "reason": "Představení řemesel a výstavy dokumentuje práci s místní tradicí. Zdroj nevyjadřuje stanovisko ke změně osobních práv ani povinností.",
+          "document": "Městské muzeum – 33. valašský mikulášský jarmek",
+          "url": "https://www.muzeum-valasskeklobouky.cz/vystavy-a-akce/33-valassky-mikulassky-jarmek-304cs.html"
+        }
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "id": "asociace-producentu-v-audiovizi-economic-insufficient-2026",
+      "subject": "asociace-producentu-v-audiovizi",
+      "organization": "Asociace producentů v audiovizi",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-10-23",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "b975fd7",
+      "reviewedAt": "2026-12-06",
+      "reason": "APA jako signatář hájí dosavadní sektorové financování a zákonné výhledy pro filmové pobídky před navrženou úsporou. Zdroj nevymezuje požadovanou změnu celkové daňové zátěže, veřejných výdajů ani jejich čistého přerozdělovacího účinku.",
+      "counterevidence": "Odmítnutí konkrétního škrtu ani obhajoba budoucí alokace podle platného zákona samy nedokládají vyšší čisté přerozdělování. Vyjádření kombinuje oborové poplatky, dotace a očekávané výnosy z výroby.",
+      "evidence": {
+        "author": "Asociace producentů v audiovizi a další signatáři",
+        "date": "2026-10-23",
+        "locator": "Tiskové prohlášení z 23. října a seznam signatářů",
+        "quote": "Audiovizuální systém funguje a nepotřebuje změnu.",
+        "url": "https://asociaceproducentu.cz/novinka/tiskove-prohlaseni"
+      },
+      "evidenceHash": "9be91dd62cab73948b3f2f9136114cb9fb0fb4bd8ada3295352c5c9abcc10571"
+    },
+    {
+      "id": "statni-fond-audiovize-economic-insufficient-2026",
+      "subject": "statni-fond-audiovize",
+      "organization": "Státní fond audiovize",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-12-04",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "b975fd7",
+      "reviewedAt": "2026-12-06",
+      "reason": "Fond zastavil příjem žádostí kvůli jejich objemu a nejistým budoucím prostředkům. Jde o správní rozhodnutí k dostupným zdrojům. V tomto dokumentu chybí fiskální návrh fondu k celkovým daním nebo přerozdělování.",
+      "counterevidence": "Zastavení příjmu žádostí může dočasně změnit tempo závazků. Samo neurčuje žádoucí výši celkových daní ani trvalý směr rozpočtové politiky.",
+      "evidence": {
+        "author": "Veronika Slámová za Státní fond audiovize",
+        "date": "2026-12-04",
+        "locator": "Sdělení ředitelky, článek I",
+        "quote": "nejistota ohledně rozsahu finančních prostředků určených na filmové pobídky",
+        "url": "https://sfa.gov.cz/data/article/2026/12/Pobidky-zastaveni-prijmu-zadosti-041226.pdf#page=1"
+      },
+      "evidenceHash": "d9b52b0abe3e9635b97070fdd4e9a93bdb0fd70a078c486acea7067996ed888c"
+    },
+    {
+      "id": "narodni-asociace-dobrovolnictvi-economic-insufficient-2026",
+      "subject": "narodni-asociace-dobrovolnictvi",
+      "organization": "Národní asociace dobrovolnictví",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-11-19",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "b975fd7",
+      "reviewedAt": "2026-12-06",
+      "reason": "Asociace chce včasné vyjasnění prostředků na rok 2027, kratší dotační proces a jednání o dlouhodobém financování. Z doložených požadavků neplyne velikost požadované změny celkových výdajů ani směr čistého přerozdělování.",
+      "counterevidence": "Tiskové vyjádření upozorňuje, že objem programu zůstává sedm let stejný. Čtyři zveřejněné požadavky žádají o informace, úpravu správy a dialog. Nedokládají nový objem programu nebo přesun peněz.",
+      "evidence": {
+        "author": "Národní asociace dobrovolnictví",
+        "date": "2026-11-19",
+        "locator": "Čtvrtý požadavek otevřeného dopisu ministrovi vnitra",
+        "quote": "zahájení odborného dialogu o dlouhodobém a systémovém financování dobrovolnictví",
+        "url": "https://www.nadobrovolnictvi.cz/o-dobrovolnictvi/clanky/stat-riskuje-drahou-chybu-kvuli-zpozdenym-dotacim-hrozi-od-ledna-omezeni-dobrovolnicke-pomoci/"
+      },
+      "evidenceHash": "e8aeae0c08c3307ad03ccdcf3cdae7541cf4889e7aeca8349de4b3e62d6604ec"
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "vratislav-slajer",
+      "institution": "statni-fond-audiovize",
+      "role": "Místopředseda představenstva od 26. listopadu 2026",
+      "checked": "2026-12-06",
+      "source": "https://sfa.gov.cz/aktuality/2026/982",
+      "label": "Státní fond audiovize – volba představenstva"
+    }
+  ],
+  "images": {
+    "asociace-producentu-v-audiovizi": {
+      "source": "https://asociaceproducentu.cz/pro-media",
+      "credit": "Asociace producentů v audiovizi – podklady pro média",
+      "license": "Logo určené pro média",
+      "image": "/profily/asociace-producentu-v-audiovizi.png",
+      "original": true,
+      "retrievalSource": "https://asociaceproducentu.cz/storage/app/media/pro-media/apalogo2024.zip",
+      "alt": "Logo Asociace producentů v audiovizi"
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky",
+      "date": "2026-12-05",
+      "person": "Vratislav Šlajer",
+      "subject": "vratislav-slajer",
+      "capacity": "institution",
+      "organization": "Asociace producentů v audiovizi",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "asociace-producentu-v-audiovizi-economic-insufficient-2026",
+      "source": "https://radiozurnal.rozhlas.cz/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky-jarmek-ve-9661242",
+      "scopeSource": "https://www.irozhlas.cz/kultura/film/zastaveni-prijmu-zadosti-je-pro-filmare-problem-hrozi-odchod-zahranicnich_2612051445_bva",
+      "quote": "systém průběžně otevřený bez omezení",
+      "reason": "V textu stejného rozhovoru ČRo označuje Šlajera jako předsedu APA a on mluví o potřebách filmových společností a o předvídatelném financování. Platí doložený ekonomický posudek APA s nedostatkem podkladů pro číselné skóre.",
+      "author": "Vratislav Šlajer jako předseda APA",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "b975fd7",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky",
+      "date": "2026-12-05",
+      "person": "Vratislav Šlajer",
+      "subject": "vratislav-slajer",
+      "capacity": "institution",
+      "organization": "Asociace producentů v audiovizi",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky-jarmek-ve-9661242",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky-jarmek-ve-9661242",
+      "quote": "spor mezi Státním fondem audiovize a ministerstvem kultury",
+      "reason": "Šlajer se věnuje správě a rozpočtu filmových pobídek a plánování výroby. Právní stát zmiňuje v souvislosti s postupem ministerstva při schvalování prostředků; text debaty nedokládá návrh na změnu osobních práv nebo společenských pravidel.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "b975fd7",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky",
+      "date": "2026-12-05",
+      "person": "Bohdana Břízová",
+      "subject": "bohdana-brizova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky-jarmek-ve-9661242",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky-jarmek-ve-9661242",
+      "quote": "ohrožené jejich finanční zajištění pro příští rok",
+      "reason": "Anotace klade otázku k financování dobrovolnických programů. Asociace zveřejnila vlastní požadavky k dotacím. Dostupná anotace neobsahuje Břízové odpověď ani doložené stanovisko k celkovému přerozdělování.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "b975fd7",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky",
+      "date": "2026-12-05",
+      "person": "Bohdana Břízová",
+      "subject": "bohdana-brizova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky-jarmek-ve-9661242",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky-jarmek-ve-9661242",
+      "quote": "Jakou podobu mají nejčastěji dobrovolnické aktivity v Česku",
+      "reason": "Anotace popisuje společenské zapojení dobrovolníků a finanční zajištění. Bez podrobnějšího textu zůstává otevřené, zda příspěvek obsahoval také stanovisko ke změně práv nebo pravidel.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "b975fd7",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky",
+      "date": "2026-12-05",
+      "person": "Petr Odehnal",
+      "subject": "petr-odehnal",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky-jarmek-ve-9661242",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky-jarmek-ve-9661242",
+      "quote": "co všechno nabízí dnešní valašský mikulášský jarmek",
+      "reason": "ČRo vymezuje příspěvek jako představení programu místního jarmeku. V této části se neřeší daně, veřejné výdaje nebo přerozdělování.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "b975fd7",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky",
+      "date": "2026-12-05",
+      "person": "Petr Odehnal",
+      "subject": "petr-odehnal",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky-jarmek-ve-9661242",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky-jarmek-ve-9661242",
+      "quote": "co všechno nabízí dnešní valašský mikulášský jarmek",
+      "reason": "V příspěvku jde o nabídku a místní tradici jarmeku. Dobový program muzea dokládá řemesla, výstavu a další doprovodné aktivity. Představení kulturní akce leží mimo osu práv a závazných společenských pravidel.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-06",
+      "ruleVersion": "b975fd7",
+      "origin": "automated"
+    }
+  ],
+  "credits": {
+    "https://radiozurnal.rozhlas.cz/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky-jarmek-ve-9661242": {
+      "presenter": "Tomáš Pancíř",
+      "presenterSource": "https://radiozurnal.rozhlas.cz/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky-jarmek-ve-9661242",
+      "byline": [
+        "Tomáš Pancíř"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky-jarmek-ve-9661242"
+    }
+  }
+}

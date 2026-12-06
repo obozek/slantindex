@@ -1,0 +1,37 @@
+[
+  {
+    "show": "Hlavní zprávy – rozhovory a komentáře",
+    "date": "2026-12-05",
+    "topic": "Filmové pobídky, financování dobrovolnictví a valašský mikulášský jarmek",
+    "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky",
+    "creditSource": "https://radiozurnal.rozhlas.cz/pobidky-pro-filmare-dobrovolnicke-aktivity-v-cesku-mikulassky-jarmek-ve-9661242",
+    "organizations": [
+      "Asociace producentů v audiovizi",
+      "Státní fond audiovize",
+      "Národní asociace dobrovolnictví",
+      "Městské muzeum Valašské Klobouky"
+    ],
+    "guestCredits": [
+      {
+        "name": "Vratislav Šlajer",
+        "capacity": "předseda APA a místopředseda představenstva Státního fondu audiovize"
+      },
+      {
+        "name": "Bohdana Břízová",
+        "capacity": "předsedkyně Národní asociace dobrovolnictví"
+      },
+      {
+        "name": "Petr Odehnal",
+        "capacity": "historik Městského muzea Valašské Klobouky"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21441092,
+        "start": "2026-12-05T12:10:00+01:00",
+        "end": "2026-12-05T12:30:00+01:00",
+        "repeat": false
+      }
+    ]
+  }
+]

@@ -178,6 +178,26 @@ class PublicVerificationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Invalid repeat candidate"):
             verify(data)
 
+    def test_film_incentives_review_belongs_to_the_producers_association(self):
+        data = edition("observed", end=date(2026, 12, 5))
+        episode = next(item for item in data["broadcasts"] if item.get("creditSource", "").endswith("-9661242"))
+        self.assertEqual(episode["listedGuestCount"], 3)
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]], [(21441092, False)])
+        self.assertNotIn("Ministerstvo kultury", episode["organizations"])
+        bundle = data["textReviews"]
+        decisions = [row for row in bundle["decisions"] if row["recording"] == episode["source"]]
+        self.assertEqual(len(decisions), 6)
+        self.assertEqual(sum(row["status"] == "excluded" for row in decisions), 3)
+        self.assertTrue(all(not row["slots"] for row in decisions))
+        claim = next(row for row in decisions if row["person"] == "Vratislav Šlajer" and row["axis"] == "economic")
+        assessment = bundle["assessments"][claim["assessment"]]
+        self.assertEqual((claim["organization"], assessment["subject"], assessment["score"], assessment["status"]),
+                         ("Asociace producentů v audiovizi", "asociace-producentu-v-audiovizi", None, "insufficient"))
+        self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
+        claim["organization"] = "Státní fond audiovize"
+        with self.assertRaisesRegex(ValueError, "organization does not match"):
+            verify(data)
+
     def test_noon_news_keeps_institutional_profile_scores_outside_excluded_contributions(self):
         data = edition("observed", end=date(2026, 12, 4))
         episode = next(item for item in data["broadcasts"] if item.get("creditSource", "").endswith("-9659531"))
