@@ -4,6 +4,8 @@ import {appearanceHrefForDecision, guests} from "../lib/profiles";
 
 const review = data.textReviews;
 const decisions = review?.decisions ?? [];
+const editionTitles = new Map([...data.broadcasts, ...(review?.unmatchedEditions ?? [])]
+  .map(edition => [edition.source, edition.topic]));
 const assessments = Object.entries(review?.assessments ?? {});
 const guestNames = new Map(guests.map(guest => [guest.id, guest.name]));
 const ownerName = (assessment: (typeof assessments)[number][1]) =>
@@ -37,7 +39,7 @@ const summaries = axes.map(axis => {
 ---
 {(decisions.length > 0 || scored.length > 0) && <section id="textove-doklady">
   <h2>Posouzení a vyřazení podle os</h2>
-  <p>Jeden číselný posudek může platit pro více vystoupení. Počty příspěvků zahrnují i případy bez přidělené váhy.
+  <p>Jeden číselný posudek může platit pro více vystoupení. Textově doložené příspěvky v tomto přehledu mají zatím neurčenou váhu ve výpočtu.
     Samostatně lze ověřit <a href="#pokryti-os">pokrytí skórem podle minut</a>.</p>
   <div class="tablebox"><table>
     <thead><tr><th scope="col">Údaj</th>{summaries.map(({axis}) => <th scope="col">{axisName[axis]}</th>)}</tr></thead>
@@ -63,14 +65,15 @@ const summaries = axes.map(axis => {
         <summary>{"heading" in group ? group.heading : group.label} ({number(rows.length)})</summary>
         <ul>{rows.map(({decision: row, assessment}) => {
           const href = appearanceHrefForDecision(row);
+          const scopeSource = row.scopeSource ?? row.source;
           return <li>
             <strong>{href ? <a href={href}>{row.person}</a> : row.person}</strong> · <time datetime={row.date}>{dateText(row.date)}</time>
+            <p><a href={row.source}>{editionTitles.get(row.recording) ?? "Zdroj vydání ČRo"} ↗</a></p>
             {assessment && <p><a href={"/posudek/" + row.assessment + "/"}>{ownerName(assessment)} · {
-              assessment.score === null ? statuses[assessment.status] : signed(assessment.score)}</a>
-              {row.slots.length === 0 && <> · Bez váhy ve výpočtu</>}</p>}
+              assessment.score === null ? statuses[assessment.status] : signed(assessment.score)}</a></p>}
             <p>{row.reason}</p>
-            <p><q>{row.quote}</q> · {row.author} · <a href={row.source}>Doklad ČRo ↗</a>
-              {row.scopeSource && row.scopeSource !== row.source && <> · <a href={row.scopeSource}>Doklad k rozsahu ↗</a></>}</p>
+            <p><q>{row.quote}</q> · {row.author}
+              {scopeSource !== row.source && <> · <a href={scopeSource}>Zdroj úryvku ↗</a></>}</p>
           </li>;
         })}</ul>
       </details>;
