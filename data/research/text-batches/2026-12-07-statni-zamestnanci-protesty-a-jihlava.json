@@ -1,0 +1,369 @@
+{
+  "date": "2026-12-07",
+  "guestProfiles": [
+    {
+      "id": "pavel-kirsner",
+      "name": "Pavel Kiršner",
+      "description": "Advokát a společník kanceláře Ciprýn, Kiršner a partneři. V Českém rozhlase hovořil o změnách pravidel pro státní zaměstnance.",
+      "portraitNote": {
+        "label": "CIKR – ověřený profesní portrét a jméno",
+        "url": "https://www.cikr.cz/o-nas/",
+        "text": "Kancelář zveřejňuje označený profesní portrét. Oprávnění k převzetí zatím chybí."
+      },
+      "appearances": [
+        {
+          "date": "2026-11-01",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Účinnost zákona o státních zaměstnancích",
+          "url": "https://radiozurnal.rozhlas.cz/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene-dokumenty-z-9653702",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene",
+          "roleNote": "Anotace ČRo uvádí „Pavel Kirschner“, partnera uvedené kanceláře. Česká advokátní komora a tým kanceláře u stejné funkce potvrzují jméno Pavel Kiršner. Anotace dokládá jeho odbornou roli, stanovisko kanceláře v tomto vydání doložené není. Program ČRo Plus uvádí vydání ve 12:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "Česká advokátní komora – profesní jméno a příslušnost ke kanceláři",
+            "url": "https://www.cak.cz/advokat-detail/8cf188b2-6023-e711-80d5-00155d040b0c"
+          },
+          "economic": "Anotace se ptá na změnu pravidel pro státní zaměstnance. Text neuvádí, zda se příspěvek týkal také celkových výdajů, odměňování nebo daňových dopadů. Ekonomická relevance zůstává otevřená.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-11-01",
+            "locator": "Úvodní otázka k účinnosti zákona",
+            "quote": "kvůli novému zákonu o státních zaměstnancích",
+            "url": "https://radiozurnal.rozhlas.cz/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene-dokumenty-z-9653702"
+          },
+          "cultural": "Účinnost zákona mění právní postavení státních zaměstnanců ze služebního na pracovní poměr. Příspěvek je na kulturní ose relevantní kvůli změně pracovních práv. Anotace neuvádí, které změny Kiršner podporuje nebo odmítá.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-11-01",
+            "locator": "Úvodní otázka k účinnosti zákona",
+            "quote": "kvůli novému zákonu o státních zaměstnancích",
+            "url": "https://radiozurnal.rozhlas.cz/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene-dokumenty-z-9653702"
+          },
+          "institution": "advokatni-kancelar-cipryn-kirsner-a-partneri",
+          "affiliationRole": "Advokát a společník"
+        }
+      ]
+    },
+    {
+      "id": "marek-hovorka",
+      "name": "Marek Hovorka",
+      "description": "Zakladatel a ředitel Mezinárodního festivalu dokumentárních filmů Ji.hlava.",
+      "portraitNote": {
+        "label": "ČRo Vltava – portrét Tomáše Vodňanského",
+        "url": "https://vltava.rozhlas.cz/ceni-se-jakekoliv-gesto-k-vyjadreni-ktere-muze-neco-zmenit-nejhorsi-je-netecnost-9650960",
+        "text": "Český rozhlas uvádí autora fotografie Tomáše Vodňanského. Oprávnění k převzetí zatím chybí."
+      },
+      "appearances": [
+        {
+          "date": "2026-11-01",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Vítězné snímky a online program festivalu Ji.hlava",
+          "url": "https://radiozurnal.rozhlas.cz/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene-dokumenty-z-9653702",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene",
+          "roleNote": "ČRo uvádí Hovorku jako ředitele Ji.hlavy a ptá se na výsledky a dostupnost filmů jeho festivalu. Festivalová zpráva potvrzuje datum a jeho funkci při zveřejnění cen. Program ČRo Plus uvádí vydání ve 12:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "MFDF Ji.hlava – výsledky 30. ročníku a vyjádření ředitele",
+            "url": "https://www.ji-hlava.cz/tiskove-zpravy/jubilejni-ji-hlava-vyhlasila-vitezne-filmy"
+          },
+          "economic": "Anotace dokládá otázku k oceněným filmům a jejich dostupnosti. Ze zveřejněného textu nelze rozhodnout, zda Hovorka ve vysílání mluvil i o veřejných výdajích nebo filmovém financování.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-11-01",
+            "locator": "Závěrečná otázka k výsledkům festivalu",
+            "quote": "které snímky získaly hlavní ceny",
+            "url": "https://radiozurnal.rozhlas.cz/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene-dokumenty-z-9653702"
+          },
+          "cultural": "Otázka k cenám a k dostupnosti filmů je doložená. V samostatné festivalové zprávě z předchozího dne Hovorka hájí nezávislost veřejnoprávních médií. Znění jeho odpovědi pro toto vydání chybí, kulturní relevance zůstává otevřená.",
+          "culturalEvidence": {
+            "author": "Marek Hovorka jako ředitel MFDF Ji.hlava",
+            "date": "2026-10-31",
+            "locator": "Tisková zpráva k vítězným filmům, vyjádření ředitele",
+            "quote": "stáli za nezávislostí a stabilitou médií veřejné služby",
+            "url": "https://www.ji-hlava.cz/tiskove-zpravy/jubilejni-ji-hlava-vyhlasila-vitezne-filmy"
+          },
+          "institution": "mezinarodni-festival-dokumentarnich-filmu-ji-hlava",
+          "affiliationRole": "Ředitel představující výsledky festivalu"
+        }
+      ]
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "robert-schuster",
+      "appearances": [
+        {
+          "date": "2026-11-01",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Cíle demonstrací Generace Z v Německu a rozlišení od násilných incidentů",
+          "url": "https://radiozurnal.rozhlas.cz/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene-dokumenty-z-9653702",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene",
+          "roleNote": "ČRo uvádí Schustera jako editora Práva a v souběžném textu i jako odborníka na Německo. Zveřejněné odpovědi jsou jeho analýzou protestů. Redakční funkce neprokazuje stanovisko deníku. Program ČRo Plus uvádí vydání ve 12:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "iROZHLAS – text rozhovoru a uvedení profesní role",
+            "url": "https://www.irozhlas.cz/zpravy-svet/odbornik-na-nemecko-motivem-protestu-je-i-odpor-vuci-merzovi-pro-lidi-je_2611011631_bva"
+          },
+          "economic": "Zveřejněná odpověď popisuje požadavek demonstrantů přesunout veřejné prostředky z obrany do školství. Téma je ekonomicky relevantní. Jeho poznámka k proveditelnosti neprokazuje vlastní daňový nebo výdajový návrh ani stanovisko redakce.",
+          "economicEvidence": {
+            "author": "Robert Schuster v rozhovoru Kateřiny Pospíšilové, Tomáše Pancíře a bva (iROZHLAS)",
+            "date": "2026-11-01",
+            "locator": "Odpověď k cílům německé iniciativy Generace Z",
+            "quote": "aby peníze dala právě na rozvoj školství",
+            "url": "https://www.irozhlas.cz/zpravy-svet/odbornik-na-nemecko-motivem-protestu-je-i-odpor-vuci-merzovi-pro-lidi-je_2611011631_bva"
+          },
+          "cultural": "Mimo rozsah kulturní osy. Zveřejněné odpovědi popisují příčiny demonstrací, historické souvislosti a narušení protestů. Příspěvek se nevěnuje návrhu změnit shromažďovací právo ani jiné závazné pravidlo.",
+          "culturalEvidence": {
+            "author": "Robert Schuster v rozhovoru Kateřiny Pospíšilové, Tomáše Pancíře a bva (iROZHLAS)",
+            "date": "2026-11-01",
+            "locator": "Odpověď k účasti různých skupin",
+            "quote": "tu demonstraci, kterou původně svolala generace Z, že ji převzali",
+            "url": "https://www.irozhlas.cz/zpravy-svet/odbornik-na-nemecko-motivem-protestu-je-i-odpor-vuci-merzovi-pro-lidi-je_2611011631_bva"
+          },
+          "institution": "pravo",
+          "affiliationRole": "Editor deníku Právo"
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "advokatni-kancelar-cipryn-kirsner-a-partneri",
+      "name": "Advokátní kancelář Ciprýn, Kiršner a partneři",
+      "kind": "Advokátní kancelář",
+      "description": "Česká kancelář poskytuje právní služby jednotlivcům, firmám i veřejným institucím.",
+      "about": "https://www.cikr.cz/o-nas/",
+      "publication": "https://www.cikr.cz/pro-verejnou-spravu/",
+      "finding": "Česká advokátní komora vede Pavla Kiršnera jako společníka kanceláře. ČRo jej zval k zákonu o státních zaměstnancích. Oprávnění k převzetí loga zatím chybí.",
+      "example": {
+        "date": "2026-11-01",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Účinnost zákona o státních zaměstnancích",
+        "url": "https://radiozurnal.rozhlas.cz/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene-dokumenty-z-9653702"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-01",
+          "reason": "Veřejná nabídka právních služeb samosprávám neobsahuje doporučení k celkové výši daní, výdajů nebo přerozdělování.",
+          "document": "CIKR – služby pro veřejnou správu",
+          "url": "https://www.cikr.cz/pro-verejnou-spravu/"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-01",
+          "reason": "Novela pracovních poměrů je tématem rozhovoru s advokátem. Společný návrh kanceláře ke změně pracovních práv v předložených zdrojích doložený není.",
+          "document": "ČRo – rozhovor o změně pracovních poměrů",
+          "url": "https://radiozurnal.rozhlas.cz/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene-dokumenty-z-9653702"
+        }
+      ]
+    },
+    {
+      "id": "mezinarodni-festival-dokumentarnich-filmu-ji-hlava",
+      "name": "Mezinárodní festival dokumentárních filmů Ji.hlava",
+      "kind": "Filmový festival",
+      "description": "Jihlavský festival uvádí autorské dokumenty, soutěže a otevřené debaty. Část programu zpřístupňuje online.",
+      "about": "https://www.ji-hlava.cz/",
+      "publication": "https://www.ji-hlava.cz/tiskove-zpravy/jubilejni-ji-hlava-vyhlasila-vitezne-filmy",
+      "finding": "Ředitel Marek Hovorka byl hostem polední publicistiky k výsledkům třicátého ročníku. Festival vydal seznam vítězných snímků a uvedl, kdy je zpřístupní online.",
+      "example": {
+        "date": "2026-11-01",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Vítězné snímky a online program festivalu Ji.hlava",
+        "url": "https://radiozurnal.rozhlas.cz/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene-dokumenty-z-9653702"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-10-31",
+          "reason": "Tisková zpráva dokládá výsledky a online nabídku. Neuvádí návrh festivalu na změnu celkových veřejných výdajů nebo výše daní.",
+          "document": "MFDF Ji.hlava – jubilejní ročník a výsledky",
+          "url": "https://www.ji-hlava.cz/tiskove-zpravy/jubilejni-ji-hlava-vyhlasila-vitezne-filmy"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-10-31",
+          "reason": "Ředitel ve festivalovém prohlášení hájí nezávislost a stabilitu médií veřejné služby. Zdroj neuvádí konkrétní návrh, jak změnit pravidla správy médií, osobní práva nebo rozsah volby. Na kulturní skóre festivalu podklad nestačí.",
+          "document": "MFDF Ji.hlava – vyjádření ředitele",
+          "url": "https://www.ji-hlava.cz/tiskove-zpravy/jubilejni-ji-hlava-vyhlasila-vitezne-filmy"
+        }
+      ],
+      "logoRules": "https://commons.wikimedia.org/wiki/File:MFDF_Ji.hlava_-_logo.png"
+    }
+  ],
+  "credits": {
+    "https://radiozurnal.rozhlas.cz/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene-dokumenty-z-9653702": {
+      "presenter": "Tomáš Pancíř",
+      "presenterSource": "https://radiozurnal.rozhlas.cz/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene-dokumenty-z-9653702",
+      "byline": [
+        "Tomáš Pancíř"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene-dokumenty-z-9653702",
+      "guests": [
+        "Pavel Kiršner",
+        "Robert Schuster",
+        "Marek Hovorka"
+      ],
+      "creditSource": "https://radiozurnal.rozhlas.cz/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene-dokumenty-z-9653702"
+    }
+  },
+  "images": {
+    "mezinarodni-festival-dokumentarnich-filmu-ji-hlava": {
+      "source": "https://commons.wikimedia.org/wiki/File:MFDF_Ji.hlava_-_logo.png",
+      "credit": "Mezinárodní festival dokumentárních filmů Ji.hlava",
+      "license": "CC BY-SA 4.0",
+      "image": "/profily/mezinarodni-festival-dokumentarnich-filmu-ji-hlava.png",
+      "original": true,
+      "retrievalSource": "https://upload.wikimedia.org/wikipedia/commons/3/30/MFDF_Ji.hlava_-_logo.png",
+      "alt": "Logo filmového festivalu Ji.hlava"
+    }
+  },
+  "assessments": [
+    {
+      "id": "mezinarodni-festival-dokumentarnich-filmu-ji-hlava-cultural-2026",
+      "subject": "mezinarodni-festival-dokumentarnich-filmu-ji-hlava",
+      "organization": "Mezinárodní festival dokumentárních filmů Ji.hlava",
+      "axis": "cultural",
+      "score": null,
+      "since": "2026-10-31",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "ce3fc86",
+      "reviewedAt": "2026-12-07",
+      "reason": "Ředitel ve festivalovém prohlášení hájí nezávislost a stabilitu médií veřejné služby. Zdroj neuvádí konkrétní návrh, jak změnit pravidla správy médií, osobní práva nebo rozsah volby. Na kulturní skóre festivalu podklad nestačí.",
+      "counterevidence": "Festival před výročním ročníkem svolal debatu o veřejnoprávních médiích s různými hosty. Svolání debaty ani výběr soutěžních filmů nedokládají podporu konkrétního návrhu kterékoli z přizvaných osob.",
+      "evidence": {
+        "author": "Marek Hovorka jako ředitel MFDF Ji.hlava",
+        "date": "2026-10-31",
+        "locator": "Tisková zpráva k vítězným filmům, vyjádření ředitele",
+        "quote": "stáli za nezávislostí a stabilitou médií veřejné služby",
+        "url": "https://www.ji-hlava.cz/tiskove-zpravy/jubilejni-ji-hlava-vyhlasila-vitezne-filmy"
+      },
+      "evidenceHash": "5d42ff9e6ef21ab30cc2999aaadd805bffa9428c3ef50b4d8f05230f06b2580e"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene",
+      "date": "2026-11-01",
+      "person": "Pavel Kiršner",
+      "subject": "pavel-kirsner",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene-dokumenty-z-9653702",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene-dokumenty-z-9653702",
+      "quote": "kvůli novému zákonu o státních zaměstnancích",
+      "reason": "Anotace se ptá na změnu pravidel pro státní zaměstnance. Text neuvádí, zda se příspěvek týkal také celkových výdajů, odměňování nebo daňových dopadů. Ekonomická relevance zůstává otevřená.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "ce3fc86",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene",
+      "date": "2026-11-01",
+      "person": "Pavel Kiršner",
+      "subject": "pavel-kirsner",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene-dokumenty-z-9653702",
+      "scopeSource": "https://uv.gov.cz/cz/statni_sluzba/o_statni_sluzbe/obecne_informace/zakon-o-statnich-zamestnancich-222908/",
+      "quote": "kvůli novému zákonu o státních zaměstnancích",
+      "reason": "Účinnost zákona mění právní postavení státních zaměstnanců ze služebního na pracovní poměr. Příspěvek je na kulturní ose relevantní kvůli změně pracovních práv. Anotace neuvádí, které změny Kiršner podporuje nebo odmítá.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "ce3fc86",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene",
+      "date": "2026-11-01",
+      "person": "Robert Schuster",
+      "subject": "robert-schuster",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene-dokumenty-z-9653702",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-svet/odbornik-na-nemecko-motivem-protestu-je-i-odpor-vuci-merzovi-pro-lidi-je_2611011631_bva",
+      "quote": "aby peníze dala právě na rozvoj školství",
+      "reason": "Zveřejněná odpověď popisuje požadavek demonstrantů přesunout veřejné prostředky z obrany do školství. Téma je ekonomicky relevantní. Jeho poznámka k proveditelnosti neprokazuje vlastní daňový nebo výdajový návrh ani stanovisko redakce.",
+      "author": "Robert Schuster v rozhovoru Kateřiny Pospíšilové, Tomáše Pancíře a bva (iROZHLAS)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "ce3fc86",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene",
+      "date": "2026-11-01",
+      "person": "Robert Schuster",
+      "subject": "robert-schuster",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene-dokumenty-z-9653702",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-svet/odbornik-na-nemecko-motivem-protestu-je-i-odpor-vuci-merzovi-pro-lidi-je_2611011631_bva",
+      "quote": "tu demonstraci, kterou původně svolala generace Z, že ji převzali",
+      "reason": "Mimo rozsah kulturní osy. Zveřejněné odpovědi popisují příčiny demonstrací, historické souvislosti a narušení protestů. Příspěvek se nevěnuje návrhu změnit shromažďovací právo ani jiné závazné pravidlo.",
+      "author": "Robert Schuster v rozhovoru Kateřiny Pospíšilové, Tomáše Pancíře a bva (iROZHLAS)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "ce3fc86",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene",
+      "date": "2026-11-01",
+      "person": "Marek Hovorka",
+      "subject": "marek-hovorka",
+      "capacity": "institution",
+      "organization": "Mezinárodní festival dokumentárních filmů Ji.hlava",
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene-dokumenty-z-9653702",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene-dokumenty-z-9653702",
+      "quote": "které snímky získaly hlavní ceny",
+      "reason": "Anotace dokládá otázku k oceněným filmům a jejich dostupnosti. Ze zveřejněného textu nelze rozhodnout, zda Hovorka ve vysílání mluvil i o veřejných výdajích nebo filmovém financování.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "ce3fc86",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene",
+      "date": "2026-11-01",
+      "person": "Marek Hovorka",
+      "subject": "marek-hovorka",
+      "capacity": "institution",
+      "organization": "Mezinárodní festival dokumentárních filmů Ji.hlava",
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/zmeny-u-statnich-uredniku-nemecke-protesty-generace-z-ocenene-dokumenty-z-9653702",
+      "scopeSource": "https://www.ji-hlava.cz/tiskove-zpravy/jubilejni-ji-hlava-vyhlasila-vitezne-filmy",
+      "quote": "které snímky získaly hlavní ceny",
+      "reason": "Otázka k cenám a k dostupnosti filmů je doložená. V samostatné festivalové zprávě z předchozího dne Hovorka hájí nezávislost veřejnoprávních médií. Znění jeho odpovědi pro toto vydání chybí, kulturní relevance zůstává otevřená.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "ce3fc86",
+      "origin": "automated"
+    }
+  ]
+}
