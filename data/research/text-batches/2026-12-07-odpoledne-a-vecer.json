@@ -1,0 +1,383 @@
+{
+  "date": "2026-12-07",
+  "guestProfiles": [
+    {
+      "id": "antonin-svoboda",
+      "name": "Antonín Svoboda",
+      "description": "Student adiktologie na 1. lékařské fakultě Univerzity Karlovy a spoluzakladatel iniciativy Offline čtení.",
+      "portraitNote": {
+        "text": "Portrét zveřejnila Dvojka s kreditem Kateřiny Dvořákové. Oprávnění k převzetí chybí.",
+        "url": "https://dvojka.rozhlas.cz/zvladneme-jeste-cist-knihy-pro-radost-zarovky-o-adiktologii-s-antoninem-svobodou-9660842",
+        "label": "Fotografie a kredit ČRo"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-05",
+          "show": "Žárovky",
+          "topic": "Adiktologie a setkání Offline čtení",
+          "url": "https://dvojka.rozhlas.cz/zvladneme-jeste-cist-knihy-pro-radost-zarovky-o-adiktologii-s-antoninem-svobodou-9660842",
+          "roleNote": "Rozhovor měl premiéru na Dvojce 5. prosince. Jan Lukačevič se ptá na Svobodovo studium a na iniciativu, kterou host spoluzaložil. ČRo nedokládá, že host zastupoval fakultu nebo předkládal veřejnopolitický návrh iniciativy.",
+          "archiveUrl": "https://www.mujrozhlas.cz/zarovky/zvladneme-jeste-cist-knihy-pro-radost-zarovky-o-adiktologii-s-antoninem-svobodou",
+          "institution": "1-lekarska-fakulta-uk",
+          "affiliationRole": "Student adiktologie na",
+          "professionalSource": {
+            "label": "Doklad příslušnosti",
+            "url": "https://dvojka.rozhlas.cz/zvladneme-jeste-cist-knihy-pro-radost-zarovky-o-adiktologii-s-antoninem-svobodou-9660842"
+          },
+          "otherAffiliation": {
+            "institution": "offline-cteni",
+            "role": "Spoluzakladatel iniciativy",
+            "source": "https://dvojka.rozhlas.cz/zvladneme-jeste-cist-knihy-pro-radost-zarovky-o-adiktologii-s-antoninem-svobodou-9660842"
+          },
+          "economic": "ČRo uvádí dobrovolné čtenářské setkání a studium závislostí. Stručná anotace nestačí k určení, zda se celý rozhovor týkal i veřejných výdajů nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Jan Lukačevič (ČRo)",
+            "quote": "lidé odloží mobily do krabice",
+            "locator": "Anotace rozhovoru",
+            "url": "https://dvojka.rozhlas.cz/zvladneme-jeste-cist-knihy-pro-radost-zarovky-o-adiktologii-s-antoninem-svobodou-9660842",
+            "date": "2026-12-05"
+          },
+          "cultural": "Text rozlišuje dobrovolné odkládání telefonů a adiktologii. Chybí výrok o závazném pravidle nebo omezení osobní volby.",
+          "culturalEvidence": {
+            "author": "Jan Lukačevič (ČRo)",
+            "quote": "Co s námi dělá telefon?",
+            "locator": "Anotace rozhovoru",
+            "url": "https://dvojka.rozhlas.cz/zvladneme-jeste-cist-knihy-pro-radost-zarovky-o-adiktologii-s-antoninem-svobodou-9660842",
+            "date": "2026-12-05"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sabina-addailamy",
+      "name": "Sabina Addailamy",
+      "description": "Členka spolku Pomůžu jak můžu, která v Jemenu koordinuje přípravu a rozvoz jídla.",
+      "portraitNote": {
+        "text": "Portrét je na stránce spolku. Oprávnění k převzetí chybí.",
+        "url": "https://www.pomuzujakmuzu.cz/o-nas",
+        "label": "Profil spolku s portrétem"
+      },
+      "appearances": [
+        {
+          "date": "2026-10-11",
+          "show": "Za obzorem",
+          "topic": "Občanská válka v Jemenu a její dopady na obyvatele",
+          "url": "https://plus.rozhlas.cz/zvyknout-se-da-na-vsechno-i-na-valku-rika-ceska-zijici-v-jemenu-zapomnel-svet-na-9648786",
+          "roleNote": "ČRo cituje její zkušenost z Jemenu a práci uskutečňovanou se spolkem. Doložené členství a spolupráce samy neurčují, zda v pořadu vystoupila jako jeho mluvčí.",
+          "institution": "pomuzu-jak-muzu",
+          "affiliationRole": "Členka spolku",
+          "professionalSource": {
+            "label": "Doklad příslušnosti",
+            "url": "https://www.pomuzujakmuzu.cz/o-nas"
+          },
+          "economic": "Text dokládá školní stravování financované spolkem a dopady války. Soukromá pomoc sama neprokazuje stanovisko k veřejnému přerozdělování. Pro celý vstup chybí podrobný text.",
+          "economicEvidence": {
+            "author": "Jiří Chábera (ČRo)",
+            "quote": "připravuje svačiny paní Sabina Addailamy",
+            "locator": "Odstavec o dívčí škole Furát",
+            "url": "https://plus.rozhlas.cz/zvyknout-se-da-na-vsechno-i-na-valku-rika-ceska-zijici-v-jemenu-zapomnel-svet-na-9648786",
+            "date": "2026-10-11"
+          },
+          "cultural": "Addailamy popisuje dopady války na možnost odcestovat. Citace nedokládá její návrh na změnu pravidel pohybu, ani rozsah celého vstupu.",
+          "culturalEvidence": {
+            "author": "Sabina Addailamy",
+            "quote": "Takže lidé nemohli ani vycestovat.",
+            "locator": "Citace o zničené infrastruktuře",
+            "url": "https://plus.rozhlas.cz/zvyknout-se-da-na-vsechno-i-na-valku-rika-ceska-zijici-v-jemenu-zapomnel-svet-na-9648786",
+            "date": "2026-10-11"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jakub-jezek",
+      "name": "Jakub Ježek",
+      "description": "Nezávislý analytik, který se zabývá asymetrickými konflikty.",
+      "portraitNote": {
+        "text": "Portrét s ověřeným oprávněním k převzetí chybí.",
+        "url": "https://plus.rozhlas.cz/zvyknout-se-da-na-vsechno-i-na-valku-rika-ceska-zijici-v-jemenu-zapomnel-svet-na-9648786",
+        "label": "Identifikace analytika v textu ČRo"
+      },
+      "appearances": [
+        {
+          "date": "2026-10-11",
+          "show": "Za obzorem",
+          "topic": "Občanská válka v Jemenu a její dopady na obyvatele",
+          "url": "https://plus.rozhlas.cz/zvyknout-se-da-na-vsechno-i-na-valku-rika-ceska-zijici-v-jemenu-zapomnel-svet-na-9648786",
+          "roleNote": "Jiří Chábera ho v textu ČRo označuje za nezávislého analytika. Zastupovanou instituci vydání neuvádí.",
+          "economic": "Citovaný výrok analyzuje vyhlídky aktérů války. Chybí podklad, zda se celý vstup týkal veřejných výdajů, daní nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Jakub Ježek",
+            "quote": "Ne vždy se v takových válkách hraje jen o to, kdo zvítězí na bitevním poli",
+            "locator": "Citace o průběhu konfliktu",
+            "url": "https://plus.rozhlas.cz/zvyknout-se-da-na-vsechno-i-na-valku-rika-ceska-zijici-v-jemenu-zapomnel-svet-na-9648786",
+            "date": "2026-10-11"
+          },
+          "cultural": "Jde o předpověď rozložení moci. Text nedokládá názor analytika na osobní práva, svobody ani závazná společenská pravidla.",
+          "culturalEvidence": {
+            "author": "Jakub Ježek",
+            "quote": "země bude rozparcelována mezi vliv jihojemenských separatistů a Ansaralláhu",
+            "locator": "Citace o možném územním vývoji",
+            "url": "https://plus.rozhlas.cz/zvyknout-se-da-na-vsechno-i-na-valku-rika-ceska-zijici-v-jemenu-zapomnel-svet-na-9648786",
+            "date": "2026-10-11"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "1-lekarska-fakulta-uk",
+      "name": "1. lékařská fakulta Univerzity Karlovy",
+      "kind": "Fakulta veřejné vysoké školy",
+      "description": "Pražská lékařská fakulta Univerzity Karlovy. Nabízí mimo jiné bakalářské a magisterské studium adiktologie.",
+      "about": "https://www.lf1.cuni.cz/",
+      "finding": "Fakulta popisuje podmínky a obsah studia adiktologie, kterou host studoval.",
+      "publication": "https://www.lf1.cuni.cz/studium-adiktologie-1-lf",
+      "example": {
+        "date": "2026-12-05",
+        "show": "Žárovky",
+        "topic": "Adiktologie a setkání Offline čtení",
+        "url": "https://dvojka.rozhlas.cz/zvladneme-jeste-cist-knihy-pro-radost-zarovky-o-adiktologii-s-antoninem-svobodou-9660842"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-05",
+          "reason": "ČRo dokládá studijní příslušnost. Návrh fakulty ohledně daní, veřejných výdajů nebo přerozdělení v textu chybí.",
+          "document": "ČRo – text k vydání",
+          "url": "https://www.mujrozhlas.cz/zarovky/zvladneme-jeste-cist-knihy-pro-radost-zarovky-o-adiktologii-s-antoninem-svobodou"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-05",
+          "reason": "ČRo mluví o studiu a aktivitě hosta. Závazné pravidlo doporučené fakultou text neuvádí.",
+          "document": "ČRo – text k vydání",
+          "url": "https://www.mujrozhlas.cz/zarovky/zvladneme-jeste-cist-knihy-pro-radost-zarovky-o-adiktologii-s-antoninem-svobodou"
+        }
+      ],
+      "logoRules": "https://www.lf1.cuni.cz/logo-a-znak-1-lekarske-fakulty-univerzity-karlovy-v-praze"
+    },
+    {
+      "id": "offline-cteni",
+      "name": "Offline čtení",
+      "kind": "Čtenářská iniciativa",
+      "description": "Dobrovolná setkání, při kterých lidé čtou bez vyrušování telefonem a potom mluví o knihách.",
+      "about": "https://www.kampushybernska.cz/program/offline-cteni-4",
+      "finding": "Kampus Hybernská uvádí Offline čtení ve vlastním programu jako otevřené společné setkání.",
+      "publication": "https://www.kampushybernska.cz/program/offline-cteni-4",
+      "example": {
+        "date": "2026-12-05",
+        "show": "Žárovky",
+        "topic": "Adiktologie a setkání Offline čtení",
+        "url": "https://dvojka.rozhlas.cz/zvladneme-jeste-cist-knihy-pro-radost-zarovky-o-adiktologii-s-antoninem-svobodou-9660842"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-05",
+          "reason": "Pořad dokládá čtenářskou aktivitu. Doklad stanoviska iniciativy k daním a veřejným výdajům chybí.",
+          "document": "ČRo – text k vydání",
+          "url": "https://www.mujrozhlas.cz/zarovky/zvladneme-jeste-cist-knihy-pro-radost-zarovky-o-adiktologii-s-antoninem-svobodou"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-05",
+          "reason": "Odložení telefonu je součástí dobrovolného setkání. Chybí podklad o návrhu iniciativy na pravidlo závazné mimo setkání.",
+          "document": "ČRo – text k vydání",
+          "url": "https://www.mujrozhlas.cz/zarovky/zvladneme-jeste-cist-knihy-pro-radost-zarovky-o-adiktologii-s-antoninem-svobodou"
+        }
+      ]
+    },
+    {
+      "id": "pomuzu-jak-muzu",
+      "name": "Pomůžu jak můžu, z. s.",
+      "kind": "Humanitární spolek",
+      "description": "Český spolek podporující školní stravování a další potravinovou pomoc v Jemenu.",
+      "about": "https://www.pomuzujakmuzu.cz/",
+      "finding": "Spolek uvádí Addailamy jako členku a koordinátorku přípravy a distribuce jídla v Saná.",
+      "publication": "https://www.pomuzujakmuzu.cz/o-nas",
+      "example": {
+        "date": "2026-10-11",
+        "show": "Za obzorem",
+        "topic": "Občanská válka v Jemenu a její dopady na obyvatele",
+        "url": "https://plus.rozhlas.cz/zvyknout-se-da-na-vsechno-i-na-valku-rika-ceska-zijici-v-jemenu-zapomnel-svet-na-9648786"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-10-11",
+          "reason": "Financování potravinové pomoci z darů nedokládá fiskální návrh spolku.",
+          "document": "ČRo – text k vydání",
+          "url": "https://plus.rozhlas.cz/zvyknout-se-da-na-vsechno-i-na-valku-rika-ceska-zijici-v-jemenu-zapomnel-svet-na-9648786"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-10-11",
+          "reason": "Vydání zachycuje zkušenost členky z konfliktu. Text nedokládá stanovisko spolku k vymezení práv nebo závazných pravidel.",
+          "document": "ČRo – text k vydání",
+          "url": "https://plus.rozhlas.cz/zvyknout-se-da-na-vsechno-i-na-valku-rika-ceska-zijici-v-jemenu-zapomnel-svet-na-9648786"
+        }
+      ]
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/zarovky/zvladneme-jeste-cist-knihy-pro-radost-zarovky-o-adiktologii-s-antoninem-svobodou",
+      "date": "2026-12-05",
+      "person": "Antonín Svoboda",
+      "subject": "antonin-svoboda",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://dvojka.rozhlas.cz/zvladneme-jeste-cist-knihy-pro-radost-zarovky-o-adiktologii-s-antoninem-svobodou-9660842",
+      "scopeSource": "https://dvojka.rozhlas.cz/zvladneme-jeste-cist-knihy-pro-radost-zarovky-o-adiktologii-s-antoninem-svobodou-9660842",
+      "quote": "lidé odloží mobily do krabice",
+      "reason": "ČRo uvádí dobrovolné čtenářské setkání a studium závislostí. Stručná anotace nestačí k určení, zda se celý rozhovor týkal i veřejných výdajů nebo přerozdělování.",
+      "author": "Jan Lukačevič (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "41daece",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/zarovky/zvladneme-jeste-cist-knihy-pro-radost-zarovky-o-adiktologii-s-antoninem-svobodou",
+      "date": "2026-12-05",
+      "person": "Antonín Svoboda",
+      "subject": "antonin-svoboda",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://dvojka.rozhlas.cz/zvladneme-jeste-cist-knihy-pro-radost-zarovky-o-adiktologii-s-antoninem-svobodou-9660842",
+      "scopeSource": "https://dvojka.rozhlas.cz/zvladneme-jeste-cist-knihy-pro-radost-zarovky-o-adiktologii-s-antoninem-svobodou-9660842",
+      "quote": "Co s námi dělá telefon?",
+      "reason": "Text rozlišuje dobrovolné odkládání telefonů a adiktologii. Chybí výrok o závazném pravidle nebo omezení osobní volby.",
+      "author": "Jan Lukačevič (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "41daece",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/zvyknout-se-da-na-vsechno-i-na-valku-rika-ceska-zijici-v-jemenu-zapomnel-svet-na-9648786",
+      "date": "2026-10-11",
+      "person": "Sabina Addailamy",
+      "subject": "sabina-addailamy",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/zvyknout-se-da-na-vsechno-i-na-valku-rika-ceska-zijici-v-jemenu-zapomnel-svet-na-9648786",
+      "scopeSource": "https://plus.rozhlas.cz/zvyknout-se-da-na-vsechno-i-na-valku-rika-ceska-zijici-v-jemenu-zapomnel-svet-na-9648786",
+      "quote": "připravuje svačiny paní Sabina Addailamy",
+      "reason": "Text dokládá školní stravování financované spolkem a dopady války. Soukromá pomoc sama neprokazuje stanovisko k veřejnému přerozdělování. Pro celý vstup chybí podrobný text.",
+      "author": "Jiří Chábera (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "41daece",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/zvyknout-se-da-na-vsechno-i-na-valku-rika-ceska-zijici-v-jemenu-zapomnel-svet-na-9648786",
+      "date": "2026-10-11",
+      "person": "Sabina Addailamy",
+      "subject": "sabina-addailamy",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/zvyknout-se-da-na-vsechno-i-na-valku-rika-ceska-zijici-v-jemenu-zapomnel-svet-na-9648786",
+      "scopeSource": "https://plus.rozhlas.cz/zvyknout-se-da-na-vsechno-i-na-valku-rika-ceska-zijici-v-jemenu-zapomnel-svet-na-9648786",
+      "quote": "Takže lidé nemohli ani vycestovat.",
+      "reason": "Addailamy popisuje dopady války na možnost odcestovat. Citace nedokládá její návrh na změnu pravidel pohybu, ani rozsah celého vstupu.",
+      "author": "Sabina Addailamy",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "41daece",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/zvyknout-se-da-na-vsechno-i-na-valku-rika-ceska-zijici-v-jemenu-zapomnel-svet-na-9648786",
+      "date": "2026-10-11",
+      "person": "Jakub Ježek",
+      "subject": "jakub-jezek",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/zvyknout-se-da-na-vsechno-i-na-valku-rika-ceska-zijici-v-jemenu-zapomnel-svet-na-9648786",
+      "scopeSource": "https://plus.rozhlas.cz/zvyknout-se-da-na-vsechno-i-na-valku-rika-ceska-zijici-v-jemenu-zapomnel-svet-na-9648786",
+      "quote": "Ne vždy se v takových válkách hraje jen o to, kdo zvítězí na bitevním poli",
+      "reason": "Citovaný výrok analyzuje vyhlídky aktérů války. Chybí podklad, zda se celý vstup týkal veřejných výdajů, daní nebo přerozdělování.",
+      "author": "Jakub Ježek",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "41daece",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/zvyknout-se-da-na-vsechno-i-na-valku-rika-ceska-zijici-v-jemenu-zapomnel-svet-na-9648786",
+      "date": "2026-10-11",
+      "person": "Jakub Ježek",
+      "subject": "jakub-jezek",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/zvyknout-se-da-na-vsechno-i-na-valku-rika-ceska-zijici-v-jemenu-zapomnel-svet-na-9648786",
+      "scopeSource": "https://plus.rozhlas.cz/zvyknout-se-da-na-vsechno-i-na-valku-rika-ceska-zijici-v-jemenu-zapomnel-svet-na-9648786",
+      "quote": "země bude rozparcelována mezi vliv jihojemenských separatistů a Ansaralláhu",
+      "reason": "Jde o předpověď rozložení moci. Text nedokládá názor analytika na osobní práva, svobody ani závazná společenská pravidla.",
+      "author": "Jakub Ježek",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "41daece",
+      "origin": "automated"
+    }
+  ],
+  "credits": {
+    "https://dvojka.rozhlas.cz/zvladneme-jeste-cist-knihy-pro-radost-zarovky-o-adiktologii-s-antoninem-svobodou-9660842": {
+      "byline": [
+        "Jan Lukačevič"
+      ],
+      "bylineSource": "https://dvojka.rozhlas.cz/zvladneme-jeste-cist-knihy-pro-radost-zarovky-o-adiktologii-s-antoninem-svobodou-9660842",
+      "interviewer": "Jan Lukačevič",
+      "interviewerSource": "https://dvojka.rozhlas.cz/zvladneme-jeste-cist-knihy-pro-radost-zarovky-o-adiktologii-s-antoninem-svobodou-9660842"
+    },
+    "https://plus.rozhlas.cz/zvyknout-se-da-na-vsechno-i-na-valku-rika-ceska-zijici-v-jemenu-zapomnel-svet-na-9648786": {
+      "byline": [
+        "Jiří Chábera"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/zvyknout-se-da-na-vsechno-i-na-valku-rika-ceska-zijici-v-jemenu-zapomnel-svet-na-9648786",
+      "preparedBy": "Jiří Chábera",
+      "preparedBySource": "https://plus.rozhlas.cz/zvyknout-se-da-na-vsechno-i-na-valku-rika-ceska-zijici-v-jemenu-zapomnel-svet-na-9648786",
+      "reportContributors": true
+    },
+    "https://plus.rozhlas.cz/zivot-na-dalkove-ovladani-ladislavovi-nebylo-ani-tricet-kdyz-mu-do-zivota-9640966": {
+      "byline": [
+        "Kateřina Kubalová"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/zivot-na-dalkove-ovladani-ladislavovi-nebylo-ani-tricet-kdyz-mu-do-zivota-9640966",
+      "preparedBy": "Kateřina Kubalová",
+      "preparedBySource": "https://plus.rozhlas.cz/zivot-na-dalkove-ovladani-ladislavovi-nebylo-ani-tricet-kdyz-mu-do-zivota-9640966"
+    },
+    "https://plus.rozhlas.cz/usmev-maminky-lezici-v-bahne-zachranil-zivot-dceri-i-ostatnim-divkam-v-9661360": {
+      "byline": [
+        "Mikuláš Kroupa"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/usmev-maminky-lezici-v-bahne-zachranil-zivot-dceri-i-ostatnim-divkam-v-9661360",
+      "preparedBy": "Mikuláš Kroupa",
+      "preparedBySource": "https://plus.rozhlas.cz/usmev-maminky-lezici-v-bahne-zachranil-zivot-dceri-i-ostatnim-divkam-v-9661360",
+      "archivalVoice": "Hana Bořkovcová",
+      "archivalVoiceSource": "https://plus.rozhlas.cz/usmev-maminky-lezici-v-bahne-zachranil-zivot-dceri-i-ostatnim-divkam-v-9661360"
+    }
+  }
+}

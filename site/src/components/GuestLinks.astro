@@ -38,6 +38,10 @@ const presenterLabel = !roles?.presenter && (roles?.presenters?.length ?? 0) > 1
 const presenterSource = roles?.presenterSource ?? roles?.creditSource ?? Astro.props.source;
 const sharedByline = presenter && byline?.replace(/\s+/g, " ") === presenter.replace(/\s+/g, " ") &&
   presenterSource === (roles?.bylineSource ?? Astro.props.source);
+const interviewerSigned = roles?.interviewer && roles.byline?.length === 1 &&
+  roles.interviewer === roles.byline[0] &&
+  (roles.interviewerSource ?? Astro.props.source) === (roles.bylineSource ?? Astro.props.source);
+const interviewerSource = roles?.interviewerSource ?? (interviewerSigned ? Astro.props.source : undefined);
 const preparedAndSigned = roles?.preparedBy && roles.byline?.length === 1 &&
   roles.byline[0] === roles.preparedBy &&
   (roles.preparedBySource ?? Astro.props.source) === (roles.bylineSource ?? Astro.props.source);
@@ -53,13 +57,13 @@ const dramaturgyAndSigned = roles?.dramaturgy && roles.byline?.length === 1 &&
 </>; })}{additionalGuests.map(role => <> · {role}</>)}</p>}
 {roles && (presenter || roles.textBy || roles.archivalVoice || roles.interviewer || roles.preparedBy || roles.bookAuthor || roles.dramaturgy || roles.director || roles.cast || !!roles.byline?.length || roles.studentCoParticipant || roles.simulcast) && <p><small>
   {presenter && <>{sharedByline ? "Moderování a autorství článku ČRo: " : presenterLabel}{presenterSource ? <a href={presenterSource}>{presenter}</a> : presenter}. </>}
-  {roles.interviewer && <>Rozhovor vede {roles.interviewerSource ? <a href={roles.interviewerSource}>{roles.interviewer}</a> : roles.interviewer}. </>}
+  {roles.interviewer && <>{interviewerSigned ? "Rozhovor a autorství článku ČRo · " : "Rozhovor vede "}{interviewerSource ? <a href={interviewerSource}>{roles.interviewer}</a> : roles.interviewer}. </>}
   {roles.bookAuthor && <>Autor knižní předlohy · {roles.creditSource ? <a href={roles.creditSource}>{roles.bookAuthor}</a> : roles.bookAuthor}. </>}
   {roles.preparedBy && <>{preparedAndSigned ? "Příprava pořadu a autorství článku ČRo: " : "Příprava pořadu · "}{roles.preparedBySource ? <a href={roles.preparedBySource}>{roles.preparedBy}</a> : roles.preparedBy}. </>}
   {roles.dramaturgy && <>{dramaturgyAndSigned ? "Dramaturgie a podpis článku ČRo · " : "Dramaturgie · "}{roles.creditSource ? <a href={roles.creditSource}>{roles.dramaturgy}</a> : roles.dramaturgy}. </>}
   {roles.director && <>Režie · {roles.director}. </>}
   {roles.cast && <>Hrají · {roles.cast} </>}
-  {!sharedByline && !preparedAndSigned && !dramaturgyAndSigned && roles.byline?.length && <>Podpis článku ČRo: {roles.bylineSource ? <a href={roles.bylineSource}>{roles.byline.join(", ")}</a> : roles.byline.join(", ")}.</>}
+  {!sharedByline && !interviewerSigned && !preparedAndSigned && !dramaturgyAndSigned && roles.byline?.length && <>Podpis článku ČRo: {roles.bylineSource ? <a href={roles.bylineSource}>{roles.byline.join(", ")}</a> : roles.byline.join(", ")}.</>}
   {roles.archivalVoice && <>Archivní hlas · {roles.archivalVoiceSource ? <a href={roles.archivalVoiceSource}>{roles.archivalVoice}</a> : roles.archivalVoice}. </>}
   {roles.textBy && <>Textová verze: {roles.creditSource ? <a href={roles.creditSource}>{roles.textBy}</a> : roles.textBy}. </>}
   {roles.studentCoParticipant && <>Spoluúčinkuje student. </>}

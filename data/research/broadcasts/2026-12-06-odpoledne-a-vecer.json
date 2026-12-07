@@ -1,0 +1,135 @@
+[
+  {
+    "show": "Za obzorem",
+    "date": "2026-10-11",
+    "topic": "Občanská válka v Jemenu a její dopady na obyvatele",
+    "source": "https://plus.rozhlas.cz/zvyknout-se-da-na-vsechno-i-na-valku-rika-ceska-zijici-v-jemenu-zapomnel-svet-na-9648786",
+    "creditSource": "https://plus.rozhlas.cz/zvyknout-se-da-na-vsechno-i-na-valku-rika-ceska-zijici-v-jemenu-zapomnel-svet-na-9648786",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21320311,
+        "start": "2026-10-11T13:34:46+02:00",
+        "end": "2026-10-11T13:58:40+02:00",
+        "repeat": false,
+        "programmeQuote": "Kde se vzali, jak probíhá konflikt v Jemenu a jak se v zemi žije?"
+      },
+      {
+        "id": 21320335,
+        "start": "2026-10-11T19:33:19+02:00",
+        "end": "2026-10-11T19:57:13+02:00",
+        "repeat": true,
+        "programmeQuote": "Kde se vzali, jak probíhá konflikt v Jemenu a jak se v zemi žije?"
+      },
+      {
+        "id": 21441186,
+        "start": "2026-12-06T13:33:00+01:00",
+        "end": "2026-12-06T14:00:00+01:00",
+        "repeat": true,
+        "programmeQuote": "Kde se vzali, jak probíhá konflikt v Jemenu a jak se v zemi žije?"
+      },
+      {
+        "id": 21441210,
+        "start": "2026-12-06T19:33:00+01:00",
+        "end": "2026-12-06T20:00:00+01:00",
+        "repeat": true,
+        "programmeQuote": "Kde se vzali, jak probíhá konflikt v Jemenu a jak se v zemi žije?"
+      }
+    ],
+    "guestCredits": [
+      {
+        "name": "Sabina Addailamy",
+        "capacity": "členka humanitárního spolku a respondentka žijící v Jemenu"
+      },
+      {
+        "name": "Jakub Ježek",
+        "capacity": "nezávislý analytik asymetrických konfliktů"
+      }
+    ]
+  },
+  {
+    "show": "Dokument Plus",
+    "date": "2026-09-06",
+    "topic": "ON/OFF – rok před zákrokem a po něm",
+    "source": "https://plus.rozhlas.cz/zivot-na-dalkove-ovladani-ladislavovi-nebylo-ani-tricet-kdyz-mu-do-zivota-9640966",
+    "creditSource": "https://plus.rozhlas.cz/zivot-na-dalkove-ovladani-ladislavovi-nebylo-ani-tricet-kdyz-mu-do-zivota-9640966",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21256784,
+        "start": "2026-09-06T14:33:21+02:00",
+        "end": "2026-09-06T14:59:56+02:00",
+        "repeat": false,
+        "programmeQuote": "Jeho cestu za kvalitnějším životem rok sledovala Kateřina Kubalová."
+      },
+      {
+        "id": 21256814,
+        "start": "2026-09-06T22:33:00+02:00",
+        "end": "2026-09-06T22:59:36+02:00",
+        "repeat": true,
+        "programmeQuote": "Jeho cestu za kvalitnějším životem rok sledovala Kateřina Kubalová."
+      },
+      {
+        "id": 21441190,
+        "start": "2026-12-06T14:34:00+01:00",
+        "end": "2026-12-06T15:00:00+01:00",
+        "repeat": true,
+        "programmeQuote": "Kateřina Kubalová ho rok sledovala v době, kdy podstoupil operaci"
+      },
+      {
+        "id": 21441220,
+        "start": "2026-12-06T22:32:00+01:00",
+        "end": "2026-12-06T23:00:00+01:00",
+        "repeat": true,
+        "programmeQuote": "Kateřina Kubalová ho rok sledovala v době, kdy podstoupil operaci"
+      }
+    ]
+  },
+  {
+    "show": "Příběhy 20. století",
+    "date": "2026-12-06",
+    "topic": "Pamětnické svědectví spisovatelky Hany Bořkovcové",
+    "source": "https://plus.rozhlas.cz/usmev-maminky-lezici-v-bahne-zachranil-zivot-dceri-i-ostatnim-divkam-v-9661360",
+    "creditSource": "https://plus.rozhlas.cz/usmev-maminky-lezici-v-bahne-zachranil-zivot-dceri-i-ostatnim-divkam-v-9661360",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21441212,
+        "start": "2026-12-06T20:05:00+01:00",
+        "end": "2026-12-06T21:00:00+01:00",
+        "repeat": false,
+        "programmeQuote": "Autor dokumentu Mikuláš Kroupa se s paní Bořkovcovou dobře znal"
+      }
+    ]
+  },
+  {
+    "show": "Žárovky",
+    "date": "2026-12-05",
+    "topic": "Adiktologie a setkání Offline čtení",
+    "source": "https://www.mujrozhlas.cz/zarovky/zvladneme-jeste-cist-knihy-pro-radost-zarovky-o-adiktologii-s-antoninem-svobodou",
+    "creditSource": "https://dvojka.rozhlas.cz/zvladneme-jeste-cist-knihy-pro-radost-zarovky-o-adiktologii-s-antoninem-svobodou-9660842",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21441175,
+        "start": "2026-12-06T10:33:00+01:00",
+        "end": "2026-12-06T11:00:00+01:00",
+        "repeat": true,
+        "programmeQuote": "Antonín Svoboda studuje závislosti a organizuje off-line čtení."
+      },
+      {
+        "id": 21441217,
+        "start": "2026-12-06T21:33:00+01:00",
+        "end": "2026-12-06T22:00:00+01:00",
+        "repeat": true,
+        "programmeQuote": "Antonín Svoboda studuje závislosti a organizuje off-line čtení."
+      }
+    ],
+    "guestCredits": [
+      {
+        "name": "Antonín Svoboda",
+        "capacity": "student adiktologie a spoluzakladatel Offline čtení"
+      }
+    ]
+  }
+]
