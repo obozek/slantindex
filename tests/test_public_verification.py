@@ -667,7 +667,13 @@ class PublicVerificationTests(unittest.TestCase):
             ("economic", "excluded", (21381316, 21419658, 21381838)),
             ("cultural", "excluded", (21381316, 21419658, 21381838)),
         })
-        edition_weight = (20 + 25 + 24 + 25 + 25 + 27) * 60
+        # The existing archived credits cover Fantová's original interview and two repeats.
+        fantova = [d for d in data["researchWindow"]["decisions"] if d["person"] == "Simona Fantová"]
+        self.assertEqual({(d["axis"], d["status"], tuple(d["slots"])) for d in fantova}, {
+            ("economic", "excluded", (21382980, 21383030, 21383048)),
+            ("cultural", "excluded", (21382980, 21383030, 21383048)),
+        })
+        edition_weight = (20 + 25 + 24 + 25 + 25 + 27 + 20 + 25 + 24) * 60
         self.assertEqual(axes["cultural"]["time"]["excluded"], 1070.5 * 60 + edition_weight)
         self.assertEqual(axes["economic"]["time"]["excluded"], 718 * 60 + edition_weight)
         self.assertAlmostEqual(data["researchWindow"]["approved"]["economic"]["coverage"],

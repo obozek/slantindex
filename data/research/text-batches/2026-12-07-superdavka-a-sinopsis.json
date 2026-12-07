@@ -1,0 +1,289 @@
+{
+  "date": "2026-12-07",
+  "guestProfiles": [
+    {
+      "id": "mikolas-opletal",
+      "name": "Mikoláš Opletal",
+      "description": "Advokační pracovník Platformy pro sociální bydlení. Věnuje se dávkám na bydlení a veřejné komunikaci o bytové nouzi.",
+      "portraitNote": {
+        "text": "Platforma zveřejňuje portrét. Oprávnění k převzetí zatím chybí.",
+        "url": "https://socialnibydleni.org/lide/mikolas-opletal",
+        "label": "Platforma pro sociální bydlení – profesní profil a portrét"
+      },
+      "appearances": [
+        {
+          "date": "2026-11-05",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Nastavení nákladů na bydlení v superdávce",
+          "url": "https://radiozurnal.rozhlas.cz/zmeny-ve-vypoctu-superdavky-deset-let-vezeni-pro-studentskeho-lidra-wonga-9654549",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/zmeny-ve-vypoctu-superdavky-deset-let-vezeni-pro-studentskeho",
+          "institution": "platforma-pro-socialni-bydleni",
+          "affiliationRole": "Advokační pracovník",
+          "professionalSource": {
+            "label": "Platforma pro sociální bydlení – funkce a vyjádření z 5. listopadu",
+            "url": "https://socialnibydleni.org/aktuality/vladni-uprava-normativu-problemy-superdavky-nevyresila-rodinam-hrozi-ze-prijdou-o-bydleni-socialni-sluzby-kritizuji-rozbeh-davkove-reformy"
+          },
+          "roleNote": "ČRo uvádí Opletala u Platformy pro sociální bydlení. Organizace jej v prohlášení z téhož dne uvádí jako svou kontaktní osobu a zveřejňuje jeho vyjádření k témuž tématu. Tisková zpráva je samostatný doklad k postoji Platformy. Anotace ČRo Opletalovu odpověď necituje. Program ČRo Plus uvádí polední vydání v 12:10 bez označení reprízy.",
+          "economic": "Pravidla veřejné dávky patří na ekonomickou osu. Platforma navrhuje změny výpočtu podpory. Dostupné zdroje nedokládají výslednou změnu celkového přerozdělování ani osobní stanovisko Opletala oddělené od jeho práce pro Platformu.",
+          "economicEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-11-05",
+            "locator": "Otázka k dávce a první host",
+            "quote": "i po úpravě tzv. superdávky",
+            "url": "https://radiozurnal.rozhlas.cz/zmeny-ve-vypoctu-superdavky-deset-let-vezeni-pro-studentskeho-lidra-wonga-9654549"
+          },
+          "cultural": "Anotace klade otázku k výpočtu peněžní podpory. Znění odpovědi chybí, takže nelze rozhodnout, zda se host věnoval samostatně některému osobnímu právu nebo společenskému pravidlu.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-11-05",
+            "locator": "Otázka k ohrožení bydlení a první host",
+            "quote": "některým rodinám ztráta bydlení",
+            "url": "https://radiozurnal.rozhlas.cz/zmeny-ve-vypoctu-superdavky-deset-let-vezeni-pro-studentskeho-lidra-wonga-9654549"
+          }
+        }
+      ]
+    },
+    {
+      "id": "simona-fantova",
+      "name": "Simona Fantová",
+      "description": "Sinoložka z projektu Sinopsis. V médiích vysvětluje dění v Číně, Hongkongu a na Tchaj-wanu.",
+      "portraitNote": {
+        "text": "Portrét Matěje Skalického zveřejnil iROZHLAS. Oprávnění k převzetí zatím chybí.",
+        "url": "https://www.irozhlas.cz/zpravy-svet/skandal-nvidie-vztahy-usa-a-ciny-poskodi-ale-huangova-nebyla-karierni-spionka_2611180600_cen",
+        "label": "iROZHLAS – portrét a fotografický kredit"
+      },
+      "appearances": [
+        {
+          "date": "2026-11-18",
+          "show": "Vinohradská 12",
+          "topic": "Nvidia, vývoz čipů a vztahy USA s Čínou",
+          "url": "https://www.irozhlas.cz/zpravy-svet/skandal-nvidie-vztahy-usa-a-ciny-poskodi-ale-huangova-nebyla-karierni-spionka_2611180600_cen",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/faf9b557-fe06-3b53-a14f-6bd449f84845",
+          "institution": "sinopsis",
+          "affiliationRole": "Sinoložka z projektu",
+          "professionalSource": {
+            "label": "iROZHLAS – uvedení hostky a otázky Matěje Skalického",
+            "url": "https://www.irozhlas.cz/zpravy-svet/skandal-nvidie-vztahy-usa-a-ciny-poskodi-ale-huangova-nebyla-karierni-spionka_2611180600_cen"
+          },
+          "roleNote": "ČRo uvádí Fantovou jako sinoložku projektu Sinopsis. V rozhovoru podává vlastní odborný výklad. Zastupování stanoviska projektu text nedokládá.",
+          "economic": "Rozhovor vysvětluje dodávky čipů, soukromé financování datacenter a obchodní omezení mezi USA a Čínou. Výklad cen a přístupu k technologiím se netýká daní, veřejných výdajů ani přerozdělování.",
+          "economicEvidence": {
+            "author": "Matěj Skalický, textová podoba Tea Veseláková (ČRo)",
+            "date": "2026-11-18",
+            "locator": "Závěrečná odpověď o vývozu čipů a pronájmu datacenter",
+            "quote": "Dosud evidentně bylo možné tyto čipy nějakým způsobem do Čínské lidové republiky dostat navzdory exportně kontrolním omezením.",
+            "url": "https://www.irozhlas.cz/zpravy-svet/skandal-nvidie-vztahy-usa-a-ciny-poskodi-ale-huangova-nebyla-karierni-spionka_2611180600_cen"
+          },
+          "cultural": "Rozhovor rozebírá firemní rozhodování, podezření z předávání informací a bezpečnostní vztahy USA a Číny. Zmínka o soukromém vztahu je kontext kauzy, debata nesměřuje ke společenským pravidlům ani osobním právům.",
+          "culturalEvidence": {
+            "author": "Matěj Skalický, textová podoba Tea Veseláková (ČRo)",
+            "date": "2026-11-18",
+            "locator": "Oddíl Vztah se špionkou?, odpověď k významu případu",
+            "quote": "možnosti předávat nějaké technologické know-how nebo ovlivňovat Huanga",
+            "url": "https://www.irozhlas.cz/zpravy-svet/skandal-nvidie-vztahy-usa-a-ciny-poskodi-ale-huangova-nebyla-karierni-spionka_2611180600_cen"
+          }
+        },
+        {
+          "date": "2026-11-05",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Nový rozsudek nad Joshuou Wongem a hongkongské protesty",
+          "url": "https://radiozurnal.rozhlas.cz/zmeny-ve-vypoctu-superdavky-deset-let-vezeni-pro-studentskeho-lidra-wonga-9654549",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/zmeny-ve-vypoctu-superdavky-deset-let-vezeni-pro-studentskeho",
+          "institution": "sinopsis",
+          "affiliationRole": "Sinoložka z projektu",
+          "professionalSource": {
+            "label": "Sinopsis – související analýza rozsudku z 6. listopadu",
+            "url": "https://sinopsis.cz/cina-a-svet-tento-tyden-spion-bez-trestu/"
+          },
+          "roleNote": "ČRo uvádí Fantovou jako sinoložku projektu Sinopsis. Anotace nedokládá, že v rozhovoru předkládala oficiální stanovisko projektu. Joshua Wong je předmětem rozhovoru. Program ČRo Plus uvádí polední vydání v 12:10 bez označení reprízy.",
+          "economic": "Anotace dokládá téma rozsudku a politických protestů. Podrobnější text odpovědi k tomuto vydání chybí, ekonomickou relevanci ani vlastní fiskální postoj nelze potvrdit.",
+          "cultural": "Téma rozsudku za aktivity spojené s protesty se týká politických práv. Anotace neuvádí, zda Fantová navrhla změnu práva či pravidel.",
+          "economicEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-11-05",
+            "locator": "Otázka k Hongkongu a druhá hostka",
+            "quote": "definitivní tečkou za studentskými protesty",
+            "url": "https://radiozurnal.rozhlas.cz/zmeny-ve-vypoctu-superdavky-deset-let-vezeni-pro-studentskeho-lidra-wonga-9654549"
+          },
+          "culturalEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-11-05",
+            "locator": "Otázka k Hongkongu a druhá hostka",
+            "quote": "definitivní tečkou za studentskými protesty",
+            "url": "https://radiozurnal.rozhlas.cz/zmeny-ve-vypoctu-superdavky-deset-let-vezeni-pro-studentskeho-lidra-wonga-9654549"
+          }
+        }
+      ]
+    },
+    {
+      "id": "libor-knot",
+      "name": "Libor Knot",
+      "description": "Ředitel Asociace horských středisek ČR. Vystupuje k provozu lyžařských areálů, zasněžování a přípravě zimní sezony.",
+      "portraitNote": {
+        "text": "Oprávnění k převzetí ověřeného portrétu zatím chybí."
+      },
+      "appearances": [
+        {
+          "date": "2026-11-05",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Technické zasněžování českých hor v době sucha",
+          "url": "https://radiozurnal.rozhlas.cz/zmeny-ve-vypoctu-superdavky-deset-let-vezeni-pro-studentskeho-lidra-wonga-9654549",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/zmeny-ve-vypoctu-superdavky-deset-let-vezeni-pro-studentskeho",
+          "institution": "asociace-horskych-stredisek-cr",
+          "affiliationRole": "Ředitel",
+          "professionalSource": {
+            "label": "Asociace horských středisek ČR – program brífinku 5. listopadu",
+            "url": "https://www.ahscr.cz/media/uploads/dokumenty_pdf/pozvanka_tk_ahs_2026.pdf#page=1"
+          },
+          "roleNote": "ČRo uvádí Knota jako ředitele asociace. Pozvánka na tiskovou konferenci asociace z téhož dne potvrzuje jeho funkci a uvádí obdobné téma. Znění rozhlasové odpovědi chybí. Program ČRo Plus uvádí polední vydání v 12:10 bez označení reprízy.",
+          "economic": "Doložené téma je provoz skiareálů při nedostatku vody. Bez odpovědi nelze potvrdit, zda Knot mluvil i o dotacích, daních nebo jiných veřejných výdajích.",
+          "cultural": "Anotace se ptá na provozní možnosti zasněžování. Chybí podklad o tom, zda Knot ve vysílání posuzoval i pravidla týkající se osobních práv nebo volby.",
+          "economicEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-11-05",
+            "locator": "Otázka k zasněžování a třetí host",
+            "quote": "v době mimořádného sucha zasněžovat sjezdovky",
+            "url": "https://radiozurnal.rozhlas.cz/zmeny-ve-vypoctu-superdavky-deset-let-vezeni-pro-studentskeho-lidra-wonga-9654549"
+          },
+          "culturalEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-11-05",
+            "locator": "Otázka k zasněžování a třetí host",
+            "quote": "v době mimořádného sucha zasněžovat sjezdovky",
+            "url": "https://radiozurnal.rozhlas.cz/zmeny-ve-vypoctu-superdavky-deset-let-vezeni-pro-studentskeho-lidra-wonga-9654549"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "asociace-horskych-stredisek-cr",
+      "name": "Asociace horských středisek ČR",
+      "kind": "Oborový spolek",
+      "description": "Sdružuje provozovatele lyžařských areálů, dodavatele a horské obce. Zastupuje jejich zájmy při tvorbě legislativy a pomáhá s propagací středisek.",
+      "about": "https://www.ahscr.cz/o-asociaci/",
+      "publication": "https://www.ahscr.cz/media/uploads/dokumenty_pdf/pozvanka_tk_ahs_2026.pdf#page=1",
+      "finding": "ČRo uvádí ředitele Libora Knota u příspěvku o zasněžování. Asociace k tématu zorganizovala tiskovou konferenci. Oprávnění k převzetí loga zatím chybí.",
+      "example": {
+        "date": "2026-11-05",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Technické zasněžování českých hor v době sucha",
+        "url": "https://radiozurnal.rozhlas.cz/zmeny-ve-vypoctu-superdavky-deset-let-vezeni-pro-studentskeho-lidra-wonga-9654549"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-05",
+          "reason": "Pozvánka asociace uvádí průzkum a provozní možnosti při suchu. Nedokládá návrh na změnu celkových daní, veřejných výdajů nebo přerozdělování.",
+          "document": "AHS ČR – program tiskové konference",
+          "url": "https://www.ahscr.cz/media/uploads/dokumenty_pdf/pozvanka_tk_ahs_2026.pdf#page=1"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-05",
+          "reason": "Tématem konference jsou provoz středisek, zasněžování a akumulační nádrže. Program nedokládá vlastní návrh asociace ke společenským pravidlům nebo osobním právům.",
+          "document": "AHS ČR – program tiskové konference",
+          "url": "https://www.ahscr.cz/media/uploads/dokumenty_pdf/pozvanka_tk_ahs_2026.pdf#page=1"
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://radiozurnal.rozhlas.cz/zmeny-ve-vypoctu-superdavky-deset-let-vezeni-pro-studentskeho-lidra-wonga-9654549": {
+      "presenter": "Věra Štechrová",
+      "presenterSource": "https://radiozurnal.rozhlas.cz/zmeny-ve-vypoctu-superdavky-deset-let-vezeni-pro-studentskeho-lidra-wonga-9654549",
+      "byline": [
+        "Věra Štechrová"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/zmeny-ve-vypoctu-superdavky-deset-let-vezeni-pro-studentskeho-lidra-wonga-9654549",
+      "guests": [
+        "Mikoláš Opletal",
+        "Simona Fantová",
+        "Libor Knot"
+      ],
+      "creditSource": "https://radiozurnal.rozhlas.cz/zmeny-ve-vypoctu-superdavky-deset-let-vezeni-pro-studentskeho-lidra-wonga-9654549"
+    },
+    "https://www.irozhlas.cz/zpravy-svet/skandal-nvidie-vztahy-usa-a-ciny-poskodi-ale-huangova-nebyla-karierni-spionka_2611180600_cen": {
+      "presenter": "Matěj Skalický",
+      "presenterSource": "https://www.irozhlas.cz/zpravy-svet/skandal-nvidie-vztahy-usa-a-ciny-poskodi-ale-huangova-nebyla-karierni-spionka_2611180600_cen",
+      "byline": [
+        "Matěj Skalický"
+      ],
+      "bylineSource": "https://www.irozhlas.cz/zpravy-svet/skandal-nvidie-vztahy-usa-a-ciny-poskodi-ale-huangova-nebyla-karierni-spionka_2611180600_cen",
+      "guests": [
+        "Simona Fantová"
+      ],
+      "creditSource": "https://www.irozhlas.cz/zpravy-svet/skandal-nvidie-vztahy-usa-a-ciny-poskodi-ale-huangova-nebyla-karierni-spionka_2611180600_cen"
+    }
+  },
+  "assessments": [
+    {
+      "id": "platforma-socialni-bydleni-economic-2026-11",
+      "subject": "platforma-pro-socialni-bydleni",
+      "organization": "Platforma pro sociální bydlení",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-11-05",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "9461eeb",
+      "reviewedAt": "2026-12-07",
+      "reason": "Platforma ve společné tiskové zprávě dokládá podhodnocené náklady na bydlení a kritizuje společné posuzování lidí v azylových domech. Návrhy míří na konkrétní příjemce. Podklady neurčují, zda by jejich přijetí zvýšilo souhrn přerozdělování nebo změnilo jeho rozdělení při stejné celkové výši.",
+      "counterevidence": "V srpnu Opletal na ČRo Plus podpořil sjednocení formuláře a doporučil vycházet ze skutečných tržních nájmů. Upozornil také na dopad dávek na nájemné. Text nedokládá čistý rozpočtový účinek této změny a samostatné doporučení nezakládá osobní skóre.",
+      "evidence": {
+        "author": "Platforma pro sociální bydlení a účastníci společného brífinku",
+        "date": "2026-11-05",
+        "locator": "Tisková zpráva, část o dopadech na zabydlovací programy, vyjádření Mikoláše Opletala",
+        "quote": "Vede to k extrémně nízkým dávkám",
+        "url": "https://socialnibydleni.org/aktuality/vladni-uprava-normativu-problemy-superdavky-nevyresila-rodinam-hrozi-ze-prijdou-o-bydleni-socialni-sluzby-kritizuji-rozbeh-davkove-reformy"
+      },
+      "evidenceHash": "678049c0b7b4acdea6305ecda371d55312e68d577aaf8c2826a06025226ed063"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/faf9b557-fe06-3b53-a14f-6bd449f84845",
+      "date": "2026-11-18",
+      "person": "Simona Fantová",
+      "subject": "simona-fantova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zpravy-svet/skandal-nvidie-vztahy-usa-a-ciny-poskodi-ale-huangova-nebyla-karierni-spionka_2611180600_cen",
+      "quote": "Dosud evidentně bylo možné tyto čipy nějakým způsobem do Čínské lidové republiky dostat navzdory exportně kontrolním omezením.",
+      "reason": "Rozhovor vysvětluje dodávky čipů, soukromé financování datacenter a obchodní omezení mezi USA a Čínou. Výklad cen a přístupu k technologiím se netýká daní, veřejných výdajů ani přerozdělování.",
+      "author": "Matěj Skalický, textová podoba Tea Veseláková (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "9461eeb",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/faf9b557-fe06-3b53-a14f-6bd449f84845",
+      "date": "2026-11-18",
+      "person": "Simona Fantová",
+      "subject": "simona-fantova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zpravy-svet/skandal-nvidie-vztahy-usa-a-ciny-poskodi-ale-huangova-nebyla-karierni-spionka_2611180600_cen",
+      "quote": "možnosti předávat nějaké technologické know-how nebo ovlivňovat Huanga",
+      "reason": "Rozhovor rozebírá firemní rozhodování, podezření z předávání informací a bezpečnostní vztahy USA a Číny. Zmínka o soukromém vztahu je kontext kauzy, debata nesměřuje ke společenským pravidlům ani osobním právům.",
+      "author": "Matěj Skalický, textová podoba Tea Veseláková (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "9461eeb",
+      "origin": "automated"
+    }
+  ]
+}

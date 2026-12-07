@@ -211,7 +211,23 @@
       "show": "Hlavní zprávy – rozhovory a komentáře",
       "topic": "Výpočet nákladů na bydlení v nové sociální dávce",
       "url": "https://radiozurnal.rozhlas.cz/zmeny-ve-vypoctu-superdavky-deset-let-vezeni-pro-studentskeho-lidra-wonga-9654549"
-    }
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-11-05",
+        "reason": "Společná zpráva dokládá nedostatečnou podporu pro některé příjemce. Souhrnný dopad doporučených oprav na přerozdělování chybí.",
+        "document": "Platforma – společná tisková zpráva",
+        "url": "https://socialnibydleni.org/aktuality/vladni-uprava-normativu-problemy-superdavky-nevyresila-rodinam-hrozi-ze-prijdou-o-bydleni-socialni-sluzby-kritizuji-rozbeh-davkove-reformy"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-11-05",
+        "reason": "Tisková zpráva požaduje změny ve výpočtu podpory a jejím přiznávání. Hlavním doloženým tématem je dávka; zpráva nedává podklad pro samostatné skóre ke společenským pravidlům a osobním právům.",
+        "document": "Platforma – společná tisková zpráva",
+        "url": "https://socialnibydleni.org/aktuality/vladni-uprava-normativu-problemy-superdavky-nevyresila-rodinam-hrozi-ze-prijdou-o-bydleni-socialni-sluzby-kritizuji-rozbeh-davkove-reformy"
+      }
+    ]
   },
   {
     "id": "ano",
@@ -564,7 +580,23 @@
       "show": "Hlavní zprávy – rozhovory a komentáře",
       "topic": "Rozsudek nad Joshuou Wongem po protestech v Hongkongu",
       "url": "https://radiozurnal.rozhlas.cz/zmeny-ve-vypoctu-superdavky-deset-let-vezeni-pro-studentskeho-lidra-wonga-9654549"
-    }
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-11-06",
+        "reason": "Projekt informuje o jednání EU a Číny o průmyslových subvencích. Popis jednání nedokládá vlastní návrh Sinopsis na výdaje nebo přerozdělování.",
+        "document": "Sinopsis – Obchod a zastrašování",
+        "url": "https://sinopsis.cz/cina-a-svet-tento-tyden-spion-bez-trestu/"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-11-06",
+        "reason": "Sinopsis rozebírá odsouzení za veřejná vystoupení a spolupráci s aktivisty. Článek popisuje dopady rozsudku na politické svobody a nedokládá návrh projektu na konkrétní změnu právních pravidel.",
+        "document": "Sinopsis – Joshua Wong odsouzen na dalších deset let",
+        "url": "https://sinopsis.cz/cina-a-svet-tento-tyden-spion-bez-trestu/"
+      }
+    ]
   },
   {
     "id": "society-for-all",
