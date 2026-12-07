@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-07",
+  "assessments": [
+    {
+      "id": "sdruzeni-pro-integraci-a-migraci-economic-2026",
+      "subject": "sdruzeni-pro-integraci-a-migraci",
+      "organization": "Sdružení pro integraci a migraci",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-12-04",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "8fcb725",
+      "reviewedAt": "2026-12-07",
+      "reason": "Výroční zpráva SIMI popisuje nedostatečnou výši dávky u klientů, kterým organizace pomáhala s bydlením. Zpráva neuvádí návrh, jak změnit celkovou výši veřejných výdajů, daní nebo přerozdělování.",
+      "counterevidence": "Ředitelka v rozhovoru srovnává dopad kratší zvýšené dávky na příjemce s různými vazbami na Česko. Připomínky ke zvýšení podpory na bydlení z roku 2024 zveřejnilo Migrační konsorcium. Jeho návrh nelze automaticky připsat SIMI.",
+      "evidence": {
+        "author": "Sdružení pro integraci a migraci",
+        "date": "2026-07-15",
+        "url": "https://migrace.com/wp-content/uploads/2026/07/vyrocni_zprava_2025_CZ_6.pdf#page=10",
+        "quote": "naráželi na diskriminaci nebo na nedostatečnou výši humanitární dávky",
+        "locator": "Výroční zpráva 2025, s. 10, Podpora Ukrajině"
+      },
+      "evidenceHash": "d23053c58bc55100e8e7c5fdf3a158f525c87b315a2274555917ecbeffb32f2f"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/lex-ukrajina-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy",
+      "date": "2026-12-04",
+      "person": "Magda Faltová",
+      "subject": "magda-faltova",
+      "capacity": "institution",
+      "organization": "Sdružení pro integraci a migraci",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "sdruzeni-pro-integraci-a-migraci-economic-2026",
+      "source": "https://radiozurnal.rozhlas.cz/lex-ukrajina-a-zivot-uprchliku-v-cesku-rusky-jaderny-vyzkum-novy-most-na-vytoni-9661162",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/faltova-zkraceni-zvysene-podpory-na-90-dnu-nekomu-staci-pro-ty-kteri-zde-nikoho_2612042139_vsn",
+      "quote": "Pro někoho, kdo tu žádné vazby nemá",
+      "reason": "Faltová za SIMI vysvětluje dopady zkrácení zvýšené humanitární dávky. Jde o relevantní otázku cíleného přerozdělování. Posudek SIMI eviduje nedostatek podkladů pro číselné skóre.",
+      "author": "Magda Faltová",
+      "revision": 2,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "8fcb725",
+      "origin": "automated",
+      "previousRevision": 1,
+      "correctionReason": "Doplněn samostatný veřejný posudek zastoupené organizace na základě její výroční zprávy a rozlišené role ředitelky v rozhovoru.",
+      "correctionSource": "https://migrace.com/wp-content/uploads/2026/07/vyrocni_zprava_2025_CZ_6.pdf#page=10"
+    }
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/vertikala-9661144/1": {
+      "presenter": "Naděžda Hávová",
+      "presenterSource": "https://plus.rozhlas.cz/vertikala-9661144/1",
+      "byline": [
+        "Naděžda Hávová",
+        "Karolina Antlová",
+        "kac"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/francie-uctuje-s-manzelkami-islamskeho-statu-irak-s-muzi-jejich-prevoz-do-zeme-9661144",
+      "stationContributors": [
+        {
+          "name": "Marie Sýkorová",
+          "source": "https://plus.rozhlas.cz/francie-uctuje-s-manzelkami-islamskeho-statu-irak-s-muzi-jejich-prevoz-do-zeme-9661144"
+        }
+      ]
+    },
+    "https://plus.rozhlas.cz/radek-galas-otilie-vranska-jak-bylo-doopravdy-s-jeji-vrazdou-9659017/5": {
+      "bookAuthor": "Radek Galaš",
+      "preparedBy": "Vendula Záhoříková",
+      "preparedBySource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/06/plus.json",
+      "dramaturgy": "Alena Blažejovská",
+      "director": "Radim Nejedlý",
+      "cast": "Michal Bumbálek",
+      "creditSource": "https://plus.rozhlas.cz/radek-galas-otilie-vranska-jak-bylo-doopravdy-s-jeji-vrazdou-9659017"
+    }
+  }
+}

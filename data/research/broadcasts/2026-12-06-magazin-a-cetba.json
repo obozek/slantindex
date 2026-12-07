@@ -1,0 +1,37 @@
+[
+  {
+    "show": "Vertikála",
+    "date": "2026-12-06",
+    "topic": "Magazín Vertikály – soudy ve Francii, papežův deník a křesťané ve Svaté zemi",
+    "source": "https://plus.rozhlas.cz/vertikala-9661144/1",
+    "creditSource": "https://plus.rozhlas.cz/vertikala-9661144/1",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21441165,
+        "start": "2026-12-06T08:05:00+01:00",
+        "end": "2026-12-06T08:30:00+01:00",
+        "repeat": false,
+        "programmeQuote": "do Francie, kde soudy řeší případy žen, které se připojily k Islámskému státu"
+      }
+    ]
+  },
+  {
+    "show": "Radiokniha",
+    "date": "2026-12-06",
+    "topic": "Radek Galaš: Otilie Vranská (5/10) – Případy Zrzavé Žandy a Anny Matyášky Fibinové",
+    "source": "https://plus.rozhlas.cz/radek-galas-otilie-vranska-jak-bylo-doopravdy-s-jeji-vrazdou-9659017/5",
+    "creditSource": "https://plus.rozhlas.cz/radek-galas-otilie-vranska-jak-bylo-doopravdy-s-jeji-vrazdou-9659017/5",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21441223,
+        "start": "2026-12-06T23:33:00+01:00",
+        "end": "2026-12-07T00:00:00+01:00",
+        "repeat": false,
+        "programmeQuote": "Případy Zrzavé Žandy a Anny Matyášky Fibinové"
+      }
+    ],
+    "guestCredits": []
+  }
+]

@@ -11,6 +11,7 @@ interface EditionCredits {
   archivalVoice?: string;
   archivalVoiceSource?: string;
   commentaryAuthors?: {name: string; source: string}[];
+  stationContributors?: {name: string; source: string}[];
   reportContributors?: boolean;
   bookAuthor?: string;
   dramaturgy?: string;
@@ -70,4 +71,6 @@ const dramaturgyAndSigned = roles?.dramaturgy && roles.byline?.length === 1 &&
   {roles.simulcast && <> Souběžné vysílání: <a href={roles.simulcast.schedule}>{roles.simulcast.station} · termín {roles.simulcast.slotId}</a>{roles.simulcast.policy && <> · <a href={roles.simulcast.policy}>Doklad ČRo o společném vysílání</a></>}.</>}
 </small></p>}
 {!!roles?.commentaryAuthors?.length && <p><small>Autoři komentářů · {roles.commentaryAuthors.map(({name, source}, index) =>
+  <>{index > 0 && ", "}<a href={source}>{name}</a></>)}</small></p>}
+{!!roles?.stationContributors?.length && <p><small>Spolupráce s ČRo · {roles.stationContributors.map(({name, source}, index) =>
   <>{index > 0 && ", "}<a href={source}>{name}</a></>)}</small></p>}
