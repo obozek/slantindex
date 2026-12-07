@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-08",
+  "guestProfiles": [
+    {
+      "id": "petr-vilim",
+      "name": "Petr Vilím",
+      "description": "Ekonom a spoluautor daňových studií PAQ Research. V debatě představil srovnání zdanění majetku a kapitálových příjmů v evropských zemích.",
+      "portraitNote": {
+        "label": "PAQ Research – profesní profil Petra Vilíma",
+        "url": "https://www.paqresearch.cz/lide/petr-vilim/",
+        "text": "Profesní profil potvrzuje totožnost, ale oprávnění k převzetí fotografie zatím chybí."
+      },
+      "appearances": [
+        {
+          "date": "2026-12-07",
+          "show": "Pro a proti",
+          "topic": "Daně z majetku a kapitálu a možnosti úspor ve státním rozpočtu",
+          "url": "https://plus.rozhlas.cz/ze-zdaneni-majetku-a-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-9661478",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/ze-zdaneni-majetku-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-skrtal-bych",
+          "roleNote": "ČRo uvedl Petra Vilíma jako ekonoma PAQ Research. Host v debatě představil studii, kterou napsal společně s týmem PAQ Research. Program ČRo Plus uvádí první termín v 09:34 a reprízu téhož dne ve 22:35.",
+          "professionalSource": {
+            "label": "PAQ Research – daňová studie a její autoři",
+            "url": "https://www.paqresearch.cz/post/kapital-majetek/"
+          },
+          "economic": "Vilím jako spoluautor představuje daňovou analýzu PAQ Research z 16. listopadu a popisuje prostor pro vyšší výběr. Použitelný ekonomický posudek +1 patří PAQ Research a vychází ze společného modelu celkového výběru v dřívějším návrhu Chytřejší daně. Listopadové srovnání je podklad pro další reformu.",
+          "economicEvidence": {
+            "author": "Petr Vilím v rozhovoru Lukáše Matošky (ČRo Plus)",
+            "date": "2026-12-07",
+            "locator": "Odpověď k možnostem výběru z majetku a kapitálu",
+            "quote": "z majetku, kapitálu daly efektivně vybrat spíše nižší desítky miliard",
+            "url": "https://plus.rozhlas.cz/ze-zdaneni-majetku-a-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-9661478"
+          },
+          "cultural": "Vilím se v publikovaných odpovědích soustředí na daňový výběr, veřejné výdaje a zefektivnění státu. Příspěvek je na kulturní ose mimo rozsah.",
+          "culturalEvidence": {
+            "author": "Petr Vilím v rozhovoru Lukáše Matošky (ČRo Plus)",
+            "date": "2026-12-07",
+            "locator": "Odpověď k veřejným výdajům",
+            "quote": "velké systémy veřejných financí",
+            "url": "https://plus.rozhlas.cz/ze-zdaneni-majetku-a-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-9661478"
+          },
+          "institution": "paq-research",
+          "affiliationRole": "Spoluautor představující studii PAQ Research"
+        }
+      ]
+    },
+    {
+      "id": "stepan-krecek",
+      "name": "Štěpán Křeček",
+      "description": "Ekonom spojený s BH Securities a bývalý poradce předsedy vlády Petra Fialy. V debatě mluvil o celkové daňové zátěži a omezování dotací.",
+      "portraitNote": {
+        "label": "ČRo Plus – označený snímek a kredit Kateřiny Cibulkové",
+        "url": "https://plus.rozhlas.cz/ze-zdaneni-majetku-a-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-9661478",
+        "text": "ČRo u debaty zveřejnil společnou fotografii hostů. Práva k jejímu převzetí zatím nejsou doložená."
+      },
+      "appearances": [
+        {
+          "date": "2026-12-07",
+          "show": "Pro a proti",
+          "topic": "Daně z majetku a kapitálu a možnosti úspor ve státním rozpočtu",
+          "url": "https://plus.rozhlas.cz/ze-zdaneni-majetku-a-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-9661478",
+          "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/ze-zdaneni-majetku-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-skrtal-bych",
+          "roleNote": "ČRo uvedl Štěpána Křečka jako ekonoma BH Securities. Host odpovídal na otázky o vlastních doporučeních pro vládu a zmiňuje bývalou poradenskou roli. Podklady nedokládají zastupování zaměstnavatele. Program ČRo Plus uvádí první termín v 09:34 a reprízu téhož dne ve 22:35.",
+          "professionalSource": {
+            "label": "Úřad vlády – profesní uvedení Štěpána Křečka",
+            "url": "https://vlada.gov.cz/cz/clenove-vlady/premier/poradci/poradni-sbor-predsedy-vlady-petra-fialy-193673/"
+          },
+          "economic": "Křeček navrhuje zachovat celkový daňový výběr, změnit jeho skladbu a omezit část dotací a státních výdajů. Příspěvek je ekonomicky relevantní. Vyjádření je doloženo jako doporučení hosta a nedokládá stanovisko BH Securities.",
+          "economicEvidence": {
+            "author": "Štěpán Křeček v rozhovoru Lukáše Matošky (ČRo Plus)",
+            "date": "2026-12-07",
+            "locator": "Odpověď k celkové daňové zátěži",
+            "quote": "aby se vybíralo stejně",
+            "url": "https://plus.rozhlas.cz/ze-zdaneni-majetku-a-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-9661478"
+          },
+          "cultural": "Zveřejněné odpovědi Křečka se týkají daní a škrtů. Poznámka k dostupnosti bydlení seniorů zdůvodňuje ohleduplný postup při změně daně. Rozhovor nedokládá návrh měnit osobní práva nebo závazná společenská pravidla.",
+          "culturalEvidence": {
+            "author": "Štěpán Křeček v rozhovoru Lukáše Matošky (ČRo Plus)",
+            "date": "2026-12-07",
+            "locator": "Odpověď k výdajům a účinku dotací",
+            "quote": "proto škrtat dotace",
+            "url": "https://plus.rozhlas.cz/ze-zdaneni-majetku-a-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-9661478"
+          }
+        }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "stepan-krecek",
+      "institution": "bh-securities",
+      "role": "Ekonom BH Securities uvedený ve vydání",
+      "checked": "2026-12-07",
+      "source": "https://plus.rozhlas.cz/ze-zdaneni-majetku-a-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-9661478",
+      "label": "ČRo Plus – profesní uvedení Štěpána Křečka"
+    }
+  ],
+  "institutions": [
+    {
+      "id": "bh-securities",
+      "name": "BH Securities",
+      "kind": "Obchodník s cennými papíry",
+      "description": "Česká společnost, která poskytuje investiční služby individuálním a institucionálním klientům i samosprávám.",
+      "about": "https://www.bhs.cz/",
+      "publication": "https://www.bhs.cz/investicni-upozorneni",
+      "finding": "ČRo ve vydání uvedl Štěpána Křečka jako ekonoma BH Securities. Společnost ve vlastních materiálech popisuje investiční služby a jejich podmínky. Rozhovor nedokládá, že Křeček vystoupil s jejím stanoviskem.",
+      "example": {
+        "date": "2026-12-07",
+        "show": "Pro a proti",
+        "topic": "Daně z majetku a kapitálu a možnosti úspor ve státním rozpočtu",
+        "url": "https://plus.rozhlas.cz/ze-zdaneni-majetku-a-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-9661478"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-07",
+          "reason": "Firma zmiňuje výnosy z investic po zdanění a poplatcích. Tento materiál nestanovuje její postoj k celkové daňové zátěži, veřejným výdajům ani přerozdělování.",
+          "document": "BH Securities – Investiční upozornění",
+          "url": "https://www.bhs.cz/investicni-upozorneni"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-07",
+          "reason": "Informace o investičních službách popisují rizika a podmínky pro klienty. Nedokládají návrh firmy měnit osobní práva ani závazná společenská pravidla.",
+          "document": "BH Securities – Investiční upozornění",
+          "url": "https://www.bhs.cz/investicni-upozorneni"
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/ze-zdaneni-majetku-a-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-9661478": {
+      "presenter": "Lukáš Matoška",
+      "presenterSource": "https://plus.rozhlas.cz/ze-zdaneni-majetku-a-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-9661478",
+      "byline": [
+        "Lukáš Matoška"
+      ],
+      "bylineSource": "https://www.mujrozhlas.cz/pro-proti/ze-zdaneni-majetku-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-skrtal-bych",
+      "guests": [
+        "Petr Vilím",
+        "Štěpán Křeček"
+      ],
+      "creditSource": "https://plus.rozhlas.cz/ze-zdaneni-majetku-a-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-9661478"
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/ze-zdaneni-majetku-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-skrtal-bych",
+      "date": "2026-12-07",
+      "person": "Petr Vilím",
+      "subject": "paq-research",
+      "capacity": "institution",
+      "organization": "PAQ Research",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "paq-research-economic-2025",
+      "source": "https://plus.rozhlas.cz/ze-zdaneni-majetku-a-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-9661478",
+      "scopeSource": "https://plus.rozhlas.cz/ze-zdaneni-majetku-a-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-9661478",
+      "quote": "z majetku, kapitálu daly efektivně vybrat spíše nižší desítky miliard",
+      "reason": "Vilím jako spoluautor představuje daňovou analýzu PAQ Research z 16. listopadu a popisuje prostor pro vyšší výběr. Použitelný ekonomický posudek +1 patří PAQ Research a vychází ze společného modelu celkového výběru v dřívějším návrhu Chytřejší daně. Listopadové srovnání je podklad pro další reformu.",
+      "author": "Petr Vilím v rozhovoru Lukáše Matošky (ČRo Plus)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "758af9a",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/ze-zdaneni-majetku-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-skrtal-bych",
+      "date": "2026-12-07",
+      "person": "Petr Vilím",
+      "subject": "paq-research",
+      "capacity": "institution",
+      "organization": "PAQ Research",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/ze-zdaneni-majetku-a-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-9661478",
+      "scopeSource": "https://plus.rozhlas.cz/ze-zdaneni-majetku-a-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-9661478",
+      "quote": "velké systémy veřejných financí",
+      "reason": "Vilím se v publikovaných odpovědích soustředí na daňový výběr, veřejné výdaje a zefektivnění státu. Příspěvek je na kulturní ose mimo rozsah.",
+      "author": "Petr Vilím v rozhovoru Lukáše Matošky (ČRo Plus)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "758af9a",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/ze-zdaneni-majetku-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-skrtal-bych",
+      "date": "2026-12-07",
+      "person": "Štěpán Křeček",
+      "subject": "stepan-krecek",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/ze-zdaneni-majetku-a-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-9661478",
+      "scopeSource": "https://plus.rozhlas.cz/ze-zdaneni-majetku-a-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-9661478",
+      "quote": "aby se vybíralo stejně",
+      "reason": "Křeček navrhuje zachovat celkový daňový výběr, změnit jeho skladbu a omezit část dotací a státních výdajů. Příspěvek je ekonomicky relevantní. Vyjádření je doloženo jako doporučení hosta a nedokládá stanovisko BH Securities.",
+      "author": "Štěpán Křeček v rozhovoru Lukáše Matošky (ČRo Plus)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "758af9a",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/pro-proti/ze-zdaneni-majetku-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-skrtal-bych",
+      "date": "2026-12-07",
+      "person": "Štěpán Křeček",
+      "subject": "stepan-krecek",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/ze-zdaneni-majetku-a-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-9661478",
+      "scopeSource": "https://plus.rozhlas.cz/ze-zdaneni-majetku-a-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-9661478",
+      "quote": "proto škrtat dotace",
+      "reason": "Zveřejněné odpovědi Křečka se týkají daní a škrtů. Poznámka k dostupnosti bydlení seniorů zdůvodňuje ohleduplný postup při změně daně. Rozhovor nedokládá návrh měnit osobní práva nebo závazná společenská pravidla.",
+      "author": "Štěpán Křeček v rozhovoru Lukáše Matošky (ČRo Plus)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "758af9a",
+      "origin": "automated"
+    }
+  ]
+}
