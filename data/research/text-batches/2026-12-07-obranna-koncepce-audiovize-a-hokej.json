@@ -1,0 +1,466 @@
+{
+  "date": "2026-12-07",
+  "guestProfiles": [
+    {
+      "id": "zdenek-petras",
+      "name": "Zdeněk Petráš",
+      "description": "Analytik Centra bezpečnostních a vojensko-strategických studií Univerzity obrany. Zaměřuje se na obranné plánování a vojenské schopnosti.",
+      "portraitNote": {
+        "label": "Univerzita obrany – profesní medailon",
+        "url": "https://lib.unob.cz/UNOB_CZ/CBVSS/CV/CZ_Petr%C3%A1%C5%A1.pdf#page=1",
+        "text": "Profesní životopis dokládá totožnost. Portrét s ověřeným oprávněním k převzetí zatím chybí."
+      },
+      "appearances": [
+        {
+          "date": "2026-11-02",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Armádní koncepce a vyčleněné veřejné prostředky",
+          "url": "https://radiozurnal.rozhlas.cz/armadni-koncepce-vlada-o-fondu-audiovize-cesky-hokej-k-rusku-9653931",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/armadni-koncepce-vlada-o-fondu-audiovize-cesky-hokej-k-rusku",
+          "roleNote": "ČRo uvádí Petráše z Centra bezpečnostních a vojensko-strategických studií Univerzity obrany. Jde o jeho doložené pracoviště. Anotace neuvádí vystoupení jménem centra nebo univerzity. Program ČRo Plus uvádí vydání ve 12:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "Centrum bezpečnostních a vojensko-strategických studií – profesní životopis",
+            "url": "https://lib.unob.cz/UNOB_CZ/CBVSS/CV/CZ_Petr%C3%A1%C5%A1.pdf#page=1"
+          },
+          "economic": "Otázka k souladu armádní koncepce s vládními výdaji na obranu patří na ekonomickou osu. Text vydání nedokládá Petrášovu odpověď k celkovým výdajům ani stanovisko jeho pracoviště.",
+          "economicEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-11-02",
+            "locator": "První otázka a uvedení Zdeňka Petráše",
+            "quote": "s financemi, které na obranu vyčlenila současná vláda",
+            "url": "https://radiozurnal.rozhlas.cz/armadni-koncepce-vlada-o-fondu-audiovize-cesky-hokej-k-rusku-9653931"
+          },
+          "cultural": "Anotace vymezuje vztah koncepce a financování. Bez zveřejněné odpovědi nelze zjistit, zda host navrhl změnu osobních práv nebo závazných společenských pravidel.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-11-02",
+            "locator": "První otázka a uvedení Zdeňka Petráše",
+            "quote": "s financemi, které na obranu vyčlenila současná vláda",
+            "url": "https://radiozurnal.rozhlas.cz/armadni-koncepce-vlada-o-fondu-audiovize-cesky-hokej-k-rusku-9653931"
+          },
+          "institution": "centrum-bezpecnostnich-a-vojensko-strategickych-studii",
+          "affiliationRole": "Analytik centra",
+          "otherAffiliation": {
+            "institution": "univerzita-obrany",
+            "role": "Nadřazená instituce pracoviště"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jan-cerny",
+      "name": "Jan Černý",
+      "description": "Generální sekretář Českého svazu ledního hokeje. V rozhovoru vysvětloval možnosti pořadatele mezinárodního šampionátu.",
+      "portraitNote": {
+        "label": "iROZHLAS – portrét s kreditem Kateřiny Šulové",
+        "url": "https://www.irozhlas.cz/fotogalerie/9025008",
+        "text": "Portrét je připsaný Kateřině Šulové a ČTK. Oprávnění k převzetí zatím chybí."
+      },
+      "appearances": [
+        {
+          "date": "2026-11-02",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Pořadatelství juniorského mistrovství po rozhodnutí sportovní arbitráže",
+          "url": "https://radiozurnal.rozhlas.cz/armadni-koncepce-vlada-o-fondu-audiovize-cesky-hokej-k-rusku-9653931",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/armadni-koncepce-vlada-o-fondu-audiovize-cesky-hokej-k-rusku",
+          "roleNote": "ČRo jej uvádí jako generálního sekretáře Českého hokeje. Věra Štechrová téhož dne zveřejnila shodně zaměřený rozhovor, ve kterém Černý za svaz popisuje dopis vládě a podmínky pořadatelství. Arbitráž a IIHF jsou předmětem debaty. Program ČRo Plus uvádí vydání ve 12:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "Český hokej – seznam zaměstnanců a funkce generálního sekretáře",
+            "url": "https://czehockey.cz/zamestnanci"
+          },
+          "economic": "Pokud stát umožní účast ruského týmu, Černý za svaz žádá, aby převzal odpovědnost za související náklady. Podmíněný přesun nákladů na stát je ekonomicky relevantní. Nedokládá směr celkového přerozdělování.",
+          "economicEvidence": {
+            "author": "Jan Černý za Český svaz ledního hokeje, rozhovor Věry Štechrové",
+            "date": "2026-11-02",
+            "locator": "Odpověď k možnému postupu vlády",
+            "quote": "převzal odpovědnost za mimořádný bezpečnostní režim, organizaci a s tím i související náklady",
+            "url": "https://www.irozhlas.cz/sport/hokej/s-navratem-ruskych-hokejistu-nesouhlasime-nemame-ale-nastroje-jak-verdikt_2611021338_adn"
+          },
+          "cultural": "Černý rozlišuje sportovní způsobilost a státní pravidla vstupu občanů Ruska. Možný právní režim vstupu je kulturně relevantní. Podmíněná žádost o postup pro konkrétní šampionát nedokládá obecnější návrh svazu na změnu vízových práv.",
+          "culturalEvidence": {
+            "author": "Jan Černý za Český svaz ledního hokeje, rozhovor Věry Štechrové",
+            "date": "2026-11-02",
+            "locator": "Odpověď k vízovému režimu",
+            "quote": "dosavadní vízový právní režim vůči občanům Ruské federace",
+            "url": "https://www.irozhlas.cz/sport/hokej/s-navratem-ruskych-hokejistu-nesouhlasime-nemame-ale-nastroje-jak-verdikt_2611021338_adn"
+          },
+          "institution": "cesky-svaz-ledniho-hokeje",
+          "affiliationRole": "Vystoupení v roli generálního sekretáře"
+        }
+      ]
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "vratislav-slajer",
+      "appearances": [
+        {
+          "date": "2026-11-02",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Rozpočet Státního fondu audiovize na rok 2027",
+          "url": "https://radiozurnal.rozhlas.cz/armadni-koncepce-vlada-o-fondu-audiovize-cesky-hokej-k-rusku-9653931",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/armadni-koncepce-vlada-o-fondu-audiovize-cesky-hokej-k-rusku",
+          "roleNote": "ČRo uvádí dvě funkce. Doprovodný text polední publicistiky představuje Šlajera jako předsedu APA a uvádí jeho argumenty z jednání asociace s vládou. Funkce jednatele Bionautu je doložená profesní vazba. Fond je předmětem rozhovoru. Program ČRo Plus uvádí vydání ve 12:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "iROZHLAS – text poledního rozhovoru s předsedou APA",
+            "url": "https://www.irozhlas.cz/zpravy-domov/slajer-snazime-se-presvedcit-vladu-ze-uspora-ve-statnim-fondu-audiovize-vubec_2611021524_lhv"
+          },
+          "economic": "Šlajer jako předseda APA žádá zachování plné výše rozpočtu Státního fondu audiovize. Jde o veřejné financování, takže příspěvek patří na ekonomickou osu. Posudek APA uvádí, proč z tohoto oborového postoje nelze určit číselné skóre.",
+          "economicEvidence": {
+            "author": "Vratislav Šlajer za Asociaci producentů v audiovizi, rozhovor Věry Štechrové",
+            "date": "2026-11-02",
+            "locator": "První odpověď k jednání s premiérem a ministrem kultury",
+            "quote": "proč je potřeba zachovat rozpočet v plné výši",
+            "url": "https://www.irozhlas.cz/zpravy-domov/slajer-snazime-se-presvedcit-vladu-ze-uspora-ve-statnim-fondu-audiovize-vubec_2611021524_lhv"
+          },
+          "cultural": "Mimo rozsah kulturní osy. Zveřejněné odpovědi se týkají pobídek, grantové podpory a výhledu financování. Zmínky o kulturním přínosu audiovize neobsahují návrh na změnu osobních práv ani pravidel osobní volby.",
+          "culturalEvidence": {
+            "author": "Vratislav Šlajer za Asociaci producentů v audiovizi, rozhovor Věry Štechrové",
+            "date": "2026-11-02",
+            "locator": "Odpověď k rozpočtovým výhledům",
+            "quote": "pobídkového systému, kolik pobídkový systém bude potřebovat peněz",
+            "url": "https://www.irozhlas.cz/zpravy-domov/slajer-snazime-se-presvedcit-vladu-ze-uspora-ve-statnim-fondu-audiovize-vubec_2611021524_lhv"
+          },
+          "institution": "asociace-producentu-v-audiovizi",
+          "affiliationRole": "Vystoupení v roli předsedy",
+          "otherAffiliation": {
+            "institution": "bionaut",
+            "role": "Jednatel společnosti"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "centrum-bezpecnostnich-a-vojensko-strategickych-studii",
+      "name": "Centrum bezpečnostních a vojensko-strategických studií",
+      "kind": "Výzkumné pracoviště",
+      "description": "Pracoviště Univerzity obrany zaměřené na obranné a bezpečnostní otázky. Vydává vlastní odborné texty.",
+      "about": "https://cbvss.unob.cz/",
+      "publication": "https://cbvss.unob.cz/je-transatlanticka-vazba-stalou-konstantou-nasi-bezpecnosti/",
+      "finding": "Anotace uvádí centrum jako pracoviště Zdeňka Petráše. Stanovisko centra k výši výdajů ani jeho zastupování v tomto vydání doložené není. Samostatné logo s ověřeným oprávněním zatím chybí.",
+      "example": {
+        "date": "2026-11-02",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Armádní koncepce a vyčleněné veřejné prostředky",
+        "url": "https://radiozurnal.rozhlas.cz/armadni-koncepce-vlada-o-fondu-audiovize-cesky-hokej-k-rusku-9653931"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-02",
+          "reason": "Petrášův odborný článek na webu centra rozebírá spojenecké vazby a připomíná změnu německé fiskální politiky. Sám nedokládá kolektivní daňový nebo výdajový návrh centra.",
+          "document": "Zdeněk Petráš – Je transatlantická vazba stálou konstantou naší bezpečnosti?",
+          "url": "https://cbvss.unob.cz/je-transatlanticka-vazba-stalou-konstantou-nasi-bezpecnosti/"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-02",
+          "reason": "Vydání pokládá otázku k vojenské koncepci. Stanovisko centra ke změně osobních práv zde doloženo není.",
+          "document": "ČRo – text k polednímu vydání",
+          "url": "https://radiozurnal.rozhlas.cz/armadni-koncepce-vlada-o-fondu-audiovize-cesky-hokej-k-rusku-9653931"
+        }
+      ]
+    },
+    {
+      "id": "univerzita-obrany",
+      "name": "Univerzita obrany",
+      "kind": "Státní vysoká škola",
+      "description": "Státní vojenská vysoká škola se sídlem v Brně. Připravuje odborníky v oborech obrany a bezpečnosti.",
+      "about": "https://unob.cz/univerzita/o-univerzite/zakladni-fakta-o-skole/",
+      "publication": "https://lib.unob.cz/UNOB_CZ/UNOB/DOKUMENTY/VNITRNI-PREDPISY/Statut%20UO%20ve%20zn%C4%9Bn%C3%AD%201.%20a%C5%BE%204.%20zm%C4%9Bny.pdf#page=5",
+      "finding": "Vydání spojuje Petráše s výzkumným centrem univerzity. Stanovisko univerzity v tomto rozhovoru doložené není. Univerzita svůj znak popisuje na webu, oprávnění k jeho konkrétnímu převzetí zatím chybí.",
+      "example": {
+        "date": "2026-11-02",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Armádní koncepce a vyčleněné veřejné prostředky",
+        "url": "https://radiozurnal.rozhlas.cz/armadni-koncepce-vlada-o-fondu-audiovize-cesky-hokej-k-rusku-9653931"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-02",
+          "reason": "Rozhovor se ptá na armádní finance. Statut vymezuje poslání školy, neobsahuje ekonomické stanovisko k výdajům projednávaným v pořadu.",
+          "document": "Statut Univerzity obrany, oddíl o poslání školy",
+          "url": "https://lib.unob.cz/UNOB_CZ/UNOB/DOKUMENTY/VNITRNI-PREDPISY/Statut%20UO%20ve%20zn%C4%9Bn%C3%AD%201.%20a%C5%BE%204.%20zm%C4%9Bny.pdf#page=5"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-02",
+          "reason": "Statut uvádí akademické svobody v rámci činnosti školy. Samostatný návrh univerzity na změnu práv v souvislosti s vystoupením doložený není.",
+          "document": "Statut Univerzity obrany, oddíl o poslání školy",
+          "url": "https://lib.unob.cz/UNOB_CZ/UNOB/DOKUMENTY/VNITRNI-PREDPISY/Statut%20UO%20ve%20zn%C4%9Bn%C3%AD%201.%20a%C5%BE%204.%20zm%C4%9Bny.pdf#page=5"
+        }
+      ],
+      "logoRules": "https://unob.cz/univerzita/o-univerzite/symboly/"
+    },
+    {
+      "id": "bionaut",
+      "name": "Bionaut",
+      "kind": "Produkční společnost",
+      "description": "Česká filmová a televizní produkce. Vratislav Šlajer v ní působí jako producent a jednatel.",
+      "about": "https://bionaut.cz/",
+      "publication": "https://bionaut.cz/kontakt/",
+      "finding": "ČRo uvádí Šlajerovu funkci jednatele. V rozhovoru mluví jako předseda APA. Zdroje nedokládají vlastní stanovisko společnosti v tomto vydání. Oprávnění k převzetí loga zatím chybí.",
+      "example": {
+        "date": "2026-11-02",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Rozpočet Státního fondu audiovize na rok 2027",
+        "url": "https://radiozurnal.rozhlas.cz/armadni-koncepce-vlada-o-fondu-audiovize-cesky-hokej-k-rusku-9653931"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-02",
+          "reason": "Pozice k rozpočtu fondu je ve zveřejněném rozhovoru připisována předsedovi APA. Není doložená jako samostatný návrh Bionautu.",
+          "document": "iROZHLAS – text rozhovoru a uvedení role",
+          "url": "https://www.irozhlas.cz/zpravy-domov/slajer-snazime-se-presvedcit-vladu-ze-uspora-ve-statnim-fondu-audiovize-vubec_2611021524_lhv"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-02",
+          "reason": "Profesní profil potvrzuje jednatelství a produkční činnost. Nedokládá stanovisko společnosti ke změně osobních práv.",
+          "document": "Bionaut – profesní role a popis společnosti",
+          "url": "https://bionaut.cz/kontakt/"
+        }
+      ]
+    },
+    {
+      "id": "cesky-svaz-ledniho-hokeje",
+      "name": "Český svaz ledního hokeje",
+      "kind": "Sportovní svaz",
+      "description": "Národní svaz ledního hokeje. Zajišťuje činnost reprezentací a podílí se na pořádání hokejových soutěží.",
+      "about": "https://www.czehockey.cz/",
+      "publication": "https://www.czehockey.cz/novinky/9999-prohlaseni-generalniho-sekretare-ceskeho-hokeje-jana-cerneho-k-vyvoji-situace-po-rozhodnuti-cas",
+      "finding": "Jan Černý v poledním vydání zastupuje svaz jako generální sekretář. Svaz samostatně zveřejnil jeho prohlášení k turnaji v Ostravě. Použití loga podle jeho pravidel vyžaduje schválení.",
+      "example": {
+        "date": "2026-11-02",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Pořadatelství juniorského mistrovství po rozhodnutí sportovní arbitráže",
+        "url": "https://radiozurnal.rozhlas.cz/armadni-koncepce-vlada-o-fondu-audiovize-cesky-hokej-k-rusku-9653931"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-02",
+          "reason": "Pokud stát umožní účast ruského týmu, Černý za svaz žádá, aby převzal odpovědnost za související náklady. Podmíněný přesun nákladů na stát je ekonomicky relevantní. Nedokládá směr celkového přerozdělování.",
+          "document": "iROZHLAS – odpověď generálního sekretáře k odpovědnosti za náklady",
+          "url": "https://www.irozhlas.cz/sport/hokej/s-navratem-ruskych-hokejistu-nesouhlasime-nemame-ale-nastroje-jak-verdikt_2611021338_adn"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-02",
+          "reason": "Černý rozlišuje sportovní způsobilost a státní pravidla vstupu občanů Ruska. Možný právní režim vstupu je kulturně relevantní. Podmíněná žádost o postup pro konkrétní šampionát nedokládá obecnější návrh svazu na změnu vízových práv.",
+          "document": "iROZHLAS – odpověď generálního sekretáře k vízovému režimu",
+          "url": "https://www.irozhlas.cz/sport/hokej/s-navratem-ruskych-hokejistu-nesouhlasime-nemame-ale-nastroje-jak-verdikt_2611021338_adn"
+        }
+      ],
+      "logoRules": "https://czehockey.cz/loga-ke-stazeni"
+    }
+  ],
+  "credits": {
+    "https://radiozurnal.rozhlas.cz/armadni-koncepce-vlada-o-fondu-audiovize-cesky-hokej-k-rusku-9653931": {
+      "presenter": "Věra Štechrová",
+      "presenterSource": "https://www.irozhlas.cz/zpravy-domov/slajer-snazime-se-presvedcit-vladu-ze-uspora-ve-statnim-fondu-audiovize-vubec_2611021524_lhv",
+      "byline": [
+        "Věra Štechrová"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/armadni-koncepce-vlada-o-fondu-audiovize-cesky-hokej-k-rusku-9653931",
+      "guests": [
+        "Zdeněk Petráš",
+        "Vratislav Šlajer",
+        "Jan Černý"
+      ],
+      "creditSource": "https://radiozurnal.rozhlas.cz/armadni-koncepce-vlada-o-fondu-audiovize-cesky-hokej-k-rusku-9653931"
+    }
+  },
+  "assessments": [
+    {
+      "id": "asociace-producentu-v-audiovizi-economic-insufficient-2026",
+      "subject": "asociace-producentu-v-audiovizi",
+      "organization": "Asociace producentů v audiovizi",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-10-23",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 2,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "98063d3",
+      "reviewedAt": "2026-12-07",
+      "reason": "APA spolu s dalšími oborovými organizacemi odmítla říjnový návrh škrtu. Její předseda 2. listopadu výslovně žádal plný rozpočet fondu a zachování zákonného mechanismu financování. Oba zdroje dokládají jednu sektorovou prioritu. Rozsah čisté změny celkových daní, výdajů nebo přerozdělování chybí.",
+      "counterevidence": "Požadavek na zachování zákonného financování míří proti nižší alternativě. Výhled pobídek kombinuje poplatky z trhu a státní dotace; předseda současně uvádí očekávaný návrat peněz na daních a odvodech. V dokladech chybí srovnání celkových rozpočtových dopadů.",
+      "evidence": {
+        "author": "Asociace producentů v audiovizi a další signatáři",
+        "date": "2026-10-23",
+        "locator": "Tiskové prohlášení z 23. října a seznam signatářů",
+        "quote": "Audiovizuální systém funguje a nepotřebuje změnu.",
+        "url": "https://asociaceproducentu.cz/novinka/tiskove-prohlaseni"
+      },
+      "evidenceHash": "9be91dd62cab73948b3f2f9136114cb9fb0fb4bd8ada3295352c5c9abcc10571",
+      "previousRevision": 1,
+      "correctionReason": "Doplněn přímý text poledního vystoupení předsedy APA z 2. listopadu a oborový přehled APA ze 4. listopadu. Závěr o nedostatku podkladů k číselnému skóre platí i po porovnání zdrojů.",
+      "correctionSource": "https://asociaceproducentu.cz/novinka/apa-aktuality-pro-audiovizi-2026-listopad"
+    },
+    {
+      "id": "cesky-svaz-ledniho-hokeje-economic-2026-11-02",
+      "subject": "cesky-svaz-ledniho-hokeje",
+      "organization": "Český svaz ledního hokeje",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-11-02",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "98063d3",
+      "reviewedAt": "2026-12-07",
+      "reason": "Pokud stát umožní účast ruského týmu, Černý za svaz žádá, aby převzal odpovědnost za související náklady. Podmíněný přesun nákladů na stát je ekonomicky relevantní. Nedokládá směr celkového přerozdělování.",
+      "counterevidence": "Popsaná odpovědnost státu se týká nákladů jediné akce a jen situace, kdy stát povolí účast. Rozsah výdajů ani jejich čistý dopad v textu uveden není.",
+      "evidence": {
+        "author": "Jan Černý za Český svaz ledního hokeje, rozhovor Věry Štechrové",
+        "date": "2026-11-02",
+        "locator": "Odpověď k možnému postupu vlády",
+        "quote": "převzal odpovědnost za mimořádný bezpečnostní režim, organizaci a s tím i související náklady",
+        "url": "https://www.irozhlas.cz/sport/hokej/s-navratem-ruskych-hokejistu-nesouhlasime-nemame-ale-nastroje-jak-verdikt_2611021338_adn"
+      },
+      "evidenceHash": "1c742833c0d9a54f6b377b80c0b131f88cf9b8b96afe5ebf05ca81416e5d606c"
+    },
+    {
+      "id": "cesky-svaz-ledniho-hokeje-cultural-2026-11-02",
+      "subject": "cesky-svaz-ledniho-hokeje",
+      "organization": "Český svaz ledního hokeje",
+      "axis": "cultural",
+      "score": null,
+      "since": "2026-11-02",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "98063d3",
+      "reviewedAt": "2026-12-07",
+      "reason": "Černý rozlišuje sportovní způsobilost a státní pravidla vstupu občanů Ruska. Možný právní režim vstupu je kulturně relevantní. Podmíněná žádost o postup pro konkrétní šampionát nedokládá obecnější návrh svazu na změnu vízových práv.",
+      "counterevidence": "Svaz ve vlastním prohlášení odmítá účast ruských reprezentačních týmů a zmiňuje možné neudělení víz výslovně této reprezentaci. Doklad nepodporuje převod sportovního postoje na obecné hodnocení individuálních práv.",
+      "evidence": {
+        "author": "Jan Černý za Český svaz ledního hokeje, rozhovor Věry Štechrové",
+        "date": "2026-11-02",
+        "locator": "Odpověď k vízovému režimu",
+        "quote": "dosavadní vízový právní režim vůči občanům Ruské federace",
+        "url": "https://www.irozhlas.cz/sport/hokej/s-navratem-ruskych-hokejistu-nesouhlasime-nemame-ale-nastroje-jak-verdikt_2611021338_adn"
+      },
+      "evidenceHash": "694c027e3a890c76b815ad5b724c6d4b488a879e9836de2a2f8939273fdbfd8b"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/armadni-koncepce-vlada-o-fondu-audiovize-cesky-hokej-k-rusku",
+      "date": "2026-11-02",
+      "person": "Zdeněk Petráš",
+      "subject": "zdenek-petras",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/armadni-koncepce-vlada-o-fondu-audiovize-cesky-hokej-k-rusku-9653931",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/armadni-koncepce-vlada-o-fondu-audiovize-cesky-hokej-k-rusku-9653931",
+      "quote": "s financemi, které na obranu vyčlenila současná vláda",
+      "reason": "Otázka k souladu armádní koncepce s vládními výdaji na obranu patří na ekonomickou osu. Text vydání nedokládá Petrášovu odpověď k celkovým výdajům ani stanovisko jeho pracoviště.",
+      "author": "Věra Štechrová (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "98063d3",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/armadni-koncepce-vlada-o-fondu-audiovize-cesky-hokej-k-rusku",
+      "date": "2026-11-02",
+      "person": "Vratislav Šlajer",
+      "subject": "vratislav-slajer",
+      "capacity": "institution",
+      "organization": "Asociace producentů v audiovizi",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "asociace-producentu-v-audiovizi-economic-insufficient-2026",
+      "source": "https://radiozurnal.rozhlas.cz/armadni-koncepce-vlada-o-fondu-audiovize-cesky-hokej-k-rusku-9653931",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/slajer-snazime-se-presvedcit-vladu-ze-uspora-ve-statnim-fondu-audiovize-vubec_2611021524_lhv",
+      "quote": "proč je potřeba zachovat rozpočet v plné výši",
+      "reason": "Šlajer jako předseda APA žádá zachování plné výše rozpočtu Státního fondu audiovize. Jde o veřejné financování, takže příspěvek patří na ekonomickou osu. Posudek APA uvádí, proč z tohoto oborového postoje nelze určit číselné skóre.",
+      "author": "Vratislav Šlajer za Asociaci producentů v audiovizi, rozhovor Věry Štechrové",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "98063d3",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/armadni-koncepce-vlada-o-fondu-audiovize-cesky-hokej-k-rusku",
+      "date": "2026-11-02",
+      "person": "Vratislav Šlajer",
+      "subject": "vratislav-slajer",
+      "capacity": "institution",
+      "organization": "Asociace producentů v audiovizi",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/armadni-koncepce-vlada-o-fondu-audiovize-cesky-hokej-k-rusku-9653931",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/slajer-snazime-se-presvedcit-vladu-ze-uspora-ve-statnim-fondu-audiovize-vubec_2611021524_lhv",
+      "quote": "pobídkového systému, kolik pobídkový systém bude potřebovat peněz",
+      "reason": "Mimo rozsah kulturní osy. Zveřejněné odpovědi se týkají pobídek, grantové podpory a výhledu financování. Zmínky o kulturním přínosu audiovize neobsahují návrh na změnu osobních práv ani pravidel osobní volby.",
+      "author": "Vratislav Šlajer za Asociaci producentů v audiovizi, rozhovor Věry Štechrové",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "98063d3",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/armadni-koncepce-vlada-o-fondu-audiovize-cesky-hokej-k-rusku",
+      "date": "2026-11-02",
+      "person": "Jan Černý",
+      "subject": "jan-cerny",
+      "capacity": "institution",
+      "organization": "Český svaz ledního hokeje",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "cesky-svaz-ledniho-hokeje-economic-2026-11-02",
+      "source": "https://radiozurnal.rozhlas.cz/armadni-koncepce-vlada-o-fondu-audiovize-cesky-hokej-k-rusku-9653931",
+      "scopeSource": "https://www.irozhlas.cz/sport/hokej/s-navratem-ruskych-hokejistu-nesouhlasime-nemame-ale-nastroje-jak-verdikt_2611021338_adn",
+      "quote": "převzal odpovědnost za mimořádný bezpečnostní režim, organizaci a s tím i související náklady",
+      "reason": "Pokud stát umožní účast ruského týmu, Černý za svaz žádá, aby převzal odpovědnost za související náklady. Podmíněný přesun nákladů na stát je ekonomicky relevantní. Nedokládá směr celkového přerozdělování.",
+      "author": "Jan Černý za Český svaz ledního hokeje, rozhovor Věry Štechrové",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "98063d3",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/armadni-koncepce-vlada-o-fondu-audiovize-cesky-hokej-k-rusku",
+      "date": "2026-11-02",
+      "person": "Jan Černý",
+      "subject": "jan-cerny",
+      "capacity": "institution",
+      "organization": "Český svaz ledního hokeje",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "cesky-svaz-ledniho-hokeje-cultural-2026-11-02",
+      "source": "https://radiozurnal.rozhlas.cz/armadni-koncepce-vlada-o-fondu-audiovize-cesky-hokej-k-rusku-9653931",
+      "scopeSource": "https://www.irozhlas.cz/sport/hokej/s-navratem-ruskych-hokejistu-nesouhlasime-nemame-ale-nastroje-jak-verdikt_2611021338_adn",
+      "quote": "dosavadní vízový právní režim vůči občanům Ruské federace",
+      "reason": "Černý rozlišuje sportovní způsobilost a státní pravidla vstupu občanů Ruska. Možný právní režim vstupu je kulturně relevantní. Podmíněná žádost o postup pro konkrétní šampionát nedokládá obecnější návrh svazu na změnu vízových práv.",
+      "author": "Jan Černý za Český svaz ledního hokeje, rozhovor Věry Štechrové",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "98063d3",
+      "origin": "automated"
+    }
+  ]
+}
