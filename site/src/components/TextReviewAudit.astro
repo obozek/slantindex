@@ -1,72 +1,89 @@
 ---
-import {axes, axisName, data, dateText, number, signed} from "../lib/data";
+import {axes, axisName, data, dateText, number, signed, statuses} from "../lib/data";
 import {appearanceHrefForDecision, guests} from "../lib/profiles";
 
 const review = data.textReviews;
 const decisions = review?.decisions ?? [];
 const assessments = Object.entries(review?.assessments ?? {});
-const guestIds = new Map(guests.map(guest => [guest.name, guest.id]));
 const guestNames = new Map(guests.map(guest => [guest.id, guest.name]));
-const linkedNames = new Map(decisions.map(row => [row.assessment, row.person]));
-const scored = assessments.filter(([, assessment]) => assessment.status === "scored")
+const ownerName = (assessment: (typeof assessments)[number][1]) =>
+  assessment.organization ?? guestNames.get(assessment.subject) ?? assessment.subject;
+const scored = assessments.filter(([, assessment]) => assessment.status === "scored" && assessment.score !== null)
   .map(([id, assessment]) => ({
-    id, assessment, owner: guestNames.get(assessment.subject) ?? assessment.organization ?? linkedNames.get(id),
+    id, assessment, owner: ownerName(assessment),
   }))
-  .sort((a, b) => (a.owner ?? "").localeCompare(b.owner ?? "", "cs"));
+  .sort((a, b) => a.owner.localeCompare(b.owner, "cs"));
+const groups = [
+  {state: "scored", label: "Příspěvky s přiřazeným skóre"},
+  {state: "unscored", label: "Relevantní příspěvky bez skóre"},
+  {state: "awaiting", label: "Příspěvky s neověřenou relevancí"},
+  {state: "excluded", label: "Příspěvky mimo rozsah osy", heading: "Doklady k vyřazením"},
+] as const;
 const summaries = axes.map(axis => {
-  const rows = decisions.filter(row => row.axis === axis);
-  const excluded = rows.filter(row => row.status === "excluded")
-    .sort((a, b) => b.date.localeCompare(a.date) || a.person.localeCompare(b.person, "cs"));
+  const rows = decisions.filter(row => row.axis === axis)
+    .map(decision => ({
+      decision,
+      assessment: decision.assessment ? review?.assessments[decision.assessment] : undefined,
+    }))
+    .sort((a, b) => b.decision.date.localeCompare(a.decision.date) || a.decision.person.localeCompare(b.decision.person, "cs"));
   return {
     axis,
-    excluded,
-    scored: scored.filter(({assessment}) => assessment.axis === axis).length,
-    pending: rows.filter(row => row.status === "awaiting").length,
-    unscored: rows.filter(row => row.status === "relevant" &&
-      (!row.assessment || review?.assessments?.[row.assessment]?.score == null)).length,
+    assessmentCount: scored.filter(({assessment}) => assessment.axis === axis).length,
+    byState: Map.groupBy(rows, ({decision, assessment}) => decision.status === "relevant"
+      ? assessment?.status === "scored" && assessment.score !== null ? "scored" : "unscored"
+      : decision.status),
   };
 });
 ---
-{decisions.length > 0 && <section id="textove-doklady">
+{(decisions.length > 0 || scored.length > 0) && <section id="textove-doklady">
   <h2>Posouzení a vyřazení podle os</h2>
-  <p>Každý číselný posudek je započtený jednou. Počty příspěvků zahrnují i rozhovory bez přiděleného času.</p>
+  <p>Jeden číselný posudek může platit pro více vystoupení. Počty příspěvků zahrnují i případy bez přidělené váhy.
+    Samostatně lze ověřit <a href="#pokryti-os">pokrytí skórem podle minut</a>.</p>
   <div class="tablebox"><table>
     <thead><tr><th scope="col">Údaj</th>{summaries.map(({axis}) => <th scope="col">{axisName[axis]}</th>)}</tr></thead>
     <tbody>
-      <tr><th scope="row">Použitelné číselné posudky</th>{summaries.map(({scored}) => <td>{number(scored)}</td>)}</tr>
-      <tr><th scope="row">Relevantní příspěvky bez skóre</th>{summaries.map(({unscored}) => <td>{number(unscored)}</td>)}</tr>
-      <tr><th scope="row">Příspěvky s neověřenou relevancí</th>{summaries.map(({pending}) => <td>{number(pending)}</td>)}</tr>
-      <tr><th scope="row">Příspěvky mimo rozsah osy</th>{summaries.map(({excluded}) => <td>{number(excluded.length)}</td>)}</tr>
+      <tr><th scope="row">Použitelné číselné posudky</th>{summaries.map(({assessmentCount}) => <td>{number(assessmentCount)}</td>)}</tr>
+      {groups.map(({state, label}) => <tr><th scope="row">{label}</th>
+        {summaries.map(({byState}) => <td>{number(byState.get(state)?.length ?? 0)}</td>)}</tr>)}
     </tbody>
   </table></div>
   {scored.length > 0 && <details>
     <summary>Použitelné číselné posudky ({number(scored.length)})</summary>
     <ul class="positions">{scored.map(({id, assessment, owner}) => <li>
-      <a href={"/posudek/" + id + "/"}>{owner ?? "Posudek"} · {axisName[assessment.axis]}{" "}{signed(assessment.score)}</a>
+      <a href={"/posudek/" + id + "/"}>{owner} · {axisName[assessment.axis]}{" "}{signed(assessment.score)}</a>
       <small>Platnost od {dateText(assessment.since)}{assessment.until && " do " + dateText(assessment.until) + " (bez tohoto dne)"}</small>
     </li>)}</ul>
   </details>}
-  {summaries.filter(({excluded}) => excluded.length > 0).map(({axis, excluded}) =>
-    <details>
-      <summary>Doklady k vyřazením · {axisName[axis]} ({number(excluded.length)})</summary>
-      <ul>{excluded.map(row => {
-        const id = guestIds.get(row.person);
-        const href = appearanceHrefForDecision(row) ?? (id && "/hoste/" + id + "/");
-        return <li>
-          <strong>{href ? <a href={href}>{row.person}</a> : row.person}</strong> · <time datetime={row.date}>{dateText(row.date)}</time>
-          <p>{row.reason}</p>
-          <p><q>{row.quote}</q> · {row.author} · <a href={row.source}>Doklad ČRo ↗</a>
-            {row.scopeSource && row.scopeSource !== row.source && <> · <a href={row.scopeSource}>Doklad k rozsahu ↗</a></>}</p>
-        </li>;
-      })}</ul>
-    </details>
-  )}
+  {summaries.map(({axis, byState}) => byState.size > 0 && <section class="axis-details" aria-labelledby={"doklady-" + axis}>
+    <h3 id={"doklady-" + axis}>{axisName[axis]}</h3>
+    {groups.map(group => {
+      const rows = byState.get(group.state);
+      if (!rows?.length) return null;
+      return <details>
+        <summary>{"heading" in group ? group.heading : group.label} ({number(rows.length)})</summary>
+        <ul>{rows.map(({decision: row, assessment}) => {
+          const href = appearanceHrefForDecision(row);
+          return <li>
+            <strong>{href ? <a href={href}>{row.person}</a> : row.person}</strong> · <time datetime={row.date}>{dateText(row.date)}</time>
+            {assessment && <p><a href={"/posudek/" + row.assessment + "/"}>{ownerName(assessment)} · {
+              assessment.score === null ? statuses[assessment.status] : signed(assessment.score)}</a>
+              {row.slots.length === 0 && <> · Bez váhy ve výpočtu</>}</p>}
+            <p>{row.reason}</p>
+            <p><q>{row.quote}</q> · {row.author} · <a href={row.source}>Doklad ČRo ↗</a>
+              {row.scopeSource && row.scopeSource !== row.source && <> · <a href={row.scopeSource}>Doklad k rozsahu ↗</a></>}</p>
+          </li>;
+        })}</ul>
+      </details>;
+    })}
+  </section>)}
 </section>}
 <style>
 section{max-width:52rem}
 td,thead th:not(:first-child){text-align:right}
 td{font-variant-numeric:tabular-nums}
 summary{cursor:pointer;font-weight:650}
+.axis-details{margin-block:1.2rem}
+.axis-details h3{margin-bottom:.35rem}
 ul{padding-inline-start:1.3rem}
 li{margin-block:1rem}
 li p{margin-block:.3rem}

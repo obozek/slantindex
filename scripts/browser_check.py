@@ -427,21 +427,40 @@ def main():
                 expect(page.get_by_role("link", name="kontrolní skript")).to_have_attribute("href", "/verify_release.py")
                 if data.get("textReviews"):
                     section = page.locator("#textove-doklady")
-                    scores = [review for review in data["textReviews"]["assessments"].values()
-                              if review["status"] == "scored"]
+                    bundle = data["textReviews"]
+                    scores = {key: review for key, review in bundle["assessments"].items()
+                              if review["status"] == "scored" and review["score"] is not None}
                     if scores:
-                        section.locator("summary").filter(has_text="Použitelné číselné posudky").click()
-                        expect(section.locator('a[href^="/posudek/"]')).to_have_count(len(scores))
+                        catalogue = section.locator("summary").filter(has_text="Použitelné číselné posudky")
+                        catalogue.click()
+                        expect(catalogue.locator("..").locator('a[href^="/posudek/"]')).to_have_count(len(scores))
+                    expect(section.get_by_role("link", name="pokrytí skórem podle minut")).to_have_attribute(
+                        "href", "#pokryti-os")
+                    scored_counts = []
                     for axis, name in (("economic", "Ekonomická osa"), ("cultural", "Kulturní osa")):
-                        exclusions = [row for row in data["textReviews"]["decisions"]
-                                      if row["axis"] == axis and row["status"] == "excluded"]
+                        rows = [row for row in bundle["decisions"] if row["axis"] == axis]
+                        scored = [row for row in rows if row["status"] == "relevant"
+                                  and row.get("assessment") in scores]
+                        scored_counts.append(str(len(scored)))
+                        axis_section = section.get_by_role("region", name=name)
+                        if scored:
+                            summary = axis_section.locator("summary").filter(has_text="Příspěvky s přiřazeným skóre")
+                            summary.click()
+                            disclosure = summary.locator("..")
+                            expect(disclosure.locator('a[href^="/posudek/"]')).to_have_count(len(scored))
+                            expect(disclosure.get_by_text("Bez váhy ve výpočtu", exact=False)).to_have_count(
+                                sum(not row["slots"] for row in scored))
+                            summary.click()
+                        exclusions = [row for row in rows if row["status"] == "excluded"]
                         if exclusions:
-                            summary = section.locator("summary").filter(has_text="Doklady k vyřazením").filter(has_text=name)
+                            summary = axis_section.locator("summary").filter(has_text="Doklady k vyřazením")
                             disclosure = summary.locator("..")
                             summary.click()
                             expect(disclosure.get_by_role("link", name="Doklad ČRo")).to_have_count(len(exclusions))
                             expect(disclosure.locator("q").first).not_to_be_empty()
                             summary.click()
+                    expect(section.get_by_role("row").filter(has_text="Příspěvky s přiřazeným skóre")
+                           .get_by_role("cell")).to_have_text(scored_counts)
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
                 assert not errors,errors
                 page.close()
