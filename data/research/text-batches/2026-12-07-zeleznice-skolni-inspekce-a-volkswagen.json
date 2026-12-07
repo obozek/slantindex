@@ -1,0 +1,373 @@
+{
+  "date": "2026-12-07",
+  "guestProfiles": [
+    {
+      "id": "josef-hendrych",
+      "name": "Josef Hendrych",
+      "description": "Specialista na provoz a organizaci železniční dopravy a předseda Spolku pro efektivní železnici.",
+      "portraitNote": {
+        "label": "Spolek pro efektivní železnici – označený profesní portrét",
+        "url": "https://www.efektivnizeleznice.cz/sekce/kontakt",
+        "text": "Spolek zveřejňuje označený portrét. Oprávnění k převzetí zatím chybí."
+      },
+      "appearances": [
+        {
+          "date": "2026-10-29",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Vyšetřování srážky vlaků ve Španělsku",
+          "url": "https://radiozurnal.rozhlas.cz/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality-vyuky-ve-skolach-9653205",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality",
+          "roleNote": "ČRo uvedl Hendrycha jako předsedu Spolku pro efektivní železnici. Spolek tuto funkci potvrzuje. Výroky z jiných dokumentů spolku nelze připsat tomuto rozhovoru. Program ČRo Plus uvádí termín ve 12:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "Spolek pro efektivní železnici – předseda spolku",
+            "url": "https://www.efektivnizeleznice.cz/sekce/kontakt"
+          },
+          "economic": "Anotace dokládá otázku k vyšetřování srážky. Znění Hendrychovy odpovědi chybí, takže nelze určit, zda hovořil i o nákladech veřejné infrastruktury, financování bezpečnosti nebo veřejných výdajích.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-10-29",
+            "locator": "Anotace: otázka k vyšetřování nehody",
+            "quote": "Kam pokročilo vyšetřování středeční tragické srážky vlaků na vysokorychlostní trati ve Španělsku?",
+            "url": "https://radiozurnal.rozhlas.cz/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality-vyuky-ve-skolach-9653205"
+          },
+          "cultural": "Anotace se ptá na postup vyšetřování železniční nehody. Znění odpovědi chybí a nelze určit, zda se příspěvek zabýval také právními zárukami nebo změnou práv cestujících.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-10-29",
+            "locator": "Anotace: otázka k vyšetřování nehody",
+            "quote": "Kam pokročilo vyšetřování středeční tragické srážky vlaků na vysokorychlostní trati ve Španělsku?",
+            "url": "https://radiozurnal.rozhlas.cz/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality-vyuky-ve-skolach-9653205"
+          },
+          "institution": "spolek-pro-efektivni-zeleznici",
+          "affiliationRole": "Předseda spolku"
+        }
+      ]
+    },
+    {
+      "id": "tomas-zatloukal",
+      "name": "Tomáš Zatloukal",
+      "description": "Pedagog, bývalý ředitel gymnázia a ústřední školní inspektor. V rozhovoru vysvětloval zjištění o pravomocích a pracovní zátěži ředitelů českých škol.",
+      "appearances": [
+        {
+          "date": "2026-10-29",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Pravomoci, kvalifikace a pracovní zátěž ředitelů škol",
+          "url": "https://radiozurnal.rozhlas.cz/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality-vyuky-ve-skolach-9653205",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality",
+          "roleNote": "ČRo uvedl Zatloukala jako ústředního školního inspektora. Rozhovor vykládá výsledky zprávy České školní inspekce zveřejněné téhož dne a v téže roli popisuje zjištění úřadu. Program ČRo Plus uvádí termín ve 12:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "Česká školní inspekce – profesní profil Tomáše Zatloukala",
+            "url": "https://www.csicr.cz/cz/Medailonek/Mgr-Tomas-Zatloukal"
+          },
+          "economic": "Příspěvek rozebírá návrh ministerstva na sdílení provozu a personálních činností veřejných škol. Téma se týká organizace veřejné služby a alokace jejích zdrojů. Výsledek studie ani vysvětlení návrhu neudávají čistý dopad na celkové výdaje nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Tomáš Zatloukal v rozhovoru Tomáše Pancíře a raf (iROZHLAS)",
+            "date": "2026-10-29",
+            "locator": "Odpověď k delegování činností a sdílení provozu škol",
+            "quote": "Ty by mohly mít společné ty ekonomicko-personální a provozní záležitosti",
+            "url": "https://www.irozhlas.cz/zpravy-domov/zatloukal-cesti-reditele-skol-maji-extremne-vysokou-autonomii-zasahuje-do_2610291349_raf"
+          },
+          "cultural": "Příspěvek rozebírá změnu povinného kvalifikačního studia pro ředitele. Změna se dotýká podmínek výkonu funkce, a proto je kulturně relevantní. Zatloukal spojuje obsah studia se zjištěními inspekce. Samotné zjištění neprokazuje, že inspekce navrhuje konkrétní zpřísnění právních podmínek.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř v rozhovoru s Tomášem Zatloukalem (iROZHLAS)",
+            "date": "2026-10-29",
+            "locator": "Otázka k povinné kvalifikaci",
+            "quote": "změní povinné kvalifikační studium pro ředitele",
+            "url": "https://www.irozhlas.cz/zpravy-domov/zatloukal-cesti-reditele-skol-maji-extremne-vysokou-autonomii-zasahuje-do_2610291349_raf"
+          },
+          "institution": "ceska-skolni-inspekce",
+          "affiliationRole": "Ústřední školní inspektor představující zjištění úřadu"
+        }
+      ]
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "petr-knap",
+      "appearances": [
+        {
+          "date": "2026-10-29",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Ziskovost, restrukturalizace a technologická partnerství Volkswagenu",
+          "url": "https://radiozurnal.rozhlas.cz/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality-vyuky-ve-skolach-9653205",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality",
+          "roleNote": "ČRo uvedl Knapa jako strategického poradce. Volkswagen byl předmětem otázek. Zastupovanou organizaci anotace neuvádí. Program ČRo Plus uvádí termín ve 12:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "Deník N – dobové uvedení role a portrét z archivu Petra Knapa",
+            "url": "https://denikn.cz/2226516/auta-budou-zlevnovat-ale-jinak-nez-si-lide-predstavuji-rika-expert/"
+          },
+          "economic": "Zveřejněné odpovědi vysvětlují ziskovost, odpisy a restrukturalizaci soukromé skupiny Volkswagen. Neřeší daně, veřejné výdaje ani přerozdělování. Příspěvek je na ekonomické ose mimo rozsah.",
+          "economicEvidence": {
+            "author": "Petr Knap v rozhovoru Tomáše Pancíře a mst (iROZHLAS)",
+            "date": "2026-10-29",
+            "locator": "Odpověď k účetním výsledkům",
+            "quote": "Hlavní rána do účetnictví je, že se udělal veliký odpis na hodnotě Porsche",
+            "url": "https://www.irozhlas.cz/ekonomika/priklani-se-volkswagen-ke-spolupraci-s-cinou-sofiina-volba-pro-tradicni_2610291414_mst"
+          },
+          "cultural": "Rozhovor řeší firemní výsledky a rozhodování o technologických partnerech. Zveřejněné odpovědi neřeší změnu práv nebo pravidel osobní volby. Příspěvek je na kulturní ose mimo rozsah.",
+          "culturalEvidence": {
+            "author": "Petr Knap v rozhovoru Tomáše Pancíře a mst (iROZHLAS)",
+            "date": "2026-10-29",
+            "locator": "Závěrečná odpověď k technologii pro automobily",
+            "quote": "Nejjednodušší cestou je nějaké partnerství",
+            "url": "https://www.irozhlas.cz/ekonomika/priklani-se-volkswagen-ke-spolupraci-s-cinou-sofiina-volba-pro-tradicni_2610291414_mst"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "spolek-pro-efektivni-zeleznici",
+      "name": "Spolek pro efektivní železnici",
+      "kind": "Odborný spolek",
+      "description": "Český spolek sdružuje odborníky, kteří se věnují provozu, bezpečnosti a rozvoji železniční dopravy.",
+      "about": "https://www.efektivnizeleznice.cz/sekce/o-nas",
+      "publication": "https://www.efektivnizeleznice.cz/uploads/clanky/jh/ke-zprave-nku-priprava-rs-vrt-1.pdf#page=2",
+      "finding": "Předseda Josef Hendrych vystoupil v ČRo k vyšetřování železniční nehody ve Španělsku. Spolek se samostatně vyjádřil k přípravě českých vysokorychlostních tratí.",
+      "example": {
+        "date": "2026-10-29",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Vyšetřování srážky vlaků ve Španělsku",
+        "url": "https://radiozurnal.rozhlas.cz/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality-vyuky-ve-skolach-9653205"
+      },
+      "logoRules": "https://www.efektivnizeleznice.cz/sekce/pro-media",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-10-29",
+          "reason": "Ve vyjádření k přípravě tratí spolek obhajuje postupnou výstavbu a uvádí jednání o evropském spolufinancování. Neurčuje čistou změnu celkových veřejných výdajů ani jejich krytí.",
+          "document": "SPEŽ – vyjádření ke kontrole NKÚ, str. 2",
+          "url": "https://www.efektivnizeleznice.cz/uploads/clanky/jh/ke-zprave-nku-priprava-rs-vrt-1.pdf#page=2"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-10-29",
+          "reason": "Vyjádření popisuje přeshraniční spolupráci a povolování infrastruktury. Nedokládá návrh spolku měnit osobní svobody či práva cestujících.",
+          "document": "SPEŽ – vyjádření ke kontrole NKÚ, str. 2",
+          "url": "https://www.efektivnizeleznice.cz/uploads/clanky/jh/ke-zprave-nku-priprava-rs-vrt-1.pdf#page=2"
+        }
+      ]
+    }
+  ],
+  "images": {
+    "tomas-zatloukal": {
+      "source": "https://www.europarl.europa.eu/meps/cs/28351/TOMAS_ZATLOUKAL/history/6",
+      "credit": "© Evropský parlament · archivní portrét",
+      "license": "Podmínky Evropského parlamentu",
+      "image": "/profily/tomas-zatloukal.jpg",
+      "original": true,
+      "retrievalSource": "https://www.europarl.europa.eu/mepphoto/28351.jpg",
+      "alt": "Tomáš Zatloukal v dobovém portrétu Evropského parlamentu"
+    },
+    "spolek-pro-efektivni-zeleznici": {
+      "source": "https://www.efektivnizeleznice.cz/sekce/pro-media",
+      "credit": "Spolek pro efektivní železnici",
+      "license": "Podklady pro média",
+      "image": "/profily/spolek-pro-efektivni-zeleznici.png",
+      "original": true,
+      "retrievalSource": "https://www.efektivnizeleznice.cz/uploads/media/logo-spez.png",
+      "alt": "Logo Spolku pro efektivní železnici"
+    }
+  },
+  "credits": {
+    "https://radiozurnal.rozhlas.cz/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality-vyuky-ve-skolach-9653205": {
+      "presenter": "Tomáš Pancíř",
+      "presenterSource": "https://radiozurnal.rozhlas.cz/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality-vyuky-ve-skolach-9653205",
+      "byline": [
+        "Tomáš Pancíř"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality-vyuky-ve-skolach-9653205",
+      "guests": [
+        "Josef Hendrych",
+        "Tomáš Zatloukal",
+        "Petr Knap"
+      ],
+      "stationContributors": [
+        {
+          "name": "Kateřina Ferenčíková (spolupracovnice ČRo ve Španělsku)",
+          "source": "https://radiozurnal.rozhlas.cz/demonstrace-za-dostupne-bydleni-ve-spanelsku-nastup-sezony-respiracnich-9647415"
+        }
+      ],
+      "creditSource": "https://radiozurnal.rozhlas.cz/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality-vyuky-ve-skolach-9653205"
+    }
+  },
+  "assessments": [
+    {
+      "id": "ceska-skolni-inspekce-economic-2026",
+      "subject": "ceska-skolni-inspekce",
+      "organization": "Česká školní inspekce",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-10-29",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "36ace69",
+      "reviewedAt": "2026-12-07",
+      "reason": "ČŠI doporučuje snížit administrativní zátěž a lépe podpořit pedagogické vedení. Text nestanovuje financování takových změn ani výši celkových výdajů, daní nebo přerozdělování. Ekonomický posudek zůstává bez číselné hodnoty.",
+      "counterevidence": "Zatloukal v rozhovoru připisuje plán sdíleného provozu ministerstvu školství. Z tohoto organizačního plánu nelze vyvodit čistou úsporu ani zvýšení rozpočtu.",
+      "evidence": {
+        "author": "Česká školní inspekce",
+        "date": "2026-10-29",
+        "locator": "Shrnutí doporučení národní zprávy",
+        "quote": "Zpráva doporučuje zejména snižovat administrativní zátěž",
+        "url": "https://www.csicr.cz/cz/Dokumenty/Publikace-a-ostatni-vystupy/Narodni-zprava-TALIS-2024-%281%29"
+      },
+      "evidenceHash": "9eb9368b2d2a899242113a4a7046601c74f3ffbab034b8973c7e49e5b45a6b41"
+    },
+    {
+      "id": "ceska-skolni-inspekce-cultural-2026",
+      "subject": "ceska-skolni-inspekce",
+      "organization": "Česká školní inspekce",
+      "axis": "cultural",
+      "score": null,
+      "since": "2026-10-29",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "36ace69",
+      "reviewedAt": "2026-12-07",
+      "reason": "ČŠI zveřejnila poznatky o vysoké autonomii ředitelů a doporučuje posílit jejich profesní podporu. Podklad nedokládá vlastní návrh ČŠI na změnu zákonných kvalifikačních podmínek nebo rozsahu osobní volby.",
+      "counterevidence": "Změnu povinného kvalifikačního studia připisuje otázka v rozhovoru ministerstvu. Zatloukal vyzdvihuje profesní obsah studia, aniž uvádí vlastní právní návrh ČŠI.",
+      "evidence": {
+        "author": "Česká školní inspekce",
+        "date": "2026-10-29",
+        "locator": "Shrnutí výsledků národní zprávy",
+        "quote": "čeští ředitelé mají v mezinárodním srovnání mimořádně vysokou míru autonomie a odpovědnosti",
+        "url": "https://www.csicr.cz/cz/Dokumenty/Publikace-a-ostatni-vystupy/Narodni-zprava-TALIS-2024-%281%29"
+      },
+      "evidenceHash": "8d333f29319e526d2f7367daab8f929ed65ba6d9fb2bdb6f25890d3baab26646"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality",
+      "date": "2026-10-29",
+      "person": "Josef Hendrych",
+      "subject": "josef-hendrych",
+      "capacity": "institution",
+      "organization": "Spolek pro efektivní železnici",
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality-vyuky-ve-skolach-9653205",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality-vyuky-ve-skolach-9653205",
+      "quote": "Kam pokročilo vyšetřování středeční tragické srážky vlaků na vysokorychlostní trati ve Španělsku?",
+      "reason": "Anotace dokládá otázku k vyšetřování srážky. Znění Hendrychovy odpovědi chybí, takže nelze určit, zda hovořil i o nákladech veřejné infrastruktury, financování bezpečnosti nebo veřejných výdajích.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "36ace69",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality",
+      "date": "2026-10-29",
+      "person": "Josef Hendrych",
+      "subject": "josef-hendrych",
+      "capacity": "institution",
+      "organization": "Spolek pro efektivní železnici",
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality-vyuky-ve-skolach-9653205",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality-vyuky-ve-skolach-9653205",
+      "quote": "Kam pokročilo vyšetřování středeční tragické srážky vlaků na vysokorychlostní trati ve Španělsku?",
+      "reason": "Anotace se ptá na postup vyšetřování železniční nehody. Znění odpovědi chybí a nelze určit, zda se příspěvek zabýval také právními zárukami nebo změnou práv cestujících.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "36ace69",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality",
+      "date": "2026-10-29",
+      "person": "Tomáš Zatloukal",
+      "subject": "tomas-zatloukal",
+      "capacity": "institution",
+      "organization": "Česká školní inspekce",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "ceska-skolni-inspekce-economic-2026",
+      "source": "https://radiozurnal.rozhlas.cz/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality-vyuky-ve-skolach-9653205",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/zatloukal-cesti-reditele-skol-maji-extremne-vysokou-autonomii-zasahuje-do_2610291349_raf",
+      "quote": "Ty by mohly mít společné ty ekonomicko-personální a provozní záležitosti",
+      "reason": "Příspěvek rozebírá návrh ministerstva na sdílení provozu a personálních činností veřejných škol. Téma se týká organizace veřejné služby a alokace jejích zdrojů. Výsledek studie ani vysvětlení návrhu neudávají čistý dopad na celkové výdaje nebo přerozdělování.",
+      "author": "Tomáš Zatloukal v rozhovoru Tomáše Pancíře a raf (iROZHLAS)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "36ace69",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality",
+      "date": "2026-10-29",
+      "person": "Tomáš Zatloukal",
+      "subject": "tomas-zatloukal",
+      "capacity": "institution",
+      "organization": "Česká školní inspekce",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "ceska-skolni-inspekce-cultural-2026",
+      "source": "https://radiozurnal.rozhlas.cz/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality-vyuky-ve-skolach-9653205",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/zatloukal-cesti-reditele-skol-maji-extremne-vysokou-autonomii-zasahuje-do_2610291349_raf",
+      "quote": "změní povinné kvalifikační studium pro ředitele",
+      "reason": "Příspěvek rozebírá změnu povinného kvalifikačního studia pro ředitele. Změna se dotýká podmínek výkonu funkce, a proto je kulturně relevantní. Zatloukal spojuje obsah studia se zjištěními inspekce. Samotné zjištění neprokazuje, že inspekce navrhuje konkrétní zpřísnění právních podmínek.",
+      "author": "Tomáš Pancíř v rozhovoru s Tomášem Zatloukalem (iROZHLAS)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "36ace69",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality",
+      "date": "2026-10-29",
+      "person": "Petr Knap",
+      "subject": "petr-knap",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality-vyuky-ve-skolach-9653205",
+      "scopeSource": "https://www.irozhlas.cz/ekonomika/priklani-se-volkswagen-ke-spolupraci-s-cinou-sofiina-volba-pro-tradicni_2610291414_mst",
+      "quote": "Hlavní rána do účetnictví je, že se udělal veliký odpis na hodnotě Porsche",
+      "reason": "Zveřejněné odpovědi vysvětlují ziskovost, odpisy a restrukturalizaci soukromé skupiny Volkswagen. Neřeší daně, veřejné výdaje ani přerozdělování. Příspěvek je na ekonomické ose mimo rozsah.",
+      "author": "Petr Knap v rozhovoru Tomáše Pancíře a mst (iROZHLAS)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "36ace69",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality",
+      "date": "2026-10-29",
+      "person": "Petr Knap",
+      "subject": "petr-knap",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/srazka-vysokorychlostnich-vlaku-ve-spanelsku-kontrola-kvality-vyuky-ve-skolach-9653205",
+      "scopeSource": "https://www.irozhlas.cz/ekonomika/priklani-se-volkswagen-ke-spolupraci-s-cinou-sofiina-volba-pro-tradicni_2610291414_mst",
+      "quote": "Nejjednodušší cestou je nějaké partnerství",
+      "reason": "Rozhovor řeší firemní výsledky a rozhodování o technologických partnerech. Zveřejněné odpovědi neřeší změnu práv nebo pravidel osobní volby. Příspěvek je na kulturní ose mimo rozsah.",
+      "author": "Petr Knap v rozhovoru Tomáše Pancíře a mst (iROZHLAS)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "36ace69",
+      "origin": "automated"
+    }
+  ]
+}
