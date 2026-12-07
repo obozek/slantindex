@@ -1,0 +1,449 @@
+{
+  "date": "2026-12-07",
+  "guestProfiles": [
+    {
+      "id": "jiri-masek",
+      "name": "Jiří Mašek",
+      "description": "Poslanec za ANO a předseda sněmovního Výboru pro zdravotnictví.",
+      "portraitNote": {
+        "text": "Sněmovna zveřejňuje oficiální portrét. Oprávnění k jeho převzetí zatím chybí.",
+        "label": "Poslanecká sněmovna – oficiální profil s portrétem",
+        "url": "https://www.psp.cz/sqw/detail.sqw?id=6534&o=10"
+      },
+      "appearances": [
+        {
+          "date": "2026-11-02",
+          "show": "Kulatý stůl",
+          "topic": "Úhradová vyhláška, regionální nemocnice a platby za státní pojištěnce",
+          "url": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/ad8d34be-3496-359d-b0f7-40943b12f6ad",
+          "roleNote": "Rozhlas uvádí hosta jako jednoho ze členů sněmovního Výboru pro zdravotnictví a výslovně přiřazuje stranu. Funkce ve výboru je doložená Sněmovnou. Text debaty neuvádí mandát mluvit za výbor jako celek. Program ČRo Plus uvádí vydání v 18:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "Poslanecká sněmovna – mandát, klub a výbor",
+            "url": "https://www.psp.cz/sqw/detail.sqw?id=6534&o=10"
+          },
+          "institution": "ano",
+          "affiliationRole": "Strana uvedená při vystoupení",
+          "otherAffiliation": {
+            "institution": "vybor-pro-zdravotnictvi-poslanecke-snemovny",
+            "role": "Předseda výboru"
+          },
+          "economic": "Společná debata o úhradách hrazené péče a státních platbách patří na ekonomickou osu. Pro toto vystoupení platí schválený posudek strany ANO. Zveřejněný text připisuje hostovi účast v debatě, jeho individuální návrh k výdajům nebo přerozdělování nedokládá.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-11-02",
+            "locator": "Anotace a seznam stranicky označených hostů",
+            "quote": "navýšení plateb zdravotního pojištění za státní pojištěnce",
+            "url": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091"
+          },
+          "cultural": "Anotace otevírá organizaci regionální péče a její dopady na pacienty. Text podrobně nerozlišuje jednotlivé příspěvky a nedokládá, zda host v debatě navrhoval změnu práv pacientů. Kulturní relevance zůstává otevřená.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-11-02",
+            "locator": "Anotace, otázka k regionálním nemocnicím",
+            "quote": "Jaká má být role regionálních nemocnic ve zdravotnickém systému?",
+            "url": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091"
+          }
+        }
+      ]
+    },
+    {
+      "id": "zdenka-nemeckova-crkvenjas",
+      "name": "Zdenka Němečková Crkvenjaš",
+      "description": "Poslankyně za ODS a místopředsedkyně sněmovního Výboru pro zdravotnictví.",
+      "portraitNote": {
+        "text": "Sněmovna zveřejňuje oficiální portrét. Oprávnění k jeho převzetí zatím chybí.",
+        "label": "Poslanecká sněmovna – oficiální profil s portrétem",
+        "url": "https://www.psp.cz/sqw/detail.sqw?id=6804&o=10"
+      },
+      "appearances": [
+        {
+          "date": "2026-11-02",
+          "show": "Kulatý stůl",
+          "topic": "Úhradová vyhláška, regionální nemocnice a platby za státní pojištěnce",
+          "url": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/ad8d34be-3496-359d-b0f7-40943b12f6ad",
+          "roleNote": "Rozhlas uvádí hostku jako jednu ze členek a členů sněmovního Výboru pro zdravotnictví a výslovně přiřazuje ODS. Funkce ve výboru je doložená Sněmovnou. Text debaty neuvádí mandát mluvit za výbor jako celek. Program ČRo Plus uvádí vydání v 18:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "Poslanecká sněmovna – mandát, klub a výbor",
+            "url": "https://www.psp.cz/sqw/detail.sqw?id=6804&o=10"
+          },
+          "institution": "ods",
+          "affiliationRole": "Strana uvedená při vystoupení",
+          "otherAffiliation": {
+            "institution": "vybor-pro-zdravotnictvi-poslanecke-snemovny",
+            "role": "Místopředsedkyně výboru"
+          },
+          "economic": "Společná debata o úhradách hrazené péče a státních platbách patří na ekonomickou osu. Pro toto vystoupení platí schválený posudek strany ODS. Zveřejněný text připisuje hostce účast v debatě, jeho individuální návrh k výdajům nebo přerozdělování nedokládá.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-11-02",
+            "locator": "Anotace a seznam stranicky označených hostů",
+            "quote": "navýšení plateb zdravotního pojištění za státní pojištěnce",
+            "url": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091"
+          },
+          "cultural": "Anotace otevírá organizaci regionální péče a její dopady na pacienty. Text podrobně nerozlišuje jednotlivé příspěvky a nedokládá, zda hostka v debatě navrhovala změnu práv pacientů. Kulturní relevance zůstává otevřená.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-11-02",
+            "locator": "Anotace, otázka k regionálním nemocnicím",
+            "quote": "Jaká má být role regionálních nemocnic ve zdravotnickém systému?",
+            "url": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vaclav-platenik",
+      "name": "Václav Pláteník",
+      "description": "Poslanec za KDU-ČSL. Ve Sněmovně působí ve Výboru pro zdravotnictví a v Ústavně-právním výboru.",
+      "portraitNote": {
+        "text": "Sněmovna zveřejňuje oficiální portrét. Oprávnění k jeho převzetí zatím chybí.",
+        "label": "Poslanecká sněmovna – oficiální profil s portrétem",
+        "url": "https://www.psp.cz/sqw/detail.sqw?id=7036&o=10"
+      },
+      "appearances": [
+        {
+          "date": "2026-11-02",
+          "show": "Kulatý stůl",
+          "topic": "Úhradová vyhláška, regionální nemocnice a platby za státní pojištěnce",
+          "url": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/ad8d34be-3496-359d-b0f7-40943b12f6ad",
+          "roleNote": "Rozhlas uvádí hosta jako jednoho ze členů sněmovního Výboru pro zdravotnictví a výslovně přiřazuje stranu. Funkce ve výboru je doložená Sněmovnou. Text debaty neuvádí mandát mluvit za výbor jako celek. Program ČRo Plus uvádí vydání v 18:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "Poslanecká sněmovna – mandát, klub a výbor",
+            "url": "https://www.psp.cz/sqw/detail.sqw?id=7036&o=10"
+          },
+          "institution": "kdu-csl",
+          "affiliationRole": "Strana uvedená při vystoupení",
+          "otherAffiliation": {
+            "institution": "vybor-pro-zdravotnictvi-poslanecke-snemovny",
+            "role": "Člen výboru"
+          },
+          "economic": "Společná debata o úhradách hrazené péče a státních platbách patří na ekonomickou osu. Pro toto vystoupení platí schválený posudek strany KDU-ČSL. Zveřejněný text připisuje hostovi účast v debatě, jeho individuální návrh k výdajům nebo přerozdělování nedokládá.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-11-02",
+            "locator": "Anotace a seznam stranicky označených hostů",
+            "quote": "navýšení plateb zdravotního pojištění za státní pojištěnce",
+            "url": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091"
+          },
+          "cultural": "Anotace otevírá organizaci regionální péče a její dopady na pacienty. Text podrobně nerozlišuje jednotlivé příspěvky a nedokládá, zda host v debatě navrhoval změnu práv pacientů. Kulturní relevance zůstává otevřená.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-11-02",
+            "locator": "Anotace, otázka k regionálním nemocnicím",
+            "quote": "Jaká má být role regionálních nemocnic ve zdravotnickém systému?",
+            "url": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jan-sila",
+      "name": "Jan Síla",
+      "description": "Poslanec za SPD a místopředseda sněmovního Výboru pro zdravotnictví.",
+      "portraitNote": {
+        "text": "Sněmovna zveřejňuje oficiální portrét. Oprávnění k jeho převzetí zatím chybí.",
+        "label": "Poslanecká sněmovna – oficiální profil s portrétem",
+        "url": "https://www.psp.cz/sqw/detail.sqw?id=6783&o=10"
+      },
+      "appearances": [
+        {
+          "date": "2026-11-02",
+          "show": "Kulatý stůl",
+          "topic": "Úhradová vyhláška, regionální nemocnice a platby za státní pojištěnce",
+          "url": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/ad8d34be-3496-359d-b0f7-40943b12f6ad",
+          "roleNote": "Rozhlas uvádí hosta jako jednoho ze členů sněmovního Výboru pro zdravotnictví a výslovně přiřazuje stranu. Funkce ve výboru je doložená Sněmovnou. Text debaty neuvádí mandát mluvit za výbor jako celek. Program ČRo Plus uvádí vydání v 18:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "Poslanecká sněmovna – mandát, klub a výbor",
+            "url": "https://www.psp.cz/sqw/detail.sqw?id=6783&o=10"
+          },
+          "institution": "spd",
+          "affiliationRole": "Strana uvedená při vystoupení",
+          "otherAffiliation": {
+            "institution": "vybor-pro-zdravotnictvi-poslanecke-snemovny",
+            "role": "Místopředseda výboru"
+          },
+          "economic": "Společná debata o úhradách hrazené péče a státních platbách patří na ekonomickou osu. Pro toto vystoupení platí schválený posudek strany SPD. Zveřejněný text připisuje hostovi účast v debatě, jeho individuální návrh k výdajům nebo přerozdělování nedokládá.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-11-02",
+            "locator": "Anotace a seznam stranicky označených hostů",
+            "quote": "navýšení plateb zdravotního pojištění za státní pojištěnce",
+            "url": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091"
+          },
+          "cultural": "Anotace otevírá organizaci regionální péče a její dopady na pacienty. Text podrobně nerozlišuje jednotlivé příspěvky a nedokládá, zda host v debatě navrhoval změnu práv pacientů. Kulturní relevance zůstává otevřená.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-11-02",
+            "locator": "Anotace, otázka k regionálním nemocnicím",
+            "quote": "Jaká má být role regionálních nemocnic ve zdravotnickém systému?",
+            "url": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "vybor-pro-zdravotnictvi-poslanecke-snemovny",
+      "name": "Výbor pro zdravotnictví Poslanecké sněmovny",
+      "kind": "Sněmovní výbor",
+      "description": "Výbor Poslanecké sněmovny projednává návrhy týkající se zdravotnictví a veřejného zdravotního pojištění.",
+      "about": "https://public.psp.cz/sqw/hp.sqw?k=3201",
+      "publication": "https://www.psp.cz/sqw/text/tiskt.sqw?ct=235&ct1=1&o=10",
+      "finding": "ČRo doložil účast čtyř členů výboru s uvedením jejich stran. Samotné členství neprokazuje, že vystupovali jménem celého výboru. Vlastní logo výboru s doloženým oprávněním k převzetí zatím chybí.",
+      "example": {
+        "date": "2026-11-02",
+        "show": "Kulatý stůl",
+        "topic": "Úhradová vyhláška, regionální nemocnice a platby za státní pojištěnce",
+        "url": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-09-04",
+          "reason": "Výbor jako garanční orgán doporučil Sněmovně schválit vládní návrh na změnu vyměřovacího základu u státních pojištěnců. Jde o stanovisko k jednomu mechanismu financování péče, podklad pro celkové ekonomické skóre výboru chybí.",
+          "document": "Usnesení výboru, sněmovní tisk 235/1",
+          "url": "https://www.psp.cz/sqw/text/tiskt.sqw?ct=235&ct1=1&o=10"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-02",
+          "reason": "Vysílání uvádí členy výboru podle stran. Text neuvádí usnesení výboru ani společné stanovisko ke změně osobních práv pacientů.",
+          "document": "ČRo – anotace Kulatého stolu a uvedení hostů",
+          "url": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091"
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091": {
+      "presenter": "Tomáš Pancíř",
+      "presenterSource": "https://www.irozhlas.cz/zpravy-domov/zive-co-znamena-uhradova-vyhlaska-na-pristi-rok-pro-pacienty-a-zdravotniky_2611021810_lhv",
+      "byline": [
+        "Tomáš Pancíř"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091",
+      "guests": [
+        "Jiří Mašek",
+        "Zdenka Němečková Crkvenjaš",
+        "Václav Pláteník",
+        "Jan Síla"
+      ],
+      "creditSource": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091"
+    }
+  },
+  "assessments": [
+    {
+      "id": "ano-economic-2025",
+      "subject": "ano",
+      "organization": "ANO",
+      "axis": "economic",
+      "score": -1,
+      "since": "2025-09-04",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 2,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "d49b4f8",
+      "reviewedAt": "2026-12-07",
+      "reason": "Program slibuje postupné snižování daní, obnovu daňových slev a snížení sazby daně z příjmů firem z 21 na 19 procent. Jde o omezené snížení celkového zdanění.",
+      "counterevidence": "Hnutí současně navrhuje posílit výběr daní a v listopadu 2026 jeho koaliční partner hájil mimořádnou daň z rafinerií. Jde o jednotlivé příjmové kroky; oficiální program přesto výslovně určuje celkový směr jako snižování daní. Vládní předloha o pojistném vedená ministrem zdravotnictví za ANO samostatně navrhla zvýšit platby za státní pojištěnce. Dokládá vyšší výdaj v jednom systému. Celkový pokles daní slíbený v programu tím není přehodnocen.",
+      "evidence": {
+        "author": "Hnutí ANO",
+        "date": "2025-09-04",
+        "locator": "Volební program 2025, s. 4, Finance a hospodaření státu — Snížíme daně",
+        "quote": "Místo zvyšování daní je budeme postupně snižovat, jako jsme to dělali vždy.",
+        "url": "https://www.anobudelip.cz/file/edee/ke-stazeni/volebni-program-2025.pdf#page=4"
+      },
+      "evidenceHash": "32f1935b7ce849ea8e20545faa2e179ce012585153d242308fa0a3466ab4e899",
+      "previousRevision": 1,
+      "correctionReason": "Doplněn sněmovní tisk 235 jako protidoklad k výdajové části. Návrh vyšších plateb do veřejného zdravotního pojištění nemění doložený daňový směr programu ANO.",
+      "correctionSource": "https://www.psp.cz/sqw/historie.sqw?o=10&t=235"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/ad8d34be-3496-359d-b0f7-40943b12f6ad",
+      "date": "2026-11-02",
+      "person": "Jiří Mašek",
+      "subject": "jiri-masek",
+      "capacity": "politician",
+      "organization": "ANO",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "ano-economic-2025",
+      "source": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091",
+      "quote": "navýšení plateb zdravotního pojištění za státní pojištěnce",
+      "reason": "Společná debata o úhradách hrazené péče a státních platbách patří na ekonomickou osu. Pro toto vystoupení platí schválený posudek strany ANO. Zveřejněný text připisuje hostovi účast v debatě, jeho individuální návrh k výdajům nebo přerozdělování nedokládá.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "d49b4f8",
+      "origin": "automated",
+      "creditMethod": "equal-share",
+      "participantCount": 4
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/ad8d34be-3496-359d-b0f7-40943b12f6ad",
+      "date": "2026-11-02",
+      "person": "Jiří Mašek",
+      "subject": "jiri-masek",
+      "capacity": "politician",
+      "organization": "ANO",
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091",
+      "quote": "Jaká má být role regionálních nemocnic ve zdravotnickém systému?",
+      "reason": "Anotace otevírá organizaci regionální péče a její dopady na pacienty. Text podrobně nerozlišuje jednotlivé příspěvky a nedokládá, zda host v debatě navrhoval změnu práv pacientů. Kulturní relevance zůstává otevřená.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "d49b4f8",
+      "origin": "automated",
+      "creditMethod": "equal-share",
+      "participantCount": 4
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/ad8d34be-3496-359d-b0f7-40943b12f6ad",
+      "date": "2026-11-02",
+      "person": "Zdenka Němečková Crkvenjaš",
+      "subject": "zdenka-nemeckova-crkvenjas",
+      "capacity": "politician",
+      "organization": "ODS",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "ods-economic-2026",
+      "source": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091",
+      "quote": "navýšení plateb zdravotního pojištění za státní pojištěnce",
+      "reason": "Společná debata o úhradách hrazené péče a státních platbách patří na ekonomickou osu. Pro toto vystoupení platí schválený posudek strany ODS. Zveřejněný text připisuje hostce účast v debatě, jeho individuální návrh k výdajům nebo přerozdělování nedokládá.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "d49b4f8",
+      "origin": "automated",
+      "creditMethod": "equal-share",
+      "participantCount": 4
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/ad8d34be-3496-359d-b0f7-40943b12f6ad",
+      "date": "2026-11-02",
+      "person": "Zdenka Němečková Crkvenjaš",
+      "subject": "zdenka-nemeckova-crkvenjas",
+      "capacity": "politician",
+      "organization": "ODS",
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091",
+      "quote": "Jaká má být role regionálních nemocnic ve zdravotnickém systému?",
+      "reason": "Anotace otevírá organizaci regionální péče a její dopady na pacienty. Text podrobně nerozlišuje jednotlivé příspěvky a nedokládá, zda hostka v debatě navrhovala změnu práv pacientů. Kulturní relevance zůstává otevřená.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "d49b4f8",
+      "origin": "automated",
+      "creditMethod": "equal-share",
+      "participantCount": 4
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/ad8d34be-3496-359d-b0f7-40943b12f6ad",
+      "date": "2026-11-02",
+      "person": "Václav Pláteník",
+      "subject": "vaclav-platenik",
+      "capacity": "politician",
+      "organization": "KDU-ČSL",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "kdu-csl-economic-2025",
+      "source": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091",
+      "quote": "navýšení plateb zdravotního pojištění za státní pojištěnce",
+      "reason": "Společná debata o úhradách hrazené péče a státních platbách patří na ekonomickou osu. Pro toto vystoupení platí schválený posudek strany KDU-ČSL. Zveřejněný text připisuje hostovi účast v debatě, jeho individuální návrh k výdajům nebo přerozdělování nedokládá.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "d49b4f8",
+      "origin": "automated",
+      "creditMethod": "equal-share",
+      "participantCount": 4
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/ad8d34be-3496-359d-b0f7-40943b12f6ad",
+      "date": "2026-11-02",
+      "person": "Václav Pláteník",
+      "subject": "vaclav-platenik",
+      "capacity": "politician",
+      "organization": "KDU-ČSL",
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091",
+      "quote": "Jaká má být role regionálních nemocnic ve zdravotnickém systému?",
+      "reason": "Anotace otevírá organizaci regionální péče a její dopady na pacienty. Text podrobně nerozlišuje jednotlivé příspěvky a nedokládá, zda host v debatě navrhoval změnu práv pacientů. Kulturní relevance zůstává otevřená.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "d49b4f8",
+      "origin": "automated",
+      "creditMethod": "equal-share",
+      "participantCount": 4
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/ad8d34be-3496-359d-b0f7-40943b12f6ad",
+      "date": "2026-11-02",
+      "person": "Jan Síla",
+      "subject": "jan-sila",
+      "capacity": "politician",
+      "organization": "SPD",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "spd-economic-2025",
+      "source": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091",
+      "quote": "navýšení plateb zdravotního pojištění za státní pojištěnce",
+      "reason": "Společná debata o úhradách hrazené péče a státních platbách patří na ekonomickou osu. Pro toto vystoupení platí schválený posudek strany SPD. Zveřejněný text připisuje hostovi účast v debatě, jeho individuální návrh k výdajům nebo přerozdělování nedokládá.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "d49b4f8",
+      "origin": "automated",
+      "creditMethod": "equal-share",
+      "participantCount": 4
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/ad8d34be-3496-359d-b0f7-40943b12f6ad",
+      "date": "2026-11-02",
+      "person": "Jan Síla",
+      "subject": "jan-sila",
+      "capacity": "politician",
+      "organization": "SPD",
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091",
+      "quote": "Jaká má být role regionálních nemocnic ve zdravotnickém systému?",
+      "reason": "Anotace otevírá organizaci regionální péče a její dopady na pacienty. Text podrobně nerozlišuje jednotlivé příspěvky a nedokládá, zda host v debatě navrhoval změnu práv pacientů. Kulturní relevance zůstává otevřená.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "d49b4f8",
+      "origin": "automated",
+      "creditMethod": "equal-share",
+      "participantCount": 4
+    }
+  ]
+}
