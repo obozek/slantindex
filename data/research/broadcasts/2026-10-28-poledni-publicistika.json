@@ -1,0 +1,33 @@
+[
+  {
+    "show": "Hlavní zprávy – rozhovory a komentáře",
+    "date": "2026-10-28",
+    "topic": "Izraelské volby, odchod poslance z ANO a parlamentní kultura první republiky",
+    "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka",
+    "creditSource": "https://radiozurnal.rozhlas.cz/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka-kultura-za-prvni-9653014",
+    "organizations": [],
+    "guestCredits": [
+      {
+        "name": "Jiří Schneider",
+        "capacity": "bezpečnostní expert"
+      },
+      {
+        "name": "Petr Jüptner",
+        "capacity": "politolog a ředitel Institutu politologických studií FSV UK"
+      },
+      {
+        "name": "Luboš Velek",
+        "capacity": "historik"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21322127,
+        "start": "2026-10-28T12:10:00+01:00",
+        "end": "2026-10-28T12:30:00+01:00",
+        "repeat": false,
+        "programmeQuote": "Události dne v rozhovorech s aktéry a komentátory"
+      }
+    ]
+  }
+]

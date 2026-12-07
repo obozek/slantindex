@@ -1,0 +1,313 @@
+{
+  "date": "2026-12-07",
+  "guestProfiles": [
+    {
+      "id": "jiri-schneider",
+      "name": "Jiří Schneider",
+      "description": "Bezpečnostní expert a bývalý český velvyslanec v Izraeli. V polední publicistice komentoval izraelské parlamentní volby.",
+      "appearances": [
+        {
+          "date": "2026-10-28",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Výsledky izraelských parlamentních voleb",
+          "url": "https://radiozurnal.rozhlas.cz/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka-kultura-za-prvni-9653014",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka",
+          "roleNote": "ČRo uvádí Jiřího Schneidera jako bezpečnostního experta. V tomto vydání nejmenuje zastupovanou organizaci. Program ČRo Plus uvádí polední blok ve 12:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "MZV – profesní životopis Jiřího Schneidera",
+            "url": "https://mzv.gov.cz/jnp/cz/udalosti_a_media/archiv_zprav/rok_2010/x2010_07_14_namestkem_ministra_se_stane_jiri_schneider.html"
+          },
+          "economic": "Anotace potvrzuje téma výsledků izraelských voleb. Bez doložených odpovědí nelze určit, zda Schneider rozebíral daně, veřejné výdaje nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc (Radiožurnál)",
+            "date": "2026-10-28",
+            "locator": "Úvodní otázka k izraelským volbám",
+            "quote": "Jak se rýsují výsledky parlamentních voleb v Izraeli?",
+            "url": "https://radiozurnal.rozhlas.cz/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka-kultura-za-prvni-9653014"
+          },
+          "cultural": "Anotace se ptá na výsledek voleb. Nedokládá, zda host v odpovědích řešil práva, rovnost nebo závazná společenská pravidla.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc (Radiožurnál)",
+            "date": "2026-10-28",
+            "locator": "Úvodní otázka k izraelským volbám",
+            "quote": "Jak se rýsují výsledky parlamentních voleb v Izraeli?",
+            "url": "https://radiozurnal.rozhlas.cz/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka-kultura-za-prvni-9653014"
+          }
+        }
+      ]
+    },
+    {
+      "id": "petr-juptner",
+      "name": "Petr Jüptner",
+      "description": "Politolog zabývající se komunální politikou a ředitel Institutu politologických studií FSV UK. V polední publicistice rozebíral odchod poslance Davida Pražáka z ANO.",
+      "portraitNote": {
+        "label": "IPS FSV UK – profesní profil Petra Jüptnera",
+        "url": "https://ips.fsv.cuni.cz/contacts/institute-members/61668292",
+        "text": "Profil institutu nabízí portrét bez doloženého oprávnění k převzetí."
+      },
+      "appearances": [
+        {
+          "date": "2026-10-28",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Odchod Davida Pražáka z ANO a jeho komunální souvislosti",
+          "url": "https://radiozurnal.rozhlas.cz/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka-kultura-za-prvni-9653014",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka",
+          "roleNote": "ČRo uvedl Petra Jüptnera jako ředitele institutu. V rozhovoru komentuje stranické a komunální dění jako politolog, bez doloženého vystoupení jménem pracoviště. Moderátor výslovně říká, že pozvaný Pražák do vysílání nereagoval. Program ČRo Plus uvádí polední blok ve 12:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "IPS FSV UK – ředitel a jeho výzkumné zaměření",
+            "url": "https://ips.fsv.cuni.cz/institut/struktura-institutu/reditel"
+          },
+          "economic": "Vladimír Kroc zmiňuje financování médií jako možný motiv Pražákova odchodu. Jüptner posuzuje věrohodnost vysvětlení a koaliční souvislosti. Odpovědi se nezabývají dopady návrhu na výdaje, daně ani přerozdělování.",
+          "economicEvidence": {
+            "author": "Petr Jüptner v rozhovoru Vladimíra Kroce a Čeňka Třečka (iROZHLAS)",
+            "date": "2026-10-28",
+            "locator": "Odpověď na otázku o změně financování veřejnoprávních médií",
+            "quote": "Je nepochybné, že pan Pražák musí určitě dodat nějaké věrohodné vysvětlení",
+            "url": "https://www.irozhlas.cz/zpravy-domov/odchod-poslance-prazak-z-ano-muze-vytvorit-nebezpecny-precedens-rika-politolog_2610281300_cen"
+          },
+          "cultural": "Jüptner popisuje disciplínu klubů, přechody mezi koalicí a opozicí a význam jednoho poslaneckého odchodu. Zveřejněné odpovědi nerozebírají změnu práv nebo závazných společenských pravidel.",
+          "culturalEvidence": {
+            "author": "Petr Jüptner v rozhovoru Vladimíra Kroce a Čeňka Třečka (iROZHLAS)",
+            "date": "2026-10-28",
+            "locator": "Odpověď k odchodům zastupitelů po volbách",
+            "quote": "bych spíše mluvil o slabší disciplíně těch zastupitelských klubů",
+            "url": "https://www.irozhlas.cz/zpravy-domov/odchod-poslance-prazak-z-ano-muze-vytvorit-nebezpecny-precedens-rika-politolog_2610281300_cen"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lubos-velek",
+      "name": "Luboš Velek",
+      "description": "Historik moderních politických dějin z Masarykova ústavu a Archivu AV ČR. V polední publicistice mluvil o parlamentní kultuře první republiky.",
+      "portraitNote": {
+        "label": "Masarykův ústav a Archiv AV ČR – profesní profil Luboše Velka",
+        "url": "https://mua.cas.cz/cs/lide/detail-velek-l",
+        "text": "Profesní profil dokládá totožnost. Oprávnění k převzetí portrétu zatím chybí."
+      },
+      "appearances": [
+        {
+          "date": "2026-10-28",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Parlamentní kultura za první republiky",
+          "url": "https://radiozurnal.rozhlas.cz/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka-kultura-za-prvni-9653014",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka",
+          "roleNote": "ČRo uvedl Luboše Velka jako historika. Profesní profil dokládá jeho práci v Masarykově ústavu a Archivu AV ČR. Vydání mu nepřisuzuje zastupování ústavu. Program ČRo Plus uvádí polední blok ve 12:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "Masarykův ústav a Archiv AV ČR – odborný profil Luboše Velka",
+            "url": "https://mua.cas.cz/cs/lide/detail-velek-l"
+          },
+          "economic": "V anotaci je doložené jen historické téma parlamentní kultury. Bez odpovědí nelze posoudit, zda Velek rozebíral také hospodářská pravidla, veřejné výdaje nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc (Radiožurnál)",
+            "date": "2026-10-28",
+            "locator": "Závěrečná otázka k parlamentní kultuře",
+            "quote": "A čím se vyznačovala parlamentní kultura za první republiky?",
+            "url": "https://radiozurnal.rozhlas.cz/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka-kultura-za-prvni-9653014"
+          },
+          "cultural": "Pojem parlamentní kultura potvrzuje zaměření rozhovoru. Anotace neukazuje, zda Velek rozebíral i konkrétní pravidla nebo práva, která do kulturní osy patří.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc (Radiožurnál)",
+            "date": "2026-10-28",
+            "locator": "Závěrečná otázka k parlamentní kultuře",
+            "quote": "A čím se vyznačovala parlamentní kultura za první republiky?",
+            "url": "https://radiozurnal.rozhlas.cz/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka-kultura-za-prvni-9653014"
+          }
+        }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "petr-juptner",
+      "institution": "institut-politologickych-studii-fsv-uk",
+      "role": "Ředitel uvedený ve vydání",
+      "checked": "2026-10-28",
+      "source": "https://radiozurnal.rozhlas.cz/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka-kultura-za-prvni-9653014",
+      "label": "ČRo – profesní uvedení ve vydání 28. října 2026"
+    }
+  ],
+  "institutions": [
+    {
+      "id": "institut-politologickych-studii-fsv-uk",
+      "name": "Institut politologických studií FSV UK",
+      "kind": "Akademické pracoviště",
+      "description": "Pracoviště Fakulty sociálních věd Univerzity Karlovy pro politologii, mezinárodní vztahy a bezpečnostní studia.",
+      "about": "https://ips.fsv.cuni.cz/institut/struktura-institutu",
+      "publication": "https://ips.fsv.cuni.cz/veda-vyzkum/vyzkumne-zamereni/vyzkumne-tymy-ips/vyzkumne-tymy-katedry-politologie",
+      "finding": "Petr Jüptner v polední publicistice vystoupil jako odborník na komunální politiku. ČRo uvedl jeho funkci ředitele. Rozhovor nedokládá stanovisko institutu.",
+      "example": {
+        "date": "2026-10-28",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Odchod Davida Pražáka z ANO a jeho komunální souvislosti",
+        "url": "https://radiozurnal.rozhlas.cz/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka-kultura-za-prvni-9653014"
+      },
+      "logoRules": "https://pr.cuni.cz/PR-75.html",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-10-28",
+          "reason": "Stránka institutu uvádí výzkum komunální politiky. Spojení s rozhovorem nedokládá návrh institutu k celkovým daním, výdajům nebo přerozdělování.",
+          "document": "IPS FSV UK – výzkumné týmy Katedry politologie",
+          "url": "https://ips.fsv.cuni.cz/veda-vyzkum/vyzkumne-zamereni/vyzkumne-tymy-ips/vyzkumne-tymy-katedry-politologie"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-10-28",
+          "reason": "Přehled institutu uvádí výzkum politických a ústavních systémů. Pro tuto účast nedokládá návrh institutu k rozšíření nebo omezení práv.",
+          "document": "IPS FSV UK – výzkumné týmy Katedry politologie",
+          "url": "https://ips.fsv.cuni.cz/veda-vyzkum/vyzkumne-zamereni/vyzkumne-tymy-ips/vyzkumne-tymy-katedry-politologie"
+        }
+      ]
+    }
+  ],
+  "images": {
+    "jiri-schneider": {
+      "source": "https://commons.wikimedia.org/wiki/File:Ji%C5%99%C3%AD-Schneider2013e.jpg",
+      "credit": "Ben Skála, Benfoto · 2013",
+      "license": "CC BY-SA 3.0",
+      "image": "/profily/jiri-schneider.jpg",
+      "original": true,
+      "retrievalSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Ji%C5%99%C3%AD-Schneider2013e.jpg/500px-Ji%C5%99%C3%AD-Schneider2013e.jpg",
+      "alt": "Jiří Schneider na archivní fotografii z roku 2013"
+    }
+  },
+  "credits": {
+    "https://radiozurnal.rozhlas.cz/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka-kultura-za-prvni-9653014": {
+      "presenter": "Vladimír Kroc",
+      "presenterSource": "https://radiozurnal.rozhlas.cz/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka-kultura-za-prvni-9653014",
+      "byline": [
+        "Vladimír Kroc"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka-kultura-za-prvni-9653014",
+      "guests": [
+        "Jiří Schneider",
+        "Petr Jüptner",
+        "Luboš Velek"
+      ],
+      "creditSource": "https://radiozurnal.rozhlas.cz/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka-kultura-za-prvni-9653014"
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka",
+      "date": "2026-10-28",
+      "person": "Jiří Schneider",
+      "subject": "jiri-schneider",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka-kultura-za-prvni-9653014",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka-kultura-za-prvni-9653014",
+      "quote": "Jak se rýsují výsledky parlamentních voleb v Izraeli?",
+      "reason": "Anotace potvrzuje téma výsledků izraelských voleb. Bez doložených odpovědí nelze určit, zda Schneider rozebíral daně, veřejné výdaje nebo přerozdělování.",
+      "author": "Vladimír Kroc (Radiožurnál)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "8e15d89",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka",
+      "date": "2026-10-28",
+      "person": "Jiří Schneider",
+      "subject": "jiri-schneider",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka-kultura-za-prvni-9653014",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka-kultura-za-prvni-9653014",
+      "quote": "Jak se rýsují výsledky parlamentních voleb v Izraeli?",
+      "reason": "Anotace se ptá na výsledek voleb. Nedokládá, zda host v odpovědích řešil práva, rovnost nebo závazná společenská pravidla.",
+      "author": "Vladimír Kroc (Radiožurnál)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "8e15d89",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka",
+      "date": "2026-10-28",
+      "person": "Petr Jüptner",
+      "subject": "petr-juptner",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka-kultura-za-prvni-9653014",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/odchod-poslance-prazak-z-ano-muze-vytvorit-nebezpecny-precedens-rika-politolog_2610281300_cen",
+      "quote": "Je nepochybné, že pan Pražák musí určitě dodat nějaké věrohodné vysvětlení",
+      "reason": "Vladimír Kroc zmiňuje financování médií jako možný motiv Pražákova odchodu. Jüptner posuzuje věrohodnost vysvětlení a koaliční souvislosti. Odpovědi se nezabývají dopady návrhu na výdaje, daně ani přerozdělování.",
+      "author": "Petr Jüptner v rozhovoru Vladimíra Kroce a Čeňka Třečka (iROZHLAS)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "8e15d89",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka",
+      "date": "2026-10-28",
+      "person": "Petr Jüptner",
+      "subject": "petr-juptner",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka-kultura-za-prvni-9653014",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/odchod-poslance-prazak-z-ano-muze-vytvorit-nebezpecny-precedens-rika-politolog_2610281300_cen",
+      "quote": "bych spíše mluvil o slabší disciplíně těch zastupitelských klubů",
+      "reason": "Jüptner popisuje disciplínu klubů, přechody mezi koalicí a opozicí a význam jednoho poslaneckého odchodu. Zveřejněné odpovědi nerozebírají změnu práv nebo závazných společenských pravidel.",
+      "author": "Petr Jüptner v rozhovoru Vladimíra Kroce a Čeňka Třečka (iROZHLAS)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "8e15d89",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka",
+      "date": "2026-10-28",
+      "person": "Luboš Velek",
+      "subject": "lubos-velek",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka-kultura-za-prvni-9653014",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka-kultura-za-prvni-9653014",
+      "quote": "A čím se vyznačovala parlamentní kultura za první republiky?",
+      "reason": "V anotaci je doložené jen historické téma parlamentní kultury. Bez odpovědí nelze posoudit, zda Velek rozebíral také hospodářská pravidla, veřejné výdaje nebo přerozdělování.",
+      "author": "Vladimír Kroc (Radiožurnál)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "8e15d89",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka",
+      "date": "2026-10-28",
+      "person": "Luboš Velek",
+      "subject": "lubos-velek",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka-kultura-za-prvni-9653014",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/izrael-po-volbach-poslanec-prazak-opustil-hnuti-ano-politicka-kultura-za-prvni-9653014",
+      "quote": "A čím se vyznačovala parlamentní kultura za první republiky?",
+      "reason": "Pojem parlamentní kultura potvrzuje zaměření rozhovoru. Anotace neukazuje, zda Velek rozebíral i konkrétní pravidla nebo práva, která do kulturní osy patří.",
+      "author": "Vladimír Kroc (Radiožurnál)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "8e15d89",
+      "origin": "automated"
+    }
+  ]
+}
