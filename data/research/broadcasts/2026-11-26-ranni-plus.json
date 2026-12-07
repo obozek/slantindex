@@ -1,0 +1,27 @@
+[
+  {
+    "show": "Ranní Plus",
+    "date": "2026-11-26",
+    "topic": "Výdaje, příjmy a záruky víceletého rozpočtu EU",
+    "source": "https://www.mujrozhlas.cz/ranni-plus/ekonom-k-evropskemu-rozpoctu-uz-drive-se-rozhodovalo-na-posledni-chvili-ale-obrana",
+    "creditSource": "https://plus.rozhlas.cz/ekonom-k-evropskemu-rozpoctu-uz-drive-se-rozhodovalo-na-posledni-chvili-ale-9659145",
+    "guestCredits": [
+      {
+        "name": "Petr Zahradník",
+        "capacity": "ekonom společnosti BeePartner a výzkumný pracovník GLOBSEC"
+      }
+    ],
+    "organizations": [],
+    "programmeCandidates": [
+      {
+        "id": 21383822,
+        "quote": "Jak úsporný bude příští sedmiletý rozpočet EU?"
+      },
+      {
+        "id": 21383827,
+        "quote": "V jakých kapitolách chystaného unijního rozpočtu je třeba přidat anebo ubrat"
+      }
+    ],
+    "slots": []
+  }
+]

@@ -348,7 +348,23 @@
       "show": "Hlavní zprávy – rozhovory a komentáře",
       "topic": "Dopady rozhodnutí ČNB o úrokových sazbách na hypotéky",
       "url": "https://radiozurnal.rozhlas.cz/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny-a-epidemie-eboly-v-9654627"
-    }
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-04-09",
+        "reason": "Zpráva z debaty připisuje Zahradníkovi návrh zlepšit propojení soukromých úspor s investicemi. Popis různých možností evropského rozpočtu nedokládá stanovisko GLOBSEC k celkové výši daní nebo přerozdělování.",
+        "document": "GLOBSEC – debata o evropské konkurenceschopnosti",
+        "url": "https://www.globsec.org/events/european-competitiveness-fund-eu-budget-2028-czechia"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-11-05",
+        "reason": "Anotace k hypotečním sazbám uvádí vazbu hosta na GLOBSEC. Nedokládá jeho vystoupení jménem organizace ani její návrh změny osobních práv.",
+        "document": "ČRo – anotace a role hosta",
+        "url": "https://radiozurnal.rozhlas.cz/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny-a-epidemie-eboly-v-9654627"
+      }
+    ]
   },
   {
     "id": "hospodarska-komora-cr",
@@ -425,7 +441,24 @@
       "show": "Hlavní zprávy – rozhovory a komentáře",
       "topic": "Možnosti očkování při epidemii eboly v Kongu",
       "url": "https://radiozurnal.rozhlas.cz/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny-a-epidemie-eboly-v-9654627"
-    }
+    },
+    "logoRules": "https://img.msf.org/C.aspx?VF=TermsAndConditionsv2_VForm&VP3=CMS3",
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-11-05",
+        "reason": "Anotace ČRo popisuje téma humanitární reakce v Kongu. Z ní ani ze zprávy organizace o kapacitách péče neplyne požadavek na zvýšení celkových daní, veřejných výdajů nebo přerozdělování.",
+        "document": "ČRo – anotace večerního vydání",
+        "url": "https://radiozurnal.rozhlas.cz/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny-a-epidemie-eboly-v-9654627"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-03-17",
+        "reason": "MSF podporuje šetrnější pravidla určování věku nezletilých žadatelů v Polsku. Jde o doložený postoj mezinárodní organizace k jednomu pravidlu v azylovém řízení.",
+        "document": "MSF – ochrana nezletilých v azylovém řízení",
+        "url": "https://www.msf.org/polish-legislators-must-drop-harmful-age-assessment-children"
+      }
+    ]
   },
   {
     "id": "masarykova-univerzita",

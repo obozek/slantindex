@@ -1,0 +1,296 @@
+{
+  "date": "2026-12-07",
+  "guestProfiles": [
+    {
+      "id": "petr-zahradnik",
+      "name": "Petr Zahradník",
+      "description": "Ekonom společnosti BeePartner a výzkumný pracovník GLOBSEC. Věnuje se hospodářské politice a rozpočtu Evropské unie.",
+      "portraitNote": {
+        "text": "Portrét Karolíny Němcové zveřejnil ČRo. Oprávnění k převzetí zatím chybí.",
+        "label": "ČRo – portrét a fotografický kredit",
+        "url": "https://plus.rozhlas.cz/ekonom-k-evropskemu-rozpoctu-uz-drive-se-rozhodovalo-na-posledni-chvili-ale-9659145"
+      },
+      "appearances": [
+        {
+          "date": "2026-11-26",
+          "show": "Ranní Plus",
+          "topic": "Výdaje, příjmy a záruky víceletého rozpočtu EU",
+          "url": "https://plus.rozhlas.cz/ekonom-k-evropskemu-rozpoctu-uz-drive-se-rozhodovalo-na-posledni-chvili-ale-9659145",
+          "archiveUrl": "https://www.mujrozhlas.cz/ranni-plus/ekonom-k-evropskemu-rozpoctu-uz-drive-se-rozhodovalo-na-posledni-chvili-ale-obrana",
+          "exactSlotUnknown": true,
+          "institution": "beepartner",
+          "affiliationRole": "Ekonom společnosti",
+          "otherAffiliation": {
+            "institution": "globsec",
+            "role": "Výzkumný pracovník"
+          },
+          "roleNote": "ČRo uvádí obě profesní vazby. Zahradník vysvětluje vyjednávání jako odborník a některé závěry výslovně formuluje jako vlastní úsudek. Stanoviska organizací nejsou doložená. Dva bloky programu zmiňují unijní rozpočet, žádný nejmenuje hosta.",
+          "professionalSource": {
+            "label": "GLOBSEC – odborná debata s Petrem Zahradníkem o rozpočtu EU",
+            "url": "https://www.globsec.org/events/european-competitiveness-fund-eu-budget-2028-czechia"
+          },
+          "economic": "Rozhovor se týká celkové výše výdajů EU, rozpočtových záruk a možných příjmů z technologické daně. Host popisuje vyjednávací varianty a podporuje použití záruk na pomoc Ukrajině. Označení návrhu za realistický a podpora konkrétní záruky nedokládají doporučení, zda celkové přerozdělování zvýšit, snížit nebo zachovat.",
+          "economicEvidence": {
+            "author": "Martina Mašková (ČRo)",
+            "date": "2026-11-26",
+            "locator": "Odpověď k návrhu rozpočtu Evropské komise",
+            "quote": "mně osobně realistický přišel",
+            "url": "https://plus.rozhlas.cz/ekonom-k-evropskemu-rozpoctu-uz-drive-se-rozhodovalo-na-posledni-chvili-ale-9659145"
+          },
+          "cultural": "Samostatně zveřejněný rozhovor rozebírá výdajové priority a příjmy EU, rozpočtové záruky a pomoc Ukrajině. Zmínky o obraně se týkají financování; rozhovor neřeší změny osobních práv nebo závazných společenských pravidel.",
+          "culturalEvidence": {
+            "author": "Martina Mašková (ČRo)",
+            "date": "2026-11-26",
+            "locator": "Otázka k návrhu snížení víceletého rozpočtu EU",
+            "quote": "Byl návrh snížit rozpočet o 10 procent od šéfa Evropské rady Antónia Costy realistický?",
+            "url": "https://plus.rozhlas.cz/ekonom-k-evropskemu-rozpoctu-uz-drive-se-rozhodovalo-na-posledni-chvili-ale-9659145"
+          }
+        },
+        {
+          "date": "2026-11-05",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Úrokové sazby ČNB a dopad na ceny hypoték",
+          "url": "https://radiozurnal.rozhlas.cz/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny-a-epidemie-eboly-v-9654627",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny",
+          "roleNote": "Anotace dokládá dvě profesní vazby. Zastupování BeePartner nebo GLOBSEC v tomto vydání doložené není. ČNB je předmětem otázek. Program ČRo Plus uvádí vydání v 18:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "BeePartner – profesní profil Petra Zahradníka",
+            "url": "https://beepartner.cz/lide/petr-zahradnik/"
+          },
+          "economic": "ČRo otevírá dopad měnové politiky na hypotéky. Bez zveřejněné odpovědi nelze určit, zda host mluvil i o daních, veřejných výdajích nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-11-05",
+            "locator": "Otázka k hypotékám a první host",
+            "quote": "Budou kvůli tomu dražší hypotéky?",
+            "url": "https://radiozurnal.rozhlas.cz/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny-a-epidemie-eboly-v-9654627"
+          },
+          "cultural": "Anotace neuvádí téma osobních práv ani znění odpovědi, podle níž by šlo rozhodnout o kulturní relevanci.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-11-05",
+            "locator": "Otázka k hypotékám a první host",
+            "quote": "Budou kvůli tomu dražší hypotéky?",
+            "url": "https://radiozurnal.rozhlas.cz/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny-a-epidemie-eboly-v-9654627"
+          },
+          "institution": "beepartner",
+          "affiliationRole": "Ekonom společnosti",
+          "otherAffiliation": {
+            "institution": "globsec",
+            "role": "Výzkumný pracovník"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jana-podolkova",
+      "name": "Jana Podolková",
+      "description": "Odborná poradkyně a školitelka v oblasti ochrany civilního letectví. Věnuje se také pohotovostnímu plánování.",
+      "portraitNote": {
+        "text": "Oprávnění k převzetí ověřeného portrétu zatím chybí.",
+        "label": "Profesní profil Jany Podolkové",
+        "url": "https://www.avsectraining.cz/o-nas/jana-podolkova/"
+      },
+      "appearances": [
+        {
+          "date": "2026-11-05",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Reakce na falešné hrozby v civilním letectví",
+          "url": "https://radiozurnal.rozhlas.cz/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny-a-epidemie-eboly-v-9654627",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny",
+          "roleNote": "ČRo uvádí Podolkovou jako odbornou poradkyni. Její profesní web dokládá působení v týmu AVSEC & Emergency Training. Anotace neuvádí, že byl tento tým ve vysílání zastoupen. Program ČRo Plus uvádí vydání v 18:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "AVSEC & Emergency Training – profesní profil Jany Podolkové",
+            "url": "https://www.avsectraining.cz/o-nas/jana-podolkova/"
+          },
+          "economic": "Doloženým tématem je bezpečnost leteckého provozu. Chybí odpověď hostky, která by vyjasnila případný přesah k veřejným výdajům nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-11-05",
+            "locator": "Otázka k letecké bezpečnosti a druhá hostka",
+            "quote": "Co mají způsobit falešné hrozby bombou v letadlech",
+            "url": "https://radiozurnal.rozhlas.cz/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny-a-epidemie-eboly-v-9654627"
+          },
+          "cultural": "Anotace neposkytuje stanovisko hostky k navrhovaným pravidlům ochrany osobních práv cestujících. Kulturní relevance zůstává otevřená.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-11-05",
+            "locator": "Otázka k letecké bezpečnosti a druhá hostka",
+            "quote": "Co mají způsobit falešné hrozby bombou v letadlech",
+            "url": "https://radiozurnal.rozhlas.cz/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny-a-epidemie-eboly-v-9654627"
+          }
+        }
+      ]
+    },
+    {
+      "id": "stanislav-havlicek",
+      "name": "Stanislav Havlíček",
+      "description": "Farmaceut a autor knih. S Lékaři bez hranic spolupracuje od roku 2016, kdy vyjel na první misi do Jižního Súdánu.",
+      "portraitNote": {
+        "text": "Lékaři bez hranic zveřejňují fotografii z mise. Oprávnění k převzetí zatím chybí.",
+        "label": "Lékaři bez hranic – fotografie a kredit",
+        "url": "https://www.lekari-bez-hranic.cz/mezinarodni-spolupracovnici/havlicek"
+      },
+      "appearances": [
+        {
+          "date": "2026-11-05",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Humanitární reakce na epidemii v Kongu",
+          "url": "https://radiozurnal.rozhlas.cz/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny-a-epidemie-eboly-v-9654627",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny",
+          "roleNote": "ČRo uvádí Havlíčka jako farmaceuta a spolupracovníka Lékařů bez hranic. Organizace potvrzuje jeho dřívější mise. Anotace neuvádí oficiální vyjádření organizace ani doslovnou odpověď hosta. Program ČRo Plus uvádí vydání v 18:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "Lékaři bez hranic – profesní profil a mise",
+            "url": "https://www.lekari-bez-hranic.cz/mezinarodni-spolupracovnici/havlicek"
+          },
+          "economic": "Otázka směřuje k reakcím na epidemii. Z anotace nelze zjistit, zda host mluvil také o veřejných rozpočtech nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-11-05",
+            "locator": "Třetí otázka anotace k situaci v Kongu a třetí host",
+            "quote": "současnou epidemii nemoci v Kongu",
+            "url": "https://radiozurnal.rozhlas.cz/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny-a-epidemie-eboly-v-9654627"
+          },
+          "cultural": "Anotace nedokládá stanovisko k osobní volbě nebo právním pravidlům. Posudek Lékařů bez hranic o ochraně nezletilých žadatelů o azyl patří organizaci a jeho přenos na tento vstup by vyžadoval odpovídající téma a doložené zastoupení.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová (ČRo)",
+            "date": "2026-11-05",
+            "locator": "Třetí otázka anotace k situaci v Kongu a třetí host",
+            "quote": "současnou epidemii nemoci v Kongu",
+            "url": "https://radiozurnal.rozhlas.cz/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny-a-epidemie-eboly-v-9654627"
+          },
+          "institution": "lekari-bez-hranic",
+          "affiliationRole": "Spolupracující farmaceut"
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "beepartner",
+      "name": "BeePartner",
+      "kind": "Poradenská společnost",
+      "description": "Česká poradenská společnost pomáhá s přípravou a financováním regionálních, investičních a inovačních projektů.",
+      "about": "https://beepartner.cz/",
+      "publication": "https://beepartner.cz/nase-projekty/",
+      "finding": "ČRo uvádí BeePartner jako pracoviště Petra Zahradníka. Zastupování společnosti při uvedených rozhovorech není doložené. Oprávnění k převzetí loga zatím chybí.",
+      "example": {
+        "date": "2026-11-05",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Úrokové sazby ČNB a dopad na ceny hypoték",
+        "url": "https://radiozurnal.rozhlas.cz/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny-a-epidemie-eboly-v-9654627"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-05",
+          "reason": "Doklad o účasti uvádí ekonomovo pracoviště. Ani informace BeePartner o financování konkrétních projektů nedokládají postoj firmy k celkovým daním nebo výdajům.",
+          "document": "ČRo – anotace a role hosta",
+          "url": "https://radiozurnal.rozhlas.cz/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny-a-epidemie-eboly-v-9654627"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-05",
+          "reason": "Anotace k hypotékám nepřináší stanovisko společnosti ke změně osobních práv nebo společenských pravidel.",
+          "document": "ČRo – anotace večerního vydání",
+          "url": "https://radiozurnal.rozhlas.cz/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny-a-epidemie-eboly-v-9654627"
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://radiozurnal.rozhlas.cz/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny-a-epidemie-eboly-v-9654627": {
+      "presenter": "Věra Štechrová",
+      "presenterSource": "https://radiozurnal.rozhlas.cz/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny-a-epidemie-eboly-v-9654627",
+      "byline": [
+        "Věra Štechrová"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny-a-epidemie-eboly-v-9654627",
+      "guests": [
+        "Petr Zahradník",
+        "Jana Podolková",
+        "Stanislav Havlíček"
+      ],
+      "creditSource": "https://radiozurnal.rozhlas.cz/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny-a-epidemie-eboly-v-9654627"
+    },
+    "https://plus.rozhlas.cz/ekonom-k-evropskemu-rozpoctu-uz-drive-se-rozhodovalo-na-posledni-chvili-ale-9659145": {
+      "byline": [
+        "Martina Mašková"
+      ],
+      "bylineSource": "https://www.mujrozhlas.cz/ranni-plus/ekonom-k-evropskemu-rozpoctu-uz-drive-se-rozhodovalo-na-posledni-chvili-ale-obrana",
+      "guests": [
+        "Petr Zahradník"
+      ],
+      "creditSource": "https://plus.rozhlas.cz/ekonom-k-evropskemu-rozpoctu-uz-drive-se-rozhodovalo-na-posledni-chvili-ale-9659145"
+    }
+  },
+  "assessments": [
+    {
+      "id": "lekari-bez-hranic-cultural-2026-03",
+      "subject": "lekari-bez-hranic",
+      "organization": "Lékaři bez hranic",
+      "axis": "cultural",
+      "score": 1,
+      "since": "2026-03-17",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "d9b35c3",
+      "reviewedAt": "2026-12-07",
+      "reason": "Mezinárodní organizace Lékaři bez hranic vyzývá polské zákonodárce, aby odmítli škodlivé metody určování věku a v návrhu zákona zajistili šetrné a komplexní posouzení věku. Požadavek vychází z doložené praxe a směřuje k posílení procesní ochrany nezletilých žadatelů v jedné oblasti, proto +1.",
+      "counterevidence": "Polský úřad pro cizince uvádí, že posouzení věku má respektovat důstojnost žadatele a využívat nejméně invazivní metody. MSF samotné posuzování věku neodmítá a prosazuje konkrétní ochranné podmínky, ne plošné rozšíření práv v dalších oblastech. Zpráva MSF o situaci v Polsku potvrzuje pokračující požadavek na ochranu žadatelů.",
+      "evidence": {
+        "author": "Médecins Sans Frontières (MSF)",
+        "date": "2026-03-17",
+        "locator": "Tisková zpráva, závěrečný odstavec k návrhu zákona",
+        "quote": "ensure that ethical, comprehensive, and holistic means of assessing a child’s age are included",
+        "url": "https://www.msf.org/polish-legislators-must-drop-harmful-age-assessment-children"
+      },
+      "evidenceHash": "bf83091dbce992914dc258d54b5ebf7a8aac7c0a519c7e1f2acf1cac5b04fbad"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/ranni-plus/ekonom-k-evropskemu-rozpoctu-uz-drive-se-rozhodovalo-na-posledni-chvili-ale-obrana",
+      "date": "2026-11-26",
+      "person": "Petr Zahradník",
+      "subject": "petr-zahradnik",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/ekonom-k-evropskemu-rozpoctu-uz-drive-se-rozhodovalo-na-posledni-chvili-ale-9659145",
+      "quote": "mně osobně realistický přišel",
+      "reason": "Rozhovor se týká celkové výše výdajů EU, rozpočtových záruk a možných příjmů z technologické daně. Host popisuje vyjednávací varianty a podporuje použití záruk na pomoc Ukrajině. Označení návrhu za realistický a podpora konkrétní záruky nedokládají doporučení, zda celkové přerozdělování zvýšit, snížit nebo zachovat.",
+      "author": "Martina Mašková (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "d9b35c3",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/ranni-plus/ekonom-k-evropskemu-rozpoctu-uz-drive-se-rozhodovalo-na-posledni-chvili-ale-obrana",
+      "date": "2026-11-26",
+      "person": "Petr Zahradník",
+      "subject": "petr-zahradnik",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/ekonom-k-evropskemu-rozpoctu-uz-drive-se-rozhodovalo-na-posledni-chvili-ale-9659145",
+      "quote": "Byl návrh snížit rozpočet o 10 procent od šéfa Evropské rady Antónia Costy realistický?",
+      "reason": "Samostatně zveřejněný rozhovor rozebírá výdajové priority a příjmy EU, rozpočtové záruky a pomoc Ukrajině. Zmínky o obraně se týkají financování; rozhovor neřeší změny osobních práv nebo závazných společenských pravidel.",
+      "author": "Martina Mašková (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "d9b35c3",
+      "origin": "automated"
+    }
+  ]
+}
