@@ -1,0 +1,295 @@
+{
+  "date": "2026-12-07",
+  "guestProfiles": [
+    {
+      "id": "pavel-macko",
+      "name": "Pavel Macko",
+      "description": "Slovenský generálporučík v záloze a bývalý zástupce Slovenska ve strukturách NATO. Pro Český rozhlas komentuje otázky mezinárodní bezpečnosti.",
+      "appearances": [
+        {
+          "date": "2026-10-30",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Riziko zadržení civilistů evakuovaných z okupovaných Olešek",
+          "url": "https://radiozurnal.rozhlas.cz/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek-akvizice-site-9653521",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek",
+          "roleNote": "ČRo uvádí Macka jako generálporučíka v záloze a bývalého slovenského zástupce v NATO. Bývalá funkce dokládá jeho odbornost. Pověření vystupovat v tomto vydání jménem NATO nebo slovenských ozbrojených sil doložené není. Program ČRo Plus uvádí termín v 18:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "iROZHLAS – profesní role Pavla Macka v únoru 2026",
+            "url": "https://www.irozhlas.cz/zpravy-svet/macko-evropa-nechce-byt-nezodpovedny-mladsi-bratr-usa-proto-mluvi-o-vlastnim_2602141825_elev"
+          },
+          "economic": "Anotace vymezuje téma evakuace a možného zadržení. Znění Mackovy odpovědi chybí a nelze určit, zda hovořil i o veřejných výdajích nebo financování pomoci.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-10-30",
+            "locator": "Otázka k evakuaci z Olešek",
+            "quote": "Hrozí Ukrajincům evakuovaným z okupovaných Olešek zadržení v Rusku?",
+            "url": "https://radiozurnal.rozhlas.cz/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek-akvizice-site-9653521"
+          },
+          "cultural": "Otázka výslovně míří na riziko zadržení civilistů, tedy omezení osobní svobody. Téma je kulturně relevantní. Anotace neuvádí Mackovu odpověď ani jeho případný návrh změny pravidel.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-10-30",
+            "locator": "Otázka k evakuaci z Olešek",
+            "quote": "Hrozí Ukrajincům evakuovaným z okupovaných Olešek zadržení v Rusku?",
+            "url": "https://radiozurnal.rozhlas.cz/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek-akvizice-site-9653521"
+          }
+        }
+      ]
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "boris-stastny",
+      "appearances": [
+        {
+          "date": "2026-10-30",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Vstup ruských sportovkyň do Česka po verdiktu arbitráže",
+          "url": "https://radiozurnal.rozhlas.cz/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek-akvizice-site-9653521",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek",
+          "roleNote": "ČRo uvedl Šťastného jako ministra pro sport a předsedu poslaneckého klubu Motoristů sobě. V odpovědích popisuje vlastní protest a kroky v ministerské funkci, víza označuje za věc jiných ministrů. Program ČRo Plus uvádí termín v 18:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "Poslanecká sněmovna – klub Motoristé sobě a jeho předseda",
+            "url": "https://www.psp.cz/sqw/snem.sqw?id=1749&l=cz"
+          },
+          "economic": "Zveřejněné odpovědi se týkají sportovní arbitráže, reprezentačních symbolů, vstupu do ČR a možného bojkotu. Hrozba sankcí pro český hokej je možným důsledkem sporu pro hokejový svaz, bez návrhu změnit daně, veřejné výdaje nebo přerozdělování. Příspěvek je na ekonomické ose mimo rozsah.",
+          "economicEvidence": {
+            "author": "Boris Šťastný v rozhovoru Tomáše Pancíře a jho (iROZHLAS)",
+            "date": "2026-10-30",
+            "locator": "Odpověď k účasti reprezentací",
+            "quote": "aby svazy zvážily možnost jejich vystoupení bez vlajky",
+            "url": "https://www.irozhlas.cz/zpravy-svet/stastny-k-navratu-ruskych-hokejistu-verim-ze-se-podari-zvratit-posledni-moznosti_2610302240_jho"
+          },
+          "cultural": "Příspěvek řeší přístup konkrétní skupiny sportovkyň do Česka a možnost účastnit se soutěže. Zvažované omezení vstupu je kulturně relevantní. Na účast ministra a předsedy poslaneckého klubu se použije platné schválené kulturní skóre Motoristů sobě −1. Skóre vychází ze stranického stanoviska k pravidlům právní identity a není číselným hodnocením Šťastného výroku o vízech.",
+          "culturalEvidence": {
+            "author": "Boris Šťastný v rozhovoru Tomáše Pancíře a jho (iROZHLAS)",
+            "date": "2026-10-30",
+            "locator": "Odpověď v oddílu Víza jako poslední možnost",
+            "quote": "Pak přichází na řadu i otázka vízové politiky",
+            "url": "https://www.irozhlas.cz/zpravy-svet/stastny-k-navratu-ruskych-hokejistu-verim-ze-se-podari-zvratit-posledni-moznosti_2610302240_jho"
+          },
+          "institution": "motoriste-sobe",
+          "affiliationRole": "Ministr pro sport, prevenci a zdraví a předseda poslaneckého klubu Motoristů sobě"
+        }
+      ]
+    },
+    {
+      "id": "tomas-maier",
+      "appearances": [
+        {
+          "date": "2026-10-30",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Dopady plánovaného převzetí prodejen Tesco společností Ahold",
+          "url": "https://radiozurnal.rozhlas.cz/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek-akvizice-site-9653521",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek",
+          "roleNote": "ČRo uvedl Maiera jako odborníka z Provozně ekonomické fakulty ČZU. Dobový text fakulty dokládá jeho odbornou činnost. Anotace nedokládá pověření mluvit jménem fakulty ani univerzity. Program ČRo Plus uvádí termín v 18:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "Provozně ekonomická fakulta ČZU – zpráva k odborné konferenci se zapojením Tomáše Maiera",
+            "url": "https://www.pef.czu.cz/en/r-9394-about-faculty/r-11233-news/ap-xxxv-ohlednuti-1.html"
+          },
+          "economic": "Anotace dokládá otázku k dopadům akvizice na zákazníky. Samotné spojení soukromých řetězců nevypovídá o celkových daních, veřejných výdajích ani přerozdělování. Bez znění odpovědi zůstává relevance otevřená.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-10-30",
+            "locator": "Otázka k plánovanému převzetí prodejen Tesco",
+            "quote": "co pro zákazníky znamená, že obchody Tesco koupí společnost Ahold",
+            "url": "https://radiozurnal.rozhlas.cz/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek-akvizice-site-9653521"
+          },
+          "cultural": "Otázka se týká dopadů akvizice na zákazníky. Z textu nelze určit, zda Maier mluvil i o změně jejich zákonných práv. Relevance zůstává otevřená.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-10-30",
+            "locator": "Otázka k plánovanému převzetí prodejen Tesco",
+            "quote": "co pro zákazníky znamená, že obchody Tesco koupí společnost Ahold",
+            "url": "https://radiozurnal.rozhlas.cz/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek-akvizice-site-9653521"
+          },
+          "institution": "provozne-ekonomicka-fakulta-czu",
+          "affiliationRole": "Agrární ekonom a pedagog Provozně ekonomické fakulty ČZU"
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "provozne-ekonomicka-fakulta-czu",
+      "name": "Provozně ekonomická fakulta ČZU",
+      "kind": "Fakulta veřejné vysoké školy",
+      "description": "Fakulta České zemědělské univerzity v Praze se zaměřuje na výuku a výzkum ekonomiky, řízení a informatiky.",
+      "about": "https://www.pef.czu.cz/",
+      "publication": "https://www.pef.czu.cz/en/r-9394-about-faculty/r-11233-news/ap-xxxv-ohlednuti-1.html",
+      "finding": "Na konferenci Agrární perspektivy v září 2026 moderoval Tomáš Maier panel o hospodaření zemědělských podniků, dotacích a technologiích. ČRo jej o měsíc později uvedl jako odborníka z fakulty.",
+      "example": {
+        "date": "2026-10-30",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Dopady plánovaného převzetí prodejen Tesco společností Ahold",
+        "url": "https://radiozurnal.rozhlas.cz/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek-akvizice-site-9653521"
+      },
+      "logoRules": "https://www.pef.czu.cz/cs/r-7006-o-fakulte/r-7018-pr-a-media/r-8568-graficky-manual-a-loga/graficky-manual-a-loga.html",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-09-30",
+          "reason": "Fakulta uspořádala diskusi o hospodaření podniků a dotačních politikách. Zpráva popisuje různá hlediska diskutujících. Nedokládá společný návrh fakulty na změnu daní, veřejných výdajů nebo přerozdělování.",
+          "document": "PEF ČZU – zpráva z konference Agrární perspektivy",
+          "url": "https://www.pef.czu.cz/en/r-9394-about-faculty/r-11233-news/ap-xxxv-ohlednuti-1.html"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-10-30",
+          "reason": "Etický kodex ČZU platí i na fakultě a ukládá respektovat akademické svobody. Jde o vnitřní pravidla univerzity. Nedokládají návrh fakulty na změnu rozsahu práv nebo osobní svobody ve veřejné politice.",
+          "document": "ČZU – etický kodex zveřejněný fakultou, čl. 2",
+          "url": "https://www.pef.czu.cz/dl/46925?lang=cs#page=2"
+        }
+      ]
+    }
+  ],
+  "images": {
+    "pavel-macko": {
+      "source": "https://commons.wikimedia.org/wiki/File:Pavel_Macko.jpg",
+      "credit": "Sgt. Juana M. Nesbitt, U.S. Army (2015, výřez)",
+      "license": "Public domain",
+      "image": "/profily/pavel-macko.webp",
+      "original": false,
+      "retrievalSource": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Pavel_Macko.jpg",
+      "alt": "Pavel Macko v roce 2015"
+    }
+  },
+  "credits": {
+    "https://radiozurnal.rozhlas.cz/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek-akvizice-site-9653521": {
+      "presenter": "Tomáš Pancíř",
+      "presenterSource": "https://radiozurnal.rozhlas.cz/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek-akvizice-site-9653521",
+      "byline": [
+        "Tomáš Pancíř"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek-akvizice-site-9653521",
+      "guests": [
+        "Boris Šťastný",
+        "Pavel Macko",
+        "Tomáš Maier"
+      ],
+      "creditSource": "https://radiozurnal.rozhlas.cz/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek-akvizice-site-9653521"
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek",
+      "date": "2026-10-30",
+      "person": "Boris Šťastný",
+      "subject": "boris-stastny",
+      "capacity": "politician",
+      "organization": "Motoristé sobě",
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek-akvizice-site-9653521",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-svet/stastny-k-navratu-ruskych-hokejistu-verim-ze-se-podari-zvratit-posledni-moznosti_2610302240_jho",
+      "quote": "aby svazy zvážily možnost jejich vystoupení bez vlajky",
+      "reason": "Zveřejněné odpovědi se týkají sportovní arbitráže, reprezentačních symbolů, vstupu do ČR a možného bojkotu. Hrozba sankcí pro český hokej je možným důsledkem sporu pro hokejový svaz, bez návrhu změnit daně, veřejné výdaje nebo přerozdělování. Příspěvek je na ekonomické ose mimo rozsah.",
+      "author": "Boris Šťastný v rozhovoru Tomáše Pancíře a jho (iROZHLAS)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "b07fc6f",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek",
+      "date": "2026-10-30",
+      "person": "Boris Šťastný",
+      "subject": "boris-stastny",
+      "capacity": "politician",
+      "organization": "Motoristé sobě",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "motoriste-sobe-cultural-2025",
+      "source": "https://radiozurnal.rozhlas.cz/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek-akvizice-site-9653521",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-svet/stastny-k-navratu-ruskych-hokejistu-verim-ze-se-podari-zvratit-posledni-moznosti_2610302240_jho",
+      "quote": "Pak přichází na řadu i otázka vízové politiky",
+      "reason": "Příspěvek řeší přístup konkrétní skupiny sportovkyň do Česka a možnost účastnit se soutěže. Zvažované omezení vstupu je kulturně relevantní. Na účast ministra a předsedy poslaneckého klubu se použije platné schválené kulturní skóre Motoristů sobě −1. Skóre vychází ze stranického stanoviska k pravidlům právní identity a není číselným hodnocením Šťastného výroku o vízech.",
+      "author": "Boris Šťastný v rozhovoru Tomáše Pancíře a jho (iROZHLAS)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "b07fc6f",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek",
+      "date": "2026-10-30",
+      "person": "Pavel Macko",
+      "subject": "pavel-macko",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek-akvizice-site-9653521",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek-akvizice-site-9653521",
+      "quote": "Hrozí Ukrajincům evakuovaným z okupovaných Olešek zadržení v Rusku?",
+      "reason": "Anotace vymezuje téma evakuace a možného zadržení. Znění Mackovy odpovědi chybí a nelze určit, zda hovořil i o veřejných výdajích nebo financování pomoci.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "b07fc6f",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek",
+      "date": "2026-10-30",
+      "person": "Pavel Macko",
+      "subject": "pavel-macko",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek-akvizice-site-9653521",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek-akvizice-site-9653521",
+      "quote": "Hrozí Ukrajincům evakuovaným z okupovaných Olešek zadržení v Rusku?",
+      "reason": "Otázka výslovně míří na riziko zadržení civilistů, tedy omezení osobní svobody. Téma je kulturně relevantní. Anotace neuvádí Mackovu odpověď ani jeho případný návrh změny pravidel.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "b07fc6f",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek",
+      "date": "2026-10-30",
+      "person": "Tomáš Maier",
+      "subject": "tomas-maier",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek-akvizice-site-9653521",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek-akvizice-site-9653521",
+      "quote": "co pro zákazníky znamená, že obchody Tesco koupí společnost Ahold",
+      "reason": "Anotace dokládá otázku k dopadům akvizice na zákazníky. Samotné spojení soukromých řetězců nevypovídá o celkových daních, veřejných výdajích ani přerozdělování. Bez znění odpovědi zůstává relevance otevřená.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "b07fc6f",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek",
+      "date": "2026-10-30",
+      "person": "Tomáš Maier",
+      "subject": "tomas-maier",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek-akvizice-site-9653521",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/ucast-rusu-na-hokejovych-akcich-evakuace-z-ukrajinskych-olesek-akvizice-site-9653521",
+      "quote": "co pro zákazníky znamená, že obchody Tesco koupí společnost Ahold",
+      "reason": "Otázka se týká dopadů akvizice na zákazníky. Z textu nelze určit, zda Maier mluvil i o změně jejich zákonných práv. Relevance zůstává otevřená.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "b07fc6f",
+      "origin": "automated"
+    }
+  ]
+}
