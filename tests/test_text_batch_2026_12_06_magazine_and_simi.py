@@ -17,6 +17,20 @@ class DecemberMagazineAndSimiTest(unittest.TestCase):
         self.assertTrue(book["source"].endswith("9659017/5"))
         self.assertEqual(book["listedGuestCount"], 0)
         self.assertTrue(all(ep["organizations"] == [] for ep in (magazine, debate, book)))
+        decisions = data["textReviews"]["decisions"]
+        self.assertFalse(any(row["recording"] == magazine["source"] for row in decisions))
+        exclusions = [row for row in decisions if row["recording"] == debate["source"]]
+        self.assertCountEqual(
+            [(row["person"], row["axis"]) for row in exclusions],
+            [(guest, axis) for guest in ("Ráchel Bícová", "Josef Prokeš")
+             for axis in ("economic", "cultural")],
+        )
+        for row in exclusions:
+            self.assertEqual((row["status"], row["assessment"], row["slots"]), ("excluded", None, []))
+            self.assertEqual(row["scopeSource"], debate["source"])
+            correction, = row["corrections"]
+            self.assertEqual((correction["fromStatus"], correction["toStatus"]), ("awaiting", "excluded"))
+            self.assertEqual(correction["source"], debate["source"])
 
     def test_simi_insufficient_assessment_has_an_auditable_appearance_revision(self):
         data = edition("observed", end=date(2026, 12, 6))
