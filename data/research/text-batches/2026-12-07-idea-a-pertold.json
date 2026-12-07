@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-07",
+  "guestProfiles": [
+    {
+      "id": "filip-pertold",
+      "name": "Filip Pertold",
+      "description": "Ekonom a zástupce výkonného ředitele think-tanku IDEA při CERGE-EI. Zabývá se trhem práce a důchodovým spořením.",
+      "portraitNote": {
+        "text": "Institucionální profil obsahuje portrét. Oprávnění k převzetí zatím chybí.",
+        "url": "https://idea.cerge-ei.cz/index.php?Itemid=122&catid=10&id=10&option=com_contact&view=contact",
+        "label": "IDEA – profesní profil a portrét"
+      },
+      "appearances": [
+        {
+          "date": "2026-11-06",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Připravovaná změna pravidel penzijního spoření",
+          "url": "https://radiozurnal.rozhlas.cz/vypadek-elektriny-v-praze-zmena-pravidel-penzijniho-sporeni-nedostatek-9654811",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/vypadek-elektriny-v-praze-zmena-pravidel-penzijniho-sporeni",
+          "institution": "idea",
+          "affiliationRole": "Ekonom z",
+          "roleNote": "ČRo Pertolda uvádí jako ekonoma z IDEA a hosta polední publicistiky Tomáše Pancíře, který je i autorem anotace. Program ČRo Plus uvádí polední vydání v 12:10 bez označení reprízy. Text dokládá Pertoldovo pracoviště. Zastupování IDEA při tomto vystoupení a opakované vysílání tohoto vydání zatím doložené nejsou.",
+          "professionalSource": {
+            "label": "IDEA – profesní profil",
+            "url": "https://idea.cerge-ei.cz/index.php?Itemid=122&catid=10&id=10&option=com_contact&view=contact"
+          },
+          "economic": "Vstup se týká změny třetího penzijního pilíře. Anotace neuvádí Pertoldovu odpověď ani směr případné změny státní podpory. Společný daňový návrh IDEA je samostatný doklad k instituci.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-11-06",
+            "locator": "Anotace polední publicistiky a seznam hostů",
+            "quote": "Jaký přínos mají mít úpravy v systému penzijního spoření",
+            "url": "https://radiozurnal.rozhlas.cz/vypadek-elektriny-v-praze-zmena-pravidel-penzijniho-sporeni-nedostatek-9654811"
+          },
+          "cultural": "Anotace otevírá otázku penzijních pravidel. Nedokládá, zda host v tomto vydání mluvil o změně osobní volby nebo individuálních práv v systému spoření.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-11-06",
+            "locator": "Anotace polední publicistiky a seznam hostů",
+            "quote": "Jaký přínos mají mít úpravy v systému penzijního spoření",
+            "url": "https://radiozurnal.rozhlas.cz/vypadek-elektriny-v-praze-zmena-pravidel-penzijniho-sporeni-nedostatek-9654811"
+          }
+        }
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "id": "idea-economic-2025",
+      "subject": "idea",
+      "organization": "Institut pro demokracii a ekonomickou analýzu (IDEA)",
+      "axis": "economic",
+      "score": 1,
+      "since": "2025-09-11",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "9111856",
+      "reviewedAt": "2026-12-07",
+      "reason": "IDEA je spoluvydavatelem návrhu Chytřejší daně. Hlavní varianta snižuje zdanění nízkopříjmové práce a zvyšuje celkový výběr do veřejných rozpočtů o modelovaných 73 mld. Kč vůči systému v roce 2024, přibližně o 1 % HDP. Metodika takový omezený růst řadí na ekonomické ose k +1.",
+      "counterevidence": "Studie modeluje také fiskálně neutrální a výrazně pro-rozpočtovou alternativu v oddílu 1.6.1. Skóre se vztahuje k vyvážené hlavní variantě společného návrhu. Samostatná listopadová analýza IDEA ukazuje nízkou návratnost plošné dotace elektřiny a její závěr o jedné dotaci hlavní daňový návrh nenahrazuje.",
+      "evidence": {
+        "author": "PAQ Research, Centrum veřejných financí a IDEA při CERGE-EI",
+        "date": "2025-09-11",
+        "locator": "Chytřejší daně, s. 50, oddíl 1.5.4",
+        "quote": "o 73 mld. Kč navíc vůči roku 2024",
+        "url": "https://chytrejsidane.cz/Studie_Chytrejsi_dane.pdf#page=51"
+      },
+      "evidenceHash": "b9d0a983bcaece23f9df59427d23f0edaa7a3918e588336ea728799878f311ea"
+    }
+  ]
+}
