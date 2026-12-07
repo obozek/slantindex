@@ -1,0 +1,395 @@
+{
+  "date": "2026-12-07",
+  "guestProfiles": [
+    {
+      "id": "ondrej-aust",
+      "name": "Ondřej Aust",
+      "description": "Novinář a šéfredaktor Médiáře. Píše o českých médiích, jejich financování a mediální politice.",
+      "portraitNote": {
+        "label": "Médiář – fotografie Martina Kabáta",
+        "url": "https://www.mediar.cz/mediar-ziskava-strategickeho-partnera-a-investora/",
+        "text": "Médiář u snímku uvádí autora Martina Kabáta. Oprávnění k převzetí zatím chybí."
+      },
+      "appearances": [
+        {
+          "date": "2026-10-30",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Debata o financování médií po jednání sněmovního výboru",
+          "url": "https://radiozurnal.rozhlas.cz/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli-hackersky-utok-na-9653448",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli",
+          "roleNote": "ČRo uvedl Austa jako mediálního experta a šéfredaktora Médiáře. Pracovní role je doložená. Anotace nedokládá, že předkládal stanovisko redakce. Program ČRo Plus uvádí termín ve 12:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "Médiář – dobový článek a autorské uvedení",
+            "url": "https://www.mediar.cz/hrozi-vyssi-zavislost-ct-a-rozhlasu-na-statu-pripousti-samotny-klempiruv-navrh/"
+          },
+          "economic": "Anotace potvrzuje téma změny financování médií veřejné služby po jednání sněmovního výboru. Příspěvek je ekonomicky relevantní vzhledem k projednávanému přesunu financování do státního rozpočtu. Znění odpovědi chybí a Austův článek ze stejného období popisuje dopady vládní předlohy. Z těchto dokladů nelze určit, jakou změnu sám podporuje.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-10-30",
+            "locator": "Anotace: otázka po schůzi výboru",
+            "quote": "debata o financování veřejnoprávních médií",
+            "url": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli"
+          },
+          "cultural": "Anotace potvrzuje debatu o financování. V samostatném článku z 24. října se Aust věnuje rizikům pro redakční nezávislost. Bez jeho odpovědi z pořadu zůstává otevřené, zda se v tomto vydání věnoval také právním zárukám nezávislosti médií.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-10-30",
+            "locator": "Anotace: otázka po schůzi výboru",
+            "quote": "debata o financování veřejnoprávních médií",
+            "url": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli"
+          },
+          "institution": "mediar",
+          "affiliationRole": "Šéfredaktor Médiáře"
+        }
+      ]
+    },
+    {
+      "id": "eva-taterova",
+      "name": "Eva Taterová",
+      "description": "Badatelka v Ústavu pro soudobé dějiny AV ČR. Zabývá se moderními dějinami Blízkého východu a vztahy Československa a Izraele.",
+      "portraitNote": {
+        "label": "ÚSD AV ČR – označený profesní portrét",
+        "url": "https://www.usd.cas.cz/vyzkumni-pracovnici/taterova-eva/",
+        "text": "Ústav zveřejňuje označený portrét. Oprávnění k převzetí zatím chybí."
+      },
+      "appearances": [
+        {
+          "date": "2026-10-30",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Povolební vyjednávání o sestavení izraelské vlády",
+          "url": "https://radiozurnal.rozhlas.cz/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli-hackersky-utok-na-9653448",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli",
+          "roleNote": "ČRo uvedl Taterovou jako odbornici z Ústavu pro soudobé dějiny AV ČR. Ústav ji od června 2024 uvádí jako vedoucí oddělení Politika, instituce, moc. Vystoupení jménem ústavu anotace nedokládá. Program ČRo Plus uvádí termín ve 12:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "ÚSD AV ČR – profesní profil a časová platnost funkce",
+            "url": "https://www.usd.cas.cz/vyzkumni-pracovnici/taterova-eva/"
+          },
+          "economic": "Anotace uvádí povolební jednání o sestavení vlády. Ze zveřejněného textu nelze určit, zda odpověď zahrnovala návrhy na změnu daní, veřejných výdajů nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-10-30",
+            "locator": "Anotace: otázka po izraelských volbách",
+            "quote": "Co v Izraeli komplikuje vznik vlády",
+            "url": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli"
+          },
+          "cultural": "Anotace uvádí překážky při sestavování izraelské vlády. Znění odpovědi chybí, takže zůstává otevřené, zda Taterová komentovala také návrh změnit zákonná práva nebo rozsah osobní volby.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-10-30",
+            "locator": "Anotace: otázka po izraelských volbách",
+            "quote": "Co v Izraeli komplikuje vznik vlády",
+            "url": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli"
+          },
+          "institution": "ustav-pro-soudobe-dejiny-av-cr",
+          "affiliationRole": "Vedoucí oddělení Politika, instituce, moc"
+        }
+      ]
+    },
+    {
+      "id": "matej-vilem-zak",
+      "name": "Matěj Vilém Žák",
+      "description": "Generální ředitel české společnosti Trezor, která vyvíjí hardwarové peněženky pro kryptoměny. Trezor ho ve svých materiálech uvádí jako Matěje Žáka.",
+      "portraitNote": {
+        "label": "Trezor – označený portrét ředitele",
+        "url": "https://trezor.visualbook.pro/trezor/speakers",
+        "text": "Firemní materiály obsahují fotografii ke stažení. Rozsah oprávnění k převzetí pro SlantIndex zůstává neověřený."
+      },
+      "appearances": [
+        {
+          "date": "2026-10-30",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Vrácení prostředků klientům burzy Binance",
+          "url": "https://radiozurnal.rozhlas.cz/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli-hackersky-utok-na-9653448",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli",
+          "roleNote": "ČRo uvedl Matěje Viléma Žáka jako ředitele Trezoru. Firma uvádí nástup do této funkce na začátku roku 2023. Binance je v anotaci předmětem otázky. Stanovisko Trezoru k navrhované regulaci z anotace neplyne. Program ČRo Plus uvádí termín ve 12:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "Trezor – profil ředitele a počátek funkce",
+            "url": "https://trezor.visualbook.pro/trezor/speakers"
+          },
+          "economic": "Anotace se ptá na vrácení prostředků klientům soukromé burzy Binance. Znění Žákovy odpovědi chybí a nelze určit, zda se zabývala i rolí veřejných peněz nebo přerozdělováním.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-10-30",
+            "locator": "Anotace: otázka k náhradě klientům kryptoburzy",
+            "quote": "získají klienti největší světové kryptoburzy zasažené hackerským útokem zpět svoje investice?",
+            "url": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli"
+          },
+          "cultural": "Otázka k vrácení prostředků dokládá téma pořadu. Z anotace nelze určit, zda Žák navrhoval změnu zákonných práv klientů, ochrany soukromí nebo rozsahu jejich volby.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-10-30",
+            "locator": "Anotace: otázka k náhradě klientům kryptoburzy",
+            "quote": "získají klienti největší světové kryptoburzy zasažené hackerským útokem zpět svoje investice?",
+            "url": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli"
+          },
+          "institution": "trezor",
+          "affiliationRole": "Generální ředitel Trezoru"
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "mediar",
+      "name": "Médiář",
+      "kind": "Oborové zpravodajské médium",
+      "description": "Český zpravodajský web se věnuje médiím, reklamě a marketingu. Publikuje zprávy i analýzy mediální politiky.",
+      "about": "https://www.mediar.cz/",
+      "publication": "https://www.mediar.cz/babis-to-zase-meni-chce-aby-penize-na-ct-a-rozhlas-nesly-ze-statniho-rozpoctu/",
+      "finding": "Šéfredaktor Ondřej Aust byl hostem k debatě o financování médií. Logo zveřejňuje redakce na svém webu. Oprávnění k převzetí zatím chybí.",
+      "example": {
+        "date": "2026-10-30",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Debata o financování médií po jednání sněmovního výboru",
+        "url": "https://radiozurnal.rozhlas.cz/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli-hackersky-utok-na-9653448"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-10-24",
+          "reason": "Článek připisuje návrh státního příspěvku vládě a jeho dopad srovnává s rozpočty médií. Důkaz o vlastním ekonomickém návrhu redakce chybí.",
+          "document": "Médiář – analýza Ondřeje Austa",
+          "url": "https://www.mediar.cz/hrozi-vyssi-zavislost-ct-a-rozhlasu-na-statu-pripousti-samotny-klempiruv-navrh/"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-10-24",
+          "reason": "Aust popisuje riziko politického ovlivňování a cituje hodnocení dopadů vládní předlohy. Zdroj nedokládá přijatý redakční návrh na změnu právních záruk nezávislosti.",
+          "document": "Médiář – analýza Ondřeje Austa",
+          "url": "https://www.mediar.cz/hrozi-vyssi-zavislost-ct-a-rozhlasu-na-statu-pripousti-samotny-klempiruv-navrh/"
+        }
+      ]
+    },
+    {
+      "id": "ustav-pro-soudobe-dejiny-av-cr",
+      "name": "Ústav pro soudobé dějiny AV ČR",
+      "kind": "Veřejná výzkumná instituce",
+      "description": "Ústav Akademie věd zkoumá soudobé dějiny, politické a společenské proměny a mezinárodní vztahy.",
+      "about": "https://www.usd.cas.cz/o-ustavu/",
+      "publication": "https://www.usd.cas.cz/publikace/20723-2/",
+      "finding": "ČRo uvedl Evu Taterovou jako odbornici z ústavu. Výzkum československé politiky vůči Izraeli dokládá její odborné zaměření.",
+      "example": {
+        "date": "2026-10-30",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Povolební vyjednávání o sestavení izraelské vlády",
+        "url": "https://radiozurnal.rozhlas.cz/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli-hackersky-utok-na-9653448"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-10-30",
+          "reason": "Veřejné dokumenty ústavu popisují jeho činnost a hospodaření. Z účasti Evy Taterové ani z těchto dokladů neplyne návrh ústavu na změnu daní nebo přerozdělování.",
+          "document": "ÚSD AV ČR – veřejné dokumenty",
+          "url": "https://www.usd.cas.cz/verejne-dokumenty/"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-10-30",
+          "reason": "Publikace analyzuje historickou změnu československé diplomacie. Z její anotace ani z oznámeného tématu účasti nelze určit vlastní návrh ústavu na změnu práv nebo pravidel osobní volby.",
+          "document": "ÚSD AV ČR – anotace knihy Evy Taterové",
+          "url": "https://www.usd.cas.cz/publikace/20723-2/"
+        }
+      ],
+      "logoRules": "https://www.usd.cas.cz/media/logo-usd/"
+    },
+    {
+      "id": "trezor",
+      "name": "Trezor",
+      "kind": "Výrobce hardwarových peněženek",
+      "description": "Česká společnost vyvíjí zařízení a software pro držení a správu kryptoměn.",
+      "about": "https://trezor.io/cs/company",
+      "publication": "https://trezor.io/blog/news/get-hands-on-with-crypto-unpacking-trezor-safe-5s-tactile-tech",
+      "finding": "ČRo uvedl generálního ředitele Matěje Viléma Žáka k otázce náhrad klientům burzy Binance. Firma zveřejňuje logo v grafickém manuálu. Rozsah oprávnění k převzetí pro SlantIndex zůstává neověřený.",
+      "example": {
+        "date": "2026-10-30",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Vrácení prostředků klientům burzy Binance",
+        "url": "https://radiozurnal.rozhlas.cz/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli-hackersky-utok-na-9653448"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2025-12-01",
+          "reason": "Podmínky webu vymezují odpovědnost za vlastní investiční rozhodnutí. Jde o pravidla produktu a jeho webu. Nedokládají návrh na změnu daní, výdajů či přerozdělování.",
+          "document": "Trezor – podmínky webu, čl. 9",
+          "url": "https://trezor.io/documents/trezor_website_terms_of_use.pdf#page=3"
+        },
+        {
+          "axis": "cultural",
+          "date": "2024-06-12",
+          "reason": "Při představení zařízení firma uvádí ochranu a možnost samostatné správy vlastních prostředků. Zdroj popisuje vlastnosti produktu, bez návrhu rozšířit či omezit zákonná práva.",
+          "document": "Trezor – představení modelu Safe 5",
+          "url": "https://trezor.io/blog/news/get-hands-on-with-crypto-unpacking-trezor-safe-5s-tactile-tech"
+        }
+      ],
+      "logoRules": "https://trezor.visualbook.pro/trezor/logos/main-logo"
+    }
+  ],
+  "credits": {
+    "https://radiozurnal.rozhlas.cz/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli-hackersky-utok-na-9653448": {
+      "presenter": "Tomáš Pancíř",
+      "presenterSource": "https://radiozurnal.rozhlas.cz/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli-hackersky-utok-na-9653448",
+      "byline": [
+        "Tomáš Pancíř"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli-hackersky-utok-na-9653448",
+      "guests": [
+        "Ondřej Aust",
+        "Eva Taterová",
+        "Matěj Vilém Žák"
+      ],
+      "creditSource": "https://radiozurnal.rozhlas.cz/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli-hackersky-utok-na-9653448"
+    }
+  },
+  "assessments": [
+    {
+      "id": "mediar-economic-2026",
+      "subject": "mediar",
+      "organization": "Médiář",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-10-24",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "e76efa2",
+      "reviewedAt": "2026-12-07",
+      "reason": "Článek šéfredaktora popisuje převod financování veřejnoprávních médií do státního rozpočtu a uvádí částky z vládní předlohy. Připisuje je vládě. Nedokládá ekonomický návrh redakce ani preferovanou celkovou úroveň veřejných výdajů, proto institucionální skóre zůstává nevyplněné.",
+      "counterevidence": "V navazujícím článku z 31. října Aust připisuje odlišný návrh financování Andreji Babišovi. Srovnání obou textů nedokládá, že by redakce jednu z variant přijala jako vlastní návrh.",
+      "evidence": {
+        "author": "Ondřej Aust",
+        "date": "2026-10-24",
+        "locator": "Oddíl Částka v zákoně, ale bez ústavní pojistky",
+        "quote": "Půjde o mandatorní výdaj z kapitoly ministerstva kultury",
+        "url": "https://www.mediar.cz/hrozi-vyssi-zavislost-ct-a-rozhlasu-na-statu-pripousti-samotny-klempiruv-navrh/"
+      },
+      "evidenceHash": "d0402cd5b9fe907f8164521973e40c203483f9e912e59bab02efc80849d610b7"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli",
+      "date": "2026-10-30",
+      "person": "Ondřej Aust",
+      "subject": "ondrej-aust",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli-hackersky-utok-na-9653448",
+      "scopeSource": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli",
+      "quote": "debata o financování veřejnoprávních médií",
+      "reason": "Anotace potvrzuje téma změny financování médií veřejné služby po jednání sněmovního výboru. Příspěvek je ekonomicky relevantní vzhledem k projednávanému přesunu financování do státního rozpočtu. Znění odpovědi chybí a Austův článek ze stejného období popisuje dopady vládní předlohy. Z těchto dokladů nelze určit, jakou změnu sám podporuje.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "e76efa2",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli",
+      "date": "2026-10-30",
+      "person": "Ondřej Aust",
+      "subject": "ondrej-aust",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli-hackersky-utok-na-9653448",
+      "scopeSource": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli",
+      "quote": "debata o financování veřejnoprávních médií",
+      "reason": "Anotace potvrzuje debatu o financování. V samostatném článku z 24. října se Aust věnuje rizikům pro redakční nezávislost. Bez jeho odpovědi z pořadu zůstává otevřené, zda se v tomto vydání věnoval také právním zárukám nezávislosti médií.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "e76efa2",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli",
+      "date": "2026-10-30",
+      "person": "Eva Taterová",
+      "subject": "eva-taterova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli-hackersky-utok-na-9653448",
+      "scopeSource": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli",
+      "quote": "Co v Izraeli komplikuje vznik vlády",
+      "reason": "Anotace uvádí povolební jednání o sestavení vlády. Ze zveřejněného textu nelze určit, zda odpověď zahrnovala návrhy na změnu daní, veřejných výdajů nebo přerozdělování.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "e76efa2",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli",
+      "date": "2026-10-30",
+      "person": "Eva Taterová",
+      "subject": "eva-taterova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli-hackersky-utok-na-9653448",
+      "scopeSource": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli",
+      "quote": "Co v Izraeli komplikuje vznik vlády",
+      "reason": "Anotace uvádí překážky při sestavování izraelské vlády. Znění odpovědi chybí, takže zůstává otevřené, zda Taterová komentovala také návrh změnit zákonná práva nebo rozsah osobní volby.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "e76efa2",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli",
+      "date": "2026-10-30",
+      "person": "Matěj Vilém Žák",
+      "subject": "matej-vilem-zak",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli-hackersky-utok-na-9653448",
+      "scopeSource": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli",
+      "quote": "získají klienti největší světové kryptoburzy zasažené hackerským útokem zpět svoje investice?",
+      "reason": "Anotace se ptá na vrácení prostředků klientům soukromé burzy Binance. Znění Žákovy odpovědi chybí a nelze určit, zda se zabývala i rolí veřejných peněz nebo přerozdělováním.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "e76efa2",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli",
+      "date": "2026-10-30",
+      "person": "Matěj Vilém Žák",
+      "subject": "matej-vilem-zak",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli-hackersky-utok-na-9653448",
+      "scopeSource": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jednani-medialniho-vyboru-snemovny-vysledky-voleb-v-izraeli",
+      "quote": "získají klienti největší světové kryptoburzy zasažené hackerským útokem zpět svoje investice?",
+      "reason": "Otázka k vrácení prostředků dokládá téma pořadu. Z anotace nelze určit, zda Žák navrhoval změnu zákonných práv klientů, ochrany soukromí nebo rozsahu jejich volby.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "e76efa2",
+      "origin": "automated"
+    }
+  ]
+}
