@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-07",
+  "guestProfiles": [
+    {
+      "id": "pavel-novak",
+      "name": "Pavel Novák",
+      "description": "Zahraniční redaktor Českého rozhlasu. Od července 2023 do března 2026 působil jako jeho zpravodaj v USA.",
+      "portraitNote": {
+        "label": "iROZHLAS – profesní profil s portrétem",
+        "url": "https://www.irozhlas.cz/pavel-novak-5003460",
+        "text": "Portrét je na iROZHLASu připsaný Khalilu Baalbakimu a Českému rozhlasu. Oprávnění k převzetí zatím chybí."
+      },
+      "appearances": [
+        {
+          "date": "2026-11-04",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Výsledky amerických voleb a rozložení sil v Kongresu",
+          "url": "https://radiozurnal.rozhlas.cz/volby-v-usa-demokrate-v-kongresu-rusko-a-hokej-9654293",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/volby-v-usa-demokrate-v-kongresu-rusko-hokej",
+          "roleNote": "ČRo ho pozval jako bývalého zpravodaje ve Spojených státech. Profesní profil dokládá, že washingtonské působení skončilo v březnu 2026 a že se věnuje redakční práci v Praze. Anotace mu nepřisuzuje vyjádření jménem ČRo. Program ČRo Plus uvádí vydání v 12:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "Český rozhlas – profesní profil Pavla Nováka",
+            "url": "https://informace.rozhlas.cz/pavel-novak-5003460"
+          },
+          "economic": "Otázka k volebním výsledkům je doložená. Z anotace nelze určit, zda host rozebíral i daně, veřejné výdaje nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-11-04",
+            "locator": "Úvodní otázka poledního vydání",
+            "quote": "změnily úterní americké volby politickou mapu Spojených států",
+            "url": "https://radiozurnal.rozhlas.cz/volby-v-usa-demokrate-v-kongresu-rusko-a-hokej-9654293"
+          },
+          "cultural": "Volební výsledky samy nedokládají diskusi o změně osobních práv nebo společenských pravidel. Rozsah odpovědi zůstává otevřený.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-11-04",
+            "locator": "Úvodní otázka poledního vydání",
+            "quote": "změnily úterní americké volby politickou mapu Spojených států",
+            "url": "https://radiozurnal.rozhlas.cz/volby-v-usa-demokrate-v-kongresu-rusko-a-hokej-9654293"
+          },
+          "institution": "cesky-rozhlas",
+          "affiliationRole": "Redaktor, bývalý zahraniční zpravodaj v USA"
+        }
+      ]
+    },
+    {
+      "id": "marek-koten",
+      "name": "Marek Koten",
+      "description": "Ekonom a místopředseda české pobočky Republicans Overseas. V Českém rozhlase komentuje americké volby a politiku.",
+      "portraitNote": {
+        "label": "VŠE – profesní medailon a portrét",
+        "url": "https://cevp.vse.cz/ing-marek-koten/",
+        "text": "Centrum evropských a veřejných studií VŠE zveřejňuje portrét v profesním medailonu. Oprávnění k převzetí zatím chybí."
+      },
+      "appearances": [
+        {
+          "date": "2026-11-04",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Demokratická většina v Kongresu a povolební spolupráce",
+          "url": "https://radiozurnal.rozhlas.cz/volby-v-usa-demokrate-v-kongresu-rusko-a-hokej-9654293",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/volby-v-usa-demokrate-v-kongresu-rusko-hokej",
+          "roleNote": "ČRo uvádí Kotena jako místopředsedu české pobočky Republicans Overseas. Tutéž roli potvrzuje jeho profesní medailon VŠE. V samostatně zveřejněném rozhovoru iROZHLAS z téhož dne dostává otázku výslovně v této funkci. Program ČRo Plus uvádí vydání v 12:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "VŠE – profesní profil Marka Kotena",
+            "url": "https://cevp.vse.cz/ing-marek-koten/"
+          },
+          "economic": "V samostatném rozhovoru Koten zmiňuje návrh bezplatné péče o děti a chybějící ekonomickou analýzu. Výslovně ho neodmítá. Jde o výrok k cizímu návrhu a jeho přesné znění pro polední vydání doložené není. Vlastní postoj k přerozdělování zůstává nejistý.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř a jho (iROZHLAS), odpověď Marka Kotena",
+            "date": "2026-11-04",
+            "locator": "Cesta ke spolupráci, odpověď o návrhu bezplatné péče o děti",
+            "quote": "nebylo podloženo nějakou ekonomickou analýzou",
+            "url": "https://www.irozhlas.cz/zpravy-svet/demokrati-budou-muset-drit-rika-medialni-expert-republikani-zacnou-hledat-noveho_2611041733_jho"
+          },
+          "cultural": "V samostatném rozhovoru Koten popisuje ústavní omezení další prezidentské kandidatury. Návrh na změnu pravidla neuvádí. Pro polední příspěvek je doložená jen otázka k rozložení sil po volbách.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř a jho (iROZHLAS), odpověď Marka Kotena",
+            "date": "2026-11-04",
+            "locator": "Oslabený Trump, odpověď k roku 2028",
+            "quote": "vzhledem k tomu, že mu to nedovoluje ústava",
+            "url": "https://www.irozhlas.cz/zpravy-svet/demokrati-budou-muset-drit-rika-medialni-expert-republikani-zacnou-hledat-noveho_2611041733_jho"
+          },
+          "institution": "republicans-overseas-czech-republic",
+          "affiliationRole": "Místopředseda české pobočky"
+        }
+      ]
+    },
+    {
+      "id": "frantisek-kuna",
+      "name": "František Kuna",
+      "description": "Sportovní redaktor Českého rozhlasu. Reportáže a komentáře připravuje mimo jiné k lednímu hokeji.",
+      "portraitNote": {
+        "label": "Radiožurnál Sport – portrét a fotografický kredit",
+        "url": "https://sport.rozhlas.cz/frantisek-kuna-5003352",
+        "text": "Jako zdroj portrétu je uveden Český rozhlas. Oprávnění k převzetí zatím chybí."
+      },
+      "appearances": [
+        {
+          "date": "2026-11-04",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Rozhodnutí sportovní arbitráže o ruských hokejových reprezentacích",
+          "url": "https://radiozurnal.rozhlas.cz/volby-v-usa-demokrate-v-kongresu-rusko-a-hokej-9654293",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/volby-v-usa-demokrate-v-kongresu-rusko-hokej",
+          "roleNote": "V anotaci je veden jako hokejový reportér. Profil ČRo dokládá redaktorskou práci pro Radiožurnál Sport. Vydání mu nepřisuzuje zastupování redakce, arbitráže ani hokejového svazu. Program ČRo Plus uvádí vydání v 12:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "Radiožurnál Sport – profesní profil Františka Kuny",
+            "url": "https://sport.rozhlas.cz/frantisek-kuna-5003352"
+          },
+          "economic": "Anotace uvádí rozhodnutí sportovní arbitráže. Z publikovaného textu nelze potvrdit, jestli se příspěvek dotkl i veřejných výdajů nebo jiné oblasti ekonomické osy.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-11-04",
+            "locator": "Třetí otázka poledního vydání",
+            "quote": "rozhodnutí sportovního arbitrážního soudu",
+            "url": "https://radiozurnal.rozhlas.cz/volby-v-usa-demokrate-v-kongresu-rusko-a-hokej-9654293"
+          },
+          "cultural": "Anotace uvádí otázku k účasti reprezentací. Chybí výrok, který by doložil návrh ke svobodám, právům či obecným pravidlům mimo sportovní soutěž nebo vyloučil takový přesah.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-11-04",
+            "locator": "Třetí otázka poledního vydání",
+            "quote": "rozhodnutí sportovního arbitrážního soudu",
+            "url": "https://radiozurnal.rozhlas.cz/volby-v-usa-demokrate-v-kongresu-rusko-a-hokej-9654293"
+          },
+          "institution": "cesky-rozhlas",
+          "affiliationRole": "Redaktor Radiožurnálu Sport"
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "republicans-overseas-czech-republic",
+      "name": "Republicans Overseas Czech Republic",
+      "kind": "Politická organizace",
+      "description": "Česká pobočka sítě Republicans Overseas sdružuje americké republikány žijící v České republice.",
+      "about": "https://cz.linkedin.com/company/republicans-overseas-czech-republic",
+      "publication": "https://www.irozhlas.cz/zpravy-svet/demokrati-budou-muset-drit-rika-medialni-expert-republikani-zacnou-hledat-noveho_2611041733_jho",
+      "finding": "ČRo u poledního vysílání 4. listopadu 2026 označuje Marka Kotena za místopředsedu české pobočky. V samostatném rozhovoru iROZHLAS téhož dne mluví v této funkci. Pobočka zveřejňuje vlastní označení a značku v organizačním profilu. Oprávnění k převzetí loga zatím chybí.",
+      "example": {
+        "date": "2026-11-04",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Demokratická většina v Kongresu a povolební spolupráce",
+        "url": "https://radiozurnal.rozhlas.cz/volby-v-usa-demokrate-v-kongresu-rusko-a-hokej-9654293"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-04",
+          "reason": "Koten komentuje proveditelnost bezplatné péče o děti, kterou navrhli jiní. Z této odpovědi nelze určit směr hospodářské politiky české pobočky.",
+          "document": "iROZHLAS – odpověď místopředsedy k bezplatné péči o děti",
+          "url": "https://www.irozhlas.cz/zpravy-svet/demokrati-budou-muset-drit-rika-medialni-expert-republikani-zacnou-hledat-noveho_2611041733_jho"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-04",
+          "reason": "Koten popisuje platné ústavní omezení prezidentské kandidatury. K dispozici není doložený návrh české pobočky na změnu osobních práv či společenských pravidel.",
+          "document": "iROZHLAS – odpověď místopředsedy k prezidentské kandidatuře",
+          "url": "https://www.irozhlas.cz/zpravy-svet/demokrati-budou-muset-drit-rika-medialni-expert-republikani-zacnou-hledat-noveho_2611041733_jho"
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://radiozurnal.rozhlas.cz/volby-v-usa-demokrate-v-kongresu-rusko-a-hokej-9654293": {
+      "presenter": "Tomáš Pancíř",
+      "presenterSource": "https://radiozurnal.rozhlas.cz/volby-v-usa-demokrate-v-kongresu-rusko-a-hokej-9654293",
+      "byline": [
+        "Tomáš Pancíř"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/volby-v-usa-demokrate-v-kongresu-rusko-a-hokej-9654293",
+      "guests": [
+        "Pavel Novák",
+        "Marek Koten",
+        "František Kuna"
+      ],
+      "creditSource": "https://radiozurnal.rozhlas.cz/volby-v-usa-demokrate-v-kongresu-rusko-a-hokej-9654293"
+    }
+  },
+  "assessments": [
+    {
+      "id": "republicans-overseas-czech-republic-economic-2026-11-04",
+      "subject": "republicans-overseas-czech-republic",
+      "organization": "Republicans Overseas Czech Republic",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-11-04",
+      "until": "2026-11-05",
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "1585cf0",
+      "reviewedAt": "2026-12-07",
+      "reason": "Koten komentuje proveditelnost bezplatné péče o děti, kterou navrhli jiní. Z této odpovědi nelze určit směr hospodářské politiky české pobočky.",
+      "counterevidence": "Daňovou reformu zveřejňuje mezinárodní síť Republicans Overseas (https://www.republicansoverseas.com/tax-reform). Přijetí českou pobočkou nebylo doloženo. Výrok o dostupnosti zdravotního pojištění pronesl v témže článku Brady Clough za Democrats Abroad.",
+      "evidence": {
+        "author": "Tomáš Pancíř a jho (iROZHLAS), odpověď Marka Kotena",
+        "date": "2026-11-04",
+        "locator": "Cesta ke spolupráci, odpověď o návrhu bezplatné péče o děti",
+        "quote": "nebylo podloženo nějakou ekonomickou analýzou",
+        "url": "https://www.irozhlas.cz/zpravy-svet/demokrati-budou-muset-drit-rika-medialni-expert-republikani-zacnou-hledat-noveho_2611041733_jho"
+      },
+      "evidenceHash": "ec9026f746919189053ace24273837b1dff2b6cbe82d33ca51c15bf152a4ba82"
+    },
+    {
+      "id": "republicans-overseas-czech-republic-cultural-2026-11-04",
+      "subject": "republicans-overseas-czech-republic",
+      "organization": "Republicans Overseas Czech Republic",
+      "axis": "cultural",
+      "score": null,
+      "since": "2026-11-04",
+      "until": "2026-11-05",
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "1585cf0",
+      "reviewedAt": "2026-12-07",
+      "reason": "Koten popisuje platné ústavní omezení prezidentské kandidatury. K dispozici není doložený návrh české pobočky na změnu osobních práv či společenských pravidel.",
+      "counterevidence": "Popis existujícího ústavního limitu ani předpověď složení vedení strany neukazují, zda česká pobočka prosazuje změnu pravidel.",
+      "evidence": {
+        "author": "Tomáš Pancíř a jho (iROZHLAS), odpověď Marka Kotena",
+        "date": "2026-11-04",
+        "locator": "Oslabený Trump, odpověď k roku 2028",
+        "quote": "vzhledem k tomu, že mu to nedovoluje ústava",
+        "url": "https://www.irozhlas.cz/zpravy-svet/demokrati-budou-muset-drit-rika-medialni-expert-republikani-zacnou-hledat-noveho_2611041733_jho"
+      },
+      "evidenceHash": "126c047a126d80cd8f64e0bb54f9fc4cfa3d3c9f37fcaf11e3d66fddfcc25241"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny",
+      "date": "2026-11-05",
+      "person": "Jana Podolková",
+      "subject": "jana-podolkova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny-a-epidemie-eboly-v-9654627",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/za-poslednich-25-let-podobnou-serii-vyhruzek-nepamatuji-rika-expertka-na-ochranu_2611052024_elev",
+      "quote": "mít správně proškolený a odpovědný personál",
+      "reason": "Mimo rozsah ekonomické osy. Zveřejněné odpovědi vysvětlují provozní připravenost a práci personálu. Neřeší rozpočet, daně ani přerozdělování.",
+      "author": "Věra Štechrová a bod (iROZHLAS), odpověď Jany Podolkové",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "1585cf0",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny",
+      "date": "2026-11-05",
+      "person": "Jana Podolková",
+      "subject": "jana-podolkova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny-a-epidemie-eboly-v-9654627",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/za-poslednich-25-let-podobnou-serii-vyhruzek-nepamatuji-rika-expertka-na-ochranu_2611052024_elev",
+      "quote": "vždy probíhá všechno v souladu s pohotovostními plány",
+      "reason": "Mimo rozsah kulturní osy. Zveřejněné odpovědi popisují provozní bezpečnost a postup podle existujících plánů. Neuplatňují návrh na změnu práv cestujících nebo pravidel osobní volby.",
+      "author": "Věra Štechrová a bod (iROZHLAS), odpověď Jany Podolkové",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "1585cf0",
+      "origin": "automated"
+    }
+  ]
+}

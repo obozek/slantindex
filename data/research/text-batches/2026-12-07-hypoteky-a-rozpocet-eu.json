@@ -98,26 +98,26 @@
           "topic": "Reakce na falešné hrozby v civilním letectví",
           "url": "https://radiozurnal.rozhlas.cz/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny-a-epidemie-eboly-v-9654627",
           "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny",
-          "roleNote": "ČRo uvádí Podolkovou jako odbornou poradkyni. Její profesní web dokládá působení v týmu AVSEC & Emergency Training. Anotace neuvádí, že byl tento tým ve vysílání zastoupen. Program ČRo Plus uvádí vydání v 18:10 bez označení reprízy.",
+          "roleNote": "ČRo uvádí Podolkovou jako odbornou poradkyni. Její profesní web dokládá působení v týmu AVSEC & Emergency Training. Anotace neuvádí, že byl tento tým ve vysílání zastoupen. Program ČRo Plus uvádí vydání v 18:10 bez označení reprízy. iROZHLAS téhož dne zveřejnil odpovědi k témuž tématu s Věrou Štechrovou v autorském kreditu.",
           "professionalSource": {
             "label": "AVSEC & Emergency Training – profesní profil Jany Podolkové",
             "url": "https://www.avsectraining.cz/o-nas/jana-podolkova/"
           },
-          "economic": "Doloženým tématem je bezpečnost leteckého provozu. Chybí odpověď hostky, která by vyjasnila případný přesah k veřejným výdajům nebo přerozdělování.",
+          "economic": "Mimo rozsah ekonomické osy. Zveřejněné odpovědi vysvětlují provozní připravenost a práci personálu. Neřeší rozpočet, daně ani přerozdělování.",
           "economicEvidence": {
-            "author": "Věra Štechrová (ČRo)",
+            "author": "Věra Štechrová a bod (iROZHLAS), odpověď Jany Podolkové",
             "date": "2026-11-05",
-            "locator": "Otázka k letecké bezpečnosti a druhá hostka",
-            "quote": "Co mají způsobit falešné hrozby bombou v letadlech",
-            "url": "https://radiozurnal.rozhlas.cz/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny-a-epidemie-eboly-v-9654627"
+            "locator": "Odpověď k připravenosti personálu",
+            "quote": "mít správně proškolený a odpovědný personál",
+            "url": "https://www.irozhlas.cz/zpravy-domov/za-poslednich-25-let-podobnou-serii-vyhruzek-nepamatuji-rika-expertka-na-ochranu_2611052024_elev"
           },
-          "cultural": "Anotace neposkytuje stanovisko hostky k navrhovaným pravidlům ochrany osobních práv cestujících. Kulturní relevance zůstává otevřená.",
+          "cultural": "Mimo rozsah kulturní osy. Zveřejněné odpovědi popisují provozní bezpečnost a postup podle existujících plánů. Neuplatňují návrh na změnu práv cestujících nebo pravidel osobní volby.",
           "culturalEvidence": {
-            "author": "Věra Štechrová (ČRo)",
+            "author": "Věra Štechrová a bod (iROZHLAS), odpověď Jany Podolkové",
             "date": "2026-11-05",
-            "locator": "Otázka k letecké bezpečnosti a druhá hostka",
-            "quote": "Co mají způsobit falešné hrozby bombou v letadlech",
-            "url": "https://radiozurnal.rozhlas.cz/vyvoj-cen-hypotek-falesne-bombove-hrozby-v-letadlech-vakciny-a-epidemie-eboly-v-9654627"
+            "locator": "Odpověď k sérii falešných hrozeb",
+            "quote": "vždy probíhá všechno v souladu s pohotovostními plány",
+            "url": "https://www.irozhlas.cz/zpravy-domov/za-poslednich-25-let-podobnou-serii-vyhruzek-nepamatuji-rika-expertka-na-ochranu_2611052024_elev"
           }
         }
       ]
