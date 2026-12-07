@@ -551,6 +551,13 @@
         "reason": "Strana požaduje návrat k přísnější podmínce pro úřední změnu pohlaví. Doklad zpřísňuje pravidla osobní volby v jedné oblasti, proto odpovídá hodnotě −1, nikoli širšímu zařazení −2.",
         "document": "Motoristé sobě, stanovisko k úřední změně pohlaví",
         "url": "https://motoristesobe.cz/boris-stastny-narizeni-umoznujici-zmenu-pohlavi-bez-operace-je-desivym-krokem-zadame-navrat-k-normalu-3170"
+      },
+      {
+        "axis": "economic",
+        "date": "2026-11-04",
+        "reason": "Ministr Boris Šťastný vysvětlil změnu předlohy z navýšení o 21 na 13 miliard Kč vzhledem k vyššímu očekávanému výběru pojistného. Podle jeho slov zůstala částka ve státním rozpočtu k jiným účelům. Tento konkrétní návrh proto sám nedokládá snížení celkových výdajů ani změnu platného skóre strany.",
+        "document": "Poslanecká sněmovna – vystoupení Borise Šťastného ke sněmovnímu tisku 235",
+        "url": "https://www.psp.cz/eknih/2025ps/stenprot/034schuz/s034522.htm"
       }
     ]
   },
@@ -1801,7 +1808,7 @@
     "kind": "Výzkumné pracoviště CEVRO Univerzity",
     "description": "Centrum při CEVRO Univerzitě se věnuje zahraniční a bezpečnostní politice. Jeho seniorní analytik Jan Jireš byl hostem Ranního Plus.",
     "about": "https://www.pctr.cz/o-nas/",
-    "finding": "Expertní tým centra zveřejnil po volbách 2025 doporučení pro českou diplomacii a obranu.",
+    "finding": "Expertní tým centra zveřejnil po volbách 2025 doporučení pro českou diplomacii a obranu. Centrum také pořádalo povolební debatu s Kateřinou Weissovou 5. listopadu 2026. ČRo v předchozí den doložil její funkci; příspěvek o americké politice nedokládá oficiální stanovisko centra.",
     "publication": "https://www.pctr.cz/2025/11/02/priority-ceske-zahranicni-bezpecnostni-a-obranne-politiky-po-volbach-2025/",
     "example": {
       "date": "2026-11-20",
@@ -1823,6 +1830,13 @@
         "date": "2025-11-02",
         "document": "Priority po volbách 2025, vztahy s Ukrajinou",
         "url": "https://www.pctr.cz/2025/11/02/priority-ceske-zahranicni-bezpecnostni-a-obranne-politiky-po-volbach-2025/"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-11-04",
+        "reason": "ČRo dokládá téma dopadů amerických voleb. Program oddělené debaty centra představuje analýzu výsledků a geopolitických dopadů. Neobsahuje doporučení k osobním právům.",
+        "document": "Centrum transatlantických vztahů – USA po volbách 2026",
+        "url": "https://www.pctr.cz/2026/10/25/chroma-kachna-donald-trump-usa-po-volbach-2026/"
       }
     ]
   },

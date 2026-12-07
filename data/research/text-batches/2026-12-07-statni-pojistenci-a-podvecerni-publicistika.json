@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-07",
+  "guestProfiles": [
+    {
+      "id": "katerina-weissova",
+      "name": "Kateřina Weissová",
+      "description": "Ředitelka Centra transatlantických vztahů při CEVRO Univerzitě. Zaměřuje se na politiku Spojených států a Velké Británie.",
+      "portraitNote": {
+        "label": "Centrum transatlantických vztahů – medailon s portrétem",
+        "url": "https://www.pctr.cz/tym-pctr/",
+        "text": "Centrum zveřejňuje její portrét. Oprávnění k převzetí zatím chybí."
+      },
+      "appearances": [
+        {
+          "date": "2026-11-04",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Americké volby do Kongresu a dopad na zahraniční politiku USA",
+          "url": "https://radiozurnal.rozhlas.cz/propad-republikanu-pritvrdi-trump-v-zahranici-navyseni-plateb-za-statni-9654379",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/1a3cb191-1705-3d5c-9987-35e89e704835",
+          "roleNote": "ČRo uvádí Weissovou jako ředitelku Centra transatlantických vztahů při CEVRO Univerzitě. Profesní profil dokládá, že centrum vede od roku 2021. Anotace neuvádí zastupování stanoviska centra ani univerzity. Program ČRo Plus uvádí vydání v 18:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "Centrum transatlantických vztahů – tým a profesní profil",
+            "url": "https://www.pctr.cz/tym-pctr/"
+          },
+          "economic": "Otázka k povolební zahraniční politice je doložená. Bez odpovědi nelze rozhodnout, zda se hostka věnovala i daním, veřejným výdajům nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-11-04",
+            "locator": "První otázka a seznam hostů",
+            "quote": "další zahraničněpolitické agendy Donalda Trumpa",
+            "url": "https://radiozurnal.rozhlas.cz/propad-republikanu-pritvrdi-trump-v-zahranici-navyseni-plateb-za-statni-9654379"
+          },
+          "cultural": "ČRo uvádí téma zahraniční politiky po volbách. Bez odpovědi není jasné, zda zazněl návrh k osobním právům nebo společenským pravidlům.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-11-04",
+            "locator": "První otázka a seznam hostů",
+            "quote": "další zahraničněpolitické agendy Donalda Trumpa",
+            "url": "https://radiozurnal.rozhlas.cz/propad-republikanu-pritvrdi-trump-v-zahranici-navyseni-plateb-za-statni-9654379"
+          },
+          "institution": "centrum-transatlantickych-vztahu",
+          "affiliationRole": "Ředitelka",
+          "otherAffiliation": {
+            "institution": "cevro-univerzita",
+            "role": "Univerzita, jejíž součástí je centrum"
+          }
+        }
+      ]
+    },
+    {
+      "id": "adela-cabanova",
+      "name": "Adéla Čabanová",
+      "description": "Zdravotnická novinářka Medical Tribune. Píše o zdravotní politice, ekonomice a digitalizaci zdravotnictví.",
+      "portraitNote": {
+        "label": "Medical Tribune – profil autorky s portrétem",
+        "url": "https://www.tribune.cz/autor/adela-cabanova/",
+        "text": "Redakce zveřejňuje její portrét. Oprávnění k převzetí zatím chybí."
+      },
+      "appearances": [
+        {
+          "date": "2026-11-04",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Navýšení plateb za státní pojištěnce",
+          "url": "https://radiozurnal.rozhlas.cz/propad-republikanu-pritvrdi-trump-v-zahranici-navyseni-plateb-za-statni-9654379",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/1a3cb191-1705-3d5c-9987-35e89e704835",
+          "roleNote": "ČRo uvádí Čabanovou jako redaktorku Medical Tribune. Předchozí článek dokládá pokrytí téhož tématu redaktorkou. Její výrok v pořadu a vystoupení jménem redakce zatím nejsou doložené. Program ČRo Plus uvádí vydání v 18:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "Medical Tribune – článek Adély Čabanové z 3. listopadu",
+            "url": "https://www.tribune.cz/vsechny-clanky/uhrady-v-roce-2027-maji-podporit-centralizaci-specializovane-pece-a-beznou-peci-v-regionech/"
+          },
+          "economic": "Změna plateb ze státního rozpočtu do veřejného zdravotního pojištění patří na ekonomickou osu. Čabanová o připravovaném zvýšení psala už v Medical Tribune 3. listopadu. Zpravodajský článek ani anotace nedokládají její vlastní doporučení nebo stanovisko redakce.",
+          "economicEvidence": {
+            "author": "Adéla Čabanová (Medical Tribune)",
+            "date": "2026-11-03",
+            "locator": "Odstavec o očekávaném růstu plateb za státní pojištěnce",
+            "quote": "Součástí odhadovaných příjmů je i 13 miliard korun",
+            "url": "https://www.tribune.cz/vsechny-clanky/uhrady-v-roce-2027-maji-podporit-centralizaci-specializovane-pece-a-beznou-peci-v-regionech/"
+          },
+          "cultural": "Doloženým tématem je financování péče. Z anotace nelze zjistit, zda se odpověď zabývala i změnou práv pacientů. Kulturní relevance zůstává otevřená.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-11-04",
+            "locator": "Druhá otázka a seznam hostů",
+            "quote": "navýšení plateb za státní pojištěnce",
+            "url": "https://radiozurnal.rozhlas.cz/propad-republikanu-pritvrdi-trump-v-zahranici-navyseni-plateb-za-statni-9654379"
+          },
+          "institution": "medical-tribune",
+          "affiliationRole": "Redaktorka"
+        }
+      ]
+    },
+    {
+      "id": "tomas-flidr",
+      "name": "Tomáš Flídr",
+      "description": "Odborník na kybernetickou bezpečnost. V Českém rozhlase komentuje incidenty a jejich dopad na provoz.",
+      "portraitNote": {
+        "label": "iROZHLAS – fotografie a kredit",
+        "url": "https://www.irozhlas.cz/veda-technologie/technologie/o-zranitelnostech-mrazaku-v-obchodech-se-vedelo-kyberutoky-prekvapily-svym_2611042044_jor",
+        "text": "iROZHLAS u rozhovoru uvádí fotografický kredit Karolíny Němcové. Oprávnění k převzetí zatím chybí."
+      },
+      "appearances": [
+        {
+          "date": "2026-11-04",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Kybernetické incidenty v provozu obchodů a krevních bank",
+          "url": "https://radiozurnal.rozhlas.cz/propad-republikanu-pritvrdi-trump-v-zahranici-navyseni-plateb-za-statni-9654379",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/1a3cb191-1705-3d5c-9987-35e89e704835",
+          "roleNote": "ČRo uvádí Flídra jako odborníka bez zastupované instituce. iROZHLAS téhož dne zveřejnil jeho odpovědi na stejné téma s Tomášem Pancířem v autorském kreditu. Program ČRo Plus uvádí vydání v 18:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "iROZHLAS – zveřejněný rozhovor s Tomášem Flídrem",
+            "url": "https://www.irozhlas.cz/veda-technologie/technologie/o-zranitelnostech-mrazaku-v-obchodech-se-vedelo-kyberutoky-prekvapily-svym_2611042044_jor"
+          },
+          "economic": "Mimo rozsah ekonomické osy. Zveřejněné odpovědi popisují incidenty, jejich rozsah a dopad na provoz. Neřeší daně, veřejné výdaje ani přerozdělování.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř a jor (iROZHLAS)",
+            "date": "2026-11-04",
+            "locator": "První odpověď k dopadu incidentů na provoz",
+            "quote": "Nový je rozsah posledních vln útoků",
+            "url": "https://www.irozhlas.cz/veda-technologie/technologie/o-zranitelnostech-mrazaku-v-obchodech-se-vedelo-kyberutoky-prekvapily-svym_2611042044_jor"
+          },
+          "cultural": "Mimo rozsah kulturní osy. Text se věnuje bezpečnosti provozu a nejistotě ohledně původců incidentů. Neprobírá změny pravidel týkajících se osobní volby nebo práv.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř a jor (iROZHLAS)",
+            "date": "2026-11-04",
+            "locator": "Odpověď k možným původcům incidentů",
+            "quote": "konkrétní důkazy pro to zatím zveřejněny nebyly",
+            "url": "https://www.irozhlas.cz/veda-technologie/technologie/o-zranitelnostech-mrazaku-v-obchodech-se-vedelo-kyberutoky-prekvapily-svym_2611042044_jor"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "medical-tribune",
+      "name": "Medical Tribune",
+      "kind": "Odborná redakce",
+      "description": "Český odborný titul pro zdravotníky. Věnuje se medicíně, zdravotní politice a financování péče.",
+      "about": "https://www.tribune.cz/nase-tituly/medical-tribune",
+      "publication": "https://www.tribune.cz/vsechny-clanky/uhrady-v-roce-2027-maji-podporit-centralizaci-specializovane-pece-a-beznou-peci-v-regionech/",
+      "finding": "ČRo uvádí Adélu Čabanovou jako redaktorku Medical Tribune. Její článek z 3. listopadu sleduje financování zdravotního pojištění. Anotace nedokládá vystoupení jménem redakce. Oprávnění k převzetí loga zatím chybí.",
+      "example": {
+        "date": "2026-11-04",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Navýšení plateb za státní pojištěnce",
+        "url": "https://radiozurnal.rozhlas.cz/propad-republikanu-pritvrdi-trump-v-zahranici-navyseni-plateb-za-statni-9654379"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-03",
+          "reason": "Článek uvádí 13 miliard korun v očekávaných příjmech zdravotních pojišťoven. Popisuje očekávané pravidlo financování. Z toho neplyne, zda redakce návrh podpořila ani jaký celkový rozsah veřejných výdajů prosazuje.",
+          "document": "Adéla Čabanová – Úhrady v roce 2027, část o státních pojištěncích",
+          "url": "https://www.tribune.cz/vsechny-clanky/uhrady-v-roce-2027-maji-podporit-centralizaci-specializovane-pece-a-beznou-peci-v-regionech/"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-04",
+          "reason": "Z textu k vydání plyne téma plateb. Samostatný návrh redakce na změnu osobních práv nebo společenských pravidel není doložený.",
+          "document": "ČRo – anotace podvečerní publicistiky",
+          "url": "https://radiozurnal.rozhlas.cz/propad-republikanu-pritvrdi-trump-v-zahranici-navyseni-plateb-za-statni-9654379"
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://radiozurnal.rozhlas.cz/propad-republikanu-pritvrdi-trump-v-zahranici-navyseni-plateb-za-statni-9654379": {
+      "presenter": "Tomáš Pancíř",
+      "presenterSource": "https://radiozurnal.rozhlas.cz/propad-republikanu-pritvrdi-trump-v-zahranici-navyseni-plateb-za-statni-9654379",
+      "byline": [
+        "Tomáš Pancíř"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/propad-republikanu-pritvrdi-trump-v-zahranici-navyseni-plateb-za-statni-9654379",
+      "guests": [
+        "Kateřina Weissová",
+        "Adéla Čabanová",
+        "Tomáš Flídr"
+      ],
+      "creditSource": "https://radiozurnal.rozhlas.cz/propad-republikanu-pritvrdi-trump-v-zahranici-navyseni-plateb-za-statni-9654379"
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/1a3cb191-1705-3d5c-9987-35e89e704835",
+      "date": "2026-11-04",
+      "person": "Adéla Čabanová",
+      "subject": "adela-cabanova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/propad-republikanu-pritvrdi-trump-v-zahranici-navyseni-plateb-za-statni-9654379",
+      "scopeSource": "https://www.psp.cz/sqw/historie.sqw?o=10&t=235",
+      "quote": "navýšení plateb za státní pojištěnce",
+      "reason": "Změna plateb ze státního rozpočtu do veřejného zdravotního pojištění patří na ekonomickou osu. Čabanová o připravovaném zvýšení psala už v Medical Tribune 3. listopadu. Zpravodajský článek ani anotace nedokládají její vlastní doporučení nebo stanovisko redakce.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "55bae15",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/1a3cb191-1705-3d5c-9987-35e89e704835",
+      "date": "2026-11-04",
+      "person": "Tomáš Flídr",
+      "subject": "tomas-flidr",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/propad-republikanu-pritvrdi-trump-v-zahranici-navyseni-plateb-za-statni-9654379",
+      "scopeSource": "https://www.irozhlas.cz/veda-technologie/technologie/o-zranitelnostech-mrazaku-v-obchodech-se-vedelo-kyberutoky-prekvapily-svym_2611042044_jor",
+      "quote": "Nový je rozsah posledních vln útoků",
+      "reason": "Mimo rozsah ekonomické osy. Zveřejněné odpovědi popisují incidenty, jejich rozsah a dopad na provoz. Neřeší daně, veřejné výdaje ani přerozdělování.",
+      "author": "Tomáš Pancíř a jor (iROZHLAS)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "55bae15",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/1a3cb191-1705-3d5c-9987-35e89e704835",
+      "date": "2026-11-04",
+      "person": "Tomáš Flídr",
+      "subject": "tomas-flidr",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/propad-republikanu-pritvrdi-trump-v-zahranici-navyseni-plateb-za-statni-9654379",
+      "scopeSource": "https://www.irozhlas.cz/veda-technologie/technologie/o-zranitelnostech-mrazaku-v-obchodech-se-vedelo-kyberutoky-prekvapily-svym_2611042044_jor",
+      "quote": "konkrétní důkazy pro to zatím zveřejněny nebyly",
+      "reason": "Mimo rozsah kulturní osy. Text se věnuje bezpečnosti provozu a nejistotě ohledně původců incidentů. Neprobírá změny pravidel týkajících se osobní volby nebo práv.",
+      "author": "Tomáš Pancíř a jor (iROZHLAS)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "55bae15",
+      "origin": "automated"
+    }
+  ]
+}
