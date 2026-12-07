@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-07",
+  "assessments": [
+    {
+      "id": "velvyslanectvi-cr-v-tallinnu-cultural-2026-12",
+      "subject": "velvyslanectvi-cr-v-tallinnu",
+      "organization": "Velvyslanectví České republiky v Tallinnu",
+      "axis": "cultural",
+      "score": null,
+      "since": "2026-12-01",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "385f47e",
+      "reviewedAt": "2026-12-07",
+      "reason": "Velvyslanectví dokládá jednání o bezpečnosti a integraci v příhraničním regionu. Záznam jednání neobsahuje doporučení českého úřadu změnit právo osob překračovat hranici nebo jiné závazné pravidlo.",
+      "counterevidence": "Beránek v rozhovoru přímo popisuje dopady na rodiny. Návrh humanitárního koridoru ale připisuje estonské prezidentce. Její návrh nelze připsat úřadu, který Beránek zastupoval.",
+      "evidence": {
+        "author": "Velvyslanectví České republiky v Tallinnu",
+        "date": "2026-10-26",
+        "url": "https://mzv.gov.cz/tallinn/cz/udalosti/navsteva_narvy.html",
+        "quote": "diskutoval bezpečnostní otázky, hospodářský rozvoj, vzdělávání a integraci obyvatel v Narvě",
+        "locator": "Návštěva Narvy, úvodní odstavec"
+      },
+      "evidenceHash": "b2d5096937dae504b279105a47b4a3d74f391f6da8a50e6e6142d248626822e5"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/ranni-plus/velvyslanec-v-estonsku-uzavreni-hranic-utokum-ruska-nezabrani-je-ale-zpusob-jak-je",
+      "date": "2026-12-01",
+      "person": "Zdeněk Beránek",
+      "subject": "zdenek-beranek",
+      "capacity": "institution",
+      "organization": "Velvyslanectví České republiky v Tallinnu",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "velvyslanectvi-cr-v-tallinnu-cultural-2026-12",
+      "source": "https://plus.rozhlas.cz/velvyslanec-v-estonsku-uzavreni-hranic-utokum-ruska-nezabrani-je-ale-zpusob-jak-9660194",
+      "scopeSource": "https://plus.rozhlas.cz/velvyslanec-v-estonsku-uzavreni-hranic-utokum-ruska-nezabrani-je-ale-zpusob-jak-9660194",
+      "quote": "prezidentka apelovala na to, že by měl být zachován minimálně humanitární koridor",
+      "reason": "Beránek za české velvyslanectví vysvětluje dopady uzavření hranice na rodinné návštěvy. Jde o relevantní otázku svobody pohybu. Návrh koridoru připisuje estonské prezidentce, proto posudek českého úřadu zůstává bez skóre.",
+      "author": "Zdeněk Beránek",
+      "revision": 2,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "385f47e",
+      "origin": "automated",
+      "previousRevision": 1,
+      "correctionSource": "https://mzv.gov.cz/tallinn/cz/udalosti/navsteva_narvy.html",
+      "correctionReason": "Vlastní sdělení úřadu o jednání v Narvě pomáhá odlišit jeho doloženou činnost od postoje estonské prezidentky citovaného ve vysílání."
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/tomio-okamura-vydaje-na-obranu-ve-vysi-dvou-procent-hdp-jsou-dostacujici",
+      "date": "2026-12-03",
+      "person": "Tomio Okamura",
+      "subject": "tomio-okamura",
+      "capacity": "politician",
+      "organization": "SPD",
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/tomio-okamura-vydaje-na-obranu-ve-vysi-dvou-procent-hdp-jsou-dostacujici-ani-na-9660854",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/tomio-okamura-vydaje-na-obranu-ve-vysi-dvou-procent-hdp-jsou-dostacujici-na-vic-9660854",
+      "quote": "Proč SPD podporuje změnu trestního zákoníku",
+      "reason": "ČRo otázku k trestnímu zákoníku uvádí v závěrečné upoutávce. Zveřejněné odpovědi neukazují, co Okamura o tomto pravidle řekl. Relevance jeho příspěvku na kulturní ose zůstává otevřená.",
+      "author": "Vladimír Kroc, Český rozhlas",
+      "revision": 2,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "385f47e",
+      "origin": "automated",
+      "previousRevision": 1,
+      "correctionSource": "https://radiozurnal.rozhlas.cz/tomio-okamura-vydaje-na-obranu-ve-vysi-dvou-procent-hdp-jsou-dostacujici-na-vic-9660854",
+      "correctionReason": "Redakční otázka v závěrečné upoutávce nedokládá obsah odpovědi. Posudek bez osobního skóre neprokazuje, že host v rozhovoru k danému pravidlu promluvil."
+    }
+  ]
+}
