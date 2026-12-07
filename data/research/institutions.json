@@ -1129,15 +1129,31 @@
     "name": "Seznam Zprávy",
     "kind": "Zpravodajské médium",
     "description": "Redakce Seznam Zpráv vydává textové zpravodajství a původní podcasty. Pořad Vlevo dole sleduje českou politiku a vyjednávání uvnitř stran.",
-    "about": "https://www.seznamzpravy.cz/sekce/audio-podcast-vlevo-dole-267",
-    "finding": "V dílu z 18. listopadu 2026 autoři Vlevo dole rozebrali čtyři požadavky demonstrace na Letné a veřejné reakce koaličních politiků.",
+    "about": "https://www.seznamzpravy.cz/",
+    "finding": "V dílu z 18. listopadu 2026 autoři Vlevo dole rozebrali čtyři požadavky demonstrace na Letné a veřejné reakce koaličních politiků. Profesní profil dokládá i práci Filipa Harzera. Redakce zveřejňuje logo na svém webu. Oprávnění k převzetí zatím chybí.",
     "publication": "https://www.seznamzpravy.cz/clanek/audio-podcast-vlevo-dole-jeden-pozadavek-z-letne-vlada-mozna-splni-ale-ne-hned-a-ne-kvuli-lidem-320862",
     "example": {
       "date": "2026-11-02",
       "show": "Osobnost Plus",
       "topic": "Chystané demonstrace a spor o financování médií veřejné služby",
       "url": "https://plus.rozhlas.cz/stuchlikova-chystane-demonstrace-si-vlada-vyrobila-sama-klempir-je-pro-babise-9653864"
-    }
+    },
+    "axisNotes": [
+      {
+        "axis": "economic",
+        "date": "2026-10-31",
+        "reason": "V poledním vydání odpovídal reportér Filip Harzer k polskému ústavnímu soudu. Jeho odpovědi nedokládají vyslovený návrh redakce k daním, veřejným výdajům nebo přerozdělování.",
+        "document": "iROZHLAS – odpovědi Filipa Harzera",
+        "url": "https://www.irozhlas.cz/zpravy-svet/novinar-spor-v-polsku-nema-arbitra-kazda-strana-uznava-jen-svuj-ustavni-soud_2610311840_jho"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-10-31",
+        "reason": "Rozhovor dokládá konflikt o nezávislost a pravomoci soudu. Seznam Zprávy jsou v něm uvedeny jako Harzerův zaměstnavatel. Z textu nelze vyvodit stanovisko redakce k soudním pravomocem.",
+        "document": "Seznam Zprávy – profesní profil Filipa Harzera",
+        "url": "https://www.seznamzpravy.cz/autor/filip-harzer-649"
+      }
+    ]
   },
   {
     "id": "dum-zahranicni-spoluprace",

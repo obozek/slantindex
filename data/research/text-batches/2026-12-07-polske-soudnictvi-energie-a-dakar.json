@@ -1,0 +1,362 @@
+{
+  "date": "2026-12-07",
+  "guestProfiles": [
+    {
+      "id": "filip-harzer",
+      "name": "Filip Harzer",
+      "description": "Reportér Seznam Zpráv zabývající se Polskem a střední Evropou.",
+      "portraitNote": {
+        "label": "iROZHLAS – portrét Kateřiny Cibulkové",
+        "url": "https://www.irozhlas.cz/zpravy-svet/novinar-spor-v-polsku-nema-arbitra-kazda-strana-uznava-jen-svuj-ustavni-soud_2610311840_jho",
+        "text": "ČRo uvádí u portrétu Kateřinu Cibulkovou. Oprávnění k převzetí zatím chybí."
+      },
+      "appearances": [
+        {
+          "date": "2026-10-31",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Pravomoci a obsazení polského ústavního soudu",
+          "url": "https://radiozurnal.rozhlas.cz/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii-rallye-dakar-9653602",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii",
+          "roleNote": "ČRo uvedl Harzera jako reportéra Seznam Zpráv. Text jeho odpovědí zachycuje novinářskou analýzu sporu. Stanovisko redakce k úpravě pravomocí nedokládá. Program ČRo Plus uvádí vydání ve 12:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "iROZHLAS – Harzerovy odpovědi a redakční příslušnost",
+            "url": "https://www.irozhlas.cz/zpravy-svet/novinar-spor-v-polsku-nema-arbitra-kazda-strana-uznava-jen-svuj-ustavni-soud_2610311840_jho"
+          },
+          "economic": "Zveřejněné odpovědi k tomuto tématu popisují obsazení ústavního soudu, přijímání slibu a spor o pravomoci. Příspěvek je na ekonomické ose mimo rozsah. Zveřejněný text se nezabývá celkovými daněmi, veřejnými výdaji ani přerozdělováním.",
+          "economicEvidence": {
+            "author": "Filip Harzer v rozhovoru Tomáše Pancíře a jho (iROZHLAS)",
+            "date": "2026-10-31",
+            "locator": "Odpověď k povaze sporu",
+            "quote": "každá ze stran politického souboje o ústavní soud uznává jenom ten svůj vlastní ústavní soud",
+            "url": "https://www.irozhlas.cz/zpravy-svet/novinar-spor-v-polsku-nema-arbitra-kazda-strana-uznava-jen-svuj-ustavni-soud_2610311840_jho"
+          },
+          "cultural": "Spor o nezávislost soudu a pravomoc prezidenta při jmenování soudců se týká právních záruk, a proto je kulturně relevantní. Harzer popisuje různé výklady a názor na přestavbu soudu přisuzuje analytikům. Z textu nelze určit jeho vlastní návrh.",
+          "culturalEvidence": {
+            "author": "Filip Harzer v rozhovoru Tomáše Pancíře a jho (iROZHLAS)",
+            "date": "2026-10-31",
+            "locator": "Odpověď k pravomoci prezidenta",
+            "quote": "jestli má nebo nemá právo odmítnout přijmout slib",
+            "url": "https://www.irozhlas.cz/zpravy-svet/novinar-spor-v-polsku-nema-arbitra-kazda-strana-uznava-jen-svuj-ustavni-soud_2610311840_jho"
+          },
+          "institution": "seznam-zpravy",
+          "affiliationRole": "Reportér Seznam Zpráv"
+        }
+      ]
+    },
+    {
+      "id": "lukas-kanok",
+      "name": "Lukáš Kaňok",
+      "description": "Energetický konzultant a ředitel sekce Energie a Finance v Kalkulátor.cz.",
+      "portraitNote": {
+        "label": "Kalkulátor.cz – ověřený profesní portrét",
+        "url": "https://www.kalkulator.cz/lp/5ac276c3/reditel-lukas-kanok",
+        "text": "Společnost u profilu zveřejňuje označenou fotografii. Oprávnění k převzetí zatím chybí."
+      },
+      "appearances": [
+        {
+          "date": "2026-10-31",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Vývoj nefixovaných cen energií u dodavatelů",
+          "url": "https://radiozurnal.rozhlas.cz/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii-rallye-dakar-9653602",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii",
+          "roleNote": "ČRo uvedl Kaňoka jako ředitele sekce Energie společnosti Kalkulátor.cz. Jde o doloženou profesní příslušnost. Z roku 2026 jsou doloženy i jeho odborné články pro tuto společnost. Anotace neuvádí, že v rozhovoru předkládal její postoj k veřejné regulaci. Program ČRo Plus uvádí vydání ve 12:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "Kalkulátor.cz – profesní profil Lukáše Kaňoka",
+            "url": "https://www.kalkulator.cz/lp/5ac276c3/reditel-lukas-kanok"
+          },
+          "economic": "Anotace se ptá na obchodní ceny energií. Znění odpovědi chybí, takže zůstává otevřené, zda Kaňok v pořadu mluvil i o státním rozpočtu, pomoci domácnostem nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-10-31",
+            "locator": "Otázka k cenám energií",
+            "quote": "Budou zvyšovat nefixované ceny energií kromě ČEZu také další dodavatelé?",
+            "url": "https://radiozurnal.rozhlas.cz/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii-rallye-dakar-9653602"
+          },
+          "cultural": "Anotace dokládá otázku k vývoji cen. Zůstává otevřené, zda odpověď řešila také zákonná práva zákazníků nebo změnu jejich možnosti volby.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-10-31",
+            "locator": "Otázka k cenám energií",
+            "quote": "Budou zvyšovat nefixované ceny energií kromě ČEZu také další dodavatelé?",
+            "url": "https://radiozurnal.rozhlas.cz/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii-rallye-dakar-9653602"
+          },
+          "institution": "kalkulator-cz",
+          "affiliationRole": "Ředitel sekce Energie společnosti Kalkulátor.cz"
+        }
+      ]
+    },
+    {
+      "id": "martin-macik",
+      "name": "Martin Macík",
+      "description": "Český jezdec závodních kamionů a dvojnásobný vítěz Rallye Dakar. Závodí za MM Technology.",
+      "portraitNote": {
+        "label": "Radio Prague International – portrét Jany Myslivečkové",
+        "url": "https://deutsch.radio.cz/rallye-dakar-2022-steht-im-zeichen-von-legende-karel-loprais-8738795",
+        "text": "Radio Prague International uvádí u fotografie Janu Myslivečkovou. Oprávnění k převzetí zatím chybí."
+      },
+      "appearances": [
+        {
+          "date": "2026-10-31",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Návrat Rallye Dakar do Afriky",
+          "url": "https://radiozurnal.rozhlas.cz/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii-rallye-dakar-9653602",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii",
+          "roleNote": "ČRo uvedl Macíka jako dvojnásobného vítěze Dakaru v kamionech. V samostatném ranním rozhovoru téhož dne sám jmenoval svůj tým MM Technology. Anotace poledního vydání ho představuje jako závodníka. Program ČRo Plus uvádí vydání ve 12:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "iROZHLAS – ranní rozhovor k Dakaru a doložení týmu",
+            "url": "https://www.irozhlas.cz/sport/ostatni-sporty/rallye-dakar-2027-trasa-macik-maroko_2610310808_lbk"
+          },
+          "economic": "Anotace se ptá na důsledky změny trasy pro závodníky. V samostatném ranním rozhovoru Macík rozebírá náklady a logistiku týmů. Úplný text polední odpovědi chybí a nelze určit, zda zmiňovala veřejné výdaje nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-10-31",
+            "locator": "Otázka k návratu rallye do Afriky",
+            "quote": "co pro závodníky znamená návrat slavné Rallye Dakar do Afriky",
+            "url": "https://radiozurnal.rozhlas.cz/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii-rallye-dakar-9653602"
+          },
+          "cultural": "Anotace dokládá téma návratu rallye do Afriky. Samostatný ranní rozhovor se věnuje trase a sportovní soutěži. Text polední odpovědi k případným veřejným pravidlům nebo právům chybí.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-10-31",
+            "locator": "Otázka k návratu rallye do Afriky",
+            "quote": "co pro závodníky znamená návrat slavné Rallye Dakar do Afriky",
+            "url": "https://radiozurnal.rozhlas.cz/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii-rallye-dakar-9653602"
+          },
+          "institution": "mm-technology",
+          "affiliationRole": "Jezdec MM Technology"
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "kalkulator-cz",
+      "name": "Kalkulátor.cz",
+      "kind": "Srovnávač cen a služeb",
+      "description": "Česká společnost porovnává nabídky dodavatelů energií a dalších služeb pro domácnosti a firmy.",
+      "about": "https://www.kalkulator.cz/",
+      "publication": "https://www.kalkulator.cz/clanky/744/ceny-energii-pro-rok-2027-rostou",
+      "finding": "ČRo uvedl v poledním vydání 31. října jejího ředitele sekce Energie Lukáše Kaňoka. Logo zveřejňuje společnost na svém webu. Oprávnění k převzetí zatím chybí.",
+      "example": {
+        "date": "2026-10-31",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Vývoj nefixovaných cen energií u dodavatelů",
+        "url": "https://radiozurnal.rozhlas.cz/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii-rallye-dakar-9653602"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-09-30",
+          "reason": "Ředitel sekce v publikované analýze rozebírá podmíněné možnosti státní pomoci včetně cílené podpory a plošného stropu. Text neuvádí přijatý návrh společnosti ani čistý dopad kterékoliv varianty na veřejné výdaje či přerozdělování. Ekonomické skóre instituce zůstává nevyplněné.",
+          "document": "Kalkulátor.cz – analýza Lukáše Kaňoka k cenám energií",
+          "url": "https://www.kalkulator.cz/clanky/744/ceny-energii-pro-rok-2027-rostou"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-10-09",
+          "reason": "Kaňok v říjnovém přehledu popisuje, jak může odběratel podle stávajících podmínek reagovat na změnu ceny. Článek nedokládá návrh společnosti na změnu práv spotřebitelů.",
+          "document": "Kalkulátor.cz – říjnový přehled cen energií",
+          "url": "https://www.kalkulator.cz/clanky/748/rijnovy-prehled-energii-fixovat-nyni-nebo-pockat"
+        }
+      ]
+    },
+    {
+      "id": "mm-technology",
+      "name": "MM Technology",
+      "kind": "Závodní tým a výrobce závodních kamionů",
+      "description": "Český tým vyvíjí a staví závodní kamiony pro dálkové soutěže a závodí na Rallye Dakar.",
+      "about": "https://mmtechnology.racing/team/",
+      "publication": "https://www.irozhlas.cz/sport/ostatni-sporty/rallye-dakar-2027-trasa-macik-maroko_2610310808_lbk",
+      "finding": "V ranním rozhovoru pro ČRo Martin Macík popsal, jak tým staví kamiony i pro soupeře. V poledním vydání ho ČRo uvedl jako závodníka. Tým zveřejňuje logo na svém webu. Oprávnění k převzetí zatím chybí.",
+      "example": {
+        "date": "2026-10-31",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Návrat Rallye Dakar do Afriky",
+        "url": "https://radiozurnal.rozhlas.cz/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii-rallye-dakar-9653602"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-10-31",
+          "reason": "Macík v ranním rozhovoru popisuje náklady závodních týmů a výrobu kamionů. Text nedokládá návrh týmu k veřejným výdajům, přerozdělování nebo daním.",
+          "document": "iROZHLAS – ranní rozhovor s Martinem Macíkem",
+          "url": "https://www.irozhlas.cz/sport/ostatni-sporty/rallye-dakar-2027-trasa-macik-maroko_2610310808_lbk"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-10-31",
+          "reason": "Rozhovor dokládá souhlas závodníka se změnou trasy a popisuje sportovní podmínky. Nedokládá stanovisko týmu ke změně veřejných práv či závazných pravidel.",
+          "document": "iROZHLAS – ranní rozhovor s Martinem Macíkem",
+          "url": "https://www.irozhlas.cz/sport/ostatni-sporty/rallye-dakar-2027-trasa-macik-maroko_2610310808_lbk"
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://radiozurnal.rozhlas.cz/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii-rallye-dakar-9653602": {
+      "presenter": "Tomáš Pancíř",
+      "presenterSource": "https://radiozurnal.rozhlas.cz/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii-rallye-dakar-9653602",
+      "byline": [
+        "Tomáš Pancíř"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii-rallye-dakar-9653602",
+      "guests": [
+        "Filip Harzer",
+        "Lukáš Kaňok",
+        "Martin Macík"
+      ],
+      "creditSource": "https://radiozurnal.rozhlas.cz/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii-rallye-dakar-9653602"
+    }
+  },
+  "assessments": [
+    {
+      "id": "kalkulator-cz-economic-2026",
+      "subject": "kalkulator-cz",
+      "organization": "Kalkulátor.cz",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-09-30",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "05484cc",
+      "reviewedAt": "2026-12-07",
+      "reason": "Ředitel sekce v publikované analýze rozebírá podmíněné možnosti státní pomoci včetně cílené podpory a plošného stropu. Text neuvádí přijatý návrh společnosti ani čistý dopad kterékoliv varianty na veřejné výdaje či přerozdělování. Ekonomické skóre instituce zůstává nevyplněné.",
+      "counterevidence": "Říjnová analýza stejného autora dává zákazníkům rady k fixaci a popisuje dopady již platných pravidel. Nedokládá ekonomický program společnosti.",
+      "evidence": {
+        "author": "Lukáš Kaňok (Kalkulátor.cz)",
+        "date": "2026-09-30",
+        "locator": "Oddíl o možném zásahu státu",
+        "quote": "Plošný cenový strop by byl až krajním řešením",
+        "url": "https://www.kalkulator.cz/clanky/744/ceny-energii-pro-rok-2027-rostou"
+      },
+      "evidenceHash": "221dacd3fdaa92985948088851e2e276005b111de4e1cd73c20a8657b026cfc8"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii",
+      "date": "2026-10-31",
+      "person": "Filip Harzer",
+      "subject": "filip-harzer",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii-rallye-dakar-9653602",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-svet/novinar-spor-v-polsku-nema-arbitra-kazda-strana-uznava-jen-svuj-ustavni-soud_2610311840_jho",
+      "quote": "každá ze stran politického souboje o ústavní soud uznává jenom ten svůj vlastní ústavní soud",
+      "reason": "Zveřejněné odpovědi k tomuto tématu popisují obsazení ústavního soudu, přijímání slibu a spor o pravomoci. Příspěvek je na ekonomické ose mimo rozsah. Zveřejněný text se nezabývá celkovými daněmi, veřejnými výdaji ani přerozdělováním.",
+      "author": "Filip Harzer v rozhovoru Tomáše Pancíře a jho (iROZHLAS)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "05484cc",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii",
+      "date": "2026-10-31",
+      "person": "Filip Harzer",
+      "subject": "filip-harzer",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii-rallye-dakar-9653602",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-svet/novinar-spor-v-polsku-nema-arbitra-kazda-strana-uznava-jen-svuj-ustavni-soud_2610311840_jho",
+      "quote": "jestli má nebo nemá právo odmítnout přijmout slib",
+      "reason": "Spor o nezávislost soudu a pravomoc prezidenta při jmenování soudců se týká právních záruk, a proto je kulturně relevantní. Harzer popisuje různé výklady a názor na přestavbu soudu přisuzuje analytikům. Z textu nelze určit jeho vlastní návrh.",
+      "author": "Filip Harzer v rozhovoru Tomáše Pancíře a jho (iROZHLAS)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "05484cc",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii",
+      "date": "2026-10-31",
+      "person": "Lukáš Kaňok",
+      "subject": "lukas-kanok",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii-rallye-dakar-9653602",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii-rallye-dakar-9653602",
+      "quote": "Budou zvyšovat nefixované ceny energií kromě ČEZu také další dodavatelé?",
+      "reason": "Anotace se ptá na obchodní ceny energií. Znění odpovědi chybí, takže zůstává otevřené, zda Kaňok v pořadu mluvil i o státním rozpočtu, pomoci domácnostem nebo přerozdělování.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "05484cc",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii",
+      "date": "2026-10-31",
+      "person": "Lukáš Kaňok",
+      "subject": "lukas-kanok",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii-rallye-dakar-9653602",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii-rallye-dakar-9653602",
+      "quote": "Budou zvyšovat nefixované ceny energií kromě ČEZu také další dodavatelé?",
+      "reason": "Anotace dokládá otázku k vývoji cen. Zůstává otevřené, zda odpověď řešila také zákonná práva zákazníků nebo změnu jejich možnosti volby.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "05484cc",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii",
+      "date": "2026-10-31",
+      "person": "Martin Macík",
+      "subject": "martin-macik",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii-rallye-dakar-9653602",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii-rallye-dakar-9653602",
+      "quote": "co pro závodníky znamená návrat slavné Rallye Dakar do Afriky",
+      "reason": "Anotace se ptá na důsledky změny trasy pro závodníky. V samostatném ranním rozhovoru Macík rozebírá náklady a logistiku týmů. Úplný text polední odpovědi chybí a nelze určit, zda zmiňovala veřejné výdaje nebo přerozdělování.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "05484cc",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii",
+      "date": "2026-10-31",
+      "person": "Martin Macík",
+      "subject": "martin-macik",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii-rallye-dakar-9653602",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/jedenactilety-spor-o-polsky-ustavni-soud-cez-zvysuje-ceny-energii-rallye-dakar-9653602",
+      "quote": "co pro závodníky znamená návrat slavné Rallye Dakar do Afriky",
+      "reason": "Anotace dokládá téma návratu rallye do Afriky. Samostatný ranní rozhovor se věnuje trase a sportovní soutěži. Text polední odpovědi k případným veřejným pravidlům nebo právům chybí.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "05484cc",
+      "origin": "automated"
+    }
+  ]
+}
