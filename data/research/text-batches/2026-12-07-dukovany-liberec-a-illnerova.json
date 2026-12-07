@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-07",
+  "guestProfiles": [
+    {
+      "id": "petr-jurek",
+      "name": "Petr Jurek",
+      "description": "Politolog a vedoucí Katedry politologie a mezinárodních vztahů na Fakultě filozofické Západočeské univerzity v Plzni.",
+      "portraitNote": {
+        "label": "iDNES.cz – ověřený portrét Petra Ereta",
+        "url": "https://www.idnes.cz/volby/plzen/krajske-volby-hnuti-ano-politolog-volic-politik-volic-rozhovor-jurek.A240923_819198_plzen-zpravy_vb",
+        "text": "U ověřeného portrétu je uveden fotograf Petr Eret. Oprávnění k převzetí zatím chybí."
+      },
+      "appearances": [
+        {
+          "date": "2026-10-29",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Odchody komunálních politiků z ANO v Libereckém kraji",
+          "url": "https://radiozurnal.rozhlas.cz/treni-v-dukovanech-odchody-od-ano-v-liberci-vyznamenani-pro-helenu-illnerovou-9653277",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/treni-v-dukovanech-odchody-od-ano-v-liberci-vyznamenani-pro",
+          "roleNote": "ČRo uvedl Jurka jako politologa a vedoucího katedry FF ZČU. Fakulta jeho funkci potvrzuje. V rozhovoru vysvětluje vývoj v ANO jako odborník. Program ČRo Plus uvádí termín v 18:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "FF ZČU – kolegium děkana a funkce Petra Jurka",
+            "url": "https://www.ff.zcu.cz/cs/Faculty/About-us/faculty-management/kolegium-dekana.html"
+          },
+          "economic": "Zveřejněné odpovědi vysvětlují odchody komunálních politiků z ANO. Financování médií zaznívá jako jeden z důvodů uváděných odcházejícími politiky. Rozhovor nerozebírá návrh daní, veřejných výdajů ani přerozdělování. Příspěvek je na ekonomické ose mimo rozsah.",
+          "economicEvidence": {
+            "author": "Petr Jurek v rozhovoru Tomáše Pancíře a kvr (iROZHLAS)",
+            "date": "2026-10-30",
+            "locator": "Závěrečná odpověď k důvodům odchodů",
+            "quote": "měnit financování veřejnoprávních médií nebo stavět se ke spojeneckému závazku",
+            "url": "https://www.irozhlas.cz/zpravy-domov/politolog-ano-prestava-byt-pritazlive-pro-regionalni-politiky-deni-v-koalici-se_2610300010_kvr"
+          },
+          "cultural": "Jurek rozebírá pověst značky ANO, vztahy mezi místní a celostátní politikou a styl jednání. Zveřejněné odpovědi se nezabývají změnou práv, osobních svobod ani právních záruk nezávislosti médií. Příspěvek je na kulturní ose mimo rozsah.",
+          "culturalEvidence": {
+            "author": "Petr Jurek v rozhovoru Tomáše Pancíře a kvr (iROZHLAS)",
+            "date": "2026-10-30",
+            "locator": "Odpověď k pověsti stranické značky",
+            "quote": "vliv celostátní politiky na komunální politiku je vždy minimálně nepřímý",
+            "url": "https://www.irozhlas.cz/zpravy-domov/politolog-ano-prestava-byt-pritazlive-pro-regionalni-politiky-deni-v-koalici-se_2610300010_kvr"
+          },
+          "institution": "katedra-politologie-a-mezinarodnich-vztahu-ff-zcu",
+          "affiliationRole": "Vedoucí katedry"
+        }
+      ]
+    },
+    {
+      "id": "helena-illnerova",
+      "name": "Helena Illnerová",
+      "description": "Fyzioložka a biochemička, zakladatelka české chronobiologie a bývalá předsedkyně Akademie věd ČR. V říjnu 2026 převzala Řád bílého lva.",
+      "appearances": [
+        {
+          "date": "2026-10-29",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Řád bílého lva, vědecká práce a popularizace vědy",
+          "url": "https://radiozurnal.rozhlas.cz/treni-v-dukovanech-odchody-od-ano-v-liberci-vyznamenani-pro-helenu-illnerovou-9653277",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/treni-v-dukovanech-odchody-od-ano-v-liberci-vyznamenani-pro",
+          "roleNote": "ČRo ji uvedl jako nositelku vyznamenání a bývalou předsedkyni Akademie věd. Fyziologický ústav ji ke dni ocenění uvádí jako svou emeritní vědkyni. V pořadu mluví o vlastních zkušenostech. Program ČRo Plus uvádí termín v 18:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "Fyziologický ústav AV ČR – dobová zpráva k vyznamenání a profesní role",
+            "url": "https://fgu.cas.cz/2026/10/helena-illnerova-obdrzela-rad-bileho-lva-za-mimoradne-zasluhy-o-vedu/"
+          },
+          "economic": "Rozhovor se týká vyznamenání, vědecké práce, jejího hodnocení a popularizace. Založení grantových agentur zaznívá jako vzpomínka. Zveřejněné odpovědi neřeší změnu dnešních daní, veřejných výdajů ani přerozdělování. Příspěvek je na ekonomické ose mimo rozsah.",
+          "economicEvidence": {
+            "author": "Helena Illnerová v rozhovoru Tomáše Pancíře (iROZHLAS)",
+            "date": "2026-10-29",
+            "locator": "Odpověď k dřívějším zásluhám o vědu",
+            "quote": "Byli jsme první, kdo založil grantové agentury.",
+            "url": "https://www.irozhlas.cz/zpravy-domov/statni-vyznamenani-biolozka-helena-illnerova_2610292155_zfr"
+          },
+          "cultural": "Illnerová doporučuje, aby vědci učili na vysokých školách a přilákali mladé lidi k vědě. Zveřejněné odpovědi se týkají vědecké praxe a vyznamenání a neřeší změnu závazných pravidel nebo práv. Příspěvek je na kulturní ose mimo rozsah.",
+          "culturalEvidence": {
+            "author": "Helena Illnerová v rozhovoru Tomáše Pancíře (iROZHLAS)",
+            "date": "2026-10-29",
+            "locator": "Závěrečná odpověď k popularizaci vědy",
+            "quote": "všichni dobří vědci by měli učit na vysokých školách",
+            "url": "https://www.irozhlas.cz/zpravy-domov/statni-vyznamenani-biolozka-helena-illnerova_2610292155_zfr"
+          },
+          "institution": "fyziologicky-ustav-av-cr",
+          "affiliationRole": "Emeritní vědkyně"
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "katedra-politologie-a-mezinarodnich-vztahu-ff-zcu",
+      "name": "Katedra politologie a mezinárodních vztahů FF ZČU",
+      "kind": "Univerzitní katedra",
+      "description": "Pracoviště Fakulty filozofické Západočeské univerzity v Plzni zajišťuje výuku a výzkum politologie a mezinárodních vztahů.",
+      "about": "https://www.kap.zcu.cz/cs/katedra/",
+      "publication": "https://www.ff.zcu.cz/cs/Faculty/About-us/faculty-management/kolegium-dekana.html",
+      "finding": "Fakulta potvrzuje Petra Jurka jako vedoucího katedry. V ČRo vystoupil k odchodům zastupitelů z ANO. Oprávnění k převzetí loga zatím chybí.",
+      "example": {
+        "date": "2026-10-29",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Odchody komunálních politiků z ANO v Libereckém kraji",
+        "url": "https://radiozurnal.rozhlas.cz/treni-v-dukovanech-odchody-od-ano-v-liberci-vyznamenani-pro-helenu-illnerovou-9653277"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-10-30",
+          "reason": "Jurek uvádí spor o financování médií jako jeden z důvodů odchodu členů ANO. Z rozhovoru neplyne vlastní rozpočtový návrh katedry.",
+          "document": "iROZHLAS – zveřejněné odpovědi Petra Jurka",
+          "url": "https://www.irozhlas.cz/zpravy-domov/politolog-ano-prestava-byt-pritazlive-pro-regionalni-politiky-deni-v-koalici-se_2610300010_kvr"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-10-30",
+          "reason": "Jurek popisuje postavení místních politiků a způsob jednání. V rozhovoru není doložen návrh katedry na změnu pravidel občanských práv nebo osobní volby.",
+          "document": "iROZHLAS – zveřejněné odpovědi Petra Jurka",
+          "url": "https://www.irozhlas.cz/zpravy-domov/politolog-ano-prestava-byt-pritazlive-pro-regionalni-politiky-deni-v-koalici-se_2610300010_kvr"
+        }
+      ]
+    },
+    {
+      "id": "fyziologicky-ustav-av-cr",
+      "name": "Fyziologický ústav AV ČR",
+      "kind": "Veřejná výzkumná instituce",
+      "description": "Ústav Akademie věd zkoumá fungování organismů od buněk a orgánů po biologické rytmy a další tělesné procesy.",
+      "about": "https://fgu.cas.cz/o-ustavu/zakladni-informace/",
+      "publication": "https://fgu.cas.cz/2026/10/helena-illnerova-obdrzela-rad-bileho-lva-za-mimoradne-zasluhy-o-vedu/",
+      "finding": "Ústav dokládá, že Helena Illnerová byla v době vyznamenání jeho emeritní vědkyní. V ČRo hovořila jako oceněná vědkyně. Ústav nabízí logo ke stažení. Rozsah oprávnění k převzetí zůstává neověřený.",
+      "example": {
+        "date": "2026-10-29",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Řád bílého lva, vědecká práce a popularizace vědy",
+        "url": "https://radiozurnal.rozhlas.cz/treni-v-dukovanech-odchody-od-ano-v-liberci-vyznamenani-pro-helenu-illnerovou-9653277"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-10-29",
+          "reason": "Výroční zpráva zveřejňuje hospodaření ústavu. V rozhovoru Illnerová zmiňuje vznik grantových agentur. Ani jeden z dokladů neuvádí návrh ústavu na změnu daní nebo přerozdělování.",
+          "document": "Fyziologický ústav AV ČR – výroční zpráva 2024",
+          "url": "https://fgu.cas.cz/wp-content/uploads/2025/06/VZ-2024-FGU_FINAL.pdf#page=48"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-10-29",
+          "reason": "Illnerová navrhuje, aby se vědci více věnovali výuce. Vyjádření k vědecké praxi nedokládá stanovisko ústavu k zákonným právům nebo osobní volbě.",
+          "document": "iROZHLAS – závěr rozhovoru s Helenou Illnerovou",
+          "url": "https://www.irozhlas.cz/zpravy-domov/statni-vyznamenani-biolozka-helena-illnerova_2610292155_zfr"
+        }
+      ],
+      "logoRules": "https://fgu.cas.cz/o-ustavu/zakladni-informace/"
+    }
+  ],
+  "images": {
+    "helena-illnerova": {
+      "source": "https://commons.wikimedia.org/wiki/File:Helena_Illnerov%C3%A1_(2019).jpg",
+      "credit": "Jindřich Nosek (NoJin), 2019",
+      "license": "CC BY 4.0",
+      "image": "/profily/helena-illnerova.webp",
+      "original": false,
+      "retrievalSource": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Helena_Illnerov%C3%A1_%282019%29.jpg",
+      "alt": "Helena Illnerová v roce 2019"
+    }
+  },
+  "credits": {
+    "https://radiozurnal.rozhlas.cz/treni-v-dukovanech-odchody-od-ano-v-liberci-vyznamenani-pro-helenu-illnerovou-9653277": {
+      "presenter": "Tomáš Pancíř",
+      "presenterSource": "https://radiozurnal.rozhlas.cz/treni-v-dukovanech-odchody-od-ano-v-liberci-vyznamenani-pro-helenu-illnerovou-9653277",
+      "byline": [
+        "Tomáš Pancíř"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/treni-v-dukovanech-odchody-od-ano-v-liberci-vyznamenani-pro-helenu-illnerovou-9653277",
+      "guests": [
+        "Petr Jurek",
+        "Helena Illnerová"
+      ],
+      "stationContributors": [
+        {
+          "name": "Jana Klímová (hlavní ekonomická analytička ČRo)",
+          "source": "https://informace.rozhlas.cz/jana-klimova-5344713"
+        }
+      ],
+      "creditSource": "https://radiozurnal.rozhlas.cz/treni-v-dukovanech-odchody-od-ano-v-liberci-vyznamenani-pro-helenu-illnerovou-9653277"
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/treni-v-dukovanech-odchody-od-ano-v-liberci-vyznamenani-pro",
+      "date": "2026-10-29",
+      "person": "Petr Jurek",
+      "subject": "petr-jurek",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/treni-v-dukovanech-odchody-od-ano-v-liberci-vyznamenani-pro-helenu-illnerovou-9653277",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/politolog-ano-prestava-byt-pritazlive-pro-regionalni-politiky-deni-v-koalici-se_2610300010_kvr",
+      "quote": "měnit financování veřejnoprávních médií nebo stavět se ke spojeneckému závazku",
+      "reason": "Zveřejněné odpovědi vysvětlují odchody komunálních politiků z ANO. Financování médií zaznívá jako jeden z důvodů uváděných odcházejícími politiky. Rozhovor nerozebírá návrh daní, veřejných výdajů ani přerozdělování. Příspěvek je na ekonomické ose mimo rozsah.",
+      "author": "Petr Jurek v rozhovoru Tomáše Pancíře a kvr (iROZHLAS)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "ad06d6a",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/treni-v-dukovanech-odchody-od-ano-v-liberci-vyznamenani-pro",
+      "date": "2026-10-29",
+      "person": "Petr Jurek",
+      "subject": "petr-jurek",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/treni-v-dukovanech-odchody-od-ano-v-liberci-vyznamenani-pro-helenu-illnerovou-9653277",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/politolog-ano-prestava-byt-pritazlive-pro-regionalni-politiky-deni-v-koalici-se_2610300010_kvr",
+      "quote": "vliv celostátní politiky na komunální politiku je vždy minimálně nepřímý",
+      "reason": "Jurek rozebírá pověst značky ANO, vztahy mezi místní a celostátní politikou a styl jednání. Zveřejněné odpovědi se nezabývají změnou práv, osobních svobod ani právních záruk nezávislosti médií. Příspěvek je na kulturní ose mimo rozsah.",
+      "author": "Petr Jurek v rozhovoru Tomáše Pancíře a kvr (iROZHLAS)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "ad06d6a",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/treni-v-dukovanech-odchody-od-ano-v-liberci-vyznamenani-pro",
+      "date": "2026-10-29",
+      "person": "Helena Illnerová",
+      "subject": "helena-illnerova",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/treni-v-dukovanech-odchody-od-ano-v-liberci-vyznamenani-pro-helenu-illnerovou-9653277",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/statni-vyznamenani-biolozka-helena-illnerova_2610292155_zfr",
+      "quote": "Byli jsme první, kdo založil grantové agentury.",
+      "reason": "Rozhovor se týká vyznamenání, vědecké práce, jejího hodnocení a popularizace. Založení grantových agentur zaznívá jako vzpomínka. Zveřejněné odpovědi neřeší změnu dnešních daní, veřejných výdajů ani přerozdělování. Příspěvek je na ekonomické ose mimo rozsah.",
+      "author": "Helena Illnerová v rozhovoru Tomáše Pancíře (iROZHLAS)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "ad06d6a",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/treni-v-dukovanech-odchody-od-ano-v-liberci-vyznamenani-pro",
+      "date": "2026-10-29",
+      "person": "Helena Illnerová",
+      "subject": "helena-illnerova",
+      "capacity": "independent",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/treni-v-dukovanech-odchody-od-ano-v-liberci-vyznamenani-pro-helenu-illnerovou-9653277",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/statni-vyznamenani-biolozka-helena-illnerova_2610292155_zfr",
+      "quote": "všichni dobří vědci by měli učit na vysokých školách",
+      "reason": "Illnerová doporučuje, aby vědci učili na vysokých školách a přilákali mladé lidi k vědě. Zveřejněné odpovědi se týkají vědecké praxe a vyznamenání a neřeší změnu závazných pravidel nebo práv. Příspěvek je na kulturní ose mimo rozsah.",
+      "author": "Helena Illnerová v rozhovoru Tomáše Pancíře (iROZHLAS)",
+      "revision": 1,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "ad06d6a",
+      "origin": "automated"
+    }
+  ]
+}
