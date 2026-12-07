@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-07",
+  "guestProfiles": [
+    {
+      "id": "jiri-studnicka",
+      "name": "Jiří Studnička",
+      "description": "Hasič a vedoucí oddělení komunikace Hasičského záchranného sboru ČR, který v době vydání informoval o zásazích a bezpečnostních doporučeních.",
+      "portraitNote": {
+        "text": "Zprávu iROZHLAS doprovází ilustrační fotografie. Oprávnění k převzetí ověřeného portrétu zatím chybí."
+      },
+      "appearances": [
+        {
+          "date": "2026-11-06",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Zásahy hasičů při pražském výpadku elektřiny",
+          "url": "https://radiozurnal.rozhlas.cz/vypadek-elektriny-v-praze-zmena-pravidel-penzijniho-sporeni-nedostatek-9654811",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/vypadek-elektriny-v-praze-zmena-pravidel-penzijniho-sporeni",
+          "institution": "hasicsky-zachranny-sbor-cr",
+          "affiliationRole": "Vedoucí oddělení komunikace",
+          "roleNote": "Radiožurnál Studničku uvádí mezi hosty Tomáše Pancíře. V rozhovoru zveřejněném iROZHLAS tentýž den Studnička odpovídá pro ČRo Plus za HZS a popisuje jeho zásahy. Program ČRo Plus uvádí polední vydání v 12:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "iROZHLAS – funkce a veřejné odpovědi za HZS",
+            "url": "https://www.irozhlas.cz/zpravy-domov/prahu-zasahl-vypadek-elektriny-postihl-take-velke-prazske-nemocnice-co-v-takove_2611061233_aln"
+          },
+          "economic": "Text zachycuje výjezdy hasičů a okolnosti výpadku. Tento doložený popis zásahu je mimo ekonomickou osu. Ze zdroje nelze vyvodit stanovisko Studničky ani HZS k daním, výdajům nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř a aln (iROZHLAS)",
+            "date": "2026-11-06",
+            "locator": "Odpověď Jiřího Studničky k zásahům",
+            "quote": "Vyjížděli jsme v souvislosti s tímto případem k pěti událostem",
+            "url": "https://www.irozhlas.cz/zpravy-domov/prahu-zasahl-vypadek-elektriny-postihl-take-velke-prazske-nemocnice-co-v-takove_2611061233_aln"
+          },
+          "cultural": "Doložená odpověď je bezpečnostní doporučení při havárii. Je mimo kulturní osu, která sleduje postoje ke společenským pravidlům a osobním právům.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř a aln (iROZHLAS)",
+            "date": "2026-11-06",
+            "locator": "Odpověď Jiřího Studničky k doporučením pro obyvatele",
+            "quote": "Odpojit citlivé elektrospotřebiče ze zásuvek",
+            "url": "https://www.irozhlas.cz/zpravy-domov/prahu-zasahl-vypadek-elektriny-postihl-take-velke-prazske-nemocnice-co-v-takove_2611061233_aln"
+          }
+        }
+      ]
+    },
+    {
+      "id": "katerina-javorska",
+      "name": "Kateřina Javorská",
+      "description": "Všeobecná praktická lékařka a členka vedení Pracovní skupiny venkovského lékařství. Podílí se na projektu vzdělávání v primární péči a podpory dostupnosti péče v regionech.",
+      "portraitNote": {
+        "text": "Oprávnění k převzetí ověřeného portrétu zatím chybí."
+      },
+      "appearances": [
+        {
+          "date": "2026-11-06",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Dostupnost praktických lékařů na venkově",
+          "url": "https://radiozurnal.rozhlas.cz/vypadek-elektriny-v-praze-zmena-pravidel-penzijniho-sporeni-nedostatek-9654811",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/vypadek-elektriny-v-praze-zmena-pravidel-penzijniho-sporeni",
+          "institution": "pracovni-skupina-venkovskeho-lekarstvi",
+          "affiliationRole": "Členka vedení pracovní skupiny",
+          "otherAffiliation": {
+            "institution": "spolecnost-vseobecneho-lekarstvi-cls-jep",
+            "role": "Nadřazená odborná společnost"
+          },
+          "roleNote": "Radiožurnál Javorskou uvádí jako hostku a členku vedení pracovní skupiny. Doložená funkce se vztahuje ke skupině. Znění její odpovědi a vystoupení jménem celé odborné společnosti z anotace neplynou. Program ČRo Plus uvádí polední vydání v 12:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "SVL – vedení pracovní skupiny a její zařazení",
+            "url": "https://www.svl.cz/odborne-pracovni-skupiny/venkovske-lekarstvi"
+          },
+          "economic": "Otázka se týká náboru praktiků na venkov. Z odpovědi by bylo třeba doložit, zda Javorská v tomto vydání navrhla změnu veřejných výdajů nebo způsobu financování. Anotace odpověď neobsahuje.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-11-06",
+            "locator": "Otázka k dostupnosti péče a seznam hostů",
+            "quote": "zvyšovat zájem mladých praktických lékařů a lékařek",
+            "url": "https://radiozurnal.rozhlas.cz/vypadek-elektriny-v-praze-zmena-pravidel-penzijniho-sporeni-nedostatek-9654811"
+          },
+          "cultural": "Dostupnost péče je téma vydání. Anotace nedokládá, zda Javorská navrhla změnu práv pacientů nebo závazných pravidel poskytování péče.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (ČRo)",
+            "date": "2026-11-06",
+            "locator": "Otázka k dostupnosti péče a seznam hostů",
+            "quote": "zvyšovat zájem mladých praktických lékařů a lékařek",
+            "url": "https://radiozurnal.rozhlas.cz/vypadek-elektriny-v-praze-zmena-pravidel-penzijniho-sporeni-nedostatek-9654811"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "pracovni-skupina-venkovskeho-lekarstvi",
+      "name": "Pracovní skupina venkovského lékařství",
+      "kind": "Odborná pracovní skupina",
+      "description": "Pracovní skupina Společnosti všeobecného lékařství ČLS JEP. Zabývá se dostupností péče v regionech, výzkumem a přípravou praktických lékařů na práci na venkově.",
+      "about": "https://www.svl.cz/odborne-pracovni-skupiny/venkovske-lekarstvi",
+      "publication": "https://svl.cz/odborny-obsah/aktualni-oznameni/venkov-potrebuje-praktiky-100191",
+      "finding": "ČRo v poledním vydání uvedl Kateřinu Javorskou jako členku vedení skupiny. Věcný obsah její rozhlasové odpovědi z anotace neplyne. Právo k použití samostatného loga skupiny zatím není doložené.",
+      "example": {
+        "date": "2026-11-06",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Dostupnost praktických lékařů na venkově",
+        "url": "https://radiozurnal.rozhlas.cz/vypadek-elektriny-v-praze-zmena-pravidel-penzijniho-sporeni-nedostatek-9654811"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-10",
+          "reason": "SVL popisuje vzdělávací projekt IPVZ, který je spolufinancován z evropských a státních prostředků. Projektový podklad nevyjadřuje stanovisko pracovní skupiny k celkové výši výdajů nebo přerozdělování.",
+          "document": "SVL – Venkov potřebuje praktiky, část O projektu",
+          "url": "https://svl.cz/odborny-obsah/aktualni-oznameni/venkov-potrebuje-praktiky-100191"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-06",
+          "reason": "Anotace klade otázku, jak zvýšit zájem lékařů o práci na venkově. Skupina na svém webu uvádí zlepšení dostupnosti péče mezi cíli, ale k tomuto vydání chybí její vlastní stanovisko ke změně práv nebo závazných pravidel.",
+          "document": "ČRo – anotace a role Kateřiny Javorské",
+          "url": "https://radiozurnal.rozhlas.cz/vypadek-elektriny-v-praze-zmena-pravidel-penzijniho-sporeni-nedostatek-9654811"
+        }
+      ]
+    },
+    {
+      "id": "spolecnost-vseobecneho-lekarstvi-cls-jep",
+      "name": "Společnost všeobecného lékařství ČLS JEP",
+      "kind": "Odborná společnost",
+      "description": "Odborná společnost České lékařské společnosti J. E. Purkyně pro všeobecné praktické lékařství. Připravuje odborné postupy a vzdělávání a zřizuje pracovní skupiny.",
+      "about": "https://www.svl.cz/",
+      "publication": "https://svl.cz/odborny-obsah/aktualni-oznameni/venkov-potrebuje-praktiky-100191",
+      "finding": "Anotace pořadu dokládá vazbu Kateřiny Javorské na pracovní skupinu SVL. Účast jménem celé SVL text nedokládá. Právo k použití loga společnosti zatím není doložené.",
+      "example": {
+        "date": "2026-11-06",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Dostupnost praktických lékařů na venkově",
+        "url": "https://radiozurnal.rozhlas.cz/vypadek-elektriny-v-praze-zmena-pravidel-penzijniho-sporeni-nedostatek-9654811"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-10",
+          "reason": "Zpráva vydaná SVL popisuje financování projektu IPVZ z veřejných zdrojů. Konkrétní spolufinancování projektu nepodkládá celkovou rozpočtovou pozici SVL.",
+          "document": "SVL – Venkov potřebuje praktiky, část O projektu",
+          "url": "https://svl.cz/odborny-obsah/aktualni-oznameni/venkov-potrebuje-praktiky-100191"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-10",
+          "reason": "Předseda SVL ve zprávě podporuje koordinaci institucí kvůli zdravotní péči v regionech. Zpráva neformuluje změnu práv pacientů ani závazných společenských pravidel.",
+          "document": "SVL – vyjádření předsedy Svatopluka Býmy",
+          "url": "https://svl.cz/odborny-obsah/aktualni-oznameni/venkov-potrebuje-praktiky-100191"
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://radiozurnal.rozhlas.cz/vypadek-elektriny-v-praze-zmena-pravidel-penzijniho-sporeni-nedostatek-9654811": {
+      "presenter": "Tomáš Pancíř",
+      "presenterSource": "https://radiozurnal.rozhlas.cz/vypadek-elektriny-v-praze-zmena-pravidel-penzijniho-sporeni-nedostatek-9654811",
+      "byline": [
+        "Tomáš Pancíř"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/vypadek-elektriny-v-praze-zmena-pravidel-penzijniho-sporeni-nedostatek-9654811",
+      "guests": [
+        "Jiří Studnička",
+        "Filip Pertold",
+        "Kateřina Javorská"
+      ],
+      "creditSource": "https://radiozurnal.rozhlas.cz/vypadek-elektriny-v-praze-zmena-pravidel-penzijniho-sporeni-nedostatek-9654811"
+    }
+  }
+}
