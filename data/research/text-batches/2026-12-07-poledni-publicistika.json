@@ -19,7 +19,7 @@
             "label": "Profesní příslušnost",
             "url": "https://www.soc.cas.cz/cz/lide/marketa-svarcova"
           },
-          "economic": "ČRo uvádí debatu o podmínkách platformové práce a předloze ve Sněmovně. Anotace nepopisuje stanovisko hostky k daním, veřejným výdajům nebo přerozdělování.",
+          "economic": "Anotace přiřazuje hostce rozhovor o podmínkách platformové práce. Výzkumný tým samostatně popisuje možné dopady změny na výběr daní a pojistného. Pro toto vydání chybí doklad, zda se hostka fiskálním dopadům věnovala.",
           "economicEvidence": {
             "author": "Tomáš Pancíř (ČRo)",
             "quote": "podmínky pro takzvanou platformovou práci",
@@ -27,10 +27,10 @@
             "url": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
             "date": "2026-12-06"
           },
-          "cultural": "Anotace zmiňuje předlohu k platformové práci. Z textu není patrné, zda Švarcová řešila změny práv pracovníků a jak je hodnotila.",
+          "cultural": "ČRo přiřazuje hostce samostatný vstup o chystané právní úpravě platformové práce. Předloha se týká právního postavení a ochrany pracovníků. Anotace neuvádí, které změny Švarcová podpořila ani zda mluvila za ústav.",
           "culturalEvidence": {
             "author": "Tomáš Pancíř (ČRo)",
-            "quote": "podmínky pro takzvanou platformovou práci",
+            "quote": "jak by je měla upravit předloha, kterou má na stole Poslanecká sněmovna?",
             "locator": "Anotace tématu příslušného vstupu",
             "url": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
             "date": "2026-12-06"
@@ -136,7 +136,7 @@
       "description": "Výzkumný ústav Akademie věd ČR. Zkoumá českou společnost včetně pracovních podmínek lidí pracujících přes aplikace.",
       "about": "https://www.soc.cas.cz/",
       "publication": "https://www.soc.cas.cz/cz/projekty/pracujici-pro-digitalni-platformy-na-ceskem-trhu-prace",
-      "finding": "Text vydání a profesní zdroj potvrzují příslušnost hosta.",
+      "finding": "ČRo uvádí Markétu Švarcovou u jejího pracoviště. Ústav publikuje výzkum platformové práce a shrnul vystoupení Alžběty Mangarelly ve Sněmovně z 14. října 2026. Ani jeden doklad nepřipisuje účast Švarcové v tomto pořadu ústavu jako zastupované instituci.",
       "example": {
         "date": "2026-12-06",
         "show": "Hlavní zprávy – rozhovory a komentáře",
@@ -152,11 +152,25 @@
           "url": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346"
         },
         {
+          "axis": "economic",
+          "date": "2026-10-15",
+          "reason": "Ústav shrnuje upozornění výzkumného týmu na možné dopady změny definice závislé práce na daně a pojistné. Zpráva nevyčísluje dopad a nedokládá vlastní návrh ústavu na změnu celkové daňové zátěže.",
+          "document": "Sociologický ústav AV ČR – Výzkum platformové práce",
+          "url": "https://www.soc.cas.cz/cz/aktuality/z-medii/vyzkum-platformove-prace-rizika-navrhovane-zmeny-zakoniku-prace"
+        },
+        {
           "axis": "cultural",
           "date": "2026-12-06",
           "reason": "V textu vydání chybí institucionální stanovisko k osobním právům nebo závazným společenským pravidlům.",
           "document": "ČRo – text k vydání",
           "url": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346"
+        },
+        {
+          "axis": "cultural",
+          "date": "2025-07-28",
+          "reason": "Studie Marie Heřmanové a Markéty Švarcové doporučuje silnější ochranu pracovníků a transparentnější fungování platforem. Doporučení je připsané autorkám. Podklad nedokládá schválenou pozici celého ústavu.",
+          "document": "Marie Heřmanová a Markéta Švarcová – Platformová práce v ČR",
+          "url": "https://platformy.soc.cas.cz/cs/aktuality/platformova-prace-v-cr-zkusenosti-pracujicich-doporuceni-pro-praxi-policy-paper-syri"
         }
       ]
     },

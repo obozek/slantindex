@@ -25,6 +25,7 @@ class TextBatch20261206Test(unittest.TestCase):
                                 and row["assessment"] is None for row in reviews))
         expected = {
             ("Markéta Švarcová", "economic"): "awaiting",
+            ("Markéta Švarcová", "cultural"): "relevant",
             ("Tomáš Klvaňa", "cultural"): "relevant",
             ("Věra Fejtová", "economic"): "excluded",
         }
@@ -33,6 +34,11 @@ class TextBatch20261206Test(unittest.TestCase):
             if row["recording"] == episodes[21441180]["source"] and key in expected:
                 self.assertEqual(row["status"], expected.pop(key))
         self.assertFalse(expected)
+        cultural = next(row for row in bundle["decisions"] if row["recording"] == episodes[21441180]["source"]
+                        and row["person"] == "Markéta Švarcová" and row["axis"] == "cultural")
+        correction, = cultural["corrections"]
+        self.assertEqual((correction["fromStatus"], correction["toStatus"]), ("awaiting", "relevant"))
+        self.assertEqual(correction["source"], "https://www.psp.cz/sqw/historie.sqw?o=10&t=301")
         self.assertEqual(episodes[21441167]["creditSource"], "https://plus.rozhlas.cz/vertikala-9661144/2")
         for earlier, repeat in ((21441104, 21441147), (21441123, 21441151), (21441085, 21441202)):
             self.assertEqual(episodes[earlier]["source"], episodes[repeat]["source"])

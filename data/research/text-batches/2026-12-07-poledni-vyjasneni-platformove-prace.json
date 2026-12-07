@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-07",
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni",
+      "date": "2026-12-06",
+      "person": "Markéta Švarcová",
+      "subject": "marketa-svarcova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
+      "quote": "podmínky pro takzvanou platformovou práci",
+      "reason": "Anotace přiřazuje hostce rozhovor o podmínkách platformové práce. Výzkumný tým samostatně popisuje možné dopady změny na výběr daní a pojistného. Pro toto vydání chybí doklad, zda se hostka fiskálním dopadům věnovala.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 2,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "7fe7239",
+      "origin": "automated",
+      "correctionSource": "https://www.soc.cas.cz/cz/aktuality/z-medii/vyzkum-platformove-prace-rizika-navrhovane-zmeny-zakoniku-prace",
+      "correctionReason": "Zpráva Sociologického ústavu z 15. října popisuje možné rozpočtové dopady v souvislosti s jiným vystoupením. Je podkladem k tématu, zatímco ekonomická relevance prosincového vstupu zůstává otevřená.",
+      "previousRevision": 1
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni",
+      "date": "2026-12-06",
+      "person": "Markéta Švarcová",
+      "subject": "marketa-svarcova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
+      "quote": "jak by je měla upravit předloha, kterou má na stole Poslanecká sněmovna?",
+      "reason": "ČRo přiřazuje hostce samostatný vstup o chystané právní úpravě platformové práce. Předloha se týká právního postavení a ochrany pracovníků. Anotace neuvádí, které změny Švarcová podpořila ani zda mluvila za ústav.",
+      "author": "Tomáš Pancíř (ČRo)",
+      "revision": 2,
+      "reviewedAt": "2026-12-07",
+      "ruleVersion": "7fe7239",
+      "origin": "automated",
+      "correctionSource": "https://www.psp.cz/sqw/historie.sqw?o=10&t=301",
+      "correctionReason": "Sněmovní tisk 301 a jeho projednávání před vysíláním dokládají právní povahu tématu. Anotace ČRo dokládá téma vstupu. Výrok hostky k navržené změně zůstává nedoložený.",
+      "previousRevision": 1
+    }
+  ]
+}
