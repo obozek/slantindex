@@ -271,9 +271,23 @@ def reviewed_window(directory, audit, broadcasts, timings, summary, complete, sc
             and max(review["since"], review["evidence"]["date"]) <= as_of
             and (not review["until"] or as_of < review["until"])
         }
-        return {"decisions": decisions, "assessments": {
-            key: review for key, review in reviews.items() if key in referenced | current_institutional},
-            "unmatchedEditions": unmatched}
+        public_ids = referenced | current_institutional
+        historical = {}
+        for decision in decisions:
+            for change in decision.get("corrections", ()):
+                for field in ("fromAssessment", "toAssessment"):
+                    assessment_id = change[field]
+                    review = reviews.get(assessment_id)
+                    if review is None:
+                        # Do not expose a reference to a review removed from publication.
+                        change[field] = None
+                        continue
+                    require(review["axis"] == decision["axis"], "Historical assessment axis mismatch")
+                    if assessment_id not in public_ids:
+                        historical[assessment_id] = review
+        return {"decisions": decisions,
+                "assessments": {key: review for key, review in reviews.items() if key in public_ids},
+                "historicalAssessments": historical, "unmatchedEditions": unmatched}
 
     audit["decisions"] = decisions
     audit["assessments"] = reviews

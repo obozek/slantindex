@@ -87,6 +87,7 @@ CREATE TABLE programme_inventory(schedule_title TEXT PRIMARY KEY, scheduled INTE
 CREATE TABLE axis(name TEXT PRIMARY KEY, score REAL CHECK(score BETWEEN -2 AND 2),
                   coverage REAL CHECK(coverage BETWEEN 0 AND 1), reasons_json TEXT NOT NULL);
 CREATE TABLE public_assessment(id TEXT PRIMARY KEY, subject TEXT NOT NULL, axis TEXT NOT NULL, document TEXT NOT NULL);
+CREATE TABLE historical_assessment(id TEXT PRIMARY KEY, subject TEXT NOT NULL, axis TEXT NOT NULL, document TEXT NOT NULL);
 CREATE TABLE reviewed_edition(source TEXT PRIMARY KEY, matched_recording TEXT REFERENCES recording(source),
                               published TEXT NOT NULL, show TEXT NOT NULL, topic TEXT NOT NULL, credit_source TEXT NOT NULL,
                               CHECK(matched_recording IS NULL OR matched_recording = source));
@@ -212,9 +213,10 @@ def populate(db, data):
         (ep["source"], ep["date"], candidate["id"], candidate["quote"])
         for ep in reviews.get("unmatchedEditions", []) if ep["source"] in reviewed_sources
         for candidate in ep.get("programmeCandidates", [])])
-    for key, review in reviews.get("assessments", {}).items():
-        db.execute("INSERT INTO public_assessment VALUES(?,?,?,?)", (key, review["subject"], review["axis"],
-                   json.dumps(review, ensure_ascii=False)))
+    for table, field in (("public_assessment", "assessments"), ("historical_assessment", "historicalAssessments")):
+        db.executemany(f"INSERT INTO {table} VALUES(?,?,?,?)", [
+            (key, review["subject"], review["axis"], json.dumps(review, ensure_ascii=False))
+            for key, review in reviews.get(field, {}).items()])
     for decision in decisions:
         db.execute("INSERT INTO reviewed_appearance VALUES(?,?,?,?,?)", (decision["recording"], decision["person"],
                    decision["axis"], decision.get("assessment"), json.dumps(decision, ensure_ascii=False)))

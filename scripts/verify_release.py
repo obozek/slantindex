@@ -665,7 +665,13 @@ def verify_text_reviews(data):
         unmatched.add(source)
         recordings[source] = edition
     assessments = bundle["assessments"]
+    historical = bundle.get("historicalAssessments", {})
+    if not isinstance(historical, dict):
+        raise ValueError("Invalid historical text assessments")
+    if assessments.keys() & historical.keys():
+        raise ValueError("Text assessment is duplicated in correction history")
     referenced = set()
+    referenced_history = set()
     seen = set()
     for decision in bundle["decisions"]:
         key = decision["recording"], decision["person"], decision["axis"]
@@ -679,6 +685,16 @@ def verify_text_reviews(data):
         if "premiereSlot" in decision or not all(decision[k] for k in ("person", "quote", "reason", "author")):
             raise ValueError("Invalid text review evidence")
         verify_contribution_corrections(decision)
+        if "historicalAssessments" in bundle:
+            for change in decision.get("corrections", ()):
+                for reference in (change["fromAssessment"], change["toAssessment"]):
+                    if reference is None:
+                        continue
+                    prior = assessments.get(reference) or historical.get(reference)
+                    if prior is None:
+                        raise ValueError("Missing historical text assessment")
+                    check(prior["axis"], key[2], "historical assessment axis")
+                    referenced_history.add(reference)
         assessment = decision.get("assessment")
         if decision["status"] in ("awaiting", "excluded"):
             check(assessment, None, "unscored text review assessment")
@@ -705,12 +721,14 @@ def verify_text_reviews(data):
               or decision["capacity"] not in ("independent", "politician", "public-official", "expert")):
             raise ValueError("Text assessment subject does not match the contribution")
     institutional = {item["id"]: item["name"] for item in data["institutions"]}
-    for assessment_id, review in assessments.items():
+    if not historical.keys() <= referenced_history:
+        raise ValueError("Unlinked historical text assessment")
+    for assessment_id, review in (assessments | historical).items():
         check(review["id"], assessment_id, "text assessment ID")
         verify_assessment_corrections(review)
         if review["axis"] not in AXES or review["decision"] != "approved" or review["publishable"] is not True:
             raise ValueError("Invalid public text assessment")
-        if assessment_id not in referenced and (
+        if assessment_id in assessments and assessment_id not in referenced and (
                 not review["organization"] or institutional.get(review["subject"]) != review["organization"]
                 or max(review["since"], review["evidence"]["date"]) > data["last"]
                 or review["until"] and data["last"] >= review["until"]):
