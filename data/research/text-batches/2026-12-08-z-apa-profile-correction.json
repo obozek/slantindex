@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-08",
+  "institutions": [
+    {
+      "id": "asociace-producentu-v-audiovizi",
+      "name": "Asociace producentů v audiovizi",
+      "kind": "Profesní asociace",
+      "description": "Profesní asociace producentů a produkčních společností v české audiovizi. V dubnu 2026 uváděla 177 členů v sedmi oborových sekcích; jejím předsedou byl v době obou doložených účastí Vratislav Šlajer.",
+      "about": "https://asociaceproducentu.cz/novinka/vratislav-slajer-bude-pokracovat-jako-predseda-apa-ta-ma-aktualne-177-clenu-rozrostla-se-o-sekci-digitalni-produkce",
+      "finding": "APA v říjnu 2026 odmítla avizované snížení rozpočtového rámce audiovize o miliardu korun. Hájila zachování současného systému a uvedla, že na pobídky je ročně alokováno 1,6 miliardy korun a státní dotace na selektivní podporu má v roce 2027 činit přibližně 230 milionů korun. Doklad nevyčísluje čistou změnu celkových veřejných výdajů, proto ekonomický posudek zůstává bez číselného skóre.",
+      "publication": "https://asociaceproducentu.cz/novinka/tiskove-prohlaseni",
+      "example": {
+        "date": "2026-12-07",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Státní pobídky pro filmový průmysl",
+        "url": "https://radiozurnal.rozhlas.cz/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v-izraeli-9661558"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-10-23",
+          "reason": "APA hájí zachování současného financování audiovize a uvádí 1,6 miliardy korun ročně na pobídky a přibližně 230 milionů státní dotace na selektivní podporu v roce 2027. Jde o doloženou sektorovou pozici. Zdroj ale neporovnává celkové veřejné příjmy a výdaje před a po návrhu, takže nestačí pro směr číselného skóre SlantIndexu.",
+          "document": "APA a další signatáři – Tiskové prohlášení k financování a správě Státního fondu audiovize",
+          "url": "https://asociaceproducentu.cz/novinka/tiskove-prohlaseni"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-10-23",
+          "reason": "Prohlášení odmítá zásah do odborného představenstva fondu a hájí účast domácích i zahraničních expertů. Neobsahuje však konkrétní návrh rozšířit nebo omezit osobní práva, rovnost či závazná pravidla soukromého života, proto kulturní posudek zůstává bez číselného skóre.",
+          "document": "APA a další signatáři – Tiskové prohlášení, část o představenstvu fondu",
+          "url": "https://asociaceproducentu.cz/novinka/tiskove-prohlaseni"
+        }
+      ],
+      "logoRules": "https://asociaceproducentu.cz/pro-media"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v",
+      "date": "2026-12-07",
+      "person": "Vratislav Šlajer",
+      "subject": "vratislav-slajer",
+      "capacity": "institution",
+      "organization": "Asociace producentů v audiovizi",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v-izraeli-9661558",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v-izraeli-9661558",
+      "quote": "Jak se vyvíjí spor o státní pobídky pro filmový průmysl?",
+      "reason": "Samostatně vymezený příspěvek se podle otázky ČRo týká státních filmových pobídek, tedy veřejného financování odvětví. Text neotevírá tvůrčí autonomii, osobní práva, rovnost ani závazná pravidla soukromého života. Na kulturní ose je proto tento konkrétní příspěvek doloženě mimo rozsah; nejde o hodnocení celé činnosti APA.",
+      "author": "Věra Štechrová (Radiožurnál)",
+      "revision": 2,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "cfb109b",
+      "origin": "automated",
+      "previousRevision": 1,
+      "correctionSource": "https://radiozurnal.rozhlas.cz/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v-izraeli-9661558",
+      "correctionReason": "Původní záznam zbytečně podmiňoval vyloučení znalostí celé odpovědi. Text ČRo přitom samostatný hostův příspěvek jednoznačně vymezuje otázkou k finančnímu mechanismu státních pobídek, což podle metodiky stačí k rozhodnutí o rozsahu této osy."
+    }
+  ]
+}

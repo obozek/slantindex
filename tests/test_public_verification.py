@@ -528,7 +528,7 @@ class PublicVerificationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "organization does not match"):
             verify(data)
 
-    def test_producers_association_cultural_review_does_not_decide_broadcast_relevance(self):
+    def test_producers_association_financing_topic_is_outside_cultural_axis(self):
         data = edition("observed", end=date(2026, 12, 7))
         episode = next(row for row in data["broadcasts"] if row.get("creditSource", "").endswith("-9661558"))
         bundle = data["textReviews"]
@@ -540,7 +540,10 @@ class PublicVerificationTests(unittest.TestCase):
         self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]], [(21441284, False)])
         cultural = next(row for row in bundle["decisions"] if row["recording"] == episode["source"]
                         and row["person"] == "Vratislav Šlajer" and row["axis"] == "cultural")
-        self.assertEqual((cultural["status"], cultural["assessment"], cultural["slots"]), ("awaiting", None, []))
+        self.assertEqual((cultural["status"], cultural["assessment"], cultural["slots"]), ("excluded", None, []))
+        self.assertEqual(cultural["revision"], 2)
+        self.assertEqual(cultural["corrections"][-1]["fromStatus"], "awaiting")
+        self.assertEqual(cultural["corrections"][-1]["toStatus"], "excluded")
         self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
 
     def test_kratom_review_replaces_party_fallback_with_documented_personal_score(self):
