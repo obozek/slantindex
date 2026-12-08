@@ -40,6 +40,10 @@ export function appearanceHref(guestId: string, appearance: Pick<Appearance, "da
   return "/hoste/" + guestId + "/#" + encodeURIComponent(appearanceAnchor(appearance));
 }
 
+export function unmatchedAppearanceAnchor(guestId: string, appearance: Pick<Appearance, "date" | "show" | "url">) {
+  return "bez-casu-" + guestId + "-" + appearanceAnchor(appearance);
+}
+
 const airings = dayPackets.flatMap(day => day.airings);
 const byRecording = Map.groupBy(airings, airing => airing.recording);
 const programmeByDate = new Map(dayPackets.map(day => [day.date, new Map(day.entries?.map(entry => [entry.id, entry]))]));

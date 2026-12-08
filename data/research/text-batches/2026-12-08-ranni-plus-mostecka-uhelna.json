@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-08",
+  "guestProfiles": [
+    {
+      "id": "roman-ceska",
+      "name": "Roman Češka",
+      "description": "Ekonom a bývalý předseda výkonného výboru Fondu národního majetku. V devadesátých letech působil také jako náměstek ministra a poslanec.",
+      "portraitNote": {
+        "text": "Český rozhlas u snímku uvádí kredit Repro Český rozhlas. Oprávnění k převzetí portrétu zatím chybí.",
+        "url": "https://plus.rozhlas.cz/varovani-o-mostecke-uhelne-jsem-dostal-v-roce-1998-vzpomina-byvaly-sef-fondu-9661500",
+        "label": "Snímek v článku ČRo"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-07",
+          "show": "Ranní Plus",
+          "topic": "Převzetí Mostecké uhelné a tehdejší postup Fondu národního majetku",
+          "url": "https://plus.rozhlas.cz/varovani-o-mostecke-uhelne-jsem-dostal-v-roce-1998-vzpomina-byvaly-sef-fondu-9661500",
+          "archiveUrl": "https://www.mujrozhlas.cz/ranni-plus/varovani-o-mostecke-uhelne-jsem-dostal-v-roce-1998-vzpomina-byvaly-sef-fondu-narodniho",
+          "exactSlotUnknown": true,
+          "professionalSource": {
+            "label": "Dominikánská 8 – profesní medailon Romana Češky",
+            "url": "https://dominikanska8.cz/akce/449/frantiskova-vize-ekonomiky"
+          },
+          "roleNote": "ČRo zpovídá Češku jako bývalého předsedu výkonného výboru Fondu národního majetku a pamětníka kauzy. Fond byl zrušen v roce 2006. Zmínění manažeři Mostecké uhelné jsou předmětem rozhovoru. Otázky kladl Tomáš Pavlíček, článek je podepsaný také redakční zkratkou ntu. Dva ranní bloky zmiňují kauzu bez jména hosta.",
+          "economic": "Rozhovor se týká nakládání se státním podílem v Mostecké uhelné. Češka popisuje konkrétní převzetí a tehdejší kroky fondu. Z této výpovědi nelze odvodit jeho postoj k celkové výši daní, veřejných výdajů nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Tomáš Pavlíček, otázka položená Romanu Češkovi (ČRo Plus)",
+            "date": "2026-12-07",
+            "url": "https://plus.rozhlas.cz/varovani-o-mostecke-uhelne-jsem-dostal-v-roce-1998-vzpomina-byvaly-sef-fondu-9661500",
+            "quote": "prodejem menšinového podílu",
+            "locator": "Otázka k prodeji státního podílu a Češkova odpověď"
+          },
+          "cultural": "Rozhovor rekonstruuje převzetí jedné těžební společnosti, postup fondu a vyšetřování této kauzy. Pasáž o tlaku na policii se týká okolností tehdejšího vyšetřování. Doložený příspěvek je na kulturní ose mimo rozsah.",
+          "culturalEvidence": {
+            "author": "Roman Češka v rozhovoru Tomáše Pavlíčka (ČRo Plus)",
+            "date": "2026-12-07",
+            "url": "https://plus.rozhlas.cz/varovani-o-mostecke-uhelne-jsem-dostal-v-roce-1998-vzpomina-byvaly-sef-fondu-9661500",
+            "quote": "k soudům se případ vůbec nedostal",
+            "locator": "Odpověď o průběhu tehdejšího vyšetřování"
+          }
+        }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "roman-ceska",
+      "institution": "fond-narodniho-majetku-cr",
+      "role": "Bývalý předseda výkonného výboru",
+      "checked": "2026-12-07",
+      "source": "https://plus.rozhlas.cz/varovani-o-mostecke-uhelne-jsem-dostal-v-roce-1998-vzpomina-byvaly-sef-fondu-9661500",
+      "label": "ČRo Plus – historická funkce ve fondu"
+    }
+  ],
+  "institutions": [
+    {
+      "id": "fond-narodniho-majetku-cr",
+      "name": "Fond národního majetku České republiky",
+      "kind": "Zaniklá veřejná instituce",
+      "description": "Fond spravoval a převáděl majetek státu určený k privatizaci. Zanikl k 1. lednu 2006. Jeho práva a povinnosti přešly na stát.",
+      "about": "https://e-sbirka.gov.cz/sb/2005/178",
+      "publication": "https://mf.gov.cz/assets/attachments/Vyhodnoceni_2002_Vyrocni-zprava-FNM-CZ-2002.pdf#page=1",
+      "finding": "Výroční zpráva obsahuje historické logo. Oprávnění k jeho převzetí zatím chybí. Češka v Ranním Plus vzpomíná jako bývalý předseda výkonného výboru.",
+      "example": {
+        "date": "2026-12-07",
+        "show": "Ranní Plus",
+        "topic": "Převzetí Mostecké uhelné a tehdejší postup Fondu národního majetku",
+        "url": "https://plus.rozhlas.cz/varovani-o-mostecke-uhelne-jsem-dostal-v-roce-1998-vzpomina-byvaly-sef-fondu-9661500"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2006-01-01",
+          "document": "Zákon č. 178/2005 Sb., § 1 a § 2",
+          "url": "https://e-sbirka.gov.cz/sb/2005/178",
+          "reason": "Zákon upravuje převod práv a povinností zrušeného fondu na stát a další správu privatizovaného majetku. Z působnosti fondu ani z Češkovy pozdější vzpomínky nelze doložit jeho vlastní stanovisko k celkovým daním nebo přerozdělování."
+        },
+        {
+          "axis": "cultural",
+          "date": "2006-01-01",
+          "document": "Zákon č. 178/2005 Sb., § 1 a § 2",
+          "url": "https://e-sbirka.gov.cz/sb/2005/178",
+          "reason": "Zákon dokládá privatizační působnost a zánik fondu. Stanovisko fondu k rozšiřování, zachování nebo omezování konkrétních práv podklady nedokládají."
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/varovani-o-mostecke-uhelne-jsem-dostal-v-roce-1998-vzpomina-byvaly-sef-fondu-9661500": {
+      "interviewer": "Tomáš Pavlíček",
+      "interviewerSource": "https://plus.rozhlas.cz/varovani-o-mostecke-uhelne-jsem-dostal-v-roce-1998-vzpomina-byvaly-sef-fondu-9661500",
+      "byline": [
+        "Tomáš Pavlíček",
+        "ntu"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/varovani-o-mostecke-uhelne-jsem-dostal-v-roce-1998-vzpomina-byvaly-sef-fondu-9661500",
+      "creditSource": "https://plus.rozhlas.cz/varovani-o-mostecke-uhelne-jsem-dostal-v-roce-1998-vzpomina-byvaly-sef-fondu-9661500",
+      "guests": [
+        "Roman Češka"
+      ]
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/ranni-plus/varovani-o-mostecke-uhelne-jsem-dostal-v-roce-1998-vzpomina-byvaly-sef-fondu-narodniho",
+      "date": "2026-12-07",
+      "person": "Roman Češka",
+      "subject": "roman-ceska",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/varovani-o-mostecke-uhelne-jsem-dostal-v-roce-1998-vzpomina-byvaly-sef-fondu-9661500",
+      "scopeSource": "https://plus.rozhlas.cz/varovani-o-mostecke-uhelne-jsem-dostal-v-roce-1998-vzpomina-byvaly-sef-fondu-9661500",
+      "quote": "prodejem menšinového podílu",
+      "reason": "Rozhovor se týká nakládání se státním podílem v Mostecké uhelné. Češka popisuje konkrétní převzetí a tehdejší kroky fondu. Z této výpovědi nelze odvodit jeho postoj k celkové výši daní, veřejných výdajů nebo přerozdělování.",
+      "author": "Tomáš Pavlíček, otázka položená Romanu Češkovi (ČRo Plus)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "origin": "automated",
+      "ruleVersion": "cff9eb4"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/ranni-plus/varovani-o-mostecke-uhelne-jsem-dostal-v-roce-1998-vzpomina-byvaly-sef-fondu-narodniho",
+      "date": "2026-12-07",
+      "person": "Roman Češka",
+      "subject": "roman-ceska",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/varovani-o-mostecke-uhelne-jsem-dostal-v-roce-1998-vzpomina-byvaly-sef-fondu-9661500",
+      "scopeSource": "https://plus.rozhlas.cz/varovani-o-mostecke-uhelne-jsem-dostal-v-roce-1998-vzpomina-byvaly-sef-fondu-9661500",
+      "quote": "k soudům se případ vůbec nedostal",
+      "reason": "Rozhovor rekonstruuje převzetí jedné těžební společnosti, postup fondu a vyšetřování této kauzy. Pasáž o tlaku na policii se týká okolností tehdejšího vyšetřování. Doložený příspěvek je na kulturní ose mimo rozsah.",
+      "author": "Roman Češka v rozhovoru Tomáše Pavlíčka (ČRo Plus)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "origin": "automated",
+      "ruleVersion": "cff9eb4"
+    }
+  ]
+}

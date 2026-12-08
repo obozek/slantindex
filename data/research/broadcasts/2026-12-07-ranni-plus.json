@@ -1,0 +1,27 @@
+[
+  {
+    "show": "Ranní Plus",
+    "date": "2026-12-07",
+    "topic": "Převzetí Mostecké uhelné a tehdejší postup Fondu národního majetku",
+    "source": "https://www.mujrozhlas.cz/ranni-plus/varovani-o-mostecke-uhelne-jsem-dostal-v-roce-1998-vzpomina-byvaly-sef-fondu-narodniho",
+    "creditSource": "https://plus.rozhlas.cz/varovani-o-mostecke-uhelne-jsem-dostal-v-roce-1998-vzpomina-byvaly-sef-fondu-9661500",
+    "guestCredits": [
+      {
+        "name": "Roman Češka",
+        "capacity": "bývalý předseda výkonného výboru fondu, pamětník kauzy"
+      }
+    ],
+    "organizations": [],
+    "programmeCandidates": [
+      {
+        "id": 21441256,
+        "quote": "Proč se soud vrací skoro po třiceti letech ke kauze Mostecké uhelné?"
+      },
+      {
+        "id": 21441261,
+        "quote": "Bylo možné zabránit utajenému ovládnutí Mostecké uhelné jejími manažery?"
+      }
+    ],
+    "slots": []
+  }
+]

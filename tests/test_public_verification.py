@@ -159,6 +159,22 @@ class PublicVerificationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Invalid unmatched text review edition"):
             verify(data)
 
+    def test_roman_ceska_keeps_both_candidates_out_of_the_weighted_release(self):
+        data = edition("observed", end=date(2026, 12, 7))
+        reviews = data["textReviews"]
+        interview, = (row for row in reviews["unmatchedEditions"]
+                      if row["creditSource"].endswith("-9661500"))
+        self.assertEqual([row["id"] for row in interview["programmeCandidates"]], [21441256, 21441261])
+        self.assertNotIn(interview["source"], {row["source"] for row in data["broadcasts"]})
+        decisions = [row for row in reviews["decisions"] if row["recording"] == interview["source"]]
+        self.assertEqual(
+            {(row["person"], row["axis"], row["status"]) for row in decisions},
+            {("Roman Češka", "economic", "relevant"), ("Roman Češka", "cultural", "excluded")},
+        )
+        self.assertTrue(all(not row["slots"] and row["assessment"] is None
+                            and row["organization"] is None for row in decisions))
+        self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
+
     def test_budget_debates_link_scores_to_their_owners_without_weighting(self):
         data = edition("observed", end=date(2026, 12, 4))
         bundle = data["textReviews"]

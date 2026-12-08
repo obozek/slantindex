@@ -1,5 +1,5 @@
 ---
-import {appearanceHref, guests, guestsByExcerpt, excerptBlocks} from "../../lib/profiles";
+import {appearanceHref, guests, guestsByExcerpt, excerptBlocks, unmatchedAppearanceAnchor} from "../../lib/profiles";
 import GuestLinks from "../../components/GuestLinks.astro";
 import Layout from "../../components/Layout.astro";
 import { dateText, number, timeText } from "../../lib/data";
@@ -40,7 +40,7 @@ const clock = new Intl.DateTimeFormat("cs-CZ", {timeZone: "Europe/Prague", hour:
     <a href={"/den/" + day.date + ".json"}>Denní data v JSON</a></p>
   {untimedGuests.length > 0 && <section id="hoste-bez-casu">
     <h2>Hosté bez ověřeného času vysílání</h2>
-    <ul>{untimedGuests.map(({guest, appearance}) => <li>
+    <ul>{untimedGuests.map(({guest, appearance}) => <li id={unmatchedAppearanceAnchor(guest.id, appearance)}>
       <a href={appearanceHref(guest.id, appearance)}>{guest.name}</a> · {appearance.show}<br/>
       <a href={appearance.url}>{appearance.topic}</a>
       <GuestLinks source={appearance.url}/>
