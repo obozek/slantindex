@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-09",
+  "institutions": [
+    {
+      "id": "ods",
+      "name": "ODS",
+      "kind": "Politická strana",
+      "description": "Občanská demokratická strana se označuje za liberálněkonzervativní stranu. Ve svých principech zdůrazňuje svobodu jednotlivce, vládu práva, volný trh, soukromé vlastnictví, nízké daně, ochranu soukromí a malý stát.",
+      "about": "https://www.ods.cz/o-nas",
+      "finding": "Veřejné posudky patří ODS, nikoli automaticky jejím jednotlivým členům. Od 13. června 2026 má ODS ekonomické skóre −1 za návrhy výdajové brzdy, většího podílu soukromých zdrojů ve zdravotnictví, penzích a sociálních službách, druhého pilíře a částečné privatizace. Kulturní skóre +1 od stejného data vychází z odporu proti plošnému skenování soukromých zpráv, zákazu VPN a dalším zásahům do digitálního soukromí. Obě hodnoty jsou omezené na doložené návrhy a nepředstavují obecnou nálepku strany.",
+      "publication": "https://www.ods.cz/ideova-konference-2026/program",
+      "example": {
+        "date": "2026-11-12",
+        "show": "Pro a proti",
+        "topic": "Návrh ústavního zákona o obecném referendu",
+        "url": "https://plus.rozhlas.cz/nevybavuji-si-kdy-cesko-potrebovalo-referendum-zni-z-ods-obohacuje-demokracii-9656069"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-06-13",
+          "document": "ODS · ideová konference, blok Ekonomika, finance a infrastruktura",
+          "url": "https://www.ods.cz/ideova-konference-2026/ekonomika-finance-infrastruktura",
+          "reason": "Posudek ODS −1 od 13. června 2026: Jan Skopeček za ODS navrhl výdajovou brzdu, větší podíl soukromých zdrojů ve zdravotnictví, penzích a sociálních službách, druhý důchodový pilíř a částečnou privatizaci státních podniků. Jde o omezený posun od veřejného financování. Program současně chce nahradit výpadek ze snížení zdanění práce jinými daněmi a zachovat veřejné investice, proto podklad nestačí pro −2. Skóre se použije pouze u doloženého zastupování ODS a pouze tam, kde nemá osoba vlastní platný posudek."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-06-13",
+          "document": "ODS · ideová konference, blok Evropské záležitosti",
+          "url": "https://www.ods.cz/ideova-konference-2026/evropske-zalezitosti",
+          "reason": "Posudek ODS +1 od 13. června 2026: Ondřej Krutílek za ODS odmítl Chat Control a zákaz VPN a požadoval zachování svobody internetu. Jde o ochranu soukromí a osobní volby v jedné digitální oblasti, nikoli o široký program práv ve více oblastech, proto podklad nestačí pro +2. Skóre se použije pouze u doloženého zastupování ODS a pouze tam, kde nemá osoba vlastní platný posudek."
+        }
+      ]
+    }
+  ]
+}
