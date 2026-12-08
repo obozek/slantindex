@@ -8,6 +8,7 @@ interface EditionCredits {
   presenters?: string[];
   creditSource?: string;
   textBy?: string;
+  editor?: string;
   archivalVoice?: string;
   archivalVoiceSource?: string;
   commentaryAuthors?: {name: string; source: string}[];
@@ -60,7 +61,7 @@ const dramaturgyAndSigned = roles?.dramaturgy && roles.byline?.length === 1 &&
   {index > 0 && " · "}<a href={href}>{guest.name}</a>
   {institution && <> ({affiliationRole ? affiliationRole.toLocaleLowerCase("cs") + " · " : workplace && "pracoviště: "}<a href={"/instituce/" + institution.id + "/"}>{institution.name}</a>)</>}
 </>; })}{additionalGuests.map(role => <> · {role}</>)}</p>}
-{roles && (presenter || roles.textBy || roles.archivalVoice || roles.interviewer || roles.preparedBy || roles.bookAuthor || roles.dramaturgy || roles.director || roles.cast || !!roles.byline?.length || roles.studentCoParticipant || roles.simulcast) && <p><small>
+{roles && (presenter || roles.textBy || roles.editor || roles.archivalVoice || roles.interviewer || roles.preparedBy || roles.bookAuthor || roles.dramaturgy || roles.director || roles.cast || !!roles.byline?.length || roles.studentCoParticipant || roles.simulcast) && <p><small>
   {presenter && <>{sharedByline ? "Moderování a autorství článku ČRo: " : presenterLabel}{presenterSource ? <a href={presenterSource}>{presenter}</a> : presenter}. </>}
   {roles.interviewer && <>{interviewerSigned ? "Rozhovor a autorství článku ČRo · " : "Rozhovor vede "}{interviewerSource ? <a href={interviewerSource}>{roles.interviewer}</a> : roles.interviewer}. </>}
   {roles.bookAuthor && <>Autor knižní předlohy · {roles.creditSource ? <a href={roles.creditSource}>{roles.bookAuthor}</a> : roles.bookAuthor}. </>}
@@ -71,6 +72,7 @@ const dramaturgyAndSigned = roles?.dramaturgy && roles.byline?.length === 1 &&
   {!sharedByline && !interviewerSigned && !preparedAndSigned && !dramaturgyAndSigned && roles.byline?.length && <>Podpis článku ČRo: {roles.bylineSource ? <a href={roles.bylineSource}>{roles.byline.join(", ")}</a> : roles.byline.join(", ")}.</>}
   {roles.archivalVoice && <>Archivní hlas · {roles.archivalVoiceSource ? <a href={roles.archivalVoiceSource}>{roles.archivalVoice}</a> : roles.archivalVoice}. </>}
   {roles.textBy && <>Textová verze: {roles.creditSource ? <a href={roles.creditSource}>{roles.textBy}</a> : roles.textBy}. </>}
+  {roles.editor && <>Editace · {roles.creditSource ? <a href={roles.creditSource}>{roles.editor}</a> : roles.editor}. </>}
   {roles.studentCoParticipant && <>Spoluúčinkuje student. </>}
   {roles.simulcast && <> Souběžné vysílání: <a href={roles.simulcast.schedule}>{roles.simulcast.station} · termín {roles.simulcast.slotId}</a>{roles.simulcast.policy && <> · <a href={roles.simulcast.policy}>Doklad ČRo o společném vysílání</a></>}.</>}
 </small></p>}

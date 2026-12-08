@@ -1,0 +1,33 @@
+[
+  {
+    "show": "Reparát",
+    "date": "2026-12-07",
+    "topic": "Studium na univerzitách třetího věku",
+    "source": "https://plus.rozhlas.cz/do-skoly-i-v-sedmdesati-univerzity-tretiho-veku-nabizeji-poznani-pohyb-i-nove-9661486",
+    "creditSource": "https://plus.rozhlas.cz/do-skoly-i-v-sedmdesati-univerzity-tretiho-veku-nabizeji-poznani-pohyb-i-nove-9661486",
+    "guestCredits": [
+      {
+        "name": "Kateřina Pevná",
+        "capacity": "odborná hostka, vedoucí Oddělení vzdělávání seniorů a viceprezidentka AU3V"
+      }
+    ],
+    "unnamedGuestCount": 2,
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21441299,
+        "start": "2026-12-07T14:33:00+01:00",
+        "end": "2026-12-07T15:00:00+01:00",
+        "repeat": false,
+        "programmeQuote": "Proč je v Česku takový zájem o univerzity třetího věku a co se tam studenti v seniorském věku učí?"
+      },
+      {
+        "id": 21441328,
+        "start": "2026-12-07T20:34:00+01:00",
+        "end": "2026-12-07T21:00:00+01:00",
+        "repeat": true,
+        "programmeQuote": "Proč je v Česku takový zájem o univerzity třetího věku a co se tam studenti v seniorském věku učí?"
+      }
+    ]
+  }
+]

@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-08",
+  "guestProfiles": [
+    {
+      "id": "katerina-pevna",
+      "name": "Kateřina Pevná",
+      "description": "Odbornice na vzdělávání seniorů a mezigenerační učení. Vede Oddělení vzdělávání seniorů Institutu celoživotního vzdělávání MENDELU a je viceprezidentkou Asociace univerzit třetího věku.",
+      "portraitNote": {
+        "text": "MENDELU zveřejňuje portrét v medailonku pro média. Oprávnění k převzetí snímku zatím chybí.",
+        "label": "MENDELU – medailonek pro média",
+        "url": "https://mendelu.cz/o-univerzite/pro-media/"
+      },
+      "appearances": [
+        {
+          "date": "2026-12-07",
+          "show": "Reparát",
+          "topic": "Studium na univerzitách třetího věku",
+          "url": "https://plus.rozhlas.cz/do-skoly-i-v-sedmdesati-univerzity-tretiho-veku-nabizeji-poznani-pohyb-i-nove-9661486",
+          "archiveUrl": "https://plus.rozhlas.cz/do-skoly-i-v-sedmdesati-univerzity-tretiho-veku-nabizeji-poznani-pohyb-i-nove-9661486",
+          "institution": "institut-celozivotniho-vzdelavani-mendelu",
+          "workplace": "Oddělení vzdělávání seniorů, Institut celoživotního vzdělávání MENDELU",
+          "affiliationRole": "Vedoucí",
+          "professionalSource": {
+            "label": "Institut celoživotního vzdělávání MENDELU – oddělení a funkce",
+            "url": "https://icv.mendelu.cz/seniorske-vzdelavani/kontakty/"
+          },
+          "otherAffiliation": {
+            "institution": "asociace-univerzit-tretiho-veku",
+            "role": "Viceprezidentka",
+            "source": "https://au3v.cz/o-au3v/"
+          },
+          "roleNote": "Pevná v debatě podává odborný výklad o fungování kurzů. ČRo uvádí obě její funkce. Rozhovor dokládá příslušnost, konkrétní stanovisko jedné z institucí v něm doloženo není. Diskusi moderovala Daniela Vrbová. ČRo Plus uvádí termín ve 14:33 a ve 20:34 jeho reprízu.",
+          "economic": "Pevná popisuje běžný poplatek za semestr. Cena konkrétního kurzu sama o sobě nedokládá návrh na změnu veřejných výdajů nebo přerozdělování. Text k vydání neumožňuje rozhodnout, zda se příspěvek zabýval také financováním ze státního rozpočtu.",
+          "economicEvidence": {
+            "author": "Veronika Gábor a Daniela Vrbová (ČRo Plus)",
+            "date": "2026-12-07",
+            "quote": "obvykle platí 800 až 1200 korun",
+            "locator": "Oddíl Senioři se ptají jinak – poplatek za semestr",
+            "url": "https://plus.rozhlas.cz/do-skoly-i-v-sedmdesati-univerzity-tretiho-veku-nabizeji-poznani-pohyb-i-nove-9661486"
+          },
+          "cultural": "Pevná popisuje, jak probíhá dobrovolné vzdělávání seniorů a společné kurzy s mladšími studenty. ČRo zasazuje pasáž o předsudcích do výkladu o pedagogické praxi. Doložený příspěvek se týká způsobu výuky a mezigeneračního kontaktu.",
+          "culturalEvidence": {
+            "author": "Veronika Gábor a Daniela Vrbová (ČRo Plus)",
+            "date": "2026-12-07",
+            "quote": "Univerzita zkouší také společné kurzy seniorů s běžnými studenty",
+            "locator": "Oddíl Chráněný čas bez střední generace – společné semináře",
+            "url": "https://plus.rozhlas.cz/do-skoly-i-v-sedmdesati-univerzity-tretiho-veku-nabizeji-poznani-pohyb-i-nove-9661486"
+          }
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/do-skoly-i-v-sedmdesati-univerzity-tretiho-veku-nabizeji-poznani-pohyb-i-nove-9661486": {
+      "presenter": "Daniela Vrbová",
+      "presenterSource": "https://plus.rozhlas.cz/do-skoly-i-v-sedmdesati-univerzity-tretiho-veku-nabizeji-poznani-pohyb-i-nove-9661486",
+      "editor": "Markéta Vozková",
+      "byline": [
+        "Daniela Vrbová",
+        "Veronika Gábor"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/do-skoly-i-v-sedmdesati-univerzity-tretiho-veku-nabizeji-poznani-pohyb-i-nove-9661486",
+      "creditSource": "https://plus.rozhlas.cz/do-skoly-i-v-sedmdesati-univerzity-tretiho-veku-nabizeji-poznani-pohyb-i-nove-9661486",
+      "guests": [
+        "Kateřina Pevná"
+      ],
+      "additionalGuests": [
+        "účastnice univerzit třetího věku"
+      ]
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://plus.rozhlas.cz/do-skoly-i-v-sedmdesati-univerzity-tretiho-veku-nabizeji-poznani-pohyb-i-nove-9661486",
+      "date": "2026-12-07",
+      "person": "Kateřina Pevná",
+      "subject": "katerina-pevna",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/do-skoly-i-v-sedmdesati-univerzity-tretiho-veku-nabizeji-poznani-pohyb-i-nove-9661486",
+      "scopeSource": "https://plus.rozhlas.cz/do-skoly-i-v-sedmdesati-univerzity-tretiho-veku-nabizeji-poznani-pohyb-i-nove-9661486",
+      "quote": "obvykle platí 800 až 1200 korun",
+      "reason": "Pevná popisuje běžný poplatek za semestr. Cena konkrétního kurzu sama o sobě nedokládá návrh na změnu veřejných výdajů nebo přerozdělování. Text k vydání neumožňuje rozhodnout, zda se příspěvek zabýval také financováním ze státního rozpočtu.",
+      "author": "Veronika Gábor a Daniela Vrbová (ČRo Plus)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "origin": "automated",
+      "ruleVersion": "3cefe5c"
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/do-skoly-i-v-sedmdesati-univerzity-tretiho-veku-nabizeji-poznani-pohyb-i-nove-9661486",
+      "date": "2026-12-07",
+      "person": "Kateřina Pevná",
+      "subject": "katerina-pevna",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/do-skoly-i-v-sedmdesati-univerzity-tretiho-veku-nabizeji-poznani-pohyb-i-nove-9661486",
+      "scopeSource": "https://plus.rozhlas.cz/do-skoly-i-v-sedmdesati-univerzity-tretiho-veku-nabizeji-poznani-pohyb-i-nove-9661486",
+      "quote": "Univerzita zkouší také společné kurzy seniorů s běžnými studenty",
+      "reason": "Pevná popisuje, jak probíhá dobrovolné vzdělávání seniorů a společné kurzy s mladšími studenty. ČRo zasazuje pasáž o předsudcích do výkladu o pedagogické praxi. Doložený příspěvek se týká způsobu výuky a mezigeneračního kontaktu.",
+      "author": "Veronika Gábor a Daniela Vrbová (ČRo Plus)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "origin": "automated",
+      "ruleVersion": "3cefe5c"
+    }
+  ],
+  "institutions": [
+    {
+      "id": "institut-celozivotniho-vzdelavani-mendelu",
+      "name": "Institut celoživotního vzdělávání MENDELU",
+      "kind": "Vysokoškolský ústav",
+      "description": "Pracoviště Mendelovy univerzity v Brně. Oddělení vzdělávání seniorů organizuje Univerzitu třetího věku a Mezigenerační univerzitu.",
+      "about": "https://icv.mendelu.cz/",
+      "publication": "https://icv.mendelu.cz/seniorske-vzdelavani/mezigeneracni-univerzita/",
+      "finding": "MENDELU uvádí Pevnou jako vedoucí oddělení a metodičku Mezigenerační univerzity. Pro konkrétní debatu uvádí stejnou profesní vazbu také ČRo.",
+      "example": {
+        "date": "2026-12-07",
+        "show": "Reparát",
+        "topic": "Studium na univerzitách třetího věku",
+        "url": "https://plus.rozhlas.cz/do-skoly-i-v-sedmdesati-univerzity-tretiho-veku-nabizeji-poznani-pohyb-i-nove-9661486"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-07",
+          "reason": "Popis poplatků v pořadu je praktická informace pro zájemce o kurzy. Doložený návrh institutu k rozsahu veřejných výdajů chybí.",
+          "url": "https://plus.rozhlas.cz/do-skoly-i-v-sedmdesati-univerzity-tretiho-veku-nabizeji-poznani-pohyb-i-nove-9661486",
+          "document": "ČRo Plus – Senioři se ptají jinak"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-07",
+          "reason": "Mezigenerační univerzita připravuje společný program pro prarodiče a vnoučata. Popis vlastní výuky nedokládá institucionální návrh měnit práva nebo závazná pravidla.",
+          "url": "https://icv.mendelu.cz/seniorske-vzdelavani/mezigeneracni-univerzita/",
+          "document": "ICV MENDELU – Mezigenerační univerzita"
+        }
+      ],
+      "logoRules": "https://mendelu.cz/en/employee/documents/"
+    },
+    {
+      "id": "asociace-univerzit-tretiho-veku",
+      "name": "Asociace univerzit třetího věku České republiky",
+      "kind": "Sdružení vysokých škol",
+      "description": "Sdružuje české vysoké školy nabízející vzdělávání seniorů. Podporuje sdílení zkušeností a spolupracuje s ministerstvem školství na otázkách financování programů.",
+      "about": "https://au3v.cz/",
+      "publication": "https://au3v.cz/o-au3v/",
+      "finding": "Přehled vedení dokládá funkci viceprezidentky Kateřiny Pevné. ČRo tuto funkci uvádí při představení odborné hostky.",
+      "example": {
+        "date": "2026-12-07",
+        "show": "Reparát",
+        "topic": "Studium na univerzitách třetího věku",
+        "url": "https://plus.rozhlas.cz/do-skoly-i-v-sedmdesati-univerzity-tretiho-veku-nabizeji-poznani-pohyb-i-nove-9661486"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-07",
+          "reason": "Asociace se hlásí k partnerství s MŠMT při financování univerzit třetího věku. Samotné vymezení této role nedokládá návrh zvýšit nebo snížit veřejné výdaje.",
+          "url": "https://au3v.cz/o-au3v/",
+          "document": "Asociace univerzit třetího věku – O AU3V"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-07",
+          "reason": "Mezi cíli asociace je podpora kvality vzdělávání seniorů. Dostupný popis činnosti ani text pořadu nedokládají její návrh měnit práva nebo závazná společenská pravidla.",
+          "url": "https://au3v.cz/o-au3v/",
+          "document": "Asociace univerzit třetího věku – O AU3V"
+        }
+      ]
+    }
+  ]
+}

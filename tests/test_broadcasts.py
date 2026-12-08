@@ -51,3 +51,25 @@ class ObservedBroadcastsTest(unittest.TestCase):
             Path(tmp, "duplicate.json").write_text(json.dumps([record, record]))
             with self.assertRaisesRegex(ValueError, "slot ID"):
                 observed_broadcasts(Path(tmp), date.min, date.max)
+
+    def test_sourced_unnamed_guests_count_once_per_recording(self):
+        day = date(2026, 12, 7)
+        catalogue = ROOT / "2026-12-07-reparat-univerzity-tretiho-veku.json"
+        original, = json.loads(catalogue.read_text())
+        with TemporaryDirectory() as tmp:
+            path = Path(tmp, "programme.json")
+            path.write_text(json.dumps([original]))
+            episode, = observed_broadcasts(Path(tmp), day, day)
+            self.assertEqual(episode["listedGuestCount"], 3)
+            self.assertNotIn("guestCredits", episode)
+            self.assertNotIn("unnamedGuestCount", episode)
+            self.assertEqual(episode["organizations"], [])
+            self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]],
+                             [(21441299, False), (21441328, True)])
+            for record in ({**original, "unnamedGuestCount": True},
+                           {**original, "unnamedGuestCount": -1},
+                           {key: value for key, value in original.items() if key != "creditSource"}):
+                with self.subTest(count=record["unnamedGuestCount"], source=record.get("creditSource")):
+                    path.write_text(json.dumps([record]))
+                    with self.assertRaisesRegex(ValueError, "unnamed guest credits"):
+                        observed_broadcasts(Path(tmp), day, day)

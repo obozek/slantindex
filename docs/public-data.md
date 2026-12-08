@@ -18,7 +18,7 @@ curl -fsS "$SITE/summary.json" | jq '{mode, period, axes, matched, auditedSample
 curl -fsS "$SITE/data.json" | jq '.broadcasts[] | select(.show == "Interview Plus") | {topic, recording: .source, airings: [.slots[] | {start, end, repeat, schedule: .source}]}'
 ```
 
-When a recording has a sourced guest list, `broadcasts[].listedGuestCount` and SQLite `recording.listed_guest_count` give the number listed for that recording, including station contributors. An omitted field (SQL NULL) means the list has not been recorded. Distinct people across recordings and credited airtime require separate evidence.
+When a recording has sourced guest credits, `broadcasts[].listedGuestCount` and SQLite `recording.listed_guest_count` give their total, including station contributors and participants counted without a public credit by name. An omitted field (SQL NULL) means credits have not been recorded. Distinct people across recordings and credited airtime require separate evidence.
 
 Where an airing has audio evidence for both ends of an interview, `broadcasts[].slots[].interviewCues` gives the original audio URL, its SHA-256 and paired introduction and farewell windows in seconds from the start of that file. The show directory links directly to these windows. SQLite exposes the same values in `interview_cue`, keyed by airing ID and interview ordinal. The summary's `interviewCues.airings` and `interviewCues.interviews` count the documented pairs for this build. These listening cues can include the presenter's voice. The calculation of credited minutes is independent.
 
