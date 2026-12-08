@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-08",
+  "guestProfiles": [
+    {
+      "id": "lukas-kovanda",
+      "name": "Lukáš Kovanda",
+      "description": "Ekonom a autor ekonomické literatury. Působí jako hlavní ekonom Trinity Bank a komentuje veřejné finance, hospodářský vývoj a finanční trhy.",
+      "appearances": [
+        {
+          "date": "2026-12-07",
+          "show": "Jak to vidí...",
+          "topic": "Rozpočet na rok 2027, investice a financování běžných výdajů",
+          "url": "https://dvojka.rozhlas.cz/ekonom-lukas-kovanda-rozpocet-na-rok-2027-za-vysokym-schodkem-jsou-investice-i-9661463",
+          "archiveUrl": "https://www.mujrozhlas.cz/jak-vidi/ekonom-lukas-kovanda-rozpocet-na-rok-2027-za-vysokym-schodkem-jsou-investice-i-projidani",
+          "institution": "trinity-bank",
+          "affiliationRole": "Hlavní ekonom",
+          "workplace": "Trinity Bank",
+          "professionalSource": {
+            "label": "Trinity Bank – doložení funkce hlavního ekonoma",
+            "url": "https://www.trinitybank.cz/aktuality/usporadali-jsme-klientske-setkani-plne-novinek"
+          },
+          "roleNote": "Vladimír Kroc vedl na Dvojce rozhovor s Kovandou v odborné roli. ČRo jej představuje jako ekonoma. Funkci v Trinity Bank dokládá banka a vlastní profesní medailon. Mandát mluvit v tomto vydání za banku doložen není. Podle programů ČRo bylo původní vysílání na Dvojce v 8:30 a repríza na Plusu ve 13:05.",
+          "economic": "Kovanda kritizuje velikost schodku v době hospodářského růstu a má výhradu k zadlužování na běžné výdaje. Investiční výdaje hodnotí jinak. Text dokládá relevanci veřejných financí. Pro určení směru skóre chybí konkrétní návrh k celkovým daním, výdajům nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Lukáš Kovanda",
+            "date": "2026-12-07",
+            "quote": "Deficitní financování má být upřednostňováno prakticky výhradně v letech ekonomického útlumu",
+            "locator": "Odpověď k velikosti schodku a hospodářskému cyklu",
+            "url": "https://dvojka.rozhlas.cz/ekonom-lukas-kovanda-rozpocet-na-rok-2027-za-vysokym-schodkem-jsou-investice-i-9661463"
+          },
+          "cultural": "ČRo mezi tématy uvádí zahraniční pracovní sílu. Zveřejněná odpověď k této otázce chybí. Nelze rozhodnout, zda se příspěvek týkal práv a pravidel zaměstnávání, nebo poptávky na pracovním trhu.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, Lukáš Kovanda a krt (ČRo Dvojka)",
+            "date": "2026-12-07",
+            "quote": "Obejdeme se bez zahraniční pracovní síly?",
+            "locator": "Otázky v úvodní anotaci",
+            "url": "https://dvojka.rozhlas.cz/ekonom-lukas-kovanda-rozpocet-na-rok-2027-za-vysokym-schodkem-jsou-investice-i-9661463"
+          }
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://dvojka.rozhlas.cz/ekonom-lukas-kovanda-rozpocet-na-rok-2027-za-vysokym-schodkem-jsou-investice-i-9661463": {
+      "creditSource": "https://dvojka.rozhlas.cz/ekonom-lukas-kovanda-rozpocet-na-rok-2027-za-vysokym-schodkem-jsou-investice-i-9661463",
+      "presenter": "Vladimír Kroc",
+      "presenterSource": "https://dvojka.rozhlas.cz/ekonom-lukas-kovanda-rozpocet-na-rok-2027-za-vysokym-schodkem-jsou-investice-i-9661463",
+      "byline": [
+        "Vladimír Kroc",
+        "Lukáš Kovanda",
+        "krt"
+      ],
+      "bylineSource": "https://dvojka.rozhlas.cz/ekonom-lukas-kovanda-rozpocet-na-rok-2027-za-vysokym-schodkem-jsou-investice-i-9661463",
+      "guests": [
+        "Lukáš Kovanda"
+      ],
+      "originalBroadcast": {
+        "station": "ČRo Dvojka",
+        "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/07/dvojka.json",
+        "slotId": 21427231,
+        "time": "8:30"
+      }
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/jak-vidi/ekonom-lukas-kovanda-rozpocet-na-rok-2027-za-vysokym-schodkem-jsou-investice-i-projidani",
+      "date": "2026-12-07",
+      "person": "Lukáš Kovanda",
+      "subject": "lukas-kovanda",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://dvojka.rozhlas.cz/ekonom-lukas-kovanda-rozpocet-na-rok-2027-za-vysokym-schodkem-jsou-investice-i-9661463",
+      "scopeSource": "https://dvojka.rozhlas.cz/ekonom-lukas-kovanda-rozpocet-na-rok-2027-za-vysokym-schodkem-jsou-investice-i-9661463",
+      "quote": "Deficitní financování má být upřednostňováno prakticky výhradně v letech ekonomického útlumu",
+      "reason": "Kovanda kritizuje velikost schodku v době hospodářského růstu a má výhradu k zadlužování na běžné výdaje. Investiční výdaje hodnotí jinak. Text dokládá relevanci veřejných financí. Pro určení směru skóre chybí konkrétní návrh k celkovým daním, výdajům nebo přerozdělování.",
+      "author": "Lukáš Kovanda",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "origin": "automated",
+      "ruleVersion": "170d94b"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/jak-vidi/ekonom-lukas-kovanda-rozpocet-na-rok-2027-za-vysokym-schodkem-jsou-investice-i-projidani",
+      "date": "2026-12-07",
+      "person": "Lukáš Kovanda",
+      "subject": "lukas-kovanda",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://dvojka.rozhlas.cz/ekonom-lukas-kovanda-rozpocet-na-rok-2027-za-vysokym-schodkem-jsou-investice-i-9661463",
+      "scopeSource": "https://dvojka.rozhlas.cz/ekonom-lukas-kovanda-rozpocet-na-rok-2027-za-vysokym-schodkem-jsou-investice-i-9661463",
+      "quote": "Obejdeme se bez zahraniční pracovní síly?",
+      "reason": "ČRo mezi tématy uvádí zahraniční pracovní sílu. Zveřejněná odpověď k této otázce chybí. Nelze rozhodnout, zda se příspěvek týkal práv a pravidel zaměstnávání, nebo poptávky na pracovním trhu.",
+      "author": "Vladimír Kroc, Lukáš Kovanda a krt (ČRo Dvojka)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "origin": "automated",
+      "ruleVersion": "170d94b"
+    }
+  ],
+  "institutions": [
+    {
+      "id": "trinity-bank",
+      "name": "Trinity Bank",
+      "kind": "Banka",
+      "description": "Česká banka poskytující vkladové služby, privátní bankovnictví a úvěry podnikatelům a firmám.",
+      "about": "https://trinitybank.cz/o-nas/",
+      "publication": "https://www.trinitybank.cz/aktuality/usporadali-jsme-klientske-setkani-plne-novinek",
+      "logoRules": "https://www.trinitybank.cz/pro-media/",
+      "finding": "Banka uvádí Kovandu jako hlavního ekonoma. ČRo jej v rozhovoru představuje v odborné roli.",
+      "example": {
+        "date": "2026-12-07",
+        "show": "Jak to vidí...",
+        "topic": "Rozpočet na rok 2027, investice a financování běžných výdajů",
+        "url": "https://dvojka.rozhlas.cz/ekonom-lukas-kovanda-rozpocet-na-rok-2027-za-vysokym-schodkem-jsou-investice-i-9661463"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-07",
+          "url": "https://dvojka.rozhlas.cz/ekonom-lukas-kovanda-rozpocet-na-rok-2027-za-vysokym-schodkem-jsou-investice-i-9661463",
+          "document": "ČRo Dvojka – Investice i projídání budoucnosti",
+          "reason": "Kovandova kritika financování běžných výdajů na dluh je připsaná jemu osobně. Text k vydání nedokládá schválený návrh Trinity Bank k daním či celkovému objemu veřejných výdajů."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-07",
+          "url": "https://dvojka.rozhlas.cz/ekonom-lukas-kovanda-rozpocet-na-rok-2027-za-vysokym-schodkem-jsou-investice-i-9661463",
+          "document": "ČRo Dvojka – anotace témat a obsazení",
+          "reason": "Zahraniční pracovní síla je uvedena v otázkách k rozhovoru. Text nedokládá postoj banky k pravidlům pro zaměstnávání pracovníků ze zahraničí."
+        }
+      ]
+    }
+  ],
+  "images": {
+    "lukas-kovanda": {
+      "source": "https://www.lukaskovanda.cz/en/photos-in-high-resolution/",
+      "credit": "Photo Nejedlí, fotobanka Lukáše Kovandy",
+      "license": "Nekomerční užití podle podmínek fotobanky",
+      "retrievalSource": "https://www.lukaskovanda.cz/wp-content/uploads/2018/03/Lukas-Kovanda_v1.jpg",
+      "image": "/profily/lukas-kovanda.webp",
+      "alt": "Portrét Lukáše Kovandy"
+    },
+    "trinity-bank": {
+      "source": "https://www.trinitybank.cz/pro-media/",
+      "credit": "Trinity Bank",
+      "license": "Logo z tiskových materiálů pro redakční užití",
+      "retrievalSource": "https://trinitybank.cz/download/1747",
+      "image": "/profily/trinity-bank.webp",
+      "alt": "Logo Trinity Bank"
+    }
+  }
+}

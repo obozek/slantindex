@@ -30,6 +30,7 @@ interface EditionCredits {
   additionalGuests?: string[];
   studentCoParticipant?: boolean;
   simulcast?: {station: string; schedule: string; slotId: number; policy?: string};
+  originalBroadcast?: {station: string; schedule: string; slotId: number; time: string};
 }
 const rolesBySource: Record<string, EditionCredits> = {...editions, ...batchRecords("credits")};
 const roles = rolesBySource[Astro.props.source ?? ""];
@@ -62,7 +63,7 @@ const dramaturgyAndSigned = roles?.dramaturgy && roles.byline?.length === 1 &&
   {index > 0 && " · "}<a href={href}>{guest.name}</a>
   {institution && <> ({affiliationRole ? affiliationRole.toLocaleLowerCase("cs") + " · " : workplace && "pracoviště: "}<a href={"/instituce/" + institution.id + "/"}>{institution.name}</a>)</>}
 </>; })}{additionalGuests.map(role => <> · {role}</>)}</p>}
-{roles && (presenter || roles.textBy || roles.editor || roles.archivalVoice || roles.interviewer || roles.preparedBy || roles.bookAuthor || roles.dramaturgy || roles.director || roles.cast || !!roles.byline?.length || roles.studentCoParticipant || roles.simulcast) && <p><small>
+{roles && (presenter || roles.textBy || roles.editor || roles.archivalVoice || roles.interviewer || roles.preparedBy || roles.bookAuthor || roles.dramaturgy || roles.director || roles.cast || !!roles.byline?.length || roles.studentCoParticipant || roles.simulcast || roles.originalBroadcast) && <p><small>
   {presenter && <>{sharedByline ? "Moderování a autorství článku ČRo: " : presenterLabel}{presenterSource ? <a href={presenterSource}>{presenter}</a> : presenter}. </>}
   {roles.interviewer && <>{interviewerSigned ? "Rozhovor a autorství článku ČRo · " : "Rozhovor vede "}{interviewerSource ? <a href={interviewerSource}>{roles.interviewer}</a> : roles.interviewer}. </>}
   {roles.bookAuthor && <>Autor knižní předlohy · {roles.creditSource ? <a href={roles.creditSource}>{roles.bookAuthor}</a> : roles.bookAuthor}. </>}
@@ -76,6 +77,7 @@ const dramaturgyAndSigned = roles?.dramaturgy && roles.byline?.length === 1 &&
   {roles.editor && <>Editace · {roles.creditSource ? <a href={roles.creditSource}>{roles.editor}</a> : roles.editor}. </>}
   {roles.studentCoParticipant && <>Spoluúčinkuje student. </>}
   {roles.simulcast && <> Souběžné vysílání: <a href={roles.simulcast.schedule}>{roles.simulcast.station} · termín {roles.simulcast.slotId}</a>{roles.simulcast.policy && <> · <a href={roles.simulcast.policy}>Doklad ČRo o společném vysílání</a></>}.</>}
+  {roles.originalBroadcast && <> Původní vysílání · <a href={roles.originalBroadcast.schedule}>{`${roles.originalBroadcast.station} ${roles.originalBroadcast.time} · termín ${roles.originalBroadcast.slotId}`}</a>.</>}
 </small></p>}
 {!!roles?.commentaryAuthors?.length && <p><small>Autoři komentářů · {roles.commentaryAuthors.map(({name, source}, index) =>
   <>{index > 0 && ", "}<a href={source}>{name}</a></>)}</small></p>}
