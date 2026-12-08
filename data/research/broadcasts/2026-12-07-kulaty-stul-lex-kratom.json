@@ -1,0 +1,42 @@
+[
+  {
+    "show": "Kulatý stůl",
+    "date": "2026-12-07",
+    "topic": "Regulace prodeje kratomu a opatření ke snížení spotřeby alkoholu",
+    "source": "https://www.mujrozhlas.cz/kulaty-stul-radiozurnalu/zakaze-vlada-prodej-kratomu-jak-snizit-spotrebu-alkoholu-poslechnete-si",
+    "creditSource": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670",
+    "guestCredits": [
+      {
+        "name": "Tom Philipp",
+        "capacity": "Poslanec za KDU-ČSL"
+      },
+      {
+        "name": "Barbora Pipášová",
+        "capacity": "Poslankyně za Piráty"
+      },
+      {
+        "name": "Boris Šťastný",
+        "capacity": "Ministr pro sport, prevenci a zdraví za Motoristy sobě"
+      },
+      {
+        "name": "Václav Trojan",
+        "capacity": "Poslanec za ANO"
+      }
+    ],
+    "organizations": [
+      "KDU-ČSL",
+      "Piráti",
+      "Motoristé sobě",
+      "ANO"
+    ],
+    "slots": [
+      {
+        "id": 21441318,
+        "start": "2026-12-07T18:10:00+01:00",
+        "end": "2026-12-07T19:00:00+01:00",
+        "repeat": false,
+        "programmeQuote": "Lex kratom."
+      }
+    ]
+  }
+]

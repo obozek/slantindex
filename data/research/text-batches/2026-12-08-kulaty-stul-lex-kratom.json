@@ -1,0 +1,416 @@
+{
+  "date": "2026-12-08",
+  "guestProfiles": [
+    {
+      "id": "tom-philipp",
+      "appearances": [
+        {
+          "date": "2026-12-07",
+          "show": "Kulatý stůl",
+          "topic": "Regulace prodeje kratomu a opatření ke snížení spotřeby alkoholu",
+          "url": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670",
+          "archiveUrl": "https://www.mujrozhlas.cz/kulaty-stul-radiozurnalu/zakaze-vlada-prodej-kratomu-jak-snizit-spotrebu-alkoholu-poslechnete-si",
+          "institution": "kdu-csl",
+          "affiliationRole": "Poslanec za KDU-ČSL",
+          "roleNote": "ČRo uvádí hosta v debatě za stranu KDU-ČSL. Moderoval Tomáš Pancíř. iROZHLAS uvádí společné vysílání Radiožurnálu a ČRo Plus. Program ČRo Plus uvádí termín v 18:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "Poslanecká sněmovna – funkce a klub · Tom Philipp",
+            "url": "https://www.psp.cz/sqw/detail.sqw?id=6555&s=1"
+          },
+          "economic": "Anotace se ptá na způsob regulace prodeje. Zveřejněný text neukazuje, zda host v debatě řešil také daně, veřejné výdaje nebo přerozdělování. Ekonomická relevance zůstává otevřená.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (Radiožurnál)",
+            "date": "2026-12-07",
+            "locator": "Průvodní otázka k alkoholu",
+            "quote": "A bude vláda razantněji bojovat také proti alkoholu?",
+            "url": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670"
+          },
+          "cultural": "Společná debata o zákazu či omezení legálního prodeje kratomu a alkoholu se týká pravidel osobní volby. Pro výpočet platí schválený posudek strany KDU-ČSL. V anotaci chybí přesné stanovisko hosta k projednávaným omezením.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (Radiožurnál)",
+            "date": "2026-12-07",
+            "locator": "Anotace k nočnímu prodeji alkoholu",
+            "quote": "A bylo by namístě omezení nočního prodeje alkoholu?",
+            "url": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670"
+          }
+        }
+      ],
+      "name": "Tom Philipp",
+      "description": "Lékař a poslanec za KDU-ČSL. V Poslanecké sněmovně působí jako místopředseda výboru pro zdravotnictví."
+    },
+    {
+      "id": "barbora-pipasova",
+      "appearances": [
+        {
+          "date": "2026-12-07",
+          "show": "Kulatý stůl",
+          "topic": "Regulace prodeje kratomu a opatření ke snížení spotřeby alkoholu",
+          "url": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670",
+          "archiveUrl": "https://www.mujrozhlas.cz/kulaty-stul-radiozurnalu/zakaze-vlada-prodej-kratomu-jak-snizit-spotrebu-alkoholu-poslechnete-si",
+          "institution": "pirati",
+          "affiliationRole": "Poslankyně za Piráty",
+          "roleNote": "ČRo uvádí hosta v debatě za stranu Piráti. Moderoval Tomáš Pancíř. iROZHLAS uvádí společné vysílání Radiožurnálu a ČRo Plus. Program ČRo Plus uvádí termín v 18:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "Poslanecká sněmovna – funkce a klub · Barbora Pipášová",
+            "url": "https://www.psp.cz/cgi-bin/win/sqw/detail.sqw?id=7035"
+          },
+          "economic": "Anotace se ptá na způsob regulace prodeje. Zveřejněný text neukazuje, zda host v debatě řešil také daně, veřejné výdaje nebo přerozdělování. Ekonomická relevance zůstává otevřená.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (Radiožurnál)",
+            "date": "2026-12-07",
+            "locator": "Průvodní otázka k alkoholu",
+            "quote": "A bude vláda razantněji bojovat také proti alkoholu?",
+            "url": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670"
+          },
+          "cultural": "Společná debata o zákazu či omezení legálního prodeje kratomu a alkoholu se týká pravidel osobní volby. Použitelné osobní skóre dokládá její samostatné veřejné vyjádření z téhož dne k věkové hranici. Anotace ČRo nepřipisuje tento výrok přímo vysílání.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (Radiožurnál)",
+            "date": "2026-12-07",
+            "locator": "Anotace k nočnímu prodeji alkoholu",
+            "quote": "A bylo by namístě omezení nočního prodeje alkoholu?",
+            "url": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670"
+          }
+        }
+      ],
+      "name": "Barbora Pipášová",
+      "description": "Terapeutka a poslankyně za Piráty. Ve Sněmovně se věnuje duševnímu zdraví, mládeži a rodinné politice."
+    },
+    {
+      "id": "vaclav-trojan",
+      "appearances": [
+        {
+          "date": "2026-12-07",
+          "show": "Kulatý stůl",
+          "topic": "Regulace prodeje kratomu a opatření ke snížení spotřeby alkoholu",
+          "url": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670",
+          "archiveUrl": "https://www.mujrozhlas.cz/kulaty-stul-radiozurnalu/zakaze-vlada-prodej-kratomu-jak-snizit-spotrebu-alkoholu-poslechnete-si",
+          "institution": "ano",
+          "affiliationRole": "Poslanec za ANO",
+          "roleNote": "ČRo uvádí hosta v debatě za stranu ANO. Moderoval Tomáš Pancíř. iROZHLAS uvádí společné vysílání Radiožurnálu a ČRo Plus. Program ČRo Plus uvádí termín v 18:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "Poslanecká sněmovna – funkce a klub · Václav Trojan",
+            "url": "https://www.psp.cz/sqw/detail.sqw?id=7053&s=1"
+          },
+          "economic": "Anotace se ptá na způsob regulace prodeje. Zveřejněný text neukazuje, zda host v debatě řešil také daně, veřejné výdaje nebo přerozdělování. Ekonomická relevance zůstává otevřená.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (Radiožurnál)",
+            "date": "2026-12-07",
+            "locator": "Průvodní otázka k alkoholu",
+            "quote": "A bude vláda razantněji bojovat také proti alkoholu?",
+            "url": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670"
+          },
+          "cultural": "Společná debata o zákazu či omezení legálního prodeje kratomu a alkoholu se týká pravidel osobní volby. Pro výpočet platí schválený posudek strany ANO. V anotaci chybí přesné stanovisko hosta k projednávaným omezením.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (Radiožurnál)",
+            "date": "2026-12-07",
+            "locator": "Anotace k nočnímu prodeji alkoholu",
+            "quote": "A bylo by namístě omezení nočního prodeje alkoholu?",
+            "url": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670"
+          }
+        }
+      ],
+      "name": "Václav Trojan",
+      "description": "Poslanec za ANO a odborník na léčebné konopí. Předsedá sněmovnímu podvýboru pro léčebné konopí, přírodní látky a lékovou politiku.",
+      "portraitNote": {
+        "label": "Poslanecká sněmovna – profil poslance",
+        "url": "https://www.psp.cz/sqw/detail.sqw?id=7053&s=1",
+        "text": "Portrét s ověřeným oprávněním k převzetí zatím chybí."
+      }
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "boris-stastny",
+      "appearances": [
+        {
+          "date": "2026-12-07",
+          "show": "Kulatý stůl",
+          "topic": "Regulace prodeje kratomu a opatření ke snížení spotřeby alkoholu",
+          "url": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670",
+          "archiveUrl": "https://www.mujrozhlas.cz/kulaty-stul-radiozurnalu/zakaze-vlada-prodej-kratomu-jak-snizit-spotrebu-alkoholu-poslechnete-si",
+          "institution": "motoriste-sobe",
+          "affiliationRole": "Ministr pro sport, prevenci a zdraví za Motoristy sobě",
+          "roleNote": "ČRo uvádí hosta v debatě za stranu Motoristé sobě. Moderoval Tomáš Pancíř. iROZHLAS uvádí společné vysílání Radiožurnálu a ČRo Plus. Program ČRo Plus uvádí termín v 18:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "Poslanecká sněmovna – funkce a klub · Boris Šťastný",
+            "url": "https://www.psp.cz/sqw/text/detail.sqw?id=5512&s=1"
+          },
+          "economic": "Anotace se ptá na způsob regulace prodeje. Zveřejněný text neukazuje, zda host v debatě řešil také daně, veřejné výdaje nebo přerozdělování. Ekonomická relevance zůstává otevřená.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř (Radiožurnál)",
+            "date": "2026-12-07",
+            "locator": "Průvodní otázka k alkoholu",
+            "quote": "A bude vláda razantněji bojovat také proti alkoholu?",
+            "url": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670"
+          },
+          "cultural": "Společná debata o zákazu či omezení legálního prodeje kratomu a alkoholu se týká pravidel osobní volby. Pro výpočet platí schválený posudek strany Motoristé sobě. V anotaci chybí přesné stanovisko hosta k projednávaným omezením.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř (Radiožurnál)",
+            "date": "2026-12-07",
+            "locator": "Anotace k nočnímu prodeji alkoholu",
+            "quote": "A bylo by namístě omezení nočního prodeje alkoholu?",
+            "url": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670"
+          }
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670": {
+      "presenter": "Tomáš Pancíř",
+      "presenterSource": "https://www.irozhlas.cz/zpravy-domov/zive-prisnejsi-regulace-kratomu-koalice-chce-latce-zasadit-smrtici-uder_2612071826_aru",
+      "byline": [
+        "Tomáš Pancíř"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670",
+      "creditSource": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670",
+      "guests": [
+        "Tom Philipp",
+        "Barbora Pipášová",
+        "Boris Šťastný",
+        "Václav Trojan"
+      ]
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/kulaty-stul-radiozurnalu/zakaze-vlada-prodej-kratomu-jak-snizit-spotrebu-alkoholu-poslechnete-si",
+      "date": "2026-12-07",
+      "person": "Tom Philipp",
+      "subject": "tom-philipp",
+      "capacity": "politician",
+      "organization": "KDU-ČSL",
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670",
+      "quote": "A bude vláda razantněji bojovat také proti alkoholu?",
+      "reason": "Anotace se ptá na způsob regulace prodeje. Zveřejněný text neukazuje, zda host v debatě řešil také daně, veřejné výdaje nebo přerozdělování. Ekonomická relevance zůstává otevřená.",
+      "author": "Tomáš Pancíř (Radiožurnál)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "965e4dd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/kulaty-stul-radiozurnalu/zakaze-vlada-prodej-kratomu-jak-snizit-spotrebu-alkoholu-poslechnete-si",
+      "date": "2026-12-07",
+      "person": "Tom Philipp",
+      "subject": "tom-philipp",
+      "capacity": "politician",
+      "organization": "KDU-ČSL",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "kdu-csl-cultural-2025",
+      "source": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670",
+      "quote": "A bylo by namístě omezení nočního prodeje alkoholu?",
+      "reason": "Společná debata o zákazu či omezení legálního prodeje kratomu a alkoholu se týká pravidel osobní volby. Pro výpočet platí schválený posudek strany KDU-ČSL. V anotaci chybí přesné stanovisko hosta k projednávaným omezením.",
+      "author": "Tomáš Pancíř (Radiožurnál)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "965e4dd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/kulaty-stul-radiozurnalu/zakaze-vlada-prodej-kratomu-jak-snizit-spotrebu-alkoholu-poslechnete-si",
+      "date": "2026-12-07",
+      "person": "Barbora Pipášová",
+      "subject": "barbora-pipasova",
+      "capacity": "politician",
+      "organization": "Piráti",
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670",
+      "quote": "A bude vláda razantněji bojovat také proti alkoholu?",
+      "reason": "Anotace se ptá na způsob regulace prodeje. Zveřejněný text neukazuje, zda host v debatě řešil také daně, veřejné výdaje nebo přerozdělování. Ekonomická relevance zůstává otevřená.",
+      "author": "Tomáš Pancíř (Radiožurnál)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "965e4dd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/kulaty-stul-radiozurnalu/zakaze-vlada-prodej-kratomu-jak-snizit-spotrebu-alkoholu-poslechnete-si",
+      "date": "2026-12-07",
+      "person": "Barbora Pipášová",
+      "subject": "barbora-pipasova",
+      "capacity": "politician",
+      "organization": "Piráti",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "barbora-pipasova-cultural-2026-12",
+      "source": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670",
+      "quote": "A bylo by namístě omezení nočního prodeje alkoholu?",
+      "reason": "Společná debata o zákazu či omezení legálního prodeje kratomu a alkoholu se týká pravidel osobní volby. Použitelné osobní skóre dokládá její samostatné veřejné vyjádření z téhož dne k věkové hranici. Anotace ČRo nepřipisuje tento výrok přímo vysílání.",
+      "author": "Tomáš Pancíř (Radiožurnál)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "965e4dd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/kulaty-stul-radiozurnalu/zakaze-vlada-prodej-kratomu-jak-snizit-spotrebu-alkoholu-poslechnete-si",
+      "date": "2026-12-07",
+      "person": "Boris Šťastný",
+      "subject": "boris-stastny",
+      "capacity": "politician",
+      "organization": "Motoristé sobě",
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670",
+      "quote": "A bude vláda razantněji bojovat také proti alkoholu?",
+      "reason": "Anotace se ptá na způsob regulace prodeje. Zveřejněný text neukazuje, zda host v debatě řešil také daně, veřejné výdaje nebo přerozdělování. Ekonomická relevance zůstává otevřená.",
+      "author": "Tomáš Pancíř (Radiožurnál)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "965e4dd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/kulaty-stul-radiozurnalu/zakaze-vlada-prodej-kratomu-jak-snizit-spotrebu-alkoholu-poslechnete-si",
+      "date": "2026-12-07",
+      "person": "Boris Šťastný",
+      "subject": "boris-stastny",
+      "capacity": "politician",
+      "organization": "Motoristé sobě",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "motoriste-sobe-cultural-2025",
+      "source": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670",
+      "quote": "A bylo by namístě omezení nočního prodeje alkoholu?",
+      "reason": "Společná debata o zákazu či omezení legálního prodeje kratomu a alkoholu se týká pravidel osobní volby. Pro výpočet platí schválený posudek strany Motoristé sobě. V anotaci chybí přesné stanovisko hosta k projednávaným omezením.",
+      "author": "Tomáš Pancíř (Radiožurnál)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "965e4dd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/kulaty-stul-radiozurnalu/zakaze-vlada-prodej-kratomu-jak-snizit-spotrebu-alkoholu-poslechnete-si",
+      "date": "2026-12-07",
+      "person": "Václav Trojan",
+      "subject": "vaclav-trojan",
+      "capacity": "politician",
+      "organization": "ANO",
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670",
+      "quote": "A bude vláda razantněji bojovat také proti alkoholu?",
+      "reason": "Anotace se ptá na způsob regulace prodeje. Zveřejněný text neukazuje, zda host v debatě řešil také daně, veřejné výdaje nebo přerozdělování. Ekonomická relevance zůstává otevřená.",
+      "author": "Tomáš Pancíř (Radiožurnál)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "965e4dd",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/kulaty-stul-radiozurnalu/zakaze-vlada-prodej-kratomu-jak-snizit-spotrebu-alkoholu-poslechnete-si",
+      "date": "2026-12-07",
+      "person": "Václav Trojan",
+      "subject": "vaclav-trojan",
+      "capacity": "politician",
+      "organization": "ANO",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "ano-cultural-2025",
+      "source": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670",
+      "quote": "A bylo by namístě omezení nočního prodeje alkoholu?",
+      "reason": "Společná debata o zákazu či omezení legálního prodeje kratomu a alkoholu se týká pravidel osobní volby. Pro výpočet platí schválený posudek strany ANO. V anotaci chybí přesné stanovisko hosta k projednávaným omezením.",
+      "author": "Tomáš Pancíř (Radiožurnál)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "965e4dd",
+      "origin": "automated"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "barbora-pipasova-cultural-2026-12",
+      "subject": "barbora-pipasova",
+      "organization": null,
+      "axis": "cultural",
+      "score": -1,
+      "since": "2026-12-07",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "965e4dd",
+      "reviewedAt": "2026-12-08",
+      "reason": "Pipášová podporuje posun hranice pro nákup kratomu z 18 na 21 let a možnost obcí omezit noční prodej alkoholu. Proti dosavadním pravidlům zužuje volbu dospělých v jedné oblasti regulace návykových látek. Proto −1.",
+      "counterevidence": "Pipášová žádá podklady pro případné zastavení prodeje a podporuje dostupnou prevenci a léčbu. Tyto podmínky zpřesňují rozsah postoje. Číselná hodnota se opírá jen o výslovně podpořená omezení v jedné oblasti a patří poslankyni osobně.",
+      "evidence": {
+        "author": "Barbora Pipášová, zveřejnila Česká pirátská strana",
+        "date": "2026-12-07",
+        "url": "https://www.pirati.cz/jak-pirati-pracuji/zakaz-prodeje-kratomu-chaos-a-zmatek/",
+        "locator": "První odstavec citovaného vyjádření poslankyně",
+        "quote": "Přísnější pravidla pro prodej kratomu, včetně hranice prodeje od 21 let, podporujeme."
+      },
+      "evidenceHash": "e5666a5976456954b9ab0efbde9d7d651e47c7a6b0340434e71bd8e2a0f6839e"
+    },
+    {
+      "id": "pirati-cultural-2025",
+      "subject": "pirati",
+      "organization": "Piráti",
+      "axis": "cultural",
+      "score": 2,
+      "since": "2025-09-02",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 2,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "965e4dd",
+      "reviewedAt": "2026-12-08",
+      "reason": "Piráti v jednom vládním plánu navrhují stejné manželství pro gay a lesbické páry a regulovaný trh s konopím. Jde o rozšíření rovných práv a osobní volby ve dvou odlišných oblastech, proto podklad odpovídá hodnotě +2.",
+      "counterevidence": "Plán počítá s regulovaným a zdaněným trhem s konopím a s přísnějším postihem prodeje dětem. V pozdějším stanovisku k lex kratom Piráti současně podporují přísnější věkovou hranici pro jinou látku a odmítají plošné rušení legálního prodeje po internetu bez podkladů. Posudek +2 popisuje dva doložené návrhy z plánu strany. Jednotlivé protidrogové návrhy mají vlastní směr a rozsah.",
+      "evidence": {
+        "author": "Česká pirátská strana",
+        "date": "2025-09-02",
+        "url": "https://www.pirati.cz/documents/511/Pl%C3%A1n_Pir%C3%A1t%C5%AF_prvn%C3%ADch_100_dn%C5%AF_vl%C3%A1dy.pdf#page=2",
+        "quote": "Stát tak konečně uzná lásku gay a lesbických párů a jejich svazkům dá stejná práva jako heterosexuálům. Navrhneme zákon o regulovaném trhu s konopím.",
+        "locator": "Plán prvních 100 dnů vlády, body 8 a 10, s. 2"
+      },
+      "evidenceHash": "97f8e92cae29e98b25e78db2d813fa2f61d3999e89a8cd4e75271e99e4e37935",
+      "previousRevision": 1,
+      "correctionReason": "Doplněno veřejné stanovisko Pirátů z 24. listopadu 2026 k lex kratom. Ověřeno proti dvěma návrhům z plánu prvních 100 dnů vlády. Stranický posudek a osobní posudek Pipášové mají různé podklady a vlastníky.",
+      "correctionSource": "https://www.pirati.cz/jak-pirati-pracuji/dojmy-misto-dat-pirati-kritizuji-protidrogovou-politiku-vlady-v-lex-kratom-chteji-zmeny/"
+    }
+  ],
+  "images": {
+    "tom-philipp": {
+      "source": "https://commons.wikimedia.org/wiki/File:Tom_Philipp.jpg",
+      "retrievalSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Tom_Philipp.jpg/250px-Tom_Philipp.jpg",
+      "credit": "Liexus · 2021",
+      "license": "CC BY-SA 4.0",
+      "original": true,
+      "image": "/profily/tom-philipp.jpg",
+      "alt": "Tom Philipp na portrétu z roku 2021"
+    },
+    "barbora-pipasova": {
+      "source": "https://commons.wikimedia.org/wiki/File:Barbora_Pip%C3%A1%C5%A1ov%C3%A1_2025.jpg",
+      "retrievalSource": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Barbora_Pip%C3%A1%C5%A1ov%C3%A1_2025.jpg",
+      "credit": "Pirátská strana · 2025",
+      "license": "CC BY-SA 4.0",
+      "original": true,
+      "image": "/profily/barbora-pipasova.jpg",
+      "alt": "Barbora Pipášová na portrétu z roku 2025"
+    }
+  }
+}
