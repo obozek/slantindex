@@ -1,0 +1,31 @@
+[
+  {
+    "show": "Hlavní zprávy – rozhovory a komentáře",
+    "date": "2026-12-07",
+    "topic": "Filmové pobídky, Mostecká uhelná a vyjednávání o vládě v Izraeli",
+    "source": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v",
+    "creditSource": "https://radiozurnal.rozhlas.cz/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v-izraeli-9661558",
+    "organizations": [
+      "Asociace producentů v audiovizi"
+    ],
+    "guestCredits": [
+      {
+        "name": "Vratislav Šlajer",
+        "capacity": "předseda APA"
+      },
+      {
+        "name": "Irena Kalhousová",
+        "capacity": "politoložka a ředitelka Herzlova centra izraelských studií"
+      }
+    ],
+    "slots": [
+      {
+        "id": 21441284,
+        "start": "2026-12-07T12:10:00+01:00",
+        "end": "2026-12-07T12:30:00+01:00",
+        "repeat": false,
+        "programmeQuote": "Události dne v rozhovorech s aktéry a komentátory"
+      }
+    ]
+  }
+]

@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-08",
+  "guestProfilePatches": [
+    {
+      "id": "vratislav-slajer",
+      "appearances": [
+        {
+          "date": "2026-12-07",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Státní pobídky pro filmový průmysl",
+          "url": "https://radiozurnal.rozhlas.cz/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v-izraeli-9661558",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v",
+          "roleNote": "ČRo jmenoval Šlajera hostem jako předsedu APA. Tématem je financování oboru, ke kterému se APA veřejně vyjadřuje. Program ČRo Plus uvádí polední blok ve 12:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "APA – vedení asociace",
+            "url": "https://asociaceproducentu.cz/novinka/vratislav-slajer-bude-pokracovat-jako-predseda-apa-ta-ma-aktualne-177-clenu-rozrostla-se-o-sekci-digitalni-produkce"
+          },
+          "economic": "Otázka k filmovým pobídkám se týká veřejných výdajů. ČRo uvádí Šlajera jako předsedu APA. Platný institucionální posudek vychází z doložené obhajoby sektorové podpory a zůstává bez číselné hodnoty.",
+          "economicEvidence": {
+            "author": "Věra Štechrová (Radiožurnál)",
+            "date": "2026-12-07",
+            "locator": "Úvodní otázka poledního vydání k filmovým pobídkám",
+            "quote": "Jak se vyvíjí spor o státní pobídky pro filmový průmysl?",
+            "url": "https://radiozurnal.rozhlas.cz/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v-izraeli-9661558"
+          },
+          "cultural": "Anotace potvrzuje spor o filmové pobídky, ale neuvádí obsah Šlajerovy odpovědi. Z ní by bylo potřeba zjistit, zda se mluvilo i o autonomii tvorby nebo změně pravidel na kulturní ose. Samostatný článek ČRo z téhož dne zde nepoužíváme jako přepis poledního vydání.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová (Radiožurnál)",
+            "date": "2026-12-07",
+            "locator": "Úvodní otázka poledního vydání k filmovým pobídkám",
+            "quote": "Jak se vyvíjí spor o státní pobídky pro filmový průmysl?",
+            "url": "https://radiozurnal.rozhlas.cz/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v-izraeli-9661558"
+          },
+          "institution": "asociace-producentu-v-audiovizi",
+          "affiliationRole": "Předseda zastupující APA"
+        }
+      ]
+    },
+    {
+      "id": "irena-kalhousova",
+      "appearances": [
+        {
+          "date": "2026-12-07",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Vyjednávání o důvěře pro izraelskou vládu",
+          "url": "https://radiozurnal.rozhlas.cz/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v-izraeli-9661558",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v",
+          "roleNote": "ČRo uvedl Irenu Kalhousovou jako ředitelku Herzlova centra izraelských studií. Funkce dokládá pracoviště. Kalhousová v rozhovoru podává politologickou analýzu. Program ČRo Plus uvádí polední blok ve 12:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "FSV UK – Herzlovo centrum a jeho vedení",
+            "url": "https://ims.fsv.cuni.cz/institut/lide-na-ims/herzlovo-centrum-izraelskych-studii"
+          },
+          "economic": "Kalhousová ve zveřejněných odpovědích vysvětluje sestavování izraelské vlády a možné důsledky pro zahraniční politiku. Pasáž neřeší daně, veřejné výdaje ani přerozdělování, proto je na ekonomické ose mimo rozsah.",
+          "economicEvidence": {
+            "author": "Irena Kalhousová v rozhovoru Věry Štechrové a adn (iROZHLAS)",
+            "date": "2026-12-07",
+            "locator": "Odpověď k potřebě parlamentní většiny",
+            "quote": "potřebuje podporu dalších stran",
+            "url": "https://www.irozhlas.cz/zpravy-svet/eisenkot-doufa-ze-jeho-vladu-podpori-arabske-strany-netanjahu-odmita-rika_2612071318_adn"
+          },
+          "cultural": "Rozhovor posuzuje, které parlamentní strany mohou podpořit vládu a jaké podmínky kladou. Zveřejněné odpovědi nepředstavují změnu práv nebo pravidel osobní volby. Na kulturní ose jde o doložený výklad koaliční strategie.",
+          "culturalEvidence": {
+            "author": "Irena Kalhousová v rozhovoru Věry Štechrové a adn (iROZHLAS)",
+            "date": "2026-12-07",
+            "locator": "Odpověď k možné podpoře vlády",
+            "quote": "Nabízejí se arabské strany, které mohou buď vládu podpořit",
+            "url": "https://www.irozhlas.cz/zpravy-svet/eisenkot-doufa-ze-jeho-vladu-podpori-arabske-strany-netanjahu-odmita-rika_2612071318_adn"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jana-klimova",
+      "appearances": [
+        {
+          "date": "2026-12-07",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Odvolací rozsudek v kauze Mostecké uhelné",
+          "url": "https://radiozurnal.rozhlas.cz/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v-izraeli-9661558",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v",
+          "roleNote": "ČRo v seznamu účastníků jmenuje Janu Klímovou jako svou hlavní ekonomickou analytičku. V této roli má redakční příspěvek. Moderovala a článek podepsala Věra Štechrová. Program ČRo Plus uvádí polední blok ve 12:10 bez označení reprízy.",
+          "professionalSource": {
+            "label": "Český rozhlas – profesní profil Jany Klímové",
+            "url": "https://informace.rozhlas.cz/jana-klimova-5344713"
+          },
+          "economic": "Anotace potvrzuje téma rozsudku. Znění komentáře chybí a redakční příspěvek se nehodnotí jako účast externího hosta.",
+          "economicEvidence": {
+            "author": "Věra Štechrová (Radiožurnál)",
+            "date": "2026-12-07",
+            "locator": "Úvodní otázka poledního vydání ke kauze Mostecké uhelné",
+            "quote": "Skončí dnešním rozsudkem odvolacího soudu definitivně kauza privatizace Mostecké uhelné?",
+            "url": "https://radiozurnal.rozhlas.cz/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v-izraeli-9661558"
+          },
+          "cultural": "Z anotace nelze určit, zda komentář pojednával i o změně práv. Jde o redakční příspěvek mimo skupinu externích hostů.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová (Radiožurnál)",
+            "date": "2026-12-07",
+            "locator": "Úvodní otázka poledního vydání ke kauze Mostecké uhelné",
+            "quote": "Skončí dnešním rozsudkem odvolacího soudu definitivně kauza privatizace Mostecké uhelné?",
+            "url": "https://radiozurnal.rozhlas.cz/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v-izraeli-9661558"
+          },
+          "stationContributor": true
+        }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "irena-kalhousova",
+      "institution": "herzlovo-centrum-izraelskych-studii",
+      "role": "Ředitelka centra",
+      "checked": "2026-12-07",
+      "source": "https://www.irozhlas.cz/zpravy-svet/eisenkot-doufa-ze-jeho-vladu-podpori-arabske-strany-netanjahu-odmita-rika_2612071318_adn",
+      "label": "iROZHLAS – profesní uvedení ve vydání"
+    }
+  ],
+  "images": {
+    "irena-kalhousova": {
+      "source": "https://commons.wikimedia.org/wiki/File:Irena_Kalhousov%C3%A1_2024.jpg",
+      "retrievalSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Irena_Kalhousov%C3%A1_2024.jpg/250px-Irena_Kalhousov%C3%A1_2024.jpg",
+      "credit": "ZSsen · 2024",
+      "license": "CC BY-SA 4.0",
+      "original": true,
+      "image": "/profily/irena-kalhousova.jpg",
+      "alt": "Irena Kalhousová při besedě v Městské knihovně v Praze v roce 2024"
+    }
+  },
+  "credits": {
+    "https://radiozurnal.rozhlas.cz/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v-izraeli-9661558": {
+      "presenter": "Věra Štechrová",
+      "presenterSource": "https://radiozurnal.rozhlas.cz/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v-izraeli-9661558",
+      "byline": [
+        "Věra Štechrová"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v-izraeli-9661558",
+      "creditSource": "https://radiozurnal.rozhlas.cz/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v-izraeli-9661558",
+      "guests": [
+        "Vratislav Šlajer",
+        "Irena Kalhousová"
+      ],
+      "stationContributors": [
+        {
+          "name": "Jana Klímová (hlavní ekonomická analytička ČRo)",
+          "source": "https://radiozurnal.rozhlas.cz/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v-izraeli-9661558",
+          "profileId": "jana-klimova"
+        }
+      ]
+    }
+  },
+  "assessments": [
+    {
+      "id": "asociace-producentu-v-audiovizi-economic-insufficient-2026",
+      "subject": "asociace-producentu-v-audiovizi",
+      "organization": "Asociace producentů v audiovizi",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-10-23",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 3,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "cfb109b",
+      "reviewedAt": "2026-12-08",
+      "reason": "APA spolu s dalšími organizacemi odmítla říjnový návrh škrtu. Šlajer 2. listopadu hájil plný rozpočet fondu a 7. prosince žádal stabilizaci a nové otevření žádostí. Doklady potvrzují požadavek na zachování oborové podpory. Čistou změnu celkových daní, výdajů nebo přerozdělování nevyčíslují.",
+      "counterevidence": "V samostatném rozhovoru zveřejněném 7. prosince odkazuje Šlajer na výnos pobídek na daních a odvodech. Jde o odhad oborového účinku, nikoli o srovnání celého rozpočtu s alternativní politikou.",
+      "evidence": {
+        "author": "Asociace producentů v audiovizi a další signatáři",
+        "date": "2026-10-23",
+        "locator": "Tiskové prohlášení z 23. října a seznam signatářů",
+        "quote": "Audiovizuální systém funguje a nepotřebuje změnu.",
+        "url": "https://asociaceproducentu.cz/novinka/tiskove-prohlaseni"
+      },
+      "evidenceHash": "9be91dd62cab73948b3f2f9136114cb9fb0fb4bd8ada3295352c5c9abcc10571",
+      "previousRevision": 2,
+      "correctionReason": "Doplněno veřejné vyjádření předsedy APA ze 7. prosince k pozastavení pobídek a k jejich očekávanému oborovému výnosu. Závěr o nedostatku podkladů k číselnému skóre se nemění.",
+      "correctionSource": "https://www.irozhlas.cz/kultura/film/nejistota-a-netrpelivost-o-zahranicni-staby-muzeme-prijit-behem-par-mesicu-mini_2612071655_ako"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v",
+      "date": "2026-12-07",
+      "person": "Vratislav Šlajer",
+      "subject": "vratislav-slajer",
+      "capacity": "institution",
+      "organization": "Asociace producentů v audiovizi",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "asociace-producentu-v-audiovizi-economic-insufficient-2026",
+      "source": "https://radiozurnal.rozhlas.cz/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v-izraeli-9661558",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v-izraeli-9661558",
+      "quote": "Jak se vyvíjí spor o státní pobídky pro filmový průmysl?",
+      "reason": "Otázka k filmovým pobídkám se týká veřejných výdajů. ČRo uvádí Šlajera jako předsedu APA. Platný institucionální posudek vychází z doložené obhajoby sektorové podpory a zůstává bez číselné hodnoty.",
+      "author": "Věra Štechrová (Radiožurnál)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "cfb109b",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v",
+      "date": "2026-12-07",
+      "person": "Vratislav Šlajer",
+      "subject": "vratislav-slajer",
+      "capacity": "institution",
+      "organization": "Asociace producentů v audiovizi",
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v-izraeli-9661558",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v-izraeli-9661558",
+      "quote": "Jak se vyvíjí spor o státní pobídky pro filmový průmysl?",
+      "reason": "Anotace potvrzuje spor o filmové pobídky, ale neuvádí obsah Šlajerovy odpovědi. Z ní by bylo potřeba zjistit, zda se mluvilo i o autonomii tvorby nebo změně pravidel na kulturní ose. Samostatný článek ČRo z téhož dne zde nepoužíváme jako přepis poledního vydání.",
+      "author": "Věra Štechrová (Radiožurnál)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "cfb109b",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v",
+      "date": "2026-12-07",
+      "person": "Irena Kalhousová",
+      "subject": "irena-kalhousova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v-izraeli-9661558",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-svet/eisenkot-doufa-ze-jeho-vladu-podpori-arabske-strany-netanjahu-odmita-rika_2612071318_adn",
+      "quote": "potřebuje podporu dalších stran",
+      "reason": "Kalhousová ve zveřejněných odpovědích vysvětluje sestavování izraelské vlády a možné důsledky pro zahraniční politiku. Pasáž neřeší daně, veřejné výdaje ani přerozdělování, proto je na ekonomické ose mimo rozsah.",
+      "author": "Irena Kalhousová v rozhovoru Věry Štechrové a adn (iROZHLAS)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "cfb109b",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v",
+      "date": "2026-12-07",
+      "person": "Irena Kalhousová",
+      "subject": "irena-kalhousova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v-izraeli-9661558",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-svet/eisenkot-doufa-ze-jeho-vladu-podpori-arabske-strany-netanjahu-odmita-rika_2612071318_adn",
+      "quote": "Nabízejí se arabské strany, které mohou buď vládu podpořit",
+      "reason": "Rozhovor posuzuje, které parlamentní strany mohou podpořit vládu a jaké podmínky kladou. Zveřejněné odpovědi nepředstavují změnu práv nebo pravidel osobní volby. Na kulturní ose jde o doložený výklad koaliční strategie.",
+      "author": "Irena Kalhousová v rozhovoru Věry Štechrové a adn (iROZHLAS)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "cfb109b",
+      "origin": "automated"
+    }
+  ]
+}

@@ -33,7 +33,7 @@ function programmeFor(appearance: ProfileAppearance) {
 
 // Only affiliations evidenced for an appearance count. Standalone biographies
 // and the organisation names in the programme are insufficient to count guests.
-const profileCredits = guests.flatMap(guest => guest.appearances.flatMap(appearance => {
+const profileCredits = guests.flatMap(guest => guest.appearances.filter(a => !a.stationContributor).flatMap(appearance => {
   const ids = new Set([appearance.institution, appearance.otherAffiliation?.institution]);
   return Array.from(ids).filter((id): id is string => Boolean(id)).map(institution => ({
     institution, guest, appearance, programme: programmeFor(appearance),

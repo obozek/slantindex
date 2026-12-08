@@ -28,7 +28,9 @@ const editorialAffiliationFacts = [
 ] as unknown as typeof affiliationFacts;
 
 export const photos: Record<string, {source:string; credit:string; license:string; alt?:string; image?:string; original?:boolean; retrievalSource?:string}> = {...pictures, ...batchRecords("images")};
-type Appearance = (typeof editorialGuestProfiles)[number]["appearances"][number];
+type Appearance = (typeof editorialGuestProfiles)[number]["appearances"][number] & {
+  stationContributor?: boolean;
+};
 
 export function appearanceAnchor(appearance: Pick<Appearance, "date" | "show" | "url">) {
   return "vystoupeni-" + appearance.date + "-" + anchor(appearance.show) + "-" + appearance.url;
@@ -92,7 +94,7 @@ const excerptBySource = new Map(data.excerpts.map(clip => [clip.source, clip]));
 const namedRelease = Object.keys(data.records.entity).length > 0;
 export const guests = data.mode === "observed" && !namedRelease
   ? editorialGuestProfiles.map(guest => ({...guest, appearances: guest.appearances
-      .map(appearance => {
+      .map((appearance: Appearance) => {
         const clip = excerptBySource.get(appearance.url);
         const excerpt = clip?.show === appearance.show && clip.date === appearance.date ? clip : undefined;
         const excerptBlock = excerpt && guestExcerptBlock(excerpt, appearance.excerptSlotId);
@@ -111,7 +113,8 @@ export function appearanceHrefForDecision(decision: Parameters<typeof decisionMa
 }
 
 export const guestsByExcerpt = Map.groupBy(
-  guests.flatMap(guest => guest.appearances.filter(a => a.excerpt).map(a => ({source: a.url, guest, blockId: a.excerptBlock?.id}))),
+  guests.flatMap(guest => guest.appearances.filter(a => a.excerpt && !a.stationContributor)
+    .map(a => ({source: a.url, guest, blockId: a.excerptBlock?.id}))),
   row => row.source
 );
 
@@ -180,7 +183,7 @@ export function guestsAtInstitution(id: string) {
   return guests.filter(person => guestAffiliations.get(person.id)?.some(link => link.institution.id === id));
 }
 
-const guestSlots = guests.flatMap(guest => guest.appearances.flatMap(appearance =>
+const guestSlots = guests.flatMap(guest => guest.appearances.filter(a => !a.stationContributor).flatMap(appearance =>
   appearance.slots.map(slot => ({id: slot.id, guest, href: appearanceHref(guest.id, appearance),
     institutionId: appearance.institution, affiliationRole: appearance.affiliationRole, workplace: appearance.workplace}))
 ));

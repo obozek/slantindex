@@ -12,7 +12,7 @@ const { packet } = Astro.props;
 const day = packet.schedule;
 const showRecordings = !packet.outsideWindow || packet.airings.length > 0;
 const untimedGuests = guests.flatMap(guest => guest.appearances
-  .filter(a => a.exactSlotUnknown && a.date === day.date)
+  .filter(a => !a.stationContributor && a.exactSlotUnknown && a.date === day.date)
   .map(appearance => ({guest, appearance})));
 const matched = new Set(packet.airings.map(slot => slot.id));
 const presenters = new Map(packet.programmePresenters?.map(item => [item.slotId, item]));
