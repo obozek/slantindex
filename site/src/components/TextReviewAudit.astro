@@ -1,15 +1,15 @@
 ---
 import {axes, axisName, data, dateText, number, signed, statuses} from "../lib/data";
-import {appearanceHrefForDecision, guests} from "../lib/profiles";
+import {appearanceHrefForDecision, guests, institutions} from "../lib/profiles";
 
 const review = data.textReviews;
 const decisions = review?.decisions ?? [];
 const editionTitles = new Map([...data.broadcasts, ...(review?.unmatchedEditions ?? [])]
   .map(edition => [edition.source, edition.topic]));
 const assessments = Object.entries(review?.assessments ?? {});
-const guestNames = new Map(guests.map(guest => [guest.id, guest.name]));
+const subjectNames = new Map([...guests, ...institutions].map(({id, name}) => [id, name]));
 const ownerName = (assessment: (typeof assessments)[number][1]) =>
-  assessment.organization ?? guestNames.get(assessment.subject) ?? assessment.subject;
+  subjectNames.get(assessment.subject) ?? assessment.subject;
 const scored = assessments.filter(([, assessment]) => assessment.status === "scored" && assessment.score !== null)
   .map(([id, assessment]) => ({
     id, assessment, owner: ownerName(assessment),

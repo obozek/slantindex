@@ -29,6 +29,7 @@ const editorialAffiliationFacts = [
 
 export const photos: Record<string, {source:string; credit:string; license:string; alt?:string; image?:string; original?:boolean; retrievalSource?:string}> = {...pictures, ...batchRecords("images")};
 type Appearance = (typeof editorialGuestProfiles)[number]["appearances"][number] & {
+  relatedSource?: {url: string; label: string; note: string};
   stationContributor?: boolean;
 };
 

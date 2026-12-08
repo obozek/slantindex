@@ -32,7 +32,12 @@
             "url": "https://radiozurnal.rozhlas.cz/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v-izraeli-9661558"
           },
           "institution": "asociace-producentu-v-audiovizi",
-          "affiliationRole": "Předseda zastupující APA"
+          "affiliationRole": "Předseda zastupující APA",
+          "relatedSource": {
+            "label": "Související rozhovor iROZHLASu z 7. prosince",
+            "url": "https://www.irozhlas.cz/kultura/film/nejistota-a-netrpelivost-o-zahranicni-staby-muzeme-prijit-behem-par-mesicu-mini_2612071655_ako",
+            "note": "Čas 16:55 označuje zveřejnění článku. Článek neurčuje vysílací blok."
+          }
         }
       ]
     },
@@ -144,7 +149,13 @@
           "source": "https://radiozurnal.rozhlas.cz/statni-pobidky-pro-film-mostecka-uhelna-sestavi-eisenkot-vladu-v-izraeli-9661558",
           "profileId": "jana-klimova"
         }
-      ]
+      ],
+      "simulcast": {
+        "station": "Radiožurnál",
+        "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/07/radiozurnal.json",
+        "slotId": 21473053,
+        "policy": "https://rada.rozhlas.cz/sites/default/files/documents/99e376b3a2b84d1c2fa0e51d8b74ad87.pdf#page=151"
+      }
     }
   },
   "assessments": [
@@ -177,6 +188,33 @@
       "previousRevision": 2,
       "correctionReason": "Doplněno veřejné vyjádření předsedy APA ze 7. prosince k pozastavení pobídek a k jejich očekávanému oborovému výnosu. Závěr o nedostatku podkladů k číselnému skóre se nemění.",
       "correctionSource": "https://www.irozhlas.cz/kultura/film/nejistota-a-netrpelivost-o-zahranicni-staby-muzeme-prijit-behem-par-mesicu-mini_2612071655_ako"
+    },
+    {
+      "id": "asociace-producentu-v-audiovizi-cultural-insufficient-2026",
+      "subject": "asociace-producentu-v-audiovizi",
+      "organization": "Asociace producentů v audiovizi",
+      "axis": "cultural",
+      "score": null,
+      "since": "2026-10-23",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "06f0a25",
+      "reviewedAt": "2026-12-08",
+      "reason": "APA spolu s dalšími signatáři hájí účast domácích i zahraničních odborníků v představenstvu fondu. Prohlášení dokládá postoj ke správě fondu. Neuvádí konkrétní návrh na rozšíření či omezení práv nebo tvůrčí svobody, podle kterého by šlo určit směr na kulturní ose.",
+      "counterevidence": "Květnové aktuality APA obecně podporují autonomii kulturního sektoru. Ani tento podklad nevymezuje konkrétní změnu práv nebo pravidel.",
+      "evidence": {
+        "author": "Asociace producentů v audiovizi a další signatáři",
+        "date": "2026-10-23",
+        "locator": "Odstavec o složení představenstva Státního fondu audiovize a seznam signatářů",
+        "quote": "Jakékoliv zpochybnění role těchto expertů včetně zahraničních lídrů mezinárodní audiovize",
+        "url": "https://asociaceproducentu.cz/novinka/tiskove-prohlaseni"
+      },
+      "evidenceHash": "89602f8a0ba4febf9ee143237038e750dc6a0baa907188fdf2f42d8fda8f009e"
     }
   ],
   "reviewedAppearances": [

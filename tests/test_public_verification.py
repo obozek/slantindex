@@ -509,6 +509,21 @@ class PublicVerificationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "organization does not match"):
             verify(data)
 
+    def test_producers_association_cultural_review_does_not_decide_broadcast_relevance(self):
+        data = edition("observed", end=date(2026, 12, 7))
+        episode = next(row for row in data["broadcasts"] if row.get("creditSource", "").endswith("-9661558"))
+        bundle = data["textReviews"]
+        review_id = "asociace-producentu-v-audiovizi-cultural-insufficient-2026"
+        review = bundle["assessments"][review_id]
+        self.assertEqual((review["subject"], review["axis"], review["status"], review["score"]),
+                         ("asociace-producentu-v-audiovizi", "cultural", "insufficient", None))
+        self.assertEqual(review["since"], "2026-10-23")
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]], [(21441284, False)])
+        cultural = next(row for row in bundle["decisions"] if row["recording"] == episode["source"]
+                        and row["person"] == "Vratislav Šlajer" and row["axis"] == "cultural")
+        self.assertEqual((cultural["status"], cultural["assessment"], cultural["slots"]), ("awaiting", None, []))
+        self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
+
     def test_noon_news_keeps_institutional_profile_scores_outside_excluded_contributions(self):
         data = edition("observed", end=date(2026, 12, 4))
         episode = next(item for item in data["broadcasts"] if item.get("creditSource", "").endswith("-9659531"))
