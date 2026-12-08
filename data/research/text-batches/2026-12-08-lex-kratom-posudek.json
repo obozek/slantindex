@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-08",
+  "assessments": [
+    {
+      "id": "boris-stastny-cultural-2026-12",
+      "subject": "boris-stastny",
+      "organization": null,
+      "axis": "cultural",
+      "score": -1,
+      "since": "2026-12-01",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "056cd2d",
+      "reviewedAt": "2026-12-08",
+      "reason": "Šťastný navrhuje převést kratom mezi kontrolované látky bez běžného komerčního prodeje. Oproti dosavadnímu licencovanému prodeji by tím omezil možnost nákupu dospělým. Zpřísnění v jedné oblasti odpovídá hodnotě −1.",
+      "counterevidence": "Ve stejném projevu chtěl zachovat odbornou pomoc lidem se závislostí a uvedl, že klub nemá jednotný postoj. V dubnovém rozhovoru zveřejněném Motoristy odmítl plošně omezit noční prodej alkoholu. Posudek vychází z doloženého osobního návrhu pro kratom.",
+      "evidence": {
+        "author": "Boris Šťastný, stenografický zápis Poslanecké sněmovny",
+        "date": "2026-12-01",
+        "locator": "37. schůze, část 318, stanovisko v závěru Šťastného vystoupení k tisku 321",
+        "quote": "já osobně za sebe bych kratom zakázal",
+        "url": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037318.htm"
+      },
+      "evidenceHash": "1f498e3a4d01422f57c1df89144ad7f4b3738be322a57e1956204f7ea36c3f8b"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/kulaty-stul-radiozurnalu/zakaze-vlada-prodej-kratomu-jak-snizit-spotrebu-alkoholu-poslechnete-si",
+      "date": "2026-12-07",
+      "person": "Boris Šťastný",
+      "subject": "boris-stastny",
+      "capacity": "politician",
+      "organization": "Motoristé sobě",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "boris-stastny-cultural-2026-12",
+      "source": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670",
+      "quote": "Jak se k přísnější regulaci nebo dokonce zákazu prodeje kratomu staví opozice?",
+      "reason": "Debata o pravidlech legálního prodeje kratomu a alkoholu se týká osobní volby. Osobní skóre hosta dokládá vlastní návrh na zákaz běžného komerčního prodeje kratomu ve Sněmovně 1. prosince. ČRo v anotaci uvádí téma a účast hosta.",
+      "author": "Tomáš Pancíř (Radiožurnál)",
+      "revision": 2,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "056cd2d",
+      "origin": "automated",
+      "previousRevision": 1,
+      "correctionReason": "Sněmovní zápis dokládá datované osobní stanovisko hosta. Na kulturní ose proto použijeme jeho posudek, který má přednost před posudkem Motoristů sobě.",
+      "correctionSource": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037318.htm"
+    }
+  ]
+}

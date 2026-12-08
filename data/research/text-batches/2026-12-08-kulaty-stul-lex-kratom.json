@@ -106,6 +106,11 @@
             "locator": "Anotace k nočnímu prodeji alkoholu",
             "quote": "A bylo by namístě omezení nočního prodeje alkoholu?",
             "url": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670"
+          },
+          "relatedSource": {
+            "label": "Sněmovna · první čtení návrhu Lex kratom",
+            "url": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037294.htm",
+            "note": "Trojan 1. prosince jako zpravodaj představil vládní návrh. Vystoupení ve Sněmovně dokládá jeho roli a obsah návrhu. Stanovisko k jednotlivým změnám v rozhlasové debatě zůstává neověřené."
           }
         }
       ],
@@ -143,12 +148,12 @@
             "quote": "A bude vláda razantněji bojovat také proti alkoholu?",
             "url": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670"
           },
-          "cultural": "Společná debata o zákazu či omezení legálního prodeje kratomu a alkoholu se týká pravidel osobní volby. Pro výpočet platí schválený posudek strany Motoristé sobě. V anotaci chybí přesné stanovisko hosta k projednávaným omezením.",
+          "cultural": "Debata o pravidlech legálního prodeje kratomu a alkoholu se týká osobní volby. Osobní skóre hosta dokládá vlastní návrh na zákaz běžného komerčního prodeje kratomu ve Sněmovně 1. prosince. ČRo v anotaci uvádí téma a účast hosta.",
           "culturalEvidence": {
             "author": "Tomáš Pancíř (Radiožurnál)",
             "date": "2026-12-07",
-            "locator": "Anotace k nočnímu prodeji alkoholu",
-            "quote": "A bylo by namístě omezení nočního prodeje alkoholu?",
+            "locator": "Průvodní otázka k omezení legálního prodeje kratomu",
+            "quote": "Jak se k přísnější regulaci nebo dokonce zákazu prodeje kratomu staví opozice?",
             "url": "https://radiozurnal.rozhlas.cz/zakaze-vlada-prodej-kratomu-a-jak-snizit-spotrebu-alkoholu-poslechnete-si-kulaty-9661670"
           }
         }
@@ -169,7 +174,13 @@
         "Barbora Pipášová",
         "Boris Šťastný",
         "Václav Trojan"
-      ]
+      ],
+      "simulcast": {
+        "station": "Radiožurnál",
+        "schedule": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/07/radiozurnal.json",
+        "slotId": 21473098,
+        "policy": "https://www.irozhlas.cz/zpravy-domov/zive-prisnejsi-regulace-kratomu-koalice-chce-latce-zasadit-smrtici-uder_2612071826_aru"
+      }
     }
   },
   "reviewedAppearances": [

@@ -13,6 +13,11 @@ import {data,axes,axisName,dateText,timeText} from "../../lib/data";
 export const getStaticPaths = () => guests.map(person => ({params:{id:person.id},props:{person}}));
 const {person} = Astro.props;
 const publishedDays = new Set(dayPackets.map(packet => packet.date));
+const assessmentLabel = (position: (typeof publicAssessments)[string]) => {
+  const {owner} = assessmentOwnership(position, person);
+  const value = position.score === null ? statuses[position.status] : signed(position.score);
+  return `${value} · Posouzení ${owner}`;
+};
 ---
 <Layout title={person.name}><div class="profile-page">
 <p class="crumb"><a href="/hoste/">Hosté</a> / {person.name}</p>
@@ -38,7 +43,7 @@ const publishedDays = new Set(dayPackets.map(packet => packet.date));
     const historyState = (status: typeof d.status, assessment: string | null) => {
       const position = assessment && publicAssessments[assessment];
       return position
-        ? <>Posudek <a href={"/posudek/" + assessment + "/"}>{position.score === null ? statuses[position.status] : signed(position.score)}</a></>
+        ? <a href={"/posudek/" + assessment + "/"}>{assessmentLabel(position)}</a>
         : assessment ? "Příspěvek s posudkem" : relevanceLabels[status];
     };
     const history = d.corrections?.length && <details class="appearance-review">
@@ -52,9 +57,8 @@ const publishedDays = new Set(dayPackets.map(packet => packet.date));
       </li>)}</ul>
     </details>;
     if (review) {
-      const {owner} = assessmentOwnership(review, person);
       return <div class="appearance-review">
-        <p>{axisName[d.axis]} · <a href={"/posudek/" + d.assessment + "/"}>{review.score === null ? statuses[review.status] : signed(review.score)} · Posouzení {owner}</a></p>
+        <p>{axisName[d.axis]} · <a href={"/posudek/" + d.assessment + "/"}>{assessmentLabel(review)}</a></p>
         <details>
           <summary>Důvod a doklad k účasti</summary>
           <p>{d.reason}</p>

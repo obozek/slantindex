@@ -524,6 +524,27 @@ class PublicVerificationTests(unittest.TestCase):
         self.assertEqual((cultural["status"], cultural["assessment"], cultural["slots"]), ("awaiting", None, []))
         self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
 
+    def test_kratom_review_replaces_party_fallback_with_documented_personal_score(self):
+        data = edition("observed", end=date(2026, 12, 7))
+        episode = next(row for row in data["broadcasts"] if row.get("creditSource", "").endswith("-9661670"))
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]], [(21441318, False)])
+        bundle = data["textReviews"]
+        rows = [row for row in bundle["decisions"] if row["recording"] == episode["source"]]
+        self.assertEqual(len(rows), 8)
+        self.assertTrue(all(not row["slots"] for row in rows))
+        self.assertTrue(all(row["status"] == "awaiting" for row in rows if row["axis"] == "economic"))
+        claim = next(row for row in rows if row["subject"] == "boris-stastny" and row["axis"] == "cultural")
+        self.assertEqual((claim["status"], claim["organization"], claim["revision"]), ("relevant", "Motoristé sobě", 2))
+        position = bundle["assessments"][claim["assessment"]]
+        self.assertEqual((position["subject"], position["organization"], position["since"], position["score"]),
+                         ("boris-stastny", None, "2026-12-01", -1))
+        correction, = claim["corrections"]
+        self.assertEqual(correction["fromAssessment"], "motoriste-sobe-cultural-2025")
+        self.assertEqual(correction["toAssessment"], claim["assessment"])
+        self.assertEqual(correction["source"], position["evidence"]["url"])
+        self.assertNotEqual(correction["source"], claim["source"])
+        self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
+
     def test_noon_news_keeps_institutional_profile_scores_outside_excluded_contributions(self):
         data = edition("observed", end=date(2026, 12, 4))
         episode = next(item for item in data["broadcasts"] if item.get("creditSource", "").endswith("-9659531"))
