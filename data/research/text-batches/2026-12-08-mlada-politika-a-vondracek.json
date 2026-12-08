@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-08",
+  "guestProfiles": [
+    {
+      "id": "katerina-demetrashvili",
+      "appearances": [
+        {
+          "date": "2026-12-07",
+          "show": "Mladá politika (1/6)",
+          "topic": "Dostat se na vysokou a přihlásit do strany",
+          "url": "https://plus.rozhlas.cz/mlada-politika-poslechnete-si-co-mlada-generace-vnasi-do-ceske-poslanecke-9660807",
+          "archiveUrl": "https://www.mujrozhlas.cz/dokument-plus/mlada-politika-1-dostat-se-na-vysokou-prihlasit-se-do-strany",
+          "institution": "pirati",
+          "affiliationRole": "Poslankyně za Piráty",
+          "roleNote": "ČRo v prvním dílu sleduje vstup obou poslanců do politiky. Táňa Zabloudilová seriál připravila, dramaturgii měla Veronika Ruppert. Program uvádí 7. prosince v 19:34 reprízu.",
+          "professionalSource": {
+            "label": "Poslanecká sněmovna – funkce a klub · Kateřina Demetrashvili",
+            "url": "https://www.psp.cz/cgi-bin/win/sqw/detail.sqw?id=6999"
+          },
+          "economic": "Anotace prvního dílu popisuje začátky ve stranách a volbu studia. Neuvádí konkrétní návrhy k daním, veřejným výdajům nebo přerozdělování. Ekonomická relevance tohoto vystoupení zůstává otevřená.",
+          "economicEvidence": {
+            "author": "Český rozhlas Plus",
+            "date": "2026-12-07",
+            "quote": "Do strany vstoupili hned po střední škole a shodně vsadili na právnické vzdělání.",
+            "locator": "Anotace Mladé politiky (1/6), termín 21441324",
+            "url": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/07/plus.json"
+          },
+          "cultural": "První díl se podle ČRo věnuje rodinnému a hodnotovému zázemí obou poslanců. Z anotace nelze určit, zda host v tomto vydání navrhuje změnu práv nebo pravidel osobní volby. Kulturní relevance zůstává otevřená.",
+          "culturalEvidence": {
+            "author": "Český rozhlas Plus",
+            "date": "2026-12-07",
+            "quote": "Do strany vstoupili hned po střední škole a shodně vsadili na právnické vzdělání.",
+            "locator": "Anotace Mladé politiky (1/6), termín 21441324",
+            "url": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/07/plus.json"
+          }
+        }
+      ],
+      "name": "Kateřina Demetrashvili",
+      "aliases": [
+        "Katarina Demetrashvili"
+      ],
+      "description": "Poslankyně za Českou pirátskou stranu. V dokumentárním cyklu ČRo Mladá politika vystupuje jako jedna ze dvou ústředních postav."
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "libor-vondracek",
+      "appearances": [
+        {
+          "date": "2026-12-07",
+          "show": "Mladá politika (1/6)",
+          "topic": "Dostat se na vysokou a přihlásit do strany",
+          "url": "https://plus.rozhlas.cz/mlada-politika-poslechnete-si-co-mlada-generace-vnasi-do-ceske-poslanecke-9660807",
+          "archiveUrl": "https://www.mujrozhlas.cz/dokument-plus/mlada-politika-1-dostat-se-na-vysokou-prihlasit-se-do-strany",
+          "institution": "svobodni",
+          "affiliationRole": "Předseda Svobodných, zvolený za SPD",
+          "roleNote": "ČRo v prvním dílu sleduje vstup obou poslanců do politiky. Táňa Zabloudilová seriál připravila, dramaturgii měla Veronika Ruppert. Program uvádí 7. prosince v 19:34 reprízu.",
+          "professionalSource": {
+            "label": "Poslanecká sněmovna – funkce a klub · Libor Vondráček",
+            "url": "https://www.psp.cz/cgi-bin/win/sqw/detail.sqw?id=7058&o=10&s=1"
+          },
+          "otherAffiliation": {
+            "institution": "spd",
+            "role": "Člen poslaneckého klubu SPD"
+          },
+          "economic": "Anotace prvního dílu popisuje začátky ve stranách a volbu studia. Neuvádí konkrétní návrhy k daním, veřejným výdajům nebo přerozdělování. Ekonomická relevance tohoto vystoupení zůstává otevřená.",
+          "economicEvidence": {
+            "author": "Český rozhlas Plus",
+            "date": "2026-12-07",
+            "quote": "Do strany vstoupili hned po střední škole a shodně vsadili na právnické vzdělání.",
+            "locator": "Anotace Mladé politiky (1/6), termín 21441324",
+            "url": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/07/plus.json"
+          },
+          "cultural": "První díl se podle ČRo věnuje rodinnému a hodnotovému zázemí obou poslanců. Z anotace nelze určit, zda host v tomto vydání navrhuje změnu práv nebo pravidel osobní volby. Kulturní relevance zůstává otevřená.",
+          "culturalEvidence": {
+            "author": "Český rozhlas Plus",
+            "date": "2026-12-07",
+            "quote": "Do strany vstoupili hned po střední škole a shodně vsadili na právnické vzdělání.",
+            "locator": "Anotace Mladé politiky (1/6), termín 21441324",
+            "url": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/07/plus.json"
+          }
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/mlada-politika-poslechnete-si-co-mlada-generace-vnasi-do-ceske-poslanecke-9660807": {
+      "documentaryParticipants": true,
+      "preparedBy": "Táňa Zabloudilová",
+      "preparedBySource": "https://plus.rozhlas.cz/mlada-politika-poslechnete-si-co-mlada-generace-vnasi-do-ceske-poslanecke-9660807",
+      "dramaturgy": "Veronika Ruppert",
+      "byline": [
+        "Táňa Zabloudilová",
+        "Veronika Ruppert"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/mlada-politika-poslechnete-si-co-mlada-generace-vnasi-do-ceske-poslanecke-9660807",
+      "creditSource": "https://plus.rozhlas.cz/mlada-politika-poslechnete-si-co-mlada-generace-vnasi-do-ceske-poslanecke-9660807",
+      "guests": [
+        "Kateřina Demetrashvili",
+        "Libor Vondráček"
+      ]
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/dokument-plus/mlada-politika-1-dostat-se-na-vysokou-prihlasit-se-do-strany",
+      "date": "2026-12-07",
+      "person": "Kateřina Demetrashvili",
+      "subject": "katerina-demetrashvili",
+      "capacity": "politician",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/mlada-politika-poslechnete-si-co-mlada-generace-vnasi-do-ceske-poslanecke-9660807",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/07/plus.json",
+      "quote": "Do strany vstoupili hned po střední škole a shodně vsadili na právnické vzdělání.",
+      "reason": "Anotace prvního dílu popisuje začátky ve stranách a volbu studia. Neuvádí konkrétní návrhy k daním, veřejným výdajům nebo přerozdělování. Ekonomická relevance tohoto vystoupení zůstává otevřená.",
+      "author": "Český rozhlas Plus",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "origin": "automated",
+      "ruleVersion": "0d9ba10"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/dokument-plus/mlada-politika-1-dostat-se-na-vysokou-prihlasit-se-do-strany",
+      "date": "2026-12-07",
+      "person": "Kateřina Demetrashvili",
+      "subject": "katerina-demetrashvili",
+      "capacity": "politician",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/mlada-politika-poslechnete-si-co-mlada-generace-vnasi-do-ceske-poslanecke-9660807",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/07/plus.json",
+      "quote": "Do strany vstoupili hned po střední škole a shodně vsadili na právnické vzdělání.",
+      "reason": "První díl se podle ČRo věnuje rodinnému a hodnotovému zázemí obou poslanců. Z anotace nelze určit, zda host v tomto vydání navrhuje změnu práv nebo pravidel osobní volby. Kulturní relevance zůstává otevřená.",
+      "author": "Český rozhlas Plus",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "origin": "automated",
+      "ruleVersion": "0d9ba10"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/dokument-plus/mlada-politika-1-dostat-se-na-vysokou-prihlasit-se-do-strany",
+      "date": "2026-12-07",
+      "person": "Libor Vondráček",
+      "subject": "libor-vondracek",
+      "capacity": "politician",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/mlada-politika-poslechnete-si-co-mlada-generace-vnasi-do-ceske-poslanecke-9660807",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/07/plus.json",
+      "quote": "Do strany vstoupili hned po střední škole a shodně vsadili na právnické vzdělání.",
+      "reason": "Anotace prvního dílu popisuje začátky ve stranách a volbu studia. Neuvádí konkrétní návrhy k daním, veřejným výdajům nebo přerozdělování. Ekonomická relevance tohoto vystoupení zůstává otevřená.",
+      "author": "Český rozhlas Plus",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "origin": "automated",
+      "ruleVersion": "0d9ba10"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/dokument-plus/mlada-politika-1-dostat-se-na-vysokou-prihlasit-se-do-strany",
+      "date": "2026-12-07",
+      "person": "Libor Vondráček",
+      "subject": "libor-vondracek",
+      "capacity": "politician",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/mlada-politika-poslechnete-si-co-mlada-generace-vnasi-do-ceske-poslanecke-9660807",
+      "scopeSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/07/plus.json",
+      "quote": "Do strany vstoupili hned po střední škole a shodně vsadili na právnické vzdělání.",
+      "reason": "První díl se podle ČRo věnuje rodinnému a hodnotovému zázemí obou poslanců. Z anotace nelze určit, zda host v tomto vydání navrhuje změnu práv nebo pravidel osobní volby. Kulturní relevance zůstává otevřená.",
+      "author": "Český rozhlas Plus",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "origin": "automated",
+      "ruleVersion": "0d9ba10"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "libor-vondracek-economic-2026-12",
+      "subject": "libor-vondracek",
+      "organization": null,
+      "axis": "economic",
+      "score": -1,
+      "since": "2026-12-03",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "0d9ba10",
+      "reviewedAt": "2026-12-08",
+      "reason": "Vondráček navrhuje snížit státní výdaje přibližně o 60 miliard korun a odmítá dorovnat schodek vyššími daněmi. Jde o výdajové škrty na úrovni státního rozpočtu. Jejich složení neupřesňuje, proto −1.",
+      "counterevidence": "Současně hájí projednávaný rozpočet, který počítá s vyšším schodkem než původní návrh předchozí vlády. V rozpočtové debatě chrání obranné výdaje. Skóre patří Vondráčkovu návrhu škrtů z tohoto rozhovoru.",
+      "evidence": {
+        "author": "Libor Vondráček v rozhovoru Marie Bastlové (Seznam Zprávy)",
+        "date": "2026-12-03",
+        "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-ptam-se-ja-skodi-ministr-zuna-ceske-republice-poslanec-spd-odpovida-322086",
+        "locator": "Odpověď v pasáži o výdajových škrtech a státním rozpočtu",
+        "quote": "objem 60 miliard škrtů je absolutně reálný, je realistický."
+      },
+      "evidenceHash": "3747b71328e3692409a92b4ed2ae981ebdbc5270099f595d0e398c819f3b4e7d"
+    }
+  ],
+  "images": {
+    "katerina-demetrashvili": {
+      "source": "https://commons.wikimedia.org/wiki/File:Katerina-Demetrashvili2026.jpg",
+      "retrievalSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Katerina-Demetrashvili2026.jpg/250px-Katerina-Demetrashvili2026.jpg",
+      "credit": "Pirátská strana · 11. února 2026",
+      "license": "CC BY-SA 4.0",
+      "original": true,
+      "image": "/profily/katerina-demetrashvili.jpg",
+      "alt": "Kateřina Demetrashvili na portrétu z roku 2026"
+    }
+  }
+}

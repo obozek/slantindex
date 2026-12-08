@@ -1,0 +1,29 @@
+[
+  {
+    "show": "Mladá politika (1/6)",
+    "date": "2026-12-07",
+    "topic": "Dostat se na vysokou a přihlásit do strany",
+    "source": "https://www.mujrozhlas.cz/dokument-plus/mlada-politika-1-dostat-se-na-vysokou-prihlasit-se-do-strany",
+    "creditSource": "https://plus.rozhlas.cz/mlada-politika-poslechnete-si-co-mlada-generace-vnasi-do-ceske-poslanecke-9660807",
+    "guestCredits": [
+      {
+        "name": "Kateřina Demetrashvili",
+        "capacity": "Poslankyně za Piráty"
+      },
+      {
+        "name": "Libor Vondráček",
+        "capacity": "Předseda Svobodných, zvolený za SPD"
+      }
+    ],
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21441324,
+        "start": "2026-12-07T19:34:00+01:00",
+        "end": "2026-12-07T20:00:00+01:00",
+        "repeat": true,
+        "programmeQuote": "Katarina Demetrashvili z Pirátské strany a Libor Vondráček (Svobodný) za SPD"
+      }
+    ]
+  }
+]

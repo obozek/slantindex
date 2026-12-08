@@ -13,6 +13,7 @@ interface EditionCredits {
   commentaryAuthors?: {name: string; source: string}[];
   stationContributors?: {name: string; source: string; profileId?: string}[];
   reportContributors?: boolean;
+  documentaryParticipants?: boolean;
   bookAuthor?: string;
   dramaturgy?: string;
   director?: string;
@@ -32,6 +33,9 @@ const rolesBySource: Record<string, EditionCredits> = {...editions, ...batchReco
 const roles = rolesBySource[Astro.props.source ?? ""];
 const credits = Astro.props.slot === undefined ? [] : guestsBySlot.get(Astro.props.slot) ?? [];
 const additionalGuests = roles?.additionalGuests ?? [];
+const participantLabel = roles?.documentaryParticipants ? "Účastníci dokumentu" :
+  roles?.reportContributors ? "Doložení účastníci reportáže" :
+  credits.length + additionalGuests.length === 1 ? "Host" : "Hosté";
 const formatNames = new Intl.ListFormat("cs");
 const byline = roles?.byline?.length ? formatNames.format(roles.byline) : undefined;
 const presenter = roles?.presenter ?? (roles?.presenters?.length ? formatNames.format(roles.presenters) : undefined);
@@ -50,7 +54,7 @@ const dramaturgyAndSigned = roles?.dramaturgy && roles.byline?.length === 1 &&
   roles.byline[0] === roles.dramaturgy &&
   (roles.creditSource ?? Astro.props.source) === (roles.bylineSource ?? Astro.props.source);
 ---
-{credits.length > 0 && <p>{roles?.reportContributors ? "Doložení účastníci reportáže: " : credits.length + additionalGuests.length === 1 ? "Host: " : "Hosté: "}{credits.map(({guest, href, institutionId, affiliationRole, workplace}, index) => {
+{credits.length > 0 && <p>{participantLabel}: {credits.map(({guest, href, institutionId, affiliationRole, workplace}, index) => {
   const institution = Astro.props.linkInstitutions && institutions.find(item => item.id === institutionId);
   return <>
   {index > 0 && " · "}<a href={href}>{guest.name}</a>
