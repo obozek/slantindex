@@ -11,6 +11,7 @@ interface EditionCredits {
   editor?: string;
   archivalVoice?: string;
   archivalVoiceSource?: string;
+  archiveParts?: {title: string; note: string; source?: string; sourceLabel?: string}[];
   commentaryAuthors?: {name: string; source: string}[];
   stationContributors?: {name: string; source: string; profileId?: string}[];
   reportContributors?: boolean;
@@ -78,6 +79,10 @@ const dramaturgyAndSigned = roles?.dramaturgy && roles.byline?.length === 1 &&
 </small></p>}
 {!!roles?.commentaryAuthors?.length && <p><small>Autoři komentářů · {roles.commentaryAuthors.map(({name, source}, index) =>
   <>{index > 0 && ", "}<a href={source}>{name}</a></>)}</small></p>}
+{!!roles?.archiveParts?.length && <ul aria-label="Archivní části vydání">
+  {roles.archiveParts.map(({title, note, source, sourceLabel}) =>
+    <li><strong>{title}</strong> · {note}{source && <> <a href={source}>{sourceLabel ?? "Doklad ČRo"}</a></>}</li>)}
+</ul>}
 {!!roles?.stationContributors?.length && <p><small>Spolupráce s ČRo · {roles.stationContributors.map(({name, source, profileId}, index) =>
   <>{index > 0 && ", "}{profileId
     ? <><a href={`/hoste/${profileId}/`}>{name}</a> <a href={source} aria-label={`Doklad o roli · ${name}`}>doklad</a></>

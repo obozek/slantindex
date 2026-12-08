@@ -45,7 +45,7 @@ const episodeId = (ep: typeof data.broadcasts[number]) => "dil-" + ep.slots[0].i
 {shows.map(([show, episodes]) => <section id={anchor(show)} data-show={show}><h2>{show}</h2>
 {showPaths.has(show) && <p><a href={showPaths.get(show)}>Přehled pořadu za 90 dní ↗</a></p>}
 {episodes.map(ep => <details id={episodeId(ep)} data-recording={[show, ep.topic, ...ep.organizations, ...(guestsBySlot.get(ep.slots[0].id) ?? []).map(row => row.guest.name)].join(" ")}><summary><time>{dateText(ep.slots[0].start)}</time> · {ep.topic}</summary>
-<p><a href={ep.source}>Nahrávka ČRo ↗</a> · Archiv zveřejněn {dateText(ep.date)}. {ep.listedGuestCount !== undefined && <>Počet hostů podle ČRo je {ep.listedGuestCount}. </>}{ep.creditSource && <a href={ep.creditSource}>Hosté a jejich role podle ČRo ↗</a>}</p>
+<p><a href={ep.source}>{ep.creditSource === ep.source ? "Karta vydání ČRo" : "Archiv ČRo"} ↗</a> · Datum vydání {dateText(ep.date)}. {ep.listedGuestCount !== undefined && <>Doložený počet hostů {ep.listedGuestCount}. </>}{ep.creditSource && ep.creditSource !== ep.source && <a href={ep.creditSource}>Text k vydání ČRo ↗</a>}</p>
 <GuestLinks source={ep.creditSource ?? ep.source} slot={ep.slots[0].id}/>
 {ep.organizations.length > 0 && <p>Doložené organizace: {ep.organizations.map((name, i) => <>{i > 0 && ", "}<a href={"/instituce/"+institutionByName.get(name)!.id+"/"}>{name}</a></>)}.</p>}
 {ep.clips && ep.clips.length > 0 && <><p><strong>Samostatně dostupné komentáře</strong><br/>Čas označuje délku souboru v archivu. Od délky příspěvku v konkrétním vysílání se může lišit.</p>

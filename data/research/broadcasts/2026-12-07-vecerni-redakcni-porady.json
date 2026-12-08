@@ -1,0 +1,61 @@
+[
+  {
+    "show": "Návraty časem",
+    "date": "2026-12-07",
+    "topic": "Bankéř Jaroslav Preiss a archivní hlasy Národního divadla",
+    "source": "https://www.mujrozhlas.cz/navraty-casem/navrat-casem-jaky-je-pribeh-bankere-preisse-hlasy-kterych-hercu-ukryva-rozhlasovy",
+    "creditSource": "https://plus.rozhlas.cz/navrat-casem-jaky-je-pribeh-bankere-preisse-a-hlasy-kterych-hercu-ukryva-9661524",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21441330,
+        "start": "2026-12-07T21:10:00+01:00",
+        "end": "2026-12-07T22:00:00+01:00",
+        "repeat": false,
+        "programmeQuote": "Jaroslava Preisse nabídne repríza pořadu Portréty."
+      }
+    ]
+  },
+  {
+    "show": "Názory a argumenty",
+    "date": "2026-12-07",
+    "topic": "SPD a vládní program, trh nemovitostí, Sarov a zdanění majetku",
+    "source": "https://www.mujrozhlas.cz/nazory-argumenty/poslechnete-si-vsechny-pondelni-komentare-s-ondrejem-konradem-3714446",
+    "creditSource": "https://plus.rozhlas.cz/poslechnete-si-vsechny-pondelni-komentare-s-ondrejem-konradem-9661428",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21441287,
+        "start": "2026-12-07T12:34:00+01:00",
+        "end": "2026-12-07T13:00:00+01:00",
+        "repeat": false,
+        "programmeQuote": "Pondělní vydání Názorů a argumentů moderuje Ondřej Konrád."
+      },
+      {
+        "id": 21441336,
+        "start": "2026-12-07T23:04:00+01:00",
+        "end": "2026-12-07T23:30:00+01:00",
+        "repeat": true,
+        "programmeQuote": "Pondělní vydání Názorů a argumentů moderuje Ondřej Konrád."
+      }
+    ]
+  },
+  {
+    "show": "Radiokniha",
+    "date": "2026-12-07",
+    "topic": "Radek Galaš: Otilie Vranská (6/10) – Blondýn a ti druzí",
+    "source": "https://www.mujrozhlas.cz/radiokniha/otilie-vranska-jak-bylo-doopravdy-s-jeji-vrazdou-3711455",
+    "creditSource": "https://www.mujrozhlas.cz/radiokniha/otilie-vranska-jak-bylo-doopravdy-s-jeji-vrazdou-3711455",
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21441337,
+        "start": "2026-12-07T23:33:00+01:00",
+        "end": "2026-12-08T00:00:00+01:00",
+        "repeat": false,
+        "programmeQuote": "Díl šestý: Blondýn a ti druzí."
+      }
+    ],
+    "guestCredits": []
+  }
+]

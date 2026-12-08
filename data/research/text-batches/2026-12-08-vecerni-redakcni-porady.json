@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-08",
+  "credits": {
+    "https://plus.rozhlas.cz/navrat-casem-jaky-je-pribeh-bankere-preisse-a-hlasy-kterych-hercu-ukryva-9661524": {
+      "creditSource": "https://plus.rozhlas.cz/navrat-casem-jaky-je-pribeh-bankere-preisse-a-hlasy-kterych-hercu-ukryva-9661524",
+      "byline": [
+        "David Hertl",
+        "Karel Tejkal"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/navrat-casem-jaky-je-pribeh-bankere-preisse-a-hlasy-kterych-hercu-ukryva-9661524",
+      "archiveParts": [
+        {
+          "title": "Portréty – Jaroslav Preiss",
+          "note": "ČRo avizuje reprízu vložených Portrétů. Preiss je tématem portrétu. Související archivní karta ze 16. dubna 2005 neuvádí účinkující ani nepotvrzuje shodu verzí.",
+          "source": "https://www.mujrozhlas.cz/portrety/banker-jaroslav-preiss-repriza",
+          "sourceLabel": "Související karta Portrétů v archivu ČRo"
+        },
+        {
+          "title": "Hlasy herců Národního divadla",
+          "note": "Výběr z rozhlasového archivu uvádí ČRo u Karla Tejkala. Jména v archivních ukázkách anotace neuvádí."
+        }
+      ]
+    },
+    "https://plus.rozhlas.cz/poslechnete-si-vsechny-pondelni-komentare-s-ondrejem-konradem-9661428": {
+      "creditSource": "https://plus.rozhlas.cz/poslechnete-si-vsechny-pondelni-komentare-s-ondrejem-konradem-9661428",
+      "presenter": "Ondřej Konrád",
+      "presenterSource": "https://plus.rozhlas.cz/poslechnete-si-vsechny-pondelni-komentare-s-ondrejem-konradem-9661428",
+      "byline": [
+        "Ondřej Konrád"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/poslechnete-si-vsechny-pondelni-komentare-s-ondrejem-konradem-9661428",
+      "commentaryAuthors": [
+        {
+          "name": "Petr Šabata",
+          "source": "https://plus.rozhlas.cz/petr-sabata-spd-tomia-okamury-brani-vladni-koalici-plnit-jeji-program-9661427"
+        },
+        {
+          "name": "Julie Hrstková",
+          "source": "https://plus.rozhlas.cz/julie-hrstkova-nemovitosti-prichazi-cas-vyhodnych-nabidek-nebo-jen-nova-realita-9661499"
+        },
+        {
+          "name": "Libor Dvořák",
+          "source": "https://plus.rozhlas.cz/libor-dvorak-vybuch-v-sarove-9661491"
+        },
+        {
+          "name": "Kateřina Smejkalová",
+          "source": "https://plus.rozhlas.cz/katerina-smejkalova-cesko-jako-danovy-raj-9661472"
+        },
+        {
+          "name": "Ondřej Neff",
+          "source": "https://plus.rozhlas.cz/poslechnete-si-vsechny-pondelni-komentare-s-ondrejem-konradem-9661428"
+        }
+      ]
+    },
+    "https://www.mujrozhlas.cz/radiokniha/otilie-vranska-jak-bylo-doopravdy-s-jeji-vrazdou-3711455": {
+      "creditSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/07/plus.json",
+      "bookAuthor": "Radek Galaš",
+      "preparedBy": "Vendula Záhoříková",
+      "preparedBySource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/12/07/plus.json",
+      "dramaturgy": "Alena Blažejovská",
+      "director": "Radim Nejedlý",
+      "cast": "Michal Bumbálek, Jiří Miroslav Valůšek, Martin Sláma a Petra Lorenc."
+    }
+  }
+}

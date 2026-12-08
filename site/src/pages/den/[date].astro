@@ -77,7 +77,7 @@ const clock = new Intl.DateTimeFormat("cs-CZ", {timeZone: "Europe/Prague", hour:
       return <li id={"termin-" + slot.id}>
         <time datetime={slot.start}>{clock.format(new Date(slot.start))}</time>
         <div><strong>{slot.show}</strong>{slot.repeat && " · repríza"}
-          <p><a href={slot.recording}>{slot.topic}{slot.creditSource === slot.recording && " · obsazení ČRo"} ↗</a></p>
+          <p><a href={slot.recording}>{slot.topic} ↗</a></p>
           <small>Konec podle programu {timeText(slot.end)} · ID {slot.id}</small>
           {slot.programmeQuote && <p><a href={slot.schedule}>Doklad z programu ČRo</a> · <q>{slot.programmeQuote}</q></p>}
           {earlier && <p><a href={"/den/" + pragueDay(earlier.start) + "/#termin-" + earlier.id}>{earlier.repeat ? "Dřívější doložená repríza" : "První doložený termín"} · {timeText(earlier.start)}</a></p>}
@@ -85,7 +85,7 @@ const clock = new Intl.DateTimeFormat("cs-CZ", {timeZone: "Europe/Prague", hour:
           {slot.externalGuests !== null && <p>Externí účastníci se započteným vystoupením: {slot.externalGuests}.
             {" "}{slot.estimatedMinutes ? `Odhad ${number(slot.estimatedMinutes)} min.` : "Bez přidělených minut."}</p>}
           <GuestLinks linkInstitutions source={slot.creditSource ?? slot.recording} slot={slot.id}/>
-          {slot.creditSource && slot.creditSource !== slot.recording && <a href={slot.creditSource}>Obsazení podle ČRo ↗</a>}
+          {slot.creditSource && slot.creditSource !== slot.recording && <a href={slot.creditSource}>Text k vydání ČRo ↗</a>}
         </div>
       </li>;
     })}</ol>
