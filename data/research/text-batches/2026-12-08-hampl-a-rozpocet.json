@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-08",
+  "guestProfilePatches": [
+    {
+      "id": "mojmir-hampl",
+      "appearances": [
+        {
+          "date": "2026-12-07",
+          "show": "Dvacet minut Radiožurnálu",
+          "topic": "Schválený rozpočet na rok 2027, mandatorní výdaje a konsolidace",
+          "url": "https://radiozurnal.rozhlas.cz/vlada-vydava-bezne-vydaje-za-investice-a-se-zvysenim-rustu-nepocita-kritizuje-9661660",
+          "archiveUrl": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/vlada-vydava-bezne-vydaje-za-investice-se-zvysenim-rustu-nepocita",
+          "institution": "narodni-rozpoctova-rada",
+          "affiliationRole": "Předseda zastupující Národní rozpočtovou radu",
+          "roleNote": "Program ČRo Plus uvádí Hampla jako předsedu rady. Ve zveřejněných odpovědích mluví o roli rady a jejím posledním stanovisku. Rozhovor vedl Vladimír Kroc. Pro 17:06 textový program ČRo Plus neuvádí reprízu.",
+          "professionalSource": {
+            "label": "Národní rozpočtová rada – členové a funkční období 2022–2028",
+            "url": "https://www.rozpoctovarada.cz/nrr/clenove-nrr/"
+          },
+          "economic": "Hampl vysvětluje výhrady rady k růstu trvalých výdajů a k proveditelnosti pozdější konsolidace. Na ekonomické ose se použije platný posudek rady. Doklady zatím neurčují výslednou změnu celkových daní nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Mojmír Hampl v rozhovoru Vladimíra Kroce a krt (Radiožurnál)",
+            "date": "2026-12-07",
+            "locator": "Odpověď k trvalým výdajovým položkám",
+            "quote": "mandatorní výdaje zvyšujeme ještě víc, než s čím počítá zákon",
+            "url": "https://radiozurnal.rozhlas.cz/vlada-vydava-bezne-vydaje-za-investice-a-se-zvysenim-rustu-nepocita-kritizuje-9661660"
+          },
+          "cultural": "Zveřejněné otázky a odpovědi pokrývají účetní rozlišení investic, výdajové položky, schodek a jeho vývoj. Otázky na konci se dále týkají konkrétních rozpočtových přesunů, odvodů do EU a dluhové brzdy. Jde o fiskální rozbor bez návrhu měnit osobní svobody, rovná práva či pravidla soukromého života.",
+          "culturalEvidence": {
+            "author": "Mojmír Hampl v rozhovoru Vladimíra Kroce a krt (Radiožurnál)",
+            "date": "2026-12-07",
+            "locator": "Odpověď k výdajům označovaným za investice",
+            "quote": "je to normální, běžný výdaj.",
+            "url": "https://radiozurnal.rozhlas.cz/vlada-vydava-bezne-vydaje-za-investice-a-se-zvysenim-rustu-nepocita-kritizuje-9661660"
+          }
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://radiozurnal.rozhlas.cz/vlada-vydava-bezne-vydaje-za-investice-a-se-zvysenim-rustu-nepocita-kritizuje-9661660": {
+      "presenter": "Vladimír Kroc",
+      "presenterSource": "https://radiozurnal.rozhlas.cz/vlada-vydava-bezne-vydaje-za-investice-a-se-zvysenim-rustu-nepocita-kritizuje-9661660",
+      "byline": [
+        "Vladimír Kroc",
+        "krt"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/vlada-vydava-bezne-vydaje-za-investice-a-se-zvysenim-rustu-nepocita-kritizuje-9661660",
+      "creditSource": "https://radiozurnal.rozhlas.cz/vlada-vydava-bezne-vydaje-za-investice-a-se-zvysenim-rustu-nepocita-kritizuje-9661660",
+      "guests": [
+        "Mojmír Hampl"
+      ]
+    }
+  },
+  "assessments": [
+    {
+      "id": "narodni-rozpoctova-rada-economic-2026",
+      "subject": "narodni-rozpoctova-rada",
+      "organization": "Národní rozpočtová rada",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-05-19",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 3,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "0c3ebf5",
+      "reviewedAt": "2026-12-08",
+      "reason": "Rada v prosincovém stanovisku požaduje rozpočtování podle platných či téměř schválených zákonů a průhledné vykazování půjčky na Dukovany. Dubnové a zářijové stanovisko posuzují výdajové rámce. Jde o pravidla, kontrolu a předpoklady rozpočtu. Tyto dokumenty nedokládají návrh rady na výslednou změnu celkových daní nebo přerozdělování.",
+      "counterevidence": "Hampl v prosincovém rozhovoru kritizuje růst mandatorních výdajů a pojmenovává mezeru ke konsolidaci. Ani tato částka nerozlišuje mezi cestou přes vyšší příjmy a cestou přes nižší výdaje, případně jejich kombinací.",
+      "evidence": {
+        "author": "Národní rozpočtová rada",
+        "date": "2026-12-03",
+        "url": "https://www.rozpoctovarada.cz/publikace/stanovisko-nrr-c-8-2026-k-vyvoji-hospodareni-sektoru-verejnych-instituci-a-k-nastaveni-fiskalni-a-rozpoctove-politiky/",
+        "quote": "příjmy i výdaje v návrhu státního rozpočtu byly rozpočtovány výhradně na základě platné legislativy",
+        "locator": "Stanovisko č. 8/2026, oddíl Schválený státní rozpočet na rok 2027, bod 1"
+      },
+      "evidenceHash": "d40a02814db8d34d1536422229d5fcd7bf0e86d9c93c7d7798bef23e757beb75",
+      "previousRevision": 2,
+      "correctionReason": "Doplněno prosincové stanovisko rady k již schválenému rozpočtu. Novější zdroj konkretizuje institucionální požadavky na rozpočtový proces a vykazování. Pro číselné skóre nadále chybí podklad.",
+      "correctionSource": "https://www.rozpoctovarada.cz/publikace/stanovisko-nrr-c-8-2026-k-vyvoji-hospodareni-sektoru-verejnych-instituci-a-k-nastaveni-fiskalni-a-rozpoctove-politiky/"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/vlada-vydava-bezne-vydaje-za-investice-se-zvysenim-rustu-nepocita",
+      "date": "2026-12-07",
+      "person": "Mojmír Hampl",
+      "subject": "mojmir-hampl",
+      "capacity": "institution",
+      "organization": "Národní rozpočtová rada",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "narodni-rozpoctova-rada-economic-2026",
+      "source": "https://radiozurnal.rozhlas.cz/vlada-vydava-bezne-vydaje-za-investice-a-se-zvysenim-rustu-nepocita-kritizuje-9661660",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/vlada-vydava-bezne-vydaje-za-investice-a-se-zvysenim-rustu-nepocita-kritizuje-9661660",
+      "quote": "mandatorní výdaje zvyšujeme ještě víc, než s čím počítá zákon",
+      "reason": "Hampl vysvětluje výhrady rady k růstu trvalých výdajů a k proveditelnosti pozdější konsolidace. Na ekonomické ose se použije platný posudek rady. Doklady zatím neurčují výslednou změnu celkových daní nebo přerozdělování.",
+      "author": "Mojmír Hampl v rozhovoru Vladimíra Kroce a krt (Radiožurnál)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "0c3ebf5",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/vlada-vydava-bezne-vydaje-za-investice-se-zvysenim-rustu-nepocita",
+      "date": "2026-12-07",
+      "person": "Mojmír Hampl",
+      "subject": "mojmir-hampl",
+      "capacity": "institution",
+      "organization": "Národní rozpočtová rada",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/vlada-vydava-bezne-vydaje-za-investice-a-se-zvysenim-rustu-nepocita-kritizuje-9661660",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/vlada-vydava-bezne-vydaje-za-investice-a-se-zvysenim-rustu-nepocita-kritizuje-9661660",
+      "quote": "je to normální, běžný výdaj.",
+      "reason": "Zveřejněné otázky a odpovědi pokrývají účetní rozlišení investic, výdajové položky, schodek a jeho vývoj. Otázky na konci se dále týkají konkrétních rozpočtových přesunů, odvodů do EU a dluhové brzdy. Jde o fiskální rozbor bez návrhu měnit osobní svobody, rovná práva či pravidla soukromého života.",
+      "author": "Mojmír Hampl v rozhovoru Vladimíra Kroce a krt (Radiožurnál)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "0c3ebf5",
+      "origin": "automated"
+    }
+  ]
+}

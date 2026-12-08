@@ -1,0 +1,32 @@
+[
+  {
+    "show": "Interview Plus",
+    "date": "2026-12-07",
+    "topic": "Výběr předsedy Úřadu pro ochranu hospodářské soutěže",
+    "source": "https://www.mujrozhlas.cz/interview-plus/kdo-povede-antimonopolni-urad-mlsna-byl-favoritem-ale-jsou-kolem-nej-podezreni-soudi",
+    "creditSource": "https://plus.rozhlas.cz/kdo-povede-antimonopolni-urad-mlsna-byl-favoritem-ale-jsou-kolem-nej-podezreni-9661545",
+    "guestCredits": [
+      {
+        "name": "Lukáš Valášek",
+        "capacity": "investigativní reportér Seznam Zpráv"
+      }
+    ],
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21441281,
+        "start": "2026-12-07T11:34:00+01:00",
+        "end": "2026-12-07T12:00:00+01:00",
+        "repeat": false,
+        "programmeQuote": "Lukáš Valášek, reportér Seznam Zprávy."
+      },
+      {
+        "id": 21441305,
+        "start": "2026-12-07T15:33:00+01:00",
+        "end": "2026-12-07T16:00:00+01:00",
+        "repeat": true,
+        "programmeQuote": "Lukáš Valášek, reportér Seznam Zprávy."
+      }
+    ]
+  }
+]

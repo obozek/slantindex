@@ -1130,7 +1130,7 @@
     "kind": "Zpravodajské médium",
     "description": "Redakce Seznam Zpráv vydává textové zpravodajství a původní podcasty. Pořad Vlevo dole sleduje českou politiku a vyjednávání uvnitř stran.",
     "about": "https://www.seznamzpravy.cz/",
-    "finding": "V dílu z 18. listopadu 2026 autoři Vlevo dole rozebrali čtyři požadavky demonstrace na Letné a veřejné reakce koaličních politiků. Profesní profil dokládá i práci Filipa Harzera. Redakce zveřejňuje logo na svém webu. Oprávnění k převzetí zatím chybí.",
+    "finding": "V dílu z 18. listopadu 2026 autoři Vlevo dole rozebrali čtyři požadavky demonstrace na Letné a veřejné reakce koaličních politiků. Profesní profil dokládá i práci Filipa Harzera.",
     "publication": "https://www.seznamzpravy.cz/clanek/audio-podcast-vlevo-dole-jeden-pozadavek-z-letne-vlada-mozna-splni-ale-ne-hned-a-ne-kvuli-lidem-320862",
     "example": {
       "date": "2026-11-02",
@@ -1152,8 +1152,23 @@
         "reason": "Rozhovor dokládá konflikt o nezávislost a pravomoci soudu. Seznam Zprávy jsou v něm uvedeny jako Harzerův zaměstnavatel. Z textu nelze vyvodit stanovisko redakce k soudním pravomocem.",
         "document": "Seznam Zprávy – profesní profil Filipa Harzera",
         "url": "https://www.seznamzpravy.cz/autor/filip-harzer-649"
+      },
+      {
+        "axis": "economic",
+        "date": "2026-12-03",
+        "reason": "Barbora Kučerová popisuje neuzavřený výběr předsedy úřadu, který „mimo jiné kontroluje zadávání veřejných zakázek“. Text neobsahuje návrh Seznam Zpráv na změnu daní, výdajů nebo přerozdělování.",
+        "document": "Barbora Kučerová (Seznam Zprávy) – Vláda nestihla vybrat Mlsnova nástupce",
+        "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-vlada-nestihla-vybrat-mlsnova-nastupce-rozhodnuti-ted-ceka-i-na-pavla-322072"
+      },
+      {
+        "axis": "cultural",
+        "date": "2026-12-07",
+        "reason": "ČRo možnost, že by prověrku „mohl v budoucnu vyžadovat přímo zákon“, připisuje reportéru Valáškovi. Jde o možnou podmínku pro jednu veřejnou funkci. Z textu neplyne, že ji prosazuje redakce Seznam Zpráv.",
+        "document": "Pavlína Nečásková a kac (ČRo Plus) – rozhovor o výběru předsedy ÚOHS",
+        "url": "https://plus.rozhlas.cz/kdo-povede-antimonopolni-urad-mlsna-byl-favoritem-ale-jsou-kolem-nej-podezreni-9661545"
       }
-    ]
+    ],
+    "logoRules": "https://o-seznam.cz/ke-stazeni/loga/"
   },
   {
     "id": "dum-zahranicni-spoluprace",

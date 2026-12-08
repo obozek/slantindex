@@ -1,0 +1,27 @@
+[
+  {
+    "show": "Dvacet minut Radiožurnálu",
+    "date": "2026-12-07",
+    "topic": "Schválený rozpočet na rok 2027, mandatorní výdaje a konsolidace",
+    "source": "https://www.mujrozhlas.cz/dvacet-minut-radiozurnalu/vlada-vydava-bezne-vydaje-za-investice-se-zvysenim-rustu-nepocita",
+    "creditSource": "https://radiozurnal.rozhlas.cz/vlada-vydava-bezne-vydaje-za-investice-a-se-zvysenim-rustu-nepocita-kritizuje-9661660",
+    "guestCredits": [
+      {
+        "name": "Mojmír Hampl",
+        "capacity": "předseda Národní rozpočtové rady"
+      }
+    ],
+    "organizations": [
+      "Národní rozpočtová rada"
+    ],
+    "slots": [
+      {
+        "id": 21441313,
+        "start": "2026-12-07T17:06:00+01:00",
+        "end": "2026-12-07T17:30:00+01:00",
+        "repeat": false,
+        "programmeQuote": "Hostem je Mojmír Hampl, předseda Národní rozpočtové rady"
+      }
+    ]
+  }
+]
