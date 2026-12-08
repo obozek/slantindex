@@ -6,9 +6,9 @@
       "name": "Petr Vilím",
       "description": "Ekonom a spoluautor daňových studií PAQ Research. V debatě představil srovnání zdanění majetku a kapitálových příjmů v evropských zemích.",
       "portraitNote": {
-        "label": "PAQ Research – profesní profil Petra Vilíma",
-        "url": "https://www.paqresearch.cz/lide/petr-vilim/",
-        "text": "Profesní profil potvrzuje totožnost, ale oprávnění k převzetí fotografie zatím chybí."
+        "label": "Evropská komise – portrét řečníka na daňové konferenci",
+        "url": "https://taxation-customs.ec.europa.eu/about-us/events/annual-report-taxation-event-2025-2025-06-24_en",
+        "text": "Program konference z 24. června 2025 uvádí Vilímovo jméno, funkci v PAQ Research a portrét. U snímku chybí kredit fotografa i potvrzení, že k němu Komise může udělit oprávnění pro další užití."
       },
       "appearances": [
         {
@@ -21,6 +21,11 @@
           "professionalSource": {
             "label": "PAQ Research – daňová studie a její autoři",
             "url": "https://www.paqresearch.cz/post/kapital-majetek/"
+          },
+          "relatedSource": {
+            "label": "PAQ Research – profesní profil Petra Vilíma",
+            "url": "https://www.paqresearch.cz/lide/petr-vilim/",
+            "note": "Profil dokládá jeho práci na daňových studiích včetně srovnání celkového výběru daní z června 2026."
           },
           "economic": "Vilím jako spoluautor představuje daňovou analýzu PAQ Research z 16. listopadu a popisuje prostor pro vyšší výběr. Použitelný ekonomický posudek +1 patří PAQ Research a vychází ze společného modelu celkového výběru v dřívějším návrhu Chytřejší daně. Listopadové srovnání je podklad pro další reformu.",
           "economicEvidence": {
@@ -46,11 +51,11 @@
     {
       "id": "stepan-krecek",
       "name": "Štěpán Křeček",
-      "description": "Ekonom spojený s BH Securities a bývalý poradce předsedy vlády Petra Fialy. V debatě mluvil o celkové daňové zátěži a omezování dotací.",
+      "description": "Hlavní ekonom BH Securities a bývalý poradce předsedy vlády Petra Fialy. Ve firmě odpovídá za makroekonomické analýzy a strategické podklady.",
       "portraitNote": {
-        "label": "ČRo Plus – označený snímek a kredit Kateřiny Cibulkové",
-        "url": "https://plus.rozhlas.cz/ze-zdaneni-majetku-a-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-9661478",
-        "text": "ČRo u debaty zveřejnil společnou fotografii hostů. Práva k jejímu převzetí zatím nejsou doložená."
+        "label": "Wikimedia Commons – portrét s deklarací CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:%C5%A0t%C4%9Bp%C3%A1n_K%C5%99e%C4%8Dek_-_hlavn%C3%AD_ekonom_BH_Securities.jpg",
+        "text": "Commons uvádí CC0 u nahrávky od účtu Krecek111. BH Securities zveřejňuje podobný portrét ve stejném prostředí. Autorství a oprávnění uvolnit konkrétní snímek se nepodařilo nezávisle doložit. ČRo u skupinové fotografie uvádí kredit Kateřiny Cibulkové."
       },
       "appearances": [
         {
@@ -61,7 +66,12 @@
           "archiveUrl": "https://www.mujrozhlas.cz/pro-proti/ze-zdaneni-majetku-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-skrtal-bych",
           "roleNote": "ČRo uvedl Štěpána Křečka jako ekonoma BH Securities. Host odpovídal na otázky o vlastních doporučeních pro vládu a zmiňuje bývalou poradenskou roli. Podklady nedokládají zastupování zaměstnavatele. Program ČRo Plus uvádí první termín v 09:34 a reprízu téhož dne ve 22:35.",
           "professionalSource": {
-            "label": "Úřad vlády – profesní uvedení Štěpána Křečka",
+            "label": "BH Securities – hlavní ekonom v sekci Naši lidé",
+            "url": "https://www.bhs.cz/"
+          },
+          "relatedSource": {
+            "label": "Úřad vlády – poradní sbor Petra Fialy",
+            "note": "Doklad k dřívější poradenské roli, o níž Křeček mluví v rozhovoru.",
             "url": "https://vlada.gov.cz/cz/clenove-vlady/premier/poradci/poradni-sbor-predsedy-vlady-petra-fialy-193673/"
           },
           "economic": "Křeček navrhuje zachovat celkový daňový výběr, změnit jeho skladbu a omezit část dotací a státních výdajů. Příspěvek je ekonomicky relevantní. Vyjádření je doloženo jako doporučení hosta a nedokládá stanovisko BH Securities.",
@@ -99,7 +109,7 @@
       "id": "bh-securities",
       "name": "BH Securities",
       "kind": "Obchodník s cennými papíry",
-      "description": "Česká společnost, která poskytuje investiční služby individuálním a institucionálním klientům i samosprávám.",
+      "description": "Český nebankovní obchodník s cennými papíry a člen Burzy cenných papírů Praha. Zprostředkovává obchody a spravuje klientská aktiva.",
       "about": "https://www.bhs.cz/",
       "publication": "https://www.bhs.cz/investicni-upozorneni",
       "finding": "ČRo ve vydání uvedl Štěpána Křečka jako ekonoma BH Securities. Společnost ve vlastních materiálech popisuje investiční služby a jejich podmínky. Rozhovor nedokládá, že Křeček vystoupil s jejím stanoviskem.",
@@ -116,13 +126,6 @@
           "reason": "Firma zmiňuje výnosy z investic po zdanění a poplatcích. Tento materiál nestanovuje její postoj k celkové daňové zátěži, veřejným výdajům ani přerozdělování.",
           "document": "BH Securities – Investiční upozornění",
           "url": "https://www.bhs.cz/investicni-upozorneni"
-        },
-        {
-          "axis": "cultural",
-          "date": "2026-12-07",
-          "reason": "Informace o investičních službách popisují rizika a podmínky pro klienty. Nedokládají návrh firmy měnit osobní práva ani závazná společenská pravidla.",
-          "document": "BH Securities – Investiční upozornění",
-          "url": "https://www.bhs.cz/investicni-upozorneni"
         }
       ]
     }
@@ -132,9 +135,10 @@
       "presenter": "Lukáš Matoška",
       "presenterSource": "https://plus.rozhlas.cz/ze-zdaneni-majetku-a-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-9661478",
       "byline": [
-        "Lukáš Matoška"
+        "Lukáš Matoška",
+        "aha"
       ],
-      "bylineSource": "https://www.mujrozhlas.cz/pro-proti/ze-zdaneni-majetku-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-skrtal-bych",
+      "bylineSource": "https://plus.rozhlas.cz/ze-zdaneni-majetku-a-kapitalu-muze-mit-stat-desitky-miliard-tvrdi-vilim-krecek-9661478",
       "guests": [
         "Petr Vilím",
         "Štěpán Křeček"

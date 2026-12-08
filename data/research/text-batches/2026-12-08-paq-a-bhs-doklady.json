@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-08",
+  "assessments": [
+    {
+      "id": "paq-research-economic-2025",
+      "subject": "paq-research",
+      "organization": "PAQ Research",
+      "axis": "economic",
+      "score": 1,
+      "since": "2025-09-11",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 2,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "750e302",
+      "reviewedAt": "2026-12-08",
+      "reason": "PAQ Research se podílela na návrhu, podle něhož by celkový daňový výběr vzrostl o 73 mld. Kč vůči systému v roce 2024, přibližně o 1 % HDP. Reforma současně snižuje zatížení nízkopříjmových domácností. Kombinace podporuje zařazení +1.",
+      "counterevidence": "Reforma snižuje zdanění práce a zisků firem. Vyšší výběr ze spotřeby a majetku podle modelu tyto poklesy převáží. Jde o výpočet dopadů společného návrhu před jeho zavedením. Listopadové srovnání PAQ uvádí 171 mld. Kč jako rozdíl proti průměru EU v přepočtu na velikost české ekonomiky. Připravovaný návrh zdanění majetku a kapitálu autoři ohlásili jako samostatnou studii.",
+      "evidence": {
+        "author": "PAQ Research, Centrum veřejných financí a IDEA při CERGE-EI",
+        "date": "2025-09-11",
+        "locator": "Chytřejší daně, s. 50, oddíl 1.5.4",
+        "quote": "o 73 mld. Kč navíc vůči roku 2024",
+        "url": "https://chytrejsidane.cz/Studie_Chytrejsi_dane.pdf#page=51"
+      },
+      "evidenceHash": "b9d0a983bcaece23f9df59427d23f0edaa7a3918e588336ea728799878f311ea",
+      "previousRevision": 1,
+      "correctionReason": "Doplněno srovnání Jonáše Kreisingera, Ondřeje Chalupky, Daniela Prokopa a Petra Vilíma z 16. listopadu 2026. Autoři píší, že studie je „prvním podkladem pro návrh reformy“. Vyčíslení v posudku patří společnému modelu reformy z roku 2025.",
+      "correctionSource": "https://www.paqresearch.cz/post/kapital-majetek/"
+    },
+    {
+      "id": "bh-securities-economic-insufficient-2026-12",
+      "subject": "bh-securities",
+      "organization": "BH Securities",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-12-07",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "750e302",
+      "reviewedAt": "2026-12-08",
+      "reason": "Zpráva o vztazích ve výroční zprávě popisuje služby, které firma poskytuje jako obchodník s cennými papíry. Nedokládá vlastní návrh firmy k celkovým daním, veřejným výdajům nebo přerozdělování.",
+      "counterevidence": "Štěpán Křeček je hlavní ekonom společnosti. V debatě ČRo z 7. prosince popsal své doporučení vládě. Mandát mluvit za společnost ani zveřejněné stanovisko společnosti k tomuto doporučení se nepodařilo doložit.",
+      "evidence": {
+        "author": "Představenstvo BH Securities a.s. (Zdeněk Lepka a Markéta Burešová)",
+        "date": "2026-03-31",
+        "locator": "Výroční zpráva 2025, dokument Zpráva o vztazích, listy PDF 93 a 95",
+        "quote": "provádění poradenství ve věcech týkajících se cenných papírů",
+        "url": "https://www.bhs.cz/uploads/document/14/Vyrocni-zprava-2025.pdf#page=93"
+      },
+      "evidenceHash": "7b0849615dbcb4316d0f1df7903722f90a2bf52e56ef3cb3335eb131b0775d14"
+    },
+    {
+      "id": "bh-securities-cultural-insufficient-2026-12",
+      "subject": "bh-securities",
+      "organization": "BH Securities",
+      "axis": "cultural",
+      "score": null,
+      "since": "2026-12-07",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "750e302",
+      "reviewedAt": "2026-12-08",
+      "reason": "Politika zapojení vymezuje hlasování spojené s akciemi v zájmu investorů. Týká se správy klientských aktiv. Podklad pro vlastní návrh společnosti k osobním právům nebo závazným společenským pravidlům chybí.",
+      "counterevidence": "Společnost ve stejném dokumentu vylučuje investice do vybraných zbraní. Jde o pravidlo vlastního portfolia. V dokumentu chybí návrh, aby toto omezení stát zavedl obecně.",
+      "evidence": {
+        "author": "BH Securities a.s.",
+        "date": "2020-02-03",
+        "locator": "Politika zapojení, s. 3, oddíl 2, a s. 4, oddíl b",
+        "quote": "pro výkon hlasovacích práv spojených s akciemi nebo obdobnými cennými papíry",
+        "url": "https://www.bhs.cz/uploads/document/4/Politika-zapojeni.pdf#page=3"
+      },
+      "evidenceHash": "7674c77946e3f7f357cc7eb5b5838e4eb20353c84cc2a24b943586dfb0a02fee"
+    }
+  ]
+}

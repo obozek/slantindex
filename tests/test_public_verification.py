@@ -569,6 +569,35 @@ class PublicVerificationTests(unittest.TestCase):
         self.assertNotIn("Fakultní nemocnice u sv. Anny v Brně", episode["organizations"])
         self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
 
+    def test_tax_debate_keeps_the_paq_score_separate_from_bhs_professional_affiliation(self):
+        data = edition("observed", end=date(2026, 12, 7))
+        episode = next(row for row in data["broadcasts"] if row.get("creditSource", "").endswith("-9661478"))
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]],
+                         [(21441269, False), (21441334, True)])
+        self.assertEqual(episode["organizations"], ["PAQ Research"])
+        bundle = data["textReviews"]
+        rows = [row for row in bundle["decisions"] if row["recording"] == episode["source"]]
+        paq_id = "paq-research-economic-2025"
+        self.assertCountEqual([(row["person"], row["axis"], row["status"], row["assessment"]) for row in rows],
+                              [("Petr Vilím", "economic", "relevant", paq_id),
+                               ("Petr Vilím", "cultural", "excluded", None),
+                               ("Štěpán Křeček", "economic", "relevant", None),
+                               ("Štěpán Křeček", "cultural", "excluded", None)])
+        self.assertTrue(all(not row["slots"] for row in rows))
+        paq = bundle["assessments"][paq_id]
+        self.assertEqual((paq["subject"], paq["score"], paq["since"], paq["revision"]),
+                         ("paq-research", 1, "2025-09-11", 2))
+        correction, = paq["corrections"]
+        self.assertEqual(correction["source"], "https://www.paqresearch.cz/post/kapital-majetek/")
+        self.assertNotEqual(correction["source"], paq["evidence"]["url"])
+        for axis in ("economic", "cultural"):
+            key = f"bh-securities-{axis}-insufficient-2026-12"
+            bhs = bundle["assessments"][key]
+            self.assertEqual((bhs["subject"], bhs["axis"], bhs["status"], bhs["score"]),
+                             ("bh-securities", axis, "insufficient", None))
+            self.assertFalse(any(row.get("assessment") == key for row in bundle["decisions"]))
+        self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
+
     def test_noon_news_keeps_institutional_profile_scores_outside_excluded_contributions(self):
         data = edition("observed", end=date(2026, 12, 4))
         episode = next(item for item in data["broadcasts"] if item.get("creditSource", "").endswith("-9659531"))

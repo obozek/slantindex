@@ -70,6 +70,13 @@
     "publication": "https://chytrejsidane.cz/Studie_Chytrejsi_dane.pdf#page=51",
     "axisNotes": [
       {
+        "axis": "economic",
+        "date": "2026-11-16",
+        "reason": "Listopadové srovnání vyčísluje rozdíl proti evropskému průměru na 171 miliard Kč. Autoři píší, že studie je „prvním podkladem pro návrh reformy“, a upozorňují na rizika příliš vysokého zdanění kapitálu. Ekonomický posudek vychází z dřívějšího společného návrhu Chytřejší daně s čistým přírůstkem 73 miliard Kč.",
+        "document": "Jonáš Kreisinger, Ondřej Chalupka, Daniel Prokop a Petr Vilím · Daňový ráj Evropy, shrnutí",
+        "url": "https://www.paqresearch.cz/post/kapital-majetek/"
+      },
+      {
         "axis": "cultural",
         "date": "2024-02-14",
         "reason": "PAQ v dřívějším doporučení navrhla upravit přijímací a maturitní zkoušky, aby nedostatečná znalost češtiny méně omezovala přístup ukrajinských žáků ke střednímu vzdělání. Doporučení se týká téže oblasti jako pozdější návrh na více přihlášek.",
@@ -87,7 +94,7 @@
     "example": {
       "date": "2026-11-18",
       "show": "Ranní Plus",
-      "topic": "Dopady ekonomické prognózy na domácnosti. Rozhovor s Danielem Prokopem od 7:19 v přehrávači.",
+      "topic": "Dopady ekonomické prognózy na domácnosti · rozhovor s Danielem Prokopem",
       "url": "https://plus.rozhlas.cz/ceske-firmy-brzdi-ceny-energii-i-situace-nemecka-expert-spicar-umensuji-az-9657218"
     },
     "verification": {
