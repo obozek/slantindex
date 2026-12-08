@@ -139,7 +139,16 @@ class PublicVerificationTests(unittest.TestCase):
                           ("Zdeněk Zajíček", "cultural", "relevant", ())})
         cultural = next(item for item in decisions if item["axis"] == "cultural")
         review = bundle["assessments"][cultural["assessment"]]
-        self.assertEqual((review["organization"], review["score"]), ("Hospodářská komora ČR", 1))
+        self.assertEqual((review["organization"], review["score"], review["status"], review["revision"]),
+                         ("Hospodářská komora ČR", None, "insufficient", 2))
+        correction, = review["corrections"]
+        self.assertEqual((correction["from"]["score"], correction["to"]["score"]), (1, None))
+        self.assertTrue(correction["source"].startswith("https://ipc.gov.cz/"))
+        self.assertTrue(all(item["scopeSource"] == item["source"] and item["revision"] == 2 for item in decisions))
+        moderators = data["programmePresenters"]["2026-12-04"]
+        self.assertCountEqual([(item["slotId"], item["name"]) for item in moderators],
+                              [(slot_id, name) for slot_id in (21440955, 21440958, 21440961, 21440966, 21440971)
+                               for name in ("Martina Mašková", "Martin Matějka")])
         self.assertEqual(verify(data)["textReviews"]["unmatchedEditions"], len(bundle["unmatchedEditions"]))
         with closing(sqlite3.connect(":memory:")) as db:
             populate(db, data)

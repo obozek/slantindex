@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-08",
+  "programmePresenters": [
+    {
+      "date": "2026-12-04",
+      "show": "Ranní Plus",
+      "name": "Martina Mašková",
+      "quote": "Moderují Martina Mašková a Martin Matějka.",
+      "slotIds": [
+        21440955,
+        21440958,
+        21440961,
+        21440966,
+        21440971
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "show": "Ranní Plus",
+      "name": "Martin Matějka",
+      "quote": "Moderují Martina Mašková a Martin Matějka.",
+      "slotIds": [
+        21440955,
+        21440958,
+        21440961,
+        21440966,
+        21440971
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "id": "hospodarska-komora-cultural-2026-12",
+      "subject": "hospodarska-komora-cr",
+      "organization": "Hospodářská komora ČR",
+      "axis": "cultural",
+      "score": null,
+      "since": "2026-12-04",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 2,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "0220e9b",
+      "reviewedAt": "2026-12-08",
+      "reason": "Komora podporuje jednodušší přechod k dlouhodobému pobytu u lidí, kteří pracují nebo mají výhled na zaměstnání. Připouští časově omezený pobyt a v rozhovoru neupřesňuje, která tehdy platná kritéria by změnila. Proto zatím chybí podklad k číselnému skóre.",
+      "counterevidence": "V roce 2024 komora v připomínkách ke konkrétní předloze žádala mimo jiné započtení doložených zahraničních příjmů a přístup k údajům o zápisu. V prosinci 2026 už běžela registrace k pětiletému pobytu. Zajíček tehdy uvedl, že komora nezná podrobnosti chystaných podmínek. Rozhovor nepotvrzuje, která starší připomínka platí pro novou úpravu.",
+      "evidence": {
+        "author": "Zdeněk Zajíček za Hospodářskou komoru ČR",
+        "date": "2026-12-04",
+        "url": "https://plus.rozhlas.cz/stojime-o-pracujici-ukrajince-administrativa-mela-byt-jednoducha-zada-9660998",
+        "quote": "A my za Hospodářskou komoru budeme určitě nápomocni takové cestě, která to maximálně zjednoduší.",
+        "locator": "Odpověď na otázku k pětiletému pobytu"
+      },
+      "evidenceHash": "80d93551b4716208df67db3110161b1a2f9729ee5e43c46fda43d626f7609eea",
+      "previousRevision": 1,
+      "correctionReason": "Pětiletý zvláštní dlouhodobý pobyt už existoval. Ministerstvo vnitra spustilo registraci 1. října 2026. Z prosincového vyjádření lze doložit požadavek na snazší přechod, konkrétní rozšíření práv se doložit nepodařilo.",
+      "correctionSource": "https://ipc.gov.cz/zvlastni-dlouhodoby-pobyt/obecne-informace-ke-zvlastnimu-dlouhodobemu-pobytu/"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://plus.rozhlas.cz/stojime-o-pracujici-ukrajince-administrativa-mela-byt-jednoducha-zada-9660998",
+      "date": "2026-12-04",
+      "person": "Zdeněk Zajíček",
+      "subject": "hospodarska-komora-cr",
+      "capacity": "institution",
+      "organization": "Hospodářská komora ČR",
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/stojime-o-pracujici-ukrajince-administrativa-mela-byt-jednoducha-zada-9660998",
+      "scopeSource": "https://plus.rozhlas.cz/stojime-o-pracujici-ukrajince-administrativa-mela-byt-jednoducha-zada-9660998",
+      "quote": "Podmínky splnit musí, ale udělejme to pro ně co nejpříjemnější.",
+      "reason": "Návrh zjednodušit pobytovou administrativu neurčuje změnu celkové úrovně daní, veřejných výdajů ani přerozdělování. Dřívější ekonomické skóre komory se proto na tento příspěvek nepoužije.",
+      "author": "Zdeněk Zajíček za Hospodářskou komoru ČR",
+      "revision": 2,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "0220e9b",
+      "origin": "automated",
+      "previousRevision": 1,
+      "correctionSource": "https://plus.rozhlas.cz/stojime-o-pracujici-ukrajince-administrativa-mela-byt-jednoducha-zada-9660998",
+      "correctionReason": "Anotace denního programu určuje téma možného bloku. Posouzení konkrétního příspěvku vychází z otázek a odpovědí zveřejněných ČRo."
+    },
+    {
+      "edition": "https://plus.rozhlas.cz/stojime-o-pracujici-ukrajince-administrativa-mela-byt-jednoducha-zada-9660998",
+      "date": "2026-12-04",
+      "person": "Zdeněk Zajíček",
+      "subject": "hospodarska-komora-cr",
+      "capacity": "institution",
+      "organization": "Hospodářská komora ČR",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "hospodarska-komora-cultural-2026-12",
+      "source": "https://plus.rozhlas.cz/stojime-o-pracujici-ukrajince-administrativa-mela-byt-jednoducha-zada-9660998",
+      "scopeSource": "https://plus.rozhlas.cz/stojime-o-pracujici-ukrajince-administrativa-mela-byt-jednoducha-zada-9660998",
+      "quote": "A my za Hospodářskou komoru budeme určitě nápomocni takové cestě, která to maximálně zjednoduší.",
+      "reason": "Přechod z dočasné ochrany na dlouhodobý pobyt se týká právních možností pobytu. Komora požaduje jednodušší postup. Konkrétní změna podmínek oproti režimu platnému v době rozhovoru zůstává nedoložená.",
+      "author": "Zdeněk Zajíček za Hospodářskou komoru ČR",
+      "revision": 2,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "0220e9b",
+      "origin": "automated",
+      "previousRevision": 1,
+      "correctionSource": "https://ipc.gov.cz/spusteni-registrace-ke-zvlastnimu-dlouhodobemu-pobytu/",
+      "correctionReason": "Kulturní relevance rozhovoru je doložená jeho obsahem. Při posouzení postoje komory je potřeba zohlednit tehdy dostupný pětiletý pobyt."
+    }
+  ]
+}

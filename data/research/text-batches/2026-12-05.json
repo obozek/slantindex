@@ -303,10 +303,15 @@
           "institution": "hospodarska-komora-cr",
           "affiliationRole": "Prezident",
           "exactSlotUnknown": true,
-          "roleNote": "ČRo uvádí Zdeňka Zajíčka jako hosta a prezidenta Hospodářské komory ČR; Martina Mašková je moderátorka a spolu s redakční značkou esta autorka textu. Zajíček výslovně mluví za komoru. Text však neumožňuje spolehlivě určit jeden z několika programových bloků Ranního Plus ani reprízu, proto konkrétní čas bez důkazu nepřiřazujeme.",
+          "roleNote": "Zajíček v rozhovoru výslovně mluví za Hospodářskou komoru ČR. Martina Mašková vede rozhovor a je spolu s redakční značkou esta podepsána pod článkem. V denním programu vede ranní bloky s Martinem Matějkou. Anotace v 08:10 uvádí téma pobytu bez jména hosta. Přesný termín rozhovoru a případná repríza zůstávají neověřené.",
           "professionalSource": {
             "label": "Hospodářská komora ČR – vedení",
             "url": "https://www.komora.cz/o-nas/vedeni-hkcr/"
+          },
+          "relatedSource": {
+            "label": "Hospodářská komora ČR – sněm 29. dubna 2026",
+            "url": "https://www.komora.cz/blog/tiskova-zprava/snem-hospodarske-komory-delegati-potvrdili-v-cele-nejvetsi-podnikatelske-organizace-zdenka-zajicka/",
+            "note": "Delegáti potvrdili Zajíčka ve funkci prezidenta na další tři roky."
           },
           "economic": "Rozhovor zmiňuje potřeby trhu práce a veřejné odvody, ale Zajíček v doložené pasáži nenavrhuje změnu celkové úrovně daní, veřejných výdajů nebo přerozdělování. Konkrétní příspěvek je proto ekonomicky mimo rozsah, i když má komora samostatně doložené ekonomické skóre.",
           "economicEvidence": {
@@ -316,12 +321,12 @@
             "quote": "Podmínky splnit musí, ale udělejme to pro ně co nejpříjemnější.",
             "url": "https://plus.rozhlas.cz/stojime-o-pracujici-ukrajince-administrativa-mela-byt-jednoducha-zada-9660998"
           },
-          "cultural": "Zajíček jménem komory podporuje jednodušší přechod pracujících uprchlíků k časově omezenému pětiletému pobytu. Jde o omezené rozšíření právní možnosti pobytu v jedné oblasti, proto institucionální kulturní skóre činí +1; zachování podmínek a časového omezení nedokládá +2.",
+          "cultural": "Zajíček jménem komory podporuje jednodušší přechod pracujících uprchlíků k dlouhodobému pobytu. Pětiletý pobyt už v době rozhovoru existoval. Zajíček říká, že komora nezná podrobnosti chystaných změn. Téma je kulturně relevantní. Konkrétní změna práv pro prosincový posudek zůstává nedoložená.",
           "culturalEvidence": {
             "author": "Zdeněk Zajíček za Hospodářskou komoru ČR",
             "date": "2026-12-04",
             "locator": "Návrh přechodu na dlouhodobější pobyt",
-            "quote": "Pokud najdeme cestu, jak dočasný pobyt převést na dlouhodobější, tak to české firmy přivítají. A my za Hospodářskou komoru budeme určitě nápomocni takové cestě, která to maximálně zjednoduší.",
+            "quote": "A my za Hospodářskou komoru budeme určitě nápomocni takové cestě, která to maximálně zjednoduší.",
             "url": "https://plus.rozhlas.cz/stojime-o-pracujici-ukrajince-administrativa-mela-byt-jednoducha-zada-9660998"
           }
         }
@@ -688,7 +693,6 @@
       "creditSource": "https://plus.rozhlas.cz/je-vzdycky-hezke-videt-ze-pomoc-chudym-detem-stoji-lidem-za-rika-zakladatelka-9660905"
     },
     "https://plus.rozhlas.cz/stojime-o-pracujici-ukrajince-administrativa-mela-byt-jednoducha-zada-9660998": {
-      "presenters": ["Martina Mašková"],
       "interviewer": "Martina Mašková",
       "interviewerSource": "https://plus.rozhlas.cz/stojime-o-pracujici-ukrajince-administrativa-mela-byt-jednoducha-zada-9660998",
       "guests": ["Zdeněk Zajíček"],

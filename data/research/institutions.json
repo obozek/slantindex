@@ -379,8 +379,9 @@
     "kind": "Podnikatelská samospráva",
     "description": "Hospodářská komora České republiky zastupuje podnikatele a vyjadřuje se k pravidlům, která se týkají jejich činnosti.",
     "about": "https://www.komora.cz/app/uploads/2026/06/statut-hk-cr_260501-1.pdf",
-    "finding": "Komora má doložené ekonomické skóre −1 za požadavek snížit odvody z práce. V prosinci 2026 její prezident jménem komory podpořil jednodušší přechod pracujících ukrajinských uprchlíků na časově omezený dlouhodobější pobyt; tento omezený návrh odpovídá kulturnímu skóre +1.",
+    "finding": "Komora má doložené ekonomické skóre −1 za požadavek snížit odvody z práce. V prosinci 2026 její prezident jménem komory podpořil jednodušší přechod pracujících ukrajinských uprchlíků na dlouhodobý pobyt. K posouzení změny oproti platným podmínkám chybí konkrétní prosincový návrh.",
     "publication": "https://www.komora.cz/blog/tiskova-zprava/hospodarska-komora-cr-vita-prisnejsi-boj-s-nelegalnim-zamestnavanim-odmita-manipulace-o-zpresneni-definice-zavisle-prace/",
+    "logoRules": "https://www.komora.cz/app/uploads/2024/07/hkcr-logo_cz-logomanual.pdf",
     "example": {
       "date": "2026-09-30",
       "show": "Pro a proti",
@@ -396,11 +397,18 @@
         "url": "https://www.komora.cz/blog/aktuality/volby-2025-predvolebni-debata-hospodarske-komory-na-tema-trh-prace/"
       },
       {
+        "axis": "economic",
+        "date": "2026-11-27",
+        "reason": "Komora oznámila vznik expertní rady REFIT. V listopadu vymezila cíl ozdravit veřejné finance a návrh konkrétních opatření ohlásila na další rok. Z oznámení zatím nelze odvodit nový celkový dopad na daně či výdaje.",
+        "document": "Hospodářská komora ČR – oznámení vzniku REFIT",
+        "url": "https://www.komora.cz/blog/tiskova-zprava/hospodarska-komora-zaklada-refit-a-do-dubna-predstavi-vlastni-navrhy-reforem/"
+      },
+      {
         "axis": "cultural",
-        "reason": "Prezident komory výslovně podpořil jednodušší přechod pracujících ukrajinských uprchlíků k časově omezenému pětiletému pobytu. Jde o omezené rozšíření právní možnosti pobytu v jedné oblasti, proto schválené institucionální kulturní skóre od 4. prosince 2026 činí +1; zachování podmínek a časového omezení nedokládá +2.",
-        "document": "ČRo Plus, Ranní Plus",
-        "date": "2026-12-04",
-        "url": "https://plus.rozhlas.cz/stojime-o-pracujici-ukrajince-administrativa-mela-byt-jednoducha-zada-9660998"
+        "date": "2024-04-18",
+        "reason": "V připomínkách k tehdejší předloze komora navrhla možnost doložit příjmy ze zahraničí a požadovala přístup k údajům o zápisu pro registraci. Jde o konkrétní stanovisko k předloze z roku 2024. Stav platných podmínek v prosinci 2026 dokládá Ministerstvo vnitra.",
+        "document": "Hospodářská komora ČR – připomínky k novele, § 9, body 1 a 2",
+        "url": "https://www.komora.cz/app/uploads/2024/04/75_24_uplatnene-pripominky.pdf#page=1"
       }
     ]
   },
