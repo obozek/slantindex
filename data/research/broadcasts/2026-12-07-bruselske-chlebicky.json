@@ -1,0 +1,27 @@
+[
+  {
+    "show": "Bruselské chlebíčky",
+    "date": "2026-12-07",
+    "topic": "Postavení Česka v EU, svoboda médií a rozvojový rozpočet",
+    "source": "https://www.mujrozhlas.cz/bruselske-chlebicky/sikela-povest-ceska-v-bruselu-se-meni-me-vztahy-s-babisem-prerostly-v-animozitu",
+    "creditSource": "https://www.irozhlas.cz/zpravy-svet/sikela-povest-ceska-v-bruselu-se-meni-me-vztahy-s-babisem-prerostly-v-animozitu_2612070715_ako",
+    "guestCredits": [
+      {
+        "name": "Jozef Síkela",
+        "capacity": "evropský komisař pro mezinárodní partnerství"
+      }
+    ],
+    "organizations": [
+      "Evropská komise"
+    ],
+    "slots": [
+      {
+        "id": 21441278,
+        "start": "2026-12-07T11:10:00+01:00",
+        "end": "2026-12-07T11:30:00+01:00",
+        "repeat": false,
+        "programmeQuote": "Síkela ve funkci eurokomisaře pro mezinárodní partnerství."
+      }
+    ]
+  }
+]

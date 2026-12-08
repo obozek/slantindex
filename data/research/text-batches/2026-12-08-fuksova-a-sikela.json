@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-08",
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/na-vychod/krehky-sen-o-evrope-pribeh-moldavske-prezidentky-maii-sanduove",
+      "date": "2026-12-02",
+      "person": "Kateřina Fuksová",
+      "subject": "katerina-fuksova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://www.mujrozhlas.cz/na-vychod/krehky-sen-o-evrope-pribeh-moldavske-prezidentky-maii-sanduove",
+      "scopeSource": "https://plus.rozhlas.cz/krehky-sen-o-evrope-pribeh-moldavske-prezidentky-maii-sanduove-9660066",
+      "quote": "Stát to na začátku hodně nezvládal",
+      "reason": "Fuksová popisuje počáteční reakci moldavských úřadů na příchod uprchlíků. Citovaný výrok hodnotí připravenost a rychlost reakce. Zveřejněné pasáže nerozhodují, zda její příspěvek obsahoval také návrh k veřejným výdajům nebo přerozdělování.",
+      "author": "Kateřina Fuksová",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "origin": "automated",
+      "ruleVersion": "332cddd"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/na-vychod/krehky-sen-o-evrope-pribeh-moldavske-prezidentky-maii-sanduove",
+      "date": "2026-12-02",
+      "person": "Kateřina Fuksová",
+      "subject": "katerina-fuksova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://www.mujrozhlas.cz/na-vychod/krehky-sen-o-evrope-pribeh-moldavske-prezidentky-maii-sanduove",
+      "scopeSource": "https://plus.rozhlas.cz/krehky-sen-o-evrope-pribeh-moldavske-prezidentky-maii-sanduove-9660066",
+      "quote": "mají i velkou nedůvěru k Evropské unii a Západu",
+      "reason": "Fuksová vysvětluje jazykové a historické souvislosti postojů Gagauzů k evropské integraci. Ze zveřejněných pasáží nelze určit, zda hostka mluvila i o změně konkrétních práv nebo závazných pravidel.",
+      "author": "Kateřina Fuksová",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "origin": "automated",
+      "ruleVersion": "332cddd"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/bruselske-chlebicky/sikela-povest-ceska-v-bruselu-se-meni-me-vztahy-s-babisem-prerostly-v-animozitu",
+      "date": "2026-12-07",
+      "person": "Jozef Síkela",
+      "subject": "jozef-sikela",
+      "capacity": "public-official",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zpravy-svet/sikela-povest-ceska-v-bruselu-se-meni-me-vztahy-s-babisem-prerostly-v-animozitu_2612070715_ako",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-svet/sikela-povest-ceska-v-bruselu-se-meni-me-vztahy-s-babisem-prerostly-v-animozitu_2612070715_ako",
+      "quote": "zkritizoval nejnovější návrh nového víceletého rozpočtu Evropské unie",
+      "reason": "Síkela odmítá škrty v rozvojové spolupráci. Téma se týká veřejných výdajů. Vyjádření k jedné rozpočtové kapitole neurčuje změnu celkových výdajů a článek je připisuje Síkelovi osobně.",
+      "author": "Vojtěch Dvořáček a Jakub Lucký (iROZHLAS)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "origin": "automated",
+      "ruleVersion": "332cddd"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/bruselske-chlebicky/sikela-povest-ceska-v-bruselu-se-meni-me-vztahy-s-babisem-prerostly-v-animozitu",
+      "date": "2026-12-07",
+      "person": "Jozef Síkela",
+      "subject": "jozef-sikela",
+      "capacity": "institution",
+      "organization": "Evropská komise",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "evropska-komise-cultural-emfa-2025",
+      "source": "https://www.irozhlas.cz/zpravy-svet/sikela-povest-ceska-v-bruselu-se-meni-me-vztahy-s-babisem-prerostly-v-animozitu_2612070715_ako",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-svet/sikela-povest-ceska-v-bruselu-se-meni-me-vztahy-s-babisem-prerostly-v-animozitu_2612070715_ako",
+      "quote": "aktu o svobodě médií, mohou být naše reakce rychlejší, než to bylo v minulosti",
+      "reason": "Síkela mluví za Komisi o rychlejší reakci při možném porušení aktu o svobodě médií. Jde o uplatňování doložených záruk redakční nezávislosti. Použitý posudek +1 patří Evropské komisi.",
+      "author": "Jozef Síkela",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "origin": "automated",
+      "ruleVersion": "332cddd"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "evropska-komise-cultural-emfa-2025",
+      "subject": "evropska-komise",
+      "organization": "Evropská komise",
+      "axis": "cultural",
+      "score": 1,
+      "since": "2025-08-08",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "332cddd",
+      "reason": "Komise obhajuje nové právní záruky redakční nezávislosti a přístupu veřejnosti k nezávislým médiím v Evropském aktu o svobodě médií. Jde o rozšíření ochrany konkrétních práv v jedné oblasti, proto +1.",
+      "counterevidence": "Akt obsahuje také dohledové a procesní povinnosti pro platformy a další poskytovatele. Posudek se opírá o záruky redakční nezávislosti a plurality podle článků 3 až 5. Některé další části aktu se uplatní až v roce 2027.",
+      "evidence": {
+        "author": "Evropská komise",
+        "date": "2025-08-08",
+        "url": "https://digital-strategy.ec.europa.eu/en/news/europe-strengthens-media-freedom-independence-and-pluralism-new-european-media-freedom-act",
+        "quote": "ensures adequate funding and editorial freedom for public service media",
+        "locator": "Tisková zpráva k uplatňování EMFA, odstavec o jeho účelu a zárukách"
+      },
+      "evidenceHash": "5f2fb1d7c97be73b8aa042b6e15ae36bbe46b0f2b799da7446bc422ac1ab9339"
+    }
+  ],
+  "guestProfiles": [
+    {
+      "id": "jozef-sikela",
+      "name": "Jozef Síkela",
+      "description": "Evropský komisař pro mezinárodní partnerství ve funkčním období 2024–2029. Dříve působil jako český ministr průmyslu a obchodu.",
+      "appearances": [
+        {
+          "date": "2026-12-07",
+          "show": "Bruselské chlebíčky",
+          "topic": "Postavení Česka v EU, svoboda médií a rozvojový rozpočet",
+          "url": "https://www.irozhlas.cz/zpravy-svet/sikela-povest-ceska-v-bruselu-se-meni-me-vztahy-s-babisem-prerostly-v-animozitu_2612070715_ako",
+          "archiveUrl": "https://www.mujrozhlas.cz/bruselske-chlebicky/sikela-povest-ceska-v-bruselu-se-meni-me-vztahy-s-babisem-prerostly-v-animozitu",
+          "institution": "evropska-komise",
+          "affiliationRole": "Eurokomisař pro mezinárodní partnerství",
+          "professionalSource": {
+            "label": "Evropská komise – funkce a portfolio Jozefa Síkely 2024–2029",
+            "url": "https://commission.europa.eu/about/organisation/college-commissioners/jozef-sikela_en"
+          },
+          "roleNote": "ČRo uvádí Síkelu jako hosta v roli eurokomisaře. K ochraně svobody médií mluví výslovně jménem Komise. Kritiku škrtů v rozvojové politice text připisuje Síkelovi. Vojtěch Dvořáček a Jakub Lucký mají autorský kredit u vydání.",
+          "economic": "Síkela odmítá škrty v rozvojové spolupráci. Téma se týká veřejných výdajů. Vyjádření k jedné rozpočtové kapitole neurčuje změnu celkových výdajů a článek je připisuje Síkelovi osobně.",
+          "economicEvidence": {
+            "author": "Vojtěch Dvořáček a Jakub Lucký (iROZHLAS)",
+            "date": "2026-12-07",
+            "url": "https://www.irozhlas.cz/zpravy-svet/sikela-povest-ceska-v-bruselu-se-meni-me-vztahy-s-babisem-prerostly-v-animozitu_2612070715_ako",
+            "quote": "zkritizoval nejnovější návrh nového víceletého rozpočtu Evropské unie",
+            "locator": "Škrty v rozvojové politice"
+          },
+          "cultural": "Síkela mluví za Komisi o rychlejší reakci při možném porušení aktu o svobodě médií. Jde o uplatňování doložených záruk redakční nezávislosti. Použitý posudek +1 patří Evropské komisi.",
+          "culturalEvidence": {
+            "author": "Jozef Síkela",
+            "date": "2026-12-07",
+            "url": "https://www.irozhlas.cz/zpravy-svet/sikela-povest-ceska-v-bruselu-se-meni-me-vztahy-s-babisem-prerostly-v-animozitu_2612070715_ako",
+            "quote": "aktu o svobodě médií, mohou být naše reakce rychlejší, než to bylo v minulosti",
+            "locator": "Odpověď k reakci Komise na možné porušení aktu o svobodě médií"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "evropska-komise",
+      "name": "Evropská komise",
+      "kind": "Orgán Evropské unie",
+      "description": "Výkonný orgán Evropské unie. Předkládá legislativní a rozpočtové návrhy a dohlíží na uplatňování unijního práva.",
+      "about": "https://commission.europa.eu/about/organisation_en",
+      "publication": "https://digital-strategy.ec.europa.eu/en/news/europe-strengthens-media-freedom-independence-and-pluralism-new-european-media-freedom-act",
+      "logoRules": "https://commission.europa.eu/resources/european-commission-visual-identity_en",
+      "finding": "Komise dokládá Síkelovu funkci a jeho odpovědnost za mezinárodní partnerství. K ochraně svobody médií v rozhovoru přímo popisuje postup Komise.",
+      "example": {
+        "date": "2026-12-07",
+        "show": "Bruselské chlebíčky",
+        "topic": "Postavení Česka v EU, svoboda médií a rozvojový rozpočet",
+        "url": "https://www.irozhlas.cz/zpravy-svet/sikela-povest-ceska-v-bruselu-se-meni-me-vztahy-s-babisem-prerostly-v-animozitu_2612070715_ako"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-07",
+          "document": "Evropský účetní dvůr – stanovisko 03/2026 k návrhu rozpočtu, rámeček 1",
+          "url": "https://www.eca.europa.eu/ECAPublications/OP-2026-03/OP-2026-03_EN.pdf#page=6",
+          "reason": "Komise předložila vlastní rozpočtový návrh. Po oddělení splátek NextGenerationEU se podle Evropského účetního dvora závěr o velikosti změny liší podle srovnávacího základu. Vydání dokládá Síkelovu kritiku škrtů v jedné kapitole. Ekonomický posudek Komise zůstává otevřený."
+        },
+        {
+          "axis": "cultural",
+          "date": "2025-08-08",
+          "document": "Evropský akt o svobodě médií, články 3–5",
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/1083/oj/eng",
+          "reason": "Akt obsahuje právo na pluralitní a redakčně nezávislý obsah a záruky autonomie poskytovatelů. Komise tyto záruky obhajuje ve vlastním veřejném stanovisku."
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://www.irozhlas.cz/zpravy-svet/sikela-povest-ceska-v-bruselu-se-meni-me-vztahy-s-babisem-prerostly-v-animozitu_2612070715_ako": {
+      "creditSource": "https://www.irozhlas.cz/zpravy-svet/sikela-povest-ceska-v-bruselu-se-meni-me-vztahy-s-babisem-prerostly-v-animozitu_2612070715_ako",
+      "guests": [
+        "Jozef Síkela"
+      ],
+      "byline": [
+        "Vojtěch Dvořáček",
+        "Jakub Lucký"
+      ],
+      "bylineSource": "https://www.irozhlas.cz/zpravy-svet/sikela-povest-ceska-v-bruselu-se-meni-me-vztahy-s-babisem-prerostly-v-animozitu_2612070715_ako"
+    }
+  },
+  "images": {
+    "jozef-sikela": {
+      "source": "https://commons.wikimedia.org/wiki/File:S%C3%ADkela_EC_Portrait_2024.jpg",
+      "retrievalSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/S%C3%ADkela_EC_Portrait_2024.jpg/250px-S%C3%ADkela_EC_Portrait_2024.jpg",
+      "credit": "Claudio Centonze, audiovizuální služba Evropské komise · © Evropská unie, 2026",
+      "license": "CC BY 4.0",
+      "original": true,
+      "image": "/profily/jozef-sikela.jpg",
+      "alt": "Oficiální portrét Jozefa Síkely z roku 2024"
+    }
+  }
+}

@@ -98,13 +98,28 @@
           "archiveUrl": "https://plus.rozhlas.cz/krehky-sen-o-evrope-pribeh-moldavske-prezidentky-maii-sanduove-9660066",
           "institution": "fsv-uk",
           "affiliationRole": "Antropoložka a historička",
-          "roleNote": "ČRo ji výslovně uvádí jako hostku z Fakulty sociálních věd Univerzity Karlovy. Josef Pazderka a Ondřej Soukup jsou autoři a moderátoři, Daniela Vrbová autorka textu a produkce; nejsou hosty. Vazba zůstává na konkrétní fakultě a nepřenáší se na celou univerzitu.",
+          "workplace": "Institut mezinárodních studií FSV UK",
+          "roleNote": "ČRo ji výslovně uvádí jako hostku z Fakulty sociálních věd Univerzity Karlovy. Josef Pazderka a Ondřej Soukup jsou autoři a moderátoři, Daniela Vrbová autorka textu a produkce; nejsou hosty. Fakulta je profesní vazba hostky. Program potvrzuje první vysílání 2. prosince v 11:10 a následné reprízy, včetně 7. prosince v 00:10.",
           "professionalSource": {
             "label": "IMS FSV UK – profil a výzkumné zaměření",
             "url": "https://ims.fsv.cuni.cz/en/contacts/institute-members/97183712"
           },
-          "economic": "Vydání zmiňuje sociální a ekonomické reformy Moldavska, ale krátká anotace nepublikuje dostatečný konkrétní výrok hostky pro ekonomické skóre ani pro doložené vyřazení. Podklad je otevřeně nedostatečný.",
-          "cultural": "Textový souhrn se věnuje geopolitickému a historickému vývoji Moldavska, ale neobsahuje dostatečný výrok hostky k osobním právům nebo společenským pravidlům. Kulturní podklad zůstává nedostatečný."
+          "economic": "Fuksová popisuje počáteční reakci moldavských úřadů na příchod uprchlíků. Citovaný výrok hodnotí připravenost a rychlost reakce. Zveřejněné pasáže nerozhodují, zda její příspěvek obsahoval také návrh k veřejným výdajům nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Kateřina Fuksová",
+            "date": "2026-12-02",
+            "url": "https://plus.rozhlas.cz/krehky-sen-o-evrope-pribeh-moldavske-prezidentky-maii-sanduove-9660066",
+            "quote": "Stát to na začátku hodně nezvládal",
+            "locator": "Křehký stát na nástupišti – příchod uprchlíků"
+          },
+          "cultural": "Fuksová vysvětluje jazykové a historické souvislosti postojů Gagauzů k evropské integraci. Ze zveřejněných pasáží nelze určit, zda hostka mluvila i o změně konkrétních práv nebo závazných pravidel.",
+          "culturalEvidence": {
+            "author": "Kateřina Fuksová",
+            "date": "2026-12-02",
+            "url": "https://plus.rozhlas.cz/krehky-sen-o-evrope-pribeh-moldavske-prezidentky-maii-sanduove-9660066",
+            "quote": "mají i velkou nedůvěru k Evropské unii a Západu",
+            "locator": "Křehký stát na nástupišti – výklad postojů v Gagauzsku"
+          }
         }
       ]
     }

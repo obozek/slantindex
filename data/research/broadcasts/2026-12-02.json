@@ -255,19 +255,29 @@
         "id": 21440758,
         "start": "2026-12-02T11:10:00+01:00",
         "end": "2026-12-02T11:30:00+01:00",
-        "repeat": false
+        "repeat": false,
+        "programmeQuote": "Hostem Josefa Pazderky a Ondřeje Soukupa je Kateřina Fuksová"
       },
       {
         "id": 21440807,
         "start": "2026-12-02T20:32:00+01:00",
         "end": "2026-12-02T21:00:00+01:00",
-        "repeat": true
+        "repeat": true,
+        "programmeQuote": "Hostem Josefa Pazderky a Ondřeje Soukupa je Kateřina Fuksová"
       },
       {
         "id": 21440831,
         "start": "2026-12-03T03:05:00+01:00",
         "end": "2026-12-03T03:30:00+01:00",
-        "repeat": true
+        "repeat": true,
+        "programmeQuote": "Hostem Josefa Pazderky a Ondřeje Soukupa je Kateřina Fuksová"
+      },
+      {
+        "id": 21441226,
+        "start": "2026-12-07T00:10:00+01:00",
+        "end": "2026-12-07T00:33:00+01:00",
+        "repeat": true,
+        "programmeQuote": "Hostem Josefa Pazderky a Ondřeje Soukupa je Kateřina Fuksová"
       }
     ]
   },

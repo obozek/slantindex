@@ -27,7 +27,8 @@ class TextBatch20261204MagazinesTest(unittest.TestCase):
             if item["show"] in {"Kniha dne", "Návraty časem", "Na Východ!", "Radiokniha"}
             and any(slot["id"] >= 21440610 for slot in item["slots"])
         ]
-        slots = [slot for item in selected for slot in item["slots"] if slot["id"] >= 21440610]
+        slots = [slot for item in selected for slot in item["slots"]
+                 if slot["id"] >= 21440610 and slot["start"][:10] <= "2026-12-04"]
         self.assertEqual(len(slots), 16)
         self.assertEqual(len({slot["id"] for slot in slots}), 16)
         self.assertEqual(sum(slot["repeat"] for slot in slots), 8)
@@ -72,8 +73,20 @@ class TextBatch20261204MagazinesTest(unittest.TestCase):
         self.assertTrue(all(item["assessment"] is None for item in reviews))
         self.assertTrue(all(item["reason"] and item["source"] and item["quote"] for item in reviews))
         self.assertNotIn("Kateřina Fuksová", {item["person"] for item in reviews})
-        fuksova = next(item for item in self.batch["guestProfiles"] if item["id"] == "katerina-fuksova")
-        self.assertIn("nedostatečný", fuksova["appearances"][0]["economic"])
+
+    def test_fuksova_repeat_preserves_the_original_and_unresolved_relevance(self):
+        episode, = (item for item in self.days["2026-12-02"] if item["show"] == "Na Východ!")
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in episode["slots"]],
+                         [(21440758, False), (21440807, True), (21440831, True), (21441226, True)])
+        self.assertEqual(len({slot["programmeQuote"] for slot in episode["slots"]}), 1)
+        later = json.loads(
+            (ROOT / "data/research/text-batches/2026-12-08-fuksova-a-sikela.json").read_text()
+        )
+        reviews = [row for row in later["reviewedAppearances"] if row["subject"] == "katerina-fuksova"]
+        self.assertCountEqual([(row["axis"], row["status"], row["assessment"]) for row in reviews],
+                              [("economic", "awaiting", None), ("cultural", "awaiting", None)])
+        self.assertTrue(all(row["edition"] == episode["source"] and row["date"] == episode["date"]
+                            and row["scopeSource"] != row["source"] for row in reviews))
 
 
 if __name__ == "__main__":
