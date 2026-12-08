@@ -813,24 +813,29 @@ class PublicVerificationTests(unittest.TestCase):
         axes = data["views"]["prehled"]["filters"]["externi"]["summary"]["axes"]
         # The November 2 health debate already has a four-guest programme credit.
         debate_weight = 50 * 60
-        self.assertEqual(axes["economic"]["time"]["bins"]["1"], 299.5 * 60)
+        # Martina Bulánková represents Ministr zdraví in the November 12 interview.
+        school_meals_weight = (24 + 26) * 60
+        self.assertEqual(axes["economic"]["time"]["bins"]["1"], 299.5 * 60 + school_meals_weight)
         self.assertEqual(axes["economic"]["time"]["bins"]["-1"], 442 * 60 + debate_weight)
         self.assertEqual(axes["economic"]["time"]["bins"]["-2"], 39 * 60)
         self.assertEqual(axes["economic"]["time"]["bins"]["2"], 13.5 * 60)
-        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredMinutes"], 794 + debate_weight / 60)
-        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredGuests"], 22)
+        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredMinutes"],
+                         794 + (debate_weight + school_meals_weight) / 60)
+        self.assertEqual(data["researchWindow"]["approved"]["economic"]["scoredGuests"], 23)
         # The audited fixture already contains the November 27 premiere and same-day repeat.
         nacher_weight = (26 + 27) * 60
         self.assertEqual(axes["cultural"]["time"]["bins"]["1"], 282.5 * 60 + nacher_weight)
         self.assertEqual(axes["cultural"]["time"]["bins"]["-1"], 154 * 60)
-        self.assertEqual(axes["cultural"]["time"]["bins"]["2"], 39 * 60)
+        # Pavel Barša receives one third of the credited 53-minute programme term.
+        barsa_weight = 53 * 60 / 3
+        self.assertEqual(axes["cultural"]["time"]["bins"]["2"], 39 * 60 + barsa_weight)
         self.assertEqual(axes["cultural"]["time"]["bins"]["-2"], 50 * 60)
         self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredMinutes"],
-                         525.5 + nacher_weight / 60)
-        self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredGuests"], 11)
+                         525.5 + (nacher_weight + barsa_weight) / 60)
+        self.assertEqual(data["researchWindow"]["approved"]["cultural"]["scoredGuests"], 12)
         # Two scored guests in the refinery debate count separately. Adding its repeats
         # to their airtime does not create another original appearance for either guest.
-        self.assertEqual(data["researchWindow"]["approved"]["economic"]["firstAppearances"], 21)
+        self.assertEqual(data["researchWindow"]["approved"]["economic"]["firstAppearances"], 22)
         self.assertEqual(data["researchWindow"]["approved"]["cultural"]["firstAppearances"], 11)
         self.assertEqual(axes["economic"]["time"]["reasons"], ["coverage"])
         self.assertEqual(axes["cultural"]["time"]["reasons"], ["coverage"])
@@ -873,16 +878,23 @@ class PublicVerificationTests(unittest.TestCase):
             ("cultural", "excluded", (21382980, 21383030, 21383048)),
         })
         edition_weight = (20 + 25 + 24 + 25 + 25 + 27 + 20 + 25 + 24) * 60
-        self.assertEqual(axes["cultural"]["time"]["excluded"], 1070.5 * 60 + edition_weight)
-        self.assertEqual(axes["economic"]["time"]["excluded"], 718 * 60 + edition_weight)
+        gaza_edition_weight = 53 * 60
+        self.assertEqual(axes["cultural"]["time"]["excluded"],
+                         1070.5 * 60 + edition_weight + school_meals_weight)
+        self.assertEqual(axes["economic"]["time"]["excluded"],
+                         718 * 60 + edition_weight + gaza_edition_weight)
         self.assertAlmostEqual(data["researchWindow"]["approved"]["economic"]["coverage"],
-                               (794 * 60 + debate_weight) / (721364 - edition_weight))
+                               (794 * 60 + debate_weight + school_meals_weight)
+                               / (721364 - edition_weight - gaza_edition_weight))
         self.assertAlmostEqual(data["researchWindow"]["approved"]["cultural"]["coverage"],
-                               (525.5 * 60 + nacher_weight) / (700214 - edition_weight))
+                               (525.5 * 60 + nacher_weight + barsa_weight)
+                               / (700214 - edition_weight - school_meals_weight))
         self.assertAlmostEqual(data["researchWindow"]["approved"]["economic"]["missingMinutes"],
-                               6419.64 - (0.6 * edition_weight + debate_weight) / 60)
+                               6419.64 - (0.6 * edition_weight + debate_weight + school_meals_weight
+                                          + 0.6 * gaza_edition_weight) / 60)
         self.assertAlmostEqual(data["researchWindow"]["approved"]["cultural"]["missingMinutes"],
-                               6476.64 - 0.6 * edition_weight / 60 - nacher_weight / 60)
+                               6476.64 - (0.6 * edition_weight + 0.6 * school_meals_weight
+                                          + nacher_weight + barsa_weight) / 60)
         self.assertEqual(axes["economic"]["time"]["missing"]["insufficient"], 137 * 60)
         verify(data)
         referendum_decisions = [d for d in data["researchWindow"]["decisions"]

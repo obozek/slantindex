@@ -1,0 +1,831 @@
+{
+  "date": "2026-12-08",
+  "guestProfiles": [
+    {
+      "id": "pavel-barsa",
+      "name": "Pavel Barša",
+      "description": "Politolog a politický filosof. Působí ve Filosofickém ústavu Akademie věd ČR a vyučuje na Filozofické fakultě Univerzity Karlovy. Zabývá se nacionalismem, migrací, multikulturalismem a teorií mezinárodních vztahů.",
+      "portraitNote": {
+        "label": "Filosofický ústav AV ČR – profesní profil",
+        "url": "https://opf.flu.cas.cz/cz/lide/10-lide/586-pavel-barsa",
+        "text": "Instituce zveřejňuje označený profesní portrét. Výslovné oprávnění k převzetí fotografie zatím chybí."
+      },
+      "appearances": [
+        {
+          "date": "2026-11-13",
+          "show": "Chyba systému",
+          "topic": "Izraelská politika a veřejná debata o Gaze",
+          "url": "https://plus.rozhlas.cz/izrael-zneuzival-holocaust-k-ospravedlneni-cistky-v-gaze-nadeje-na-zmenu-je-mala-9655423",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/79be2902-86f8-32d4-8268-0244c9ac3c29",
+          "roleNote": "ČRo uvádí Pavla Baršu jako politologa a jednoho ze tří hostů. Apolena Rychlíková a David Klimeš jsou další hosté, Jan Pokorný moderátor a Iva Vokurková editorka. Profesní profil dokládá Baršovo pracoviště ve Filosofickém ústavu AV ČR, nikoli pověření zastupovat ústav v této debatě. V programu je doložena premiéra a dvě reprízy.",
+          "professionalSource": {
+            "label": "Filosofický ústav AV ČR – profesní profil Pavla Barši",
+            "url": "https://opf.flu.cas.cz/cz/lide/10-lide/586-pavel-barsa"
+          },
+          "workplace": "Filosofický ústav AV ČR a Filozofická fakulta Univerzity Karlovy",
+          "economic": "Debata se podle zveřejněného textu zabývá izraelskou politikou, válkou v Gaze a českou veřejnou debatou. Baršovy citované odpovědi neobsahují návrh na změnu daní, veřejných výdajů ani přerozdělování. Ekonomická osa je proto pro tuto účast mimo rozsah.",
+          "economicEvidence": {
+            "author": "Pavel Barša v debatě Jana Pokorného (ČRo Plus)",
+            "date": "2026-11-13",
+            "locator": "Úvodní hodnocení izraelského postupu v Gaze",
+            "quote": "Izraelská vláda systematicky zneužívala holocaustu pro ospravedlnění brutálního zásahu v Gaze a etnické čistky",
+            "url": "https://plus.rozhlas.cz/izrael-zneuzival-holocaust-k-ospravedlneni-cistky-v-gaze-nadeje-na-zmenu-je-mala-9655423"
+          },
+          "cultural": "Barša kritizuje zobecnění, které spojuje násilí s islámem, a v samostatné autorské eseji výslovně hájí rovnost individuálních práv etnických, náboženských a sexuálních menšin i žen. Platné osobní kulturní skóre +2 vychází z tohoto širšího, podepsaného podkladu; není přeneseno z jeho pracoviště.",
+          "culturalEvidence": {
+            "author": "Pavel Barša v debatě Jana Pokorného (ČRo Plus)",
+            "date": "2026-11-13",
+            "locator": "Pasáž o evropské debatě po 11. září",
+            "quote": "A všichni jsme nějak tušili, že myslí islámské barbarství.",
+            "url": "https://plus.rozhlas.cz/izrael-zneuzival-holocaust-k-ospravedlneni-cistky-v-gaze-nadeje-na-zmenu-je-mala-9655423"
+          }
+        }
+      ]
+    },
+    {
+      "id": "martina-bulankova",
+      "name": "Martina Bulánková",
+      "description": "Výkonná ředitelka nezávislého zdravotnického think tanku Ministr zdraví. Věnuje se komunikaci a prosazování systémových změn ve zdravotnictví a prevenci.",
+      "portraitNote": {
+        "label": "Ministr zdraví – kontaktní stránka",
+        "url": "https://www.ministrzdravi.cz/kontakty/",
+        "text": "Oficiální stránka potvrzuje funkci. Samostatný portrét s výslovným oprávněním k převzetí zatím chybí."
+      },
+      "appearances": [
+        {
+          "date": "2026-11-12",
+          "show": "Dvacet minut Radiožurnálu",
+          "topic": "Spotřební koš a změny školního stravování",
+          "url": "https://radiozurnal.rozhlas.cz/bulankova-zruseni-spotrebniho-kose-je-hazard-se-zdravim-deti-o-skolnich-obedech-9656191",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/c0353f90-624b-3a20-8cda-55faaacb05c2",
+          "institution": "ministr-zdravi",
+          "affiliationRole": "Výkonná ředitelka zastupující think tank",
+          "roleNote": "Vladimír Kroc uvádí Martinu Bulánkovou jako výkonnou ředitelku nezávislého expertního think tanku Ministr zdraví. Odpovědi opakovaně formuluje jako stanovisko organizace ke spotřebnímu koši. Program dokládá premiéru a jednu reprízu.",
+          "professionalSource": {
+            "label": "Ministr zdraví – kontakty a vedení",
+            "url": "https://www.ministrzdravi.cz/kontakty/"
+          },
+          "economic": "Bulánková hájí závazný spotřební koš i proti rozhodování pouze podle ceny. Vystupuje za think tank. Pro ekonomickou osu se proto použije institucionální skóre +1, doložené jeho samostatným návrhem dvacetiprocentní daně na slazené nápoje; nejde o osobní skóre Bulánkové.",
+          "economicEvidence": {
+            "author": "Martina Bulánková v rozhovoru Vladimíra Kroce (Radiožurnál)",
+            "date": "2026-11-12",
+            "locator": "Odpověď k dobrovolnosti spotřebního koše",
+            "quote": "Ve chvíli, kdy bude rozhodovat cena a jeho dodržování bude dobrovolné, půjde to všechno stranou.",
+            "url": "https://radiozurnal.rozhlas.cz/bulankova-zruseni-spotrebniho-kose-je-hazard-se-zdravim-deti-o-skolnich-obedech-9656191"
+          },
+          "cultural": "Rozhovor obhajuje výživové standardy ve školních jídelnách. Citované odpovědi nepředstavují změnu rovných práv, osobních svobod ani pravidel soukromého života podle kulturní osy. Tato účast je proto kulturně mimo rozsah, i když má organizace pro jiné příspěvky doložené kulturní skóre.",
+          "culturalEvidence": {
+            "author": "Martina Bulánková v rozhovoru Vladimíra Kroce (Radiožurnál)",
+            "date": "2026-11-12",
+            "locator": "Odpověď k funkci spotřebního koše",
+            "quote": "Aktuálně je to jediné měřítko, které má možnost posoudit kvalitu školního stravování.",
+            "url": "https://radiozurnal.rozhlas.cz/bulankova-zruseni-spotrebniho-kose-je-hazard-se-zdravim-deti-o-skolnich-obedech-9656191"
+          }
+        }
+      ]
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "apolena-rychlikova",
+      "appearances": [
+        {
+          "date": "2026-11-13",
+          "show": "Chyba systému",
+          "topic": "Izraelská politika a veřejná debata o Gaze",
+          "url": "https://plus.rozhlas.cz/izrael-zneuzival-holocaust-k-ospravedlneni-cistky-v-gaze-nadeje-na-zmenu-je-mala-9655423",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/79be2902-86f8-32d4-8268-0244c9ac3c29",
+          "workplace": "Page Not Found",
+          "roleNote": "ČRo uvádí Apolenu Rychlíkovou jako novinářku a jednu ze tří hostů. Pavel Barša a David Klimeš jsou další hosté, Jan Pokorný moderátor a Iva Vokurková editorka. Příslušnost k Page Not Found je profesní kontext; v debatě nevystupuje jako pověřená mluvčí média. V programu je doložena premiéra a dvě reprízy.",
+          "professionalSource": {
+            "label": "Page Not Found – tiráž",
+            "url": "https://pagenotfound.cz/tiraz"
+          },
+          "economic": "Zveřejněné odpovědi se týkají izraelské politiky, Gazy a způsobu české veřejné debaty. Neobsahují návrh změny daní, veřejných výdajů ani přerozdělování. Ekonomická osa je pro tuto účast mimo rozsah.",
+          "economicEvidence": {
+            "author": "Apolena Rychlíková v debatě Jana Pokorného (ČRo Plus)",
+            "date": "2026-11-13",
+            "locator": "Odpověď k rozlišování obyvatel Izraele a politiky vlády",
+            "quote": "Ve společnosti i pro mnohé politiky je obtížné rozlišovat obyvatele Izraele a jeho politiku.",
+            "url": "https://plus.rozhlas.cz/izrael-zneuzival-holocaust-k-ospravedlneni-cistky-v-gaze-nadeje-na-zmenu-je-mala-9655423"
+          },
+          "cultural": "Rychlíková žádá rozlišovat obyvatele země od politiky její vlády. Téma se dotýká zacházení se skupinami ve veřejné debatě, ale citace neobsahuje konkrétní návrh změny práv nebo pravidel. Dobový osobní posudek proto zůstává bez číselného skóre; pozdější výrok z 27. listopadu se zpětně nepoužívá.",
+          "culturalEvidence": {
+            "author": "Apolena Rychlíková v debatě Jana Pokorného (ČRo Plus)",
+            "date": "2026-11-13",
+            "locator": "Odpověď k rozlišování obyvatel Izraele a politiky vlády",
+            "quote": "Ve společnosti i pro mnohé politiky je obtížné rozlišovat obyvatele Izraele a jeho politiku.",
+            "url": "https://plus.rozhlas.cz/izrael-zneuzival-holocaust-k-ospravedlneni-cistky-v-gaze-nadeje-na-zmenu-je-mala-9655423"
+          }
+        }
+      ]
+    },
+    {
+      "id": "david-klimes",
+      "appearances": [
+        {
+          "date": "2026-11-13",
+          "show": "Chyba systému",
+          "topic": "Izraelská politika a veřejná debata o Gaze",
+          "url": "https://plus.rozhlas.cz/izrael-zneuzival-holocaust-k-ospravedlneni-cistky-v-gaze-nadeje-na-zmenu-je-mala-9655423",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/79be2902-86f8-32d4-8268-0244c9ac3c29",
+          "workplace": "Fakulta sociálních věd Univerzity Karlovy",
+          "roleNote": "ČRo uvádí Davida Klimeše jako komentátora a jednoho ze tří hostů. Apolena Rychlíková a Pavel Barša jsou další hosté, Jan Pokorný moderátor a Iva Vokurková editorka. Profesní příslušnost k Univerzitě Karlově nedokládá zastupování školy. V programu je doložena premiéra a dvě reprízy.",
+          "professionalSource": {
+            "label": "Profesní životopis Davida Klimeše",
+            "url": "https://davidklimes.cz/o-mne"
+          },
+          "economic": "Zveřejněné odpovědi řeší podobu izraelského státu a veřejnou debatu. Neobsahují návrh změny daní, veřejných výdajů ani přerozdělování. Ekonomická osa je pro tuto účast mimo rozsah.",
+          "economicEvidence": {
+            "author": "David Klimeš v debatě Jana Pokorného (ČRo Plus)",
+            "date": "2026-11-13",
+            "locator": "Odpověď k demografické a politické podobě Izraele",
+            "quote": "Ale tak to není, vždycky to bude multikulturní stát.",
+            "url": "https://plus.rozhlas.cz/izrael-zneuzival-holocaust-k-ospravedlneni-cistky-v-gaze-nadeje-na-zmenu-je-mala-9655423"
+          },
+          "cultural": "Klimeš odmítá představu kulturně homogenního státu a popisuje Izrael jako trvale multikulturní. Citace ale neobsahuje konkrétní návrh změny práv nebo pravidel. Dobový osobní posudek proto zůstává bez číselného skóre; pozdější výrok z 27. listopadu se zpětně nepoužívá.",
+          "culturalEvidence": {
+            "author": "David Klimeš v debatě Jana Pokorného (ČRo Plus)",
+            "date": "2026-11-13",
+            "locator": "Odpověď k demografické a politické podobě Izraele",
+            "quote": "Ale tak to není, vždycky to bude multikulturní stát.",
+            "url": "https://plus.rozhlas.cz/izrael-zneuzival-holocaust-k-ospravedlneni-cistky-v-gaze-nadeje-na-zmenu-je-mala-9655423"
+          }
+        }
+      ]
+    },
+    {
+      "id": "josef-hendrych",
+      "appearances": [
+        {
+          "date": "2026-11-18",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Zabezpečovací systém ETCS na české železnici",
+          "url": "https://radiozurnal.rozhlas.cz/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1-9657252",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1",
+          "institution": "spolek-pro-efektivni-zeleznici",
+          "affiliationRole": "Předseda spolku",
+          "roleNote": "ČRo uvedl nepřesný název „Spolek pro efektivnější dopravu“. Oficiální kontaktní stránka potvrzuje, že Josef Hendrych je předsedou právně a veřejně označeného Spolku pro efektivní železnici. Korekce sjednocuje entitu, ale původní formulace ČRo zůstává v dokladu účasti. Pavel Macko a Pavel Suchan jsou hosté dalších témat vydání.",
+          "professionalSource": {
+            "label": "Spolek pro efektivní železnici – kontakty a předseda",
+            "url": "https://www.efektivnizeleznice.cz/sekce/kontakt"
+          },
+          "economic": "Anotace klade technickou otázku, kde je nutné zabezpečení ETCS. Neuvádí Hendrychovu odpověď ani návrh na změnu celkových veřejných výdajů, daní nebo přerozdělování. Příspěvek je na ekonomické ose doloženě mimo rozsah.",
+          "economicEvidence": {
+            "author": "Věra Štechrová (Radiožurnál)",
+            "date": "2026-11-18",
+            "locator": "Úvodní otázka poledního vydání",
+            "quote": "Kde je potřeba zabezpečovat české železnice systémem ETCS?",
+            "url": "https://radiozurnal.rozhlas.cz/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1-9657252"
+          },
+          "cultural": "Technická otázka k zabezpečení železnice neřeší změnu osobních práv, rovnosti ani pravidel soukromého života. Příspěvek je na kulturní ose doloženě mimo rozsah.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová (Radiožurnál)",
+            "date": "2026-11-18",
+            "locator": "Úvodní otázka poledního vydání",
+            "quote": "Kde je potřeba zabezpečovat české železnice systémem ETCS?",
+            "url": "https://radiozurnal.rozhlas.cz/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1-9657252"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pavel-macko",
+      "appearances": [
+        {
+          "date": "2026-11-18",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Rozsah poškození Kerčského mostu",
+          "url": "https://radiozurnal.rozhlas.cz/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1-9657252",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1",
+          "roleNote": "ČRo uvádí Pavla Macka jako generálporučíka v záloze. Jde o odbornou roli, nikoli o doložené zastupování NATO nebo slovenských ozbrojených sil. Josef Hendrych a Pavel Suchan jsou hosté dalších témat vydání.",
+          "professionalSource": {
+            "label": "iROZHLAS – profesní role Pavla Macka",
+            "url": "https://www.irozhlas.cz/zpravy-svet/macko-evropa-nechce-byt-nezodpovedny-mladsi-bratr-usa-proto-mluvi-o-vlastnim_2602141825_elev"
+          },
+          "economic": "Otázka se týká vojenského poškození mostu. Neobsahuje návrh změny daní, veřejných výdajů ani přerozdělování. Příspěvek je na ekonomické ose doloženě mimo rozsah.",
+          "economicEvidence": {
+            "author": "Věra Štechrová (Radiožurnál)",
+            "date": "2026-11-18",
+            "locator": "Otázka k útoku na Kerčský most",
+            "quote": "Jak vážné škody napáchaly ukrajinské drony na Kerčském mostě?",
+            "url": "https://radiozurnal.rozhlas.cz/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1-9657252"
+          },
+          "cultural": "Anotace žádá vojenské zhodnocení škod. Neobsahuje návrh změnit osobní práva, rovnost nebo pravidla soukromého života. Příspěvek je na kulturní ose doloženě mimo rozsah.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová (Radiožurnál)",
+            "date": "2026-11-18",
+            "locator": "Otázka k útoku na Kerčský most",
+            "quote": "Jak vážné škody napáchaly ukrajinské drony na Kerčském mostě?",
+            "url": "https://radiozurnal.rozhlas.cz/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1-9657252"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "filosoficky-ustav-av-cr",
+      "name": "Filosofický ústav AV ČR",
+      "kind": "Veřejná výzkumná instituce",
+      "description": "Výzkumný ústav Akademie věd České republiky pro filosofii a příbuzné humanitní disciplíny. Provozuje badatelská oddělení, knihovny a odborná centra.",
+      "about": "https://www.flu.cas.cz/cz/o-nas/zakladni-informace",
+      "publication": "https://www.flu.cas.cz/images/dokumenty/interni/vnitrni_predpisy/2026/2026_03_01_ORGANIZACNI_RAD.pdf#page=1",
+      "finding": "Oficiální profesní profil potvrzuje Pavla Baršu jako vědeckého pracovníka ústavu. ČRo jej ale uvedl pouze jako politologa, takže jeho názory z vydání nejsou stanoviskem Filosofického ústavu.",
+      "example": {
+        "date": "2026-11-13",
+        "show": "Chyba systému",
+        "topic": "Profesní vazba Pavla Barši; ústav ve vydání nezastupoval",
+        "url": "https://plus.rozhlas.cz/izrael-zneuzival-holocaust-k-ospravedlneni-cistky-v-gaze-nadeje-na-zmenu-je-mala-9655423"
+      },
+      "logoRules": "https://www.avcr.cz/cs/o-nas/informace-ze-zakona/podminky-uziti/",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-03-01",
+          "document": "Organizační řád Filosofického ústavu AV ČR, čl. 2",
+          "url": "https://www.flu.cas.cz/images/dokumenty/interni/vnitrni_predpisy/2026/2026_03_01_ORGANIZACNI_RAD.pdf#page=1",
+          "reason": "Organizační řád vymezuje vědecký výzkum a veřejné poslání ústavu. Neobsahuje návrh ústavu na změnu celkových daní, výdajů nebo přerozdělování."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-03-01",
+          "document": "Organizační řád Filosofického ústavu AV ČR, čl. 2",
+          "url": "https://www.flu.cas.cz/images/dokumenty/interni/vnitrni_predpisy/2026/2026_03_01_ORGANIZACNI_RAD.pdf#page=1",
+          "reason": "Výzkumné poslání v oblasti filosofie samo neurčuje směr změny osobních práv nebo společenských pravidel. Baršův autorský postoj se na ústav nepřenáší."
+        }
+      ]
+    },
+    {
+      "id": "ministr-zdravi",
+      "name": "Ministr zdraví",
+      "kind": "Nezávislý zdravotnický think tank",
+      "description": "Český expertní think tank ve formě zapsaného ústavu. Připravuje návrhy systémových změn zdravotnictví, prevence a podpory zdraví.",
+      "about": "https://www.ministrzdravi.cz/o-nas/",
+      "publication": "https://www.ministrzdravi.cz/projekt/prevence/",
+      "finding": "Organizace v roce 2026 navrhla daň na slazené nápoje a spolu s dalšími subjekty požadovala umožnit očkování v lékárnách. Martina Bulánková ji v ČRo výslovně zastupovala jako výkonná ředitelka.",
+      "example": {
+        "date": "2026-11-12",
+        "show": "Dvacet minut Radiožurnálu",
+        "topic": "Spotřební koš a změny školního stravování · Martina Bulánková",
+        "url": "https://radiozurnal.rozhlas.cz/bulankova-zruseni-spotrebniho-kose-je-hazard-se-zdravim-deti-o-skolnich-obedech-9656191"
+      },
+      "logoRules": "https://www.ministrzdravi.cz/app/uploads/2024/11/zasady-uziti-loga.pdf#page=1",
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-01-01",
+          "document": "Ministr zdraví · časová osa projektu Prevence",
+          "url": "https://www.ministrzdravi.cz/projekt/prevence/",
+          "reason": "Think tank navrhuje konkrétní dvacetiprocentní daň na slazené nealkoholické nápoje. Jde o omezené zvýšení zdanění v jedné oblasti, proto skóre činí +1, nikoli +2."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-03-01",
+          "document": "Ministr zdraví · časová osa projektu Prevence",
+          "url": "https://www.ministrzdravi.cz/projekt/prevence/",
+          "reason": "Společná výzva žádá legislativně umožnit očkování v lékárnách. Rozšiřuje volbu místa a poskytovatele v jedné zdravotní oblasti, proto skóre činí +1, nikoli široké +2."
+        }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "pavel-barsa",
+      "institution": "filosoficky-ustav-av-cr",
+      "role": "Vědecký pracovník Oddělení politické filosofie a výzkumu globalizace; pracoviště, nikoli zastoupení ve vydání",
+      "checked": "2026-12-08",
+      "source": "https://opf.flu.cas.cz/cz/lide/10-lide/586-pavel-barsa",
+      "label": "Filosofický ústav AV ČR – profesní profil"
+    },
+    {
+      "guest": "pavel-barsa",
+      "institution": "univerzita-karlova",
+      "role": "Vyučující na Filozofické fakultě; pracoviště, nikoli zastoupení ve vydání",
+      "checked": "2026-12-08",
+      "source": "https://opf.flu.cas.cz/cz/lide/10-lide/586-pavel-barsa",
+      "label": "Filosofický ústav AV ČR – profesní profil"
+    },
+    {
+      "guest": "martina-bulankova",
+      "institution": "ministr-zdravi",
+      "role": "Výkonná ředitelka",
+      "checked": "2026-12-08",
+      "source": "https://www.ministrzdravi.cz/kontakty/",
+      "label": "Ministr zdraví – kontakty"
+    }
+  ],
+  "images": {
+    "ministr-zdravi": {
+      "source": "https://www.ministrzdravi.cz/media/",
+      "retrievalSource": "https://www.ministrzdravi.cz/app/uploads/2024/11/logotyp-ministr-zdravi.zip",
+      "credit": "Ministr zdraví",
+      "license": "Podklady pro média · podle pravidel značky",
+      "original": true,
+      "image": "/profily/ministr-zdravi.webp",
+      "alt": "Logo think tanku Ministr zdraví"
+    }
+  },
+  "credits": {
+    "https://plus.rozhlas.cz/izrael-zneuzival-holocaust-k-ospravedlneni-cistky-v-gaze-nadeje-na-zmenu-je-mala-9655423": {
+      "presenter": "Jan Pokorný",
+      "presenterSource": "https://plus.rozhlas.cz/izrael-zneuzival-holocaust-k-ospravedlneni-cistky-v-gaze-nadeje-na-zmenu-je-mala-9655423",
+      "byline": [
+        "Jan Pokorný",
+        "ert"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/izrael-zneuzival-holocaust-k-ospravedlneni-cistky-v-gaze-nadeje-na-zmenu-je-mala-9655423",
+      "editor": "Iva Vokurková",
+      "creditSource": "https://plus.rozhlas.cz/izrael-zneuzival-holocaust-k-ospravedlneni-cistky-v-gaze-nadeje-na-zmenu-je-mala-9655423",
+      "guests": [
+        "Apolena Rychlíková",
+        "David Klimeš",
+        "Pavel Barša"
+      ]
+    },
+    "https://radiozurnal.rozhlas.cz/bulankova-zruseni-spotrebniho-kose-je-hazard-se-zdravim-deti-o-skolnich-obedech-9656191": {
+      "presenter": "Vladimír Kroc",
+      "presenterSource": "https://radiozurnal.rozhlas.cz/bulankova-zruseni-spotrebniho-kose-je-hazard-se-zdravim-deti-o-skolnich-obedech-9656191",
+      "byline": [
+        "Vladimír Kroc"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/bulankova-zruseni-spotrebniho-kose-je-hazard-se-zdravim-deti-o-skolnich-obedech-9656191",
+      "creditSource": "https://radiozurnal.rozhlas.cz/bulankova-zruseni-spotrebniho-kose-je-hazard-se-zdravim-deti-o-skolnich-obedech-9656191",
+      "guests": [
+        "Martina Bulánková"
+      ]
+    }
+  },
+  "assessments": [
+    {
+      "id": "apolena-rychlikova-cultural-insufficient-2026-11-13",
+      "subject": "apolena-rychlikova",
+      "organization": null,
+      "axis": "cultural",
+      "score": null,
+      "since": "2026-11-13",
+      "until": "2026-11-26",
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "554cc15",
+      "reviewedAt": "2026-12-08",
+      "reason": "Rychlíková žádá rozlišovat obyvatele Izraele od politiky jeho vlády. Výrok je kulturně relevantní, ale neformuluje konkrétní změnu práv nebo závazných pravidel, takže číselný směr nelze určit bez domýšlení.",
+      "counterevidence": "Dne 27. listopadu později výslovně hájila svobodu kulturní tvorby, pro niž existuje samostatné skóre +1. Podle časové platnosti se tento pozdější výrok nepoužije zpětně na účast z 13. listopadu.",
+      "evidence": {
+        "author": "Apolena Rychlíková v debatě Jana Pokorného (ČRo Plus)",
+        "date": "2026-11-13",
+        "url": "https://plus.rozhlas.cz/izrael-zneuzival-holocaust-k-ospravedlneni-cistky-v-gaze-nadeje-na-zmenu-je-mala-9655423",
+        "quote": "Ve společnosti i pro mnohé politiky je obtížné rozlišovat obyvatele Izraele a jeho politiku.",
+        "locator": "Odpověď k rozlišování obyvatel Izraele a politiky vlády"
+      },
+      "evidenceHash": "033dbc2bbf162b123950a28c64ea93826dc2cc1153b86911a7d1002b2aabc02a"
+    },
+    {
+      "id": "david-klimes-cultural-insufficient-2026-11-13",
+      "subject": "david-klimes",
+      "organization": null,
+      "axis": "cultural",
+      "score": null,
+      "since": "2026-11-13",
+      "until": "2026-11-26",
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "554cc15",
+      "reviewedAt": "2026-12-08",
+      "reason": "Klimeš popisuje Izrael jako trvale multikulturní stát. Výrok je kulturně relevantní, ale neformuluje konkrétní změnu práv nebo závazných pravidel, takže číselný směr nelze určit bez domýšlení.",
+      "counterevidence": "Dne 27. listopadu později výslovně hájil svobodu kulturní tvorby, pro niž existuje samostatné skóre +1. Podle časové platnosti se tento pozdější výrok nepoužije zpětně na účast z 13. listopadu.",
+      "evidence": {
+        "author": "David Klimeš v debatě Jana Pokorného (ČRo Plus)",
+        "date": "2026-11-13",
+        "url": "https://plus.rozhlas.cz/izrael-zneuzival-holocaust-k-ospravedlneni-cistky-v-gaze-nadeje-na-zmenu-je-mala-9655423",
+        "quote": "Ale tak to není, vždycky to bude multikulturní stát.",
+        "locator": "Odpověď k demografické a politické podobě Izraele"
+      },
+      "evidenceHash": "018da6319019bf3d9c8e557c594c4db6e624fb8086330d0eea1a63fdd804f023"
+    },
+    {
+      "id": "pavel-barsa-economic-2026",
+      "subject": "pavel-barsa",
+      "organization": null,
+      "axis": "economic",
+      "score": null,
+      "since": "2020-03-24",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "554cc15",
+      "reviewedAt": "2026-12-08",
+      "reason": "Barša v eseji kladně uvádí Sandersův program bezplatné zdravotní péče a vysokoškolského vzdělání, progresivních daní a redistribuce. Pasáž je součástí výkladu americké levice a sama nestačí k jistému závěru, že Barša celý popsaný program osobně navrhuje. Číselné skóre by bylo spekulativní.",
+      "counterevidence": "Esej zdůrazňuje doplňování sociální rovnosti a individuálních práv, ale nevymezuje Baršův vlastní souhrnný daňový a výdajový program.",
+      "evidence": {
+        "author": "Pavel Barša",
+        "date": "2020-03-24",
+        "url": "https://www.novinky.cz/clanek/kultura-salon-esej-pavla-barsi-dobyvat-se-do-otevrenych-dveri-spusti-vydani-micheovy-knihy-konzervativni-revoluci-na-ceske-levici-40317234",
+        "quote": "programem silného státu zajišťujícího bezplatnou zdravotní péči a vysokoškolské vzdělání a omezujícího sociální nerovnost progresivním zdaněním a redistribucí",
+        "locator": "Oddíl Americká levice: hrozba, či inspirace?"
+      },
+      "evidenceHash": "2e01fb38f82eb11be99a6ab7e0ca9ffdb3fc4173635deb8852d1a1c4157a27ee"
+    },
+    {
+      "id": "pavel-barsa-cultural-2026",
+      "subject": "pavel-barsa",
+      "organization": null,
+      "axis": "cultural",
+      "score": 2,
+      "since": "2020-03-24",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "554cc15",
+      "reviewedAt": "2026-12-08",
+      "reason": "Barša ve vlastní podepsané eseji výslovně podporuje důsledné uplatňování rovných individuálních práv pro etnické, náboženské a sexuální menšiny i ženy. Záběr zahrnuje více skupin a oblastí, proto odpovídá širokému skóre +2.",
+      "counterevidence": "Esej současně kritizuje levici, pokud odděluje občanská práva od sociální rovnosti. Tato výhrada podporu rovnosti práv neruší.",
+      "evidence": {
+        "author": "Pavel Barša",
+        "date": "2020-03-24",
+        "url": "https://www.novinky.cz/clanek/kultura-salon-esej-pavla-barsi-dobyvat-se-do-otevrenych-dveri-spusti-vydani-micheovy-knihy-konzervativni-revoluci-na-ceske-levici-40317234",
+        "quote": "boj za důsledné uplatňování principu rovnosti individuálních práv na příslušníky etnických, náboženských či sexuálních menšin a žen",
+        "locator": "Úvod eseje a oddíl Lidská práva v nerovném světě"
+      },
+      "evidenceHash": "fdeef6a448d920bb91cc61e2b40ac3429065ef8fcbd83ac590bcd277c313df8f"
+    },
+    {
+      "id": "filosoficky-ustav-av-cr-economic-2026",
+      "subject": "filosoficky-ustav-av-cr",
+      "organization": "Filosofický ústav AV ČR",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-03-01",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "554cc15",
+      "reviewedAt": "2026-12-08",
+      "reason": "Organizační řád dokládá veřejné výzkumné poslání ústavu, nikoli institucionální návrh na změnu daní, veřejných výdajů nebo přerozdělování. Baršův osobní postoj nelze ústavu připsat.",
+      "counterevidence": "Ústav je veřejná výzkumná instituce, samotná právní forma však není politickým stanoviskem na ekonomické ose.",
+      "evidence": {
+        "author": "Filosofický ústav AV ČR",
+        "date": "2026-03-01",
+        "url": "https://www.flu.cas.cz/images/dokumenty/interni/vnitrni_predpisy/2026/2026_03_01_ORGANIZACNI_RAD.pdf#page=1",
+        "quote": "vědecký výzkum v oblasti filosofie a příbuzných disciplín",
+        "locator": "Organizační řád, čl. 2"
+      },
+      "evidenceHash": "dc9150d98da6c26366fec39bca8e191510bafa4f10446834364855af6bedde00"
+    },
+    {
+      "id": "filosoficky-ustav-av-cr-cultural-2026",
+      "subject": "filosoficky-ustav-av-cr",
+      "organization": "Filosofický ústav AV ČR",
+      "axis": "cultural",
+      "score": null,
+      "since": "2026-03-01",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "554cc15",
+      "reviewedAt": "2026-12-08",
+      "reason": "Výzkumné poslání v oblasti filosofie neurčuje institucionální směr změny osobních práv nebo pravidel soukromého života. Baršův osobní autorský postoj se na ústav nepřenáší.",
+      "counterevidence": "Ústav zveřejňuje práci badatelů s různými stanovisky. Profesní příslušnost sama není společným politickým programem instituce.",
+      "evidence": {
+        "author": "Filosofický ústav AV ČR",
+        "date": "2026-03-01",
+        "url": "https://www.flu.cas.cz/images/dokumenty/interni/vnitrni_predpisy/2026/2026_03_01_ORGANIZACNI_RAD.pdf#page=1",
+        "quote": "vědecký výzkum v oblasti filosofie a příbuzných disciplín",
+        "locator": "Organizační řád, čl. 2"
+      },
+      "evidenceHash": "dc9150d98da6c26366fec39bca8e191510bafa4f10446834364855af6bedde00"
+    },
+    {
+      "id": "ministr-zdravi-economic-2026",
+      "subject": "ministr-zdravi",
+      "organization": "Ministr zdraví",
+      "axis": "economic",
+      "score": 1,
+      "since": "2026-01-01",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "554cc15",
+      "reviewedAt": "2026-12-08",
+      "reason": "Think tank navrhuje konkrétní dvacetiprocentní daň na slazené nealkoholické nápoje. Jde o omezené zvýšení zdanění v jedné oblasti, proto odpovídá skóre +1. Podklad nedokládá široké zvýšení celkového daňového zatížení pro +2.",
+      "counterevidence": "Návrh je účelově zaměřen na prevenci a jednu skupinu výrobků; z ostatních zveřejněných bodů nelze odvodit celkovou rozpočtovou pozici organizace.",
+      "evidence": {
+        "author": "Ministr zdraví",
+        "date": "2026-01-01",
+        "url": "https://www.ministrzdravi.cz/projekt/prevence/",
+        "quote": "Zavedení dvacetiprocentní daně na nealkoholické nápoje slazené cukrem",
+        "locator": "Časová osa projektu Prevence · leden 2026"
+      },
+      "evidenceHash": "9f61348f15c6f3298345f3eab057e739eb63c3f57990985b8273298f3dab9124"
+    },
+    {
+      "id": "ministr-zdravi-cultural-2026",
+      "subject": "ministr-zdravi",
+      "organization": "Ministr zdraví",
+      "axis": "cultural",
+      "score": 1,
+      "since": "2026-03-01",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "554cc15",
+      "reviewedAt": "2026-12-08",
+      "reason": "Think tank spolu s dalšími signatáři požaduje legislativně umožnit očkování v lékárnách. Návrh rozšiřuje pacientovu volbu místa a poskytovatele v jedné zdravotní oblasti, proto odpovídá skóre +1, nikoli širokému programu +2.",
+      "counterevidence": "Organizace současně podporuje povinné nebo restriktivní nástroje veřejného zdraví. Tyto jiné návrhy nepopírají konkrétní rozšíření volby, ale brání zobecnění na široké +2.",
+      "evidence": {
+        "author": "Ministr zdraví a signatáři výzvy",
+        "date": "2026-03-01",
+        "url": "https://www.ministrzdravi.cz/projekt/prevence/",
+        "quote": "Společně požadují legislativní změny, které umožní očkování v lékárnách",
+        "locator": "Časová osa projektu Prevence · březen 2026"
+      },
+      "evidenceHash": "69cf0d3ab10a0338440c8e8c5dca7fece3679819b36b044470ae654e1493ce64"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/79be2902-86f8-32d4-8268-0244c9ac3c29",
+      "date": "2026-11-13",
+      "person": "Apolena Rychlíková",
+      "subject": "apolena-rychlikova",
+      "capacity": "independent",
+      "creditMethod": "equal-share",
+      "participantCount": 3,
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/izrael-zneuzival-holocaust-k-ospravedlneni-cistky-v-gaze-nadeje-na-zmenu-je-mala-9655423",
+      "scopeSource": "https://plus.rozhlas.cz/izrael-zneuzival-holocaust-k-ospravedlneni-cistky-v-gaze-nadeje-na-zmenu-je-mala-9655423",
+      "quote": "Ve společnosti i pro mnohé politiky je obtížné rozlišovat obyvatele Izraele a jeho politiku.",
+      "reason": "Citovaná odpověď se týká rozlišování obyvatel Izraele a politiky jeho vlády. Neobsahuje daně, veřejné výdaje ani přerozdělování, proto se příspěvek vyjímá z ekonomického průměru i jmenovatele pokrytí.",
+      "author": "Apolena Rychlíková v debatě Jana Pokorného (ČRo Plus)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "554cc15",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/79be2902-86f8-32d4-8268-0244c9ac3c29",
+      "date": "2026-11-13",
+      "person": "Apolena Rychlíková",
+      "subject": "apolena-rychlikova",
+      "capacity": "independent",
+      "creditMethod": "equal-share",
+      "participantCount": 3,
+      "organization": null,
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "apolena-rychlikova-cultural-insufficient-2026-11-13",
+      "source": "https://plus.rozhlas.cz/izrael-zneuzival-holocaust-k-ospravedlneni-cistky-v-gaze-nadeje-na-zmenu-je-mala-9655423",
+      "scopeSource": "https://plus.rozhlas.cz/izrael-zneuzival-holocaust-k-ospravedlneni-cistky-v-gaze-nadeje-na-zmenu-je-mala-9655423",
+      "quote": "Ve společnosti i pro mnohé politiky je obtížné rozlišovat obyvatele Izraele a jeho politiku.",
+      "reason": "Příspěvek se týká zacházení se skupinami ve veřejné debatě. Dobový osobní posudek je schválený, ale bez číselného skóre; pozdější skóre +1 se zpětně nepoužívá. Page Not Found ve vydání zastoupena nebyla.",
+      "author": "Apolena Rychlíková v debatě Jana Pokorného (ČRo Plus)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "554cc15",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/79be2902-86f8-32d4-8268-0244c9ac3c29",
+      "date": "2026-11-13",
+      "person": "David Klimeš",
+      "subject": "david-klimes",
+      "capacity": "independent",
+      "creditMethod": "equal-share",
+      "participantCount": 3,
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/izrael-zneuzival-holocaust-k-ospravedlneni-cistky-v-gaze-nadeje-na-zmenu-je-mala-9655423",
+      "scopeSource": "https://plus.rozhlas.cz/izrael-zneuzival-holocaust-k-ospravedlneni-cistky-v-gaze-nadeje-na-zmenu-je-mala-9655423",
+      "quote": "Ale tak to není, vždycky to bude multikulturní stát.",
+      "reason": "Citovaná odpověď řeší společenskou podobu Izraele, nikoli daně, výdaje nebo přerozdělování. Příspěvek se vyjímá z ekonomického průměru i jmenovatele pokrytí.",
+      "author": "David Klimeš v debatě Jana Pokorného (ČRo Plus)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "554cc15",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/79be2902-86f8-32d4-8268-0244c9ac3c29",
+      "date": "2026-11-13",
+      "person": "David Klimeš",
+      "subject": "david-klimes",
+      "capacity": "independent",
+      "creditMethod": "equal-share",
+      "participantCount": 3,
+      "organization": null,
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "david-klimes-cultural-insufficient-2026-11-13",
+      "source": "https://plus.rozhlas.cz/izrael-zneuzival-holocaust-k-ospravedlneni-cistky-v-gaze-nadeje-na-zmenu-je-mala-9655423",
+      "scopeSource": "https://plus.rozhlas.cz/izrael-zneuzival-holocaust-k-ospravedlneni-cistky-v-gaze-nadeje-na-zmenu-je-mala-9655423",
+      "quote": "Ale tak to není, vždycky to bude multikulturní stát.",
+      "reason": "Klimeš odmítá kulturně homogenní popis státu. Dobový osobní posudek je schválený, ale bez číselného skóre; pozdější skóre +1 se zpětně nepoužívá. Univerzita Karlova ve vydání zastoupena nebyla.",
+      "author": "David Klimeš v debatě Jana Pokorného (ČRo Plus)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "554cc15",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/79be2902-86f8-32d4-8268-0244c9ac3c29",
+      "date": "2026-11-13",
+      "person": "Pavel Barša",
+      "subject": "pavel-barsa",
+      "capacity": "expert",
+      "creditMethod": "equal-share",
+      "participantCount": 3,
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/izrael-zneuzival-holocaust-k-ospravedlneni-cistky-v-gaze-nadeje-na-zmenu-je-mala-9655423",
+      "scopeSource": "https://plus.rozhlas.cz/izrael-zneuzival-holocaust-k-ospravedlneni-cistky-v-gaze-nadeje-na-zmenu-je-mala-9655423",
+      "quote": "Izraelská vláda systematicky zneužívala holocaustu pro ospravedlnění brutálního zásahu v Gaze a etnické čistky",
+      "reason": "Citovaná odpověď hodnotí vojenskou a politickou praxi. Neobsahuje daně, veřejné výdaje ani přerozdělování, proto se příspěvek vyjímá z ekonomického průměru i jmenovatele pokrytí.",
+      "author": "Pavel Barša v debatě Jana Pokorného (ČRo Plus)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "554cc15",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/79be2902-86f8-32d4-8268-0244c9ac3c29",
+      "date": "2026-11-13",
+      "person": "Pavel Barša",
+      "subject": "pavel-barsa",
+      "capacity": "expert",
+      "creditMethod": "equal-share",
+      "participantCount": 3,
+      "organization": null,
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "pavel-barsa-cultural-2026",
+      "source": "https://plus.rozhlas.cz/izrael-zneuzival-holocaust-k-ospravedlneni-cistky-v-gaze-nadeje-na-zmenu-je-mala-9655423",
+      "scopeSource": "https://plus.rozhlas.cz/izrael-zneuzival-holocaust-k-ospravedlneni-cistky-v-gaze-nadeje-na-zmenu-je-mala-9655423",
+      "quote": "A všichni jsme nějak tušili, že myslí islámské barbarství.",
+      "reason": "Příspěvek kritizuje skupinové kulturní zobecnění. Použije se Baršovo osobní kulturní skóre +2 z podepsané eseje o rovnosti práv; Filosofický ústav AV ČR ve vydání nezastupoval.",
+      "author": "Pavel Barša v debatě Jana Pokorného (ČRo Plus)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "554cc15",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/c0353f90-624b-3a20-8cda-55faaacb05c2",
+      "date": "2026-11-12",
+      "person": "Martina Bulánková",
+      "subject": "martina-bulankova",
+      "capacity": "institution",
+      "organization": "Ministr zdraví",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "ministr-zdravi-economic-2026",
+      "source": "https://radiozurnal.rozhlas.cz/bulankova-zruseni-spotrebniho-kose-je-hazard-se-zdravim-deti-o-skolnich-obedech-9656191",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/bulankova-zruseni-spotrebniho-kose-je-hazard-se-zdravim-deti-o-skolnich-obedech-9656191",
+      "quote": "Ve chvíli, kdy bude rozhodovat cena a jeho dodržování bude dobrovolné, půjde to všechno stranou.",
+      "reason": "Bulánková za think tank hájí závazný standard i proti rozhodování jen podle ceny. Použije se institucionální ekonomické skóre +1 z doloženého návrhu daně na slazené nápoje.",
+      "author": "Martina Bulánková v rozhovoru Vladimíra Kroce (Radiožurnál)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "554cc15",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/rapi/view/episode/c0353f90-624b-3a20-8cda-55faaacb05c2",
+      "date": "2026-11-12",
+      "person": "Martina Bulánková",
+      "subject": "martina-bulankova",
+      "capacity": "institution",
+      "organization": "Ministr zdraví",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/bulankova-zruseni-spotrebniho-kose-je-hazard-se-zdravim-deti-o-skolnich-obedech-9656191",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/bulankova-zruseni-spotrebniho-kose-je-hazard-se-zdravim-deti-o-skolnich-obedech-9656191",
+      "quote": "Aktuálně je to jediné měřítko, které má možnost posoudit kvalitu školního stravování.",
+      "reason": "Příspěvek hájí výživový standard ve školním stravování. Neřeší změnu rovných práv, osobních svobod ani pravidel soukromého života, proto se vyjímá z kulturního průměru i jmenovatele pokrytí.",
+      "author": "Martina Bulánková v rozhovoru Vladimíra Kroce (Radiožurnál)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "554cc15",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1",
+      "date": "2026-11-18",
+      "person": "Josef Hendrych",
+      "subject": "josef-hendrych",
+      "capacity": "institution",
+      "organization": "Spolek pro efektivní železnici",
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1-9657252",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1-9657252",
+      "quote": "Kde je potřeba zabezpečovat české železnice systémem ETCS?",
+      "reason": "Anotace obsahuje technickou otázku k rozsahu zabezpečení. Nedokládá návrh změnit celkové veřejné výdaje, daně nebo přerozdělování, proto se příspěvek vyjímá z ekonomického průměru i jmenovatele pokrytí.",
+      "author": "Věra Štechrová (Radiožurnál)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "554cc15",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1",
+      "date": "2026-11-18",
+      "person": "Josef Hendrych",
+      "subject": "josef-hendrych",
+      "capacity": "institution",
+      "organization": "Spolek pro efektivní železnici",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1-9657252",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1-9657252",
+      "quote": "Kde je potřeba zabezpečovat české železnice systémem ETCS?",
+      "reason": "Technická otázka k železničnímu zabezpečení neřeší osobní práva, rovnost ani pravidla soukromého života. Příspěvek se vyjímá z kulturního průměru i jmenovatele pokrytí.",
+      "author": "Věra Štechrová (Radiožurnál)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "554cc15",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1",
+      "date": "2026-11-18",
+      "person": "Pavel Macko",
+      "subject": "pavel-macko",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1-9657252",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1-9657252",
+      "quote": "Jak vážné škody napáchaly ukrajinské drony na Kerčském mostě?",
+      "reason": "Otázka se týká rozsahu vojenského poškození, nikoli daní, veřejných výdajů nebo přerozdělování. Příspěvek se vyjímá z ekonomického průměru i jmenovatele pokrytí.",
+      "author": "Věra Štechrová (Radiožurnál)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "554cc15",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1",
+      "date": "2026-11-18",
+      "person": "Pavel Macko",
+      "subject": "pavel-macko",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1-9657252",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1-9657252",
+      "quote": "Jak vážné škody napáchaly ukrajinské drony na Kerčském mostě?",
+      "reason": "Vojenské zhodnocení škod neobsahuje návrh změnit osobní práva, rovnost nebo pravidla soukromého života. Příspěvek se vyjímá z kulturního průměru i jmenovatele pokrytí.",
+      "author": "Věra Štechrová (Radiožurnál)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "554cc15",
+      "origin": "automated"
+    }
+  ]
+}
