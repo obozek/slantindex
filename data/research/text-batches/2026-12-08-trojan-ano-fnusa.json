@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-08",
+  "affiliations": [
+    {
+      "guest": "vaclav-trojan",
+      "institution": "fakultni-nemocnice-u-sv-anny-v-brne",
+      "role": "Vedoucí Odboru léčebného konopí",
+      "checked": "2026-12-08",
+      "source": "https://www.fnusa.cz/kontakty/obchodni-usek/",
+      "label": "FNUSA · vedení Odboru léčebného konopí"
+    }
+  ],
+  "institutions": [
+    {
+      "id": "fakultni-nemocnice-u-sv-anny-v-brne",
+      "name": "Fakultní nemocnice u sv. Anny v Brně",
+      "kind": "Státní fakultní nemocnice",
+      "description": "Brněnská fakultní nemocnice poskytuje zdravotní péči a provozuje specializovaná výzkumná pracoviště včetně Odboru léčebného konopí.",
+      "about": "https://www.fnusa.cz/o-nas/",
+      "finding": "Nemocnice v dubnu 2025 ohlásila, že přebytky z vlastní pěstírny začne dodávat do dalších lékáren. Václav Trojan v nemocnici vede Odbor léčebného konopí. V Kulatém stole 7. prosince 2026 jej ČRo uvedl za ANO.",
+      "publication": "https://www.fnusa.cz/lecebne-konopi-z-nasi-pestirny-miri-do-dalsich-lekaren/",
+      "example": {
+        "date": "2023-09-27",
+        "show": "Zprávy z jižní Moravy (ČRo Brno)",
+        "topic": "Historický doklad činnosti nemocnice · první sklizeň léčebného konopí",
+        "url": "https://brno.rozhlas.cz/prvni-uroda-ve-fakultni-nemocnici-u-svate-anny-v-brne-sklizi-konopi-pro-lecebne-9081461"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2025-12-31",
+          "reason": "Účetní údaje k závěru roku 2025 popisují hospodaření nemocnice včetně nákladů na léky. Neobsahují návrh na změnu celkové daňové zátěže nebo přerozdělování.",
+          "document": "FNUSA · výroční zpráva 2025, členění nákladů",
+          "url": "https://www.fnusa.cz/wp-content/uploads/2026/05/FNUSA-vyrocni-zprava-2025.pdf#page=76"
+        },
+        {
+          "axis": "cultural",
+          "date": "2025-04-16",
+          "reason": "Nemocnice oznámila dodávky do dalších lékáren v rámci stávajících pravidel výdeje na předpis. Podklad dokládá krok v distribuci. Neobsahuje legislativní návrh nemocnice na změnu práv pacientů.",
+          "document": "FNUSA · Léčebné konopí z naší pěstírny míří do dalších lékáren",
+          "url": "https://www.fnusa.cz/lecebne-konopi-z-nasi-pestirny-miri-do-dalsich-lekaren/"
+        }
+      ],
+      "logoRules": "https://www.fnusa.cz/o-nas/media-a-marketing/"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "vaclav-trojan-economic-insufficient-2026-12",
+      "subject": "vaclav-trojan",
+      "organization": null,
+      "axis": "economic",
+      "score": null,
+      "since": "2026-12-01",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "acd7c06",
+      "reviewedAt": "2026-12-08",
+      "reason": "Trojan ve Sněmovně popsal novou spotřební daň a zvýšení DPH na kratom jako zpravodaj vládního návrhu. V této roli nevyjádřil vlastní návrh na změnu celkového zdanění nebo přerozdělování.",
+      "counterevidence": "V prosincovém čísle brněnského Metropolitanu požaduje průhledné městské investice a podporu výzkumu. Tyto komunální priority nedokládají osobní postoj k celkové daňové zátěži.",
+      "evidence": {
+        "author": "Václav Trojan, stenografický zápis Poslanecké sněmovny",
+        "date": "2026-12-01",
+        "locator": "37. schůze, část 294, zpravodajská zpráva k tisku 321",
+        "quote": "Dalším opatřením je zavedení spotřební daně na kratom a jeho výrobky.",
+        "url": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037294.htm"
+      },
+      "evidenceHash": "95b7bd895910a0f7feb695f311cc325471e9aedeefe8e8752e8e26ae40970fa8"
+    },
+    {
+      "id": "vaclav-trojan-cultural-insufficient-2026-12",
+      "subject": "vaclav-trojan",
+      "organization": null,
+      "axis": "cultural",
+      "score": null,
+      "since": "2026-12-01",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "acd7c06",
+      "reviewedAt": "2026-12-08",
+      "reason": "V zářijovém rozhovoru považuje Trojan prodej nízkopotentního léčebného konopí dospělým bez předpisu za možnou cestu. Vyjádření je předběžné. V prosinci ve Sněmovně vysvětloval návrh přísnějších pravidel pro kratom jako zpravodaj. Přesný vlastní návrh k této regulaci není doložený.",
+      "counterevidence": "K nízkopotentnímu konopí současně uvedl, že neví, kdo by v lékárnách volný prodej využil. Sněmovní návrh se týká i jiných látek a jeho popis ve zpravodajské roli neurčuje Trojanův osobní postoj.",
+      "evidence": {
+        "author": "Václav Trojan v rozhovoru Karolíny Neubergerové (CNN Prima NEWS)",
+        "date": "2026-09-13",
+        "locator": "Odpověď na otázku, zda by podpořil volný prodej nízkopotentního konopí",
+        "quote": "Zdá se mi to jako cesta. Samozřejmě se bavíme o prodeji dospělým od 18 let.",
+        "url": "https://cnn.iprima.cz/brnensky-lidr-ano-nechci-sem-prenaset-spory-ze-snemovny-s-ods-i-piraty-vladnout-muzeme-521463"
+      },
+      "evidenceHash": "e02d136291664f5206db00b802ed2f3974a05c0c8688da6f7f60f58bb1b45635"
+    },
+    {
+      "id": "ano-economic-2025",
+      "subject": "ano",
+      "organization": "ANO",
+      "axis": "economic",
+      "score": -1,
+      "since": "2025-09-04",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 3,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "acd7c06",
+      "reviewedAt": "2026-12-08",
+      "reason": "Program slibuje postupné snižování daní, obnovu daňových slev a snížení sazby daně z příjmů firem z 21 na 19 procent. Jde o omezené snížení celkového zdanění.",
+      "counterevidence": "Hnutí současně navrhuje posílit výběr daní a v listopadu 2026 jeho koaliční partner hájil mimořádnou daň z rafinerií. Jde o jednotlivé příjmové kroky; oficiální program přesto výslovně určuje celkový směr jako snižování daní. Vládní předloha o pojistném vedená ministrem zdravotnictví za ANO samostatně navrhla zvýšit platby za státní pojištěnce. Dokládá vyšší výdaj v jednom systému. Celkový pokles daní slíbený v programu tím není přehodnocen. Ministryně financí za ANO ve Sněmovně představila novou spotřební daň a vyšší DPH pro kratom. Odhadla dodatečný výnos na 0,5 miliardy korun v prvním roce. Jde o výnos jedné vládní předlohy.",
+      "evidence": {
+        "author": "Hnutí ANO",
+        "date": "2025-09-04",
+        "locator": "Volební program 2025, s. 4, Finance a hospodaření státu — Snížíme daně",
+        "quote": "Místo zvyšování daní je budeme postupně snižovat, jako jsme to dělali vždy.",
+        "url": "https://www.anobudelip.cz/file/edee/ke-stazeni/volebni-program-2025.pdf#page=4"
+      },
+      "evidenceHash": "32f1935b7ce849ea8e20545faa2e179ce012585153d242308fa0a3466ab4e899",
+      "previousRevision": 2,
+      "correctionReason": "Doplněn sněmovní doklad k návrhu na zvýšení zdanění kratomu. Ekonomický posudek vychází z celkového směru popsaného ve volebním programu.",
+      "correctionSource": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037294.htm"
+    },
+    {
+      "id": "ano-cultural-2025",
+      "subject": "ano",
+      "organization": "ANO",
+      "axis": "cultural",
+      "score": 1,
+      "since": "2025-09-04",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 2,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "acd7c06",
+      "reviewedAt": "2026-12-08",
+      "reason": "ANO chce rodičům dětí do tří let přidat dohodnutý režim kombinující péči a práci. Bez dohody se zaměstnavatelem by zůstala klasická rodičovská dovolená. Program rozšiřuje volbu v jedné oblasti, proto odpovídá hodnotě +1. Podkladem je navržená volba způsobu péče, nikoli výše příspěvku.",
+      "counterevidence": "Vláda převzala rodičovský režim do prohlášení z 5. ledna 2026. Totéž prohlášení upřednostňuje manželství v demografických opatřeních, konkrétní omezení práva v této pasáži neuvádí. Jde o výrok koaliční vlády. Návrh ANO sám nedokládá širší rozšíření práv ve více oblastech. ANO ve zprávě z jednání vlády zveřejnilo návrh zvýšit věk pro nákup kratomu na 21 let a zakázat internetový prodej. Jde o omezení volby v oblasti návykových látek. Dosavadní posudek popisuje doloženou změnu rodičovské péče v jiné oblasti.",
+      "evidence": {
+        "author": "Hnutí ANO",
+        "date": "2025-09-04",
+        "url": "https://www.anobudelip.cz/file/edee/ke-stazeni/volebni-program-2025.pdf#page=10",
+        "locator": "Volební program 2025, s. 10, Rodičovská 400 000 Kč a větší flexibilita při péči o děti",
+        "quote": "možnost volby mezi klasickou rodičovskou dovolenou a „rodičovským režimem“"
+      },
+      "evidenceHash": "6d9cfb64ad61d663708ace16c5c50e4b6ade4563c40490e2dbf5551b84b4f191",
+      "previousRevision": 1,
+      "correctionReason": "Doplněn návrh zpřísnit prodej kratomu, který ANO zveřejnilo s výsledky jednání vlády. Návrh k rodičovské péči zůstává samostatně doložený.",
+      "correctionSource": "https://www.anobudelip.cz/cs/vlada/vysledky-jednani/navrhujeme-zasadne-zprisnit-pravidla-pro-prodej-kratomu"
+    }
+  ]
+}

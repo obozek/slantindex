@@ -17,6 +17,7 @@ from slantindex.release import ROOT, build, json_value
 from slantindex.reviewed_contributions import current_assessments, reviewed_window
 from slantindex.schedule import source_url
 from slantindex.schedule_evidence import write_evidence
+from slantindex.text_batches import text_batches
 
 
 LAST = date(2026, 11, 27)
@@ -543,6 +544,29 @@ class PublicVerificationTests(unittest.TestCase):
         self.assertEqual(correction["toAssessment"], claim["assessment"])
         self.assertEqual(correction["source"], position["evidence"]["url"])
         self.assertNotEqual(correction["source"], claim["source"])
+        self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
+
+    def test_trojan_profile_keeps_workplace_and_unscored_positions_out_of_broadcast_credit(self):
+        data = edition("observed", end=date(2026, 12, 7))
+        bundle = data["textReviews"]
+        rows = [row for row in bundle["decisions"] if row.get("subject") == "vaclav-trojan"]
+        self.assertCountEqual([(row["axis"], row["organization"], row["assessment"]) for row in rows],
+                              [("economic", "ANO", None), ("cultural", "ANO", "ano-cultural-2025")])
+        profiles = current_assessments([review for batch in text_batches(ROOT / "data/research")
+                                        for review in batch.get("assessments", ())
+                                        if review["subject"] == "vaclav-trojan"])
+        for axis in ("economic", "cultural"):
+            key = f"vaclav-trojan-{axis}-insufficient-2026-12"
+            self.assertNotIn(key, bundle["assessments"])
+            review = profiles[key]
+            self.assertEqual((review["subject"], review["organization"], review["status"], review["score"]),
+                             ("vaclav-trojan", None, "insufficient", None))
+        for axis, score, revision in (("economic", -1, 3), ("cultural", 1, 2)):
+            review = bundle["assessments"][f"ano-{axis}-2025"]
+            self.assertEqual((review["subject"], review["score"], review["revision"]), ("ano", score, revision))
+            self.assertEqual(review["corrections"][-1]["from"]["score"], score)
+        episode = next(row for row in data["broadcasts"] if row.get("creditSource", "").endswith("-9661670"))
+        self.assertNotIn("Fakultní nemocnice u sv. Anny v Brně", episode["organizations"])
         self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
 
     def test_noon_news_keeps_institutional_profile_scores_outside_excluded_contributions(self):
