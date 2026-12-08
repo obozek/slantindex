@@ -46,7 +46,7 @@ const clock = new Intl.DateTimeFormat("cs-CZ", {timeZone: "Europe/Prague", hour:
       <GuestLinks source={appearance.url}/>
       {appearance.programmeCandidates.length > 0 && <div class="programme-candidates">
         <p>Možné bloky podle programu ČRo. Anotace sama nepotvrzuje účast v konkrétním bloku.</p>
-        <ul>{appearance.programmeCandidates.map(candidate => <li><time datetime={candidate.start}>{clock.format(new Date(candidate.start))}</time> · <q>{candidate.quote}</q></li>)}</ul>
+        <ul>{appearance.programmeCandidates.map(candidate => <li><a href={"#program-" + candidate.id}><time datetime={candidate.start}>{clock.format(new Date(candidate.start))}</time></a> · <q>{candidate.quote}</q></li>)}</ul>
       </div>}
     </li>)}</ul>
   </section>}
@@ -54,7 +54,7 @@ const clock = new Intl.DateTimeFormat("cs-CZ", {timeZone: "Europe/Prague", hour:
     <div class="tablebox"><table><thead><tr><th>Začátek</th><th>Název podle programu</th>{showRecordings && <th>Doložené vydání</th>}</tr></thead>
       <tbody>{packet.entries.map(slot => {
         const presenter = presenters.get(slot.id);
-        return <tr><th scope="row"><time datetime={slot.start}>{pragueDay(slot.start) === day.date
+        return <tr id={"program-" + slot.id}><th scope="row"><time datetime={slot.start}>{pragueDay(slot.start) === day.date
         ? clock.format(new Date(slot.start)) : timeText(slot.start)}</time></th>
         <td>{slot.title}{slot.repeat && <small> · repríza</small>}
           {presenter && <small class="programme-presenter">Podle programu moderuje <a href={presenter.source}>{presenter.name}</a></small>}</td>

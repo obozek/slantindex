@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-08",
+  "programmePresenters": [
+    {
+      "date": "2026-12-07",
+      "show": "Odpolední Plus",
+      "name": "Lenka Vahalová",
+      "quote": "Moderuje Lenka Vahalová.",
+      "slotIds": [
+        21441296,
+        21441302,
+        21441308
+      ]
+    }
+  ],
+  "credits": {
+    "https://www.mujrozhlas.cz/veda-plus/nasa-dnes-predstavi-prvni-snimky-z-noveho-kosmickeho-dalekohledu": {
+      "presenter": "Lenka Vahalová",
+      "presenterSource": "https://www.mujrozhlas.cz/veda-plus/nasa-dnes-predstavi-prvni-snimky-z-noveho-kosmickeho-dalekohledu",
+      "guestNamesUnverified": true
+    }
+  }
+}

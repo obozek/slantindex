@@ -259,6 +259,32 @@ class PublicVerificationTests(unittest.TestCase):
                                     for row in decisions))
         self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
 
+    def test_december_seventh_reuses_credits_only_for_documented_editions(self):
+        day = "2026-12-07"
+        data = edition("observed", end=date.fromisoformat(day))
+        by_slot = {slot["id"]: (episode, slot) for episode in data["broadcasts"] for slot in episode["slots"]}
+        for repeated, original, total_guests in (
+            (21441233, 21441100, 1),
+            (21441239, 21441175, 1),
+            (21441241, 21441083, 2),
+            (21441245, 21441087, None),
+        ):
+            with self.subTest(repeated=repeated):
+                episode, repeat = by_slot[repeated]
+                self.assertIs(episode, by_slot[original][0])
+                self.assertTrue(repeat["repeat"])
+                self.assertEqual(episode.get("listedGuestCount"), total_guests)
+
+        science, scheduled = by_slot[21441293]
+        self.assertFalse(scheduled["repeat"])
+        self.assertNotIn("listedGuestCount", science)
+        self.assertEqual(science["organizations"], [])
+        credits = data["programmePresenters"][day]
+        self.assertEqual([(item["slotId"], item["name"]) for item in credits],
+                         [(slot_id, "Lenka Vahalová") for slot_id in (21441296, 21441302, 21441308)])
+        self.assertTrue(all(item["slotId"] not in by_slot for item in credits))
+        self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
+
     def test_prachy_uses_an_unscored_personal_review_and_edition_specific_exclusions(self):
         data = edition("observed", end=date(2026, 12, 5))
         bundle = data["textReviews"]

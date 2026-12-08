@@ -16,6 +16,7 @@ interface EditionCredits {
   commentaryAuthors?: {name: string; source: string}[];
   stationContributors?: {name: string; source: string; profileId?: string}[];
   reportContributors?: boolean;
+  guestNamesUnverified?: boolean;
   documentaryParticipants?: boolean;
   bookAuthor?: string;
   dramaturgy?: string;
@@ -73,6 +74,7 @@ if (presentedAndPrepared) {
   {index > 0 && " · "}<a href={href}>{guest.name}</a>
   {institution && <> ({affiliationRole ? affiliationRole.toLocaleLowerCase("cs") + " · " : workplace && "pracoviště: "}<a href={"/instituce/" + institution.id + "/"}>{institution.name}</a>)</>}
 </>; })}{additionalGuests.map(role => <> · {role}</>)}</p>}
+{roles?.guestNamesUnverified && credits.length === 0 && <p>Jména hostů v popisu vydání chybí.</p>}
 {roles && (presenter || roles.textBy || roles.textAndProduction || roles.editor || roles.archivalVoice || roles.interviewer || preparedBy || roles.bookAuthor || roles.dramaturgy || roles.director || roles.cast || !!roles.byline?.length || roles.studentCoParticipant || roles.simulcast || roles.originalBroadcast) && <p><small>
   {presenter && <>{presenterCredit}{presenterSource ? <a href={presenterSource}>{presenter}</a> : presenter}. </>}
   {roles.interviewer && <>{interviewerSigned ? "Rozhovor a autorství článku ČRo · " : "Rozhovor vede "}{interviewerSource ? <a href={interviewerSource}>{roles.interviewer}</a> : roles.interviewer}. </>}
