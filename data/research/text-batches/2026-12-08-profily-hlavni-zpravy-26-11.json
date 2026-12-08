@@ -1,0 +1,419 @@
+{
+  "date": "2026-12-08",
+  "guestProfiles": [
+    {
+      "id": "petra-sykorova",
+      "name": "Petra Sýkorová",
+      "description": "Meteoroložka Českého hydrometeorologického ústavu. V listopadových Hlavních zprávách patřila k hostům části o sněžení a provozu na silnicích.",
+      "appearances": [
+        {
+          "date": "2026-11-26",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Sněžení a podmínky na českých silnicích",
+          "url": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v",
+          "roleNote": "ČRo uvádí ČHMÚ jako její profesní působiště. Na textové kartě je uvedena jako host Tomáše Pancíře.",
+          "professionalSource": {
+            "label": "ČHMÚ · výrok meteoroložky Centrálního předpovědního pracoviště",
+            "url": "https://www.chmi.cz/files/portal/docs/tiskove_zpravy/2022/TZ_8.11.2022.pdf#page=3"
+          },
+          "institution": "cesky-hydrometeorologicky-ustav",
+          "affiliationRole": "Meteoroložka ČHMÚ",
+          "workplace": "Český hydrometeorologický ústav",
+          "economic": "Doloženým tématem je dopad sněžení na sjízdnost. Anotace se v této části nezabývá daněmi, výdaji ani přerozdělováním.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř, anotace vydání (ČRo)",
+            "date": "2026-11-26",
+            "url": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312",
+            "quote": "Jak vážně komplikuje sněžení provoz na tuzemských dálnicích",
+            "locator": "První téma v anotaci a seznam hostů"
+          },
+          "cultural": "Doložená část popisuje počasí a stav silnic. Téma se netýká osobních práv nebo závazných společenských pravidel.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř, anotace vydání (ČRo)",
+            "date": "2026-11-26",
+            "url": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312",
+            "quote": "Jak vážně komplikuje sněžení provoz na tuzemských dálnicích",
+            "locator": "První téma v anotaci a seznam hostů"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "V textové kartě je ověřená profesní role. Portrét s doloženým oprávněním k užití zatím chybí."
+      }
+    },
+    {
+      "id": "jan-rydl",
+      "name": "Jan Rýdl",
+      "description": "Tiskový mluvčí Ředitelství silnic a dálnic. Informuje o stavbách, opravách a provozu na komunikacích ve správě podniku.",
+      "appearances": [
+        {
+          "date": "2026-11-26",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Sjízdnost dálnic a silnic I. třídy při sněžení",
+          "url": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v",
+          "roleNote": "ČRo jej v části o sjízdnosti uvádí jako mluvčího Ředitelství silnic a dálnic.",
+          "professionalSource": {
+            "label": "ŘSD · tisková zpráva s vyjádřením mluvčího",
+            "url": "https://kraje.rsd.cz/stredocesky/blog/2026/10/30/na-novem-useku-d7-u-slaneho-a-kutrovic-prevedeme-provoz-na-novou-polovinu/"
+          },
+          "institution": "reditelstvi-silnic-a-dalnic",
+          "affiliationRole": "Tiskový mluvčí",
+          "economic": "Tématem příspěvku je aktuální sjízdnost silnic a dálnic při sněžení. V anotaci chybí rozpočtový nebo daňový spor v této části pořadu.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř, anotace vydání (ČRo)",
+            "date": "2026-11-26",
+            "url": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312",
+            "quote": "Jak vážně komplikuje sněžení provoz na tuzemských dálnicích",
+            "locator": "První téma v anotaci a seznam hostů"
+          },
+          "cultural": "Technická informace o provozu v zimních podmínkách je mimo rozsah kulturní osy. Rozhodnutí se vztahuje na tento příspěvek.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř, anotace vydání (ČRo)",
+            "date": "2026-11-26",
+            "url": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312",
+            "quote": "Jak vážně komplikuje sněžení provoz na tuzemských dálnicích",
+            "locator": "První téma v anotaci a seznam hostů"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "ČRo u portrétu uvádí kredit Profimedia. Oprávnění k převzetí snímku zatím chybí.",
+        "label": "Portrét na iROZHLASu",
+        "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/reditelstvi-silnic-a-dalnic-tiskovy-mluvci_2311282325_elev"
+      }
+    },
+    {
+      "id": "filip-rozanek",
+      "name": "Filip Rožánek",
+      "description": "Novinář a mediální analytik. Věnuje se televiznímu a rozhlasovému trhu, médiím veřejné služby a mediálnímu právu.",
+      "appearances": [
+        {
+          "date": "2026-11-26",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Veřejné slyšení ke změně financování České televize a Českého rozhlasu",
+          "url": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v",
+          "roleNote": "ČRo jej v tomto vydání uvádí jako mediálního analytika. O stanoviscích účastníků slyšení informuje v roli experta.",
+          "professionalSource": {
+            "label": "Profesní profil Filipa Rožánka",
+            "url": "https://www.rozanek.cz/o-mne/"
+          },
+          "economic": "Příspěvek se týká způsobu financování veřejnoprávních médií. V textovém rozhovoru téhož dne s Tomášem Pancířem Rožánek shrnuje stav projednávání. Vlastní návrh na celkovou změnu daní nebo výdajů z něj nelze doložit.",
+          "economicEvidence": {
+            "author": "Filip Rožánek v rozhovoru Tomáše Pancíře",
+            "date": "2026-11-26",
+            "url": "https://www.irozhlas.cz/zpravy-domov/premier-avizoval-zmeny-navrhu-na-slyseni-o-financovani-ct-a-rozhlasu-o-nich-ale_2611262233_zfr",
+            "quote": "Stále nevíme, jaký ten model bude.",
+            "locator": "Odpověď k výslednému modelu financování"
+          },
+          "cultural": "Rozhovor se dotýká právních pojistek nezávislosti médií. Rožánek v textu popisuje požadavek České televize. Podklad pro vlastní postoj analytika k těmto pojistkám chybí.",
+          "culturalEvidence": {
+            "author": "Filip Rožánek v rozhovoru Tomáše Pancíře",
+            "date": "2026-11-26",
+            "url": "https://www.irozhlas.cz/zpravy-domov/premier-avizoval-zmeny-navrhu-na-slyseni-o-financovani-ct-a-rozhlasu-o-nich-ale_2611262233_zfr",
+            "quote": "Milan Fridrich mluvil o pojistkách",
+            "locator": "Odpověď k vystoupení Milana Fridricha"
+          }
+        }
+      ]
+    },
+    {
+      "id": "stepan-filipek",
+      "name": "Štěpán Filípek",
+      "description": "Hlavní reportér Deníku Sport. Píše komentáře a rozhovory o fotbale a dlouhodobě sleduje fotbalové prostředí.",
+      "appearances": [
+        {
+          "date": "2026-11-26",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Rozsudek odvolacího soudu v kauze Romana Berbra",
+          "url": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v",
+          "roleNote": "ČRo označuje Filípka jako hlavního reportéra Deníku Sport. Předmětem jeho odborného komentáře je soudní kauza; Berbr je v anotaci uveden jako její aktér.",
+          "professionalSource": {
+            "label": "iSport · autorský profil a funkce",
+            "url": "https://isport.blesk.cz/writerprofile/71/stepan-filipek"
+          },
+          "institution": "denik-sport",
+          "affiliationRole": "Hlavní reportér",
+          "workplace": "Deník Sport",
+          "economic": "Anotace vymezuje příspěvek jako rozbor rozhodnutí v konkrétní fotbalové kauze. Takto doložené téma je mimo oblast daní, veřejných výdajů a přerozdělování.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř, anotace vydání (ČRo)",
+            "date": "2026-11-26",
+            "url": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312",
+            "quote": "v souvislosti s fotbalovou korupční kauzou",
+            "locator": "Třetí téma v anotaci a seznam hostů"
+          },
+          "cultural": "Doložený příspěvek vysvětluje výsledek odvolání v jedné kauze. Jde o výklad rozhodnutí, podle anotace bez debaty o změně osobních práv nebo pravidel.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř, anotace vydání (ČRo)",
+            "date": "2026-11-26",
+            "url": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312",
+            "quote": "v souvislosti s fotbalovou korupční kauzou",
+            "locator": "Třetí téma v anotaci a seznam hostů"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Autorský profil obsahuje označený portrét. Podmínky jeho převzetí zatím nejsou doložené.",
+        "label": "Portrét v iSportu",
+        "url": "https://isport.blesk.cz/writerprofile/71/stepan-filipek"
+      }
+    }
+  ],
+  "institutions": [
+    {
+      "id": "reditelstvi-silnic-a-dalnic",
+      "name": "Ředitelství silnic a dálnic",
+      "kind": "Státní podnik",
+      "description": "Státní podnik spravuje dálnice a silnice I. třídy. Zajišťuje jejich výstavbu, opravy a údržbu.",
+      "about": "https://kraje.rsd.cz/",
+      "publication": "https://kraje.rsd.cz/jihomoravsky/sezona-zimni-udrzby-oficialne-zacala-v-jihomoravskem-kraji-jsme-na-zimu-pripraveni/",
+      "finding": "V listopadu 2026 ŘSD popsalo připravenou techniku, zásoby posypu a rozsah zimní údržby na jihu Moravy.",
+      "example": {
+        "date": "2026-11-26",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Sjízdnost silnic při sněžení · mluvčí Jan Rýdl",
+        "url": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-02",
+          "document": "ŘSD · informace k zimní údržbě v Jihomoravském kraji",
+          "url": "https://kraje.rsd.cz/jihomoravsky/sezona-zimni-udrzby-oficialne-zacala-v-jihomoravskem-kraji-jsme-na-zimu-pripraveni/",
+          "reason": "Provozní plán popisuje nasazení techniky a zajištění údržby. Podklad ke skóre k celkovým daním nebo výdajům chybí."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-02",
+          "document": "ŘSD · informace k zimní údržbě v Jihomoravském kraji",
+          "url": "https://kraje.rsd.cz/jihomoravsky/sezona-zimni-udrzby-oficialne-zacala-v-jihomoravskem-kraji-jsme-na-zimu-pripraveni/",
+          "reason": "Podnik popisuje lhůty zmírnění závad a organizaci pohotovosti. Podklad pro vlastní návrh na změnu osobních práv chybí."
+        }
+      ]
+    },
+    {
+      "id": "denik-sport",
+      "name": "Deník Sport",
+      "kind": "Sportovní deník",
+      "description": "Český sportovní deník vydavatelství Czech News Center. Publikuje zprávy, rozhovory a komentáře o sportu.",
+      "about": "https://www.cncenter.cz/nase-znacky",
+      "publication": "https://isport.blesk.cz/writerprofile/71/stepan-filipek",
+      "finding": "Sport uvedl Štěpána Filípka jako hlavního reportéra se zkušeností s pokrýváním fotbalových kauz. Rozhlas jej představil v této profesní roli.",
+      "example": {
+        "date": "2026-11-26",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Rozsudek v kauze Romana Berbra · hlavní reportér Štěpán Filípek",
+        "url": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-26",
+          "document": "ČRo · téma a role hosta v anotaci pořadu",
+          "url": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312",
+          "reason": "Komentář k výsledku jedné soudní kauzy nedokládá vlastní návrh deníku k daním, výdajům nebo přerozdělování."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-26",
+          "document": "ČRo · téma a role hosta v anotaci pořadu",
+          "url": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312",
+          "reason": "Reportér vysvětluje konkrétní rozhodnutí soudu. Z tohoto působení nelze doložit redakční stanovisko ke změně práv."
+        }
+      ]
+    }
+  ],
+  "images": {
+    "filip-rozanek": {
+      "source": "https://www.rozanek.cz/tiskove-materialy/",
+      "credit": "David Nogol",
+      "license": "Svolení k užití v textech o Filipu Rožánkovi",
+      "alt": "Portrét Filipa Rožánka na tmavém pozadí",
+      "image": "/profily/filip-rozanek.webp",
+      "original": true
+    }
+  },
+  "credits": {
+    "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312": {
+      "presenter": "Tomáš Pancíř",
+      "presenterSource": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312",
+      "byline": [
+        "Tomáš Pancíř"
+      ],
+      "bylineSource": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312",
+      "guests": [
+        "Petra Sýkorová",
+        "Jan Rýdl",
+        "Filip Rožánek",
+        "Štěpán Filípek"
+      ],
+      "creditSource": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312"
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v",
+      "date": "2026-11-26",
+      "person": "Petra Sýkorová",
+      "subject": "petra-sykorova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312",
+      "quote": "Jak vážně komplikuje sněžení provoz na tuzemských dálnicích",
+      "reason": "Doloženým tématem je dopad sněžení na sjízdnost. Anotace se v této části nezabývá daněmi, výdaji ani přerozdělováním.",
+      "author": "Tomáš Pancíř, anotace vydání (ČRo)",
+      "revision": 1,
+      "origin": "automated",
+      "ruleVersion": "d2d4f56",
+      "reviewedAt": "2026-12-08"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v",
+      "date": "2026-11-26",
+      "person": "Petra Sýkorová",
+      "subject": "petra-sykorova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312",
+      "quote": "Jak vážně komplikuje sněžení provoz na tuzemských dálnicích",
+      "reason": "Doložená část popisuje počasí a stav silnic. Téma se netýká osobních práv nebo závazných společenských pravidel.",
+      "author": "Tomáš Pancíř, anotace vydání (ČRo)",
+      "revision": 1,
+      "origin": "automated",
+      "ruleVersion": "d2d4f56",
+      "reviewedAt": "2026-12-08"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v",
+      "date": "2026-11-26",
+      "person": "Jan Rýdl",
+      "subject": "reditelstvi-silnic-a-dalnic",
+      "capacity": "institution",
+      "organization": "Ředitelství silnic a dálnic",
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312",
+      "quote": "Jak vážně komplikuje sněžení provoz na tuzemských dálnicích",
+      "reason": "Tématem příspěvku je aktuální sjízdnost silnic a dálnic při sněžení. V anotaci chybí rozpočtový nebo daňový spor v této části pořadu.",
+      "author": "Tomáš Pancíř, anotace vydání (ČRo)",
+      "revision": 1,
+      "origin": "automated",
+      "ruleVersion": "d2d4f56",
+      "reviewedAt": "2026-12-08"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v",
+      "date": "2026-11-26",
+      "person": "Jan Rýdl",
+      "subject": "reditelstvi-silnic-a-dalnic",
+      "capacity": "institution",
+      "organization": "Ředitelství silnic a dálnic",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312",
+      "quote": "Jak vážně komplikuje sněžení provoz na tuzemských dálnicích",
+      "reason": "Technická informace o provozu v zimních podmínkách je mimo rozsah kulturní osy. Rozhodnutí se vztahuje na tento příspěvek.",
+      "author": "Tomáš Pancíř, anotace vydání (ČRo)",
+      "revision": 1,
+      "origin": "automated",
+      "ruleVersion": "d2d4f56",
+      "reviewedAt": "2026-12-08"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v",
+      "date": "2026-11-26",
+      "person": "Filip Rožánek",
+      "subject": "filip-rozanek",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/premier-avizoval-zmeny-navrhu-na-slyseni-o-financovani-ct-a-rozhlasu-o-nich-ale_2611262233_zfr",
+      "quote": "Stále nevíme, jaký ten model bude.",
+      "reason": "Příspěvek se týká způsobu financování veřejnoprávních médií. V textovém rozhovoru téhož dne s Tomášem Pancířem Rožánek shrnuje stav projednávání. Vlastní návrh na celkovou změnu daní nebo výdajů z něj nelze doložit.",
+      "author": "Filip Rožánek v rozhovoru Tomáše Pancíře",
+      "revision": 1,
+      "origin": "automated",
+      "ruleVersion": "d2d4f56",
+      "reviewedAt": "2026-12-08"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v",
+      "date": "2026-11-26",
+      "person": "Filip Rožánek",
+      "subject": "filip-rozanek",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/premier-avizoval-zmeny-navrhu-na-slyseni-o-financovani-ct-a-rozhlasu-o-nich-ale_2611262233_zfr",
+      "quote": "Milan Fridrich mluvil o pojistkách",
+      "reason": "Rozhovor se dotýká právních pojistek nezávislosti médií. Rožánek v textu popisuje požadavek České televize. Podklad pro vlastní postoj analytika k těmto pojistkám chybí.",
+      "author": "Filip Rožánek v rozhovoru Tomáše Pancíře",
+      "revision": 1,
+      "origin": "automated",
+      "ruleVersion": "d2d4f56",
+      "reviewedAt": "2026-12-08"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v",
+      "date": "2026-11-26",
+      "person": "Štěpán Filípek",
+      "subject": "stepan-filipek",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312",
+      "quote": "v souvislosti s fotbalovou korupční kauzou",
+      "reason": "Anotace vymezuje příspěvek jako rozbor rozhodnutí v konkrétní fotbalové kauze. Takto doložené téma je mimo oblast daní, veřejných výdajů a přerozdělování.",
+      "author": "Tomáš Pancíř, anotace vydání (ČRo)",
+      "revision": 1,
+      "origin": "automated",
+      "ruleVersion": "d2d4f56",
+      "reviewedAt": "2026-12-08"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v",
+      "date": "2026-11-26",
+      "person": "Štěpán Filípek",
+      "subject": "stepan-filipek",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312",
+      "quote": "v souvislosti s fotbalovou korupční kauzou",
+      "reason": "Doložený příspěvek vysvětluje výsledek odvolání v jedné kauze. Jde o výklad rozhodnutí, podle anotace bez debaty o změně osobních práv nebo pravidel.",
+      "author": "Tomáš Pancíř, anotace vydání (ČRo)",
+      "revision": 1,
+      "origin": "automated",
+      "ruleVersion": "d2d4f56",
+      "reviewedAt": "2026-12-08"
+    }
+  ]
+}
