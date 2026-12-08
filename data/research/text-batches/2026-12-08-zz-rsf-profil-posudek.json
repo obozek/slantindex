@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-08",
+  "institutions": [
+    {
+      "id": "reporteri-bez-hranic",
+      "name": "Reportéři bez hranic",
+      "kind": "Mezinárodní nevládní organizace",
+      "description": "Reportéři bez hranic (RSF) jsou mezinárodní nevládní organizace založená v roce 1985. Z pařížského sekretariátu a regionálních kanceláří hájí svobodu tisku, bezpečnost novinářů a právo veřejnosti na spolehlivé informace.",
+      "about": "https://rsf.org/en/team",
+      "finding": "RSF v dubnu 2026 odmítli zrušit české koncesionářské poplatky bez předvídatelné náhrady. Pokud se zdroj financování změní, požadují víceleté financování a posílení jiných pojistek proti politickému vlivu. Tento návrh podporuje kulturní skóre +1 pouze pro instituci a pouze od 8. dubna 2026. U ekonomické osy zdroj popisuje mechanismus, nikoli celkovou změnu daní nebo přerozdělování, takže číselné skóre chybí.",
+      "publication": "https://rsf.org/en/czechia-rsf-condemns-plan-legislative-ambush-against-public-broadcasting",
+      "example": {
+        "date": "2026-11-11",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Nezávislost českých veřejnoprávních médií · Thibaut Bruttin",
+        "url": "https://radiozurnal.rozhlas.cz/stravovaci-vyhlaska-cviceni-pro-bezpecnost-ukrajiny-reporteri-bez-hranic-o-9655952"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-04-08",
+          "document": "RSF · stanovisko k financování českých veřejnoprávních médií",
+          "url": "https://rsf.org/en/czechia-rsf-condemns-plan-legislative-ambush-against-public-broadcasting",
+          "reason": "RSF doporučují stabilní víceleté financování a uvádějí švédskou účelovou daň jako možný model. Podklad ale neurčuje, zda by česká změna zvýšila nebo snížila celkovou daňovou zátěž či přerozdělování. Ekonomický posudek je proto zveřejněn jako nedostatečný, nikoli jako nula."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-04-08",
+          "document": "RSF · stanovisko k nahrazení koncesionářských poplatků",
+          "url": "https://rsf.org/en/czechia-rsf-condemns-plan-legislative-ambush-against-public-broadcasting",
+          "reason": "RSF výslovně žádají posílit jiné záruky nezávislosti, pokud bude odstraněna dosavadní pojistka, a navrhují víceleté financování a robustní ochranu před politickým vlivem. Jde o rozšíření ochrany svobodné žurnalistiky a práva na informace v jedné oblasti, proto +1; nejde o široký program práv napříč několika oblastmi, takže ne +2."
+        }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "thibaut-bruttin",
+      "institution": "reporteri-bez-hranic",
+      "role": "Generální ředitel od července 2024; v této funkci uveden také ve vydání ČRo z 11. listopadu 2026",
+      "checked": "2026-12-08",
+      "source": "https://rsf.org/en/thibaut-bruttin-appointed-director-general-reporters-without-borders",
+      "label": "RSF · jmenování Thibauta Bruttina generálním ředitelem"
+    }
+  ],
+  "images": {
+    "thibaut-bruttin": {
+      "source": "https://commons.wikimedia.org/wiki/File:Thibaut_Bruttin_at_IJF_2026_01.jpg",
+      "credit": "Runawaymo",
+      "license": "CC BY-SA 4.0",
+      "alt": "Thibaut Bruttin na International Journalism Festival v roce 2026"
+    }
+  },
+  "assessments": [
+    {
+      "id": "reporteri-bez-hranic-economic-insufficient-2026",
+      "subject": "reporteri-bez-hranic",
+      "organization": "Reportéři bez hranic",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-04-08",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "8db7de1",
+      "reviewedAt": "2026-12-08",
+      "reason": "RSF doporučují předvídatelné víceleté financování veřejnoprávních médií a uvádějí účelovou daň jako zahraniční model. Nevyčíslují však změnu celkových daní, veřejných výdajů ani přerozdělování v Česku, takže směr ekonomické osy nelze bez domýšlení určit.",
+      "counterevidence": "Stanovisko odmítá nahrazení poplatků přímo kontrolovatelným státním rozpočtem, ale tento odpor sám neříká, zda má být celkové veřejné financování vyšší, nižší, nebo stejné. Nula by proto byla stejně nepodložená jako kladné či záporné skóre.",
+      "evidence": {
+        "author": "Erik Larsson za Reportéry bez hranic",
+        "date": "2026-04-08",
+        "url": "https://rsf.org/en/czechia-rsf-condemns-plan-legislative-ambush-against-public-broadcasting",
+        "quote": "Sweden replaced the licence fee with an earmarked tax in 2019, which is collected and allocated exclusively for public broadcasting.",
+        "locator": "Odstavec s příkladem švédského modelu financování"
+      },
+      "evidenceHash": "563d40c9173038b8b4fd0bd23d7734c0deaa23d3a91f44da0d6283ab0d1360ef"
+    },
+    {
+      "id": "reporteri-bez-hranic-cultural-2026",
+      "subject": "reporteri-bez-hranic",
+      "organization": "Reportéři bez hranic",
+      "axis": "cultural",
+      "score": 1,
+      "since": "2026-04-08",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "8db7de1",
+      "reviewedAt": "2026-12-08",
+      "reason": "RSF požadují při odstranění dosavadní pojistky financování posílit jiné záruky redakční nezávislosti, konkrétně víceleté financování a robustní ochranu před politickým vlivem. Rozšiřují tak ochranu svobodné žurnalistiky a práva na informace v jedné oblasti, což odpovídá +1.",
+      "counterevidence": "Návrh se týká jediné oblasti, nezávislosti veřejnoprávních médií. Nejde o široké rozšíření osobní volby a rovných práv napříč několika oblastmi, takže podklad neodůvodňuje +2. Cílem je současně zabránit oslabení stávající nezávislosti při změně financování.",
+      "evidence": {
+        "author": "Erik Larsson za Reportéry bez hranic",
+        "date": "2026-04-08",
+        "url": "https://rsf.org/en/czechia-rsf-condemns-plan-legislative-ambush-against-public-broadcasting",
+        "quote": "once such a key guarantee of independence is removed, others must be strengthened",
+        "locator": "Odstavec o poučení ze Švédska a pojistkách nezávislosti"
+      },
+      "evidenceHash": "584f1f1d73a2546a7f64e24443c994fa567044fd2e7a99389239f7a0000d5d6c"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://radiozurnal.rozhlas.cz/stravovaci-vyhlaska-cviceni-pro-bezpecnost-ukrajiny-reporteri-bez-hranic-o-9655952",
+      "date": "2026-11-11",
+      "person": "Thibaut Bruttin",
+      "subject": "thibaut-bruttin",
+      "capacity": "institution",
+      "organization": "Reportéři bez hranic",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "reporteri-bez-hranic-economic-insufficient-2026",
+      "source": "https://radiozurnal.rozhlas.cz/stravovaci-vyhlaska-cviceni-pro-bezpecnost-ukrajiny-reporteri-bez-hranic-o-9655952",
+      "scopeSource": "https://radiozurnal.rozhlas.cz/stravovaci-vyhlaska-cviceni-pro-bezpecnost-ukrajiny-reporteri-bez-hranic-o-9655952",
+      "quote": "chystané změny financování veřejnoprávních médií",
+      "reason": "Samostatný příspěvek je ekonomicky relevantní, protože se přímo týká zdroje veřejného financování. Číselný posudek se nepoužije: oficiální stanovisko RSF neurčuje změnu celkové daňové zátěže ani přerozdělování.",
+      "author": "Věra Štechrová, anotace vydání ČRo",
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "8db7de1",
+      "origin": "automated",
+      "revision": 1
+    },
+    {
+      "edition": "https://radiozurnal.rozhlas.cz/stravovaci-vyhlaska-cviceni-pro-bezpecnost-ukrajiny-reporteri-bez-hranic-o-9655952",
+      "date": "2026-11-11",
+      "person": "Thibaut Bruttin",
+      "subject": "thibaut-bruttin",
+      "capacity": "institution",
+      "organization": "Reportéři bez hranic",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "reporteri-bez-hranic-cultural-2026",
+      "source": "https://radiozurnal.rozhlas.cz/stravovaci-vyhlaska-cviceni-pro-bezpecnost-ukrajiny-reporteri-bez-hranic-o-9655952",
+      "scopeSource": "https://rsf.org/en/czechia-rsf-condemns-plan-legislative-ambush-against-public-broadcasting",
+      "quote": "chystané změny financování veřejnoprávních médií",
+      "reason": "RSF prostřednictvím svého generálního ředitele vystupují k nezávislosti veřejnoprávních médií. Platný institucionální posudek +1 se opírá o konkrétní požadavek posílit záruky proti politickému vlivu; nejde o osobní skóre Thibauta Bruttina.",
+      "author": "Věra Štechrová, anotace vydání ČRo",
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "8db7de1",
+      "origin": "automated",
+      "revision": 2,
+      "previousRevision": 1,
+      "correctionSource": "https://rsf.org/en/czechia-rsf-condemns-plan-legislative-ambush-against-public-broadcasting",
+      "correctionReason": "Původní revize správně označila téma za kulturně relevantní, ale neměla dokončený posudek. Oficiální stanovisko nyní dokládá konkrétní požadavek posílit jiné záruky nezávislosti a umožňuje připojit zveřejnitelný institucionální posudek."
+    }
+  ]
+}

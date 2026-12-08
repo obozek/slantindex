@@ -423,7 +423,7 @@
     {
       "id": "thibaut-bruttin",
       "name": "Thibaut Bruttin",
-      "description": "Generální ředitel Reportérů bez hranic (RSF) v době vysílání. Jmenování potvrzuje organizace.",
+      "description": "Francouzský novinář a filmový historik, od července 2024 generální ředitel Reportérů bez hranic (RSF). V organizaci působí od roku 2014; v doloženém vydání vystupoval jako její představitel, nikoli s osobním politickým stanoviskem.",
       "appearances": [
         {
           "date": "2026-11-11",
@@ -431,8 +431,8 @@
           "topic": "Nezávislost českých veřejnoprávních médií",
           "url": "https://radiozurnal.rozhlas.cz/stravovaci-vyhlaska-cviceni-pro-bezpecnost-ukrajiny-reporteri-bez-hranic-o-9655952",
           "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/stravovaci-vyhlaska-cviceni-pro-bezpecnost-ukrajiny-reporteri-bez",
-          "roleNote": "Role při účasti je doložena jmenným seznamem v anotaci ČRo.",
-          "economic": "RSF doloženě požaduje stabilní financování. Z jeho stanovisek nelze určit směr celkové změny daní či přerozdělování.",
+          "roleNote": "Anotace ČRo jmenuje Thibauta Bruttina jako generálního ředitele RSF a téma vymezuje změnami financování veřejnoprávních médií. Vystupoval tedy jako host zastupující RSF; Věra Štechrová byla moderátorkou i autorkou textu, nikoli hostem. V importovaném programu je doložena premiéra, nikoli repríza.",
+          "economic": "Příspěvek je ekonomicky relevantní, protože řeší zdroj financování veřejnoprávních médií. RSF doporučuje stabilní víceleté financování a jako zahraniční příklad uvádí účelovou daň, ale podklady neurčují dopad na celkovou daňovou zátěž ani rozsah přerozdělování. Ekonomický posudek RSF proto zůstává bez čísla.",
           "economicEvidence": {
             "author": "Věra Štechrová, anotace vydání (ČRo)",
             "date": "2026-11-11",
@@ -440,7 +440,7 @@
             "quote": "chystané změny financování veřejnoprávních médií",
             "locator": "Téma příspěvku v anotaci vydání"
           },
-          "cultural": "RSF hájí pojistky nezávislosti redakcí vůči vládě. Citovaný požadavek vyjadřuje pozici organizace, jejímž jménem byl ředitel v pořadu uveden.",
+          "cultural": "RSF požaduje při změně financování posílit jiné záruky nezávislosti, zejména víceleté financování a pojistky proti politickému vlivu. Jde o doloženou institucionální pozici na ochranu svobodné žurnalistiky a práva na informace v jedné oblasti; osobní skóre Thibauta Bruttina se z ní neodvozuje.",
           "culturalEvidence": {
             "author": "Věra Štechrová, anotace vydání (ČRo)",
             "date": "2026-11-11",
@@ -457,7 +457,9 @@
         }
       ],
       "portraitNote": {
-        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+        "text": "Portrét pořídil Runawaymo 17. dubna 2026 na International Journalism Festival v rámci WikiPortraits a zveřejnil jej pod CC BY-SA 4.0.",
+        "url": "https://commons.wikimedia.org/wiki/File:Thibaut_Bruttin_at_IJF_2026_01.jpg",
+        "label": "Wikimedia Commons – zdroj, autor a licence"
       }
     },
     {
