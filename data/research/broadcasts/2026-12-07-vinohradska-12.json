@@ -1,0 +1,29 @@
+[
+  {
+    "show": "Vinohradská 12",
+    "date": "2026-12-07",
+    "topic": "Reportáž Page Not Found o ochraně dětí na internetu",
+    "source": "https://www.mujrozhlas.cz/vinohradska-12/jeden-email-20-minut-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily-dukazy",
+    "creditSource": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd",
+    "guestCredits": [
+      {
+        "name": "Adéla Károlyová",
+        "capacity": "spoluautorka reportáže Page Not Found"
+      },
+      {
+        "name": "Apolena Rychlíková",
+        "capacity": "spoluautorka reportáže Page Not Found"
+      }
+    ],
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21441322,
+        "start": "2026-12-07T19:05:00+01:00",
+        "end": "2026-12-07T19:30:00+01:00",
+        "repeat": true,
+        "programmeQuote": "Ve Vinohradské 12 o tom mluví Adéla Károlyová a Apolena Rychlíková."
+      }
+    ]
+  }
+]

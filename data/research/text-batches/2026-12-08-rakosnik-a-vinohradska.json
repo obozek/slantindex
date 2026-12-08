@@ -1,0 +1,315 @@
+{
+  "date": "2026-12-08",
+  "guestProfiles": [
+    {
+      "id": "jakub-rakosnik",
+      "appearances": [
+        {
+          "date": "2026-12-07",
+          "show": "Jak to bylo doopravdy",
+          "topic": "Vznik Československa a první poválečné roky republiky",
+          "url": "https://plus.rozhlas.cz/bida-hospodarske-problemy-i-zhrubnuti-spolecnosti-nastala-po-vzniku-9661611",
+          "archiveUrl": "https://www.mujrozhlas.cz/jak-bylo-doopravdy/bida-hospodarske-problemy-i-zhrubnuti-spolecnosti-nastala-po-vzniku",
+          "roleNote": "ČRo označuje Rákosníka jako účinkujícího historika a v článku výslovně jako hosta. Podává odborný výklad. Ivana Chmel Denčevová pořad připravila, Michal Bureš jej režíroval a herecké role mají vlastní seznam. Program ČRo Plus uvádí premiéru ve 20:05.",
+          "professionalSource": {
+            "label": "Ústav historie FF UK – pracoviště a odborné zaměření Jakuba Rákosníka",
+            "url": "https://uh.ff.cuni.cz/jakub-rakosnik/"
+          },
+          "institution": "ustav-historie-ff-uk",
+          "workplace": "Ústav historie FF UK, Oddělení moderních dějin",
+          "economic": "Rákosník vysvětluje hospodářské důsledky rozpadu Rakouska-Uherska. Cla a reformy v publikovaném textu patří k dějinám počátku 20. století. Příspěvek je historická analýza bez návrhu pro dnešní daně, veřejné výdaje nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Jakub Rákosník v pořadu Ivany Chmel Denčevové (ČRo Plus)",
+            "date": "2026-12-07",
+            "quote": "Stát byl závislý na exportu",
+            "locator": "Hospodářské problémy i pandemie",
+            "url": "https://plus.rozhlas.cz/bida-hospodarske-problemy-i-zhrubnuti-spolecnosti-nastala-po-vzniku-9661611"
+          },
+          "cultural": "Rákosník popisuje rozdílné zkušenosti národnostních skupin po vzniku republiky. ČRo zasazuje pasáž do výkladu dějin let 1918 až 1920. Nejde o návrh měnit současná práva nebo společenská pravidla.",
+          "culturalEvidence": {
+            "author": "Jakub Rákosník v pořadu Ivany Chmel Denčevové (ČRo Plus)",
+            "date": "2026-12-07",
+            "quote": "Nově vzniklý stát byl multietnický",
+            "locator": "Vzniká republika, ostatní zůstává",
+            "url": "https://plus.rozhlas.cz/bida-hospodarske-problemy-i-zhrubnuti-spolecnosti-nastala-po-vzniku-9661611"
+          }
+        }
+      ],
+      "name": "Jakub Rákosník",
+      "description": "Historik moderních sociálních a hospodářských dějin. Zabývá se dějinami sociálního státu a sociálních teorií. Vede Oddělení moderních dějin Ústavu historie Filozofické fakulty Univerzity Karlovy.",
+      "portraitNote": {
+        "text": "Český rozhlas uvádí na portrétu Věru Luptákovou. Oprávnění k převzetí zatím chybí.",
+        "label": "ČRo – archivní profesní portrét",
+        "url": "https://www.mujrozhlas.cz/hovory/i-nad-dejinami-se-musi-premyslet-domniva-se-historik-rakosnik"
+      }
+    },
+    {
+      "id": "adela-karolyova",
+      "appearances": [
+        {
+          "date": "2026-12-07",
+          "show": "Vinohradská 12",
+          "topic": "Reportáž Page Not Found o ochraně dětí na internetu",
+          "url": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd",
+          "archiveUrl": "https://www.mujrozhlas.cz/vinohradska-12/jeden-email-20-minut-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily-dukazy",
+          "roleNote": "ČRo uvádí obě autorky vlastní reportáže Page Not Found. Spolupracovnice redakce v pořadu mluví o společné investigaci. Matěj Skalický vede rozhovor a Klára Wenkeová připravila textovou verzi. Program ČRo Plus uvádí ve 19:05 reprízu. Původní zveřejnění dokládá mujRozhlas.",
+          "professionalSource": {
+            "label": "Page Not Found – autorský podpis u investigativní série",
+            "url": "https://pagenotfound.cz/clanek/jak-jsme-se-infiltrovaly-dovnitr-pedofilne-predatorskych-siti-i-podcast-filtr"
+          },
+          "otherAffiliation": {
+            "institution": "page-not-found",
+            "role": "Spolupracovnice redakce"
+          },
+          "economic": "ČRo představuje reportáž o ohrožení dětí na internetu a předání důkazů policii. Anotace nepopisuje jednotlivé odpovědi. Zůstává otevřené, zda se příspěvek dotkl veřejných výdajů nebo jiného tématu ekonomické osy.",
+          "economicEvidence": {
+            "author": "Matěj Skalický (iROZHLAS)",
+            "date": "2026-12-07",
+            "quote": "důkazy daly policii",
+            "locator": "Titulek článku",
+            "url": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd"
+          },
+          "cultural": "Anotace potvrzuje téma ochrany dětí. Z jejího znění nelze určit, zda hostka v rozhovoru nad rámec popisu zjištění navrhla změnu existujících pravidel a práv. Zůstává otevřené i to, zda byl součástí tohoto vydání takový návrh redakce.",
+          "culturalEvidence": {
+            "author": "Matěj Skalický (iROZHLAS)",
+            "date": "2026-12-07",
+            "quote": "Ve Vinohradské 12 o tom mluví Adéla Károlyová a Apolena Rychlíková",
+            "locator": "Průvodní text vydání",
+            "url": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd"
+          }
+        }
+      ],
+      "name": "Adéla Károlyová",
+      "description": "Novinářka a externí spolupracovnice Page Not Found. Spolu s Apolenou Rychlíkovou připravila investigativní sérii o ohrožení dětí na internetu.",
+      "portraitNote": {
+        "text": "Portrét s ověřeným oprávněním k převzetí zatím chybí.",
+        "label": "Page Not Found – autorský podpis",
+        "url": "https://pagenotfound.cz/clanek/jak-jsme-se-infiltrovaly-dovnitr-pedofilne-predatorskych-siti-i-podcast-filtr"
+      }
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "apolena-rychlikova",
+      "appearances": [
+        {
+          "date": "2026-12-07",
+          "show": "Vinohradská 12",
+          "topic": "Reportáž Page Not Found o ochraně dětí na internetu",
+          "url": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd",
+          "archiveUrl": "https://www.mujrozhlas.cz/vinohradska-12/jeden-email-20-minut-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily-dukazy",
+          "roleNote": "ČRo uvádí obě autorky vlastní reportáže Page Not Found. Spoluautorka reportáže a šéfredaktorka v pořadu mluví o společné investigaci. Matěj Skalický vede rozhovor a Klára Wenkeová připravila textovou verzi. Program ČRo Plus uvádí ve 19:05 reprízu. Původní zveřejnění dokládá mujRozhlas.",
+          "professionalSource": {
+            "label": "Page Not Found – autorský podpis u investigativní série",
+            "url": "https://pagenotfound.cz/clanek/jak-jsme-se-infiltrovaly-dovnitr-pedofilne-predatorskych-siti-i-podcast-filtr"
+          },
+          "institution": "page-not-found",
+          "workplace": "Page Not Found",
+          "economic": "ČRo představuje reportáž o ohrožení dětí na internetu a předání důkazů policii. Anotace nepopisuje jednotlivé odpovědi. Zůstává otevřené, zda se příspěvek dotkl veřejných výdajů nebo jiného tématu ekonomické osy.",
+          "economicEvidence": {
+            "author": "Matěj Skalický (iROZHLAS)",
+            "date": "2026-12-07",
+            "quote": "důkazy daly policii",
+            "locator": "Titulek článku",
+            "url": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd"
+          },
+          "cultural": "Anotace potvrzuje téma ochrany dětí. Z jejího znění nelze určit, zda hostka v rozhovoru nad rámec popisu zjištění navrhla změnu existujících pravidel a práv. Zůstává otevřené i to, zda byl součástí tohoto vydání takový návrh redakce.",
+          "culturalEvidence": {
+            "author": "Matěj Skalický (iROZHLAS)",
+            "date": "2026-12-07",
+            "quote": "Ve Vinohradské 12 o tom mluví Adéla Károlyová a Apolena Rychlíková",
+            "locator": "Průvodní text vydání",
+            "url": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd"
+          }
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/bida-hospodarske-problemy-i-zhrubnuti-spolecnosti-nastala-po-vzniku-9661611": {
+      "preparedBy": "Ivana Chmel Denčevová",
+      "preparedBySource": "https://plus.rozhlas.cz/bida-hospodarske-problemy-i-zhrubnuti-spolecnosti-nastala-po-vzniku-9661611",
+      "byline": [
+        "Ivana Chmel Denčevová"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/bida-hospodarske-problemy-i-zhrubnuti-spolecnosti-nastala-po-vzniku-9661611",
+      "director": "Michal Bureš",
+      "cast": "Aleš Procházka, Miloslav Mejzlík, Michal Zelenka, Bořek Joura, Igor Bareš a Lukáš Král.",
+      "creditSource": "https://plus.rozhlas.cz/bida-hospodarske-problemy-i-zhrubnuti-spolecnosti-nastala-po-vzniku-9661611",
+      "guests": [
+        "Jakub Rákosník"
+      ]
+    },
+    "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd": {
+      "presenter": "Matěj Skalický",
+      "presenterSource": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd",
+      "byline": [
+        "Matěj Skalický"
+      ],
+      "bylineSource": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd",
+      "textBy": "Klára Wenkeová",
+      "editor": "Kristýna Vašíčková",
+      "research": "Tea Veseláková",
+      "creditSource": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd",
+      "guests": [
+        "Adéla Károlyová",
+        "Apolena Rychlíková"
+      ]
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/jak-bylo-doopravdy/bida-hospodarske-problemy-i-zhrubnuti-spolecnosti-nastala-po-vzniku",
+      "date": "2026-12-07",
+      "person": "Jakub Rákosník",
+      "subject": "jakub-rakosnik",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/bida-hospodarske-problemy-i-zhrubnuti-spolecnosti-nastala-po-vzniku-9661611",
+      "scopeSource": "https://plus.rozhlas.cz/bida-hospodarske-problemy-i-zhrubnuti-spolecnosti-nastala-po-vzniku-9661611",
+      "quote": "Stát byl závislý na exportu",
+      "reason": "Rákosník vysvětluje hospodářské důsledky rozpadu Rakouska-Uherska. Cla a reformy v publikovaném textu patří k dějinám počátku 20. století. Příspěvek je historická analýza bez návrhu pro dnešní daně, veřejné výdaje nebo přerozdělování.",
+      "author": "Jakub Rákosník v pořadu Ivany Chmel Denčevové (ČRo Plus)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "origin": "automated",
+      "ruleVersion": "d2cfdfb"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/jak-bylo-doopravdy/bida-hospodarske-problemy-i-zhrubnuti-spolecnosti-nastala-po-vzniku",
+      "date": "2026-12-07",
+      "person": "Jakub Rákosník",
+      "subject": "jakub-rakosnik",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/bida-hospodarske-problemy-i-zhrubnuti-spolecnosti-nastala-po-vzniku-9661611",
+      "scopeSource": "https://plus.rozhlas.cz/bida-hospodarske-problemy-i-zhrubnuti-spolecnosti-nastala-po-vzniku-9661611",
+      "quote": "Nově vzniklý stát byl multietnický",
+      "reason": "Rákosník popisuje rozdílné zkušenosti národnostních skupin po vzniku republiky. ČRo zasazuje pasáž do výkladu dějin let 1918 až 1920. Nejde o návrh měnit současná práva nebo společenská pravidla.",
+      "author": "Jakub Rákosník v pořadu Ivany Chmel Denčevové (ČRo Plus)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "origin": "automated",
+      "ruleVersion": "d2cfdfb"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/vinohradska-12/jeden-email-20-minut-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily-dukazy",
+      "date": "2026-12-07",
+      "person": "Adéla Károlyová",
+      "subject": "adela-karolyova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd",
+      "quote": "důkazy daly policii",
+      "reason": "ČRo představuje reportáž o ohrožení dětí na internetu a předání důkazů policii. Anotace nepopisuje jednotlivé odpovědi. Zůstává otevřené, zda se příspěvek dotkl veřejných výdajů nebo jiného tématu ekonomické osy.",
+      "author": "Matěj Skalický (iROZHLAS)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "origin": "automated",
+      "ruleVersion": "d2cfdfb"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/vinohradska-12/jeden-email-20-minut-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily-dukazy",
+      "date": "2026-12-07",
+      "person": "Adéla Károlyová",
+      "subject": "adela-karolyova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd",
+      "quote": "Ve Vinohradské 12 o tom mluví Adéla Károlyová a Apolena Rychlíková",
+      "reason": "Anotace potvrzuje téma ochrany dětí. Z jejího znění nelze určit, zda hostka v rozhovoru nad rámec popisu zjištění navrhla změnu existujících pravidel a práv. Zůstává otevřené i to, zda byl součástí tohoto vydání takový návrh redakce.",
+      "author": "Matěj Skalický (iROZHLAS)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "origin": "automated",
+      "ruleVersion": "d2cfdfb"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/vinohradska-12/jeden-email-20-minut-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily-dukazy",
+      "date": "2026-12-07",
+      "person": "Apolena Rychlíková",
+      "subject": "apolena-rychlikova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd",
+      "quote": "důkazy daly policii",
+      "reason": "ČRo představuje reportáž o ohrožení dětí na internetu a předání důkazů policii. Anotace nepopisuje jednotlivé odpovědi. Zůstává otevřené, zda se příspěvek dotkl veřejných výdajů nebo jiného tématu ekonomické osy.",
+      "author": "Matěj Skalický (iROZHLAS)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "origin": "automated",
+      "ruleVersion": "d2cfdfb"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/vinohradska-12/jeden-email-20-minut-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily-dukazy",
+      "date": "2026-12-07",
+      "person": "Apolena Rychlíková",
+      "subject": "apolena-rychlikova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd",
+      "quote": "Ve Vinohradské 12 o tom mluví Adéla Károlyová a Apolena Rychlíková",
+      "reason": "Anotace potvrzuje téma ochrany dětí. Z jejího znění nelze určit, zda hostka v rozhovoru nad rámec popisu zjištění navrhla změnu existujících pravidel a práv. Zůstává otevřené i to, zda byl součástí tohoto vydání takový návrh redakce.",
+      "author": "Matěj Skalický (iROZHLAS)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "origin": "automated",
+      "ruleVersion": "d2cfdfb"
+    }
+  ],
+  "institutions": [
+    {
+      "id": "ustav-historie-ff-uk",
+      "name": "Ústav historie FF UK",
+      "kind": "Akademické pracoviště",
+      "description": "Ústav Filozofické fakulty Univerzity Karlovy. V Oddělení moderních dějin se věnuje mimo jiné dějinám 19. a 20. století.",
+      "about": "https://uh.ff.cuni.cz/",
+      "publication": "https://uh.ff.cuni.cz/jakub-rakosnik/",
+      "finding": "Profil ústavu dokládá, že Jakub Rákosník vede Oddělení moderních dějin a věnuje se mimo jiné dějinám sociálního státu. Ve vydání ČRo podává odborný výklad jako historik.",
+      "example": {
+        "date": "2026-12-07",
+        "show": "Jak to bylo doopravdy",
+        "topic": "Vznik Československa a první poválečné roky republiky",
+        "url": "https://plus.rozhlas.cz/bida-hospodarske-problemy-i-zhrubnuti-spolecnosti-nastala-po-vzniku-9661611"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-07",
+          "reason": "Pasáž o exportu a dobových reformách je odborný výklad Jakuba Rákosníka k první republice. Podklady nedokládají návrh ústavu k současné hospodářské politice.",
+          "document": "ČRo Plus – Ivana Chmel Denčevová, Hospodářské problémy i pandemie",
+          "url": "https://plus.rozhlas.cz/bida-hospodarske-problemy-i-zhrubnuti-spolecnosti-nastala-po-vzniku-9661611"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-07",
+          "reason": "Text cituje Rákosníkův výklad o novém multietnickém státu. Z výkladu dějin nelze odvodit institucionální stanovisko ústavu k současným právům.",
+          "document": "ČRo Plus – Ivana Chmel Denčevová, Vzniká republika, ostatní zůstává",
+          "url": "https://plus.rozhlas.cz/bida-hospodarske-problemy-i-zhrubnuti-spolecnosti-nastala-po-vzniku-9661611"
+        }
+      ]
+    }
+  ]
+}

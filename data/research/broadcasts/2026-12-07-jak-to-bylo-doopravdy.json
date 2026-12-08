@@ -1,0 +1,25 @@
+[
+  {
+    "show": "Jak to bylo doopravdy",
+    "date": "2026-12-07",
+    "topic": "Vznik Československa a první poválečné roky republiky",
+    "source": "https://www.mujrozhlas.cz/jak-bylo-doopravdy/bida-hospodarske-problemy-i-zhrubnuti-spolecnosti-nastala-po-vzniku",
+    "creditSource": "https://plus.rozhlas.cz/bida-hospodarske-problemy-i-zhrubnuti-spolecnosti-nastala-po-vzniku-9661611",
+    "guestCredits": [
+      {
+        "name": "Jakub Rákosník",
+        "capacity": "historik, odborný host"
+      }
+    ],
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21441326,
+        "start": "2026-12-07T20:05:00+01:00",
+        "end": "2026-12-07T20:30:00+01:00",
+        "repeat": false,
+        "programmeQuote": "a historik Jakub Rákosník."
+      }
+    ]
+  }
+]
