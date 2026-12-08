@@ -721,8 +721,12 @@ def verify_text_reviews(data):
               or decision["capacity"] not in ("independent", "politician", "public-official", "expert")):
             raise ValueError("Text assessment subject does not match the contribution")
     institutional = {item["id"]: item["name"] for item in data["institutions"]}
-    if not historical.keys() <= referenced_history:
-        raise ValueError("Unlinked historical text assessment")
+    for key in historical.keys() - referenced_history:
+        review = historical[key]
+        if (not review["organization"] or institutional.get(review["subject"]) != review["organization"]
+                or not review["until"] or not review["since"] < review["until"] <= data["last"]
+                or review["evidence"]["date"] > data["last"]):
+            raise ValueError("Unlinked historical text assessment must have expired and belong to a public institution")
     for assessment_id, review in (assessments | historical).items():
         check(review["id"], assessment_id, "text assessment ID")
         verify_assessment_corrections(review)

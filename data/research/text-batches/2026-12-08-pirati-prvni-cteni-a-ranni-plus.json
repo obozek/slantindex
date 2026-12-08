@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-08",
+  "assessments": [
+    {
+      "id": "pirati-economic-2026-10-prvni-cteni",
+      "subject": "pirati",
+      "organization": "Piráti",
+      "axis": "economic",
+      "score": 1,
+      "since": "2026-10-20",
+      "until": "2026-10-23",
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "4232f9f",
+      "reviewedAt": "2026-12-08",
+      "reason": "Říjnový návrh Pirátů pro první čtení rozpočtu na rok 2027 počítal s vyšším celkovým výběrem daní o zhruba 20 miliard korun proti vládnímu návrhu. Příjem měl růst díky dvěma spotřebním daním. Stejně velká úspora na dotacích měla se zvýšením daní snížit schodek. Omezenému růstu celkového zdanění v tomto návrhu odpovídá +1.",
+      "counterevidence": "Výdajová část návrhu omezovala vybrané dotace. Daňové zvýšení proto nelze vydávat za rozšíření všech veřejných výdajů. Posudek je časově omezený na zveřejnění návrhu a první čtení ve dnech 21. a 22. října. Listopadový balík přesunů mění priority rozpočtu a má vlastní posudek bez číselné hodnoty.",
+      "evidence": {
+        "author": "Česká pirátská strana",
+        "date": "2026-10-20",
+        "url": "https://www.pirati.cz/jak-pirati-pracuji/vlada-projida-budoucnost-mlade-generace-navrh-rozpoctu-vykazuje-deficit-az-440-miliard-korun-varuji-pirati/",
+        "quote": "Dalších 20 miliard by přineslo zvýšení daně z tabáku a alkoholu",
+        "locator": "Stanovisko k prvnímu čtení rozpočtu na rok 2027, odstavec o snížení schodku"
+      },
+      "evidenceHash": "28036f34ec5f6408e6c9f6da2ec3a75fa2debcdae8a3844ae6b4ecb59c0e9f7a"
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "ivan-bartos",
+      "appearances": [
+        {
+          "date": "2026-10-27",
+          "show": "Ranní Plus",
+          "topic": "Rozpočet obrany a nábor do armády",
+          "url": "https://plus.rozhlas.cz/rozpocet-pro-armadu-je-dostacujici-tvrdi-kubicek-bartos-zdrazuje-se-armada-bude-9652761",
+          "archiveUrl": "https://www.mujrozhlas.cz/ranni-plus/rozpocet-pro-armadu-je-dostacujici-tvrdi-kubicek-bartos-zdrazuje-se-armada-bude",
+          "institution": "pirati",
+          "affiliationRole": "Poslanec Pirátů a člen výboru pro obranu",
+          "professionalSource": {
+            "label": "Poslanecká sněmovna – klub a Výbor pro obranu",
+            "url": "https://www.psp.cz/sqw/text/detail.sqw?id=6433"
+          },
+          "roleNote": "ČRo uvádí hosta jako poslance za Piráti. Rozpis uvádí jako moderátory Šárku Fenykovou a Tomáše Pavlíčka. Článek je podepsaný Šárkou Fenykovou a zkratkou ntu.",
+          "economic": "Vyšší prostředky na obranu a kybernetickou bezpečnost jsou relevantní veřejné výdaje. Příslib za Piráty se týká jednotlivých kapitol. Říjnový daňový posudek Pirátů je omezen na první čtení rozpočtu a k účasti 27. října se nevztahuje.",
+          "economicEvidence": {
+            "author": "Ivan Bartoš",
+            "date": "2026-10-27",
+            "locator": "Přesuny v rozpočtu",
+            "quote": "kybernetické bezpečnosti, tak to Piráti podpoří",
+            "url": "https://plus.rozhlas.cz/rozpocet-pro-armadu-je-dostacujici-tvrdi-kubicek-bartos-zdrazuje-se-armada-bude-9652761"
+          },
+          "cultural": "Host probíral nábor, dlouhodobý rozvoj armády a výdaje na obranu. Doložený příspěvek o fungování armády neřešil osobní svobody, rovná práva ani společenská pravidla. Je mimo rozsah kulturní osy.",
+          "culturalEvidence": {
+            "author": "Ivan Bartoš",
+            "date": "2026-10-27",
+            "locator": "Závazky vůči NATO a rozvoj armády",
+            "quote": "jaké máme plnit cíle ve věci závazků vůči NATO",
+            "url": "https://plus.rozhlas.cz/rozpocet-pro-armadu-je-dostacujici-tvrdi-kubicek-bartos-zdrazuje-se-armada-bude-9652761"
+          }
+        }
+      ]
+    },
+    {
+      "id": "roman-kubicek",
+      "appearances": [
+        {
+          "date": "2026-10-27",
+          "show": "Ranní Plus",
+          "topic": "Rozpočet obrany a nábor do armády",
+          "url": "https://plus.rozhlas.cz/rozpocet-pro-armadu-je-dostacujici-tvrdi-kubicek-bartos-zdrazuje-se-armada-bude-9652761",
+          "archiveUrl": "https://www.mujrozhlas.cz/ranni-plus/rozpocet-pro-armadu-je-dostacujici-tvrdi-kubicek-bartos-zdrazuje-se-armada-bude",
+          "institution": "ano",
+          "affiliationRole": "Poslanec ANO a člen výboru pro obranu",
+          "professionalSource": {
+            "label": "Poslanecká sněmovna – klub a Výbor pro obranu",
+            "url": "https://www.psp.cz/sqw/text/detail.sqw?id=6215"
+          },
+          "roleNote": "ČRo uvádí hosta jako poslance za ANO. Rozpis uvádí jako moderátory Šárku Fenykovou a Tomáše Pavlíčka. Článek je podepsaný Šárkou Fenykovou a zkratkou ntu.",
+          "economic": "Kubíček v debatě za ANO hájí výši výdajů v kapitole obrany. Jde o veřejné výdaje, takže příspěvek je ekonomicky relevantní. Použitelné skóre −1 popisuje tehdy platný daňový směr ANO. Hodnocení jednotlivé obranné kapitoly Kubíčkovo osobní skóre nezakládá.",
+          "economicEvidence": {
+            "author": "Roman Kubíček",
+            "date": "2026-10-27",
+            "locator": "Návazné rozpočty a odpověď o dostatečné částce",
+            "quote": "je naprosto dostačující pro nejbližší roky",
+            "url": "https://plus.rozhlas.cz/rozpocet-pro-armadu-je-dostacujici-tvrdi-kubicek-bartos-zdrazuje-se-armada-bude-9652761"
+          },
+          "cultural": "Kubíček hovořil o kapacitách armády, náboru, vybavení a přípravě rozpočtu. Doložený příspěvek se netýkal změny osobních práv, rovnosti ani společenských pravidel. Je mimo rozsah kulturní osy.",
+          "culturalEvidence": {
+            "author": "Roman Kubíček",
+            "date": "2026-10-27",
+            "locator": "Odpověď o výsledcích náboru",
+            "quote": "potom zintenzivnit nábor",
+            "url": "https://plus.rozhlas.cz/rozpocet-pro-armadu-je-dostacujici-tvrdi-kubicek-bartos-zdrazuje-se-armada-bude-9652761"
+          }
+        }
+      ]
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/ranni-plus/rozpocet-pro-armadu-je-dostacujici-tvrdi-kubicek-bartos-zdrazuje-se-armada-bude",
+      "date": "2026-10-27",
+      "person": "Ivan Bartoš",
+      "subject": "ivan-bartos",
+      "capacity": "politician",
+      "organization": "Piráti",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/rozpocet-pro-armadu-je-dostacujici-tvrdi-kubicek-bartos-zdrazuje-se-armada-bude-9652761",
+      "scopeSource": "https://plus.rozhlas.cz/rozpocet-pro-armadu-je-dostacujici-tvrdi-kubicek-bartos-zdrazuje-se-armada-bude-9652761",
+      "quote": "kybernetické bezpečnosti, tak to Piráti podpoří",
+      "reason": "Vyšší prostředky na obranu a kybernetickou bezpečnost jsou relevantní veřejné výdaje. Příslib za Piráty se týká jednotlivých kapitol. Říjnový daňový posudek Pirátů je omezen na první čtení rozpočtu a k účasti 27. října se nevztahuje.",
+      "author": "Ivan Bartoš",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "4232f9f",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/ranni-plus/rozpocet-pro-armadu-je-dostacujici-tvrdi-kubicek-bartos-zdrazuje-se-armada-bude",
+      "date": "2026-10-27",
+      "person": "Ivan Bartoš",
+      "subject": "ivan-bartos",
+      "capacity": "politician",
+      "organization": "Piráti",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/rozpocet-pro-armadu-je-dostacujici-tvrdi-kubicek-bartos-zdrazuje-se-armada-bude-9652761",
+      "scopeSource": "https://plus.rozhlas.cz/rozpocet-pro-armadu-je-dostacujici-tvrdi-kubicek-bartos-zdrazuje-se-armada-bude-9652761",
+      "quote": "jaké máme plnit cíle ve věci závazků vůči NATO",
+      "reason": "Host probíral nábor, dlouhodobý rozvoj armády a výdaje na obranu. Doložený příspěvek o fungování armády neřešil osobní svobody, rovná práva ani společenská pravidla. Je mimo rozsah kulturní osy.",
+      "author": "Ivan Bartoš",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "4232f9f",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/ranni-plus/rozpocet-pro-armadu-je-dostacujici-tvrdi-kubicek-bartos-zdrazuje-se-armada-bude",
+      "date": "2026-10-27",
+      "person": "Roman Kubíček",
+      "subject": "roman-kubicek",
+      "capacity": "politician",
+      "organization": "ANO",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "ano-economic-2025",
+      "source": "https://plus.rozhlas.cz/rozpocet-pro-armadu-je-dostacujici-tvrdi-kubicek-bartos-zdrazuje-se-armada-bude-9652761",
+      "scopeSource": "https://plus.rozhlas.cz/rozpocet-pro-armadu-je-dostacujici-tvrdi-kubicek-bartos-zdrazuje-se-armada-bude-9652761",
+      "quote": "je naprosto dostačující pro nejbližší roky",
+      "reason": "Kubíček v debatě za ANO hájí výši výdajů v kapitole obrany. Jde o veřejné výdaje, takže příspěvek je ekonomicky relevantní. Použitelné skóre −1 popisuje tehdy platný daňový směr ANO. Hodnocení jednotlivé obranné kapitoly Kubíčkovo osobní skóre nezakládá.",
+      "author": "Roman Kubíček",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "4232f9f",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/ranni-plus/rozpocet-pro-armadu-je-dostacujici-tvrdi-kubicek-bartos-zdrazuje-se-armada-bude",
+      "date": "2026-10-27",
+      "person": "Roman Kubíček",
+      "subject": "roman-kubicek",
+      "capacity": "politician",
+      "organization": "ANO",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/rozpocet-pro-armadu-je-dostacujici-tvrdi-kubicek-bartos-zdrazuje-se-armada-bude-9652761",
+      "scopeSource": "https://plus.rozhlas.cz/rozpocet-pro-armadu-je-dostacujici-tvrdi-kubicek-bartos-zdrazuje-se-armada-bude-9652761",
+      "quote": "potom zintenzivnit nábor",
+      "reason": "Kubíček hovořil o kapacitách armády, náboru, vybavení a přípravě rozpočtu. Doložený příspěvek se netýkal změny osobních práv, rovnosti ani společenských pravidel. Je mimo rozsah kulturní osy.",
+      "author": "Roman Kubíček",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "4232f9f",
+      "origin": "automated"
+    }
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/rozpocet-pro-armadu-je-dostacujici-tvrdi-kubicek-bartos-zdrazuje-se-armada-bude-9652761": {
+      "presenters": [
+        "Šárka Fenyková",
+        "Tomáš Pavlíček"
+      ],
+      "presenterSource": "https://api.rozhlas.cz/data/v2/schedule/day/2026/10/27/plus.json",
+      "byline": [
+        "Šárka Fenyková",
+        "ntu"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/rozpocet-pro-armadu-je-dostacujici-tvrdi-kubicek-bartos-zdrazuje-se-armada-bude-9652761",
+      "creditSource": "https://plus.rozhlas.cz/rozpocet-pro-armadu-je-dostacujici-tvrdi-kubicek-bartos-zdrazuje-se-armada-bude-9652761",
+      "guests": [
+        "Ivan Bartoš",
+        "Roman Kubíček"
+      ]
+    }
+  }
+}

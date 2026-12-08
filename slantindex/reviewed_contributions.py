@@ -265,14 +265,14 @@ def reviewed_window(directory, audit, broadcasts, timings, summary, complete, sc
                 edition["programmeCandidates"] = sorted(candidates, key=lambda row: entries[row["id"]]["start"])
             unmatched.append(edition)
         institutions_by_id = {profile["id"]: profile["name"] for profile in public_institutions}
-        current_institutional = {
-            key for key, review in reviews.items()
+        institutional = {
+            key: review for key, review in reviews.items()
             if as_of and review["organization"] and institutions_by_id.get(review["subject"]) == review["organization"]
             and max(review["since"], review["evidence"]["date"]) <= as_of
-            and (not review["until"] or as_of < review["until"])
         }
-        public_ids = referenced | current_institutional
-        historical = {}
+        expired = {key for key, review in institutional.items() if review["until"] and review["until"] <= as_of}
+        public_ids = referenced | (institutional.keys() - expired)
+        historical = {key: institutional[key] for key in institutional if key in expired and key not in public_ids}
         for decision in decisions:
             for change in decision.get("corrections", ()):
                 for field in ("fromAssessment", "toAssessment"):

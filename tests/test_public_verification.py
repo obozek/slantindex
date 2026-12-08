@@ -285,6 +285,42 @@ class PublicVerificationTests(unittest.TestCase):
         self.assertTrue(all(item["slotId"] not in by_slot for item in credits))
         self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
 
+    def test_expired_pirate_budget_proposal_is_public_without_applying_to_later_appearances(self):
+        review_id = "pirati-economic-2026-10-prvni-cteni"
+        during = edition("observed", end=date(2026, 10, 22))["textReviews"]
+        review = during["assessments"][review_id]
+        self.assertEqual((review["subject"], review["organization"], review["axis"], review["score"]),
+                         ("pirati", "Piráti", "economic", 1))
+        self.assertEqual((review["since"], review["until"]), ("2026-10-20", "2026-10-23"))
+
+        later = edition("observed", end=date(2026, 10, 27))
+        reviewed = later["textReviews"]
+        self.assertNotIn(review_id, reviewed["assessments"])
+        self.assertEqual(reviewed["historicalAssessments"][review_id], review)
+        interview = next(ep for ep in later["broadcasts"] if ep.get("creditSource", "").endswith("-9652761"))
+        self.assertEqual([(slot["id"], slot["repeat"]) for slot in interview["slots"]], [(21321991, False)])
+        self.assertEqual(set(interview["organizations"]), {"Piráti", "ANO"})
+        decisions = [row for row in reviewed["decisions"] if row["recording"] == interview["source"]]
+        self.assertEqual(
+            {(row["person"], row["axis"], row["status"], row["assessment"], tuple(row["slots"]))
+             for row in decisions},
+            {("Ivan Bartoš", "economic", "relevant", None, ()),
+             ("Ivan Bartoš", "cultural", "excluded", None, ()),
+             ("Roman Kubíček", "economic", "relevant", "ano-economic-2025", ()),
+             ("Roman Kubíček", "cultural", "excluded", None, ())},
+        )
+        self.assertEqual(verify(later)["axes"], {"economic": None, "cultural": None})
+        with closing(sqlite3.connect(":memory:")) as db:
+            populate(db, later)
+            saved, = db.execute("SELECT document FROM historical_assessment WHERE id = ?", (review_id,)).fetchone()
+            self.assertEqual(json.loads(saved), review)
+
+        current = edition("observed", end=date(2026, 12, 7))
+        self.assertIsNone(current["textReviews"]["assessments"]["pirati-economic-2026-11"]["score"])
+        current["textReviews"]["historicalAssessments"][review_id]["subject"] = "ivan-bartos"
+        with self.assertRaisesRegex(ValueError, "must have expired and belong to a public institution"):
+            verify(current)
+
     def test_prachy_uses_an_unscored_personal_review_and_edition_specific_exclusions(self):
         data = edition("observed", end=date(2026, 12, 5))
         bundle = data["textReviews"]

@@ -3,14 +3,20 @@ import Layout from "../../components/Layout.astro";
 import ProfileImage from "../../components/ProfileImage.astro";
 import InstitutionMarks from "../../components/InstitutionMarks.astro";
 import {institutions, guestsAtInstitution, photos} from "../../lib/profiles";
-import {axes,data,dateText,axisName} from "../../lib/data";
+import {axes,data,dateText,axisName,signed,statuses} from "../../lib/data";
 import {anchor} from "../../lib/broadcasts";
+import {profileAssessmentDate} from "../../lib/institutions";
+import {publicAssessments} from "../../lib/reviews";
 import {institutionAppearanceCredits, institutionParticipation} from "../../lib/institution-participation";
 export const getStaticPaths = () => institutions.filter(item=>!data.views["instituce/"+item.id])
   .map(item=>({params:{id:item.id},props:{item}}));
 const {item} = Astro.props;
 const {profile, broadcasts} = item;
 const sources = data.positionSources.filter(s=>s.organization===item.name);
+const previousAssessments = Object.entries(publicAssessments)
+  .filter(([, review]) => review.subject === item.id && review.organization === item.name &&
+    review.until && review.until <= profileAssessmentDate)
+  .sort(([, a], [, b]) => b.since.localeCompare(a.since));
 const credits = institutionAppearanceCredits.get(item.id) ?? [];
 const linkedGuests = new Set(credits.map(row => row.guest.id));
 const otherAffiliations = guestsAtInstitution(item.id).filter(person => !linkedGuests.has(person.id));
@@ -21,6 +27,13 @@ const otherAffiliations = guestsAtInstitution(item.id).filter(person => !linkedG
 {profile && <a href={profile.about}>O organizaci ↗</a>}
 {!photos[item.id] && <p><small>Logo s ověřeným oprávněním k převzetí zatím chybí. {profile?.logoRules && <a href={profile.logoRules}>Pravidla užití znaku</a>}</small></p>}</div><ProfileImage id={item.id} name={item.name} logo/></header>
 <section><h2>Zařazení na osách</h2><InstitutionMarks id={item.id}/>
+{previousAssessments.length > 0 && <details>
+  <summary>Předchozí posudky</summary>
+  <ul>{previousAssessments.map(([id, review]) => <li>
+    <a href={"/posudek/" + id + "/"}>{axisName[review.axis]} · {review.score === null ? statuses[review.status] : signed(review.score)}</a>
+    {" · od " + dateText(review.since) + " do " + dateText(review.until!) + " (mimo tento den)"}
+  </li>)}</ul>
+</details>}
 {axes.map(axis => {
   const notes = profile?.axisNotes?.filter(n => n.axis === axis) ?? [];
   const evidence = sources.filter(s => s.axis === axis);
