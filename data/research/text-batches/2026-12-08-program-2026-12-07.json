@@ -3,6 +3,20 @@
   "programmePresenters": [
     {
       "date": "2026-12-07",
+      "show": "Ranní Plus",
+      "name": "Daniela Vrbová",
+      "quote": "Moderují Daniela Vrbová a Tomáš Pavlíček.",
+      "slotIds": [21441250, 21441253, 21441256, 21441261, 21441266]
+    },
+    {
+      "date": "2026-12-07",
+      "show": "Ranní Plus",
+      "name": "Tomáš Pavlíček",
+      "quote": "Moderují Daniela Vrbová a Tomáš Pavlíček.",
+      "slotIds": [21441250, 21441253, 21441256, 21441261, 21441266]
+    },
+    {
+      "date": "2026-12-07",
       "show": "Odpolední Plus",
       "name": "Lenka Vahalová",
       "quote": "Moderuje Lenka Vahalová.",

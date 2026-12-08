@@ -6,9 +6,9 @@
       "name": "Roman Češka",
       "description": "Ekonom a bývalý předseda výkonného výboru Fondu národního majetku. V devadesátých letech působil také jako náměstek ministra a poslanec.",
       "portraitNote": {
-        "text": "Český rozhlas u snímku uvádí kredit Repro Český rozhlas. Oprávnění k převzetí portrétu zatím chybí.",
-        "url": "https://plus.rozhlas.cz/varovani-o-mostecke-uhelne-jsem-dostal-v-roce-1998-vzpomina-byvaly-sef-fondu-9661500",
-        "label": "Snímek v článku ČRo"
+        "text": "Komunitní centrum Matky Terezy označuje u portrétu Jiřího Macháně jako autora. ČRo u jiného snímku z roku 2020 uvádí kredit Repro Český rozhlas. Oprávnění k převzetí žádného ze snímků zatím není doloženo.",
+        "url": "https://www.kcmt.cz/kalendar-akci/zmt-s-ekonomem-a-manazerem-romanem-ceskou/",
+        "label": "Portrét s uvedením fotografa"
       },
       "appearances": [
         {
@@ -22,7 +22,12 @@
             "label": "Dominikánská 8 – profesní medailon Romana Češky",
             "url": "https://dominikanska8.cz/akce/449/frantiskova-vize-ekonomiky"
           },
-          "roleNote": "ČRo zpovídá Češku jako bývalého předsedu výkonného výboru Fondu národního majetku a pamětníka kauzy. Fond byl zrušen v roce 2006. Zmínění manažeři Mostecké uhelné jsou předmětem rozhovoru. Otázky kladl Tomáš Pavlíček, článek je podepsaný také redakční zkratkou ntu. Dva ranní bloky zmiňují kauzu bez jména hosta.",
+          "relatedSource": {
+            "label": "Poslanecká sněmovna – někdejší mandát",
+            "url": "https://public.psp.cz/sqw/detail.sqw?id=287&o=2",
+            "note": "Češka byl poslancem zvoleným za ODA od června 1996 do listopadu 1997. ČRo ho v tomto rozhovoru uvádí jako pamětníka privatizace."
+          },
+          "roleNote": "ČRo zpovídá Češku jako bývalého předsedu výkonného výboru Fondu národního majetku a pamětníka kauzy. Fond byl zrušen v roce 2006. Zmínění manažeři Mostecké uhelné jsou předmětem rozhovoru. Otázky kladl Tomáš Pavlíček, článek je podepsaný také redakční zkratkou ntu. Anotace dvou ranních bloků uvádějí téma a jména moderátorů. Jméno hosta v nich chybí. Čas na kartě mujRozhlas patří zveřejnění epizody.",
           "economic": "Rozhovor se týká nakládání se státním podílem v Mostecké uhelné. Češka popisuje konkrétní převzetí a tehdejší kroky fondu. Z této výpovědi nelze odvodit jeho postoj k celkové výši daní, veřejných výdajů nebo přerozdělování.",
           "economicEvidence": {
             "author": "Tomáš Pavlíček, otázka položená Romanu Češkovi (ČRo Plus)",
@@ -71,6 +76,13 @@
       "axisNotes": [
         {
           "axis": "economic",
+          "date": "2000-07-12",
+          "document": "Fond národního majetku ČR – výroční zpráva za rok 1999, list PDF 11, sněmovní tisk 661/0",
+          "url": "https://mf.gov.cz/assets/cs/media/Vyhodnoceni_1999_Vyrocni-zprava-FNM-CZ-1999.pdf#page=11",
+          "reason": "Fond ve zprávě rozeslané poslancům 12. července 2000 popsal rozhodnutí o prodeji „46,29% podílu v Mostecké uhelné společnosti“. Na listu 4 vymezil svoji funkci jako realizaci rozhodnutí ministerstva nebo vlády. Jde o dobový doklad k transakci. Celkový daňový či výdajový postoj fondu z něj nelze určit."
+        },
+        {
+          "axis": "economic",
           "date": "2006-01-01",
           "document": "Zákon č. 178/2005 Sb., § 1 a § 2",
           "url": "https://e-sbirka.gov.cz/sb/2005/178",
@@ -81,7 +93,7 @@
           "date": "2006-01-01",
           "document": "Zákon č. 178/2005 Sb., § 1 a § 2",
           "url": "https://e-sbirka.gov.cz/sb/2005/178",
-          "reason": "Zákon dokládá privatizační působnost a zánik fondu. Stanovisko fondu k rozšiřování, zachování nebo omezování konkrétních práv podklady nedokládají."
+          "reason": "Zákon dokládá zánik fondu a převod závazků na stát. Výroční zpráva za rok 1999 popisuje nedořešené restituční nároky jako překážku dokončení některých projektů. V těchto podkladech chybí vlastní návrh fondu na změnu pravidel restitucí nebo jiných osobních práv."
         }
       ]
     }

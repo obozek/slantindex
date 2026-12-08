@@ -174,6 +174,13 @@ class PublicVerificationTests(unittest.TestCase):
         )
         self.assertTrue(all(not row["slots"] and row["assessment"] is None
                             and row["organization"] is None for row in decisions))
+        replay = {"broadcasts": [], "textReviews": {"unmatchedEditions": [interview]}}
+        response = {"data": [{"id": row["id"], "description": row["quote"]}
+                             for row in interview["programmeCandidates"]]}
+        compare_programme_text(replay, "2026-12-07", response)
+        response["data"][1]["description"] = "Ranní Plus. Politika, společnost, byznys, věda."
+        with self.assertRaisesRegex(ValueError, "21441261 programme candidate quotation changed"):
+            compare_programme_text(replay, "2026-12-07", response)
         self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
 
     def test_budget_debates_link_scores_to_their_owners_without_weighting(self):
@@ -281,8 +288,10 @@ class PublicVerificationTests(unittest.TestCase):
         self.assertNotIn("listedGuestCount", science)
         self.assertEqual(science["organizations"], [])
         credits = data["programmePresenters"][day]
-        self.assertEqual([(item["slotId"], item["name"]) for item in credits],
-                         [(slot_id, "Lenka Vahalová") for slot_id in (21441296, 21441302, 21441308)])
+        morning = (21441250, 21441253, 21441256, 21441261, 21441266)
+        expected = [(slot_id, name) for name in ("Daniela Vrbová", "Tomáš Pavlíček") for slot_id in morning]
+        expected.extend((slot_id, "Lenka Vahalová") for slot_id in (21441296, 21441302, 21441308))
+        self.assertCountEqual([(item["slotId"], item["name"]) for item in credits], expected)
         self.assertTrue(all(item["slotId"] not in by_slot for item in credits))
         self.assertEqual(verify(data)["axes"], {"economic": None, "cultural": None})
 

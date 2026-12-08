@@ -151,7 +151,7 @@ def programme_presenters(directory, projections):
                     f"Incomplete presenter evidence for {day}")
             entries = {row["id"]: row["title"] for row in projections[day]["entries"]}
             for slot_id in ids:
-                key = day, slot_id
+                key = day, slot_id, name
                 require(type(slot_id) is int and entries.get(slot_id) == show and key not in seen,
                         f"Invalid or duplicate presenter credit for {day}, slot {slot_id}")
                 seen.add(key)

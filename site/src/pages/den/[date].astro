@@ -14,8 +14,11 @@ const showRecordings = !packet.outsideWindow || packet.airings.length > 0;
 const untimedGuests = guests.flatMap(guest => guest.appearances
   .filter(a => !a.stationContributor && a.exactSlotUnknown && a.date === day.date)
   .map(appearance => ({guest, appearance})));
+const candidateGuests = Map.groupBy(untimedGuests.flatMap(({guest, appearance}) =>
+  appearance.programmeCandidates.map(candidate => ({slotId: candidate.id, guest, appearance}))),
+  item => item.slotId);
 const matched = new Set(packet.airings.map(slot => slot.id));
-const presenters = new Map(packet.programmePresenters?.map(item => [item.slotId, item]));
+const presenters = Map.groupBy(packet.programmePresenters ?? [], item => item.slotId);
 const evidence = [
   ...packet.excerpts.flatMap(clip => {
     const participants = guestsByExcerpt.get(clip.source) ?? [];
@@ -53,14 +56,18 @@ const clock = new Intl.DateTimeFormat("cs-CZ", {timeZone: "Europe/Prague", hour:
   {packet.entries && <details class="schedule" open={packet.outsideWindow}><summary>Celý denní rozpis · {packet.entries.length} záznamů{presenters.size > 0 && " · včetně moderování"}</summary>
     <div class="tablebox"><table><thead><tr><th>Začátek</th><th>Název podle programu</th>{showRecordings && <th>Doložené vydání</th>}</tr></thead>
       <tbody>{packet.entries.map(slot => {
-        const presenter = presenters.get(slot.id);
+        const moderators = presenters.get(slot.id);
         return <tr id={"program-" + slot.id}><th scope="row"><time datetime={slot.start}>{pragueDay(slot.start) === day.date
         ? clock.format(new Date(slot.start)) : timeText(slot.start)}</time></th>
         <td>{slot.title}{slot.repeat && <small> · repríza</small>}
-          {presenter && <small class="programme-presenter">Podle programu moderuje <a href={presenter.source}>{presenter.name}</a></small>}</td>
+          {moderators && <small class="programme-presenter">Podle programu {moderators.length === 1 ? "moderuje" : "moderují"}{" "}
+            <a href={moderators[0].source}>{moderators.map(item => item.name).join(", ")}</a></small>}</td>
         {showRecordings && <td>{matched.has(slot.id) && <a href={"#termin-" + slot.id}>Zobrazit vydání</a>}
           {partials.has(slot.id) && <a href={"#cast-" + slot.id}> Dílčí zvukové podklady</a>}
-          {!matched.has(slot.id) && !partials.has(slot.id) && "Vydání nepřiřazeno"}</td>}</tr>;
+          {!matched.has(slot.id) && !partials.has(slot.id) && "Vydání nepřiřazeno"}
+          {candidateGuests.get(slot.id)?.map(({guest, appearance}) => <small class="programme-presenter">
+            <a href={"#" + encodeURIComponent(unmatchedAppearanceAnchor(guest.id, appearance))}>Možný blok rozhovoru · {guest.name}</a>
+          </small>)}</td>}</tr>;
       })}</tbody>
     </table></div></details>}
   {partials.size > 0 && <section>

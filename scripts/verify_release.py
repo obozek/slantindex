@@ -1027,6 +1027,12 @@ def compare_programme_text(data, day, response):
         check(credit["source"], programme_source, f"ČRo slot {slot_id} presenter source")
         if not credit["name"] or credit["name"] not in quote or quote not in descriptions.get(slot_id, ""):
             raise ValueError(f"ČRo slot {slot_id} programme presenter quotation changed")
+    for episode in data.get("textReviews", {}).get("unmatchedEditions", []):
+        if episode["date"] == day:
+            for candidate in episode.get("programmeCandidates", []):
+                slot_id = candidate["id"]
+                if candidate["quote"] not in descriptions.get(slot_id, ""):
+                    raise ValueError(f"ČRo slot {slot_id} programme candidate quotation changed")
     for slot in matches:
         if quote := slot.get("programmeQuote"):
             description = descriptions.get(slot["id"], "")
