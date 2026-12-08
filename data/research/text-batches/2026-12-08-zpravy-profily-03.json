@@ -1,0 +1,602 @@
+{
+  "date": "2026-12-08",
+  "guestProfiles": [
+    {
+      "id": "tomas-hulka",
+      "name": "Tomáš Hůlka",
+      "description": "V době vysílání generální ředitel Vězeňské služby ČR.",
+      "appearances": [
+        {
+          "date": "2026-11-15",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Otevřené dveře českých věznic",
+          "url": "https://radiozurnal.rozhlas.cz/demonstrace-na-letne-vymeni-ukrajina-donbas-otevrene-dvere-veznic-vesmirna-lod-9656647",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/demonstrace-na-letne-vymeni-ukrajina-donbas-otevrene-dvere-veznic",
+          "roleNote": "Role při účasti je doložena jmenným seznamem v anotaci ČRo.",
+          "economic": "Rozhlasová anotace k otevřeným dveřím neobsahuje návrh změnit veřejné výdaje na vězeňství.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-15",
+            "url": "https://radiozurnal.rozhlas.cz/demonstrace-na-letne-vymeni-ukrajina-donbas-otevrene-dvere-veznic-vesmirna-lod-9656647",
+            "quote": "Tomáš Hůlka, generální ředitel Vězeňské",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Program pro návštěvníky neprokazuje stanovisko ke změně trestů, práv odsouzených ani podmínek věznění.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-15",
+            "url": "https://radiozurnal.rozhlas.cz/demonstrace-na-letne-vymeni-ukrajina-donbas-otevrene-dvere-veznic-vesmirna-lod-9656647",
+            "quote": "Tomáš Hůlka, generální ředitel Vězeňské",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "vezenska-sluzba-cr",
+          "affiliationRole": "Generální ředitel"
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "tomas-pribyl",
+      "name": "Tomáš Přibyl",
+      "description": "Popularizátor kosmonautiky uvedený ČRo s brněnskou hvězdárnou.",
+      "appearances": [
+        {
+          "date": "2026-11-15",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Let kosmické lodi Starship",
+          "url": "https://radiozurnal.rozhlas.cz/demonstrace-na-letne-vymeni-ukrajina-donbas-otevrene-dvere-veznic-vesmirna-lod-9656647",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/demonstrace-na-letne-vymeni-ukrajina-donbas-otevrene-dvere-veznic",
+          "roleNote": "ČRo u tohoto vystoupení uvádí profesní vazbu. V anotaci není uvedeno zastupování pracoviště.",
+          "economic": "Komentář k letu Starship nedokládá postoj k veřejnému financování kosmonautiky.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-15",
+            "url": "https://radiozurnal.rozhlas.cz/demonstrace-na-letne-vymeni-ukrajina-donbas-otevrene-dvere-veznic-vesmirna-lod-9656647",
+            "quote": "startuje novou éru v letech do kosmu",
+            "locator": "Téma příspěvku v anotaci vydání"
+          },
+          "cultural": "Technické téma letu kosmické lodi v anotaci nedokládá osobní politický postoj.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-15",
+            "url": "https://radiozurnal.rozhlas.cz/demonstrace-na-letne-vymeni-ukrajina-donbas-otevrene-dvere-veznic-vesmirna-lod-9656647",
+            "quote": "startuje novou éru v letech do kosmu",
+            "locator": "Téma příspěvku v anotaci vydání"
+          },
+          "institution": "hvezdarna-a-planetarium-brno",
+          "workplace": "Hvězdárna a planetárium Brno",
+          "professionalSource": {
+            "label": "Hvězdárna a planetárium Brno · program pro veřejnost",
+            "url": "https://www.hvezdarna.cz/?datum=2026-8-27&type=verejnost"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "anna-polanecka",
+      "name": "Anna Polánecká",
+      "description": "Pilotka, kterou ČRo uvedl s Fakultou dopravní ČVUT.",
+      "appearances": [
+        {
+          "date": "2026-11-14",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Přerušení letového provozu nad USA",
+          "url": "https://radiozurnal.rozhlas.cz/preruseni-letoveho-provozu-nad-usa-ruseni-pravidel-pro-skolni-jidelny-9656557",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/preruseni-letoveho-provozu-nad-usa-ruseni-pravidel-pro-skolni",
+          "roleNote": "Role při účasti je doložena jmenným seznamem v anotaci ČRo.",
+          "economic": "Anotace k přerušení provozu nedává podklad pro stanovisko k daním nebo veřejným výdajům.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-14",
+            "url": "https://radiozurnal.rozhlas.cz/preruseni-letoveho-provozu-nad-usa-ruseni-pravidel-pro-skolni-jidelny-9656557",
+            "quote": "Anna Polánecká, pilotka Boeingu 707,",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Z otázky na letecký provoz nelze vyčíst její návrh na změnu práv cestujících nebo pravidel svobody pohybu.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-14",
+            "url": "https://radiozurnal.rozhlas.cz/preruseni-letoveho-provozu-nad-usa-ruseni-pravidel-pro-skolni-jidelny-9656557",
+            "quote": "Anna Polánecká, pilotka Boeingu 707,",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "professionalSource": {
+            "label": "Fakulta dopravní ČVUT · Katedra letecké dopravy",
+            "url": "https://www.fd.cvut.cz/fakulta/lide-na-fakulte/osoba/5fe32bf3-fccb-496c-a8f1-722f9cef75da"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "martin-krobot",
+      "name": "Martin Krobot",
+      "description": "Nutriční terapeut, odborný asistent na Lékařské fakultě Masarykovy univerzity a spoluautor vyhlášky o školním stravování podle ČRo.",
+      "appearances": [
+        {
+          "date": "2026-11-14",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Rušení pravidel pro školní jídelny",
+          "url": "https://radiozurnal.rozhlas.cz/preruseni-letoveho-provozu-nad-usa-ruseni-pravidel-pro-skolni-jidelny-9656557",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/preruseni-letoveho-provozu-nad-usa-ruseni-pravidel-pro-skolni",
+          "roleNote": "ČRo u tohoto vystoupení uvádí profesní vazbu. V anotaci není uvedeno zastupování pracoviště.",
+          "economic": "Textová karta nedokládá rozsah změn celkových výdajů na školní stravování.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-14",
+            "url": "https://radiozurnal.rozhlas.cz/preruseni-letoveho-provozu-nad-usa-ruseni-pravidel-pro-skolni-jidelny-9656557",
+            "quote": "Martin Krobot, nutriční terapeut a",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Spoluautorství vyhlášky ani samotná anotace neurčují, jakou úpravu práv nebo svobody volby Krobot osobně prosazuje.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-14",
+            "url": "https://radiozurnal.rozhlas.cz/preruseni-letoveho-provozu-nad-usa-ruseni-pravidel-pro-skolni-jidelny-9656557",
+            "quote": "Martin Krobot, nutriční terapeut a",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "masarykova-univerzita",
+          "workplace": "Lékařská fakulta Masarykovy univerzity"
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "ales-slavicek",
+      "name": "Aleš Slavíček",
+      "description": "Předseda České federace potravinových bank v době účasti. V Hlavních zprávách zastupoval federaci u potravinové sbírky.",
+      "appearances": [
+        {
+          "date": "2026-11-14",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Podzimní potravinová sbírka",
+          "url": "https://radiozurnal.rozhlas.cz/preruseni-letoveho-provozu-nad-usa-ruseni-pravidel-pro-skolni-jidelny-9656557",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/preruseni-letoveho-provozu-nad-usa-ruseni-pravidel-pro-skolni",
+          "roleNote": "Role při účasti je doložena jmenným seznamem v anotaci ČRo.",
+          "economic": "Organizování sbírky dokládá materiální pomoc. Výše dobrovolných darů sama neurčuje návrh na změnu veřejné redistribuce.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-14",
+            "url": "https://radiozurnal.rozhlas.cz/preruseni-letoveho-provozu-nad-usa-ruseni-pravidel-pro-skolni-jidelny-9656557",
+            "quote": "Aleš Slavíček, předseda České federace",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Anotace a zpráva o průběhu sbírky neobsahují návrh na úpravu práv nebo svobod.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-14",
+            "url": "https://radiozurnal.rozhlas.cz/preruseni-letoveho-provozu-nad-usa-ruseni-pravidel-pro-skolni-jidelny-9656557",
+            "quote": "Aleš Slavíček, předseda České federace",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "ceska-federace-potravinovych-bank",
+          "affiliationRole": "Předseda federace",
+          "professionalSource": {
+            "label": "Česká federace potravinových bank · předseda při sbírce",
+            "url": "https://www.potravinovebanky.cz/tiskove-zpravy/cesi-znovu-ukazali-mimoradnou-solidaritu-sbirka-potravin-pomuze-naplnit-tisice-prazdnych-taliru"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "ladislav-mrklas",
+      "name": "Ladislav Mrklas",
+      "description": "Politolog a tehdejší prorektor CEVRO Univerzity.",
+      "appearances": [
+        {
+          "date": "2026-11-13",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Debata o reformě ODS po poklesu preferencí",
+          "url": "https://radiozurnal.rozhlas.cz/rusky-mirovy-plan-a-jeho-podminky-reforma-ods-protestni-happening-funus-9656496",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/rusky-mirovy-plan-jeho-podminky-reforma-ods-protestni-happening",
+          "roleNote": "ČRo u tohoto vystoupení uvádí profesní vazbu. V anotaci není uvedeno zastupování pracoviště.",
+          "economic": "Anotace uvádí reakci na vývoj preferencí ODS. Z komentáře nelze odvodit podporu stranického daňového programu.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-13",
+            "url": "https://radiozurnal.rozhlas.cz/rusky-mirovy-plan-a-jeho-podminky-reforma-ods-protestni-happening-funus-9656496",
+            "quote": "Ladislav Mrklas, politolog, prorektor CEVRO",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Výklad vnitrostranické debaty neobsahuje doložený osobní návrh k otázkám kulturní osy.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-13",
+            "url": "https://radiozurnal.rozhlas.cz/rusky-mirovy-plan-a-jeho-podminky-reforma-ods-protestni-happening-funus-9656496",
+            "quote": "Ladislav Mrklas, politolog, prorektor CEVRO",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "cevro-univerzita",
+          "workplace": "CEVRO Univerzita"
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "lenka-havlikova",
+      "name": "Lenka Havlíková",
+      "description": "V době vysílání předsedkyně Asociace nezávislých divadel. Vydání ji uvádí u protestního happeningu FUNUS.",
+      "appearances": [
+        {
+          "date": "2026-11-13",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Požadavky pořadatelů happeningu FUNUS",
+          "url": "https://radiozurnal.rozhlas.cz/rusky-mirovy-plan-a-jeho-podminky-reforma-ods-protestni-happening-funus-9656496",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/rusky-mirovy-plan-jeho-podminky-reforma-ods-protestni-happening",
+          "roleNote": "Role při účasti je doložena jmenným seznamem v anotaci ČRo.",
+          "economic": "Anotace neuvádí přesný návrh změny výdajů na kulturu v příspěvku hostky.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-13",
+            "url": "https://radiozurnal.rozhlas.cz/rusky-mirovy-plan-a-jeho-podminky-reforma-ods-protestni-happening-funus-9656496",
+            "quote": "Lenka Havlíková, předsedkyně Asociace nezávislých",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Akce podle pořadatelů podpořila nezávislost kultury na politické moci. Dobový doklad se vztahuje k požadavku sdružení.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-13",
+            "url": "https://radiozurnal.rozhlas.cz/rusky-mirovy-plan-a-jeho-podminky-reforma-ods-protestni-happening-funus-9656496",
+            "quote": "Lenka Havlíková, předsedkyně Asociace nezávislých",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "asociace-nezavislych-divadel",
+          "affiliationRole": "Předsedkyně asociace",
+          "professionalSource": {
+            "label": "SinMed · předsedkyně asociace při happeningu FUNUS",
+            "url": "https://www.sinmed.cz/aktuality/herci-vyrazili-za-ministrem-klempirem-pod-okny-kancelare-se-rozbreceli-1449.html"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "daniel-docekal",
+      "name": "Daniel Dočekal",
+      "description": "Šéfredaktor technologického webu 365tipů.cz podle dobové anotace.",
+      "appearances": [
+        {
+          "date": "2026-11-13",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Celosvětový výpadek internetových služeb Microsoftu",
+          "url": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-vypadky-sluzeb-microsoftu-zemrel-valecny-veteran-9656382",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/mimoradna-dan-na-rafinerie-vypadky-sluzeb-microsoftu-zemrel",
+          "roleNote": "ČRo u tohoto vystoupení uvádí profesní vazbu. V anotaci není uvedeno zastupování pracoviště.",
+          "economic": "Text se ptá na kroky firmy při výpadku. Neuvádí stanovisko redaktora k přerozdělování nebo daním.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-13",
+            "url": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-vypadky-sluzeb-microsoftu-zemrel-valecny-veteran-9656382",
+            "quote": "Daniel Dočekal, šéfredaktor serveru 365tipů.cz",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Technický incident v anotaci nedokládá návrh změny práv uživatelů.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-13",
+            "url": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-vypadky-sluzeb-microsoftu-zemrel-valecny-veteran-9656382",
+            "quote": "Daniel Dočekal, šéfredaktor serveru 365tipů.cz",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "365tipu-cz",
+          "workplace": "365tipů.cz",
+          "professionalSource": {
+            "label": "365tipů.cz · vznik a autorství webu",
+            "url": "https://365tipu.cz/about/"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "michal-smid",
+      "name": "Michal Šmíd",
+      "description": "Historik uvedený v ČRo jako správce archivu Paměti národa.",
+      "appearances": [
+        {
+          "date": "2026-11-13",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Život válečného veterána Josefa Turka",
+          "url": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-vypadky-sluzeb-microsoftu-zemrel-valecny-veteran-9656382",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/mimoradna-dan-na-rafinerie-vypadky-sluzeb-microsoftu-zemrel",
+          "roleNote": "ČRo u tohoto vystoupení uvádí profesní vazbu. V anotaci není uvedeno zastupování pracoviště.",
+          "economic": "Vzpomínková část pořadu nedokládá Šmídův postoj k výdajové nebo daňové politice.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-13",
+            "url": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-vypadky-sluzeb-microsoftu-zemrel-valecny-veteran-9656382",
+            "quote": "Michal Šmíd, historik a správce",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Historik připomíná život veterána. Z anotace nelze odvodit vlastní návrh kulturní politiky.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-13",
+            "url": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-vypadky-sluzeb-microsoftu-zemrel-valecny-veteran-9656382",
+            "quote": "Michal Šmíd, historik a správce",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "pamet-naroda",
+          "workplace": "Paměť národa",
+          "professionalSource": {
+            "label": "Paměť národa · správa portálu",
+            "url": "https://www.pametnaroda.cz/cs/kontaktujte-nas"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "filip-scherf",
+      "name": "Filip Scherf",
+      "description": "Bezpečnostní a zahraničněpolitický analytik s vazbou na University of St Andrews podle ČRo.",
+      "appearances": [
+        {
+          "date": "2026-11-12",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Zapojení evropských států do jednání o Ukrajině",
+          "url": "https://radiozurnal.rozhlas.cz/poplatky-za-odber-podzemnich-vod-ucast-evropy-pri-jednani-o-ukrajine-rezignace-9656200",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/poplatky-za-odber-podzemnich-vod-ucast-evropy-pri-jednani-o",
+          "roleNote": "ČRo u tohoto vystoupení uvádí profesní vazbu. V anotaci není uvedeno zastupování pracoviště.",
+          "economic": "Anotace řeší složení jednání, bez doloženého postoje k rozpočtovým nákladům nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-12",
+            "url": "https://radiozurnal.rozhlas.cz/poplatky-za-odber-podzemnich-vod-ucast-evropy-pri-jednani-o-ukrajine-rezignace-9656200",
+            "quote": "Filip Scherf, zahraničně-politický a bezpečnostní",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Podklad popisuje zahraničněpolitická jednání. Vlastní návrh na změnu osobních svobod nedokládá.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-12",
+            "url": "https://radiozurnal.rozhlas.cz/poplatky-za-odber-podzemnich-vod-ucast-evropy-pri-jednani-o-ukrajine-rezignace-9656200",
+            "quote": "Filip Scherf, zahraničně-politický a bezpečnostní",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "university-of-st-andrews",
+          "workplace": "University of St Andrews",
+          "professionalSource": {
+            "label": "University of St Andrews · seminář z roku 2025",
+            "url": "https://events.st-andrews.ac.uk/events/centre-for-the-study-of-religion-and-politics-research-seminar-filip-scherf-st-andrews/"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "jaroslava-pokorna-jermanova",
+      "name": "Jaroslava Pokorná Jermanová",
+      "description": "Poslankyně Evropského parlamentu za ANO v době vysílání.",
+      "appearances": [
+        {
+          "date": "2026-11-12",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Financování ČT a ČRo v debatě Evropského parlamentu",
+          "url": "https://radiozurnal.rozhlas.cz/zvyseni-poplatku-za-cerpani-podzemni-vody-jednani-europarlamentu-o-financovani-9656102",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/zvyseni-poplatku-za-cerpani-podzemni-vody-jednani-europarlamentu",
+          "roleNote": "Role při účasti je doložena jmenným seznamem v anotaci ČRo.",
+          "economic": "Změna financování veřejnoprávních médií je ekonomicky relevantní. Anotace neuvádí její vlastní návrh na celkovou změnu veřejných výdajů.",
+          "economicEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-12",
+            "url": "https://radiozurnal.rozhlas.cz/zvyseni-poplatku-za-cerpani-podzemni-vody-jednani-europarlamentu-o-financovani-9656102",
+            "quote": "o chystané změně ve financování českých veřejnoprávních médií",
+            "locator": "Téma příspěvku v anotaci vydání"
+          },
+          "cultural": "Anotace potvrzuje téma veřejnoprávních médií. Osobní návrh konkrétní pojistky redakční nezávislosti v ní není.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-12",
+            "url": "https://radiozurnal.rozhlas.cz/zvyseni-poplatku-za-cerpani-podzemni-vody-jednani-europarlamentu-o-financovani-9656102",
+            "quote": "o chystané změně ve financování českých veřejnoprávních médií",
+            "locator": "Téma příspěvku v anotaci vydání"
+          },
+          "institution": "ano",
+          "affiliationRole": "Europoslankyně za ANO"
+        }
+      ]
+    },
+    {
+      "id": "thibaut-bruttin",
+      "name": "Thibaut Bruttin",
+      "description": "Generální ředitel Reportérů bez hranic (RSF) v době vysílání. Jmenování potvrzuje organizace.",
+      "appearances": [
+        {
+          "date": "2026-11-11",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Nezávislost českých veřejnoprávních médií",
+          "url": "https://radiozurnal.rozhlas.cz/stravovaci-vyhlaska-cviceni-pro-bezpecnost-ukrajiny-reporteri-bez-hranic-o-9655952",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/stravovaci-vyhlaska-cviceni-pro-bezpecnost-ukrajiny-reporteri-bez",
+          "roleNote": "Role při účasti je doložena jmenným seznamem v anotaci ČRo.",
+          "economic": "RSF doloženě požaduje stabilní financování. Z jeho stanovisek nelze určit směr celkové změny daní či přerozdělování.",
+          "economicEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-11",
+            "url": "https://radiozurnal.rozhlas.cz/stravovaci-vyhlaska-cviceni-pro-bezpecnost-ukrajiny-reporteri-bez-hranic-o-9655952",
+            "quote": "chystané změny financování veřejnoprávních médií",
+            "locator": "Téma příspěvku v anotaci vydání"
+          },
+          "cultural": "RSF hájí pojistky nezávislosti redakcí vůči vládě. Citovaný požadavek vyjadřuje pozici organizace, jejímž jménem byl ředitel v pořadu uveden.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-11",
+            "url": "https://radiozurnal.rozhlas.cz/stravovaci-vyhlaska-cviceni-pro-bezpecnost-ukrajiny-reporteri-bez-hranic-o-9655952",
+            "quote": "chystané změny financování veřejnoprávních médií",
+            "locator": "Téma příspěvku v anotaci vydání"
+          },
+          "institution": "reporteri-bez-hranic",
+          "affiliationRole": "Generální ředitel",
+          "professionalSource": {
+            "label": "RSF · jmenování generálním ředitelem",
+            "url": "https://rsf.org/en/thibaut-bruttin-appointed-director-general-reporters-without-borders"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "libor-jelen",
+      "name": "Libor Jelen",
+      "description": "Politický geograf Přírodovědecké fakulty Univerzity Karlovy, doložený ve dvou listopadových vydáních.",
+      "appearances": [
+        {
+          "date": "2026-11-11",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Strategická poloha Kaliningradu",
+          "url": "https://radiozurnal.rozhlas.cz/proc-je-kaliningrad-strategickym-mistem-roztrzka-kolem-pomoci-ukrajine-prazska-9655856",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/proc-je-kaliningrad-strategickym-mistem-roztrzka-kolem-pomoci",
+          "roleNote": "ČRo u tohoto vystoupení uvádí profesní vazbu. V anotaci není uvedeno zastupování pracoviště.",
+          "economic": "Geopolitické vysvětlení nedokládá Jelenův návrh na změnu celkové daňové zátěže.",
+          "economicEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-11",
+            "url": "https://radiozurnal.rozhlas.cz/proc-je-kaliningrad-strategickym-mistem-roztrzka-kolem-pomoci-ukrajine-prazska-9655856",
+            "quote": "Libor Jelen, politický geograf, Přírodovědecká",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Z anotací o geopolitice nelze určit jeho vlastní návrh k osobním právům.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-11",
+            "url": "https://radiozurnal.rozhlas.cz/proc-je-kaliningrad-strategickym-mistem-roztrzka-kolem-pomoci-ukrajine-prazska-9655856",
+            "quote": "Libor Jelen, politický geograf, Přírodovědecká",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "prirodovedecka-fakulta-uk",
+          "workplace": "Přírodovědecká fakulta Univerzity Karlovy"
+        },
+        {
+          "date": "2026-11-19",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Summit Číny, Spojených států a Ruska",
+          "url": "https://radiozurnal.rozhlas.cz/summit-prezidentu-ciny-usa-a-ruska-prvni-schuze-senatu-po-volbach-vstup-firmy-9657559",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/summit-prezidentu-ciny-usa-ruska-prvni-schuze-senatu-po-volbach",
+          "roleNote": "ČRo u tohoto vystoupení uvádí profesní vazbu. V anotaci není uvedeno zastupování pracoviště.",
+          "economic": "Anotace míří na význam setkání velmocí. Jelenův návrh na změnu rozpočtů není doložen.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-19",
+            "url": "https://radiozurnal.rozhlas.cz/summit-prezidentu-ciny-usa-a-ruska-prvni-schuze-senatu-po-volbach-vstup-firmy-9657559",
+            "quote": "Libor Jelen, politický geograf z",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Obsazení je doložené, způsob hodnocení osobních práv z rozhlasové kartičky neplyne.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-19",
+            "url": "https://radiozurnal.rozhlas.cz/summit-prezidentu-ciny-usa-a-ruska-prvni-schuze-senatu-po-volbach-vstup-firmy-9657559",
+            "quote": "Libor Jelen, politický geograf z",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "prirodovedecka-fakulta-uk",
+          "workplace": "Přírodovědecká fakulta Univerzity Karlovy"
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "ondrej-houska",
+      "name": "Ondřej Houska",
+      "description": "Redaktor Hospodářských novin a spoluautor podcastu Bruselský diktát.",
+      "appearances": [
+        {
+          "date": "2026-11-11",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Spor o spojení pomoci Ukrajině s víceletým rozpočtem EU",
+          "url": "https://radiozurnal.rozhlas.cz/proc-je-kaliningrad-strategickym-mistem-roztrzka-kolem-pomoci-ukrajine-prazska-9655856",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/proc-je-kaliningrad-strategickym-mistem-roztrzka-kolem-pomoci",
+          "roleNote": "ČRo u tohoto vystoupení uvádí profesní vazbu. V anotaci není uvedeno zastupování pracoviště.",
+          "economic": "Vydání otevírá spojení pomoci s víceletým rozpočtem EU. Z anotace nelze určit jeho vlastní návrh k výši výdajů.",
+          "economicEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-11",
+            "url": "https://radiozurnal.rozhlas.cz/proc-je-kaliningrad-strategickym-mistem-roztrzka-kolem-pomoci-ukrajine-prazska-9655856",
+            "quote": "Ondřej Houska, redaktor Hospodářských novin",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Text dokládá novinářský komentář k vyjednávání. Nenabízí jeho stanovisko k osobním právům.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-11",
+            "url": "https://radiozurnal.rozhlas.cz/proc-je-kaliningrad-strategickym-mistem-roztrzka-kolem-pomoci-ukrajine-prazska-9655856",
+            "quote": "Ondřej Houska, redaktor Hospodářských novin",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "hospodarske-noviny",
+          "workplace": "Hospodářské noviny"
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "tomas-portlik",
+      "name": "Tomáš Portlík",
+      "description": "ČRo jej v době sestavování nové pražské koalice uvedl jako lídra SPOLU.",
+      "appearances": [
+        {
+          "date": "2026-11-11",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Složení nové pražské radniční koalice",
+          "url": "https://radiozurnal.rozhlas.cz/proc-je-kaliningrad-strategickym-mistem-roztrzka-kolem-pomoci-ukrajine-prazska-9655856",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/proc-je-kaliningrad-strategickym-mistem-roztrzka-kolem-pomoci",
+          "roleNote": "Role při účasti je doložena jmenným seznamem v anotaci ČRo.",
+          "economic": "Anotace dokládá jednání o sestavě vedení hlavního města. Neuvádí návrh na změnu městských výdajů.",
+          "economicEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-11",
+            "url": "https://radiozurnal.rozhlas.cz/proc-je-kaliningrad-strategickym-mistem-roztrzka-kolem-pomoci-ukrajine-prazska-9655856",
+            "quote": "Tomáš Portlík, lídr Spolu",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Z jednání o složení vedení města nelze určit jeho stanovisko k osobním svobodám.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-11",
+            "url": "https://radiozurnal.rozhlas.cz/proc-je-kaliningrad-strategickym-mistem-roztrzka-kolem-pomoci-ukrajine-prazska-9655856",
+            "quote": "Tomáš Portlík, lídr Spolu",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "spolu",
+          "affiliationRole": "Lídr koalice v Praze",
+          "professionalSource": {
+            "label": "ODS · lídr a člen vyjednávacího týmu SPOLU pro Prahu",
+            "url": "https://www.ods.cz/os.praha5/clanek/29042-spolu-pro-prahu-ustavilo-novy-zastupitelsky-klub-vznikl-i-vyjednavaci-a-predevsim-programovy-tym"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    }
+  ]
+}

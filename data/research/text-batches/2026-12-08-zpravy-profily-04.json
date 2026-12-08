@@ -1,0 +1,564 @@
+{
+  "date": "2026-12-08",
+  "guestProfiles": [
+    {
+      "id": "martina-heranova",
+      "name": "Martina Heranová",
+      "description": "V anotaci uvedena jako vedoucí katedry bezpečnostních studií CEVRO Univerzity.",
+      "appearances": [
+        {
+          "date": "2026-11-20",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Narušení polského vzdušného prostoru",
+          "url": "https://radiozurnal.rozhlas.cz/naruseni-vzdusneho-prostoru-polska-bezpecnost-na-zeleznici-horici-hermanicka-9657982",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/naruseni-vzdusneho-prostoru-polska-bezpecnost-na-zeleznici-horici",
+          "roleNote": "ČRo u tohoto vystoupení uvádí profesní vazbu. V anotaci není uvedeno zastupování pracoviště.",
+          "economic": "Textová karta nedokládá návrh na změnu výše veřejných výdajů na obranu.",
+          "economicEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-20",
+            "url": "https://radiozurnal.rozhlas.cz/naruseni-vzdusneho-prostoru-polska-bezpecnost-na-zeleznici-horici-hermanicka-9657982",
+            "quote": "Martina Heranová, vedoucí katedry bezpečnostních",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Popis incidentu není dokladem postoje k osobním svobodám.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-20",
+            "url": "https://radiozurnal.rozhlas.cz/naruseni-vzdusneho-prostoru-polska-bezpecnost-na-zeleznici-horici-hermanicka-9657982",
+            "quote": "Martina Heranová, vedoucí katedry bezpečnostních",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "cevro-univerzita",
+          "workplace": "CEVRO Univerzita"
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "radek-safranek",
+      "name": "Radek Šafránek",
+      "description": "Ředitel technické sekce Drážního úřadu v době pořadu.",
+      "appearances": [
+        {
+          "date": "2026-11-20",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Bezpečnost provozu na železnici",
+          "url": "https://radiozurnal.rozhlas.cz/naruseni-vzdusneho-prostoru-polska-bezpecnost-na-zeleznici-horici-hermanicka-9657982",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/naruseni-vzdusneho-prostoru-polska-bezpecnost-na-zeleznici-horici",
+          "roleNote": "Role při účasti je doložena jmenným seznamem v anotaci ČRo.",
+          "economic": "Anotace o bezpečnosti na železnici neobsahuje rozpočtový návrh.",
+          "economicEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-20",
+            "url": "https://radiozurnal.rozhlas.cz/naruseni-vzdusneho-prostoru-polska-bezpecnost-na-zeleznici-horici-hermanicka-9657982",
+            "quote": "Radek Šafránek, ředitel technické sekce",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Technický dohled nad železnicí nedokládá Šafránkův osobní postoj k právům a svobodám.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-20",
+            "url": "https://radiozurnal.rozhlas.cz/naruseni-vzdusneho-prostoru-polska-bezpecnost-na-zeleznici-horici-hermanicka-9657982",
+            "quote": "Radek Šafránek, ředitel technické sekce",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "drazni-urad",
+          "affiliationRole": "Ředitel technické sekce"
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "tomas-pika",
+      "name": "Tomáš Pika",
+      "description": "Redaktor iROZHLAS.cz. V listopadových Hlavních zprávách přispěl k tématu hořící ostravské haldy.",
+      "appearances": [
+        {
+          "date": "2026-11-20",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Požár haldy v Heřmanicích",
+          "url": "https://radiozurnal.rozhlas.cz/naruseni-vzdusneho-prostoru-polska-bezpecnost-na-zeleznici-horici-hermanicka-9657982",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/naruseni-vzdusneho-prostoru-polska-bezpecnost-na-zeleznici-horici",
+          "roleNote": "Jmenný seznam ČRo v tomto vydání dokládá redakční roli.",
+          "economic": "Z anotace o hořící haldě nelze vyčíst Pikovou podporu konkrétního financování sanace.",
+          "economicEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-20",
+            "url": "https://radiozurnal.rozhlas.cz/naruseni-vzdusneho-prostoru-polska-bezpecnost-na-zeleznici-horici-hermanicka-9657982",
+            "quote": "Tomáš Pika, redaktor serveru iRozhlas",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Redakční příspěvek o požáru nedokládá osobní stanovisko k právům a svobodám.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-20",
+            "url": "https://radiozurnal.rozhlas.cz/naruseni-vzdusneho-prostoru-polska-bezpecnost-na-zeleznici-horici-hermanicka-9657982",
+            "quote": "Tomáš Pika, redaktor serveru iRozhlas",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "cesky-rozhlas",
+          "workplace": "iROZHLAS.cz",
+          "affiliationRole": "Redakční příspěvek ČRo",
+          "stationContributor": true
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "eva-pasekova",
+      "name": "Eva Paseková",
+      "description": "Šéfredaktorka serveru Česká justice v době vysílání.",
+      "appearances": [
+        {
+          "date": "2026-11-20",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Chystaná reforma soudní mapy",
+          "url": "https://radiozurnal.rozhlas.cz/ruske-utoky-na-ukrajinu-reforma-soudni-mapy-narust-pripadu-nakazy-virem-hiv-9657862",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/ruske-utoky-na-ukrajinu-reforma-soudni-mapy-narust-pripadu-nakazy",
+          "roleNote": "ČRo u tohoto vystoupení uvádí profesní vazbu. V anotaci není uvedeno zastupování pracoviště.",
+          "economic": "ČRo uvádí debatu o rozložení soudů. Anotace neuvádí její návrh na celkovou změnu nákladů soudnictví.",
+          "economicEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-20",
+            "url": "https://radiozurnal.rozhlas.cz/ruske-utoky-na-ukrajinu-reforma-soudni-mapy-narust-pripadu-nakazy-virem-hiv-9657862",
+            "quote": "Eva Paseková, šéfredaktorka serveru Česká",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Otázka reformy může zasahovat do přístupu k soudu. Text neuvádí, které změny novinářka prosazuje.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-20",
+            "url": "https://radiozurnal.rozhlas.cz/ruske-utoky-na-ukrajinu-reforma-soudni-mapy-narust-pripadu-nakazy-virem-hiv-9657862",
+            "quote": "Eva Paseková, šéfredaktorka serveru Česká",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "ceska-justice",
+          "workplace": "Česká justice"
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "david-jilich",
+      "name": "David Jilich",
+      "description": "Lékař uvedený jako vedoucí HIV centra Fakultní nemocnice Bulovka.",
+      "appearances": [
+        {
+          "date": "2026-11-20",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Nárůst nově zachycených případů HIV",
+          "url": "https://radiozurnal.rozhlas.cz/ruske-utoky-na-ukrajinu-reforma-soudni-mapy-narust-pripadu-nakazy-virem-hiv-9657862",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/ruske-utoky-na-ukrajinu-reforma-soudni-mapy-narust-pripadu-nakazy",
+          "roleNote": "ČRo u tohoto vystoupení uvádí profesní vazbu. V anotaci není uvedeno zastupování pracoviště.",
+          "economic": "Anotace se ptá na epidemiologický trend. Návrh k financování prevence nebo léčby nedokládá.",
+          "economicEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-20",
+            "url": "https://radiozurnal.rozhlas.cz/ruske-utoky-na-ukrajinu-reforma-soudni-mapy-narust-pripadu-nakazy-virem-hiv-9657862",
+            "quote": "David Jilich, vedoucí HIV centra",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Z uvedení lékaře u epidemiologického údaje neplyne návrh na změnu práv pacientů.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-20",
+            "url": "https://radiozurnal.rozhlas.cz/ruske-utoky-na-ukrajinu-reforma-soudni-mapy-narust-pripadu-nakazy-virem-hiv-9657862",
+            "quote": "David Jilich, vedoucí HIV centra",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "fakultni-nemocnice-bulovka",
+          "workplace": "Fakultní nemocnice Bulovka",
+          "professionalSource": {
+            "label": "Fakultní nemocnice Bulovka · vedení HIV/AIDS centra",
+            "url": "https://bulovka.cz/kliniky-a-oddeleni/klinika-infekcnich-nemoci/kontakty-klinika-infekcnich-nemoci"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "david-marecek",
+      "name": "David Mareček",
+      "description": "Odborník na transatlantické vztahy z Metropolitní univerzity Praha.",
+      "appearances": [
+        {
+          "date": "2026-11-19",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Další pomoc Ukrajině ze strany Koalice ochotných",
+          "url": "https://radiozurnal.rozhlas.cz/koalice-ochotnych-a-pomoc-ukrajine-nove-vedeni-prahy-lecba-rakoviny-slinivky-9657638",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/koalice-ochotnych-pomoc-ukrajine-nove-vedeni-prahy-lecba-rakoviny",
+          "roleNote": "ČRo u tohoto vystoupení uvádí profesní vazbu. V anotaci není uvedeno zastupování pracoviště.",
+          "economic": "Z anotace k plánům spojenců nelze určit postoj k rozpočtovým dopadům pomoci.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-19",
+            "url": "https://radiozurnal.rozhlas.cz/koalice-ochotnych-a-pomoc-ukrajine-nove-vedeni-prahy-lecba-rakoviny-slinivky-9657638",
+            "quote": "David Mareček, odborník na transatlantické",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "ČRo dokládá expertní roli v debatě o mezinárodní spolupráci. Chybí osobní stanovisko na kulturní ose.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-19",
+            "url": "https://radiozurnal.rozhlas.cz/koalice-ochotnych-a-pomoc-ukrajine-nove-vedeni-prahy-lecba-rakoviny-slinivky-9657638",
+            "quote": "David Mareček, odborník na transatlantické",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "metropolitni-univerzita-praha",
+          "workplace": "Metropolitní univerzita Praha"
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "jindrich-sidlo",
+      "name": "Jindřich Šídlo",
+      "description": "Komentátor Seznam Zpráv. V ČRo komentoval nové vedení hlavního města.",
+      "appearances": [
+        {
+          "date": "2026-11-19",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Nové vedení hlavního města Prahy",
+          "url": "https://radiozurnal.rozhlas.cz/koalice-ochotnych-a-pomoc-ukrajine-nove-vedeni-prahy-lecba-rakoviny-slinivky-9657638",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/koalice-ochotnych-pomoc-ukrajine-nove-vedeni-prahy-lecba-rakoviny",
+          "roleNote": "ČRo u tohoto vystoupení uvádí profesní vazbu. V anotaci není uvedeno zastupování pracoviště.",
+          "economic": "Rozhlasový popis volby pražského vedení neobsahuje jeho návrh k městskému rozpočtu.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-19",
+            "url": "https://radiozurnal.rozhlas.cz/koalice-ochotnych-a-pomoc-ukrajine-nove-vedeni-prahy-lecba-rakoviny-slinivky-9657638",
+            "quote": "Jindřich Šídlo, komentátor serveru Seznam",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Komentář k sestavě vedení města v anotaci nemá doložený návrh změny osobních práv.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-19",
+            "url": "https://radiozurnal.rozhlas.cz/koalice-ochotnych-a-pomoc-ukrajine-nove-vedeni-prahy-lecba-rakoviny-slinivky-9657638",
+            "quote": "Jindřich Šídlo, komentátor serveru Seznam",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "seznam-zpravy",
+          "workplace": "Seznam Zprávy",
+          "professionalSource": {
+            "label": "Seznam Zprávy · autorský profil",
+            "url": "https://www.seznamzpravy.cz/autor/jindrich-sidlo-54"
+          }
+        }
+      ]
+    },
+    {
+      "id": "aleksi-sedo",
+      "name": "Aleksi Šedo",
+      "description": "V době vysílání ředitel Národního ústavu pro výzkum rakoviny.",
+      "appearances": [
+        {
+          "date": "2026-11-19",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Záchyt a léčba rakoviny slinivky",
+          "url": "https://radiozurnal.rozhlas.cz/koalice-ochotnych-a-pomoc-ukrajine-nove-vedeni-prahy-lecba-rakoviny-slinivky-9657638",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/koalice-ochotnych-pomoc-ukrajine-nove-vedeni-prahy-lecba-rakoviny",
+          "roleNote": "Role při účasti je doložena jmenným seznamem v anotaci ČRo.",
+          "economic": "ČRo uvádí téma diagnostiky a léčby. Anotace nedokládá konkrétní změnu financování.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-19",
+            "url": "https://radiozurnal.rozhlas.cz/koalice-ochotnych-a-pomoc-ukrajine-nove-vedeni-prahy-lecba-rakoviny-slinivky-9657638",
+            "quote": "Aleksi Šedo, ředitel Národního ústavu",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Z odborného výkladu o diagnostice nelze dovodit změnu v právech nebo osobních svobodách.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-19",
+            "url": "https://radiozurnal.rozhlas.cz/koalice-ochotnych-a-pomoc-ukrajine-nove-vedeni-prahy-lecba-rakoviny-slinivky-9657638",
+            "quote": "Aleksi Šedo, ředitel Národního ústavu",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "narodni-ustav-pro-vyzkum-rakoviny",
+          "affiliationRole": "Ředitel ústavu",
+          "professionalSource": {
+            "label": "NÚVR · odborný profil vedoucího týmu",
+            "url": "https://www.nuvr.cz/vedec/sedo-aleksi/"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "marek-malina",
+      "name": "Marek Malina",
+      "description": "Analytik investiční platformy Portu. V pořadu komentoval situaci firmy v oboru umělé inteligence.",
+      "appearances": [
+        {
+          "date": "2026-11-19",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Dopad zamýšleného vstupu Anthropic na burzu",
+          "url": "https://radiozurnal.rozhlas.cz/summit-prezidentu-ciny-usa-a-ruska-prvni-schuze-senatu-po-volbach-vstup-firmy-9657559",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/summit-prezidentu-ciny-usa-ruska-prvni-schuze-senatu-po-volbach",
+          "roleNote": "ČRo u tohoto vystoupení uvádí profesní vazbu. V anotaci není uvedeno zastupování pracoviště.",
+          "economic": "Burzovní dopad na odvětví je předmětem analýzy. Z textu neplyne Malinův daňový či výdajový návrh.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-19",
+            "url": "https://radiozurnal.rozhlas.cz/summit-prezidentu-ciny-usa-a-ruska-prvni-schuze-senatu-po-volbach-vstup-firmy-9657559",
+            "quote": "Marek Malina, analytik investiční platformy",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Anotace k burzovnímu vstupu firmy nedokládá postoj k právům a svobodám.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-19",
+            "url": "https://radiozurnal.rozhlas.cz/summit-prezidentu-ciny-usa-a-ruska-prvni-schuze-senatu-po-volbach-vstup-firmy-9657559",
+            "quote": "Marek Malina, analytik investiční platformy",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "portu",
+          "workplace": "Portu",
+          "professionalSource": {
+            "label": "Portu · autorský profil analytika",
+            "url": "https://magazin.portu.cz/author/marekmalina/"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "vojtech-simicek",
+      "name": "Vojtěch Šimíček",
+      "description": "Soudce uvedený v pořadu jako předseda volebního senátu Nejvyššího správního soudu.",
+      "appearances": [
+        {
+          "date": "2026-11-18",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Opakování senátních voleb na Žďársku",
+          "url": "https://radiozurnal.rozhlas.cz/opakovani-senatnich-voleb-na-zdarsku-hokejove-ms-zen-do-18-let-sametovy-most-na-9657387",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/opakovani-senatnich-voleb-na-zdarsku-hokejove-ms-zen-do-18-let",
+          "roleNote": "Role při účasti je doložena jmenným seznamem v anotaci ČRo.",
+          "economic": "Téma soudního přezkumu voleb neobsahuje doložený postoj k daním nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-18",
+            "url": "https://radiozurnal.rozhlas.cz/opakovani-senatnich-voleb-na-zdarsku-hokejove-ms-zen-do-18-let-sametovy-most-na-9657387",
+            "quote": "Vojtěch Šimíček, předseda volebního senátu",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Rozhodnutí volebního senátu dokládá výkon soudní funkce. Anotace nepřisuzuje soudci osobní návrh změny volebního práva.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-18",
+            "url": "https://radiozurnal.rozhlas.cz/opakovani-senatnich-voleb-na-zdarsku-hokejove-ms-zen-do-18-let-sametovy-most-na-9657387",
+            "quote": "Vojtěch Šimíček, předseda volebního senátu",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "nejvyssi-spravni-soud",
+          "affiliationRole": "Předseda volebního senátu",
+          "professionalSource": {
+            "label": "Nejvyšší správní soud · obsazení volebního senátu",
+            "url": "https://www.nssoud.cz/aktualne/tiskove-zpravy/detail/skoncila-lhuta-pro-podavani-stiznosti-na-senatni-volby-1"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "petr-sis",
+      "name": "Petr Sís",
+      "description": "Výtvarník uvedený v Hlavních zprávách u projektu Sametový most na Kampě.",
+      "appearances": [
+        {
+          "date": "2026-11-18",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Sametový most na pražské Kampě",
+          "url": "https://radiozurnal.rozhlas.cz/opakovani-senatnich-voleb-na-zdarsku-hokejove-ms-zen-do-18-let-sametovy-most-na-9657387",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/opakovani-senatnich-voleb-na-zdarsku-hokejove-ms-zen-do-18-let",
+          "roleNote": "Role při účasti je doložena jmenným seznamem v anotaci ČRo.",
+          "economic": "K tématu veřejné instalace anotace neuvádí ani financování, ani Sísův veřejný návrh na změnu výdajů.",
+          "economicEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-18",
+            "url": "https://radiozurnal.rozhlas.cz/opakovani-senatnich-voleb-na-zdarsku-hokejove-ms-zen-do-18-let-sametovy-most-na-9657387",
+            "quote": "Petr Sís, světoznámý výtvarník",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Umělecká připomínka listopadu sama nestačí k určení postoje k určité právní normě.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-18",
+            "url": "https://radiozurnal.rozhlas.cz/opakovani-senatnich-voleb-na-zdarsku-hokejove-ms-zen-do-18-let-sametovy-most-na-9657387",
+            "quote": "Petr Sís, světoznámý výtvarník",
+            "locator": "Jmenný seznam v anotaci vydání"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "pavel-suchan",
+      "name": "Pavel Suchan",
+      "description": "Astronom z Astronomického ústavu Akademie věd ČR.",
+      "appearances": [
+        {
+          "date": "2026-11-18",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Sonda Voyager 1 a výzkum mezihvězdného prostoru",
+          "url": "https://radiozurnal.rozhlas.cz/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1-9657252",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1",
+          "roleNote": "ČRo u tohoto vystoupení uvádí profesní vazbu. V anotaci není uvedeno zastupování pracoviště.",
+          "economic": "Otázka se vztahuje k vědeckému využití sondy. Není v ní doloženo stanovisko o rozpočtové podpoře výzkumu.",
+          "economicEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-18",
+            "url": "https://radiozurnal.rozhlas.cz/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1-9657252",
+            "quote": "sonda Voyager 1 přispět k výzkumu mezihvězdného prostoru",
+            "locator": "Téma příspěvku v anotaci vydání"
+          },
+          "cultural": "Téma mezihvězdného prostoru v textu nepřináší postoj k osobním právům.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-18",
+            "url": "https://radiozurnal.rozhlas.cz/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1-9657252",
+            "quote": "sonda Voyager 1 přispět k výzkumu mezihvězdného prostoru",
+            "locator": "Téma příspěvku v anotaci vydání"
+          },
+          "institution": "astronomicky-ustav-av-cr",
+          "workplace": "Astronomický ústav AV ČR",
+          "professionalSource": {
+            "label": "Astronomický ústav · popularizace astronomie a funkce tiskového tajemníka",
+            "url": "https://www.asu.cas.cz/cz/kontakty/tiskovy-tajemnik"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "ondrej-hrab",
+      "name": "Ondřej Hrab",
+      "description": "Vydání jej uvádí za Centrum dokumentárního divadla u premiéry projektu o Václavu Havlovi.",
+      "appearances": [
+        {
+          "date": "2026-11-17",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Česká premiéra představení (Re)Searching Havel",
+          "url": "https://radiozurnal.rozhlas.cz/vyroci-17-listopadu-poskozeni-krymskeho-mostu-predstaveni-researching-havel-9657083",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/vyroci-17-listopadu-poskozeni-krymskeho-mostu-predstaveni",
+          "roleNote": "Role při účasti je doložena jmenným seznamem v anotaci ČRo.",
+          "economic": "Anotace k premiéře nedokládá návrh na úpravu veřejné podpory kultury.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř, anotace vydání (ČRo)",
+            "date": "2026-11-17",
+            "url": "https://radiozurnal.rozhlas.cz/vyroci-17-listopadu-poskozeni-krymskeho-mostu-predstaveni-researching-havel-9657083",
+            "quote": "Ondřej Hrab z Centra dokumentárního",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Doložená je účast na debatě o představení. V textu není uveden postoj k úpravě osobních práv.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř, anotace vydání (ČRo)",
+            "date": "2026-11-17",
+            "url": "https://radiozurnal.rozhlas.cz/vyroci-17-listopadu-poskozeni-krymskeho-mostu-predstaveni-researching-havel-9657083",
+            "quote": "Ondřej Hrab z Centra dokumentárního",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "centrum-dokumentarniho-divadla",
+          "affiliationRole": "Představení divadelního projektu",
+          "professionalSource": {
+            "label": "Otevřená kultura · dramaturgie inscenace (Re)Searching Havel",
+            "url": "https://www.otevrenakultura.cz/cs/divadlo-29/archiv/re-searching-havel/2"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "martin-dorazin",
+      "name": "Martin Dorazín",
+      "description": "Zpravodaj Českého rozhlasu působící na Ukrajině, doložený ve více vydáních Hlavních zpráv.",
+      "appearances": [
+        {
+          "date": "2026-11-17",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Poškození Krymského mostu",
+          "url": "https://radiozurnal.rozhlas.cz/vyroci-17-listopadu-poskozeni-krymskeho-mostu-predstaveni-researching-havel-9657083",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/vyroci-17-listopadu-poskozeni-krymskeho-mostu-predstaveni",
+          "roleNote": "Jmenný seznam ČRo v tomto vydání dokládá redakční roli.",
+          "economic": "V anotacích vysvětluje válečné události. Daňové nebo výdajové stanovisko se z nich nedá určit.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř, anotace vydání (ČRo)",
+            "date": "2026-11-17",
+            "url": "https://radiozurnal.rozhlas.cz/vyroci-17-listopadu-poskozeni-krymskeho-mostu-predstaveni-researching-havel-9657083",
+            "quote": "Martin Dorazín, ukrajinský",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Zprávy o průběhu útoků lze doložit jako redakční příspěvky. Anotace nedokládají jeho návrh k osobním právům.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř, anotace vydání (ČRo)",
+            "date": "2026-11-17",
+            "url": "https://radiozurnal.rozhlas.cz/vyroci-17-listopadu-poskozeni-krymskeho-mostu-predstaveni-researching-havel-9657083",
+            "quote": "Martin Dorazín, ukrajinský",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "cesky-rozhlas",
+          "workplace": "Český rozhlas",
+          "affiliationRole": "Redakční příspěvek ČRo",
+          "stationContributor": true
+        },
+        {
+          "date": "2026-11-21",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Ruské opakované útoky na civilní cíle",
+          "url": "https://radiozurnal.rozhlas.cz/taktika-dvojiho-utoku-rusu-sance-na-uspech-nove-socialni-demokracie-propady-9658060",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/taktika-dvojiho-utoku-rusu-sance-na-uspech-nove-socialni",
+          "roleNote": "Jmenný seznam ČRo v tomto vydání dokládá redakční roli.",
+          "economic": "Otázka se týká průběhu útoků, bez uvedené vazby na rozpočtovou politiku.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-21",
+            "url": "https://radiozurnal.rozhlas.cz/taktika-dvojiho-utoku-rusu-sance-na-uspech-nove-socialni-demokracie-propady-9658060",
+            "quote": "Martin Dorazín, zpravodaj Českého rozhlasu",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Zpravodajský kontext je doložený. Podklad pro vlastní návrh Dorazína k občanským právům zde chybí.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-21",
+            "url": "https://radiozurnal.rozhlas.cz/taktika-dvojiho-utoku-rusu-sance-na-uspech-nove-socialni-demokracie-propady-9658060",
+            "quote": "Martin Dorazín, zpravodaj Českého rozhlasu",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "cesky-rozhlas",
+          "workplace": "Český rozhlas",
+          "affiliationRole": "Redakční příspěvek ČRo",
+          "stationContributor": true
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    }
+  ]
+}

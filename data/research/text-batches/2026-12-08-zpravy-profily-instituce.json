@@ -1,0 +1,1102 @@
+{
+  "date": "2026-12-08",
+  "institutions": [
+    {
+      "name": "Asistence",
+      "id": "asistence",
+      "kind": "Poskytovatel sociálních služeb",
+      "description": "Pražská obecně prospěšná společnost poskytuje osobní asistenci a sociální rehabilitaci lidem s postižením.",
+      "about": "https://www.asistence.org/",
+      "finding": "Asistence testovala individualizovanou podporu v pilotním projektu a prosazuje trvalé zavedení pátého stupně příspěvku na péči.",
+      "publication": "https://www.asistence.org/patystupen/",
+      "example": {
+        "date": "2026-11-25",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Příspěvek na péči pro lidi s nejtěžším postižením · Erik Čipera",
+        "url": "https://radiozurnal.rozhlas.cz/legalizace-svarcsystemu-prispevek-na-peci-o-nejvazneji-zdravotne-postizene-trump-9658904"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-04-09",
+          "document": "Erik Čipera za Asistenci v rozhovoru pro Deník",
+          "url": "https://www.helpnet.cz/monitoring-medii/postizeni-ziji-v-neustalem-strachu-zda-sezenou-peci-i-na-dalsi-mesic/",
+          "reason": "Organizace žádá zvýšení veřejného příspěvku pro konkrétní skupinu lidí s nejtěžším postižením. Cíl je doložen i po skončení pilotu."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-04-09",
+          "document": "Erik Čipera za Asistenci v rozhovoru pro Deník",
+          "url": "https://www.helpnet.cz/monitoring-medii/postizeni-ziji-v-neustalem-strachu-zda-sezenou-peci-i-na-dalsi-mesic/",
+          "reason": "Zdůvodnění popisuje možnost volby domácího prostředí. Doloženým nástrojem je vyšší sociální dávka. Výslovný návrh rozšíření samostatného osobního práva v citovaném požadavku chybí."
+        }
+      ],
+      "logoRules": "https://www.asistence.org/asistence-ma-nove-logo/"
+    },
+    {
+      "name": "NielsenIQ",
+      "id": "nielseniq",
+      "kind": "Výzkumná společnost",
+      "description": "NielsenIQ měří maloobchodní prodeje, spotřebitelské preference a nákupní chování.",
+      "about": "https://nielseniq.com/global/en/",
+      "finding": "V září 2026 NielsenIQ popsal oživení spotřebitelské volby ve střední a východní Evropě. U českého trhu zmiňuje rostoucí význam online prodeje.",
+      "publication": "https://nielseniq.com/global/en/insights/analysis/2026/the-return-of-consumer-choice-in-eastern-europe/",
+      "example": {
+        "date": "2026-11-26",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Výzkum nákupního chování spotřebitelů v Česku · Karel Týra",
+        "url": "https://radiozurnal.rozhlas.cz/mimoradny-summit-lidru-eu-uprava-pravidel-pro-skolni-jidelny-nakupni-chovani-9659174"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-09-22",
+          "document": "NielsenIQ · analýza nákupního chování",
+          "url": "https://nielseniq.com/global/en/insights/analysis/2026/the-return-of-consumer-choice-in-eastern-europe/",
+          "reason": "Výsledky popisují změny prodeje a spotřebitelských preferencí. Článek neformuluje směr změny celkových daní ani sociálních transferů."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-09-22",
+          "document": "NielsenIQ · analýza nákupního chování",
+          "url": "https://nielseniq.com/global/en/insights/analysis/2026/the-return-of-consumer-choice-in-eastern-europe/",
+          "reason": "Spotřebitelská volba v analýze označuje výběr zboží a kanálu. Podklad nedokládá návrh na změnu základních práv."
+        }
+      ]
+    },
+    {
+      "name": "Fórum dárců",
+      "id": "forum-darcu",
+      "kind": "Platforma pro filantropii",
+      "description": "Fórum dárců propojuje nadace, nadační fondy, firmy a neziskové organizace. Sleduje vývoj dárcovství a pořádá odborná setkání.",
+      "about": "https://www.donorsforum.cz/",
+      "finding": "Summit 24. listopadu 2026 se zaměřil na místní filantropii a představení Mapy dárcovství. Jeho program uvádí výkonnou ředitelku Kláru Šplíchalovou.",
+      "publication": "https://www.donorsforum.cz/aktuality/1002/tiskova-zprava-darcovsky-summit-2026.html",
+      "example": {
+        "date": "2026-11-24",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Dobročinné sbírky a podpora místního dárcovství · Klára Šplíchalová",
+        "url": "https://radiozurnal.rozhlas.cz/odolnost-vuci-bezpecnostnim-hrozbam-darcovstvi-v-cesku-limity-na-dovoz-9658753"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-16",
+          "document": "Fórum dárců · oznámení Dárcovského summitu",
+          "url": "https://www.donorsforum.cz/aktuality/1002/tiskova-zprava-darcovsky-summit-2026.html",
+          "reason": "Zpráva popisuje spolupráci státu, firem a nadací. Konkrétní daňový nebo výdajový návrh neuvádí."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-16",
+          "document": "Fórum dárců · oznámení Dárcovského summitu",
+          "url": "https://www.donorsforum.cz/aktuality/1002/tiskova-zprava-darcovsky-summit-2026.html",
+          "reason": "Podpora místních sbírek je doložená. V programu chybí návrh na změnu práv nebo osobní svobody."
+        }
+      ]
+    },
+    {
+      "name": "Asociace školních jídelen",
+      "id": "asociace-skolnich-jidelen",
+      "kind": "Profesní sdružení",
+      "description": "Český spolek sdružuje subjekty a lidi ze školního stravování, zastupuje jejich zájmy a podporuje školení personálu.",
+      "about": "https://asjcr.cz/stanovy-asjcr/",
+      "finding": "Asociace v červnu 2026 informovala o harmonogramu zavádění nového spotřebního koše, který jídelnám rozložil přípravu do pěti fází.",
+      "publication": "https://asjcr.cz/aktualne/",
+      "example": {
+        "date": "2026-11-23",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Rozvolnění pravidel pro školní stravování · Karel Jahoda",
+        "url": "https://radiozurnal.rozhlas.cz/prisnejsi-postihy-na-silnicich-klimaticka-konference-skolni-jidelny-9658352"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-06-01",
+          "document": "AŠJ ČR · harmonogram přechodu na nový spotřební koš",
+          "url": "https://asjcr.cz/aktualne/",
+          "reason": "Popis přechodu nedokládá požadavek sdružení na celkové zvýšení nebo snížení výdajů."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-06-01",
+          "document": "AŠJ ČR · harmonogram přechodu na nový spotřební koš",
+          "url": "https://asjcr.cz/aktualne/",
+          "reason": "Červnový článek informuje o zavádění pravidel. Z něj nelze určit stanovisko spolku k listopadovému rozvolnění ani k právu rodičů na volbu."
+        }
+      ]
+    },
+    {
+      "name": "Federace vlakových čet",
+      "id": "federace-vlakovych-cet",
+      "kind": "Odborová organizace",
+      "description": "Odborová federace zastupuje zaměstnance vlakových čet při jednáních se zaměstnavateli na železnici.",
+      "about": "https://www.fvcr.cz/",
+      "finding": "Podnikovou kolektivní smlouvu se Správou železnic na rok 2023 za Federaci podepsal Robert Benda. ČRo jej v roce 2026 uvedl jako prezidenta Federace.",
+      "publication": "https://www.fvcr.cz/_module_dokumenty/files/PKS%20S%C5%BD%202023.pdf#page=32",
+      "example": {
+        "date": "2026-11-22",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Kontrola návěstidla dalším členem vlakové posádky · Robert Benda",
+        "url": "https://radiozurnal.rozhlas.cz/lekari-bez-opravneni-bezpecnost-na-zeleznici-pribeh-gisele-pelicotove-na-9658166"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-22",
+          "document": "ČRo · otázka a obsazení pořadu",
+          "url": "https://radiozurnal.rozhlas.cz/lekari-bez-opravneni-bezpecnost-na-zeleznici-pribeh-gisele-pelicotove-na-9658166",
+          "reason": "Zapojení dalšího člena posádky do kontroly návěstidla z anotace nedokládá návrh na změnu celkových veřejných výdajů."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-22",
+          "document": "ČRo · otázka a obsazení pořadu",
+          "url": "https://radiozurnal.rozhlas.cz/lekari-bez-opravneni-bezpecnost-na-zeleznici-pribeh-gisele-pelicotove-na-9658166",
+          "reason": "Podklad dokládá provozní bezpečnostní pravidlo. Stanovisko Federace ke změně osobních práv v něm není."
+        }
+      ]
+    },
+    {
+      "name": "Česká federace potravinových bank",
+      "id": "ceska-federace-potravinovych-bank",
+      "kind": "Neziskový spolek",
+      "description": "Federace koordinuje síť potravinových bank a s partnery shromažďuje a rozděluje jídlo lidem v nouzi.",
+      "about": "https://www.potravinovebanky.cz/",
+      "finding": "Po sbírce v listopadu 2026 federace oznámila, že v prodejnách lidé darovali 800 tun potravin a drogerie. Dobová zpráva uvádí jako předsedu Aleše Slavíčka.",
+      "publication": "https://www.potravinovebanky.cz/tiskove-zpravy/cesi-znovu-ukazali-mimoradnou-solidaritu-sbirka-potravin-pomuze-naplnit-tisice-prazdnych-taliru",
+      "example": {
+        "date": "2026-11-14",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Podzimní potravinová sbírka · Aleš Slavíček",
+        "url": "https://radiozurnal.rozhlas.cz/preruseni-letoveho-provozu-nad-usa-ruseni-pravidel-pro-skolni-jidelny-9656557"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-16",
+          "document": "Česká federace potravinových bank · výsledky sbírky v prodejnách",
+          "url": "https://www.potravinovebanky.cz/tiskove-zpravy/cesi-znovu-ukazali-mimoradnou-solidaritu-sbirka-potravin-pomuze-naplnit-tisice-prazdnych-taliru",
+          "reason": "Zdroj zachycuje dobrovolné materiální dary. Konkrétní postoj k celkové veřejné redistribuci není doložen."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-16",
+          "document": "Česká federace potravinových bank · výsledky sbírky v prodejnách",
+          "url": "https://www.potravinovebanky.cz/tiskove-zpravy/cesi-znovu-ukazali-mimoradnou-solidaritu-sbirka-potravin-pomuze-naplnit-tisice-prazdnych-taliru",
+          "reason": "Federace v tiskové zprávě vyzdvihuje solidaritu. Zpráva neformuluje změnu právních pravidel ve společnosti."
+        }
+      ]
+    },
+    {
+      "name": "Asociace nezávislých divadel",
+      "id": "asociace-nezavislych-divadel",
+      "kind": "Profesní sdružení",
+      "description": "Sdružení nezávislých divadel a souborů hájí zájmy členských scén a jedná o podmínkách jejich fungování.",
+      "about": "https://www.andcr.cz/",
+      "finding": "Asociace uspořádala 13. listopadu 2026 happening FUNUS před ministerstvem kultury. Dobová reportáž označuje Lenku Havlíkovou za předsedkyni.",
+      "publication": "https://www.sinmed.cz/aktuality/herci-vyrazili-za-ministrem-klempirem-pod-okny-kancelare-se-rozbreceli-1449.html",
+      "example": {
+        "date": "2026-11-13",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Požadavky pořadatelů happeningu FUNUS · Lenka Havlíková",
+        "url": "https://radiozurnal.rozhlas.cz/rusky-mirovy-plan-a-jeho-podminky-reforma-ods-protestni-happening-funus-9656496"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-13",
+          "document": "SinMed · reportáž z happeningu FUNUS",
+          "url": "https://www.sinmed.cz/aktuality/herci-vyrazili-za-ministrem-klempirem-pod-okny-kancelare-se-rozbreceli-1449.html",
+          "reason": "Reportáž dokládá kritiku kulturní politiky. Nevyčísluje návrh sdružení na změnu celkových výdajů či přerozdělování."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-13",
+          "document": "SinMed · reportáž z happeningu FUNUS",
+          "url": "https://www.sinmed.cz/aktuality/herci-vyrazili-za-ministrem-klempirem-pod-okny-kancelare-se-rozbreceli-1449.html",
+          "reason": "Pořadatelé žádají prostor pro svobodnou a politicky nezávislou kulturu. Reportáž nedokládá konkrétní návrh právní změny."
+        }
+      ]
+    },
+    {
+      "name": "Reportéři bez hranic",
+      "id": "reporteri-bez-hranic",
+      "kind": "Mezinárodní nevládní organizace",
+      "description": "Reportéři bez hranic (RSF) sledují svobodu tisku a podporují nezávislou žurnalistiku a bezpečnost novinářů.",
+      "about": "https://rsf.org/en/team",
+      "finding": "RSF v dubnu 2026 varovali před zrušením poplatků bez spolehlivé náhrady. U případného jiného způsobu financování požadují pojistky proti politickému vlivu.",
+      "publication": "https://rsf.org/en/czechia-rsf-condemns-plan-legislative-ambush-against-public-broadcasting",
+      "example": {
+        "date": "2026-11-11",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Nezávislost českých veřejnoprávních médií · Thibaut Bruttin",
+        "url": "https://radiozurnal.rozhlas.cz/stravovaci-vyhlaska-cviceni-pro-bezpecnost-ukrajiny-reporteri-bez-hranic-o-9655952"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-04-08",
+          "document": "Reportéři bez hranic · stanovisko k českým veřejnoprávním médiím",
+          "url": "https://rsf.org/en/czechia-rsf-condemns-plan-legislative-ambush-against-public-broadcasting",
+          "reason": "Postoj se týká stability a zdroje prostředků. Stanovisko nevyjadřuje změnu celkové daňové zátěže nebo přerozdělování."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-04-08",
+          "document": "Reportéři bez hranic · stanovisko k českým veřejnoprávním médiím",
+          "url": "https://rsf.org/en/czechia-rsf-condemns-plan-legislative-ambush-against-public-broadcasting",
+          "reason": "RSF doloženě požadují víceleté financování a pojistky proti politickému vlivu. Smyslem je zachovat redakční nezávislost při uvažované změně. Podklad neukazuje, že by opatření rozšířilo práva vůči výchozímu stavu."
+        }
+      ]
+    },
+    {
+      "name": "Svaz průmyslu a dopravy ČR",
+      "id": "svaz-prumyslu-a-dopravy-cr",
+      "kind": "Zaměstnavatelský svaz",
+      "description": "Svaz zastupuje podniky a zaměstnavatele v průmyslu a dopravě. Podílí se na sociálním dialogu a organizuje zahraniční mise.",
+      "about": "https://www.spcr.cz/",
+      "finding": "Svaz spolu s Hospodářskou komorou oznámil misi na Ukrajinu na 10.–12. listopadu 2026. Delegaci svazu vedl prezident Jan Rafaj.",
+      "publication": "https://www.spcr.cz/podnikatelska-mise-na-ukrajinu-4",
+      "example": {
+        "date": "2026-11-10",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Podnikatelská mise a investiční příležitosti na Ukrajině · Jan Rafaj",
+        "url": "https://radiozurnal.rozhlas.cz/kyberneticke-utoky-na-tuzemske-banky-investicni-prilezitosti-na-ukrajine-afera-9655579"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-05-13",
+          "document": "Svaz průmyslu a dopravy ČR · zpráva představenstva, s. 6",
+          "url": "https://www.spcr.cz/zprava-predstavenstva-o-cinnosti-2026-05-13#page=6",
+          "reason": "Svaz podporuje zrychlené odpisy a vybrané daňové úlevy pro firmy, zároveň žádá financování vybraných veřejných investic. Doložené kroky samy neurčují dopad na celkové zdanění nebo přerozdělování."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-05-13",
+          "document": "Svaz průmyslu a dopravy ČR · zpráva představenstva, s. 6",
+          "url": "https://www.spcr.cz/zprava-predstavenstva-o-cinnosti-2026-05-13#page=6",
+          "reason": "Zpráva obsahuje hlavně hospodářská a podnikatelská doporučení. Zde doložený návrh k zahraniční misi nevymezuje postoj k osobním právům."
+        }
+      ]
+    },
+    {
+      "name": "Vysoké učení technické v Brně",
+      "id": "vysoke-uceni-technicke-v-brne",
+      "kind": "Veřejná vysoká škola",
+      "description": "Brněnská technická univerzita vyučuje a zkoumá technické obory. Na Fakultě informačních technologií působí výzkumná skupina řečových technologií.",
+      "about": "https://www.vut.cz/",
+      "finding": "VUT uvedlo, že Jana Černockého nominovala vládní rada na Národní cenu vlády Česká hlava za rozvoj řečových technologií. Potvrzuje, že vedl příslušný ústav FIT.",
+      "publication": "https://www.vut.cz/vut/f19528/d360908",
+      "example": {
+        "date": "2026-11-10",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Využití umělé inteligence v řečových technologiích · Jan Černocký",
+        "url": "https://radiozurnal.rozhlas.cz/trilateralni-jednani-v-abu-zabi-studentske-demonstrace-za-nezavislost-medii-9655667?trk=public_post_comment-text"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-09-04",
+          "document": "VUT · oznámení o nominaci Jana Černockého",
+          "url": "https://www.vut.cz/vut/f19528/d360908",
+          "reason": "Doklad se týká výsledků výzkumu a nominace, bez stanoviska univerzity k celkovým veřejným výdajům."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-09-04",
+          "document": "VUT · oznámení o nominaci Jana Černockého",
+          "url": "https://www.vut.cz/vut/f19528/d360908",
+          "reason": "Zpráva o výzkumu řečových technologií sama neobsahuje doporučení k individuálním právům ani k regulaci jejich využívání."
+        }
+      ]
+    },
+    {
+      "name": "Nejvyšší správní soud",
+      "id": "nejvyssi-spravni-soud",
+      "kind": "Soudní instituce",
+      "description": "Nejvyšší správní soud rozhoduje ve správním soudnictví, mimo jiné o podnětech týkajících se senátních voleb.",
+      "about": "https://www.nssoud.cz/",
+      "finding": "V případu senátních voleb na Žďársku vydal volební senát usnesení Vol 11/2026. Předsedal mu Vojtěch Šimíček, kterého ČRo uvedl v téže roli.",
+      "publication": "https://www.nssoud.cz/modalni-obsah/rozhodovaci-cinnost/rozhodnuti-431456?cHash=c79bba25da1419b18b99b2f1f578544f#page=1",
+      "example": {
+        "date": "2026-11-18",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Opakování senátních voleb na Žďársku · Vojtěch Šimíček",
+        "url": "https://radiozurnal.rozhlas.cz/opakovani-senatnich-voleb-na-zdarsku-hokejove-ms-zen-do-18-let-sametovy-most-na-9657387"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-18",
+          "document": "Nejvyšší správní soud · usnesení Vol 11/2026",
+          "url": "https://www.nssoud.cz/modalni-obsah/rozhodovaci-cinnost/rozhodnuti-431456?cHash=c79bba25da1419b18b99b2f1f578544f#page=1",
+          "reason": "Usnesení řeší platnost výsledku voleb. Neobsahuje institucionální návrh na změnu daní nebo přerozdělování."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-18",
+          "document": "Nejvyšší správní soud · usnesení Vol 11/2026",
+          "url": "https://www.nssoud.cz/modalni-obsah/rozhodovaci-cinnost/rozhodnuti-431456?cHash=c79bba25da1419b18b99b2f1f578544f#page=1",
+          "reason": "Soud aplikoval pravidla volebního přezkumu v jednotlivém případě. Usnesení samo nedokládá, že soud navrhuje změnit volební práva."
+        }
+      ]
+    },
+    {
+      "name": "Česká spořitelna",
+      "id": "ceska-sporitelna",
+      "kind": "Banka",
+      "description": "Česká banka poskytuje retailové a podnikové finanční služby. Pro klienty provozuje mobilní a internetové bankovnictví George.",
+      "about": "https://www.csas.cz/cs/o-nas",
+      "finding": "Banka v březnu 2026 popsala detekci podezřelých převodů v aplikaci George a varování před jejich potvrzením. U rozhlasové debaty je bankovní bezpečnost pracovištěm hosta.",
+      "publication": "https://www.csas.cz/cs/o-nas/pro-media/tiskove-zpravy/2026/03/26/novy-kyberbezpecnostni-algoritmus-v-aplikaci-george-snizil-skody-klientu-o-40-procent",
+      "example": {
+        "date": "2026-11-10",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Kybernetické útoky na klienty bank · Petr Zíma",
+        "url": "https://radiozurnal.rozhlas.cz/kyberneticke-utoky-na-tuzemske-banky-investicni-prilezitosti-na-ukrajine-afera-9655579"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-03-26",
+          "document": "Česká spořitelna · bezpečnostní upozornění v aplikaci George",
+          "url": "https://www.csas.cz/cs/o-nas/pro-media/tiskove-zpravy/2026/03/26/novy-kyberbezpecnostni-algoritmus-v-aplikaci-george-snizil-skody-klientu-o-40-procent",
+          "reason": "Tisková zpráva popisuje dopady na škody klientů. Nedokládá stanovisko k celkovým daním nebo přerozdělování."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-03-26",
+          "document": "Česká spořitelna · bezpečnostní upozornění v aplikaci George",
+          "url": "https://www.csas.cz/cs/o-nas/pro-media/tiskove-zpravy/2026/03/26/novy-kyberbezpecnostni-algoritmus-v-aplikaci-george-snizil-skody-klientu-o-40-procent",
+          "reason": "Jde o ochranu klientů před podvody v konkrétní službě. Zdroj neformuluje návrh na změnu práva na soukromí ani finančních svobod."
+        }
+      ]
+    },
+    {
+      "name": "SPOLU",
+      "id": "spolu",
+      "kind": "Volební koalice",
+      "description": "SPOLU pro Prahu je společná kandidátka ODS, TOP 09 a KDU-ČSL. V komunálním volebním období 2026 dohodla společný zastupitelský klub.",
+      "about": "https://www.ods.cz/os.praha5/clanek/29042-spolu-pro-prahu-ustavilo-novy-zastupitelsky-klub-vznikl-i-vyjednavaci-a-predevsim-programovy-tym",
+      "finding": "Říjnová zpráva uvádí Portlíka jako lídra a člena vyjednávacího týmu. Rozhlas jej ve vydání o nové koalici uvádí v této politické roli.",
+      "publication": "https://www.ods.cz/os.praha5/clanek/29042-spolu-pro-prahu-ustavilo-novy-zastupitelsky-klub-vznikl-i-vyjednavaci-a-predevsim-programovy-tym",
+      "example": {
+        "date": "2026-11-11",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Složení nové pražské radniční koalice · Tomáš Portlík",
+        "url": "https://radiozurnal.rozhlas.cz/proc-je-kaliningrad-strategickym-mistem-roztrzka-kolem-pomoci-ukrajine-prazska-9655856"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-10-12",
+          "document": "ODS · vznik pražského klubu a vyjednávacího týmu SPOLU",
+          "url": "https://www.ods.cz/os.praha5/clanek/29042-spolu-pro-prahu-ustavilo-novy-zastupitelsky-klub-vznikl-i-vyjednavaci-a-predevsim-programovy-tym",
+          "reason": "Zpráva popisuje sestavení vyjednávacího týmu. Nedokládá postoj koalice k celkové daňové zátěži nebo přerozdělování."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-10-12",
+          "document": "ODS · vznik pražského klubu a vyjednávacího týmu SPOLU",
+          "url": "https://www.ods.cz/os.praha5/clanek/29042-spolu-pro-prahu-ustavilo-novy-zastupitelsky-klub-vznikl-i-vyjednavaci-a-predevsim-programovy-tym",
+          "reason": "Rozdělení vyjednávací odpovědnosti nepředstavuje postoj koalice ke změně osobních práv."
+        }
+      ]
+    },
+    {
+      "name": "University of St Andrews",
+      "id": "university-of-st-andrews",
+      "kind": "Univerzita",
+      "description": "Skotská univerzita vyučuje a zkoumá mimo jiné mezinárodní vztahy a náboženství ve veřejném životě.",
+      "about": "https://www.st-andrews.ac.uk/",
+      "finding": "V roce 2025 univerzita ohlásila seminář Filipa Scherfa o etice zpravodajské činnosti. ČRo jej o rok později spojil s touto univerzitou v části o účasti Evropy na jednání o Ukrajině.",
+      "publication": "https://events.st-andrews.ac.uk/events/centre-for-the-study-of-religion-and-politics-research-seminar-filip-scherf-st-andrews/",
+      "example": {
+        "date": "2026-11-12",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Zapojení evropských států do jednání o Ukrajině · Filip Scherf",
+        "url": "https://radiozurnal.rozhlas.cz/poplatky-za-odber-podzemnich-vod-ucast-evropy-pri-jednani-o-ukrajine-rezignace-9656200"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-12",
+          "document": "ČRo · téma a role hosta",
+          "url": "https://radiozurnal.rozhlas.cz/poplatky-za-odber-podzemnich-vod-ucast-evropy-pri-jednani-o-ukrajine-rezignace-9656200",
+          "reason": "Zahraničněpolitický výklad hosta k jednání není podkladem pro rozpočtový postoj univerzity."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-12",
+          "document": "ČRo · téma a role hosta",
+          "url": "https://radiozurnal.rozhlas.cz/poplatky-za-odber-podzemnich-vod-ucast-evropy-pri-jednani-o-ukrajine-rezignace-9656200",
+          "reason": "Účast analytika v pořadu sama nedokládá stanovisko univerzity v otázkách práv a svobod."
+        }
+      ]
+    },
+    {
+      "name": "365tipů.cz",
+      "id": "365tipu-cz",
+      "kind": "Technologický web",
+      "description": "Český web založený Danielem Dočekalem publikuje tipy a zprávy o digitálních službách, internetu a bezpečnosti.",
+      "about": "https://365tipu.cz/about/",
+      "finding": "Ve zprávách ze 14. listopadu 2026 web popsal, jak Microsoft po výpadku postupně obnovoval dostupnost služeb. ČRo k tématu pozval šéfredaktora webu.",
+      "publication": "https://365tipu.cz/temata/2026/11/14/",
+      "example": {
+        "date": "2026-11-13",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Celosvětový výpadek internetových služeb Microsoftu · Daniel Dočekal",
+        "url": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-vypadky-sluzeb-microsoftu-zemrel-valecny-veteran-9656382"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-14",
+          "document": "365tipů.cz · přehled technologických zpráv",
+          "url": "https://365tipu.cz/temata/2026/11/14/",
+          "reason": "Přehled popisuje provozní výpadek soukromé služby, bez postoje webu k veřejným daním nebo výdajům."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-14",
+          "document": "365tipů.cz · přehled technologických zpráv",
+          "url": "https://365tipu.cz/temata/2026/11/14/",
+          "reason": "Zpráva o obnově služeb neprosazuje změnu práv uživatelů."
+        }
+      ]
+    },
+    {
+      "name": "Paměť národa",
+      "id": "pamet-naroda",
+      "kind": "Dokumentační sbírka",
+      "description": "Veřejný archiv spravovaný neziskovou organizací Post Bellum dokumentuje životní příběhy pamětníků a historické události.",
+      "about": "https://www.pametnaroda.cz/cs/",
+      "finding": "Sbírka uvádí Michala Šmída jako správce svého portálu. ČRo jej ve vydání z 13. listopadu 2026 představil jako historika a správce archivu.",
+      "publication": "https://www.pametnaroda.cz/cs/kontaktujte-nas",
+      "example": {
+        "date": "2026-11-13",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Život válečného veterána Josefa Turka · Michal Šmíd",
+        "url": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-vypadky-sluzeb-microsoftu-zemrel-valecny-veteran-9656382"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-13",
+          "document": "ČRo · vzpomínková část a dobové obsazení",
+          "url": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-vypadky-sluzeb-microsoftu-zemrel-valecny-veteran-9656382",
+          "reason": "Připomenutí životního příběhu veterána nedokládá institucionální postoj sbírky k veřejnému financování."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-13",
+          "document": "ČRo · vzpomínková část a dobové obsazení",
+          "url": "https://radiozurnal.rozhlas.cz/mimoradna-dan-na-rafinerie-vypadky-sluzeb-microsoftu-zemrel-valecny-veteran-9656382",
+          "reason": "Příspěvek připomíná život pamětníka. Anotace neuvádí návrh sbírky na právní změnu."
+        }
+      ]
+    },
+    {
+      "name": "Hvězdárna a planetárium Brno",
+      "id": "hvezdarna-a-planetarium-brno",
+      "kind": "Popularizační instituce",
+      "description": "Brněnská hvězdárna a planetárium pořádá projekce, přednášky a astronomická pozorování pro veřejnost.",
+      "about": "https://www.hvezdarna.cz/",
+      "finding": "Program pro veřejnost uvádí mezi přednášejícími popularizátory Pavla Gabzdyla a Tomáše Přibyla. ČRo uvedl Přibyla u tématu letu Starship.",
+      "publication": "https://www.hvezdarna.cz/?datum=2026-8-27&type=verejnost",
+      "example": {
+        "date": "2026-11-15",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Let kosmické lodi Starship · Tomáš Přibyl",
+        "url": "https://radiozurnal.rozhlas.cz/demonstrace-na-letne-vymeni-ukrajina-donbas-otevrene-dvere-veznic-vesmirna-lod-9656647"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-15",
+          "document": "ČRo · téma letu Starship a seznam hostů",
+          "url": "https://radiozurnal.rozhlas.cz/demonstrace-na-letne-vymeni-ukrajina-donbas-otevrene-dvere-veznic-vesmirna-lod-9656647",
+          "reason": "Rozbor letu kosmické lodi neobsahuje doporučení hvězdárny k financování dopravy nebo kosmonautiky."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-15",
+          "document": "ČRo · téma letu Starship a seznam hostů",
+          "url": "https://radiozurnal.rozhlas.cz/demonstrace-na-letne-vymeni-ukrajina-donbas-otevrene-dvere-veznic-vesmirna-lod-9656647",
+          "reason": "Technické téma letu nedokládá stanovisko instituce k právům a svobodám."
+        }
+      ]
+    },
+    {
+      "name": "Centrum dokumentárního divadla",
+      "id": "centrum-dokumentarniho-divadla",
+      "kind": "Kulturní organizace",
+      "description": "Centrum se věnuje dokumentárnímu divadlu. Podílí se na inscenacích, které pracují s historickými materiály a veřejnými událostmi.",
+      "about": "https://www.otevrenakultura.cz/cs/divadlo-29/archiv/re-searching-havel/2",
+      "finding": "Pardubický pořadatel uvádí centrum jako koproducenta (Re)Searching Havel a Ondřeje Hraba jako dramaturga.",
+      "publication": "https://www.otevrenakultura.cz/cs/divadlo-29/archiv/re-searching-havel/2",
+      "example": {
+        "date": "2026-11-17",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Česká premiéra představení (Re)Searching Havel · Ondřej Hrab",
+        "url": "https://radiozurnal.rozhlas.cz/vyroci-17-listopadu-poskozeni-krymskeho-mostu-predstaveni-researching-havel-9657083"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-17",
+          "document": "Otevřená kultura · program a kredity inscenace",
+          "url": "https://www.otevrenakultura.cz/cs/divadlo-29/archiv/re-searching-havel/2",
+          "reason": "Kredity uvádějí veřejnou podporu projektu. Financování konkrétního představení nedokládá postoj centra k celkovým výdajům."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-17",
+          "document": "Otevřená kultura · program a kredity inscenace",
+          "url": "https://www.otevrenakultura.cz/cs/divadlo-29/archiv/re-searching-havel/2",
+          "reason": "Program dokládá uměleckou interpretaci Havlova odkazu. Neuvádí návrh centra na úpravu zákona či práv jednotlivců."
+        }
+      ]
+    },
+    {
+      "name": "Astronomický ústav AV ČR",
+      "id": "astronomicky-ustav-av-cr",
+      "kind": "Veřejná výzkumná instituce",
+      "description": "Ústav Akademie věd zkoumá vesmírná tělesa a popularizuje výsledky astronomie a astrofyziky.",
+      "about": "https://www.asu.cas.cz/cz",
+      "finding": "Ústav uvádí Pavla Suchana jako tiskového tajemníka, který se věnuje popularizaci astronomie. ČRo jej představil jako astronoma při otázce o sondě Voyager 1.",
+      "publication": "https://www.asu.cas.cz/cz/kontakty/tiskovy-tajemnik",
+      "example": {
+        "date": "2026-11-18",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Sonda Voyager 1 a výzkum mezihvězdného prostoru · Pavel Suchan",
+        "url": "https://radiozurnal.rozhlas.cz/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1-9657252"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-18",
+          "document": "ČRo · pořad o využití sondy Voyager 1",
+          "url": "https://radiozurnal.rozhlas.cz/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1-9657252",
+          "reason": "Popularizace výzkumu mezihvězdného prostoru v pořadu nedokládá požadavek ústavu na změnu výdajů."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-18",
+          "document": "ČRo · pořad o využití sondy Voyager 1",
+          "url": "https://radiozurnal.rozhlas.cz/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1-9657252",
+          "reason": "Anotace vědecké otázky neuvádí institucionální stanovisko k osobním právům."
+        }
+      ]
+    },
+    {
+      "name": "Portu",
+      "id": "portu",
+      "kind": "Investiční platforma",
+      "description": "Investiční platforma pro drobné investory provozuje magazín s komentáři k trhům a investování.",
+      "about": "https://www.portu.cz/",
+      "finding": "Portu publikuje komentáře Marka Maliny k finančním trhům a technologickým společnostem. V ČRo byl uveden jako analytik platformy.",
+      "publication": "https://magazin.portu.cz/author/marekmalina/",
+      "example": {
+        "date": "2026-11-19",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Dopad zamýšleného vstupu Anthropic na burzu · Marek Malina",
+        "url": "https://radiozurnal.rozhlas.cz/summit-prezidentu-ciny-usa-a-ruska-prvni-schuze-senatu-po-volbach-vstup-firmy-9657559"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-19",
+          "document": "ČRo · téma a role hosta",
+          "url": "https://radiozurnal.rozhlas.cz/summit-prezidentu-ciny-usa-a-ruska-prvni-schuze-senatu-po-volbach-vstup-firmy-9657559",
+          "reason": "Otázka k plánovanému burzovnímu vstupu firmy se netýká návrhu platformy na změnu celkových daní ani přerozdělování."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-19",
+          "document": "ČRo · téma a role hosta",
+          "url": "https://radiozurnal.rozhlas.cz/summit-prezidentu-ciny-usa-a-ruska-prvni-schuze-senatu-po-volbach-vstup-firmy-9657559",
+          "reason": "Zdroj nedokládá, že by Portu mělo k burzovnímu vstupu firmy stanovisko o změně osobních práv nebo pravidel."
+        }
+      ]
+    },
+    {
+      "name": "Národní ústav pro výzkum rakoviny",
+      "id": "narodni-ustav-pro-vyzkum-rakoviny",
+      "kind": "Výzkumná síť",
+      "description": "Ústav propojuje výzkumné týmy zaměřené na vznik, diagnostiku a léčbu nádorových onemocnění.",
+      "about": "https://www.nuvr.cz/",
+      "finding": "Ústav 23. listopadu 2026 převzal článek Zdravotnického deníku o záměru ministerstva zkrátit cestu pacientů s nádorem slinivky ke specializované operaci.",
+      "publication": "https://www.nuvr.cz/2026/11/23/u-rakoviny-slinivky-rozhoduje-cas-ministerstvo-chce-pacientum-zrychlit-cestu-k-operaci/",
+      "example": {
+        "date": "2026-11-19",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Záchyt a léčba rakoviny slinivky · Aleksi Šedo",
+        "url": "https://radiozurnal.rozhlas.cz/koalice-ochotnych-a-pomoc-ukrajine-nove-vedeni-prahy-lecba-rakoviny-slinivky-9657638"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-20",
+          "document": "Zdravotnický deník převzatý NÚVR · dostupnost operací slinivky",
+          "url": "https://www.nuvr.cz/2026/11/23/u-rakoviny-slinivky-rozhoduje-cas-ministerstvo-chce-pacientum-zrychlit-cestu-k-operaci/",
+          "reason": "Zpráva popisuje organizaci specializované péče a záměr ministerstva. Podklad pro vlastní návrh ústavu na celkovou změnu financování chybí."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-20",
+          "document": "Zdravotnický deník převzatý NÚVR · dostupnost operací slinivky",
+          "url": "https://www.nuvr.cz/2026/11/23/u-rakoviny-slinivky-rozhoduje-cas-ministerstvo-chce-pacientum-zrychlit-cestu-k-operaci/",
+          "reason": "Organizace péče se může dotýkat přístupu pacientů k léčbě. Zpráva nedokládá stanovisko ústavu k právnímu nároku pacientů."
+        }
+      ]
+    },
+    {
+      "name": "Fakultní nemocnice Bulovka",
+      "id": "fakultni-nemocnice-bulovka",
+      "kind": "Fakultní nemocnice",
+      "description": "Pražská nemocnice provozuje Kliniku infekčních nemocí, do níž patří specializované HIV/AIDS centrum.",
+      "about": "https://bulovka.cz/",
+      "finding": "Nemocnice uvádí Davida Jilicha jako vedoucího HIV/AIDS centra. ČRo jej se stejnou funkcí pozval k otázce nárůstu nových případů.",
+      "publication": "https://bulovka.cz/kliniky-a-oddeleni/klinika-infekcnich-nemoci/kontakty-klinika-infekcnich-nemoci",
+      "example": {
+        "date": "2026-11-20",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Nárůst nově zachycených případů HIV · David Jilich",
+        "url": "https://radiozurnal.rozhlas.cz/ruske-utoky-na-ukrajinu-reforma-soudni-mapy-narust-pripadu-nakazy-virem-hiv-9657862"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-20",
+          "document": "ČRo · téma infekčního lékařství a role hosta",
+          "url": "https://radiozurnal.rozhlas.cz/ruske-utoky-na-ukrajinu-reforma-soudni-mapy-narust-pripadu-nakazy-virem-hiv-9657862",
+          "reason": "Popis vývoje diagnóz nesvědčí o návrhu nemocnice na změnu celkových výdajů na zdravotnictví."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-20",
+          "document": "ČRo · téma infekčního lékařství a role hosta",
+          "url": "https://radiozurnal.rozhlas.cz/ruske-utoky-na-ukrajinu-reforma-soudni-mapy-narust-pripadu-nakazy-virem-hiv-9657862",
+          "reason": "Z tématu nákazy a uvedení lékaře nelze určit stanovisko nemocnice k právům pacientů."
+        }
+      ]
+    },
+    {
+      "name": "Česká justice",
+      "id": "ceska-justice",
+      "kind": "Zpravodajský web",
+      "description": "Česká justice se věnuje soudnictví, právním sporům a fungování justičních institucí.",
+      "about": "https://www.ceska-justice.cz/",
+      "finding": "Web v září 2026 popsal zásahy soudů do komunálních kandidátek. V listopadu ČRo uvedl jeho šéfredaktorku u debaty o reformě soudní mapy.",
+      "publication": "https://www.ceska-justice.cz/2026/09/uredni-uzaverka-zmenila-mapu-rijnovych-voleb-soudy-zasah-kandidatky/",
+      "example": {
+        "date": "2026-11-20",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Chystaná reforma soudní mapy · Eva Paseková",
+        "url": "https://radiozurnal.rozhlas.cz/ruske-utoky-na-ukrajinu-reforma-soudni-mapy-narust-pripadu-nakazy-virem-hiv-9657862"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-20",
+          "document": "ČRo · chystané změny v rozložení soudů",
+          "url": "https://radiozurnal.rozhlas.cz/ruske-utoky-na-ukrajinu-reforma-soudni-mapy-narust-pripadu-nakazy-virem-hiv-9657862",
+          "reason": "Představení šéfredaktorky neobsahuje návrh redakce na financování soudní sítě."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-20",
+          "document": "ČRo · chystané změny v rozložení soudů",
+          "url": "https://radiozurnal.rozhlas.cz/ruske-utoky-na-ukrajinu-reforma-soudni-mapy-narust-pripadu-nakazy-virem-hiv-9657862",
+          "reason": "Reforma se může dotýkat dostupnosti soudů, ale anotace neuvádí stanovisko redakce k právu na soudní ochranu."
+        }
+      ]
+    },
+    {
+      "name": "CzechCrunch",
+      "id": "czechcrunch",
+      "kind": "Zpravodajský web",
+      "description": "Český zpravodajský web se věnuje podnikání, technologiím a kultuře.",
+      "about": "https://cc.cz/",
+      "finding": "Luboš Kreč pro web v listopadu 2026 psal o vedení Nvidie. ČRo jej u tématu změn ve vedení uvedl jako zástupce šéfredaktora.",
+      "publication": "https://cc.cz/sex-cipy-a-agenti-nejmocnejsiho-muze-ai-revoluce-pohlcuje-spionske-drama-s-milenkou-a-cinskymi-cachry/",
+      "example": {
+        "date": "2026-11-24",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Návrat Jensena Huanga do čela společnosti Nvidia · Luboš Kreč",
+        "url": "https://radiozurnal.rozhlas.cz/obrana-vychodni-hranice-nato-satelit-s-jadernou-nalozi-navrat-jensena-huanga-9658616"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-24",
+          "document": "ČRo · návrat Jensena Huanga do čela Nvidie",
+          "url": "https://radiozurnal.rozhlas.cz/obrana-vychodni-hranice-nato-satelit-s-jadernou-nalozi-navrat-jensena-huanga-9658616",
+          "reason": "Rozbor vývoje technologické firmy nedokládá postoj webu k celkové daňové zátěži nebo přerozdělování."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-24",
+          "document": "ČRo · návrat Jensena Huanga do čela Nvidie",
+          "url": "https://radiozurnal.rozhlas.cz/obrana-vychodni-hranice-nato-satelit-s-jadernou-nalozi-navrat-jensena-huanga-9658616",
+          "reason": "Komentář k vývoji v soukromé firmě neobsahuje institucionální návrh na změnu práv nebo svobod."
+        }
+      ]
+    },
+    {
+      "name": "Drážní úřad",
+      "id": "drazni-urad",
+      "kind": "Správní úřad",
+      "description": "Drážní úřad vykonává státní správu a odborný dohled v drážní dopravě. Podílí se na stanovování a kontrole podmínek bezpečného provozu.",
+      "about": "https://ducr.cz/",
+      "finding": "Mezi dokumenty úřadu jsou otázky k odborné způsobilosti k řízení vozidel, které se zabývají také návěstmi. V ČRo vystoupil ředitel technické sekce u otázky bezpečnosti posádky.",
+      "publication": "https://ducr.cz/wp-content/uploads/2024/02/Otazky-VOZ_web-DU_2024-02.pdf#page=112",
+      "example": {
+        "date": "2026-11-20",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Bezpečnost provozu na železnici · Radek Šafránek",
+        "url": "https://radiozurnal.rozhlas.cz/naruseni-vzdusneho-prostoru-polska-bezpecnost-na-zeleznici-horici-hermanicka-9657982"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-20",
+          "document": "ČRo · bezpečnost na železnici a role hosta",
+          "url": "https://radiozurnal.rozhlas.cz/naruseni-vzdusneho-prostoru-polska-bezpecnost-na-zeleznici-horici-hermanicka-9657982",
+          "reason": "Technický postup k bezpečnosti provozu nedokládá návrh úřadu na změnu financování nebo veřejných výdajů."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-20",
+          "document": "ČRo · bezpečnost na železnici a role hosta",
+          "url": "https://radiozurnal.rozhlas.cz/naruseni-vzdusneho-prostoru-polska-bezpecnost-na-zeleznici-horici-hermanicka-9657982",
+          "reason": "Podklad řeší dodržení provozní signalizace. Stanovisko úřadu k osobním právům z něj neplyne."
+        }
+      ]
+    },
+    {
+      "name": "Holkey Náchod",
+      "id": "holkey-nachod",
+      "kind": "Amatérský sportovní tým",
+      "description": "Ženský hokejový tým z Náchoda je doložen v soutěžních zápisech amatérské ligy.",
+      "about": "https://www.ahl.cz/soutez/soutez_zen/zapas/?zapasid=44105",
+      "finding": "Oficiální soutěžní zápis utkání s týmem Mamby uvádí Lucii Konečnou u gólu Holkey. ČRo ji představil s tímto týmem u debaty o ženském hokeji.",
+      "publication": "https://www.ahl.cz/soutez/soutez_zen/zapas/?zapasid=44105",
+      "example": {
+        "date": "2026-11-09",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Reakce ženského hokeje na výrok ministra · Lucie Konečná",
+        "url": "https://radiozurnal.rozhlas.cz/konference-osn-o-zmene-klimatu-jak-se-chovat-pri-strelbe-zensky-hokej-9655309"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-09",
+          "document": "ČRo · ženský hokej, otázka a obsazení",
+          "url": "https://radiozurnal.rozhlas.cz/konference-osn-o-zmene-klimatu-jak-se-chovat-pri-strelbe-zensky-hokej-9655309",
+          "reason": "Anotace k ženskému hokeji nedokládá požadavek týmu na změnu veřejných výdajů."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-09",
+          "document": "ČRo · ženský hokej, otázka a obsazení",
+          "url": "https://radiozurnal.rozhlas.cz/konference-osn-o-zmene-klimatu-jak-se-chovat-pri-strelbe-zensky-hokej-9655309",
+          "reason": "Vydání se dotýká účasti žen ve sportu. Záznam soutěže dokládá účast týmu, bez postoje k určitému právnímu pravidlu."
+        }
+      ]
+    }
+  ],
+  "images": {
+    "jindrich-sidlo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Jind%C5%99ich_%C5%A0%C3%ADdlo_%282022%29.jpg",
+      "credit": "Jindřich Nosek (NoJin)",
+      "license": "CC BY-SA 4.0",
+      "alt": "Portrét Jindřicha Šídla z roku 2022"
+    },
+    "jaroslava-pokorna-jermanova": {
+      "source": "https://commons.wikimedia.org/wiki/File:Member_of_the_European_Parliament_Jaroslava_Pokorn%C3%A1_Jermanov%C3%A1.jpg",
+      "credit": "© European Union 2024 – Source: European Parliament",
+      "license": "Podmínky Evropského parlamentu",
+      "alt": "Oficiální portrét Jaroslavy Pokorné Jermanové z roku 2024"
+    },
+    "reporteri-bez-hranic": {
+      "source": "https://commons.wikimedia.org/wiki/File:Reporters_Without_Borders.png",
+      "credit": "Reporters Without Borders",
+      "license": "Public domain",
+      "alt": "Anglické logo organizace Reportéři bez hranic"
+    }
+  },
+  "assessments": [
+    {
+      "id": "asistence-economic-2026",
+      "subject": "asistence",
+      "organization": "Asistence",
+      "axis": "economic",
+      "score": 1,
+      "since": "2026-04-09",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "acd7c06",
+      "reviewedAt": "2026-12-08",
+      "reason": "Asistence požaduje vyšší příspěvek z veřejných prostředků pro lidi s nejtěžším postižením žijící doma. Je to cílené navýšení redistribuce v jedné dávce.",
+      "counterevidence": "Původní pilot skončil v roce 2024. Dubnové vyjádření potvrzuje pokračující požadavek na vyšší příspěvek a odlišuje průběžné zvýšení 4+ od pátého stupně. Anotace ČRo z 25. listopadu uvádí, že rozpočet s navýšením nepočítal. Jde o výsledek vládního plánování, nikoli odvolání požadavku Asistence.",
+      "evidence": {
+        "author": "Erik Čipera jako ředitel organizace Asistence, rozhovor pro Deník",
+        "date": "2026-04-09",
+        "url": "https://www.helpnet.cz/monitoring-medii/postizeni-ziji-v-neustalem-strachu-zda-sezenou-peci-i-na-dalsi-mesic/",
+        "quote": "Zdvojnásobení stupně 4+ je náš požadavek na nového ministra práce a sociálních věcí.",
+        "locator": "Odpověď k dopadu dřívějšího zvýšení příspěvku 4+"
+      },
+      "evidenceHash": "ee16871977d6ab9e7ed2cb11caa8990cb4c02e8319332ce435253a823d239a42"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://radiozurnal.rozhlas.cz/legalizace-svarcsystemu-prispevek-na-peci-o-nejvazneji-zdravotne-postizene-trump-9658904",
+      "date": "2026-11-25",
+      "person": "Erik Čipera",
+      "capacity": "institution",
+      "organization": "Asistence",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "asistence-economic-2026",
+      "source": "https://radiozurnal.rozhlas.cz/legalizace-svarcsystemu-prispevek-na-peci-o-nejvazneji-zdravotne-postizene-trump-9658904",
+      "quote": "se v rozpočtu na příští rok nepočítá se zvýšením příspěvku na péči",
+      "reason": "Asistence požaduje vyšší příspěvek z veřejných prostředků pro lidi s nejtěžším postižením žijící doma. Je to cílené navýšení redistribuce v jedné dávce.",
+      "author": "Vladimír Kroc, anotace vydání (ČRo)",
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "acd7c06",
+      "origin": "automated",
+      "revision": 1,
+      "scopeSource": "https://www.helpnet.cz/monitoring-medii/postizeni-ziji-v-neustalem-strachu-zda-sezenou-peci-i-na-dalsi-mesic/"
+    },
+    {
+      "edition": "https://radiozurnal.rozhlas.cz/legalizace-svarcsystemu-prispevek-na-peci-o-nejvazneji-zdravotne-postizene-trump-9658904",
+      "date": "2026-11-25",
+      "person": "Erik Čipera",
+      "capacity": "institution",
+      "organization": "Asistence",
+      "axis": "cultural",
+      "status": "awaiting",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/legalizace-svarcsystemu-prispevek-na-peci-o-nejvazneji-zdravotne-postizene-trump-9658904",
+      "quote": "se v rozpočtu na příští rok nepočítá se zvýšením příspěvku na péči",
+      "reason": "Zdůvodnění popisuje možnost volby domácího prostředí. Doloženým nástrojem je vyšší sociální dávka. Výslovný návrh rozšíření samostatného osobního práva v citovaném požadavku chybí.",
+      "author": "Vladimír Kroc, anotace vydání (ČRo)",
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "acd7c06",
+      "origin": "automated",
+      "revision": 1,
+      "scopeSource": "https://www.helpnet.cz/monitoring-medii/postizeni-ziji-v-neustalem-strachu-zda-sezenou-peci-i-na-dalsi-mesic/"
+    },
+    {
+      "edition": "https://radiozurnal.rozhlas.cz/stravovaci-vyhlaska-cviceni-pro-bezpecnost-ukrajiny-reporteri-bez-hranic-o-9655952",
+      "date": "2026-11-11",
+      "person": "Thibaut Bruttin",
+      "capacity": "institution",
+      "organization": "Reportéři bez hranic",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/stravovaci-vyhlaska-cviceni-pro-bezpecnost-ukrajiny-reporteri-bez-hranic-o-9655952",
+      "quote": "chystané změny financování veřejnoprávních médií",
+      "reason": "RSF hájí pojistky nezávislosti redakcí vůči vládě. Citovaný požadavek vyjadřuje pozici organizace, jejímž jménem byl ředitel v pořadu uveden.",
+      "author": "Věra Štechrová, anotace vydání (ČRo)",
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "acd7c06",
+      "origin": "automated",
+      "revision": 1,
+      "scopeSource": "https://rsf.org/en/czechia-rsf-condemns-plan-legislative-ambush-against-public-broadcasting"
+    },
+    {
+      "edition": "https://radiozurnal.rozhlas.cz/upravy-podpory-v-nezamestnanosti-zmeny-financovani-verejnopravnich-medii-svoboda-9659034",
+      "date": "2026-11-25",
+      "person": "Aleš Juchelka",
+      "capacity": "politician",
+      "organization": "ANO",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "ano-economic-2025",
+      "source": "https://radiozurnal.rozhlas.cz/upravy-podpory-v-nezamestnanosti-zmeny-financovani-verejnopravnich-medii-svoboda-9659034",
+      "quote": "se po koaličním kompromisu sníží podpora v nezaměstnanosti",
+      "reason": "Podpora v nezaměstnanosti je rozpočtové téma. Anotace nedokládá osobní stanovisko k celkové výši přerozdělování.",
+      "author": "Vladimír Kroc, anotace vydání (ČRo)",
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "acd7c06",
+      "origin": "automated",
+      "revision": 1
+    },
+    {
+      "edition": "https://radiozurnal.rozhlas.cz/zvyseni-poplatku-za-cerpani-podzemni-vody-jednani-europarlamentu-o-financovani-9656102",
+      "date": "2026-11-12",
+      "person": "Jaroslava Pokorná Jermanová",
+      "capacity": "politician",
+      "organization": "ANO",
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "ano-economic-2025",
+      "source": "https://radiozurnal.rozhlas.cz/zvyseni-poplatku-za-cerpani-podzemni-vody-jednani-europarlamentu-o-financovani-9656102",
+      "quote": "o chystané změně ve financování českých veřejnoprávních médií",
+      "reason": "Změna financování veřejnoprávních médií je ekonomicky relevantní. Anotace neuvádí její vlastní návrh na celkovou změnu veřejných výdajů.",
+      "author": "Věra Štechrová, anotace vydání (ČRo)",
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "acd7c06",
+      "origin": "automated",
+      "revision": 1
+    },
+    {
+      "edition": "https://radiozurnal.rozhlas.cz/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1-9657252",
+      "date": "2026-11-18",
+      "person": "Pavel Suchan",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1-9657252",
+      "quote": "sonda Voyager 1 přispět k výzkumu mezihvězdného prostoru",
+      "reason": "Anotace vymezuje samostatný odborný příspěvek jako výklad využití sondy Voyager 1 ve výzkumu mezihvězdného prostoru. Jde o vědecké nebo technické téma bez doložené otázky k daním, výdajům nebo přerozdělování.",
+      "author": "Věra Štechrová, anotace vydání (ČRo)",
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "acd7c06",
+      "origin": "automated",
+      "revision": 1
+    },
+    {
+      "edition": "https://radiozurnal.rozhlas.cz/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1-9657252",
+      "date": "2026-11-18",
+      "person": "Pavel Suchan",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/zabezpecovaci-system-etcs-kercsky-most-sonda-voyager-1-9657252",
+      "quote": "sonda Voyager 1 přispět k výzkumu mezihvězdného prostoru",
+      "reason": "Anotace vymezuje samostatný odborný příspěvek jako výklad využití sondy Voyager 1 ve výzkumu mezihvězdného prostoru. Doložená otázka se nevztahuje k právům, osobní volbě ani závazným společenským pravidlům.",
+      "author": "Věra Štechrová, anotace vydání (ČRo)",
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "acd7c06",
+      "origin": "automated",
+      "revision": 1
+    },
+    {
+      "edition": "https://radiozurnal.rozhlas.cz/demonstrace-na-letne-vymeni-ukrajina-donbas-otevrene-dvere-veznic-vesmirna-lod-9656647",
+      "date": "2026-11-15",
+      "person": "Tomáš Přibyl",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/demonstrace-na-letne-vymeni-ukrajina-donbas-otevrene-dvere-veznic-vesmirna-lod-9656647",
+      "quote": "startuje novou éru v letech do kosmu",
+      "reason": "Doloženým tématem jeho samostatné části je návrat kosmické lodi Starship na základnu a význam zkoušky pro kosmonautiku. Jde o vědecké nebo technické téma bez doložené otázky k daním, výdajům nebo přerozdělování.",
+      "author": "Vladimír Kroc, anotace vydání (ČRo)",
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "acd7c06",
+      "origin": "automated",
+      "revision": 1
+    },
+    {
+      "edition": "https://radiozurnal.rozhlas.cz/demonstrace-na-letne-vymeni-ukrajina-donbas-otevrene-dvere-veznic-vesmirna-lod-9656647",
+      "date": "2026-11-15",
+      "person": "Tomáš Přibyl",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/demonstrace-na-letne-vymeni-ukrajina-donbas-otevrene-dvere-veznic-vesmirna-lod-9656647",
+      "quote": "startuje novou éru v letech do kosmu",
+      "reason": "Doloženým tématem jeho samostatné části je návrat kosmické lodi Starship na základnu a význam zkoušky pro kosmonautiku. Doložená otázka se nevztahuje k právům, osobní volbě ani závazným společenským pravidlům.",
+      "author": "Vladimír Kroc, anotace vydání (ČRo)",
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "acd7c06",
+      "origin": "automated",
+      "revision": 1
+    },
+    {
+      "edition": "https://radiozurnal.rozhlas.cz/trilateralni-jednani-v-abu-zabi-studentske-demonstrace-za-nezavislost-medii-9655667?trk=public_post_comment-text",
+      "date": "2026-11-10",
+      "person": "Jan Černocký",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/trilateralni-jednani-v-abu-zabi-studentske-demonstrace-za-nezavislost-medii-9655667?trk=public_post_comment-text",
+      "quote": "využít umělá inteligence k rozvoji moderních řečových technologií",
+      "reason": "Samostatná část profesora informatiky je v anotaci vymezena technickými možnostmi umělé inteligence pro vývoj řečových technologií. Jde o vědecké nebo technické téma bez doložené otázky k daním, výdajům nebo přerozdělování.",
+      "author": "Vladimír Kroc, anotace vydání (ČRo)",
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "acd7c06",
+      "origin": "automated",
+      "revision": 1
+    },
+    {
+      "edition": "https://radiozurnal.rozhlas.cz/trilateralni-jednani-v-abu-zabi-studentske-demonstrace-za-nezavislost-medii-9655667?trk=public_post_comment-text",
+      "date": "2026-11-10",
+      "person": "Jan Černocký",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/trilateralni-jednani-v-abu-zabi-studentske-demonstrace-za-nezavislost-medii-9655667?trk=public_post_comment-text",
+      "quote": "využít umělá inteligence k rozvoji moderních řečových technologií",
+      "reason": "Samostatná část profesora informatiky je v anotaci vymezena technickými možnostmi umělé inteligence pro vývoj řečových technologií. Doložená otázka se nevztahuje k právům, osobní volbě ani závazným společenským pravidlům.",
+      "author": "Vladimír Kroc, anotace vydání (ČRo)",
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "acd7c06",
+      "origin": "automated",
+      "revision": 1
+    },
+    {
+      "edition": "https://radiozurnal.rozhlas.cz/mimoradny-summit-lidru-eu-uprava-pravidel-pro-skolni-jidelny-nakupni-chovani-9659174",
+      "date": "2026-11-26",
+      "person": "Karel Týra",
+      "capacity": "institution",
+      "organization": "NielsenIQ",
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/mimoradny-summit-lidru-eu-uprava-pravidel-pro-skolni-jidelny-nakupni-chovani-9659174",
+      "quote": "jak se podle čerstvého průzkumu mění nákupní chování českých spotřebitelů",
+      "reason": "Samostatný text rozhovoru se věnuje spotřebitelským očekáváním, objemům prodeje, cenám, výběru zboží a AI při nákupech. Tato empirická analýza nákupů je mimo osu celkových daní, veřejných výdajů a přerozdělování.",
+      "author": "Tomáš Pancíř, anotace vydání (ČRo)",
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "acd7c06",
+      "origin": "automated",
+      "revision": 1,
+      "scopeSource": "https://www.irozhlas.cz/ekonomika/cesi-patri-k-nejoptimistictejsim-zakaznikum-luxus-ale-meni-za-zda-se-nakup_2611261230_elv"
+    },
+    {
+      "edition": "https://radiozurnal.rozhlas.cz/mimoradny-summit-lidru-eu-uprava-pravidel-pro-skolni-jidelny-nakupni-chovani-9659174",
+      "date": "2026-11-26",
+      "person": "Karel Týra",
+      "capacity": "institution",
+      "organization": "NielsenIQ",
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://radiozurnal.rozhlas.cz/mimoradny-summit-lidru-eu-uprava-pravidel-pro-skolni-jidelny-nakupni-chovani-9659174",
+      "quote": "jak se podle čerstvého průzkumu mění nákupní chování českých spotřebitelů",
+      "reason": "Samostatný text rozhovoru vymezuje příspěvek jako rozbor spotřebitelské volby, kvality zboží a využití AI při nákupu. Jde o výběr zboží bez debaty o občanských právech nebo závazných společenských pravidlech.",
+      "author": "Tomáš Pancíř, anotace vydání (ČRo)",
+      "reviewedAt": "2026-12-08",
+      "ruleVersion": "acd7c06",
+      "origin": "automated",
+      "revision": 1,
+      "scopeSource": "https://www.irozhlas.cz/ekonomika/cesi-patri-k-nejoptimistictejsim-zakaznikum-luxus-ale-meni-za-zda-se-nakup_2611261230_elv"
+    }
+  ]
+}

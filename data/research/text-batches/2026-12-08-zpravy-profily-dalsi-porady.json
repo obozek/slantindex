@@ -1,0 +1,610 @@
+{
+  "date": "2026-12-08",
+  "guestProfiles": [
+    {
+      "id": "jiri-zakravsky",
+      "name": "Jiří Zákravský",
+      "description": "Politolog Fakulty filozofické Západočeské univerzity v Plzni se zaměřením na sportovní diplomacii.",
+      "appearances": [
+        {
+          "date": "2026-11-10",
+          "show": "Vinohradská 12",
+          "topic": "Návrat ruské reprezentace na hokejový šampionát",
+          "url": "https://www.irozhlas.cz/sport/hokej/hokejovy-navrat-rusu-samozrejme-ze-pomuze-jejich-propagande-federace-podcenila_2611100600_ako",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/4b49a231-377f-3e01-aa6f-eb3c0d1b844a",
+          "institution": "zapadoceska-univerzita-v-plzni",
+          "affiliationRole": "Politolog",
+          "roleNote": "Účast a dobovou funkci dokládá text konkrétního vydání ČRo.",
+          "economic": "Anotace se ptá na diplomatický význam účasti ve sportovním turnaji. Neuvádí návrh Zákravského k celkovým daním nebo veřejným výdajům.",
+          "economicEvidence": {
+            "author": "Matěj Skalický (rozhovor), Klára Wenkeová (text ČRo)",
+            "date": "2026-11-10",
+            "url": "https://www.irozhlas.cz/sport/hokej/hokejovy-navrat-rusu-samozrejme-ze-pomuze-jejich-propagande-federace-podcenila_2611100600_ako",
+            "quote": "Arbitrážní soud vrátil Rusy na hokejový šampionát.",
+            "locator": "Text a anotace vydání"
+          },
+          "cultural": "Příspěvek rozebírá mezinárodní sportovní pravidla. Z dostupné anotace nelze určit, zda host navrhuje konkrétní pravidlo či změnu osobního práva.",
+          "culturalEvidence": {
+            "author": "Matěj Skalický (rozhovor), Klára Wenkeová (text ČRo)",
+            "date": "2026-11-10",
+            "url": "https://www.irozhlas.cz/sport/hokej/hokejovy-navrat-rusu-samozrejme-ze-pomuze-jejich-propagande-federace-podcenila_2611100600_ako",
+            "quote": "Arbitrážní soud vrátil Rusy na hokejový šampionát.",
+            "locator": "Text a anotace vydání"
+          },
+          "professionalSource": {
+            "label": "Profesní doklad · Západočeská univerzita v Plzni",
+            "url": "https://www.zcu.cz/cs/University/Media/experts-database.html"
+          },
+          "workplace": "Západočeská univerzita v Plzni"
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "maja-sever",
+      "name": "Maja Sever",
+      "description": "Chorvatská novinářka byla v době rozhovoru prezidentkou Evropské federace novinářů (EFJ).",
+      "appearances": [
+        {
+          "date": "2026-11-16",
+          "show": "Dvacet minut Radiožurnálu",
+          "topic": "Budoucnost nezávislosti a financování českých veřejnoprávních médií",
+          "url": "https://radiozurnal.rozhlas.cz/verejnopravni-media-patri-lidem-protesty-v-cesku-budou-mit-dopad-i-na-evropske-9656959",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/147da835-3678-30a5-9bd9-6188b626e5ad",
+          "institution": "evropska-federace-novinaru",
+          "affiliationRole": "Prezidentka federace",
+          "roleNote": "Účast a dobovou funkci dokládá text konkrétního vydání ČRo.",
+          "economic": "V rozhovoru prosazuje stabilní financování veřejnoprávních médií. Nedává tím najevo, zda má růst nebo klesat celkové přerozdělování.",
+          "economicEvidence": {
+            "author": "Pavlína Nečásková, ČRo",
+            "date": "2026-11-16",
+            "url": "https://radiozurnal.rozhlas.cz/verejnopravni-media-patri-lidem-protesty-v-cesku-budou-mit-dopad-i-na-evropske-9656959",
+            "quote": "za dodržování článku 5 Evropského aktu o svobodě médií",
+            "locator": "Text a anotace vydání"
+          },
+          "cultural": "V roli prezidentky EFJ hájí ochranné mechanismy před politickým vlivem a dodržování existujících záruk. Doklad neurčuje rozšíření práv vůči současnému stavu.",
+          "culturalEvidence": {
+            "author": "Pavlína Nečásková, ČRo",
+            "date": "2026-11-16",
+            "url": "https://radiozurnal.rozhlas.cz/verejnopravni-media-patri-lidem-protesty-v-cesku-budou-mit-dopad-i-na-evropske-9656959",
+            "quote": "za dodržování článku 5 Evropského aktu o svobodě médií",
+            "locator": "Text a anotace vydání"
+          },
+          "professionalSource": {
+            "label": "Profesní doklad · Evropská federace novinářů",
+            "url": "https://europeanjournalists.org/blog/2026/11/17/efj-at-mass-protest-in-prague-europe-will-not-remain-silent-in-the-face-of-attacks-on-public-service-media/"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "david-marecek-ceska-filharmonie",
+      "name": "David Mareček",
+      "description": "Hudební manažer a generální ředitel České filharmonie. V pořadu Dvojky mluvil o mladých hudebnících a listopadovém koncertu v Rudolfinu.",
+      "appearances": [
+        {
+          "date": "2026-11-19",
+          "show": "Jak to vidí...",
+          "topic": "Mladí hudebníci a výročí 17. listopadu",
+          "url": "https://dvojka.rozhlas.cz/david-marecek-mladi-se-k-budoucnosti-chovaji-mnohem-odpovedneji-nez-my-jsou-ale-9657452",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/9ffb8901-cbf6-3c61-ba8d-453cf00f37f8",
+          "institution": "ceska-filharmonie",
+          "affiliationRole": "Generální ředitel orchestru",
+          "roleNote": "Jde o ředitele České filharmonie z pořadu Jak to vidí…; stejnojmenný odborník na transatlantické vztahy má vlastní profil.",
+          "economic": "Mareček vysvětluje okolnosti pořádání konkrétního koncertu a hodnotí postoje mladých. Z textu neplyne jeho veřejný návrh změny celkových výdajů.",
+          "economicEvidence": {
+            "author": "Zita Senková, ČRo",
+            "date": "2026-11-19",
+            "url": "https://dvojka.rozhlas.cz/david-marecek-mladi-se-k-budoucnosti-chovaji-mnohem-odpovedneji-nez-my-jsou-ale-9657452",
+            "quote": "Kolegové tak přišli s nápadem pozvat právě mladé hudebníky.",
+            "locator": "Text a anotace vydání"
+          },
+          "cultural": "Připomenutí 17. listopadu a zájem o mladé umělce nevymezují v rozhovoru právní návrh.",
+          "culturalEvidence": {
+            "author": "Zita Senková, ČRo",
+            "date": "2026-11-19",
+            "url": "https://dvojka.rozhlas.cz/david-marecek-mladi-se-k-budoucnosti-chovaji-mnohem-odpovedneji-nez-my-jsou-ale-9657452",
+            "quote": "Kolegové tak přišli s nápadem pozvat právě mladé hudebníky.",
+            "locator": "Text a anotace vydání"
+          },
+          "professionalSource": {
+            "label": "Profesní doklad · Česká filharmonie",
+            "url": "https://www.ceskafilharmonie.cz/ministr-kultury-prodlouzil-mandat-generalniho-reditele-ceske-filharmonie-davida-marecka/"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "dagmar-biersakova",
+      "name": "Dagmar Biersaková",
+      "description": "Produktová manažerka projektu finančního vzdělávání Skoala v době účasti v Hovorech.",
+      "appearances": [
+        {
+          "date": "2026-11-20",
+          "show": "Hovory",
+          "topic": "Finanční gramotnost ve školách",
+          "url": "https://plus.rozhlas.cz/pres-tri-ctvrtiny-zaku-se-neciti-pripraveny-na-bezny-zivot-varuje-expertka-na-9657722",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/19861ae7-e582-3573-b64f-cf78f11469fd",
+          "institution": "skoala",
+          "affiliationRole": "Produktová manažerka",
+          "roleNote": "Účast a dobovou funkci dokládá text konkrétního vydání ČRo.",
+          "economic": "V rozhovoru se vyjadřuje k finanční gramotnosti a využití projektu. Chybí její vlastní návrh změny zdanění nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, ČRo",
+            "date": "2026-11-20",
+            "url": "https://plus.rozhlas.cz/pres-tri-ctvrtiny-zaku-se-neciti-pripraveny-na-bezny-zivot-varuje-expertka-na-9657722",
+            "quote": "takže nějakých 3000 ji využívá aktivně",
+            "locator": "Text a anotace vydání"
+          },
+          "cultural": "Rozhovor dokládá podporu časného začátku vzdělávání. Neukazuje konkrétní změnu práv nebo pravidel pro rodiče a děti.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, ČRo",
+            "date": "2026-11-20",
+            "url": "https://plus.rozhlas.cz/pres-tri-ctvrtiny-zaku-se-neciti-pripraveny-na-bezny-zivot-varuje-expertka-na-9657722",
+            "quote": "takže nějakých 3000 ji využívá aktivně",
+            "locator": "Text a anotace vydání"
+          },
+          "professionalSource": {
+            "label": "Profesní doklad · Skoala",
+            "url": "https://skoala.cz/blog/clanky/umet-hospodarit-s-penezi-neni-talent-da-se-to-naucit"
+          },
+          "workplace": "Skoala"
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "tomas-rychly",
+      "name": "Tomáš Rychlý",
+      "description": "Soudce Nejvyššího správního soudu a prezident Soudcovské unie v době rozhovoru o návrzích ministerstva spravedlnosti.",
+      "appearances": [
+        {
+          "date": "2026-11-24",
+          "show": "Dvacet minut Radiožurnálu",
+          "topic": "Slučování okresních soudů a nezávislost kárného řízení",
+          "url": "https://radiozurnal.rozhlas.cz/justice-je-dobre-fungujici-system-radikalni-zasahy-se-nemely-uspechat-mini-9658736",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/70268de5-ada3-31d3-a6fd-ce8b6446701f",
+          "institution": "soudcovska-unie",
+          "affiliationRole": "Prezident Soudcovské unie",
+          "roleNote": "Účast a dobovou funkci dokládá text konkrétního vydání ČRo.",
+          "economic": "Žádá pečlivou analýzu úspor a nákladů slučování soudů. Z textu nevyplývá, jaký výsledek pro celkové výdaje požaduje.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, ČRo",
+            "date": "2026-11-24",
+            "url": "https://radiozurnal.rozhlas.cz/justice-je-dobre-fungujici-system-radikalni-zasahy-se-nemely-uspechat-mini-9658736",
+            "quote": "nezávislý kárný senát, který není složen jen ze soudců",
+            "locator": "Text a anotace vydání"
+          },
+          "cultural": "Žádá, aby kárné řízení posuzoval nezávislý senát s procesními zárukami. Citovaný požadavek chrání nezávislé posouzení; bez doloženého srovnání pravidel pro určení směru změny.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, ČRo",
+            "date": "2026-11-24",
+            "url": "https://radiozurnal.rozhlas.cz/justice-je-dobre-fungujici-system-radikalni-zasahy-se-nemely-uspechat-mini-9658736",
+            "quote": "nezávislý kárný senát, který není složen jen ze soudců",
+            "locator": "Text a anotace vydání"
+          },
+          "professionalSource": {
+            "label": "Profesní doklad · Soudcovská unie",
+            "url": "https://www.soudci.cz/zpravy-a-stanoviska/dalsi-informace/2185"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "krystof-mucha",
+      "name": "Kryštof Mucha",
+      "description": "Filmový producent a výkonný ředitel karlovarského festivalu v době rozhovoru.",
+      "appearances": [
+        {
+          "date": "2026-11-25",
+          "show": "Jak to vidí...",
+          "topic": "Návštěvnost českých filmů a role filmových festivalů",
+          "url": "https://dvojka.rozhlas.cz/producent-krystof-mucha-na-ceske-filmy-ted-moc-lidi-nechodi-film-musi-byt-9658820",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/4b516416-febd-32a6-aa92-d8c423b6aa24",
+          "institution": "mezinarodni-filmovy-festival-karlovy-vary",
+          "affiliationRole": "Výkonný ředitel festivalu",
+          "roleNote": "Účast a dobovou funkci dokládá text konkrétního vydání ČRo.",
+          "economic": "Rozhovor popisuje návštěvnost a rozpočet jednoho filmu. Neobsahuje návrh změny celkových veřejných výdajů nebo daní.",
+          "economicEvidence": {
+            "author": "Zita Senková, ČRo",
+            "date": "2026-11-25",
+            "url": "https://dvojka.rozhlas.cz/producent-krystof-mucha-na-ceske-filmy-ted-moc-lidi-nechodi-film-musi-byt-9658820",
+            "quote": "Ale na české filmy teď vlastně nikdo nechodí",
+            "locator": "Text a anotace vydání"
+          },
+          "cultural": "Mucha hodnotí návyky diváků a podněty k návštěvě kina. Zdroj nedokládá právní návrh ke kulturním svobodám.",
+          "culturalEvidence": {
+            "author": "Zita Senková, ČRo",
+            "date": "2026-11-25",
+            "url": "https://dvojka.rozhlas.cz/producent-krystof-mucha-na-ceske-filmy-ted-moc-lidi-nechodi-film-musi-byt-9658820",
+            "quote": "Ale na české filmy teď vlastně nikdo nechodí",
+            "locator": "Text a anotace vydání"
+          },
+          "professionalSource": {
+            "label": "Profesní doklad · Mezinárodní filmový festival Karlovy Vary",
+            "url": "https://www.kviff.com/cs/o-nas/festivalovy-tym"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "daniel-kotecky",
+      "name": "Daniel Kotecký",
+      "description": "Investigativní novinář Deníku Referendum. V Hovorech ČRo popisoval vztah nezávislých médií k vlivným podnikatelům.",
+      "appearances": [
+        {
+          "date": "2026-11-26",
+          "show": "Hovory",
+          "topic": "Vlastnictví médií a nezávislost redakcí",
+          "url": "https://plus.rozhlas.cz/oligarchove-vyuzivaji-svou-moc-k-pokriveni-pravidel-hry-nezavisla-media-jsou-jim-9659292",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/cb17c18c-516c-3b62-84da-b548f6a04527",
+          "institution": "denik-referendum",
+          "affiliationRole": "Investigativní novinář",
+          "roleNote": "Účast a dobovou funkci dokládá text konkrétního vydání ČRo.",
+          "economic": "Text zmiňuje koncentraci soukromé moci a vliv podnikatelů. Neuvádí Koteckého vlastní fiskální návrh.",
+          "economicEvidence": {
+            "author": "Tatiana Čabáková, ČRo",
+            "date": "2026-11-26",
+            "url": "https://plus.rozhlas.cz/oligarchove-vyuzivaji-svou-moc-k-pokriveni-pravidel-hry-nezavisla-media-jsou-jim-9659292",
+            "quote": "kvas nezávislých médií mi ale dodává optimismus",
+            "locator": "Text a anotace vydání"
+          },
+          "cultural": "Kotecký přikládá význam nezávislé žurnalistice. Chybí jeho návrh konkrétní zákonné pojistky nebo změny osobních práv.",
+          "culturalEvidence": {
+            "author": "Tatiana Čabáková, ČRo",
+            "date": "2026-11-26",
+            "url": "https://plus.rozhlas.cz/oligarchove-vyuzivaji-svou-moc-k-pokriveni-pravidel-hry-nezavisla-media-jsou-jim-9659292",
+            "quote": "kvas nezávislých médií mi ale dodává optimismus",
+            "locator": "Text a anotace vydání"
+          },
+          "professionalSource": {
+            "label": "Profesní doklad · Deník Referendum",
+            "url": "https://denikreferendum.cz/stranka/redakce"
+          },
+          "workplace": "Deník Referendum"
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "jiri-fronek",
+      "name": "Jiří Froněk",
+      "description": "Chirurg a přednosta Kliniky transplantační chirurgie IKEM v době rozhovoru.",
+      "appearances": [
+        {
+          "date": "2026-11-27",
+          "show": "Hovory",
+          "topic": "Proměny transplantační chirurgie",
+          "url": "https://plus.rozhlas.cz/transplantace-jater-trvala-sest-az-osm-hodin-dnes-je-hotova-za-dve-az-tri-rika-9659434",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/70523253-8026-3330-9f50-53581882f4ac",
+          "institution": "ikem",
+          "affiliationRole": "Přednosta kliniky",
+          "roleNote": "Účast a dobovou funkci dokládá text konkrétního vydání ČRo.",
+          "economic": "Text popisuje vývoj odborné péče a práce týmu. Neobsahuje Froňkův návrh rozpočtové změny.",
+          "economicEvidence": {
+            "author": "Renata Kalenská, ČRo",
+            "date": "2026-11-27",
+            "url": "https://plus.rozhlas.cz/transplantace-jater-trvala-sest-az-osm-hodin-dnes-je-hotova-za-dve-az-tri-rika-9659434",
+            "quote": "Byly to neuvěřitelné pionýrské kroky",
+            "locator": "Text a anotace vydání"
+          },
+          "cultural": "Historie odborných výkonů sama neurčuje postoj k právům pacientů nebo právnímu režimu transplantační péče.",
+          "culturalEvidence": {
+            "author": "Renata Kalenská, ČRo",
+            "date": "2026-11-27",
+            "url": "https://plus.rozhlas.cz/transplantace-jater-trvala-sest-az-osm-hodin-dnes-je-hotova-za-dve-az-tri-rika-9659434",
+            "quote": "Byly to neuvěřitelné pionýrské kroky",
+            "locator": "Text a anotace vydání"
+          },
+          "professionalSource": {
+            "label": "Profesní doklad · IKEM",
+            "url": "https://www.ikem.cz/cs/profesor-jiri-fronek-prevzal-z-rukou-prezidenta-republiky-medaili-za-zasluhy/a-5253/"
+          },
+          "workplace": "IKEM"
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    }
+  ],
+  "institutions": [
+    {
+      "id": "zapadoceska-univerzita-v-plzni",
+      "name": "Západočeská univerzita v Plzni",
+      "kind": "Veřejná vysoká škola",
+      "description": "Západočeská univerzita vyučuje technické, humanitní a další obory. Na Fakultě filozofické působí pracoviště politologie a mezinárodních vztahů.",
+      "about": "https://www.zcu.cz/cs/University/Media/experts-database.html",
+      "finding": "Seznam expertů uvádí Jiřího Zákravského u sportovní diplomacie a vztahů sportu a politiky.",
+      "publication": "https://www.zcu.cz/cs/University/Media/experts-database.html",
+      "example": {
+        "date": "2026-11-10",
+        "show": "Vinohradská 12",
+        "topic": "Návrat ruské reprezentace na hokejový šampionát · Jiří Zákravský",
+        "url": "https://www.irozhlas.cz/sport/hokej/hokejovy-navrat-rusu-samozrejme-ze-pomuze-jejich-propagande-federace-podcenila_2611100600_ako"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-10",
+          "document": "ČRo · text a dobová role účastníka",
+          "url": "https://www.irozhlas.cz/sport/hokej/hokejovy-navrat-rusu-samozrejme-ze-pomuze-jejich-propagande-federace-podcenila_2611100600_ako",
+          "reason": "Rozhovor s politologem nedokládá vlastní rozpočtový návrh univerzity."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-10",
+          "document": "ČRo · text a dobová role účastníka",
+          "url": "https://www.irozhlas.cz/sport/hokej/hokejovy-navrat-rusu-samozrejme-ze-pomuze-jejich-propagande-federace-podcenila_2611100600_ako",
+          "reason": "Specializace politologa není stanoviskem univerzity ke změně sportovních pravidel či osobních práv."
+        }
+      ]
+    },
+    {
+      "id": "evropska-federace-novinaru",
+      "name": "Evropská federace novinářů",
+      "kind": "Profesní federace",
+      "description": "Evropská federace novinářů sdružuje novinářské organizace a odbory. Zabývá se pracovními podmínkami novinářů a redakční nezávislostí.",
+      "about": "https://europeanjournalists.org/blog/2026/11/17/efj-at-mass-protest-in-prague-europe-will-not-remain-silent-in-the-face-of-attacks-on-public-service-media/",
+      "finding": "EFJ informovala o účasti Maji Sever na demonstraci 15. listopadu v Praze a svou podporu nezávislým veřejnoprávním médiím zveřejnila na svém webu.",
+      "publication": "https://europeanjournalists.org/blog/2026/11/17/efj-at-mass-protest-in-prague-europe-will-not-remain-silent-in-the-face-of-attacks-on-public-service-media/",
+      "example": {
+        "date": "2026-11-16",
+        "show": "Dvacet minut Radiožurnálu",
+        "topic": "Budoucnost nezávislosti a financování českých veřejnoprávních médií · Maja Sever",
+        "url": "https://radiozurnal.rozhlas.cz/verejnopravni-media-patri-lidem-protesty-v-cesku-budou-mit-dopad-i-na-evropske-9656959"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-16",
+          "document": "ČRo · text a dobová role účastníka",
+          "url": "https://radiozurnal.rozhlas.cz/verejnopravni-media-patri-lidem-protesty-v-cesku-budou-mit-dopad-i-na-evropske-9656959",
+          "reason": "Federace v tomto případě požaduje stabilní financování, bez doložené změny celkové daňové zátěže."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-16",
+          "document": "ČRo · text a dobová role účastníka",
+          "url": "https://radiozurnal.rozhlas.cz/verejnopravni-media-patri-lidem-protesty-v-cesku-budou-mit-dopad-i-na-evropske-9656959",
+          "reason": "Podklad dokládá požadavek na dodržování existujícího evropského pravidla a ochranu redakční nezávislosti. Rozsah nových práv v něm určen není."
+        }
+      ]
+    },
+    {
+      "id": "ceska-filharmonie",
+      "name": "Česká filharmonie",
+      "kind": "Symfonický orchestr",
+      "description": "Česká filharmonie je český symfonický orchestr, který pořádá koncerty a věnuje se práci s mladými hudebníky.",
+      "about": "https://www.ceskafilharmonie.cz/ministr-kultury-prodlouzil-mandat-generalniho-reditele-ceske-filharmonie-davida-marecka/",
+      "finding": "Česká filharmonie oznámila jmenování svého generálního ředitele Davida Marečka na dobu neurčitou od roku 2023. Stejnou funkci dokládá vydání ČRo z listopadu 2026.",
+      "publication": "https://www.ceskafilharmonie.cz/ministr-kultury-prodlouzil-mandat-generalniho-reditele-ceske-filharmonie-davida-marecka/",
+      "example": {
+        "date": "2026-11-19",
+        "show": "Jak to vidí...",
+        "topic": "Mladí hudebníci a výročí 17. listopadu · David Mareček",
+        "url": "https://dvojka.rozhlas.cz/david-marecek-mladi-se-k-budoucnosti-chovaji-mnohem-odpovedneji-nez-my-jsou-ale-9657452"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-19",
+          "document": "ČRo · text a dobová role účastníka",
+          "url": "https://dvojka.rozhlas.cz/david-marecek-mladi-se-k-budoucnosti-chovaji-mnohem-odpovedneji-nez-my-jsou-ale-9657452",
+          "reason": "Z dokladu o koncertu nelze určit stanovisko filharmonie k celkovému financování kultury."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-19",
+          "document": "ČRo · text a dobová role účastníka",
+          "url": "https://dvojka.rozhlas.cz/david-marecek-mladi-se-k-budoucnosti-chovaji-mnohem-odpovedneji-nez-my-jsou-ale-9657452",
+          "reason": "Připomínání historického výročí doloženým koncertem není návrhem orchestru na právní změnu."
+        }
+      ]
+    },
+    {
+      "id": "skoala",
+      "name": "Skoala",
+      "kind": "Vzdělávací projekt",
+      "description": "Skoala nabízí školám materiály a podporu pro výuku finanční gramotnosti.",
+      "about": "https://skoala.cz/blog/clanky/umet-hospodarit-s-penezi-neni-talent-da-se-to-naucit",
+      "finding": "Vlastní materiál projektu rozvíjí zásadu, že hospodaření s penězi je dovednost, kterou lze učit.",
+      "publication": "https://skoala.cz/blog/clanky/umet-hospodarit-s-penezi-neni-talent-da-se-to-naucit",
+      "example": {
+        "date": "2026-11-20",
+        "show": "Hovory",
+        "topic": "Finanční gramotnost ve školách · Dagmar Biersaková",
+        "url": "https://plus.rozhlas.cz/pres-tri-ctvrtiny-zaku-se-neciti-pripraveny-na-bezny-zivot-varuje-expertka-na-9657722"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-20",
+          "document": "ČRo · text a dobová role účastníka",
+          "url": "https://plus.rozhlas.cz/pres-tri-ctvrtiny-zaku-se-neciti-pripraveny-na-bezny-zivot-varuje-expertka-na-9657722",
+          "reason": "Finanční gramotnost v citaci označuje rozpočtové dovednosti jednotlivců; podklad neukazuje, že projekt požaduje fiskální reformu."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-20",
+          "document": "ČRo · text a dobová role účastníka",
+          "url": "https://plus.rozhlas.cz/pres-tri-ctvrtiny-zaku-se-neciti-pripraveny-na-bezny-zivot-varuje-expertka-na-9657722",
+          "reason": "Výukové materiály se soustředí na školní vzdělávání, bez doloženého návrhu na úpravu osobních práv."
+        }
+      ]
+    },
+    {
+      "id": "soudcovska-unie",
+      "name": "Soudcovská unie",
+      "kind": "Profesní sdružení",
+      "description": "Soudcovská unie je profesní organizace soudců. Pořádá výroční shromáždění a vyjadřuje se k justičním reformám.",
+      "about": "https://www.soudci.cz/zpravy-a-stanoviska/dalsi-informace/2185",
+      "finding": "Zpráva z výročního zasedání 17. října 2026 potvrzuje volbu Tomáše Rychlého do vedení. Stejnou funkci potvrzuje ČRo.",
+      "publication": "https://www.soudci.cz/zpravy-a-stanoviska/dalsi-informace/2185",
+      "example": {
+        "date": "2026-11-24",
+        "show": "Dvacet minut Radiožurnálu",
+        "topic": "Slučování okresních soudů a nezávislost kárného řízení · Tomáš Rychlý",
+        "url": "https://radiozurnal.rozhlas.cz/justice-je-dobre-fungujici-system-radikalni-zasahy-se-nemely-uspechat-mini-9658736"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-24",
+          "document": "ČRo · text a dobová role účastníka",
+          "url": "https://radiozurnal.rozhlas.cz/justice-je-dobre-fungujici-system-radikalni-zasahy-se-nemely-uspechat-mini-9658736",
+          "reason": "Požadavek na vyčíslení nákladů soudní reorganizace ještě neurčuje postoj organizace k celkovým veřejným výdajům."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-24",
+          "document": "ČRo · text a dobová role účastníka",
+          "url": "https://radiozurnal.rozhlas.cz/justice-je-dobre-fungujici-system-radikalni-zasahy-se-nemely-uspechat-mini-9658736",
+          "reason": "Prezident unie obhajuje nezávislé kárné řízení. Z rozhovoru nelze odvodit rozsah změny práv proti platné úpravě."
+        }
+      ]
+    },
+    {
+      "id": "mezinarodni-filmovy-festival-karlovy-vary",
+      "name": "Mezinárodní filmový festival Karlovy Vary",
+      "kind": "Kulturní festival",
+      "description": "Mezinárodní filmový festival v Karlových Varech pořádá soutěžní i nesoutěžní projekce a akce pro filmové profesionály.",
+      "about": "https://www.kviff.com/cs/o-nas/festivalovy-tym",
+      "finding": "Oficiální festivalový tým uvádí Kryštofa Muchu jako výkonného ředitele. ČRo jej představuje zároveň jako producenta.",
+      "publication": "https://www.kviff.com/cs/o-nas/festivalovy-tym",
+      "example": {
+        "date": "2026-11-25",
+        "show": "Jak to vidí...",
+        "topic": "Návštěvnost českých filmů a role filmových festivalů · Kryštof Mucha",
+        "url": "https://dvojka.rozhlas.cz/producent-krystof-mucha-na-ceske-filmy-ted-moc-lidi-nechodi-film-musi-byt-9658820"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-25",
+          "document": "ČRo · text a dobová role účastníka",
+          "url": "https://dvojka.rozhlas.cz/producent-krystof-mucha-na-ceske-filmy-ted-moc-lidi-nechodi-film-musi-byt-9658820",
+          "reason": "Z komentáře ředitele k návštěvnosti nelze určit stanovisko festivalu k veřejným výdajům."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-25",
+          "document": "ČRo · text a dobová role účastníka",
+          "url": "https://dvojka.rozhlas.cz/producent-krystof-mucha-na-ceske-filmy-ted-moc-lidi-nechodi-film-musi-byt-9658820",
+          "reason": "Cílem doloženého vyjádření je vysvětlit vývoj publika. Chybí návrh organizátora na změnu osobních práv."
+        }
+      ]
+    },
+    {
+      "id": "denik-referendum",
+      "name": "Deník Referendum",
+      "kind": "Zpravodajské médium",
+      "description": "On-line deník přináší zprávy, komentáře a investigativní reportáže.",
+      "about": "https://denikreferendum.cz/stranka/redakce",
+      "finding": "Redakční přehled platný od prosince 2025 uvádí Daniela Koteckého v týmu reportáží.",
+      "publication": "https://denikreferendum.cz/stranka/redakce",
+      "example": {
+        "date": "2026-11-26",
+        "show": "Hovory",
+        "topic": "Vlastnictví médií a nezávislost redakcí · Daniel Kotecký",
+        "url": "https://plus.rozhlas.cz/oligarchove-vyuzivaji-svou-moc-k-pokriveni-pravidel-hry-nezavisla-media-jsou-jim-9659292"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-26",
+          "document": "ČRo · text a dobová role účastníka",
+          "url": "https://plus.rozhlas.cz/oligarchove-vyuzivaji-svou-moc-k-pokriveni-pravidel-hry-nezavisla-media-jsou-jim-9659292",
+          "reason": "Téma vlastnictví médií nedokládá oficiální návrh redakce na daňovou změnu."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-26",
+          "document": "ČRo · text a dobová role účastníka",
+          "url": "https://plus.rozhlas.cz/oligarchove-vyuzivaji-svou-moc-k-pokriveni-pravidel-hry-nezavisla-media-jsou-jim-9659292",
+          "reason": "Jde o výpověď reportéra o novinářské praxi. Z pořadu nelze přímo vyvodit institucionální návrh na změnu práv."
+        }
+      ]
+    },
+    {
+      "id": "ikem",
+      "name": "IKEM",
+      "kind": "Zdravotnický a výzkumný ústav",
+      "description": "Institut klinické a experimentální medicíny poskytuje specializovanou péči a provádí lékařský výzkum. Jeho součástí je Klinika transplantační chirurgie.",
+      "about": "https://www.ikem.cz/cs/profesor-jiri-fronek-prevzal-z-rukou-prezidenta-republiky-medaili-za-zasluhy/a-5253/",
+      "finding": "IKEM při udělení státního vyznamenání 28. října 2026 potvrdil Froňkovu funkci přednosty. Funkci zopakoval i ČRo v listopadu.",
+      "publication": "https://www.ikem.cz/cs/profesor-jiri-fronek-prevzal-z-rukou-prezidenta-republiky-medaili-za-zasluhy/a-5253/",
+      "example": {
+        "date": "2026-11-27",
+        "show": "Hovory",
+        "topic": "Proměny transplantační chirurgie · Jiří Froněk",
+        "url": "https://plus.rozhlas.cz/transplantace-jater-trvala-sest-az-osm-hodin-dnes-je-hotova-za-dve-az-tri-rika-9659434"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-27",
+          "document": "ČRo · text a dobová role účastníka",
+          "url": "https://plus.rozhlas.cz/transplantace-jater-trvala-sest-az-osm-hodin-dnes-je-hotova-za-dve-az-tri-rika-9659434",
+          "reason": "Z podkladu lze doložit odbornou činnost kliniky. Postoj ústavu k celkovému financování zdravotnictví z něj neplyne."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-27",
+          "document": "ČRo · text a dobová role účastníka",
+          "url": "https://plus.rozhlas.cz/transplantace-jater-trvala-sest-az-osm-hodin-dnes-je-hotova-za-dve-az-tri-rika-9659434",
+          "reason": "Text se týká vývoje klinické praxe, bez institucionálního návrhu na změnu práv pacientů."
+        }
+      ]
+    },
+    {
+      "id": "vezenska-sluzba-cr",
+      "name": "Vězeňská služba ČR",
+      "kind": "Bezpečnostní sbor",
+      "description": "Vězeňská služba provozuje vazební věznice a věznice pro výkon trestu odnětí svobody.",
+      "about": "https://www.vscr.cz/",
+      "publication": "https://praha.rozhlas.cz/ceske-veznice-se-otevrou-verejnosti-zajem-je-obrovsky-predcil-nase-ocekavani-9656485",
+      "finding": "ČRo před dnem otevřených dveří zveřejnil samostatný rozhovor s generálním ředitelem Tomášem Hůlkou o připravených prohlídkách a zájmu veřejnosti.",
+      "example": {
+        "date": "2026-11-15",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Otevřené dveře českých věznic · Tomáš Hůlka",
+        "url": "https://radiozurnal.rozhlas.cz/demonstrace-na-letne-vymeni-ukrajina-donbas-otevrene-dvere-veznic-vesmirna-lod-9656647"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-15",
+          "document": "ČRo · anotace části o otevřených věznicích",
+          "url": "https://radiozurnal.rozhlas.cz/demonstrace-na-letne-vymeni-ukrajina-donbas-otevrene-dvere-veznic-vesmirna-lod-9656647",
+          "reason": "Otevření věznic návštěvníkům nedokládá stanovisko Vězeňské služby k rozpočtovým změnám."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-15",
+          "document": "ČRo · anotace části o otevřených věznicích",
+          "url": "https://radiozurnal.rozhlas.cz/demonstrace-na-letne-vymeni-ukrajina-donbas-otevrene-dvere-veznic-vesmirna-lod-9656647",
+          "reason": "Prohlídky pro veřejnost samy neprokazují návrh na změnu práv vězněných osob."
+        }
+      ]
+    }
+  ]
+}

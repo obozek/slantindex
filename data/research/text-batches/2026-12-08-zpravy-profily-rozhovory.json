@@ -1,0 +1,501 @@
+{
+  "date": "2026-12-08",
+  "guestProfiles": [
+    {
+      "id": "lubos-palata",
+      "appearances": [
+        {
+          "date": "2026-11-10",
+          "show": "Pro a proti",
+          "topic": "Polský ústavní soud a spor o jmenování soudců",
+          "url": "https://plus.rozhlas.cz/spor-o-polsky-ustavni-soud-palata-prezident-fauloval-ruczaj-mel-duvod-9655501",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/3a2bbff7-c5bf-32cb-af7a-6154e0677215",
+          "roleNote": "Dobovou roli a účast dokládá text rozhovoru ČRo.",
+          "institution": "denik",
+          "affiliationRole": "Zahraničněpolitický novinář",
+          "workplace": "Deník",
+          "professionalSource": {
+            "url": "https://www.denik.cz/autori/lubos-palata/",
+            "label": "Deník · autorský profil"
+          },
+          "economic": "Rozhovor řeší výběr ústavních soudců; Palata v citovaném příspěvku nenavrhuje změnu daní nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Lukáš Matoška, ČRo",
+            "date": "2026-11-10",
+            "url": "https://plus.rozhlas.cz/spor-o-polsky-ustavni-soud-palata-prezident-fauloval-ruczaj-mel-duvod-9655501",
+            "quote": "jak je nastaveno volení soudců ústavního soudu",
+            "locator": "Příslušná odpověď v textovém rozhovoru"
+          },
+          "cultural": "Palata žádá dohodu relevantních politických stran a prezidenta o nápravě jmenování soudců. Návrh nespecifikuje určitý zásah do práv jednotlivců.",
+          "culturalEvidence": {
+            "author": "Lukáš Matoška, ČRo",
+            "date": "2026-11-10",
+            "url": "https://plus.rozhlas.cz/spor-o-polsky-ustavni-soud-palata-prezident-fauloval-ruczaj-mel-duvod-9655501",
+            "quote": "by se Právo a spravedlnost, Občanská platforma a prezident měli teď dohodnout",
+            "locator": "Příslušná odpověď v textovém rozhovoru"
+          }
+        }
+      ],
+      "name": "Luboš Palata",
+      "description": "Novinář Deníku se zaměřením na střední Evropu a Evropskou unii.",
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "maciej-ruczaj",
+      "appearances": [
+        {
+          "date": "2026-11-10",
+          "show": "Pro a proti",
+          "topic": "Polský ústavní soud a spor o jmenování soudců",
+          "url": "https://plus.rozhlas.cz/spor-o-polsky-ustavni-soud-palata-prezident-fauloval-ruczaj-mel-duvod-9655501",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/3a2bbff7-c5bf-32cb-af7a-6154e0677215",
+          "roleNote": "Dobovou roli a účast dokládá text rozhovoru ČRo.",
+          "economic": "Rozebírá pravidla obsazování soudu a nejmenuje konkrétní rozpočtovou změnu.",
+          "economicEvidence": {
+            "author": "Lukáš Matoška, ČRo",
+            "date": "2026-11-10",
+            "url": "https://plus.rozhlas.cz/spor-o-polsky-ustavni-soud-palata-prezident-fauloval-ruczaj-mel-duvod-9655501",
+            "quote": "Soudci by měli být voleni průběžně",
+            "locator": "Příslušná odpověď v textovém rozhovoru"
+          },
+          "cultural": "Navrhuje průběžné volby ústavních soudců při konci mandátu. Tento procesní návrh sám neurčuje posun v občanských právech.",
+          "culturalEvidence": {
+            "author": "Lukáš Matoška, ČRo",
+            "date": "2026-11-10",
+            "url": "https://plus.rozhlas.cz/spor-o-polsky-ustavni-soud-palata-prezident-fauloval-ruczaj-mel-duvod-9655501",
+            "quote": "Soudci by měli být voleni průběžně",
+            "locator": "Příslušná odpověď v textovém rozhovoru"
+          }
+        }
+      ],
+      "name": "Maciej Ruczaj",
+      "description": "Bývalý polský velvyslanec na Slovensku podle dobového představení ČRo.",
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "martin-vaculik",
+      "appearances": [
+        {
+          "date": "2026-11-20",
+          "show": "Interview Plus",
+          "topic": "Elektromobilita a evropská výroba",
+          "url": "https://plus.rozhlas.cz/zlomovy-rok-pro-elektroauta-na-benzin-lide-jeste-maji-ale-krize-ukazaly-9657649",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/3ce916f8-c7c8-3829-af57-16bdd0b4dd75",
+          "roleNote": "Dobovou roli a účast dokládá text rozhovoru ČRo.",
+          "institution": "svet-motoru",
+          "affiliationRole": "Motoristický novinář",
+          "workplace": "Svět motorů",
+          "professionalSource": {
+            "url": "https://svetmotoru.auto.cz/writerprofile/176/martin-vaculik",
+            "label": "Svět motorů · autorský profil"
+          },
+          "economic": "Předpovídá větší roli veřejné koordinace při zajištění strategických součástek. Nevyjadřuje konkrétní návrh celkového zdanění nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Petr Vizina, ČRo",
+            "date": "2026-11-20",
+            "url": "https://plus.rozhlas.cz/zlomovy-rok-pro-elektroauta-na-benzin-lide-jeste-maji-ale-krize-ukazaly-9657649",
+            "quote": "Státy a Evropská unie se budou muset postarat",
+            "locator": "Příslušná odpověď v textovém rozhovoru"
+          },
+          "cultural": "Považuje konec prodeje nových spalovacích aut v roce 2035 za technicky reálný. Tato prognóza neříká, jak má právně vypadat rozsah osobní volby.",
+          "culturalEvidence": {
+            "author": "Petr Vizina, ČRo",
+            "date": "2026-11-20",
+            "url": "https://plus.rozhlas.cz/zlomovy-rok-pro-elektroauta-na-benzin-lide-jeste-maji-ale-krize-ukazaly-9657649",
+            "quote": "Cíl ukončit prodej spalovacích automobilů do roku 2035",
+            "locator": "Příslušná odpověď v textovém rozhovoru"
+          }
+        }
+      ],
+      "name": "Martin Vaculík",
+      "description": "Motoristický novinář časopisu Svět motorů. V ČRo komentoval vývoj elektromobility v Evropě.",
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "martin-mejstrik",
+      "appearances": [
+        {
+          "date": "2026-11-26",
+          "show": "Interview Plus",
+          "topic": "Parlamentní volby, bydlení a migrace ve Španělsku",
+          "url": "https://plus.rozhlas.cz/spanelsko-je-rozdelene-a-sanchez-s-tim-umi-pracovat-opozici-vadi-migrace-i-9659173",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/8e8249e1-8bd0-38ec-95e8-dad9667c2ebb",
+          "roleNote": "Dobovou roli a účast dokládá text rozhovoru ČRo.",
+          "institution": "institut-mezinarodnich-studii-fsv-uk",
+          "affiliationRole": "Politolog",
+          "workplace": "Institut mezinárodních studií FSV UK",
+          "professionalSource": {
+            "url": "https://ims.fsv.cuni.cz/institut/lide-na-ims/katedra-evropskych-studii-lide",
+            "label": "IMS FSV UK · pracovníci katedry evropských studií"
+          },
+          "economic": "Krizi bydlení popisuje jako příčinu politické nespokojenosti. Anotace neuvádí jeho návrh rozpočtového řešení.",
+          "economicEvidence": {
+            "author": "Petr Vizina, ČRo",
+            "date": "2026-11-26",
+            "url": "https://plus.rozhlas.cz/spanelsko-je-rozdelene-a-sanchez-s-tim-umi-pracovat-opozici-vadi-migrace-i-9659173",
+            "quote": "podle politologa Martina Mejstříka krize bydlení",
+            "locator": "Úvodní shrnutí"
+          },
+          "cultural": "V textu analytik popisuje spor o hranice a roli španělských stran. Uvedená pasáž nepodává jeho vlastní návrh na změnu pravidel migrace.",
+          "culturalEvidence": {
+            "author": "Petr Vizina, ČRo",
+            "date": "2026-11-26",
+            "url": "https://plus.rozhlas.cz/spanelsko-je-rozdelene-a-sanchez-s-tim-umi-pracovat-opozici-vadi-migrace-i-9659173",
+            "quote": "vyzkoušet pevnost hranic",
+            "locator": "Příslušná odpověď v textovém rozhovoru"
+          }
+        }
+      ],
+      "name": "Martin Mejstřík",
+      "description": "Politolog uvedený v ČRo u parlamentních voleb ve Španělsku. Katedra evropských studií FSV UK ho uvádí mezi svými členy.",
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "libor-lochman",
+      "appearances": [
+        {
+          "date": "2026-11-26",
+          "show": "Osobnost Plus",
+          "topic": "Vývoj policejního útvaru a věková hranice služby",
+          "url": "https://plus.rozhlas.cz/urna-se-za-30-let-hodne-zmenila-dnes-v-nekterych-oblastech-ucime-my-evropu-9659146",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/6f4de622-557d-343d-a94b-d538dde7fd34",
+          "roleNote": "Dobovou roli a účast dokládá text rozhovoru ČRo.",
+          "institution": "utvar-rychleho-nasazeni",
+          "affiliationRole": "Končící ředitel útvaru",
+          "workplace": "Útvar rychlého nasazení",
+          "professionalSource": {
+            "url": "https://policie.gov.cz/reditel-urna-libor-lochman-byl-jmenovan-generalmajorem",
+            "label": "Policie ČR · jmenování generálmajorem v říjnu 2026"
+          },
+          "economic": "Osobní názor na věkovou hranici služby nezahrnuje odhad nebo návrh změny celkové výdajové politiky.",
+          "economicEvidence": {
+            "author": "Světlana Witowská, ČRo",
+            "date": "2026-11-26",
+            "url": "https://plus.rozhlas.cz/urna-se-za-30-let-hodne-zmenila-dnes-v-nekterych-oblastech-ucime-my-evropu-9659146",
+            "quote": "Já myslím, že 65 je dostatečné.",
+            "locator": "Příslušná odpověď v textovém rozhovoru"
+          },
+          "cultural": "Vyjádřil vlastní názor na věkovou hranici služby v policii. Jde o podmínku ve služebním poměru a zdroj ji nepředkládá jako obecné stanovisko útvaru k osobním právům.",
+          "culturalEvidence": {
+            "author": "Světlana Witowská, ČRo",
+            "date": "2026-11-26",
+            "url": "https://plus.rozhlas.cz/urna-se-za-30-let-hodne-zmenila-dnes-v-nekterych-oblastech-ucime-my-evropu-9659146",
+            "quote": "Já myslím, že 65 je dostatečné.",
+            "locator": "Příslušná odpověď v textovém rozhovoru"
+          }
+        }
+      ],
+      "name": "Libor Lochman",
+      "description": "Generálmajor Policie ČR, kterého v listopadu 2026 ČRo uvedl jako končícího ředitele Útvaru rychlého nasazení.",
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "libor-vavra",
+      "appearances": [
+        {
+          "date": "2026-11-27",
+          "show": "Pro a proti",
+          "topic": "Trestní postih agresivní jízdy a dokazování",
+          "url": "https://plus.rozhlas.cz/agresivni-jizda-se-tezko-dokazuje-rika-soudce-besip-dnes-je-vice-podkladu-treba-9659382",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/a372cda4-3b28-32e1-8c3e-78bff1eaab46",
+          "roleNote": "Dobovou roli a účast dokládá text rozhovoru ČRo.",
+          "institution": "mestsky-soud-v-praze",
+          "affiliationRole": "Trestní soudce",
+          "workplace": "Městský soud v Praze",
+          "professionalSource": {
+            "url": "https://msp.gov.cz/documents/14569/627737/profesni%2Bzivotopisy2/5ea687c8-c03b-4a66-9353-dcb5b679dca4#page=2",
+            "label": "Ministerstvo spravedlnosti · profesní životopis"
+          },
+          "economic": "Vyjadřuje se k možnosti prokázat vážný dopravní delikt. Neobsahuje to návrh k veřejným výdajům nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Lukáš Matoška, ČRo",
+            "date": "2026-11-27",
+            "url": "https://plus.rozhlas.cz/agresivni-jizda-se-tezko-dokazuje-rika-soudce-besip-dnes-je-vice-podkladu-treba-9659382",
+            "quote": "obtížnost dokazování",
+            "locator": "Příslušná odpověď v textovém rozhovoru"
+          },
+          "cultural": "Zvažuje možný přínos nového ustanovení i použitelnost stávajícího práva. Text z podmíněného vyjádření nedělá stanovisko soudu.",
+          "culturalEvidence": {
+            "author": "Lukáš Matoška, ČRo",
+            "date": "2026-11-27",
+            "url": "https://plus.rozhlas.cz/agresivni-jizda-se-tezko-dokazuje-rika-soudce-besip-dnes-je-vice-podkladu-treba-9659382",
+            "quote": "možná to speciální ustanovení v dopravě pro obecné ohrožení je skutečně přínosné",
+            "locator": "Příslušná odpověď v textovém rozhovoru"
+          }
+        }
+      ],
+      "name": "Libor Vávra",
+      "description": "Trestní soudce Městského soudu v Praze podle dobové anotace ČRo. V pořadu rozebíral návrh trestního postihu agresivní jízdy.",
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "tomas-nerold",
+      "appearances": [
+        {
+          "date": "2026-11-27",
+          "show": "Pro a proti",
+          "topic": "Hranice mezi přestupkem a trestným činem v silničním provozu",
+          "url": "https://plus.rozhlas.cz/agresivni-jizda-se-tezko-dokazuje-rika-soudce-besip-dnes-je-vice-podkladu-treba-9659382",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/a372cda4-3b28-32e1-8c3e-78bff1eaab46",
+          "roleNote": "Dobovou roli a účast dokládá text rozhovoru ČRo.",
+          "institution": "besip",
+          "affiliationRole": "Vedoucí BESIP",
+          "economic": "V odpovědích řeší kvalifikaci nebezpečné jízdy. Celkový daňový či výdajový návrh v textovém rozhovoru není.",
+          "economicEvidence": {
+            "author": "Lukáš Matoška, ČRo",
+            "date": "2026-11-27",
+            "url": "https://plus.rozhlas.cz/agresivni-jizda-se-tezko-dokazuje-rika-soudce-besip-dnes-je-vice-podkladu-treba-9659382",
+            "quote": "důležité nastavit společenskou hranici",
+            "locator": "Příslušná odpověď v textovém rozhovoru"
+          },
+          "cultural": "Obhajuje právní odlišení úmyslného ohrožení od běžného přestupku a vysvětluje mezery dosavadní úpravy. Rozhovor se omezuje na pravidla provozní bezpečnosti.",
+          "culturalEvidence": {
+            "author": "Lukáš Matoška, ČRo",
+            "date": "2026-11-27",
+            "url": "https://plus.rozhlas.cz/agresivni-jizda-se-tezko-dokazuje-rika-soudce-besip-dnes-je-vice-podkladu-treba-9659382",
+            "quote": "se těžko hledá opora pro trestní rovinu",
+            "locator": "Příslušná odpověď v textovém rozhovoru"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nikola-bartusek",
+      "appearances": [
+        {
+          "date": "2026-11-24",
+          "show": "Pro a proti",
+          "topic": "Klimatická konference a spor o fosilní paliva",
+          "url": "https://plus.rozhlas.cz/zmena-klimatu-farsky-nektere-staty-lpi-na-fosilnich-palivech-bartusek-nemuze-9658565",
+          "archiveUrl": "https://www.mujrozhlas.cz/rapi/view/episode/7b85c097-39b5-3461-8889-87c3bea9a35a",
+          "roleNote": "Dobovou roli a účast dokládá text rozhovoru ČRo.",
+          "institution": "evropsti-konzervativci-a-reformiste-ecr",
+          "affiliationRole": "Členka poslaneckého klubu ECR",
+          "workplace": "Evropští konzervativci a reformisté (ECR)",
+          "professionalSource": {
+            "url": "https://ecrgroup.eu/MEPs/nikola-bartusek/",
+            "label": "ECR · členský profil europoslankyně"
+          },
+          "economic": "Bartůšek označuje energetické a bezpečnostní zájmy zemí za rozdílné. Citovaná část nevymezuje vlastní návrh k celkovým daním nebo rozpočtu.",
+          "economicEvidence": {
+            "author": "Lukáš Matoška, ČRo",
+            "date": "2026-11-24",
+            "url": "https://plus.rozhlas.cz/zmena-klimatu-farsky-nektere-staty-lpi-na-fosilnich-palivech-bartusek-nemuze-9658565",
+            "quote": "rozdílné pozice a zájmy státy mají",
+            "locator": "Příslušná odpověď v textovém rozhovoru"
+          },
+          "cultural": "ČRo dokládá tematickou debatu o mezinárodní klimatické politice a současně členství v ECR a Motoristech. Členství samo neurčuje její osobní postoj na ose práv.",
+          "culturalEvidence": {
+            "author": "Lukáš Matoška, ČRo",
+            "date": "2026-11-24",
+            "url": "https://plus.rozhlas.cz/zmena-klimatu-farsky-nektere-staty-lpi-na-fosilnich-palivech-bartusek-nemuze-9658565",
+            "quote": "Nikola Bartůšek (Motoristé) z frakce Evropských konzervativců a reformistů",
+            "locator": "Úvodní shrnutí"
+          }
+        }
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "denik",
+      "name": "Deník",
+      "kind": "Zpravodajské médium",
+      "description": "Deník publikuje regionální, celostátní a zahraniční zprávy.",
+      "about": "https://www.denik.cz/",
+      "finding": "Autorský profil dokládá Palatovu práci pro Deník. ČRo jej uvedl jako specialistu na střední Evropu a EU.",
+      "publication": "https://www.denik.cz/autori/lubos-palata/",
+      "example": {
+        "date": "2026-11-10",
+        "show": "Pro a proti",
+        "topic": "Polský ústavní soud a spor o jmenování soudců · Luboš Palata",
+        "url": "https://plus.rozhlas.cz/spor-o-polsky-ustavni-soud-palata-prezident-fauloval-ruczaj-mel-duvod-9655501"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-10",
+          "document": "ČRo · textový rozhovor",
+          "url": "https://plus.rozhlas.cz/spor-o-polsky-ustavni-soud-palata-prezident-fauloval-ruczaj-mel-duvod-9655501",
+          "reason": "Z komentáře zahraničněpolitického novináře k fungování polského soudu nelze určit stanovisko redakce k daňové politice."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-10",
+          "document": "ČRo · textový rozhovor",
+          "url": "https://plus.rozhlas.cz/spor-o-polsky-ustavni-soud-palata-prezident-fauloval-ruczaj-mel-duvod-9655501",
+          "reason": "Výběr ústavních soudců rozebírá novinář. Rozhlasový zdroj neuvádí toto téma jako programové stanovisko redakce."
+        }
+      ]
+    },
+    {
+      "id": "svet-motoru",
+      "name": "Svět motorů",
+      "kind": "Motoristický časopis",
+      "description": "Český motoristický časopis vydává testy vozidel a zprávy z automobilového odvětví.",
+      "about": "https://svetmotoru.auto.cz/",
+      "finding": "Časopis zveřejňuje příspěvky Martina Vaculíka. ČRo jej s časopisem spojil při rozhovoru o budoucnosti elektromobility.",
+      "publication": "https://svetmotoru.auto.cz/writerprofile/176/martin-vaculik",
+      "example": {
+        "date": "2026-11-20",
+        "show": "Interview Plus",
+        "topic": "Elektromobilita a evropská výroba · Martin Vaculík",
+        "url": "https://plus.rozhlas.cz/zlomovy-rok-pro-elektroauta-na-benzin-lide-jeste-maji-ale-krize-ukazaly-9657649"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-20",
+          "document": "ČRo · textový rozhovor",
+          "url": "https://plus.rozhlas.cz/zlomovy-rok-pro-elektroauta-na-benzin-lide-jeste-maji-ale-krize-ukazaly-9657649",
+          "reason": "Očekávání veřejných zásahů do výroby součástek je v rozhovoru přisouzeno hostovi. Chybí stanovisko časopisu k celkovým daním nebo přerozdělování."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-20",
+          "document": "ČRo · textový rozhovor",
+          "url": "https://plus.rozhlas.cz/zlomovy-rok-pro-elektroauta-na-benzin-lide-jeste-maji-ale-krize-ukazaly-9657649",
+          "reason": "Rozhovor obsahuje Vaculíkův odhad možností elektromobility. Samostatný návrh redakce na změnu osobního práva zde není."
+        }
+      ]
+    },
+    {
+      "id": "institut-mezinarodnich-studii-fsv-uk",
+      "name": "Institut mezinárodních studií FSV UK",
+      "kind": "Univerzitní pracoviště",
+      "description": "Institut při Fakultě sociálních věd Univerzity Karlovy zkoumá moderní dějiny, politiku a společnost evropských i dalších regionů.",
+      "about": "https://ims.fsv.cuni.cz/",
+      "finding": "Katedra evropských studií mezi svými členy uvádí Martina Mejstříka. Mezi její témata patří moderní dějiny států západní Evropy.",
+      "publication": "https://ims.fsv.cuni.cz/institut/lide-na-ims/katedra-evropskych-studii-lide",
+      "example": {
+        "date": "2026-11-26",
+        "show": "Interview Plus",
+        "topic": "Parlamentní volby, bydlení a migrace ve Španělsku · Martin Mejstřík",
+        "url": "https://plus.rozhlas.cz/spanelsko-je-rozdelene-a-sanchez-s-tim-umi-pracovat-opozici-vadi-migrace-i-9659173"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-26",
+          "document": "ČRo · textový rozhovor",
+          "url": "https://plus.rozhlas.cz/spanelsko-je-rozdelene-a-sanchez-s-tim-umi-pracovat-opozici-vadi-migrace-i-9659173",
+          "reason": "Mejstříkův rozbor politické role nedostupného bydlení neobsahuje fiskální požadavek institutu."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-26",
+          "document": "ČRo · textový rozhovor",
+          "url": "https://plus.rozhlas.cz/spanelsko-je-rozdelene-a-sanchez-s-tim-umi-pracovat-opozici-vadi-migrace-i-9659173",
+          "reason": "Hostovo vysvětlení migračního sporu nedokládá návrh institutu na změnu osobních práv."
+        }
+      ]
+    },
+    {
+      "id": "utvar-rychleho-nasazeni",
+      "name": "Útvar rychlého nasazení",
+      "kind": "Policejní útvar",
+      "description": "Celostátní útvar Policie ČR. Policie vymezuje jeho úkoly i odpovědnost za rozhodování o nasazení.",
+      "about": "https://policie.gov.cz/utvar-rychleho-nasazeni",
+      "finding": "Policie potvrdila jmenování tehdejšího ředitele Libora Lochmana do hodnosti generálmajora 28. října 2026.",
+      "publication": "https://policie.gov.cz/reditel-urna-libor-lochman-byl-jmenovan-generalmajorem",
+      "example": {
+        "date": "2026-11-26",
+        "show": "Osobnost Plus",
+        "topic": "Vývoj policejního útvaru a věková hranice služby · Libor Lochman",
+        "url": "https://plus.rozhlas.cz/urna-se-za-30-let-hodne-zmenila-dnes-v-nekterych-oblastech-ucime-my-evropu-9659146"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-26",
+          "document": "ČRo · textový rozhovor",
+          "url": "https://plus.rozhlas.cz/urna-se-za-30-let-hodne-zmenila-dnes-v-nekterych-oblastech-ucime-my-evropu-9659146",
+          "reason": "Rozhovor shrnuje proměnu práce policejního útvaru; nedokládá požadavek útvaru k celkovým veřejným výdajům."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-26",
+          "document": "ČRo · textový rozhovor",
+          "url": "https://plus.rozhlas.cz/urna-se-za-30-let-hodne-zmenila-dnes-v-nekterych-oblastech-ucime-my-evropu-9659146",
+          "reason": "Komentář končícího ředitele k věkové hranici policejní služby je jeho vyjádření. Text nedokládá, že jde o stanovisko útvaru."
+        }
+      ]
+    },
+    {
+      "id": "mestsky-soud-v-praze",
+      "name": "Městský soud v Praze",
+      "kind": "Soudní instituce",
+      "description": "Pražský městský soud má působnost krajského soudu. Má trestní, občanskoprávní i správní agendu.",
+      "about": "https://msp.gov.cz/web/mestsky-soud-v-praze",
+      "finding": "Profesní životopis zveřejněný ministerstvem spojuje Libora Vávru s Městským soudem v Praze. V této profesní roli jej uvedl i ČRo.",
+      "publication": "https://msp.gov.cz/documents/14569/627737/profesni%2Bzivotopisy2/5ea687c8-c03b-4a66-9353-dcb5b679dca4#page=2",
+      "example": {
+        "date": "2026-11-27",
+        "show": "Pro a proti",
+        "topic": "Trestní postih agresivní jízdy a dokazování · Libor Vávra",
+        "url": "https://plus.rozhlas.cz/agresivni-jizda-se-tezko-dokazuje-rika-soudce-besip-dnes-je-vice-podkladu-treba-9659382"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-27",
+          "document": "ČRo · textový rozhovor",
+          "url": "https://plus.rozhlas.cz/agresivni-jizda-se-tezko-dokazuje-rika-soudce-besip-dnes-je-vice-podkladu-treba-9659382",
+          "reason": "Debata soudce o dokazování v trestní věci nedokládá návrh soudu na změnu daní nebo přerozdělování."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-27",
+          "document": "ČRo · textový rozhovor",
+          "url": "https://plus.rozhlas.cz/agresivni-jizda-se-tezko-dokazuje-rika-soudce-besip-dnes-je-vice-podkladu-treba-9659382",
+          "reason": "ČRo dokládá názor soudce na návrh zákona. Z textu neplyne formální stanovisko soudu k právní změně."
+        }
+      ]
+    },
+    {
+      "id": "evropsti-konzervativci-a-reformiste-ecr",
+      "name": "Evropští konzervativci a reformisté (ECR)",
+      "kind": "Poslanecký klub Evropského parlamentu",
+      "description": "Klub ECR vznikl roku 2009. Ve svém programu zdůrazňuje rozhodování členských států a decentralizaci EU.",
+      "about": "https://ecrgroup.eu/who-we-are/",
+      "finding": "ECR na svém webu stále uvádí Pražskou deklaraci, včetně nižších daní, menší regulace a větší odpovědnosti členských států.",
+      "publication": "https://ecrgroup.eu/files/prague_declaration.pdf#page=1",
+      "example": {
+        "date": "2026-11-24",
+        "show": "Pro a proti",
+        "topic": "Klimatická konference a spor o fosilní paliva · Nikola Bartůšek",
+        "url": "https://plus.rozhlas.cz/zmena-klimatu-farsky-nektere-staty-lpi-na-fosilnich-palivech-bartusek-nemuze-9658565"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-11-24",
+          "document": "ECR · Pražská deklarace, základní zásady dostupné v době rozhovoru",
+          "url": "https://ecrgroup.eu/who-we-are/",
+          "reason": "Pražská deklarace žádá nižší zdanění a menší stát, současně mluví o účinných moderních veřejných službách. Konkrétní rozsah změny celkových daní a přerozdělování tady není určen."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-24",
+          "document": "ECR · Pražská deklarace, základní zásady dostupné v době rozhovoru",
+          "url": "https://ecrgroup.eu/who-we-are/",
+          "reason": "Deklarace zmiňuje tradiční roli rodiny, kontrolu migrace i individuální svobodu. Uvedené zásady nevymezují v tomto pořadu jedinou schválenou právní změnu."
+        }
+      ]
+    }
+  ]
+}

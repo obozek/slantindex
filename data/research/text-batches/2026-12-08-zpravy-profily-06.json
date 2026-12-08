@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-08",
+  "guestProfiles": [
+    {
+      "id": "viktor-danek",
+      "name": "Viktor Daněk",
+      "description": "Analyzuje evropské záležitosti pro Český rozhlas.",
+      "appearances": [
+        {
+          "date": "2026-11-26",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Mimořádný summit EU a spor o dlouhodobý rozpočet",
+          "url": "https://radiozurnal.rozhlas.cz/mimoradny-summit-lidru-eu-uprava-pravidel-pro-skolni-jidelny-nakupni-chovani-9659174",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/mimoradny-summit-lidru-eu-uprava-pravidel-pro-skolni-jidelny",
+          "roleNote": "Jmenný seznam ČRo v tomto vydání dokládá redakční roli.",
+          "economic": "Jednání o dlouhodobém rozpočtu je ekonomické téma. Anotace neuvádí Daňkův návrh ohledně daní ani přerozdělování.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř, anotace vydání (ČRo)",
+            "date": "2026-11-26",
+            "url": "https://radiozurnal.rozhlas.cz/mimoradny-summit-lidru-eu-uprava-pravidel-pro-skolni-jidelny-nakupni-chovani-9659174",
+            "quote": "Viktor Daněk, analytik Českého rozhlasu",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "V anotaci je doložena role analytika při jednání o rozpočtu. Vlastní návrh na změnu osobních práv v ní není.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř, anotace vydání (ČRo)",
+            "date": "2026-11-26",
+            "url": "https://radiozurnal.rozhlas.cz/mimoradny-summit-lidru-eu-uprava-pravidel-pro-skolni-jidelny-nakupni-chovani-9659174",
+            "quote": "Viktor Daněk, analytik Českého rozhlasu",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "cesky-rozhlas",
+          "workplace": "Český rozhlas",
+          "affiliationRole": "Redakční příspěvek ČRo",
+          "professionalSource": {
+            "label": "iROZHLAS · role analytika ČRo v červnu 2026",
+            "url": "https://www.irozhlas.cz/zpravy-svet/analytik-migracni-pakt-si-nezada-s-tvrdosti-trumpovy-administrativy-detence-se_2606150600_cen"
+          },
+          "stationContributor": true
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "karel-tyra",
+      "name": "Karel Týra",
+      "description": "Vystoupil jako regionální ředitel NielsenIQ. Pracuje s daty o nákupním chování a maloobchodu.",
+      "appearances": [
+        {
+          "date": "2026-11-26",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Výzkum nákupního chování spotřebitelů v Česku",
+          "url": "https://radiozurnal.rozhlas.cz/mimoradny-summit-lidru-eu-uprava-pravidel-pro-skolni-jidelny-nakupni-chovani-9659174",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/mimoradny-summit-lidru-eu-uprava-pravidel-pro-skolni-jidelny",
+          "roleNote": "Role při účasti je doložena jmenným seznamem v anotaci ČRo.",
+          "economic": "Samostatný text rozhovoru se věnuje spotřebitelským očekáváním, objemům prodeje, cenám, výběru zboží a AI při nákupech. Tato empirická analýza nákupů je mimo osu celkových daní, veřejných výdajů a přerozdělování.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř a elv, iROZHLAS",
+            "date": "2026-11-26",
+            "url": "https://www.irozhlas.cz/ekonomika/cesi-patri-k-nejoptimistictejsim-zakaznikum-luxus-ale-meni-za-zda-se-nakup_2611261230_elv",
+            "quote": "Potraviny letos táhne objem",
+            "locator": "Odpověď k posunům v chování spotřebitelů"
+          },
+          "cultural": "Samostatný text rozhovoru vymezuje příspěvek jako rozbor spotřebitelské volby, kvality zboží a využití AI při nákupu. Jde o výběr zboží bez debaty o občanských právech nebo závazných společenských pravidlech.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř a elv, iROZHLAS",
+            "date": "2026-11-26",
+            "url": "https://www.irozhlas.cz/ekonomika/cesi-patri-k-nejoptimistictejsim-zakaznikum-luxus-ale-meni-za-zda-se-nakup_2611261230_elv",
+            "quote": "Jakou roli v rozhodování spotřebitelů hraje už v tuto chvíli umělá inteligence",
+            "locator": "Otázka k AI při nakupování"
+          },
+          "institution": "nielseniq",
+          "affiliationRole": "Regionální ředitel",
+          "professionalSource": {
+            "label": "NielsenIQ · program setkání a regionální funkce",
+            "url": "https://nielseniq.com/global/en/events/2025/nielseniq-digital-advisory-council-czech-republic-2025/"
+          },
+          "relatedSource": {
+            "url": "https://www.irozhlas.cz/ekonomika/cesi-patri-k-nejoptimistictejsim-zakaznikum-luxus-ale-meni-za-zda-se-nakup_2611261230_elv",
+            "label": "iROZHLAS · text rozhovoru",
+            "note": "Samostatně zveřejněné odpovědi k výsledkům průzkumu o nákupech."
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    }
+  ]
+}

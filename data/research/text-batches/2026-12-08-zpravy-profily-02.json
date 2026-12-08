@@ -1,0 +1,369 @@
+{
+  "date": "2026-12-08",
+  "guestProfiles": [
+    {
+      "id": "jiri-navratil",
+      "name": "Jiří Navrátil",
+      "description": "Sociolog a vedoucí katedry sociologie na Fakultě sociálních studií Masarykovy univerzity podle ČRo.",
+      "appearances": [
+        {
+          "date": "2026-11-10",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Studentské protesty za nezávislost veřejnoprávních médií",
+          "url": "https://radiozurnal.rozhlas.cz/trilateralni-jednani-v-abu-zabi-studentske-demonstrace-za-nezavislost-medii-9655667?trk=public_post_comment-text",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/trilateralni-jednani-v-abu-zabi-studentske-demonstrace-za",
+          "roleNote": "ČRo u tohoto vystoupení uvádí profesní vazbu. V anotaci není uvedeno zastupování pracoviště.",
+          "economic": "Text se ptá na vyznění protestů. Navrátilův návrh na změnu celkových veřejných výdajů v něm chybí.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-10",
+            "url": "https://radiozurnal.rozhlas.cz/trilateralni-jednani-v-abu-zabi-studentske-demonstrace-za-nezavislost-medii-9655667?trk=public_post_comment-text",
+            "quote": "Jiří Navrátil, vedoucí katedry sociologie",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Téma protestů za redakční nezávislost je doložené. Anotace neobsahuje Navrátilovo vlastní doporučení právních pojistek.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-10",
+            "url": "https://radiozurnal.rozhlas.cz/trilateralni-jednani-v-abu-zabi-studentske-demonstrace-za-nezavislost-medii-9655667?trk=public_post_comment-text",
+            "quote": "Jiří Navrátil, vedoucí katedry sociologie",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "masarykova-univerzita",
+          "workplace": "Fakulta sociálních studií Masarykovy univerzity"
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "jan-cernocky",
+      "name": "Jan Černocký",
+      "description": "Vedoucí Ústavu počítačové grafiky a multimédií na Fakultě informačních technologií VUT podle ČRo.",
+      "appearances": [
+        {
+          "date": "2026-11-10",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Využití umělé inteligence v řečových technologiích",
+          "url": "https://radiozurnal.rozhlas.cz/trilateralni-jednani-v-abu-zabi-studentske-demonstrace-za-nezavislost-medii-9655667?trk=public_post_comment-text",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/trilateralni-jednani-v-abu-zabi-studentske-demonstrace-za",
+          "roleNote": "ČRo u tohoto vystoupení uvádí profesní vazbu. V anotaci není uvedeno zastupování pracoviště.",
+          "economic": "Předmětem výkladu je vývoj řečových technologií. Anotace nedokládá jeho návrh k výdajům či daním.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-10",
+            "url": "https://radiozurnal.rozhlas.cz/trilateralni-jednani-v-abu-zabi-studentske-demonstrace-za-nezavislost-medii-9655667?trk=public_post_comment-text",
+            "quote": "využít umělá inteligence k rozvoji moderních řečových technologií",
+            "locator": "Téma příspěvku v anotaci vydání"
+          },
+          "cultural": "Možnosti zpracování řeči v počítači samy nedokládají stanovisko k regulaci, soukromí ani osobním právům.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-10",
+            "url": "https://radiozurnal.rozhlas.cz/trilateralni-jednani-v-abu-zabi-studentske-demonstrace-za-nezavislost-medii-9655667?trk=public_post_comment-text",
+            "quote": "využít umělá inteligence k rozvoji moderních řečových technologií",
+            "locator": "Téma příspěvku v anotaci vydání"
+          },
+          "institution": "vysoke-uceni-technicke-v-brne",
+          "workplace": "Vysoké učení technické v Brně",
+          "professionalSource": {
+            "label": "VUT · vedení ústavu a výzkumné skupiny",
+            "url": "https://www.vut.cz/lide/jan-cernocky-2321"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "petr-zima",
+      "name": "Petr Zíma",
+      "description": "Manažer kybernetické bezpečnosti České spořitelny v době příspěvku.",
+      "appearances": [
+        {
+          "date": "2026-11-10",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Kybernetické útoky na klienty bank",
+          "url": "https://radiozurnal.rozhlas.cz/kyberneticke-utoky-na-tuzemske-banky-investicni-prilezitosti-na-ukrajine-afera-9655579",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/kyberneticke-utoky-na-tuzemske-banky-investicni-prilezitosti-na",
+          "roleNote": "ČRo u tohoto vystoupení uvádí profesní vazbu. V anotaci není uvedeno zastupování pracoviště.",
+          "economic": "Otázka na podvody vůči klientům bank nedokládá jeho návrh změnit celkové daně nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-10",
+            "url": "https://radiozurnal.rozhlas.cz/kyberneticke-utoky-na-tuzemske-banky-investicni-prilezitosti-na-ukrajine-afera-9655579",
+            "quote": "Petr Zíma, manažer pro kyberbezpečnost",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Zaměření na útoky vůči klientům v anotaci nedokládá právní návrh k ochraně osobních údajů.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-10",
+            "url": "https://radiozurnal.rozhlas.cz/kyberneticke-utoky-na-tuzemske-banky-investicni-prilezitosti-na-ukrajine-afera-9655579",
+            "quote": "Petr Zíma, manažer pro kyberbezpečnost",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "ceska-sporitelna",
+          "workplace": "Česká spořitelna"
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "jan-rafaj",
+      "name": "Jan Rafaj",
+      "description": "Prezident Svazu průmyslu a dopravy ČR. V listopadu 2026 vedl delegaci svazu na podnikatelské misi na Ukrajině.",
+      "appearances": [
+        {
+          "date": "2026-11-10",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Podnikatelská mise a investiční příležitosti na Ukrajině",
+          "url": "https://radiozurnal.rozhlas.cz/kyberneticke-utoky-na-tuzemske-banky-investicni-prilezitosti-na-ukrajine-afera-9655579",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/kyberneticke-utoky-na-tuzemske-banky-investicni-prilezitosti-na",
+          "roleNote": "Role při účasti je doložena jmenným seznamem v anotaci ČRo.",
+          "economic": "Svaz doložil podporu obchodní mise. To samo neurčuje Rafajův osobní postoj k celkové daňové zátěži či přerozdělování.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-10",
+            "url": "https://radiozurnal.rozhlas.cz/kyberneticke-utoky-na-tuzemske-banky-investicni-prilezitosti-na-ukrajine-afera-9655579",
+            "quote": "Jan Rafaj, prezident Svazu průmyslu",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Oficiální program podnikatelské mise nedokládá návrh k osobním právům nebo společenským pravidlům.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-10",
+            "url": "https://radiozurnal.rozhlas.cz/kyberneticke-utoky-na-tuzemske-banky-investicni-prilezitosti-na-ukrajine-afera-9655579",
+            "quote": "Jan Rafaj, prezident Svazu průmyslu",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "svaz-prumyslu-a-dopravy-cr",
+          "affiliationRole": "Prezident svazu",
+          "professionalSource": {
+            "label": "Svaz průmyslu a dopravy ČR · vedoucí delegace na Ukrajinu",
+            "url": "https://www.spcr.cz/podnikatelska-mise-na-ukrajinu-4"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "stanislav-kazbunda",
+      "name": "Stanislav Kazbunda",
+      "description": "ČRo jej představil jako bezpečnostního experta u otázky ochrany lidí při střelbě.",
+      "appearances": [
+        {
+          "date": "2026-11-09",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Jak se chovat při útoku aktivního střelce",
+          "url": "https://radiozurnal.rozhlas.cz/konference-osn-o-zmene-klimatu-jak-se-chovat-pri-strelbe-zensky-hokej-9655309",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/konference-osn-o-zmene-klimatu-jak-se-chovat-pri-strelbe-zensky",
+          "roleNote": "Role při účasti je doložena jmenným seznamem v anotaci ČRo.",
+          "economic": "Otázka na bezprostřední postup během útoku neobsahuje návrh změny veřejných výdajů.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-09",
+            "url": "https://radiozurnal.rozhlas.cz/konference-osn-o-zmene-klimatu-jak-se-chovat-pri-strelbe-zensky-hokej-9655309",
+            "quote": "Stanislav Kazbunda, bezpečnostní expert",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Praktické chování při útoku nedokládá Kazbundův postoj k právní regulaci zbraní nebo svobodám.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-09",
+            "url": "https://radiozurnal.rozhlas.cz/konference-osn-o-zmene-klimatu-jak-se-chovat-pri-strelbe-zensky-hokej-9655309",
+            "quote": "Stanislav Kazbunda, bezpečnostní expert",
+            "locator": "Jmenný seznam v anotaci vydání"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "lucie-konecna",
+      "name": "Lucie Konečná",
+      "description": "Hokejistka amatérského týmu Holkey Náchod, který ČRo v pořadu uvedl v debatě o ženském ledním hokeji.",
+      "appearances": [
+        {
+          "date": "2026-11-09",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Reakce ženského hokeje na výrok ministra",
+          "url": "https://radiozurnal.rozhlas.cz/konference-osn-o-zmene-klimatu-jak-se-chovat-pri-strelbe-zensky-hokej-9655309",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/konference-osn-o-zmene-klimatu-jak-se-chovat-pri-strelbe-zensky",
+          "roleNote": "ČRo u tohoto vystoupení uvádí profesní vazbu. V anotaci není uvedeno zastupování pracoviště.",
+          "economic": "Příspěvek byl reakcí na výrok o ženském sportu. Anotace nedokládá návrh na změnu veřejné podpory sportu.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-09",
+            "url": "https://radiozurnal.rozhlas.cz/konference-osn-o-zmene-klimatu-jak-se-chovat-pri-strelbe-zensky-hokej-9655309",
+            "quote": "Lucie Konečná, amatérský ženský tým",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Téma se dotýká účasti žen ve sportu. Anotace dokládá, na co hostka reagovala, bez přesného vlastního stanoviska či právního návrhu.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-09",
+            "url": "https://radiozurnal.rozhlas.cz/konference-osn-o-zmene-klimatu-jak-se-chovat-pri-strelbe-zensky-hokej-9655309",
+            "quote": "Lucie Konečná, amatérský ženský tým",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "holkey-nachod",
+          "workplace": "Holkey Náchod",
+          "professionalSource": {
+            "label": "Amatérská hokejová liga · zápis utkání za Holkey Náchod",
+            "url": "https://www.ahl.cz/soutez/soutez_zen/zapas/?zapasid=44105"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "katerina-havlikova",
+      "name": "Kateřina Havlíková",
+      "description": "Zahraniční zpravodajka a reportérka Českého rozhlasu, v listopadu 2026 uvedená u zpráv z Polska.",
+      "appearances": [
+        {
+          "date": "2026-11-08",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Vyšetřování útoku v Krakově",
+          "url": "https://radiozurnal.rozhlas.cz/strelba-v-krakove-gremium-spd-rusky-tanker-9655116",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/strelba-v-krakove-gremium-spd-rusky-tanker",
+          "roleNote": "Jmenný seznam ČRo v tomto vydání dokládá redakční roli.",
+          "economic": "Anotace popisují redakční zpravodajství. Návrh na změnu výdajů nebo daní v nich chybí.",
+          "economicEvidence": {
+            "author": "Tomáš Pavlíček, anotace vydání (ČRo)",
+            "date": "2026-11-08",
+            "url": "https://radiozurnal.rozhlas.cz/strelba-v-krakove-gremium-spd-rusky-tanker-9655116",
+            "quote": "Kateřina Havlíková, zahraniční zpravodajka v",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Výklad vyšetřování sám nedokládá reportérčino stanovisko k trestnímu právu nebo osobním svobodám.",
+          "culturalEvidence": {
+            "author": "Tomáš Pavlíček, anotace vydání (ČRo)",
+            "date": "2026-11-08",
+            "url": "https://radiozurnal.rozhlas.cz/strelba-v-krakove-gremium-spd-rusky-tanker-9655116",
+            "quote": "Kateřina Havlíková, zahraniční zpravodajka v",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "cesky-rozhlas",
+          "workplace": "Český rozhlas",
+          "affiliationRole": "Redakční příspěvek ČRo",
+          "stationContributor": true
+        },
+        {
+          "date": "2026-11-17",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Vydání k výročí 17. listopadu a událostem na Ukrajině",
+          "url": "https://radiozurnal.rozhlas.cz/vyroci-17-listopadu-poskozeni-krymskeho-mostu-predstaveni-researching-havel-9657083",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/vyroci-17-listopadu-poskozeni-krymskeho-mostu-predstaveni",
+          "roleNote": "Jmenný seznam ČRo v tomto vydání dokládá redakční roli.",
+          "economic": "ČRo v tomto vydání uvádí Havlíkovou jako vlastní reportérku. Anotace k výročí neurčuje rozpočtový postoj.",
+          "economicEvidence": {
+            "author": "Tomáš Pancíř, anotace vydání (ČRo)",
+            "date": "2026-11-17",
+            "url": "https://radiozurnal.rozhlas.cz/vyroci-17-listopadu-poskozeni-krymskeho-mostu-predstaveni-researching-havel-9657083",
+            "quote": "Kateřina Havlíková, reportérka Českého rozhlasu",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "ČRo v tomto vydání uvádí Havlíkovou jako reportérku. Samostatný návrh změny práv není v anotaci uveden.",
+          "culturalEvidence": {
+            "author": "Tomáš Pancíř, anotace vydání (ČRo)",
+            "date": "2026-11-17",
+            "url": "https://radiozurnal.rozhlas.cz/vyroci-17-listopadu-poskozeni-krymskeho-mostu-predstaveni-researching-havel-9657083",
+            "quote": "Kateřina Havlíková, reportérka Českého rozhlasu",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "cesky-rozhlas",
+          "workplace": "Český rozhlas",
+          "affiliationRole": "Redakční příspěvek ČRo",
+          "stationContributor": true
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "ales-michal",
+      "name": "Aleš Michal",
+      "description": "Politolog uvedený s Institutem politologických studií Fakulty sociálních věd Univerzity Karlovy.",
+      "appearances": [
+        {
+          "date": "2026-11-08",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Reakce předsednictva SPD na výsledky voleb",
+          "url": "https://radiozurnal.rozhlas.cz/strelba-v-krakove-gremium-spd-rusky-tanker-9655116",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/strelba-v-krakove-gremium-spd-rusky-tanker",
+          "roleNote": "ČRo u tohoto vystoupení uvádí profesní vazbu. V anotaci není uvedeno zastupování pracoviště.",
+          "economic": "Analýza výsledků voleb a reakce vedení strany neprokazuje Michalovo stanovisko k rozpočtu.",
+          "economicEvidence": {
+            "author": "Tomáš Pavlíček, anotace vydání (ČRo)",
+            "date": "2026-11-08",
+            "url": "https://radiozurnal.rozhlas.cz/strelba-v-krakove-gremium-spd-rusky-tanker-9655116",
+            "quote": "Aleš Michal, Institut politologických studií",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Anotace dokládá expertní kontext ke strategii SPD. Vlastní návrh k právům nebo osobním svobodám není zachycen.",
+          "culturalEvidence": {
+            "author": "Tomáš Pavlíček, anotace vydání (ČRo)",
+            "date": "2026-11-08",
+            "url": "https://radiozurnal.rozhlas.cz/strelba-v-krakove-gremium-spd-rusky-tanker-9655116",
+            "quote": "Aleš Michal, Institut politologických studií",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "fsv-uk",
+          "workplace": "Institut politologických studií FSV UK"
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "martin-jirusek",
+      "name": "Martin Jirušek",
+      "description": "Politolog z Masarykovy univerzity, který v Hlavních zprávách vystoupil u otázky mezinárodních dodávek ropy.",
+      "appearances": [
+        {
+          "date": "2026-11-08",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Dodávky ruské ropy do amerických přístavů",
+          "url": "https://radiozurnal.rozhlas.cz/strelba-v-krakove-gremium-spd-rusky-tanker-9655116",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/strelba-v-krakove-gremium-spd-rusky-tanker",
+          "roleNote": "ČRo u tohoto vystoupení uvádí profesní vazbu. V anotaci není uvedeno zastupování pracoviště.",
+          "economic": "Text dokládá obchodní a energetické téma. Chybí Jiruškův vlastní návrh na změnu daní, výdajů nebo sociálních transferů.",
+          "economicEvidence": {
+            "author": "Tomáš Pavlíček, anotace vydání (ČRo)",
+            "date": "2026-11-08",
+            "url": "https://radiozurnal.rozhlas.cz/strelba-v-krakove-gremium-spd-rusky-tanker-9655116",
+            "quote": "Martin Jirušek, politolog z Masarykovy",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Otázka nedoručených dodávek v anotaci nedokládá politický postoj k osobním právům.",
+          "culturalEvidence": {
+            "author": "Tomáš Pavlíček, anotace vydání (ČRo)",
+            "date": "2026-11-08",
+            "url": "https://radiozurnal.rozhlas.cz/strelba-v-krakove-gremium-spd-rusky-tanker-9655116",
+            "quote": "Martin Jirušek, politolog z Masarykovy",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "masarykova-univerzita",
+          "workplace": "Masarykova univerzita"
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    }
+  ]
+}

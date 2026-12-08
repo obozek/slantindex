@@ -1,0 +1,564 @@
+{
+  "date": "2026-12-08",
+  "guestProfiles": [
+    {
+      "id": "erik-cipera",
+      "name": "Erik Čipera",
+      "description": "Ředitel organizace Asistence, která poskytuje osobní asistenci a sociální rehabilitaci.",
+      "appearances": [
+        {
+          "date": "2026-11-25",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Příspěvek na péči pro lidi s nejtěžším postižením",
+          "url": "https://radiozurnal.rozhlas.cz/legalizace-svarcsystemu-prispevek-na-peci-o-nejvazneji-zdravotne-postizene-trump-9658904",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/legalizace-svarcsystemu-prispevek-na-peci-o-nejvazneji-zdravotne",
+          "roleNote": "Role při účasti je doložena jmenným seznamem v anotaci ČRo.",
+          "economic": "Otázka se týká výše veřejného příspěvku. Doložený návrh na individualizovaný příspěvek patří organizaci Asistence.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-25",
+            "url": "https://radiozurnal.rozhlas.cz/legalizace-svarcsystemu-prispevek-na-peci-o-nejvazneji-zdravotne-postizene-trump-9658904",
+            "quote": "se v rozpočtu na příští rok nepočítá se zvýšením příspěvku na péči",
+            "locator": "Téma příspěvku v anotaci vydání"
+          },
+          "cultural": "Příspěvek souvisí s možností žít doma s potřebnou pomocí. Samostatný osobní návrh Čipery z anotace neplyne.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-25",
+            "url": "https://radiozurnal.rozhlas.cz/legalizace-svarcsystemu-prispevek-na-peci-o-nejvazneji-zdravotne-postizene-trump-9658904",
+            "quote": "se v rozpočtu na příští rok nepočítá se zvýšením příspěvku na péči",
+            "locator": "Téma příspěvku v anotaci vydání"
+          },
+          "institution": "asistence",
+          "affiliationRole": "Ředitel organizace",
+          "professionalSource": {
+            "label": "Asistence · vedení organizace",
+            "url": "https://www.asistence.org/kontakt/"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "jakub-dopieralla",
+      "name": "Jakub Dopieralla",
+      "description": "Politolog a amerikanista představený s vazbou na Fakultu humanitních studií UK.",
+      "appearances": [
+        {
+          "date": "2026-11-25",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Vztah Donalda Trumpa a Jensena Huanga",
+          "url": "https://radiozurnal.rozhlas.cz/legalizace-svarcsystemu-prispevek-na-peci-o-nejvazneji-zdravotne-postizene-trump-9658904",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/legalizace-svarcsystemu-prispevek-na-peci-o-nejvazneji-zdravotne",
+          "roleNote": "ČRo u tohoto vystoupení uvádí profesní vazbu. V anotaci není uvedeno zastupování pracoviště.",
+          "economic": "Anotace se ptá na politické riziko pro amerického prezidenta. Neobsahuje doporučení k daním, výdajům ani přerozdělování.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-25",
+            "url": "https://radiozurnal.rozhlas.cz/legalizace-svarcsystemu-prispevek-na-peci-o-nejvazneji-zdravotne-postizene-trump-9658904",
+            "quote": "Jakub Dopieralla, politolog, amerikanista FHS",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Z otázky na vztah prezidenta a podnikatele nelze odvodit podporu změny práv či svobod.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-25",
+            "url": "https://radiozurnal.rozhlas.cz/legalizace-svarcsystemu-prispevek-na-peci-o-nejvazneji-zdravotne-postizene-trump-9658904",
+            "quote": "Jakub Dopieralla, politolog, amerikanista FHS",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "fakulta-humanitnich-studii-uk",
+          "workplace": "Fakulta humanitních studií Univerzity Karlovy"
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "ales-juchelka",
+      "name": "Aleš Juchelka",
+      "description": "Ministr práce a sociálních věcí za hnutí ANO v době vysílání. V pořadu byl uveden u tématu podpory v nezaměstnanosti.",
+      "appearances": [
+        {
+          "date": "2026-11-25",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Úpravy podpory v nezaměstnanosti",
+          "url": "https://radiozurnal.rozhlas.cz/upravy-podpory-v-nezamestnanosti-zmeny-financovani-verejnopravnich-medii-svoboda-9659034",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/upravy-podpory-v-nezamestnanosti-zmeny-financovani",
+          "roleNote": "Role při účasti je doložena jmenným seznamem v anotaci ČRo.",
+          "economic": "Podpora v nezaměstnanosti je rozpočtové téma. Anotace nedokládá osobní stanovisko k celkové výši přerozdělování.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-25",
+            "url": "https://radiozurnal.rozhlas.cz/upravy-podpory-v-nezamestnanosti-zmeny-financovani-verejnopravnich-medii-svoboda-9659034",
+            "quote": "se po koaličním kompromisu sníží podpora v nezaměstnanosti",
+            "locator": "Téma příspěvku v anotaci vydání"
+          },
+          "cultural": "Jeho zařazení v seznamu hostů k otázce podpory v nezaměstnanosti nedokládá postoj k tématu svobody slova z další části vydání.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-25",
+            "url": "https://radiozurnal.rozhlas.cz/upravy-podpory-v-nezamestnanosti-zmeny-financovani-verejnopravnich-medii-svoboda-9659034",
+            "quote": "se po koaličním kompromisu sníží podpora v nezaměstnanosti",
+            "locator": "Téma příspěvku v anotaci vydání"
+          },
+          "institution": "ano",
+          "affiliationRole": "Ministr práce a sociálních věcí za ANO",
+          "otherAffiliation": {
+            "institution": "mpsv",
+            "role": "Ministr práce a sociálních věcí",
+            "source": "https://vlada.gov.cz/cz/vlada/clenove-vlady/ales-juchelka-223977/"
+          },
+          "professionalSource": {
+            "label": "Úřad vlády · funkce a veřejný profesní životopis",
+            "url": "https://vlada.gov.cz/cz/vlada/clenove-vlady/ales-juchelka-223977/"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "tomas-nahodil",
+      "name": "Tomáš Nahodil",
+      "description": "Advokát a publicista se zaměřením na ústavní a správní právo.",
+      "appearances": [
+        {
+          "date": "2026-11-25",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Právní hranice svobody slova",
+          "url": "https://radiozurnal.rozhlas.cz/upravy-podpory-v-nezamestnanosti-zmeny-financovani-verejnopravnich-medii-svoboda-9659034",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/upravy-podpory-v-nezamestnanosti-zmeny-financovani",
+          "roleNote": "Role při účasti je doložena jmenným seznamem v anotaci ČRo.",
+          "economic": "Otázka o svobodě slova nedokládá Nahodilův návrh ohledně přerozdělování.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-25",
+            "url": "https://radiozurnal.rozhlas.cz/upravy-podpory-v-nezamestnanosti-zmeny-financovani-verejnopravnich-medii-svoboda-9659034",
+            "quote": "Tomáš Nahodil, advokát a publicista,",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Téma spadá na kulturní osu. Samotné obsazení pořadu nepodává jeho návrh, jak mají být hranice svobody slova nastaveny.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-25",
+            "url": "https://radiozurnal.rozhlas.cz/upravy-podpory-v-nezamestnanosti-zmeny-financovani-verejnopravnich-medii-svoboda-9659034",
+            "quote": "Tomáš Nahodil, advokát a publicista,",
+            "locator": "Jmenný seznam v anotaci vydání"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "lukas-dycka",
+      "name": "Lukáš Dyčka",
+      "description": "Vojenský analytik uvedený v ČRo s pracovištěm ve Vyškově.",
+      "appearances": [
+        {
+          "date": "2026-11-24",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Obrana východní hranice NATO",
+          "url": "https://radiozurnal.rozhlas.cz/obrana-vychodni-hranice-nato-satelit-s-jadernou-nalozi-navrat-jensena-huanga-9658616",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/obrana-vychodni-hranice-nato-satelit-s-jadernou-nalozi-navrat",
+          "roleNote": "Role při účasti je doložena jmenným seznamem v anotaci ČRo.",
+          "economic": "Text se ptá na posílení obranyschopnosti NATO. Jeho stanovisko k celkovým veřejným výdajům chybí.",
+          "economicEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-24",
+            "url": "https://radiozurnal.rozhlas.cz/obrana-vychodni-hranice-nato-satelit-s-jadernou-nalozi-navrat-jensena-huanga-9658616",
+            "quote": "Lukáš Dyčka, vojenský analytik z",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Rozhlasová otázka míří k obranným opatřením. Podklad pro stanovisko k právům a svobodám není k dispozici.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-24",
+            "url": "https://radiozurnal.rozhlas.cz/obrana-vychodni-hranice-nato-satelit-s-jadernou-nalozi-navrat-jensena-huanga-9658616",
+            "quote": "Lukáš Dyčka, vojenský analytik z",
+            "locator": "Jmenný seznam v anotaci vydání"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "vlastislav-briza",
+      "name": "Vlastislav Bříza",
+      "description": "Bezpečnostní analytik z Fakulty sociálních věd Univerzity Karlovy.",
+      "appearances": [
+        {
+          "date": "2026-11-24",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Riziko jaderné nálože na oběžné dráze",
+          "url": "https://radiozurnal.rozhlas.cz/obrana-vychodni-hranice-nato-satelit-s-jadernou-nalozi-navrat-jensena-huanga-9658616",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/obrana-vychodni-hranice-nato-satelit-s-jadernou-nalozi-navrat",
+          "roleNote": "ČRo u tohoto vystoupení uvádí profesní vazbu. V anotaci není uvedeno zastupování pracoviště.",
+          "economic": "Rozbor hrozby na oběžné dráze v anotaci nedokládá daňový ani rozpočtový návrh.",
+          "economicEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-24",
+            "url": "https://radiozurnal.rozhlas.cz/obrana-vychodni-hranice-nato-satelit-s-jadernou-nalozi-navrat-jensena-huanga-9658616",
+            "quote": "Vlastislav Bříza, bezpečnostní analytik z",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Otázka se vztahuje k mezinárodní bezpečnosti. Vlastní návrh změny práv nebo svobod v ní není.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-24",
+            "url": "https://radiozurnal.rozhlas.cz/obrana-vychodni-hranice-nato-satelit-s-jadernou-nalozi-navrat-jensena-huanga-9658616",
+            "quote": "Vlastislav Bříza, bezpečnostní analytik z",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "fsv-uk",
+          "workplace": "Fakulta sociálních věd Univerzity Karlovy"
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "lubos-krec",
+      "name": "Luboš Kreč",
+      "description": "Novinář a tehdejší zástupce šéfredaktora portálu CzechCrunch.",
+      "appearances": [
+        {
+          "date": "2026-11-24",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Návrat Jensena Huanga do čela společnosti Nvidia",
+          "url": "https://radiozurnal.rozhlas.cz/obrana-vychodni-hranice-nato-satelit-s-jadernou-nalozi-navrat-jensena-huanga-9658616",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/obrana-vychodni-hranice-nato-satelit-s-jadernou-nalozi-navrat",
+          "roleNote": "ČRo u tohoto vystoupení uvádí profesní vazbu. V anotaci není uvedeno zastupování pracoviště.",
+          "economic": "Otázka se týká dopadu změny vedení Nvidie na odvětví. Anotace nedokládá stanovisko k daním nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-24",
+            "url": "https://radiozurnal.rozhlas.cz/obrana-vychodni-hranice-nato-satelit-s-jadernou-nalozi-navrat-jensena-huanga-9658616",
+            "quote": "Luboš Kreč, zástupce šéfredaktora zpravodajského",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Z komentáře k vedení technologické firmy nelze vyčíst postoj ke společenským pravidlům.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-24",
+            "url": "https://radiozurnal.rozhlas.cz/obrana-vychodni-hranice-nato-satelit-s-jadernou-nalozi-navrat-jensena-huanga-9658616",
+            "quote": "Luboš Kreč, zástupce šéfredaktora zpravodajského",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "czechcrunch",
+          "workplace": "CzechCrunch",
+          "professionalSource": {
+            "label": "CzechCrunch · autorský profil",
+            "url": "https://cc.cz/author/lubos-krec/"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "petr-mlejnek",
+      "name": "Petr Mlejnek",
+      "description": "Bezpečnostní expert a bývalý šéf civilní rozvědky. ČRo jej uvedl s bývalou funkcí.",
+      "appearances": [
+        {
+          "date": "2026-11-24",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Odolnost českého státu vůči bezpečnostním hrozbám",
+          "url": "https://radiozurnal.rozhlas.cz/odolnost-vuci-bezpecnostnim-hrozbam-darcovstvi-v-cesku-limity-na-dovoz-9658753",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/odolnost-vuci-bezpecnostnim-hrozbam-darcovstvi-v-cesku-limity-na",
+          "roleNote": "Role při účasti je doložena jmenným seznamem v anotaci ČRo.",
+          "economic": "Posilování odolnosti může mít rozpočtovou stránku. Z anotace nelze určit Mlejnkův návrh na celkovou změnu výdajů.",
+          "economicEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-24",
+            "url": "https://radiozurnal.rozhlas.cz/odolnost-vuci-bezpecnostnim-hrozbam-darcovstvi-v-cesku-limity-na-dovoz-9658753",
+            "quote": "Petr Mlejnek, bezpečnostní expert, bývalý",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Anotace neuvádí konkrétní návrh týkající se omezení nebo rozšíření občanských svobod.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-24",
+            "url": "https://radiozurnal.rozhlas.cz/odolnost-vuci-bezpecnostnim-hrozbam-darcovstvi-v-cesku-limity-na-dovoz-9658753",
+            "quote": "Petr Mlejnek, bezpečnostní expert, bývalý",
+            "locator": "Jmenný seznam v anotaci vydání"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "klara-splichalova",
+      "name": "Klára Šplíchalová",
+      "description": "Výkonná ředitelka Fóra dárců. Věnuje se filantropii a spolupráci dárců s neziskovými organizacemi.",
+      "appearances": [
+        {
+          "date": "2026-11-24",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Dobročinné sbírky a podpora místního dárcovství",
+          "url": "https://radiozurnal.rozhlas.cz/odolnost-vuci-bezpecnostnim-hrozbam-darcovstvi-v-cesku-limity-na-dovoz-9658753",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/odolnost-vuci-bezpecnostnim-hrozbam-darcovstvi-v-cesku-limity-na",
+          "roleNote": "Role při účasti je doložena jmenným seznamem v anotaci ČRo.",
+          "economic": "Podpora lokálního dárcovství je doložené téma. Dobrovolné dary samy nedokládají postoj k daňové zátěži a veřejným výdajům.",
+          "economicEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-24",
+            "url": "https://radiozurnal.rozhlas.cz/odolnost-vuci-bezpecnostnim-hrozbam-darcovstvi-v-cesku-limity-na-dovoz-9658753",
+            "quote": "Klára Šplíchalová, výkonná ředitelka Fóra",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Z podkladů k regionální filantropii nelze vyvodit samostatný návrh na změnu osobních práv.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-24",
+            "url": "https://radiozurnal.rozhlas.cz/odolnost-vuci-bezpecnostnim-hrozbam-darcovstvi-v-cesku-limity-na-dovoz-9658753",
+            "quote": "Klára Šplíchalová, výkonná ředitelka Fóra",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "forum-darcu",
+          "affiliationRole": "Výkonná ředitelka",
+          "professionalSource": {
+            "label": "Fórum dárců · role na Dárcovském summitu",
+            "url": "https://www.donorsforum.cz/aktuality/1002/tiskova-zprava-darcovsky-summit-2026.html"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "tomas-nerold",
+      "name": "Tomáš Neřold",
+      "description": "Vedoucí BESIP v době vydání. V ČRo mluvil v části o možném trestním postihu agresivní jízdy.",
+      "appearances": [
+        {
+          "date": "2026-11-23",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Trestání agresivní jízdy a bezpečnost silnic",
+          "url": "https://radiozurnal.rozhlas.cz/prisnejsi-postihy-na-silnicich-klimaticka-konference-skolni-jidelny-9658352",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/prisnejsi-postihy-na-silnicich-klimaticka-konference-skolni",
+          "roleNote": "Role při účasti je doložena jmenným seznamem v anotaci ČRo.",
+          "economic": "Diskuse o právní kvalifikaci nebezpečné jízdy nedokládá postoj k daním či přerozdělování.",
+          "economicEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-23",
+            "url": "https://radiozurnal.rozhlas.cz/prisnejsi-postihy-na-silnicich-klimaticka-konference-skolni-jidelny-9658352",
+            "quote": "Tomáš Neřold, vedoucí BESIP",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "ČRo výslovně klade otázku trestního postihu. Zpřísnění bezpečnostního pravidla se do kulturní osy nepřenáší bez doloženého návrhu týkajícího se osobních práv.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-23",
+            "url": "https://radiozurnal.rozhlas.cz/prisnejsi-postihy-na-silnicich-klimaticka-konference-skolni-jidelny-9658352",
+            "quote": "Tomáš Neřold, vedoucí BESIP",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "besip",
+          "affiliationRole": "Vedoucí BESIP"
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "jan-dusik",
+      "name": "Jan Dusík",
+      "description": "V době vysílání působil ve vedení klimatické politiky Evropské komise.",
+      "appearances": [
+        {
+          "date": "2026-11-23",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Průběh klimatické konference OSN",
+          "url": "https://radiozurnal.rozhlas.cz/prisnejsi-postihy-na-silnicich-klimaticka-konference-skolni-jidelny-9658352",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/prisnejsi-postihy-na-silnicich-klimaticka-konference-skolni",
+          "roleNote": "Role při účasti je doložena jmenným seznamem v anotaci ČRo.",
+          "economic": "Vydání se ptalo na neúspěch vyjednávání. Anotace neuvádí, jakou změnu daní nebo výdajů by Dusík navrhoval.",
+          "economicEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-23",
+            "url": "https://radiozurnal.rozhlas.cz/prisnejsi-postihy-na-silnicich-klimaticka-konference-skolni-jidelny-9658352",
+            "quote": "Jan Dusík, zástupce generálního ředitele",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Podklad dokládá roli při vysvětlování klimatického vyjednávání. Stanovisko k osobním svobodám z něj neplyne.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-23",
+            "url": "https://radiozurnal.rozhlas.cz/prisnejsi-postihy-na-silnicich-klimaticka-konference-skolni-jidelny-9658352",
+            "quote": "Jan Dusík, zástupce generálního ředitele",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "evropska-komise",
+          "affiliationRole": "Zástupce generálního ředitele pro klimatickou politiku"
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "karel-jahoda",
+      "name": "Karel Jahoda",
+      "description": "Výkonný ředitel Asociace školních jídelen podle dobové anotace ČRo.",
+      "appearances": [
+        {
+          "date": "2026-11-23",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Rozvolnění pravidel pro školní stravování",
+          "url": "https://radiozurnal.rozhlas.cz/prisnejsi-postihy-na-silnicich-klimaticka-konference-skolni-jidelny-9658352",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/prisnejsi-postihy-na-silnicich-klimaticka-konference-skolni",
+          "roleNote": "Role při účasti je doložena jmenným seznamem v anotaci ČRo.",
+          "economic": "Konkrétní rozpočtový dopad rozvolnění pravidel ani návrh na úpravu veřejných výdajů nejsou v anotaci vyčísleny.",
+          "economicEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-23",
+            "url": "https://radiozurnal.rozhlas.cz/prisnejsi-postihy-na-silnicich-klimaticka-konference-skolni-jidelny-9658352",
+            "quote": "Karel Jahoda, výkonný ředitel Asociace",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Anotace dokládá debatu o závaznosti školních pravidel. Konkrétní rozsah volby žáků nebo rodičů z ní určit nelze.",
+          "culturalEvidence": {
+            "author": "Věra Štechrová, anotace vydání (ČRo)",
+            "date": "2026-11-23",
+            "url": "https://radiozurnal.rozhlas.cz/prisnejsi-postihy-na-silnicich-klimaticka-konference-skolni-jidelny-9658352",
+            "quote": "Karel Jahoda, výkonný ředitel Asociace",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "asociace-skolnich-jidelen",
+          "affiliationRole": "Výkonný ředitel"
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "jana-vedralova",
+      "name": "Jana Vedralová",
+      "description": "V době vysílání předsedala revizní komisi České lékařské komory.",
+      "appearances": [
+        {
+          "date": "2026-11-22",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Oprávnění k výkonu lékařské praxe",
+          "url": "https://radiozurnal.rozhlas.cz/lekari-bez-opravneni-bezpecnost-na-zeleznici-pribeh-gisele-pelicotove-na-9658166",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/lekari-bez-opravneni-bezpecnost-na-zeleznici-pribeh-gisele",
+          "roleNote": "Role při účasti je doložena jmenným seznamem v anotaci ČRo.",
+          "economic": "Podnět se týká odborného oprávnění k praxi. Z textu neplyne návrh na změnu veřejných výdajů na zdravotnictví.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-22",
+            "url": "https://radiozurnal.rozhlas.cz/lekari-bez-opravneni-bezpecnost-na-zeleznici-pribeh-gisele-pelicotove-na-9658166",
+            "quote": "Jana Vedralová, předsedkyně revizní komise",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Vydání popisuje kontrolu odborného oprávnění. Přesná změna pravidel nebo práv pacientů není v anotaci uvedena.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-22",
+            "url": "https://radiozurnal.rozhlas.cz/lekari-bez-opravneni-bezpecnost-na-zeleznici-pribeh-gisele-pelicotove-na-9658166",
+            "quote": "Jana Vedralová, předsedkyně revizní komise",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "ceska-lekarska-komora",
+          "affiliationRole": "Předsedkyně revizní komise"
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "robert-benda",
+      "name": "Robert Benda",
+      "description": "Prezident Federace vlakových čet podle ČRo. Vydání řešilo rozdělení bezpečnostních úkolů ve vlakové posádce.",
+      "appearances": [
+        {
+          "date": "2026-11-22",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Kontrola návěstidla dalším členem vlakové posádky",
+          "url": "https://radiozurnal.rozhlas.cz/lekari-bez-opravneni-bezpecnost-na-zeleznici-pribeh-gisele-pelicotove-na-9658166",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/lekari-bez-opravneni-bezpecnost-na-zeleznici-pribeh-gisele",
+          "roleNote": "Role při účasti je doložena jmenným seznamem v anotaci ČRo.",
+          "economic": "Technický postup kontroly návěstidla v anotaci neobsahuje návrh k veřejným výdajům nebo daňové zátěži.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-22",
+            "url": "https://radiozurnal.rozhlas.cz/lekari-bez-opravneni-bezpecnost-na-zeleznici-pribeh-gisele-pelicotove-na-9658166",
+            "quote": "Robert Benda, prezident Federace vlakových",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "Pravidlo provozní bezpečnosti samo nedokládá stanovisko k osobním právům.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-22",
+            "url": "https://radiozurnal.rozhlas.cz/lekari-bez-opravneni-bezpecnost-na-zeleznici-pribeh-gisele-pelicotove-na-9658166",
+            "quote": "Robert Benda, prezident Federace vlakových",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "federace-vlakovych-cet",
+          "affiliationRole": "Prezident federace",
+          "professionalSource": {
+            "label": "Federace vlakových čet · podpis kolektivní smlouvy se Správou železnic v roce 2022",
+            "url": "https://www.fvcr.cz/_module_dokumenty/files/PKS%20S%C5%BD%202023.pdf#page=32"
+          }
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    },
+    {
+      "id": "silvie-lauder",
+      "name": "Silvie Lauder",
+      "description": "Novinářka z týdeníku Respekt. V ČRo vystoupila v tématu o divadelním zpracování příběhu Gisèle Pelicotové.",
+      "appearances": [
+        {
+          "date": "2026-11-22",
+          "show": "Hlavní zprávy – rozhovory a komentáře",
+          "topic": "Jevištní zpracování příběhu Gisèle Pelicotové",
+          "url": "https://radiozurnal.rozhlas.cz/lekari-bez-opravneni-bezpecnost-na-zeleznici-pribeh-gisele-pelicotove-na-9658166",
+          "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/lekari-bez-opravneni-bezpecnost-na-zeleznici-pribeh-gisele",
+          "roleNote": "ČRo u tohoto vystoupení uvádí profesní vazbu. V anotaci není uvedeno zastupování pracoviště.",
+          "economic": "Anotace k divadelní inscenaci neuvádí stanovisko k financování nebo přerozdělování.",
+          "economicEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-22",
+            "url": "https://radiozurnal.rozhlas.cz/lekari-bez-opravneni-bezpecnost-na-zeleznici-pribeh-gisele-pelicotove-na-9658166",
+            "quote": "Silvie Lauder, redaktorka z týdeníku",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "cultural": "ČRo dokládá téma inscenace. Samotná anotace neobsahuje návrh Lauder na změnu práv nebo zákona.",
+          "culturalEvidence": {
+            "author": "Vladimír Kroc, anotace vydání (ČRo)",
+            "date": "2026-11-22",
+            "url": "https://radiozurnal.rozhlas.cz/lekari-bez-opravneni-bezpecnost-na-zeleznici-pribeh-gisele-pelicotove-na-9658166",
+            "quote": "Silvie Lauder, redaktorka z týdeníku",
+            "locator": "Jmenný seznam v anotaci vydání"
+          },
+          "institution": "respekt",
+          "workplace": "Respekt"
+        }
+      ],
+      "portraitNote": {
+        "text": "Portrét s doloženým oprávněním k převzetí zatím chybí."
+      }
+    }
+  ]
+}
