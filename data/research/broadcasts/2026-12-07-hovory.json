@@ -1,0 +1,25 @@
+[
+  {
+    "show": "Hovory",
+    "date": "2026-12-07",
+    "topic": "Rapový muzikál Cancel a zobrazování žen v rapu",
+    "source": "https://www.mujrozhlas.cz/hovory/autor-muzikalu-cancel-chteli-jsme-vytahnout-i-co-nas-na-rapu-stve-o-zenach-muzeme-mluvit",
+    "creditSource": "https://plus.rozhlas.cz/autor-muzikalu-cancel-chteli-jsme-vytahnout-i-co-nas-na-rapu-stve-o-zenach-9661512",
+    "guestCredits": [
+      {
+        "name": "Daniel Kranich",
+        "capacity": "herec a autor námětu inscenace"
+      }
+    ],
+    "organizations": [],
+    "slots": [
+      {
+        "id": 21441332,
+        "start": "2026-12-07T22:05:00+01:00",
+        "end": "2026-12-07T22:30:00+01:00",
+        "repeat": false,
+        "programmeQuote": "Daniel Kranich je herec, performer a rapper"
+      }
+    ]
+  }
+]

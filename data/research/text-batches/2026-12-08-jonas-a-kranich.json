@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-08",
+  "guestProfiles": [
+    {
+      "id": "daniel-kranich",
+      "aliases": ["Dan Kranich"],
+      "appearances": [
+        {
+          "date": "2026-12-07",
+          "show": "Hovory",
+          "topic": "Rapový muzikál Cancel a zobrazování žen v rapu",
+          "url": "https://plus.rozhlas.cz/autor-muzikalu-cancel-chteli-jsme-vytahnout-i-co-nas-na-rapu-stve-o-zenach-9661512",
+          "archiveUrl": "https://www.mujrozhlas.cz/hovory/autor-muzikalu-cancel-chteli-jsme-vytahnout-i-co-nas-na-rapu-stve-o-zenach-muzeme-mluvit",
+          "roleNote": "ČRo představil Kranicha jako herce a rappera z dua P/\\ST. O muzikálu Cancel mluví jako autor námětu a představitel hlavní role. Ačkoli se na inscenaci podílelo i duo, text ČRo nepřipisuje jeho výroky skupině jako celku. Moderoval Michael Rozsypal. Program ČRo Plus uvádí termín ve 22:05 bez označení reprízy.",
+          "affiliationRole": "Herec a autor námětu inscenace",
+          "professionalSource": {
+            "label": "P/\\ST – členové a tvůrčí spolupráce Dana Kranicha",
+            "url": "https://www.pastpraha.cz/onas/"
+          },
+          "otherAffiliation": {
+            "institution": "past",
+            "role": "Spoluzakladatel dua"
+          },
+          "economic": "Rozhovor je o inscenaci, způsobu jejího vzniku a tématech v českém rapu. Peníze se v textu objevují jako námět písní a motivace ve skladbách. Zveřejněný rozhovor neřeší daně, veřejné výdaje ani přerozdělování.",
+          "economicEvidence": {
+            "author": "Daniel Kranich v Hovorech (Michael Rozsypal, jud)",
+            "date": "2026-12-07",
+            "quote": "nemusí znamenat rapovat o věcech, o kterých jsem mluvil",
+            "locator": "Kranichova odpověď v oddílu Rap v české kotlince",
+            "url": "https://plus.rozhlas.cz/autor-muzikalu-cancel-chteli-jsme-vytahnout-i-co-nas-na-rapu-stve-o-zenach-9661512"
+          },
+          "cultural": "Kranich v rozhovoru výslovně zpochybňuje normu, podle níž rap může ženy líčit jako doplněk mužů. Téma se týká společenských norem a rovného zacházení. Jde o výzvu ke změně zobrazování žen v hudbě. Pro číselné skóre chybí konkrétní návrh k rovným právům, osobní volbě nebo závazným pravidlům.",
+          "culturalEvidence": {
+            "author": "Daniel Kranich v Hovorech (Michael Rozsypal, jud)",
+            "date": "2026-12-07",
+            "quote": "o holkách možná můžeme mluvit trochu lépe",
+            "locator": "Oddíl Objektivizace žen",
+            "url": "https://plus.rozhlas.cz/autor-muzikalu-cancel-chteli-jsme-vytahnout-i-co-nas-na-rapu-stve-o-zenach-9661512"
+          }
+        }
+      ],
+      "name": "Daniel Kranich",
+      "description": "Herec, rapper a spoluautor divadelní hudby. Spoluzaložil duo P/\\ST a je autorem námětu rapového muzikálu Cancel.",
+      "portraitNote": {
+        "text": "ČRo uvádí portrét Kateřiny Cibulkové. Oprávnění k převzetí zatím chybí.",
+        "label": "ČRo Plus – označený portrét v Hovorech",
+        "url": "https://plus.rozhlas.cz/autor-muzikalu-cancel-chteli-jsme-vytahnout-i-co-nas-na-rapu-stve-o-zenach-9661512"
+      }
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "ondrej-jonas",
+      "appearances": [
+        {
+          "date": "2026-12-07",
+          "show": "Osobnost Plus",
+          "topic": "Vývoz čipů Nvidia, americká bezpečnost a role Kongresu",
+          "url": "https://plus.rozhlas.cz/jonas-cipy-od-nvidie-skoncily-i-v-bombach-pro-rusy-slyseni-huanga-miri-na-vyssi-9661503",
+          "archiveUrl": "https://www.mujrozhlas.cz/osobnost-plus/jonas-cipy-od-nvidie-skoncily-i-v-bombach-pro-rusy-slyseni-huanga-miri-na-vyssi-sarze",
+          "roleNote": "ČRo představil Jonáše jako českoamerického investora. Rozhovor vedla Barbora Tachecí. Nvidia a Jensen Huang jsou předmětem rozhovoru. Program ČRo Plus uvádí premiéru v 10:34 a reprízu v 17:33 se shodnou anotací.",
+          "affiliationRole": "Českoamerický investor",
+          "professionalSource": {
+            "label": "ČRo Plus – uvedení hosta ve vydání",
+            "url": "https://plus.rozhlas.cz/jonas-cipy-od-nvidie-skoncily-i-v-bombach-pro-rusy-slyseni-huanga-miri-na-vyssi-9661503"
+          },
+          "economic": "V části o Kongresu Jonáš probírá, zda může zastavit financování vojenských operací. Téma se tak dotýká využití veřejných výdajů. Příklad z Vietnamu a předpověď možného postupu vůči Íránu nedokládají vlastní rozpočtový návrh hosta ani jeho dopady.",
+          "economicEvidence": {
+            "author": "Ondřej Jonáš v Osobnosti Plus (Barbora Tachecí, ntu)",
+            "date": "2026-12-07",
+            "quote": "je to Kongres, který kontroluje peníze",
+            "locator": "Odpověď v oddílu Kongres a Ukrajina",
+            "url": "https://plus.rozhlas.cz/jonas-cipy-od-nvidie-skoncily-i-v-bombach-pro-rusy-slyseni-huanga-miri-na-vyssi-9661503"
+          },
+          "cultural": "Zveřejněné odpovědi se týkají vývozu čipů, bezpečnosti, zahraniční politiky a toho, jak může Kongres použít své stávající rozpočtové pravomoci. V tomto rozsahu jde o spor o bezpečnost a financování vojenských operací mimo kulturní osu.",
+          "culturalEvidence": {
+            "author": "Ondřej Jonáš v Osobnosti Plus (Barbora Tachecí, ntu)",
+            "date": "2026-12-07",
+            "quote": "byly využity a oceněny protistranou",
+            "locator": "Jonášova odpověď k bezpečnostnímu riziku vývozu čipů",
+            "url": "https://plus.rozhlas.cz/jonas-cipy-od-nvidie-skoncily-i-v-bombach-pro-rusy-slyseni-huanga-miri-na-vyssi-9661503"
+          }
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/jonas-cipy-od-nvidie-skoncily-i-v-bombach-pro-rusy-slyseni-huanga-miri-na-vyssi-9661503": {
+      "presenter": "Barbora Tachecí",
+      "presenterSource": "https://plus.rozhlas.cz/jonas-cipy-od-nvidie-skoncily-i-v-bombach-pro-rusy-slyseni-huanga-miri-na-vyssi-9661503",
+      "byline": [
+        "Barbora Tachecí",
+        "ntu"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/jonas-cipy-od-nvidie-skoncily-i-v-bombach-pro-rusy-slyseni-huanga-miri-na-vyssi-9661503",
+      "creditSource": "https://plus.rozhlas.cz/jonas-cipy-od-nvidie-skoncily-i-v-bombach-pro-rusy-slyseni-huanga-miri-na-vyssi-9661503",
+      "guests": [
+        "Ondřej Jonáš"
+      ]
+    },
+    "https://plus.rozhlas.cz/autor-muzikalu-cancel-chteli-jsme-vytahnout-i-co-nas-na-rapu-stve-o-zenach-9661512": {
+      "presenter": "Michael Rozsypal",
+      "presenterSource": "https://plus.rozhlas.cz/autor-muzikalu-cancel-chteli-jsme-vytahnout-i-co-nas-na-rapu-stve-o-zenach-9661512",
+      "byline": [
+        "Michael Rozsypal",
+        "jud"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/autor-muzikalu-cancel-chteli-jsme-vytahnout-i-co-nas-na-rapu-stve-o-zenach-9661512",
+      "creditSource": "https://plus.rozhlas.cz/autor-muzikalu-cancel-chteli-jsme-vytahnout-i-co-nas-na-rapu-stve-o-zenach-9661512",
+      "guests": [
+        "Daniel Kranich"
+      ]
+    }
+  },
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/osobnost-plus/jonas-cipy-od-nvidie-skoncily-i-v-bombach-pro-rusy-slyseni-huanga-miri-na-vyssi-sarze",
+      "date": "2026-12-07",
+      "person": "Ondřej Jonáš",
+      "subject": "ondrej-jonas",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/jonas-cipy-od-nvidie-skoncily-i-v-bombach-pro-rusy-slyseni-huanga-miri-na-vyssi-9661503",
+      "scopeSource": "https://plus.rozhlas.cz/jonas-cipy-od-nvidie-skoncily-i-v-bombach-pro-rusy-slyseni-huanga-miri-na-vyssi-9661503",
+      "quote": "je to Kongres, který kontroluje peníze",
+      "reason": "V části o Kongresu Jonáš probírá, zda může zastavit financování vojenských operací. Téma se tak dotýká využití veřejných výdajů. Příklad z Vietnamu a předpověď možného postupu vůči Íránu nedokládají vlastní rozpočtový návrh hosta ani jeho dopady.",
+      "author": "Ondřej Jonáš v Osobnosti Plus (Barbora Tachecí, ntu)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "origin": "automated",
+      "ruleVersion": "ff47a7c"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/osobnost-plus/jonas-cipy-od-nvidie-skoncily-i-v-bombach-pro-rusy-slyseni-huanga-miri-na-vyssi-sarze",
+      "date": "2026-12-07",
+      "person": "Ondřej Jonáš",
+      "subject": "ondrej-jonas",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/jonas-cipy-od-nvidie-skoncily-i-v-bombach-pro-rusy-slyseni-huanga-miri-na-vyssi-9661503",
+      "scopeSource": "https://plus.rozhlas.cz/jonas-cipy-od-nvidie-skoncily-i-v-bombach-pro-rusy-slyseni-huanga-miri-na-vyssi-9661503",
+      "quote": "byly využity a oceněny protistranou",
+      "reason": "Zveřejněné odpovědi se týkají vývozu čipů, bezpečnosti, zahraniční politiky a toho, jak může Kongres použít své stávající rozpočtové pravomoci. V tomto rozsahu jde o spor o bezpečnost a financování vojenských operací mimo kulturní osu.",
+      "author": "Ondřej Jonáš v Osobnosti Plus (Barbora Tachecí, ntu)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "origin": "automated",
+      "ruleVersion": "ff47a7c"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hovory/autor-muzikalu-cancel-chteli-jsme-vytahnout-i-co-nas-na-rapu-stve-o-zenach-muzeme-mluvit",
+      "date": "2026-12-07",
+      "person": "Daniel Kranich",
+      "subject": "daniel-kranich",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/autor-muzikalu-cancel-chteli-jsme-vytahnout-i-co-nas-na-rapu-stve-o-zenach-9661512",
+      "scopeSource": "https://plus.rozhlas.cz/autor-muzikalu-cancel-chteli-jsme-vytahnout-i-co-nas-na-rapu-stve-o-zenach-9661512",
+      "quote": "nemusí znamenat rapovat o věcech, o kterých jsem mluvil",
+      "reason": "Rozhovor je o inscenaci, způsobu jejího vzniku a tématech v českém rapu. Peníze se v textu objevují jako námět písní a motivace ve skladbách. Zveřejněný rozhovor neřeší daně, veřejné výdaje ani přerozdělování.",
+      "author": "Daniel Kranich v Hovorech (Michael Rozsypal, jud)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "origin": "automated",
+      "ruleVersion": "ff47a7c"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/hovory/autor-muzikalu-cancel-chteli-jsme-vytahnout-i-co-nas-na-rapu-stve-o-zenach-muzeme-mluvit",
+      "date": "2026-12-07",
+      "person": "Daniel Kranich",
+      "subject": "daniel-kranich",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": null,
+      "source": "https://plus.rozhlas.cz/autor-muzikalu-cancel-chteli-jsme-vytahnout-i-co-nas-na-rapu-stve-o-zenach-9661512",
+      "scopeSource": "https://plus.rozhlas.cz/autor-muzikalu-cancel-chteli-jsme-vytahnout-i-co-nas-na-rapu-stve-o-zenach-9661512",
+      "quote": "o holkách možná můžeme mluvit trochu lépe",
+      "reason": "Kranich v rozhovoru výslovně zpochybňuje normu, podle níž rap může ženy líčit jako doplněk mužů. Téma se týká společenských norem a rovného zacházení. Jde o výzvu ke změně zobrazování žen v hudbě. Pro číselné skóre chybí konkrétní návrh k rovným právům, osobní volbě nebo závazným pravidlům.",
+      "author": "Daniel Kranich v Hovorech (Michael Rozsypal, jud)",
+      "revision": 1,
+      "reviewedAt": "2026-12-08",
+      "origin": "automated",
+      "ruleVersion": "ff47a7c"
+    }
+  ],
+  "institutions": [
+    {
+      "id": "past",
+      "name": "P/\\ST",
+      "kind": "Rapové duo",
+      "description": "Pražské rapové duo Dana Kranicha a Iva Gregorce Sedláčka. Vydává vlastní alba a tvoří hudbu pro divadlo.",
+      "about": "https://www.pastpraha.cz/onas/",
+      "publication": "https://www.pastpraha.cz/divadlo/",
+      "finding": "P/\\ST se podílelo na muzikálu Cancel společně se Spitfire Company. Český rozhlas v Hovorech uvedl členství Kranicha v duu. Rozhovor dokládá jeho autorský pohled na inscenaci.",
+      "example": {
+        "date": "2026-12-07",
+        "show": "Hovory",
+        "topic": "Muzikál Cancel pohledem Dana Kranicha",
+        "url": "https://plus.rozhlas.cz/autor-muzikalu-cancel-chteli-jsme-vytahnout-i-co-nas-na-rapu-stve-o-zenach-9661512"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-07",
+          "reason": "Rozhovor Michaela Rozsypala a jud uvádí peníze pouze jako námět rapových textů, které spojuje s představami „o autech, penězích nebo právě ženách“. Žádný návrh dua k daním, veřejným výdajům ani přerozdělování text nedokládá.",
+          "document": "ČRo Plus – Hovory s Danem Kranichem, oddíl Rap v české kotlince",
+          "url": "https://plus.rozhlas.cz/autor-muzikalu-cancel-chteli-jsme-vytahnout-i-co-nas-na-rapu-stve-o-zenach-9661512"
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-07",
+          "reason": "Kranichův výrok „o holkách možná můžeme mluvit trochu lépe“ kritizuje způsob zobrazování žen v rapu. ČRo jej připisuje Kranichovi. Společný autorský projekt skupiny sám o sobě nedokládá její stanovisko k závazným pravidlům nebo právům.",
+          "document": "ČRo Plus, Michael Rozsypal a jud – Hovory, oddíl Objektivizace žen",
+          "url": "https://plus.rozhlas.cz/autor-muzikalu-cancel-chteli-jsme-vytahnout-i-co-nas-na-rapu-stve-o-zenach-9661512"
+        }
+      ]
+    }
+  ]
+}
