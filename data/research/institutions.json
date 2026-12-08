@@ -2416,8 +2416,8 @@
     "kind": "Zaměstnavatelská konfederace",
     "description": "KZPS ČR sdružuje zaměstnavatelské a podnikatelské svazy a zastupuje jejich zájmy v sociálním dialogu na národní i evropské úrovni.",
     "about": "https://kzps.cz/organy-kzps-cr/",
-    "finding": "V debatě o platových tabulkách prezident KZPS podpořil reformu a růst většiny platů, ale požadoval zachovat možnost započíst osobní příplatky kvůli rozpočtovým dopadům.",
-    "publication": "https://plus.rozhlas.cz/bez-skrtu-reforma-platu-stala-100-miliard-zni-od-podnikatelu-odbory-jde-o-9639793",
+    "finding": "Prezident KZPS v rozhlasové debatě podpořil reformu platů s rozpočtovými výhradami. Samostatný oficiální program konfederace navrhuje zvýšit podíl soukromých zdrojů ve zdravotnictví včetně přímých plateb a nominálního pojistného; omezený přesun od veřejného přerozdělování odpovídá ekonomickému skóre −1.",
+    "publication": "https://kzps.cz/wp-content/uploads/2025/05/Brozura-KZPS.pdf#page=88",
     "example": {
       "date": "2026-08-31",
       "show": "Pro a proti",
@@ -2427,17 +2427,17 @@
     "axisNotes": [
       {
         "axis": "economic",
-        "date": "2026-08-31",
-        "reason": "KZPS podporuje reformu a zvýšení většiny platů, současně odmítá variantu s odhadem 100 miliard Kč a upozorňuje, že celkové dopady nezná. Směr čisté změny celkových výdajů proto z podkladu nelze spolehlivě určit a schválený posudek zůstává bez skóre.",
-        "document": "ČRo Plus, Pro a proti – reforma platových tabulek",
-        "url": "https://plus.rozhlas.cz/bez-skrtu-reforma-platu-stala-100-miliard-zni-od-podnikatelu-odbory-jde-o-9639793"
+        "date": "2025-05-01",
+        "reason": "Oficiální program KZPS žádá zvýšit soukromé zdroje ve zdravotnictví prostřednictvím přímých plateb, nominálního pojistného a připojištění. Jde o omezený přesun financování z veřejného přerozdělování v jedné oblasti, proto skóre činí −1. Podpora školského rozpočtu a platů brání širokému −2.",
+        "document": "Brožura KZPS, oddíl Zdravotnictví",
+        "url": "https://kzps.cz/wp-content/uploads/2025/05/Brozura-KZPS.pdf#page=88"
       },
       {
         "axis": "cultural",
-        "date": "2026-08-31",
-        "reason": "Doložená účast řeší platy, osobní příplatky a veřejné finance. Neobsahuje návrh KZPS měnit osobní volbu, rovná práva ani tradiční pravidla soukromého života, takže kulturní skóre nevzniká.",
-        "document": "ČRo Plus, Pro a proti – reforma platových tabulek",
-        "url": "https://plus.rozhlas.cz/bez-skrtu-reforma-platu-stala-100-miliard-zni-od-podnikatelu-odbory-jde-o-9639793"
+        "date": "2025-05-01",
+        "reason": "Program obecně zmiňuje práva seniorů na péči, ale nevymezuje konkrétní rozšíření nebo omezení osobních práv ani pravidel soukromého života. Schválený kulturní posudek proto zůstává bez čísla.",
+        "document": "Brožura KZPS, oddíl Zdravotnictví",
+        "url": "https://kzps.cz/wp-content/uploads/2025/05/Brozura-KZPS.pdf#page=89"
       }
     ]
   },

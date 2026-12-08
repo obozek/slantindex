@@ -46,7 +46,7 @@
     {
       "id": "jana-boudnikova-durisova",
       "name": "Jana Boudníková Ďurišová",
-      "description": "Pracuje v dluhovém a právním poradenství GOPALA. Zaměřuje se zejména na sociální dávky.",
+      "description": "Pracovnice dluhového a právního poradenství GOPALA pro Chodov a okolí. Oficiální kontakt organizace dokládá její zaměření zejména na sociální dávky; vlastní politický návrh jí z této pracovní role nepřipisujeme.",
       "portraitNote": {
         "text": "Portrét s doloženým oprávněním k převzetí zatím chybí.",
         "url": "https://www.gopala-ops.cz/kontakty/",
@@ -66,7 +66,7 @@
             "label": "Profesní role v době vydání",
             "url": "https://www.gopala-ops.cz/kontakty/"
           },
-          "economic": "Téma dávky je ekonomicky relevantní. Chybí však přímý textový doklad o rozsahu a konkrétním obsahu jejího příspěvku.",
+          "economic": "Téma nové sociální dávky je ekonomicky relevantní. Profesní zdroj potvrzuje specializaci hostky, ale zveřejněné texty neobsahují její osobní návrh na změnu objemu či podmínek přerozdělování; schválený posudek proto zůstává bez čísla.",
           "economicEvidence": {
             "author": "Věra Štechrová (ČRo)",
             "date": "2026-12-03",
@@ -280,9 +280,9 @@
       "id": "gopala",
       "name": "GOPALA o.p.s.",
       "kind": "Obecně prospěšná společnost",
-      "description": "Organizace poskytuje odborné sociální, dluhové a právní poradenství, mimo jiné v Karlovarském kraji.",
+      "description": "Nezávislá obecně prospěšná společnost poskytující bezplatné odborné sociální, dluhové a právní poradenství v Karlovarském kraji. Službu staví na dobrovolnosti, mlčenlivosti, ochraně soukromí a nediskriminaci.",
       "about": "https://www.gopala-ops.cz/odborne-socialni-poradenstvi/",
-      "finding": "Kontakty poradny dokládají, že Jana Boudníková Ďurišová se specializuje mimo jiné na sociální dávky.",
+      "finding": "Kontakty poradny dokládají, že Jana Boudníková Ďurišová se specializuje na sociální dávky. Veřejný závazek organizace dokládá bezplatnost, dobrovolnost, soukromí a nediskriminaci služby, nikoli schválený návrh měnit daňové přerozdělování nebo zákonná práva.",
       "publication": "https://www.gopala-ops.cz/kontakty/",
       "example": {
         "date": "2026-12-03",
@@ -294,16 +294,16 @@
         {
           "axis": "economic",
           "date": "2026-12-03",
-          "reason": "Poradenství pomáhá s dávkami. Samotný popis služby nedokládá, že GOPALA navrhuje změnu celkového přerozdělování.",
-          "document": "Popis odborného sociálního poradenství",
-          "url": "https://www.gopala-ops.cz/odborne-socialni-poradenstvi/"
+          "reason": "GOPALA poskytuje bezplatné poradenství a pomáhá klientům zajistit základní potřeby. Uplatňování existujících nároků samo nedokládá návrh zvýšit nebo snížit celkové přerozdělování; posudek je schválený bez čísla.",
+          "document": "GOPALA – veřejný závazek sociální služby",
+          "url": "https://www.gopala-ops.cz/"
         },
         {
           "axis": "cultural",
           "date": "2026-12-03",
-          "reason": "Anotace uvádí pracovnici mezi hosty. Neobsahuje tvrzení jménem GOPALA o právní ochraně žadatelů o dávky.",
-          "document": "Seznam hostů ČRo",
-          "url": "https://radiozurnal.rozhlas.cz/problemy-se-superdavkou-hrozba-prolomeni-sifrovani-povolebni-vyjednavani-ve-9660866"
+          "reason": "Veřejný závazek služby chrání vůli, soukromí a rovné zacházení klientů. Jde o provozní zásady poradny, nikoli konkrétní návrh změny zákonných práv; institucionální kulturní posudek je proto bez čísla.",
+          "document": "GOPALA – veřejný závazek a principy služby",
+          "url": "https://www.gopala-ops.cz/"
         }
       ]
     },

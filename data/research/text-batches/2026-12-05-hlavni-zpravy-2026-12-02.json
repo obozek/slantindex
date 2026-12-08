@@ -216,27 +216,27 @@
           "url": "https://radiozurnal.rozhlas.cz/snemovna-o-duchodech-trh-prace-a-mzdy-herec-michael-caine-9660513",
           "archiveUrl": "https://www.mujrozhlas.cz/hlavni-zpravy-rozhovory-komentare/snemovna-o-duchodech-trh-prace-mzdy-herec-michael-caine",
           "institution": "kzps",
-          "roleNote": "Radiožurnál uvádí Horeckého jako prezidenta KZPS ČR. Anotace dokládá tuto roli; konkrétní stanovisko konfederace k představeným plánům necituje.",
+          "roleNote": "Radiožurnál uvádí Horeckého jako prezidenta KZPS ČR. Oficiální zpráva konfederace potvrzuje, že toho dne představoval její průzkum mezi 832 zaměstnavateli; pro obě osy proto jde o institucionální roli KZPS, nikoli osobní postoj.",
           "affiliationRole": "Prezident Konfederace zaměstnavatelských a podnikatelských svazů ČR",
           "professionalSource": {
             "label": "Profesní role v době vydání",
             "url": "https://kzps.cz/jiri-horecky-znovuzvolen-prezidentem-kzps-cr/"
           },
-          "economic": "Anotace uvádí téma zaměstnanosti a mezd. Chybí Horeckého odpověď, podle níž by šlo rozhodnout, zda popsal plány firem nebo též navrhoval změnu veřejné politiky.",
+          "economic": "Horecký za KZPS představoval výsledky průzkumu o náborových a mzdových plánech zaměstnavatelů. Doložený rozsah popisuje plány firem, nikoli návrh změny celkových daní, veřejných výdajů nebo přerozdělování; příspěvek je na ekonomické ose mimo rozsah.",
           "economicEvidence": {
-            "author": "Vladimír Kroc (ČRo)",
+            "author": "KZPS ČR",
             "date": "2026-12-02",
-            "quote": "náborovými a mzdovými plány",
-            "locator": "Anotace poledního vydání",
-            "url": "https://radiozurnal.rozhlas.cz/snemovna-o-duchodech-trh-prace-a-mzdy-herec-michael-caine-9660513"
+            "quote": "Výsledky vycházejí z odpovědí 832 zaměstnavatelů a představují pohled zapojených firem a organizací",
+            "locator": "Tisková zpráva Trh práce a odměňování 2027, O průzkumu",
+            "url": "https://kzps.cz/wp-content/uploads/2026/11/Tiskova_zprava_Trh_prace_a_odmenovani_2027.pdf#page=2"
           },
-          "cultural": "Anotace uvádí hostovu funkci, ale z ní nelze určit, zda se jeho část dotkla práv zaměstnanců.",
+          "cultural": "Oficiální zpráva vymezuje vystoupení jako prezentaci průzkumu náborových a mzdových plánů. Nejde o návrh měnit osobní práva, rovnost nebo pravidla soukromého života; příspěvek je na kulturní ose mimo rozsah.",
           "culturalEvidence": {
-            "author": "Vladimír Kroc (ČRo)",
+            "author": "KZPS ČR",
             "date": "2026-12-02",
-            "quote": "Jiří Horecký",
-            "locator": "Seznam hostů poledního vydání",
-            "url": "https://radiozurnal.rozhlas.cz/snemovna-o-duchodech-trh-prace-a-mzdy-herec-michael-caine-9660513"
+            "quote": "Výsledky vycházejí z odpovědí 832 zaměstnavatelů a představují pohled zapojených firem a organizací",
+            "locator": "Tisková zpráva Trh práce a odměňování 2027, O průzkumu",
+            "url": "https://kzps.cz/wp-content/uploads/2026/11/Tiskova_zprava_Trh_prace_a_odmenovani_2027.pdf#page=2"
           }
         }
       ]

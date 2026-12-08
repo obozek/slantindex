@@ -4,7 +4,7 @@
     {
       "id": "marketa-svarcova",
       "name": "Markéta Švarcová",
-      "description": "Socioložka. Zkoumá pracovní podmínky lidí pracujících přes digitální platformy.",
+      "description": "Socioložka v oddělení Gender & sociologie Sociologického ústavu AV ČR a vedoucí projektu o platformové práci na českém trhu. Zkoumá nerovnosti, odměňování, prekérní práci a odpovědnost za algoritmické řízení.",
       "appearances": [
         {
           "date": "2026-12-06",
@@ -27,7 +27,7 @@
             "url": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346",
             "date": "2026-12-06"
           },
-          "cultural": "ČRo přiřazuje hostce samostatný vstup o chystané právní úpravě platformové práce. Předloha se týká právního postavení a ochrany pracovníků. Anotace neuvádí, které změny Švarcová podpořila ani zda mluvila za ústav.",
+          "cultural": "ČRo přiřazuje hostce samostatný vstup o chystané právní úpravě platformové práce. Švarcová ve spoluautorském policy paperu požaduje důslednou transpozici evropské směrnice a větší ochranu platformových pracovníků; její osobní kulturní skóre je proto +1. Na Sociologický ústav se nepřenáší.",
           "culturalEvidence": {
             "author": "Tomáš Pancíř (ČRo)",
             "quote": "jak by je měla upravit předloha, kterou má na stole Poslanecká sněmovna?",
@@ -136,13 +136,14 @@
       "description": "Výzkumný ústav Akademie věd ČR. Zkoumá českou společnost včetně pracovních podmínek lidí pracujících přes aplikace.",
       "about": "https://www.soc.cas.cz/",
       "publication": "https://www.soc.cas.cz/cz/projekty/pracujici-pro-digitalni-platformy-na-ceskem-trhu-prace",
-      "finding": "ČRo uvádí Markétu Švarcovou u jejího pracoviště. Ústav publikuje výzkum platformové práce a shrnul vystoupení Alžběty Mangarelly ve Sněmovně z 14. října 2026. Ani jeden doklad nepřipisuje účast Švarcové v tomto pořadu ústavu jako zastupované instituci.",
+      "finding": "ČRo uvádí Markétu Švarcovou u jejího pracoviště. Ústav vede projekt platformové práce, ale autorský policy paper patří Švarcové a Marii Heřmanové. Ani jeden doklad nepřipisuje prosincovou účast celému ústavu jako zastupované instituci, proto se osobní skóre Švarcové na pracoviště nepřenáší.",
       "example": {
         "date": "2026-12-06",
         "show": "Hlavní zprávy – rozhovory a komentáře",
         "topic": "Podmínky platformové práce v Česku",
         "url": "https://radiozurnal.rozhlas.cz/platformova-prace-v-cesku-dozvuky-vojenske-popravy-v-usa-adventni-peceni-ve-9661346"
       },
+      "logoRules": "https://www.soc.cas.cz/cz/o-ustavu/loga-ke-stazeni",
       "axisNotes": [
         {
           "axis": "economic",

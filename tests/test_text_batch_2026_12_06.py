@@ -21,8 +21,14 @@ class TextBatch20261206Test(unittest.TestCase):
             self.assertEqual((ep["listedGuestCount"], ep["organizations"]), (count, []))
             reviews = [row for row in bundle["decisions"] if row["recording"] == ep["source"]]
             self.assertEqual(len(reviews), 2 * count)
-            self.assertTrue(all(not row["slots"] and row["organization"] is None
-                                and row["assessment"] is None for row in reviews))
+            self.assertTrue(all(not row["slots"] and row["organization"] is None for row in reviews))
+            assessed = [row for row in reviews if row["assessment"] is not None]
+            if id_ == 21441180:
+                self.assertEqual([(row["person"], row["axis"], row["assessment"])
+                                  for row in assessed],
+                                 [("Markéta Švarcová", "cultural", "marketa-svarcova-cultural-2025")])
+            else:
+                self.assertEqual(assessed, [])
         expected = {
             ("Markéta Švarcová", "economic"): "awaiting",
             ("Markéta Švarcová", "cultural"): "relevant",
@@ -36,9 +42,14 @@ class TextBatch20261206Test(unittest.TestCase):
         self.assertFalse(expected)
         cultural = next(row for row in bundle["decisions"] if row["recording"] == episodes[21441180]["source"]
                         and row["person"] == "Markéta Švarcová" and row["axis"] == "cultural")
-        correction, = cultural["corrections"]
-        self.assertEqual((correction["fromStatus"], correction["toStatus"]), ("awaiting", "relevant"))
-        self.assertEqual(correction["source"], "https://www.psp.cz/sqw/historie.sqw?o=10&t=301")
+        first, second = cultural["corrections"]
+        self.assertEqual((first["fromStatus"], first["toStatus"]), ("awaiting", "relevant"))
+        self.assertEqual(first["source"], "https://www.psp.cz/sqw/historie.sqw?o=10&t=301")
+        self.assertEqual((second["fromAssessment"], second["toAssessment"]),
+                         (None, "marketa-svarcova-cultural-2025"))
+        self.assertEqual(second["source"],
+                         "https://platformy.soc.cas.cz/cs/aktuality/"
+                         "platformova-prace-v-cr-zkusenosti-pracujicich-doporuceni-pro-praxi-policy-paper-syri")
         self.assertEqual(episodes[21441167]["creditSource"], "https://plus.rozhlas.cz/vertikala-9661144/2")
         for earlier, repeat in ((21441104, 21441147), (21441123, 21441151), (21441085, 21441202)):
             self.assertEqual(episodes[earlier]["source"], episodes[repeat]["source"])
