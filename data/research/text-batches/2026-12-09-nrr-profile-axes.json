@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-09",
+  "institutions": [
+    {
+      "id": "narodni-rozpoctova-rada",
+      "name": "Národní rozpočtová rada",
+      "kind": "Nezávislý odborný orgán",
+      "description": "Národní rozpočtová rada (NRR) je nezávislý tříčlenný odborný orgán, který podle zákona hodnotí dodržování pravidel rozpočtové odpovědnosti, sleduje hospodaření veřejných institucí a zveřejňuje zprávy o udržitelnosti veřejných financí. SlantIndex odděluje kolektivní stanoviska rady od osobních názorů jejích členů.",
+      "about": "https://www.rozpoctovarada.cz/nrr/o-nrr/",
+      "finding": "Na ekonomické i kulturní ose je pro Národní rozpočtovou radu zveřejněn dokončený posudek Nedostatek podkladů. Ekonomický posudek platný od 19. května 2026 dokládá požadavky na rozpočtová pravidla a transparentnost, nikoli výsledný návrh změny celkových daní, veřejných výdajů nebo přerozdělování. Kulturní posudek platný od 1. ledna 2025 vychází z oficiálního popisu mandátu a činnosti rady; nenachází institucionální návrh měnit osobní svobody, rovná práva nebo pravidla soukromého života. Ani jeden stav není neutrální skóre 0. Posudky patří radě, nikoli automaticky Mojmíru Hamplovi, Petru Musilovi, Luboši Komárkovi ani jinému pracovníkovi, a použijí se jen při doloženém zastupování rady a relevanci konkrétní účasti.",
+      "publication": "https://www.rozpoctovarada.cz/ke-stazeni/vyrocni-zprava-za-rok-2025/",
+      "example": {
+        "date": "2026-12-07",
+        "show": "Dvacet minut Radiožurnálu",
+        "topic": "Schválený rozpočet na rok 2027, mandatorní výdaje a konsolidace",
+        "url": "https://radiozurnal.rozhlas.cz/vlada-vydava-bezne-vydaje-za-investice-a-se-zvysenim-rustu-nepocita-kritizuje-9661660"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-03",
+          "document": "Národní rozpočtová rada · Stanovisko č. 8/2026, oddíl Schválený státní rozpočet na rok 2027, bod 1",
+          "url": "https://www.rozpoctovarada.cz/publikace/stanovisko-nrr-c-8-2026-k-vyvoji-hospodareni-sektoru-verejnych-instituci-a-k-nastaveni-fiskalni-a-rozpoctove-politiky/",
+          "reason": "Posudek ekonomické osy je od 19. května 2026 zveřejněn jako Nedostatek podkladů. Rada požaduje rozpočtování podle platné či téměř schválené legislativy, průhledné vykazování půjčky na Dukovany a dodržení výdajových rámců. To dokládá kontrolní a procedurální postoj, ale neurčuje, zda má být konsolidace provedena vyššími daněmi, nižšími výdaji nebo jejich kombinací. Z podkladů proto nelze poctivě odvodit −2 až +2 ani 0. Stav patří NRR a použije se jen u ekonomicky relevantní účasti s doloženým zastupováním rady."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-03-27",
+          "document": "Úřad Národní rozpočtové rady · Výroční zpráva za rok 2025, s. 7–8 a 38–46",
+          "url": "https://www.rozpoctovarada.cz/ke-stazeni/vyrocni-zprava-za-rok-2025/#page=7",
+          "reason": "Posudek kulturní osy je od 1. ledna 2025 zveřejněn jako Nedostatek podkladů. Výroční zpráva vymezuje zákonný fiskální mandát rady a soupis její činnosti; neobsahuje institucionální návrh rozšířit, zachovat ani omezit osobní svobody, rovná práva nebo pravidla soukromého života. Z absence takového návrhu nelze poctivě vytvořit skóre 0 ani jiné číslo. Zmínka o mezigenerační soudržnosti je kritériem zprávy o udržitelnosti veřejných financí, nikoli kulturně-politickým návrhem. Stav patří NRR, není osobním skóre člena rady a kulturně nerelevantní fiskální účasti se z výpočtu i jmenovatele výslovně vyřazují."
+        }
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "id": "narodni-rozpoctova-rada-cultural-insufficient-2025",
+      "subject": "narodni-rozpoctova-rada",
+      "organization": "Národní rozpočtová rada",
+      "axis": "cultural",
+      "score": null,
+      "since": "2025-01-01",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "d2d8f6f",
+      "reviewedAt": "2026-12-09",
+      "reason": "Oficiální výroční zpráva vymezuje fiskální mandát a rekapituluje činnost rady za rok 2025. Nedokládá kolektivní návrh NRR měnit osobní svobody, rovná práva nebo pravidla soukromého života. Chybějící návrh není důkazem neutrality, a proto nelze přidělit ani skóre 0.",
+      "counterevidence": "Zákonný mandát ukládá radě při zprávě o dlouhodobé udržitelnosti přihlížet ke společenskému rozvoji, zaměstnanosti a mezigenerační soudržnosti. Výroční zpráva však tuto povinnost popisuje jako součást fiskálního hodnocení a nedokládá kulturně-politický návrh rady.",
+      "evidence": {
+        "author": "Úřad Národní rozpočtové rady",
+        "date": "2026-03-27",
+        "url": "https://www.rozpoctovarada.cz/ke-stazeni/vyrocni-zprava-za-rok-2025/#page=7",
+        "quote": "Hlavním posláním Rady je vyhodnocovat, zda stát a další veřejné instituce dodržují pravidla rozpočtové odpovědnosti daná Zákonem.",
+        "locator": "Výroční zpráva za rok 2025, kapitola 1 Profil instituce a její poslání, s. 7"
+      },
+      "evidenceHash": "e3c904813593add1bbd2bf4ec850cc45b6ad11a541b190d5ab9e7fcfdc881803"
+    }
+  ],
+  "images": {
+    "narodni-rozpoctova-rada": {
+      "source": "https://www.rozpoctovarada.cz/kontakty/",
+      "credit": "Národní rozpočtová rada",
+      "license": "Logo určené ke stažení v oficiální sekci pro média",
+      "alt": "Logo Národní rozpočtové rady",
+      "image": "/profily/narodni-rozpoctova-rada.png",
+      "original": true,
+      "retrievalSource": "https://www.rozpoctovarada.cz/wp-content/uploads/2022/11/Logo-NRR_.png"
+    }
+  }
+}
