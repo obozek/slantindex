@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-09",
+  "institutions": [
+    {
+      "id": "masarykova-univerzita",
+      "name": "Masarykova univerzita",
+      "kind": "Veřejná vysoká škola",
+      "description": "Masarykova univerzita (MU) je veřejná vysoká škola se sídlem v Brně. SlantIndex odděluje doložené postoje univerzity jako celku od stanovisek jejích fakult, kateder, akademiků a dalších zaměstnanců.",
+      "about": "https://www.muni.cz/o-univerzite",
+      "finding": "Ekonomické skóre +1 patří Masarykově univerzitě jako celku a platí od 29. září 2026. Rektor Martin Bareš při oficiálním zahájení akademického roku označil důstojnější veřejné financování alespoň na úrovni průměru OECD za klíčový předpoklad rozvoje a konkurenceschopnosti. Jde o omezený požadavek na vyšší veřejné výdaje v jednom sektoru; projev neurčuje zdroj příjmů ani širokou změnu daní a přerozdělování. Kulturní skóre +1 platí od 3. listopadu 2026 a vychází z rozhodnutí kolegia rektora respektovat svobodné rozhodnutí studentů účastnit se občanského shromáždění a omluvit jejich absenci při zachování ostatních studijních povinností. Ani jedno skóre se automaticky nepřenáší na fakulty, katedry, Lubomíra Kopečka, Miroslava Mareše, Pavla Pospěcha ani jiné osoby. Použije se jen u relevantní účasti s doloženým zastupováním MU jako celku; samotná pracovní afiliace nestačí.",
+      "publication": "https://www.em.muni.cz/komentare/18839-projev-rektora-martina-barese-k-zahajeni-akademickeho-roku-2026-2027",
+      "example": {
+        "date": "2026-11-24",
+        "show": "Osobnost Plus",
+        "topic": "Proměny českých politických stran od devadesátých let",
+        "url": "https://plus.rozhlas.cz/politolog-kopecek-zijeme-v-dobe-andreje-babise-jeho-vlada-dnes-priskrcuje-9658649"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-09-29",
+          "document": "Martin Bareš, rektor MU · Projev k zahájení akademického roku 2026/2027",
+          "url": "https://www.em.muni.cz/komentare/18839-projev-rektora-martina-barese-k-zahajeni-akademickeho-roku-2026-2027",
+          "reason": "Posudek ekonomické osy +1 platí od 29. září 2026. Rektor MU při celouniverzitním slavnostním zahájení akademického roku popsal dlouhodobý strukturální nedostatek financování a označil důstojnější financování alespoň na úrovni průměru zemí OECD za klíčový předpoklad rozvoje a konkurenceschopnosti. Rektor je podle zákona představitelem veřejné vysoké školy a ve věcech školy jedná a rozhoduje, nejde tedy jen o pracovní afiliaci akademika. Projev současně uznává rostoucí nároky bezpečnosti, zdravotnictví, stárnutí populace a infrastruktury na veřejné výdaje. Neurčuje zdroj dodatečných příjmů, celkovou úroveň daní ani širokou změnu přerozdělování, proto nestačí pro +2. Skóre patří MU jako celku a použije se jen při doloženém zastupování a ekonomické relevanci konkrétní účasti; samotná afiliace zaměstnance nestačí."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-11-03",
+          "document": "Kolegium rektora MU · Rozhodnutí o účasti studentů na shromáždění 10. listopadu",
+          "url": "https://www.em.muni.cz/udalosti/18899-masarykova-univerzita-omluvi-studentum-absenci-take-pri-shromazdeni-10-listopadu",
+          "reason": "Schválený posudek kulturní osy +1 platí od 3. listopadu 2026. Kolegium rektora uznalo svobodné rozhodnutí studentů účastnit se občanského shromáždění, umožnilo omluvit jejich absenci a současně zachovalo ostatní studijní povinnosti i právo studentů akce se neúčastnit. Jde o omezené rozšíření osobní volby v jedné oblasti akademického života, nikoli o široký návrh změn osobních práv napříč společností, takže podklad nestačí pro +2. Skóre patří MU jako celku, nikoli automaticky jejím fakultám, pracovištím nebo jednotlivým akademikům."
+        }
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "id": "masarykova-univerzita-economic-2026-09",
+      "subject": "masarykova-univerzita",
+      "organization": "Masarykova univerzita",
+      "axis": "economic",
+      "score": 1,
+      "since": "2026-09-29",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "c7c564b",
+      "reviewedAt": "2026-12-09",
+      "reason": "Rektor Masarykovy univerzity při oficiálním zahájení akademického roku označil důstojnější financování alespoň na úrovni průměru zemí OECD za klíčový předpoklad rozvoje a konkurenceschopnosti. Jde o doložený požadavek představitele univerzity na vyšší veřejné výdaje pro jeden sektor, který odpovídá hodnotě +1.",
+      "counterevidence": "Projev výslovně připouští konkurenční nároky bezpečnosti, zdravotnictví, stárnutí populace a infrastruktury na veřejné prostředky. Neurčuje, zda má být vyšší financování vysokých škol kryto vyššími daněmi, dluhem nebo přesunem jiných výdajů, a nepožaduje obecné zvýšení přerozdělování. Podklad proto nestačí pro +2.",
+      "evidence": {
+        "author": "Martin Bareš, rektor Masarykovy univerzity",
+        "date": "2026-09-29",
+        "locator": "Projev k zahájení akademického roku 2026/2027, část o financování vysokých škol",
+        "quote": "Důstojnější financování alespoň na úrovni průměru zemí OECD je naprosto klíčovým předpokladem pro rozvoj a konkurenceschopnost",
+        "url": "https://www.em.muni.cz/komentare/18839-projev-rektora-martina-barese-k-zahajeni-akademickeho-roku-2026-2027"
+      },
+      "evidenceHash": "04644e140a937c100566d06848c8c7eb1b63baa771ad02eafe2f9ec717ccf05a"
+    }
+  ]
+}
