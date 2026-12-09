@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-09",
+  "institutions": [
+    {
+      "id": "cesky-hydrometeorologicky-ustav",
+      "name": "Český hydrometeorologický ústav",
+      "kind": "Státní odborný a výzkumný ústav",
+      "description": "Český hydrometeorologický ústav (ČHMÚ) je státní příspěvková organizace, která zajišťuje odborné veřejné služby a výzkum v meteorologii, klimatologii, hydrologii a kvalitě ovzduší. SlantIndex hodnotí doložené institucionální dokumenty ČHMÚ odděleně od osobních postojů jeho meteorologů a dalších pracovníků.",
+      "about": "https://www.chmi.cz/o-chmu",
+      "finding": "Kulturní skóre +1 patří Českému hydrometeorologickému ústavu, nikoli automaticky Petře Sýkorové, Radimu Tolaszovi ani jinému pracovníkovi. Platí od 1. ledna 2026 a vychází z oficiálního plánu genderové rovnosti, který zavádí systematické zlepšování rovných příležitostí a podporu diverzity uvnitř výzkumné organizace. Pro ekonomickou osu je od 1. ledna 2025 zveřejněn dokončený posudek Nedostatek podkladů: výroční zpráva dokládá příjmy z provozních dotací i vlastní činnosti, neobsahuje však návrh ČHMÚ na zvýšení, snížení nebo zachování celkových daní, veřejných výdajů či přerozdělování. Ani jeden institucionální posudek se nepoužije u účasti, kde ČRo uvádí ČHMÚ pouze jako pracoviště odborníka.",
+      "publication": "https://en.chmi.cz/documents/d/chmi.cz/gep_26-28_cz?download=true",
+      "example": {
+        "date": "2026-11-26",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Sněžení a podmínky na českých silnicích · meteoroložka Petra Sýkorová",
+        "url": "https://radiozurnal.rozhlas.cz/snih-na-silnicich-financovani-verejnopravnich-medii-rozsudek-v-kauze-romana-9659312"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-05-28",
+          "document": "ČHMÚ · Výroční zpráva za rok 2025, s. 26",
+          "url": "https://en.chmi.cz/documents/42501/426153/VZ_2025.pdf/8b41db60-44cf-6501-f526-1c052dd29020?t=1780327116612#page=26",
+          "reason": "Posudek ekonomické osy je od 1. ledna 2025 zveřejněn jako Nedostatek podkladů. Výroční zpráva uvádí 181,227 milionu Kč tržeb za vlastní výrobky a služby a 891,343 milionu Kč provozních dotací. Jde o účetní popis skutečných výnosů státní příspěvkové organizace, ne o normativní návrh ČHMÚ měnit celkovou úroveň daní, veřejných výdajů nebo přerozdělování. Z podkladu proto nelze poctivě odvodit −2 až +2 ani 0. Stav patří ČHMÚ a použije se jen u ekonomicky relevantní účasti s doloženým zastupováním instituce; samotné pracoviště hosta nestačí."
+        },
+        {
+          "axis": "cultural",
+          "date": "2025-12-20",
+          "document": "ČHMÚ · Plán genderové rovnosti 2026–2028, s. 4",
+          "url": "https://en.chmi.cz/documents/d/chmi.cz/gep_26-28_cz?download=true#page=4",
+          "reason": "Posudek ČHMÚ +1 platí od 1. ledna 2026. Ústav se v oficiálním plánu zavázal systematicky zlepšovat rovné příležitosti žen a mužů ve výzkumu a podporovat diverzitu z hlediska genderu, věku, rodičovství a zdravotního stavu. Jde o rozšíření rovného zacházení a osobní volby v jedné institucionální oblasti, nikoli o široký návrh změn napříč společností, takže podklad nestačí pro +2. Skóre patří ČHMÚ, není osobním skóre pracovníka a vyžaduje doložené zastupování instituce i kulturní relevanci konkrétní účasti."
+        }
+      ]
+    }
+  ],
+  "images": {
+    "cesky-hydrometeorologicky-ustav": {
+      "source": "https://commons.wikimedia.org/wiki/File:CHMI_logo_long.svg",
+      "credit": "Český hydrometeorologický ústav / Wikimedia Commons; ochranná známka",
+      "license": "Public domain",
+      "alt": "Logo Českého hydrometeorologického ústavu",
+      "image": "/profily/cesky-hydrometeorologicky-ustav.svg",
+      "original": true,
+      "retrievalSource": "https://upload.wikimedia.org/wikipedia/commons/f/f9/CHMI_logo_long.svg"
+    }
+  },
+  "assessments": [
+    {
+      "id": "cesky-hydrometeorologicky-ustav-economic-insufficient-2025",
+      "subject": "cesky-hydrometeorologicky-ustav",
+      "organization": "Český hydrometeorologický ústav",
+      "axis": "economic",
+      "score": null,
+      "since": "2025-01-01",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "bccbaaf",
+      "reviewedAt": "2026-12-09",
+      "reason": "Výroční zpráva ČHMÚ za rok 2025 dokládá příjmy z provozních dotací i z prodeje vlastních výrobků a služeb. Neformuluje však institucionální návrh zvýšit, snížit nebo zachovat celkovou úroveň daní, veřejných výdajů či přerozdělování. Účetní skladba výnosů proto nestačí k ekonomickému skóre a nedokládá ani aktivní středovou pozici pro 0.",
+      "counterevidence": "ČHMÚ je státní příspěvková organizace financovaná převážně provozním příspěvkem, vedle toho vykazuje vlastní tržby. Právní forma, čerpání dotací ani poskytování veřejné služby však samy o sobě nejsou postojem k celkovému rozsahu státu. Bez normativního vyjádření ústavu nelze ze skladby příjmů určit směr ekonomické osy.",
+      "evidence": {
+        "author": "Český hydrometeorologický ústav",
+        "date": "2026-05-28",
+        "locator": "Výroční zpráva ČHMÚ za rok 2025, s. 26, výkaz zisku a ztráty – výnosy",
+        "quote": "Tržby za prodej vlastních výrobků a služeb 181 227; Provozní dotace 891 343.",
+        "url": "https://en.chmi.cz/documents/42501/426153/VZ_2025.pdf/8b41db60-44cf-6501-f526-1c052dd29020?t=1780327116612#page=26"
+      },
+      "evidenceHash": "123b0320c225134f623eb66155e84870ac93e049f2883dd2faef58aa448ed194"
+    },
+    {
+      "id": "cesky-hydrometeorologicky-ustav-cultural-2026",
+      "subject": "cesky-hydrometeorologicky-ustav",
+      "organization": "Český hydrometeorologický ústav",
+      "axis": "cultural",
+      "score": 1,
+      "since": "2026-01-01",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "bccbaaf",
+      "reviewedAt": "2026-12-09",
+      "reason": "Oficiální plán ČHMÚ zavádí systematické zlepšování rovných příležitostí žen a mužů a podporu diverzity podle genderu, věku, rodičovství a zdravotního stavu v oblasti výzkumu a vývoje. Rozšiřuje tak rovné zacházení a prostor osobní volby v jedné institucionální oblasti, což podle metodiky odpovídá kulturnímu skóre +1.",
+      "counterevidence": "Plán se vztahuje na vnitřní organizaci práce a výzkumu ČHMÚ. Nejde o široký legislativní nebo společenský program rovných práv napříč několika oblastmi života, takže podklad neodůvodňuje +2. Institucionální závazek se také automaticky nepřenáší na osobní výroky meteorologů a dalších zaměstnanců.",
+      "evidence": {
+        "author": "Český hydrometeorologický ústav; schválil Mgr. Mark Rieder, ředitel",
+        "date": "2025-12-20",
+        "locator": "Plán genderové rovnosti ČHMÚ 2026–2028, s. 4, Úvod",
+        "quote": "Cílem tohoto plánu je vytvořit rámec pro systematické zlepšování rovných příležitostí žen a mužů v oblasti výzkumu a vývoje a rovněž podpora diverzity (z hlediska genderu, věku, rodičovství a zdravotního stavu).",
+        "url": "https://en.chmi.cz/documents/d/chmi.cz/gep_26-28_cz?download=true#page=4"
+      },
+      "evidenceHash": "e833d5d39fce96359196fc222f172291dd118446a177f57b179a549a8731f7dc"
+    }
+  ]
+}
