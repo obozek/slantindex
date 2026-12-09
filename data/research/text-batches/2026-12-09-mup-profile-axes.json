@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-09",
+  "institutions": [
+    {
+      "id": "metropolitni-univerzita-praha",
+      "name": "Metropolitní univerzita Praha",
+      "kind": "Soukromá vysoká škola",
+      "description": "Metropolitní univerzita Praha je soukromá vysoká škola se studijními programy mimo jiné v mezinárodních vztazích, politologii, veřejné správě, médiích, obchodu a finančním managementu. Pro SlantIndex je hodnocena jako instituce; postoje jejích akademiků se na ni ani z ní automaticky nepřenášejí.",
+      "about": "https://www.mup.cz/o-univerzite/uredni-deska/vyrocni-zpravy/",
+      "finding": "Kulturní skóre +1 patří Metropolitní univerzitě Praha, nikoli automaticky Petru Justovi, Michaelu Romancovovi, Oldřichu Burešovi ani dalším akademikům. Platí od 1. ledna 2024 a vychází z doložené institucionální politiky rovnosti pohlaví, ochrany před diskriminací a anonymního oznamování obtěžování. Pro ekonomickou osu je od 1. ledna 2025 zveřejněn stav Nedostatek podkladů: výroční zpráva dokládá smíšené příjmy z dotací a vlastní činnosti, ale neobsahuje návrh MUP na zvýšení, snížení ani zachování celkových daní, veřejných výdajů nebo přerozdělování. Tento stav je dokončený posudek bez čísla, nikoli neutrální skóre 0.",
+      "publication": "https://www.mup.cz/data/files/vz-mup-2025.pdf",
+      "example": {
+        "date": "2026-11-19",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Další pomoc evropských spojenců Ukrajině",
+        "url": "https://radiozurnal.rozhlas.cz/koalice-ochotnych-a-pomoc-ukrajine-nove-vedeni-prahy-lecba-rakoviny-slinivky-9657638"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-06-23",
+          "document": "Metropolitní univerzita Praha · Výroční zpráva o hospodaření za rok 2025, s. 76",
+          "url": "https://www.mup.cz/data/files/vz-mup-2025.pdf#page=76",
+          "reason": "Posudek ekonomické osy je od 1. ledna 2025 zveřejněn jako Nedostatek podkladů. Výroční zpráva MUP uvádí 52,798 milionu Kč provozních dotací a 193,492 milionu Kč tržeb za vlastní výkony a zboží. Jde o účetní popis skutečných příjmů, nikoli o institucionální návrh měnit celkovou úroveň daní, veřejných výdajů nebo přerozdělování. Z podkladu proto nelze poctivě odvodit −2 až +2 ani 0. Stav patří MUP a použije se jen u účasti, v níž textový doklad prokáže její zastupování a ekonomickou relevanci; samotné pracoviště nestačí."
+        },
+        {
+          "axis": "cultural",
+          "date": "2025-06-23",
+          "document": "Metropolitní univerzita Praha · Výroční zpráva o činnosti za rok 2024, s. 57",
+          "url": "https://www.mup.cz/data/files/vz-mup-2024.pdf#page=57",
+          "reason": "Posudek MUP +1 platí od 1. ledna 2024. Univerzita doložila rovnost pohlaví v personální politice, slaďování rodinného a pracovního života, nulovou toleranci diskriminace a anonymní oznamování obtěžování pro studenty i zaměstnance. Jde o rozšíření rovného zacházení a ochrany práv v jedné institucionální oblasti, nikoli o široký návrh změn napříč společností, takže podklad nestačí pro +2. Skóre patří MUP a lze je použít pouze při doloženém zastupování instituce a kulturní relevanci konkrétní účasti; není osobním skóre akademika."
+        }
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "id": "metropolitni-univerzita-praha-economic-insufficient-2025",
+      "subject": "metropolitni-univerzita-praha",
+      "organization": "Metropolitní univerzita Praha",
+      "axis": "economic",
+      "score": null,
+      "since": "2025-01-01",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "fc7f108",
+      "reviewedAt": "2026-12-09",
+      "reason": "Výroční zpráva MUP za rok 2025 dokládá, že škola získává příjmy z provozních dotací i vlastní činnosti. Neformuluje však institucionální návrh zvýšit, snížit nebo zachovat celkovou úroveň daní, veřejných výdajů či přerozdělování. Účetní skladba příjmů proto nestačí k ekonomickému skóre a nedokládá ani aktivní středovou pozici pro 0.",
+      "counterevidence": "Přijetí veřejných dotací, placení daní, poskytování stipendií ani výše školného samy o sobě nejsou návrhem hospodářské politiky. Výroční zpráva uvádí také tržby z vlastní činnosti; z poměru veřejných a soukromých příjmů nelze bez normativního vyjádření MUP určit směr jejího postoje k přerozdělování.",
+      "evidence": {
+        "author": "Metropolitní univerzita Praha",
+        "date": "2026-06-23",
+        "locator": "Výroční zpráva o hospodaření MUP za rok 2025, s. 76, výkaz zisku a ztráty – výnosy",
+        "quote": "Provozní dotace 52 798; Tržby za vlastní výkony a za zboží 193 492.",
+        "url": "https://www.mup.cz/data/files/vz-mup-2025.pdf#page=76"
+      },
+      "evidenceHash": "716cd1a91c0410768efa7a1f0d16d20515889a2634c344fb6f772dfff59b197f"
+    }
+  ]
+}
