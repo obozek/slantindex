@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-09",
+  "institutions": [
+    {
+      "id": "cevro-univerzita",
+      "name": "CEVRO Univerzita",
+      "kind": "Soukromá vysoká škola",
+      "description": "CEVRO Univerzita je soukromá vysoká škola zaměřená na právo, politologii, ekonomii, bezpečnost a veřejnou správu. SlantIndex odděluje formálně přijaté postoje univerzity od stanovisek jejích center, kateder, akademiků, hostů odborných debat a dalších jednotlivců.",
+      "about": "https://www.cevro.cz/o-cevro-univerzite/",
+      "finding": "Kulturní skóre +1 patří CEVRO Univerzitě a platí od 9. února 2026. Studijní a zkušební řád schválený rektorem zavádí bezpečné kontaktní místo pro důvěrnou podporu při diskriminaci či obtěžování a upravuje úlevy pro studující rodiče. Jde o omezené posílení rovného přístupu uvnitř jedné školy, nikoli o širokou změnu osobních práv ve společnosti. Ekonomický posudek je zveřejněn jako nedostatečný: opatření rektora č. 8/2026 váže individuální doktorské stipendium na účel podpory a finanční možnosti univerzity a výslovně nezavádí nárok na zákonnou referenční výši. Dokument ale řeší vnitřní hospodaření soukromé školy, nikoli změnu celkových daní, veřejných výdajů nebo přerozdělování, takže číselné skóre by bylo domněnkou. Ani pořádání debaty o státním rozpočtu nepřenáší rozdílné návrhy pozvaných politiků a ekonomů na univerzitu. Závěry se automaticky nepřenášejí na Jiřího Šedivého, Ladislava Mrklase, Martinu Heranovou, Kateřinu Weissovou, Centrum transatlantických vztahů, jednotlivé katedry ani jiné osoby a součásti. Použijí se jen u relevantní účasti s doloženým zastupováním CEVRO Univerzity; samotná pracovní afiliace nestačí. Logo pochází z oficiální tiskové sady univerzity a je zveřejněno s uvedením zdroje a držitele práv.",
+      "publication": "https://www.cevro.cz/file/3042#page=2",
+      "logoRules": "https://www.cevro.cz/pro-media/",
+      "example": {
+        "date": "2026-12-01",
+        "show": "Dvacet minut Radiožurnálu",
+        "topic": "Zahraniční mise české armády a spor o řízení resortu obrany",
+        "url": "https://radiozurnal.rozhlas.cz/prezident-ma-v-kritice-zuny-pravdu-spd-na-ministerstvu-obrany-skodi-mini-general-9660370"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-01",
+          "document": "CEVRO Univerzita · opatření rektora č. 8/2026, čl. 3 odst. 1 a 4, s. 2",
+          "url": "https://www.cevro.cz/file/3042#page=2",
+          "reason": "Schválený ekonomický posudek je nedostatečný. Opatření rektora váže individuální doktorské stipendium na účel podpory a finanční možnosti univerzity a nezavádí automatický nárok na zákonnou referenční částku. Upravuje však pouze rozdělení vlastních prostředků školy; nenavrhuje změnu celkových daní, veřejných výdajů ani přerozdělování. Zdrženlivost ve vnitřním rozpočtu proto sama nestačí pro záporné skóre. Rozpočtová debata pořádaná školou zachycuje odlišné osobní návrhy hostů, nikoli schválené stanovisko CEVRO Univerzity. Závěr patří univerzitě a použije se jen při doloženém zastupování a ekonomické relevanci konkrétní účasti; samotná afiliace zaměstnance nestačí."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-02-09",
+          "document": "CEVRO Univerzita · Studijní a zkušební řád, čl. 31 a 32, s. 20",
+          "url": "https://www.cevro.cz/file/2434#page=20",
+          "reason": "Schválené kulturní skóre +1 platí od 9. února 2026. Studijní řád zavádí bezpečné kontaktní místo pro důvěrnou podporu při diskriminaci či obtěžování a úlevy pro studující rodiče. Jde o konkrétní posílení rovného přístupu uvnitř jedné školy; dokument nemění zákonná osobní práva ani závazná pravidla napříč společností, proto nestačí pro +2. Skóre patří CEVRO Univerzitě a není automaticky osobním skóre jejích akademiků ani skóre jejích center či kateder."
+        }
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "id": "cevro-univerzita-economic-insufficient-2026-12",
+      "subject": "cevro-univerzita",
+      "organization": "CEVRO Univerzita",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-12-01",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "e7949a4",
+      "reviewedAt": "2026-12-09",
+      "reason": "Opatření rektora č. 8/2026 upravuje přiznávání individuálního doktorského stipendia z prostředků univerzity. Při rozhodování se zohledňují finanční možnosti školy a opatření nezavádí automatický nárok na zákonnou referenční částku. Jde o vnitřní rozpočtové pravidlo soukromé školy, nikoli o dostatečně určitý návrh změny celkových daní, veřejných výdajů nebo přerozdělování, proto číselné ekonomické skóre nelze přidělit.",
+      "counterevidence": "Omezení stipendia vlastními finančními možnostmi a odmítnutí automatického dorovnání mohou naznačovat rozpočtovou zdrženlivost, ale převod na -1 nebo -2 by bez návrhu obecné fiskální politiky byl domněnkou. Oficiální zpráva z univerzitní debaty o státním rozpočtu připisuje různé a místy protichůdné návrhy jednotlivým politikům a ekonomům; nedokládá jejich schválení univerzitou.",
+      "evidence": {
+        "author": "Tomáš Jarmara, rektor CEVRO Univerzity",
+        "date": "2026-12-01",
+        "locator": "Opatření rektora č. 8/2026, čl. 3 odst. 1, s. 2",
+        "quote": "Správní rada při rozhodování přihlédne zejména k výsledkům studijní a vědecké činnosti doktoranda, účelu poskytované podpory a finančním možnostem univerzity.",
+        "url": "https://www.cevro.cz/file/3042#page=2"
+      },
+      "evidenceHash": "c6c23ea9ebb595d92fc2caca0c3df56ecabc57eff92c6dd7622c0c2d7a270058"
+    }
+  ]
+}
