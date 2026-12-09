@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-10",
+  "institutions": [
+    {
+      "id": "denik-n",
+      "name": "Deník N",
+      "kind": "Zpravodajské médium",
+      "description": "Český digitální deník provozovaný společností N media, a. s. Vznikl v roce 2018, stojí především na placeném obsahu a vydává stručné zpravodajství, delší analytické texty i vlastní podcasty.",
+      "about": "https://denikn.cz/o-nas/",
+      "publication": "https://denikn.cz/eticky-kodex/",
+      "logoRules": "https://denikn.cz/ke-stazeni/",
+      "finding": "Na ekonomické i kulturní ose je pro Deník N zveřejněn dokončený posudek Nedostatek podkladů. Etický kodex dokládá redakční nezávislost, oddělení zpráv a názorů, ochranu lidských práv a odmítnutí diskriminace. Jde o pravidla žurnalistické práce a obecné hodnoty, nikoli o konkrétní kolektivní návrh redakce změnit celkovou úroveň daní, veřejných výdajů, přerozdělování nebo rozsah zákonných osobních práv. Oba stavy patří Deníku N, nikoli automaticky Petru Koubskému ani Petře Procházkové. Jejich doložená role je pracovní příslušnost; osobní analýzy a komentáře se bez výslovného přijetí na redakci nepřenášejí. Oficiální stránka nabízí logo ke stažení, ale neuvádí licenci ani podmínky jeho dalšího zveřejnění, proto se logo nepřebírá.",
+      "example": {
+        "date": "2026-11-27",
+        "show": "Online Plus",
+        "topic": "Změny ve vedení Nvidie a spolehlivost digitální infrastruktury",
+        "url": "https://plus.rozhlas.cz/huang-se-vraci-do-vedeni-firmy-nvidia-stacilo-zavolat-z-washingtonu-zrejme-novy-9659379"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-10",
+          "document": "Deník N · Etický kodex a vlastnická struktura, ověřeno 10. 12. 2026",
+          "url": "https://denikn.cz/eticky-kodex/",
+          "reason": "Dokončený ekonomický posudek je zveřejněn jako Nedostatek podkladů. Kodex požaduje nezávislost redakčního obsahu na politických, obchodních a inzertních zájmech; vlastnická stránka popisuje financování předplatiteli. Ani jeden zdroj ale neobsahuje kolektivní návrh Deníku N zvýšit, snížit nebo zachovat celkovou úroveň daní, veřejných výdajů či přerozdělování. Redakční nezávislost ani obchodní model proto nestačí ke skóre −2 až +2 ani k 0."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-10",
+          "document": "Deník N · Etický kodex, ověřeno 10. 12. 2026",
+          "url": "https://denikn.cz/eticky-kodex/",
+          "reason": "Dokončený kulturní posudek je zveřejněn jako Nedostatek podkladů. Kodex odmítá jednání zasahující do lidských práv, diskriminaci a potlačování lidských práv. Jde o obecný hodnotový a profesní rámec, nikoli o konkrétní kolektivní návrh rozšířit, zachovat nebo omezit zákonná osobní práva či pravidla soukromé volby. Podklad proto nestačí ani ke skóre 0."
+        }
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "id": "denik-n-economic-insufficient-2026",
+      "subject": "denik-n",
+      "organization": "Deník N",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-12-10",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "6ee3eb6",
+      "reviewedAt": "2026-12-10",
+      "reason": "Etický kodex Deníku N upravuje redakční nezávislost, ověřování a oddělení zpravodajství od názorů. Vlastnické informace popisují financování předplatiteli. Tyto podklady neobsahují kolektivní návrh redakce na změnu celkové výše daní, veřejných výdajů nebo přerozdělování. Proto nelze poctivě přidělit číselné ekonomické skóre ani 0.",
+      "counterevidence": "Deník N zveřejňuje ekonomické komentáře a jeho obchodní model je založen převážně na předplatném. Obsah jednotlivých autorů ani způsob financování však bez výslovně přijatého fiskálního návrhu neurčuje institucionální pozici na ekonomické ose.",
+      "evidence": {
+        "author": "Deník N",
+        "date": "2026-12-10",
+        "url": "https://denikn.cz/eticky-kodex/",
+        "quote": "Zprávy nepíšeme s dopředu utvořeným názorem, v redakční práci jsme však vedeni hodnotami definovanými v tomto kodexu.",
+        "locator": "Etický kodex, redakční pravidla; aktuální znění ověřeno 10. 12. 2026"
+      },
+      "evidenceHash": "f36e4689f1d4ea600c05ecc4980e10ed9c71dd01685d6d225989e2f3c5e30f88"
+    },
+    {
+      "id": "denik-n-cultural-insufficient-2026",
+      "subject": "denik-n",
+      "organization": "Deník N",
+      "axis": "cultural",
+      "score": null,
+      "since": "2026-12-10",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "6ee3eb6",
+      "reviewedAt": "2026-12-10",
+      "reason": "Kodex Deníku N odmítá zásahy do lidských práv a diskriminační obsah, ale neobsahuje konkrétní kolektivní návrh redakce na změnu zákonných osobních práv, povinností nebo pravidel soukromé volby. Obecné hodnoty a profesní pravidla proto nestačí k číselnému kulturnímu skóre ani k 0.",
+      "counterevidence": "Výslovná ochrana lidské důstojnosti a odmítnutí diskriminace ukazují hodnotový rámec redakce. Bez konkrétní navrhované právní změny, jejího rozsahu a kolektivního přijetí jej metodika neumožňuje převést na +1 nebo +2.",
+      "evidence": {
+        "author": "Deník N",
+        "date": "2026-12-10",
+        "url": "https://denikn.cz/eticky-kodex/",
+        "quote": "Redakce, její fungování a svobodná tvorba nejsou vymezeny žádnou ideologií. Odmítáme však jednání zasahující do lidských práv a základního fungování demokratického systému.",
+        "locator": "Etický kodex, redakční pravidla; aktuální znění ověřeno 10. 12. 2026"
+      },
+      "evidenceHash": "f43e2c13913ee481d8431801061e3c4fcf88df25b6a0226afcf14e21884cc449"
+    },
+    {
+      "id": "petra-prochazkova-economic-insufficient-2026-08",
+      "subject": "petra-prochazkova",
+      "organization": null,
+      "axis": "economic",
+      "score": null,
+      "since": "2026-08-19",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "6ee3eb6",
+      "reviewedAt": "2026-12-10",
+      "reason": "Petra Procházková v doloženém vydání analyzuje postavení ruské opozice, její zahraniční financování a veřejné mínění. Neformuluje vlastní návrh změnit celkovou úroveň daní, veřejných výdajů nebo přerozdělování. Z analytického popisu proto nelze poctivě odvodit číselné osobní ekonomické skóre ani 0.",
+      "counterevidence": "Zmínka o grantech ruské opozice je popisem její situace, nikoli návrhem Procházkové pro fiskální politiku. Pracovní příslušnost k Deníku N navíc nepřenáší případné stanovisko redakce na osobu ani opačně.",
+      "evidence": {
+        "author": "Petra Procházková",
+        "date": "2026-08-19",
+        "url": "https://plus.rozhlas.cz/prochazkova-kreml-se-boji-protivalecneho-jabloka-vetsina-rusu-neni-proti-9637592",
+        "quote": "A to je jádro sporu mezi ruskou opozicí doma a v zahraničí.",
+        "locator": "Interview Plus, oddíl Rozdělená opozice"
+      },
+      "evidenceHash": "660c4b80299a88b77743047fb9547e43fae8ab2192ba7fe4cfaef19f88e5cd4a"
+    },
+    {
+      "id": "petra-prochazkova-cultural-insufficient-2026-08",
+      "subject": "petra-prochazkova",
+      "organization": null,
+      "axis": "cultural",
+      "score": null,
+      "since": "2026-08-19",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "6ee3eb6",
+      "reviewedAt": "2026-12-10",
+      "reason": "Procházková označuje dlouhý trest ruského opozičního politika za výjimečný a drakonický a vysvětluje motivaci režimu. V doloženém vydání ale nenavrhuje konkrétní změnu zákonného osobního práva, rovného zacházení nebo závazného pravidla soukromého života. Podklad proto nestačí k číselnému kulturnímu skóre ani 0.",
+      "counterevidence": "Kritika drakonického trestu může ukazovat osobní nesouhlas s represí. Bez konkrétního návrhu právní změny a vymezení jejího rozsahu ji metodika neumožňuje převést na +1 nebo +2.",
+      "evidence": {
+        "author": "Petra Procházková",
+        "date": "2026-08-19",
+        "url": "https://plus.rozhlas.cz/prochazkova-kreml-se-boji-protivalecneho-jabloka-vetsina-rusu-neni-proti-9637592",
+        "quote": "Je to výjimečné, takto drakonické tresty nepadaly ani v Rusku.",
+        "locator": "Interview Plus, úvodní hodnocení rozsudku nad Lvem Šlosbergem"
+      },
+      "evidenceHash": "ab155d6c65c72c4d678cc51007db0f1154ac52d12531a48ea9f8de596b541c37"
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "petr-koubsky",
+      "description": "Redaktor Deníku N pro vědu a techniku, autor a překladatel knih o digitálních technologiích a vysokoškolský pedagog. V Online Plus vystupoval jako odborný host; jeho osobní hodnocení nejsou bez výslovného redakčního přijetí stanoviskem Deníku N."
+    },
+    {
+      "id": "petra-prochazkova",
+      "description": "Zahraniční reportérka Deníku N zaměřená na Rusko, postsovětský prostor a válečné konflikty. Od roku 1992 působila jako zpravodajka v Moskvě, založila agenturu Epicentrum a pracovala také v Afghánistánu; v Interview Plus analyzovala represi vůči ruské opozici."
+    }
+  ],
+  "profileSources": [
+    {
+      "subject": "petr-koubsky",
+      "author": "Deník N",
+      "date": "2026-12-10",
+      "url": "https://denikn.cz/autor/petr-koubsky/",
+      "quote": "Redaktor pro vědu a techniku. Napsal a přeložil několik knih o digitálních technologiích.",
+      "locator": "Oficiální autorský profil, ověřeno 10. 12. 2026"
+    },
+    {
+      "subject": "petra-prochazkova",
+      "author": "Deník N",
+      "date": "2026-12-10",
+      "url": "https://denikn.cz/autor/petra-prochazkova/",
+      "quote": "Byla zpravodajkou z řady válečných konfliktů v Asii i Africe, věnovala se krizovému zpravodajství.",
+      "locator": "Oficiální autorský profil, ověřeno 10. 12. 2026"
+    }
+  ]
+}

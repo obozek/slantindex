@@ -83,6 +83,17 @@ export function mergeEditorialAssessments<T>(
   return {...(release ?? {}), ...editorial};
 }
 
+export function latestReviewedAssessmentDate<T extends {reviewedAt?: string}>(
+  fallback: string, assessments: T[],
+) {
+  return assessments.reduce(
+    (latest, assessment) => assessment.reviewedAt && assessment.reviewedAt > latest
+      ? assessment.reviewedAt
+      : latest,
+    fallback,
+  );
+}
+
 export function assessmentAt<T extends DatedAssessment>(
   assessments: [string, T][], subject: string, axis: string, asOf: string,
 ) {

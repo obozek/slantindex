@@ -2,7 +2,8 @@ import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import test from "node:test";
 import {
-  assessmentAt, assessmentOwnedBy, assessmentOwnership, currentEditorialAssessments, mergeEditorialAssessments,
+  assessmentAt, assessmentOwnedBy, assessmentOwnership, currentEditorialAssessments,
+  latestReviewedAssessmentDate, mergeEditorialAssessments,
 } from "../site/src/lib/assessment-selection.ts";
 
 const assessments = [
@@ -36,6 +37,20 @@ test("editorial interval correction overrides the rolling release snapshot", () 
   const release = {old: {until: null, score: 0}};
   const editorial = {old: {until: "2026-12-02", score: 0}, current: {until: null, score: 1}};
   assert.deepEqual(mergeEditorialAssessments(release, editorial), editorial);
+});
+
+test("profile date includes a completed review published after the newest broadcast", () => {
+  assert.equal(latestReviewedAssessmentDate("2026-12-07", [
+    {reviewedAt: "2026-12-09"},
+    {reviewedAt: "2026-12-10"},
+    {},
+  ]), "2026-12-10");
+});
+
+test("profile date never moves backwards behind the newest broadcast", () => {
+  assert.equal(latestReviewedAssessmentDate("2026-12-07", [
+    {reviewedAt: "2026-12-05"},
+  ]), "2026-12-07");
 });
 
 test("Alarm cards resolve both approved +2 assessments from editorial data", () => {

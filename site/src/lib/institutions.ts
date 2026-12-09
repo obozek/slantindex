@@ -1,14 +1,19 @@
 import {data, entityUrl} from "./data";
 import type {Axis, Credit} from "./data";
-import {assessmentOwnedBy} from "./assessment-selection";
+import {assessmentOwnedBy, latestReviewedAssessmentDate} from "./assessment-selection";
 import {publicAssessments} from "./reviews";
 
 // Editorial profiles can include completed days stored outside the rolling
-// research window.  Use the newest catalogued Prague day for profile cards;
-// data.last alone would leave a newer, already published revision invisible.
-export const profileAssessmentDate = Object.keys(data.additionalSchedules ?? {}).reduce(
+// research window, and a profile review can be published after the newest
+// broadcast day.  Use the newest published review date for profile cards too;
+// data.last alone would leave that completed review labelled as awaiting.
+const latestCataloguedDate = Object.keys(data.additionalSchedules ?? {}).reduce(
   (latest, date) => date > latest ? date : latest,
   data.last,
+);
+export const profileAssessmentDate = latestReviewedAssessmentDate(
+  latestCataloguedDate,
+  Object.values(publicAssessments),
 );
 
 export function institutionAssessment(id: string, axis: Axis, asOf = profileAssessmentDate) {
