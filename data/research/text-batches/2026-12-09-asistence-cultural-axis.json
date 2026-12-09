@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-09",
+  "institutions": [
+    {
+      "name": "Asistence",
+      "id": "asistence",
+      "kind": "Poskytovatel sociálních služeb",
+      "description": "Pražská obecně prospěšná společnost poskytuje osobní asistenci a sociální rehabilitaci lidem s postižením a prosazuje systémové podmínky pro jejich samostatný život v běžném prostředí.",
+      "about": "https://www.asistence.org/",
+      "finding": "Asistence má schválené ekonomické i kulturní skóre +1. Ekonomické skóre vychází z požadavku zvýšit veřejný příspěvek pro lidi s nejtěžším postižením. Kulturní skóre vychází ze samostatného legislativního návrhu zavést individualizovaný příspěvek na péči a dostupné terénní služby tak, aby lidé s postižením měli reálnou volbu žít doma. Návrh rozšiřuje osobní volbu v jedné konkrétní oblasti, proto +1, nikoli +2. Obě skóre patří organizaci a použijí se jen při doloženém zastupování Asistence a relevanci konkrétní účasti; nejsou automaticky osobním skóre Erika Čipery. Asistence v aktuálním přehledu advokačních aktivit potvrzuje, že prosazování pátého individualizovaného stupně příspěvku pokračuje. Profil nemá logo s doloženým oprávněním k převzetí; odkaz na změnu loga sám o sobě licenci neposkytuje.",
+      "publication": "https://www.asistence.org/o-nas/advokacni-aktivity/",
+      "example": {
+        "date": "2026-11-25",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Příspěvek na péči pro lidi s nejtěžším postižením · Erik Čipera",
+        "url": "https://radiozurnal.rozhlas.cz/legalizace-svarcsystemu-prispevek-na-peci-o-nejvazneji-zdravotne-postizene-trump-9658904"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-04-09",
+          "document": "Erik Čipera za Asistenci v rozhovoru pro Deník",
+          "url": "https://www.helpnet.cz/monitoring-medii/postizeni-ziji-v-neustalem-strachu-zda-sezenou-peci-i-na-dalsi-mesic/",
+          "reason": "Schválené ekonomické skóre +1 platí od 9. dubna 2026. Asistence požaduje vyšší příspěvek z veřejných prostředků pro lidi s nejtěžším postižením žijící doma. Jde o cílené navýšení redistribuce v jedné dávce, nikoli o obecnou změnu celkových daní nebo výdajů, proto +1, ne +2. Skóre patří organizaci a použije se jen při doloženém zastupování Asistence a ekonomické relevanci konkrétní účasti."
+        },
+        {
+          "axis": "cultural",
+          "date": "2022-06-27",
+          "document": "Asistence · dopis ministrovi k novele zákona o sociálních službách",
+          "url": "https://www.asistence.org/poslali-jsme-dopis-ministrovi/",
+          "reason": "Schválené kulturní skóre +1 platí od 27. června 2022. Dopis podepsaný ředitelem Erikem Čiperou výslovně navrhuje změnu zákona: individualizovaný příspěvek na péči a celostátně dostupné terénní služby mají lidem s postižením dát reálnou možnost volby a svobodného života doma. Jde o rozšíření osobní volby v jedné konkrétní oblasti, proto +1. Návrh není širokou změnou základních práv napříč společností a závisí na veřejně financované službě, takže nestačí pro +2. Aktuální advokační přehled Asistence potvrzuje pokračování stejného cíle. Skóre patří organizaci, nikoli automaticky Eriku Čiperovi, a použije se jen při doloženém zastupování Asistence a kulturní relevanci konkrétní účasti."
+        }
+      ],
+      "logoRules": "https://www.asistence.org/asistence-ma-nove-logo/"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "asistence-cultural-independent-living-2022",
+      "subject": "asistence",
+      "organization": "Asistence",
+      "axis": "cultural",
+      "score": 1,
+      "since": "2022-06-27",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "8ee410f",
+      "reviewedAt": "2026-12-09",
+      "reason": "Asistence výslovně navrhla změnu zákona, která má lidem s postižením umožnit využívat pomoc podle skutečné potřeby a reálně si zvolit život doma namísto pobytové instituce. Jde o cílené rozšíření osobní volby v jedné oblasti, které podle metodiky odpovídá hodnotě +1.",
+      "counterevidence": "Individualizovaný příspěvek je současně veřejně financovaný ekonomický nástroj; kulturní skóre však nestojí na jeho výši, ale na výslovně formulované volbě domácího prostředí, svobodném životě a návrhu zákonné změny. Návrh se týká úzké oblasti podpory lidí s postižením a není širokou změnou základních práv napříč společností, proto nestačí pro +2. Aktuální advokační přehled organizace potvrzuje, že stejný cíl zůstává aktivní.",
+      "evidence": {
+        "author": "Erik Čipera, ředitel Asistence, o.p.s.",
+        "date": "2022-06-27",
+        "url": "https://www.asistence.org/poslali-jsme-dopis-ministrovi/",
+        "quote": "zavedení individualizovaného systému příspěvku na péči umožňujícího lidem s postižením využívat pomoc ve skutečně potřebném rozsahu",
+        "locator": "Dopis ministrovi k novele zákona o sociálních službách, návrhy pod úvodem „nemají šanci svobodně žít“"
+      },
+      "evidenceHash": "b1c66f6d0b004be9b5537d384b5f64e0cd117beb85e09f880dde76021850f476"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://radiozurnal.rozhlas.cz/legalizace-svarcsystemu-prispevek-na-peci-o-nejvazneji-zdravotne-postizene-trump-9658904",
+      "date": "2026-11-25",
+      "person": "Erik Čipera",
+      "capacity": "institution",
+      "organization": "Asistence",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "asistence-cultural-independent-living-2022",
+      "source": "https://radiozurnal.rozhlas.cz/legalizace-svarcsystemu-prispevek-na-peci-o-nejvazneji-zdravotne-postizene-trump-9658904",
+      "quote": "se v rozpočtu na příští rok nepočítá se zvýšením příspěvku na péči",
+      "reason": "ČRo uvádí Erika Čiperu jako ředitele Asistence v tématu příspěvku na péči. Asistence tento nástroj ve svém legislativním návrhu výslovně spojuje s reálnou volbou žít doma místo pobytové instituce, takže zastupovaná účast je na kulturní ose relevantní a používá schválené institucionální skóre +1.",
+      "author": "Vladimír Kroc, anotace vydání (ČRo)",
+      "reviewedAt": "2026-12-09",
+      "ruleVersion": "8ee410f",
+      "origin": "automated",
+      "revision": 2,
+      "scopeSource": "https://www.asistence.org/poslali-jsme-dopis-ministrovi/",
+      "previousRevision": 1,
+      "correctionSource": "https://www.asistence.org/poslali-jsme-dopis-ministrovi/",
+      "correctionReason": "Původní revize znala jen požadavek na vyšší příspěvek a kulturní posouzení ponechala otevřené. Nyní dohledaný dopis ředitele Asistence obsahuje výslovný návrh změny zákona a spojuje individualizovanou podporu s reálnou volbou žít doma, takže umožňuje dokončit kulturní posudek organizace a připojit jej k doloženému zastupování."
+    }
+  ]
+}
