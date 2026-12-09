@@ -35,13 +35,13 @@
   ],
   "images": {
     "cesky-hydrometeorologicky-ustav": {
-      "source": "https://commons.wikimedia.org/wiki/File:CHMI_logo_long.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:CHMI_logo.svg",
       "credit": "Český hydrometeorologický ústav / Wikimedia Commons; ochranná známka",
       "license": "Public domain",
       "alt": "Logo Českého hydrometeorologického ústavu",
       "image": "/profily/cesky-hydrometeorologicky-ustav.svg",
       "original": true,
-      "retrievalSource": "https://upload.wikimedia.org/wikipedia/commons/f/f9/CHMI_logo_long.svg"
+      "retrievalSource": "https://upload.wikimedia.org/wikipedia/commons/e/eb/CHMI_logo.svg"
     }
   },
   "assessments": [
