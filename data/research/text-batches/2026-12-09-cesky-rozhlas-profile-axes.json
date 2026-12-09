@@ -19,14 +19,14 @@
       "axisNotes": [
         {
           "axis": "economic",
-          "date": "2004-04-14",
+          "date": "2004-11-05",
           "document": "Kodex Českého rozhlasu, čl. 1.4 až 1.6",
           "url": "https://rada.rozhlas.cz/kodex-ceskeho-rozhlasu-7722382",
           "reason": "Dokončený ekonomický posudek je zveřejněn jako Nedostatek podkladů. Kodex ukládá instituci nezveřejňovat vlastní stanoviska k záležitostem veřejného zájmu a nezneužívat program k prosazování institucionálních zájmů. Výjimka pro zákonnou činnost a regulaci vysílání nedokládá obecný návrh na změnu celkové výše daní, veřejných výdajů nebo přerozdělování. Ani způsob financování veřejnoprávního média proto sám nestačí ke skóre −2 až +2 nebo k 0."
         },
         {
           "axis": "cultural",
-          "date": "2004-04-14",
+          "date": "2004-11-05",
           "document": "Kodex Českého rozhlasu, čl. 1.4 a 2.2",
           "url": "https://rada.rozhlas.cz/kodex-ceskeho-rozhlasu-7722382",
           "reason": "Dokončený kulturní posudek je zveřejněn jako Nedostatek podkladů. Povinnost neutrality a vytváření otevřeného prostoru pro rozmanité názory je pravidlem veřejné služby, nikoli kolektivním návrhem Českého rozhlasu rozšířit, zachovat nebo omezit zákonná osobní práva či soukromou volbu. Hodnotící soudy jednotlivých autorů Kodex výslovně odděluje od názoru instituce, takže podklad nestačí ani ke skóre 0."
@@ -41,7 +41,7 @@
       "organization": "Český rozhlas",
       "axis": "economic",
       "score": null,
-      "since": "2004-04-14",
+      "since": "2004-11-05",
       "until": null,
       "decision": "approved",
       "status": "insufficient",
@@ -55,12 +55,12 @@
       "counterevidence": "Komentáře a analýzy jednotlivých zaměstnanců či spolupracovníků mohou obsahovat ekonomické názory, ale Kodex je výslovně odděluje od stanoviska instituce. Bez doloženého kolektivního přijetí se na Český rozhlas nepřenášejí.",
       "evidence": {
         "author": "Rada Českého rozhlasu",
-        "date": "2004-04-14",
+        "date": "2004-11-05",
         "url": "https://rada.rozhlas.cz/kodex-ceskeho-rozhlasu-7722382",
         "quote": "Český rozhlas jako instituce se musí zdržet zveřejňování vlastních stanovisek k záležitostem veřejného zájmu.",
         "locator": "Kodex Českého rozhlasu, čl. 1.4"
       },
-      "evidenceHash": "19c12d91433c5109a94c6c7628ed39674f0c3774982dfd6ddf491b3807c03d65"
+      "evidenceHash": "2eedbf2939f55490c0f8faf4caf70eaa2ebac72e5f9af8b22e1df98db45e4560"
     },
     {
       "id": "cesky-rozhlas-cultural-insufficient-2026",
@@ -68,7 +68,7 @@
       "organization": "Český rozhlas",
       "axis": "cultural",
       "score": null,
-      "since": "2004-04-14",
+      "since": "2004-11-05",
       "until": null,
       "decision": "approved",
       "status": "insufficient",
@@ -82,12 +82,12 @@
       "counterevidence": "Závazek poskytovat otevřený prostor pro rozmanité názory může působit kulturně liberálně, jde však o povinnost veřejné služby, nikoli o konkrétní návrh právní změny. Osobní postoje komentátorů nejsou bez institucionálního přijetí skórem Českého rozhlasu.",
       "evidence": {
         "author": "Rada Českého rozhlasu",
-        "date": "2004-04-14",
+        "date": "2004-11-05",
         "url": "https://rada.rozhlas.cz/kodex-ceskeho-rozhlasu-7722382",
         "quote": "Toto ustanovení se nedotýká uveřejňování hodnotících soudů, které nereprezentují názor Českého rozhlasu jako instituce.",
         "locator": "Kodex Českého rozhlasu, čl. 1.4"
       },
-      "evidenceHash": "90b884d1bc4676039a6e321cde41c04ebd661a116e9647d32f9c4213a702d5b5"
+      "evidenceHash": "b55016d2fa6cd5175d2e427791cee421b97b1f57316ef800a45b749177bbb89c"
     }
   ],
   "guestProfilePatches": [
