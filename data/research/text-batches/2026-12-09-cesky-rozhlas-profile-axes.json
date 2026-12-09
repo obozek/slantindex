@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-09",
+  "institutions": [
+    {
+      "id": "cesky-rozhlas",
+      "name": "Český rozhlas",
+      "kind": "Veřejnoprávní médium",
+      "description": "Nezávislé veřejnoprávní médium zřízené zákonem č. 484/1991 Sb. Poskytuje veřejnou službu tvorbou a šířením rozhlasových programů, multimediálního obsahu a doplňkových služeb.",
+      "about": "https://informace.rozhlas.cz/o-rozhlase-7752675",
+      "publication": "https://rada.rozhlas.cz/kodex-ceskeho-rozhlasu-7722382",
+      "logoRules": "https://informace.rozhlas.cz/kontakt-pro-novinare-a-logotypy-ceskeho-rozhlasu-7753966",
+      "finding": "Na ekonomické i kulturní ose je pro Český rozhlas zveřejněn dokončený posudek Nedostatek podkladů. Kodex ukládá Českému rozhlasu jako instituci zdržet se vlastních stanovisek k otázkám veřejného zájmu s úzkou výjimkou pro jeho zákonnou činnost a regulaci vysílání. Zároveň výslovně rozlišuje hodnotící soudy v jednotlivých pořadech, které institucionální názor nereprezentují. Není proto doložen kolektivní návrh Českého rozhlasu změnit celkovou úroveň daní, veřejných výdajů či přerozdělování ani rozsah zákonných osobních práv. Oba stavy patří Českému rozhlasu, nikoli Lukáši Jelínkovi, Janě Klímové ani Petru Hartmanovi; pravidelná spolupráce nebo pracovní role sama nepřenáší skóre mezi osobou a institucí. Logo se nepřebírá: oficiální pravidla vyžadují finální schválení odpovědných pracovníků a takové schválení není doloženo. Nepřebírají se ani portréty z profesních profilů, protože jejich další publikační licence nebyla ověřena.",
+      "example": {
+        "date": "2026-11-30",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Regulované ceny energií a kritika ministra obrany",
+        "url": "https://radiozurnal.rozhlas.cz/prezident-pavel-kritizuje-ministra-obrany-regulovane-slozky-energii-podrazi-9659955"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2004-04-14",
+          "document": "Kodex Českého rozhlasu, čl. 1.4 až 1.6",
+          "url": "https://rada.rozhlas.cz/kodex-ceskeho-rozhlasu-7722382",
+          "reason": "Dokončený ekonomický posudek je zveřejněn jako Nedostatek podkladů. Kodex ukládá instituci nezveřejňovat vlastní stanoviska k záležitostem veřejného zájmu a nezneužívat program k prosazování institucionálních zájmů. Výjimka pro zákonnou činnost a regulaci vysílání nedokládá obecný návrh na změnu celkové výše daní, veřejných výdajů nebo přerozdělování. Ani způsob financování veřejnoprávního média proto sám nestačí ke skóre −2 až +2 nebo k 0."
+        },
+        {
+          "axis": "cultural",
+          "date": "2004-04-14",
+          "document": "Kodex Českého rozhlasu, čl. 1.4 a 2.2",
+          "url": "https://rada.rozhlas.cz/kodex-ceskeho-rozhlasu-7722382",
+          "reason": "Dokončený kulturní posudek je zveřejněn jako Nedostatek podkladů. Povinnost neutrality a vytváření otevřeného prostoru pro rozmanité názory je pravidlem veřejné služby, nikoli kolektivním návrhem Českého rozhlasu rozšířit, zachovat nebo omezit zákonná osobní práva či soukromou volbu. Hodnotící soudy jednotlivých autorů Kodex výslovně odděluje od názoru instituce, takže podklad nestačí ani ke skóre 0."
+        }
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "id": "cesky-rozhlas-economic-insufficient-2026",
+      "subject": "cesky-rozhlas",
+      "organization": "Český rozhlas",
+      "axis": "economic",
+      "score": null,
+      "since": "2004-04-14",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "83a18e6",
+      "reviewedAt": "2026-12-09",
+      "reason": "Kodex omezuje zveřejňování vlastních stanovisek Českého rozhlasu jako instituce a zakazuje prosazovat programem vlastní institucionální zájmy. Nedokládá kolektivní návrh na změnu celkové úrovně daní, veřejných výdajů nebo přerozdělování. Zákonné financování ani postoje k vlastní regulaci proto nelze převést na číselné ekonomické skóre ani na 0.",
+      "counterevidence": "Komentáře a analýzy jednotlivých zaměstnanců či spolupracovníků mohou obsahovat ekonomické názory, ale Kodex je výslovně odděluje od stanoviska instituce. Bez doloženého kolektivního přijetí se na Český rozhlas nepřenášejí.",
+      "evidence": {
+        "author": "Rada Českého rozhlasu",
+        "date": "2004-04-14",
+        "url": "https://rada.rozhlas.cz/kodex-ceskeho-rozhlasu-7722382",
+        "quote": "Český rozhlas jako instituce se musí zdržet zveřejňování vlastních stanovisek k záležitostem veřejného zájmu.",
+        "locator": "Kodex Českého rozhlasu, čl. 1.4"
+      },
+      "evidenceHash": "19c12d91433c5109a94c6c7628ed39674f0c3774982dfd6ddf491b3807c03d65"
+    },
+    {
+      "id": "cesky-rozhlas-cultural-insufficient-2026",
+      "subject": "cesky-rozhlas",
+      "organization": "Český rozhlas",
+      "axis": "cultural",
+      "score": null,
+      "since": "2004-04-14",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "83a18e6",
+      "reviewedAt": "2026-12-09",
+      "reason": "Kodex ukládá institucionální neutralitu a pluralitu programu, ale neobsahuje kolektivní návrh Českého rozhlasu na změnu zákonných osobních práv, povinností nebo pravidel soukromé volby. Hodnotící soudy v pořadech podle Kodexu názor instituce nereprezentují, takže nelze poctivě přidělit číselné kulturní skóre ani 0.",
+      "counterevidence": "Závazek poskytovat otevřený prostor pro rozmanité názory může působit kulturně liberálně, jde však o povinnost veřejné služby, nikoli o konkrétní návrh právní změny. Osobní postoje komentátorů nejsou bez institucionálního přijetí skórem Českého rozhlasu.",
+      "evidence": {
+        "author": "Rada Českého rozhlasu",
+        "date": "2004-04-14",
+        "url": "https://rada.rozhlas.cz/kodex-ceskeho-rozhlasu-7722382",
+        "quote": "Toto ustanovení se nedotýká uveřejňování hodnotících soudů, které nereprezentují názor Českého rozhlasu jako instituce.",
+        "locator": "Kodex Českého rozhlasu, čl. 1.4"
+      },
+      "evidenceHash": "90b884d1bc4676039a6e321cde41c04ebd661a116e9647d32f9c4213a702d5b5"
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "lukas-jelinek",
+      "description": "Politolog a pravidelný komentátor Českého rozhlasu Plus a Dvojky. Vystudoval politologii na Masarykově univerzitě, dříve pracoval jako konzultant premiéra Vladimíra Špidly a poradce Lubomíra Zaorálka; spolupráce s ČRo sama neznamená, že zastupuje jeho institucionální stanovisko."
+    },
+    {
+      "id": "jana-klimova",
+      "description": "Hlavní ekonomická analytička Českého rozhlasu, autorka pořadu Peníze a vliv na Plusu a komentátorka pořadu Jak to vidí... na Dvojce. Dříve působila v Zemských novinách, MF DNES, Respektu, Radiožurnálu a jako zástupkyně šéfredaktora Hospodářských novin."
+    },
+    {
+      "id": "petr-hartman",
+      "description": "Komentátor připravující příspěvky pro pořad Názory a argumenty Českého rozhlasu Plus. Dříve působil v redakcích Občanského fóra, Radiofóra a ve vnitropolitické redakci ČRo 6/RSE; vystudoval Vysokou školu ekonomickou v Praze."
+    }
+  ],
+  "profileSources": [
+    {
+      "subject": "lukas-jelinek",
+      "author": "Český rozhlas Dvojka",
+      "date": "2026-12-09",
+      "url": "https://dvojka.rozhlas.cz/lukas-jelinek-5957854",
+      "quote": "Pravidelně spolupracuje s Českým rozhlasem Plus a s Českým rozhlasem Dvojka.",
+      "locator": "Oficiální profesní profil, ověřeno 9. 12. 2026"
+    },
+    {
+      "subject": "jana-klimova",
+      "author": "Český rozhlas",
+      "date": "2026-12-09",
+      "url": "https://informace.rozhlas.cz/jana-klimova-5344713",
+      "quote": "Od listopadu je hlavní ekonomickou analytičkou Českého rozhlasu.",
+      "locator": "Oficiální profesní profil, ověřeno 9. 12. 2026"
+    },
+    {
+      "subject": "petr-hartman",
+      "author": "Český rozhlas",
+      "date": "2026-12-09",
+      "url": "https://informace.rozhlas.cz/petr-hartman-5003241",
+      "quote": "Připravuje komentáře pro pořad Názory a argumenty Českého rozhlasu Plus.",
+      "locator": "Oficiální profesní profil, ověřeno 9. 12. 2026"
+    }
+  ]
+}
