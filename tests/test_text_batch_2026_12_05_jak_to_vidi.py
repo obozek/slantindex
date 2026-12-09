@@ -31,15 +31,24 @@ class JakToVidiDecemberBatchTests(unittest.TestCase):
 
     def test_validated_reviews_preserve_owner_and_unscored_statuses(self):
         editions = json.loads((ROOT / "broadcasts/2026-12-02-jak-to-vidi.json").read_text())
+        batch = json.loads((ROOT / "text-batches/2026-12-05-jak-to-vidi.json").read_text())
         bundle = reviewed_window(ROOT, None, editions, [], None, True)
         statuses = {(item["person"], item["axis"]): item["status"] for item in bundle["decisions"]}
         self.assertEqual(statuses, {
             ("Milan Pospíšil", "economic"): "relevant",
-            ("Milan Pospíšil", "cultural"): "awaiting",
+            ("Milan Pospíšil", "cultural"): "relevant",
             ("Vít Hradil", "economic"): "awaiting",
             ("Vít Hradil", "cultural"): "excluded",
         })
-        review, = bundle["assessments"].values()
+        reviews = bundle["assessments"]
+        review = reviews["ceska-konference-rektoru-economic-insufficient-2026-08"]
         self.assertEqual((review["subject"], review["organization"], review["status"], review["score"]),
                          ("ceska-konference-rektoru", "Česká konference rektorů", "insufficient", None))
+        cultural = reviews["ceska-konference-rektoru-cultural-civic-participation-2026"]
+        self.assertEqual((cultural["subject"], cultural["organization"], cultural["status"], cultural["score"]),
+                         ("ceska-konference-rektoru", "Česká konference rektorů", "scored", 1))
+        milan, = [profile for profile in batch["guestProfiles"] if profile["id"] == "milan-pospisil"]
+        appearance, = milan["appearances"]
+        self.assertIn("Tato část je na kulturní ose relevantní", appearance["cultural"])
+        self.assertIn("nikoli Milanu Pospíšilovi osobně", appearance["cultural"])
         self.assertTrue(all(not item["slots"] and "premiereSlot" not in item for item in bundle["decisions"]))

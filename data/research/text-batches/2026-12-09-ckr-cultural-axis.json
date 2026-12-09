@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-09",
+  "institutions": [
+    {
+      "id": "ceska-konference-rektoru",
+      "name": "Česká konference rektorů",
+      "kind": "Reprezentace vysokých škol",
+      "description": "Orgán reprezentace českých vysokých škol složený z jejich rektorů. Ve veřejných stanoviscích se vyjadřuje k financování, legislativě, akademickým svobodám a podmínkám občanské účasti studujících.",
+      "about": "https://www.crc.muni.cz/",
+      "finding": "Česká konference rektorů má schválené kulturní skóre +1 a ekonomický posudek uzavřený jako nedostatek podkladů. Kulturní skóre vychází z doporučení Předsednictva ČKR, které uznává právo studentek a studentů zapojit se i nezapojit do pokojných občanských aktivit a doporučuje umožnit náhradní termín nebo formu výuky. Jde o konkrétní rozšíření praktické osobní volby v jedné oblasti, proto +1, nikoli +2. Ekonomický požadavek na vyšší financování vysokých škol neurčuje čistou změnu celkových daní, výdajů ani přerozdělování, proto zůstává bez čísla. Oba posudky patří ČKR, nikoli automaticky Milanu Pospíšilovi osobně, a použijí se jen při doloženém zastupování a relevanci konkrétní účasti. Oficiální materiály dokládají podobu a původ loga ČKR, nikoli oprávnění k jeho převzetí; profil proto logo nezobrazuje.",
+      "publication": "https://www.crc.muni.cz/dokumenty/usneseni/doporuceni-predsednictva-ckr-k-planovanym-obcanskym-aktivitam-studujicich-ve-dnech-3-a-10-listopadu-2026",
+      "example": {
+        "date": "2026-12-01",
+        "show": "Jak to vidí...",
+        "topic": "Financování veřejných vysokých škol, občanská angažovanost studentů a akademická svoboda",
+        "url": "https://www.mujrozhlas.cz/jak-vidi/rektor-vscht-milan-pospisil-vysoke-skoly-jsou-prioritou-jen-na-papire-kvuli-podfinancovani"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-08-04",
+          "document": "ČKR a RVŠ – tisková zpráva k rozpočtu veřejných VŠ 2027–2028",
+          "url": "https://www.crc.muni.cz/dokumenty/usneseni/tiskova-zprava-ckr-k-rozpoctu-verejnych-vs-2027-2028",
+          "reason": "Schválený ekonomický posudek zůstává ve stavu nedostatek podkladů. ČKR žádá vyšší financování veřejných vysokých škol, ale dokument neříká, zda má být zvýšení kryto vyššími celkovými příjmy, přesunem z jiné kapitoly nebo vyšším deficitem. Bez čistého směru celkových daní, výdajů či přerozdělování nelze podle metodiky přiřadit číslo."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-10-30",
+          "document": "Předsednictvo ČKR – doporučení k občanským aktivitám studujících",
+          "url": "https://www.crc.muni.cz/dokumenty/usneseni/doporuceni-predsednictva-ckr-k-planovanym-obcanskym-aktivitam-studujicich-ve-dnech-3-a-10-listopadu-2026",
+          "reason": "Schválené kulturní skóre +1 platí od 30. října 2026. Předsednictvo ČKR výslovně uznává právo studujících vyjádřit názor, zapojit se do pokojného protestu i nezapojit se a doporučuje praktickou úpravu studijních povinností, aby tuto volbu mohli uskutečnit. Jde o cílené rozšíření osobní volby a výkonu shromažďovacího práva v jedné oblasti, proto +1. Doporučení ponechává ostatní studijní povinnosti i kompetence vyučujících nedotčené a není širokým programem práv napříč několika oblastmi, takže nestačí pro +2. Skóre patří ČKR, nikoli automaticky Milanu Pospíšilovi osobně."
+        }
+      ],
+      "logoRules": "https://www.crc.muni.cz/dokumenty/vyrocni-zpravy/2022"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ceska-konference-rektoru-cultural-civic-participation-2026",
+      "subject": "ceska-konference-rektoru",
+      "organization": "Česká konference rektorů",
+      "axis": "cultural",
+      "score": 1,
+      "since": "2026-10-30",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "370d8a2",
+      "reviewedAt": "2026-12-09",
+      "reason": "Předsednictvo ČKR uznává právo studentek a studentů vyjádřit názor, účastnit se i neúčastnit pokojných občanských aktivit a doporučuje umožnit alternativní splnění výuky. Tím rozšiřuje praktickou osobní volbu a výkon shromažďovacího práva v jedné konkrétní oblasti, což podle metodiky odpovídá +1.",
+      "counterevidence": "Doporučení je omezené na dva konkrétní dny, výslovně zachovává ostatní studijní povinnosti a nezasahuje do kompetencí vyučujících. Nejde o širokou změnu rovných práv nebo osobní volby napříč několika oblastmi života, proto nestačí pro +2. Starší usnesení ČKR podporuje nezávislé financování veřejnoprávních médií, ale samo o sobě neurčuje širší skóre.",
+      "evidence": {
+        "author": "Předsednictvo České konference rektorů, podepsal Milan Pospíšil",
+        "date": "2026-10-30",
+        "url": "https://www.crc.muni.cz/dokumenty/usneseni/doporuceni-predsednictva-ckr-k-planovanym-obcanskym-aktivitam-studujicich-ve-dnech-3-a-10-listopadu-2026",
+        "quote": "Plně proto respektujeme právo studentek a studentů vyjadřovat své názory a aktivně se zapojovat do veřejného dění, stejně tak jako jejich právo se těchto aktivit neúčastnit.",
+        "locator": "Doporučení Předsednictva ČKR, odstavec o svobodné diskusi a shromažďovacím právu"
+      },
+      "evidenceHash": "7afac865b6029ef54b7ba50b0652462b99a0d136767bcb2fd67a2b601070586b"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://dvojka.rozhlas.cz/rektor-vscht-milan-pospisil-vysoke-skoly-jsou-prioritou-jen-na-papire-kvuli-9660201",
+      "date": "2026-12-01",
+      "person": "Milan Pospíšil",
+      "subject": "ceska-konference-rektoru",
+      "capacity": "institution",
+      "organization": "Česká konference rektorů",
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "ceska-konference-rektoru-cultural-civic-participation-2026",
+      "source": "https://dvojka.rozhlas.cz/rektor-vscht-milan-pospisil-vysoke-skoly-jsou-prioritou-jen-na-papire-kvuli-9660201",
+      "scopeSource": "https://www.mujrozhlas.cz/jak-vidi/rektor-vscht-milan-pospisil-vysoke-skoly-jsou-prioritou-jen-na-papire-kvuli-podfinancovani",
+      "quote": "Jak rektoři vnímají občanskou angažovanost studentů? A souvisí nezávislost veřejnoprávních médií s akademickou svobodou univerzit?",
+      "reason": "ČRo uvádí Milana Pospíšila jako předsedu ČKR a výslovně vymezuje část vydání občanskou angažovaností studentů, nezávislostí médií a akademickou svobodou. Tato část je na kulturní ose relevantní. V době účasti už platilo oficiální doporučení ČKR podporující právo studentů účastnit se i neúčastnit občanských aktivit, proto se použije institucionální skóre +1; nejde o Pospíšilovo osobní skóre.",
+      "author": "Věra Štechrová, krt (ČRo)",
+      "reviewedAt": "2026-12-09",
+      "ruleVersion": "370d8a2",
+      "origin": "automated",
+      "revision": 2,
+      "previousRevision": 1,
+      "correctionSource": "https://www.crc.muni.cz/dokumenty/usneseni/doporuceni-predsednictva-ckr-k-planovanym-obcanskym-aktivitam-studujicich-ve-dnech-3-a-10-listopadu-2026",
+      "correctionReason": "Původní revize ponechala kulturní relevanci otevřenou, protože stránka ČRo neobsahuje přepis Pospíšilovy odpovědi. Pro rozhodnutí o relevanci však stačí doložený rozsah příspěvku: anotace přímo uvádí občanskou angažovanost, nezávislost veřejnoprávních médií a akademickou svobodu. Nyní dohledané doporučení ČKR navíc poskytuje platný, číselně hodnotitelný institucionální postoj k tématu a umožňuje připojit skóre k doloženému zastupování."
+    }
+  ]
+}
