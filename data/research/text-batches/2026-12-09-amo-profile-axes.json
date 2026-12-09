@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-09",
+  "institutions": [
+    {
+      "id": "amo",
+      "name": "Asociace pro mezinárodní otázky (AMO)",
+      "kind": "Nevládní výzkumná a vzdělávací organizace",
+      "description": "Nevládní nezisková organizace zaměřená na výzkum a vzdělávání v mezinárodních vztazích. Zkoumá českou zahraniční, evropskou a bezpečnostní politiku, propojuje odbornou debatu s veřejností a uskutečňuje vzdělávací a rozvojové projekty.",
+      "about": "https://amo.cz/o-amo",
+      "publication": "https://amo.cz/en/file/8f46cf1c183fe1633555ae20efa32e11/14601/2024_AMO-Zprava-o-cinnosti-spolku-EN.pdf?dl=#page=5",
+      "logoRules": "https://amo.cz/en/about-amo/logo",
+      "finding": "Na ekonomické i kulturní ose je pro AMO zveřejněn dokončený posudek Nedostatek podkladů. Výroční zpráva popisuje výzkumné, vzdělávací a advokační poslání organizace, ale neobsahuje kolektivní návrh na změnu celkové výše daní, veřejných výdajů nebo přerozdělování. Podpora svobody, demokracie, občanské společnosti a genderově inkluzivní mezinárodní politiky jsou obecné institucionální hodnoty; bez konkrétního návrhu měnícího osobní práva nebo pravidla volby nestačí k číselnému kulturnímu skóre. Oba stavy patří AMO, nikoli automaticky Pavlu Havlíčkovi, Petru Boháčkovi, Vendule Kazlauskas ani jednotlivým autorům publikací. Oficiální stránka nabízí loga ke stažení, ale neuvádí licenci ani podmínky dalšího zveřejnění; profil proto logo nepřebírá.",
+      "example": {
+        "date": "2026-12-01",
+        "show": "Hlavní zprávy – rozhovory a komentáře",
+        "topic": "Dopady uzavření estonsko-ruských hraničních přechodů",
+        "url": "https://radiozurnal.rozhlas.cz/konec-mlsny-v-cela-uohs-novela-stavebniho-zakona-u-ustavniho-soudu-uzavreni-9660279"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2025-06-16",
+          "document": "AMO · Annual Report 2024, What is our mission?, s. 5–6",
+          "url": "https://amo.cz/en/file/8f46cf1c183fe1633555ae20efa32e11/14601/2024_AMO-Zprava-o-cinnosti-spolku-EN.pdf?dl=#page=5",
+          "reason": "Dokončený ekonomický posudek je zveřejněn jako Nedostatek podkladů. Výroční zpráva vymezuje výzkum, vzdělávání, zahraniční politiku, rozvojovou spolupráci a transparentní vícezdrojové financování samotné organizace. Neuvádí však kolektivní návrh AMO zvýšit, snížit ani zachovat celkovou úroveň daní, veřejných výdajů nebo přerozdělování. Z provozního financování spolku ani z jednotlivých analytických textů nelze odvozovat institucionální skóre −2 až +2 nebo 0."
+        },
+        {
+          "axis": "cultural",
+          "date": "2025-06-16",
+          "document": "AMO · Annual Report 2024, What is our mission?, s. 5–6",
+          "url": "https://amo.cz/en/file/8f46cf1c183fe1633555ae20efa32e11/14601/2024_AMO-Zprava-o-cinnosti-spolku-EN.pdf?dl=#page=5",
+          "reason": "Dokončený kulturní posudek je zveřejněn jako Nedostatek podkladů. AMO se hlásí ke svobodě, demokracii, občanské společnosti a genderově inkluzivní tvorbě mezinárodní politiky. Jde o obecné hodnoty a popis činnosti, nikoli o konkrétní kolektivní návrh rozšířit, zachovat nebo omezit osobní práva či pravidla volby. Podklad proto nestačí ani ke skóre 0."
+        }
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "id": "amo-economic-insufficient-2025",
+      "subject": "amo",
+      "organization": "Asociace pro mezinárodní otázky (AMO)",
+      "axis": "economic",
+      "score": null,
+      "since": "2025-01-01",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "b82093a",
+      "reviewedAt": "2026-12-09",
+      "reason": "Oficiální výroční zpráva popisuje AMO jako výzkumnou a vzdělávací organizaci pro mezinárodní vztahy. Nedokládá kolektivní návrh organizace na změnu celkové výše daní, veřejných výdajů nebo přerozdělování. Proto nelze poctivě přidělit číselné ekonomické skóre ani 0.",
+      "counterevidence": "AMO uvádí udržitelnost jako jednu ze svých hodnot a vícezdrojové financování jako provozní zásadu. Ani jedno neurčuje směr veřejné fiskální politiky. Názory jednotlivých analytiků nebo autorů publikací se bez výslovného institucionálního přijetí nepřevádějí na AMO.",
+      "evidence": {
+        "author": "Asociace pro mezinárodní otázky (AMO)",
+        "date": "2025-06-16",
+        "url": "https://amo.cz/en/file/8f46cf1c183fe1633555ae20efa32e11/14601/2024_AMO-Zprava-o-cinnosti-spolku-EN.pdf?dl=#page=5",
+        "quote": "AMO is a non-governmental, non-profit organization dedicated to research and education in the field of international relations.",
+        "locator": "Annual Report 2024, What is our mission?, s. 5"
+      },
+      "evidenceHash": "c413c46ac54efda431ed31a8f71e0d55f7eb55fab09a79a5ef6414ad8fe36e8c"
+    },
+    {
+      "id": "amo-cultural-insufficient-2025",
+      "subject": "amo",
+      "organization": "Asociace pro mezinárodní otázky (AMO)",
+      "axis": "cultural",
+      "score": null,
+      "since": "2025-01-01",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "b82093a",
+      "reviewedAt": "2026-12-09",
+      "reason": "AMO se v oficiální výroční zprávě hlásí ke svobodě, demokracii, občanské společnosti a genderově inkluzivní mezinárodní politice. Zdroje však neobsahují konkrétní kolektivní návrh měnící osobní práva nebo pravidla soukromé volby. Obecná hodnotová orientace nestačí k číselnému skóre ani k 0.",
+      "counterevidence": "Podpora genderově inkluzivní tvorby mezinárodní politiky a občanské společnosti směřuje k otevřenosti. Bez konkrétní změny práv, jejího rozsahu a institucionálního přijetí ji ale metodika neumožňuje převést na +1 nebo +2.",
+      "evidence": {
+        "author": "Asociace pro mezinárodní otázky (AMO)",
+        "date": "2025-06-16",
+        "url": "https://amo.cz/en/file/8f46cf1c183fe1633555ae20efa32e11/14601/2024_AMO-Zprava-o-cinnosti-spolku-EN.pdf?dl=#page=5",
+        "quote": "AMO contributes to gender-inclusive international policy making and discussion on it.",
+        "locator": "Annual Report 2024, What is our mission?, s. 5"
+      },
+      "evidenceHash": "da2363e0d8d9c424759d9c7698c53949f2b319ae16dc97fe36ed1ba4afc72a21"
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "pavel-havlicek",
+      "description": "Analytik AMO zaměřený na východní Evropu, zejména Ukrajinu, Rusko a Východní partnerství. Zabývá se také bezpečností, dezinformacemi, strategickou komunikací, demokratizací a podporou občanské společnosti; s AMO spolupracuje od května 2016."
+    },
+    {
+      "id": "petr-bohacek",
+      "description": "Analytik AMO zaměřený na transatlantické vztahy, kosmické aktivity a politiku Spojených států. Působí také jako specialista na kosmické technologie v Centru HiLASE Fyzikálního ústavu Akademie věd ČR."
+    },
+    {
+      "id": "vendula-kazlauskas",
+      "description": "Analytička AMO a od září 2025 členka správní rady organizace. Věnuje se české zahraniční politice vůči Evropské unii, evropské a klimatické politice a oblasti Pobaltí."
+    }
+  ],
+  "profileSources": [
+    {
+      "subject": "pavel-havlicek",
+      "author": "Asociace pro mezinárodní otázky (AMO)",
+      "date": "2026-12-09",
+      "url": "https://amo.cz/lide/pavel-havlicek",
+      "quote": "Pavel Havlíček je analytikem AMO se zaměřením na východní Evropu, zejména Ukrajinu, Rusko a Východní partnerství.",
+      "locator": "Oficiální profesní profil, oddíl Profil"
+    },
+    {
+      "subject": "petr-bohacek",
+      "author": "Asociace pro mezinárodní otázky (AMO)",
+      "date": "2026-12-09",
+      "url": "https://amo.cz/lide/petr-bohacek",
+      "quote": "Petr Boháček je analytikem AMO se zaměřením na transatlantické vztahy, kosmické aktivity či politiku Spojených států.",
+      "locator": "Oficiální profesní profil, oddíl Profil"
+    },
+    {
+      "subject": "vendula-kazlauskas",
+      "author": "Asociace pro mezinárodní otázky (AMO)",
+      "date": "2025-09-01",
+      "url": "https://amo.cz/o-amo/spravni-rada",
+      "quote": "Současná správní rada AMO byla zvolena na členské schůzi v září 2025.",
+      "locator": "Oficiální seznam správní rady a profesní role Venduly Kazlauskas"
+    }
+  ]
+}
