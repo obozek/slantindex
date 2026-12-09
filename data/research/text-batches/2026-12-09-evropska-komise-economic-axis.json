@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-09",
+  "institutions": [
+    {
+      "id": "evropska-komise",
+      "name": "Evropská komise",
+      "kind": "Orgán Evropské unie",
+      "description": "Výkonný orgán Evropské unie. Předkládá legislativní a rozpočtové návrhy, spravuje unijní politiky a dohlíží na uplatňování práva EU.",
+      "about": "https://commission.europa.eu/about/organisation_en",
+      "publication": "https://commission.europa.eu/news-and-media/news/eu-budget-2028-2034-stronger-europe-2025-07-16_en",
+      "logoRules": "https://commission.europa.eu/legal-notice_cs",
+      "finding": "Evropská komise má schválené ekonomické skóre +1 a kulturní skóre +1. Ekonomický posudek patří návrhu Komise na rozpočet EU pro roky 2028–2034: po odečtení splátek NextGenerationEU zvyšuje strop z 1,13 % na 1,15 % HND a zavádí pět nových vlastních zdrojů. Jde o omezené zvýšení celkového přerozdělování, proto +1, nikoli +2; ve stálých cenách je návrh proti součtu nynějšího rámce a grantů NextGenerationEU o 5 % nižší. Kulturní +1 vychází z právních záruk redakční nezávislosti v Evropském aktu o svobodě médií. Obě skóre patří Komisi a lze je přenést jen na vystoupení, v němž ji host doloženě zastupuje a příslušná osa je relevantní. Síkelova osobní kritika škrtů v jedné kapitole proto ekonomické skóre Komise nepřebírá. Oficiální vizuální identita a logo Komise jsou chráněné prvky mimo obecnou licenci k opakovanému použití; profil je proto bez převzatého loga.",
+      "example": {
+        "date": "2026-12-07",
+        "show": "Bruselské chlebíčky",
+        "topic": "Postavení Česka v EU, svoboda médií a rozvojový rozpočet",
+        "url": "https://www.irozhlas.cz/zpravy-svet/sikela-povest-ceska-v-bruselu-se-meni-me-vztahy-s-babisem-prerostly-v-animozitu_2612070715_ako"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2025-07-16",
+          "document": "Evropská komise – návrh rozpočtu EU 2028–2034; kontrolní srovnání EÚD 03/2026",
+          "url": "https://commission.europa.eu/news-and-media/news/eu-budget-2028-2034-stronger-europe-2025-07-16_en",
+          "reason": "Schválené ekonomické skóre +1 platí od 16. července 2025. Komise navrhla rámec téměř 2 bilionů eur a pět nových vlastních zdrojů. Evropský účetní dvůr po odečtení splátek NextGenerationEU vyčíslil růst stropu z 1,13 % na 1,15 % HND, což dokládá omezené zvýšení celkového přerozdělování. Proti součtu nynějšího rámce a grantů NextGenerationEU je však financování ve stálých cenách o 5 % nižší; to vylučuje +2. Jde o návrh Komise, ne o schválený rozpočet ani automaticky o osobní skóre jejích zaměstnanců a komisařů. Kontrolní zdroj: https://www.eca.europa.eu/ECAPublications/OP-2026-03/OP-2026-03_EN.pdf#page=6"
+        },
+        {
+          "axis": "cultural",
+          "date": "2025-08-08",
+          "document": "Evropský akt o svobodě médií, články 3–5",
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/1083/oj/eng",
+          "reason": "Schválené kulturní skóre +1 vychází z veřejně obhajovaných záruk redakční nezávislosti, plurality a autonomie veřejnoprávních médií. Jde o rozšíření ochrany konkrétních práv v jedné oblasti, ne o široký program práv napříč společností, proto +1. Skóre patří Evropské komisi."
+        }
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "id": "evropska-komise-economic-mff-2028-2034",
+      "subject": "evropska-komise",
+      "organization": "Evropská komise",
+      "axis": "economic",
+      "score": 1,
+      "since": "2025-07-16",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "babe9d7",
+      "reviewedAt": "2026-12-09",
+      "reason": "Komise navrhla pro roky 2028–2034 celkový rámec téměř 2 bilionů eur a pět nových vlastních zdrojů. Po odečtení splátek NextGenerationEU roste strop z 1,13 % na 1,15 % HND. Jde o doložené, ale omezené zvýšení celkových příjmů a přerozdělování, které podle metodiky odpovídá +1.",
+      "counterevidence": "Evropský účetní dvůr uvádí, že proti součtu rámce 2021–2027 a grantů NextGenerationEU návrh ve stálých cenách financování o 5 % snižuje; nominální nárůst proto nelze číst jako jednoznačně podstatné rozšíření. Návrh navíc teprve projednávají Rada a Evropský parlament. Tyto okolnosti vylučují +2, ale nemění institucionální směr návrhu k mírnému růstu podílu na HND a k novým vlastním zdrojům.",
+      "evidence": {
+        "author": "Evropská komise, Generální ředitelství pro komunikaci",
+        "date": "2025-07-16",
+        "url": "https://commission.europa.eu/news-and-media/news/eu-budget-2028-2034-stronger-europe-2025-07-16_en",
+        "quote": "Almost €2 trillion, or 1.26% of the average EU's gross national income between 2028 and 2034",
+        "locator": "Zpráva „EU budget 2028–2034 for a stronger Europe“, úvodní odstavec a bod o nových vlastních zdrojích"
+      },
+      "evidenceHash": "e3302a96ec5430e65a827563744bc1defb7e68844e2e953714c644ae2a080102"
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "jan-dusik",
+      "description": "Právník a klimatický diplomat, od září 2024 zástupce generálního ředitele Generálního ředitelství Evropské komise pro oblast klimatu. Dříve byl českým ministrem životního prostředí, vládním zmocněncem pro mezinárodní klimatická jednání a regionálním ředitelem Programu OSN pro životní prostředí v Evropě."
+    }
+  ],
+  "profileSources": [
+    {
+      "subject": "jan-dusik",
+      "author": "Evropská komise",
+      "date": "2024-09-01",
+      "url": "https://commission.europa.eu/persons/jan-dusik_en",
+      "quote": "Since 1 September 2024: Deputy Director-General, DG Climate Action (CLIMA)",
+      "locator": "Oficiální profil a životopis Jana Dusíka"
+    }
+  ]
+}
