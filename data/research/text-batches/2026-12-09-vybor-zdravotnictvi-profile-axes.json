@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-09",
+  "institutions": [
+    {
+      "id": "vybor-pro-zdravotnictvi-poslanecke-snemovny",
+      "name": "Výbor pro zdravotnictví Poslanecké sněmovny",
+      "kind": "Výbor Poslanecké sněmovny",
+      "description": "Výbor pro zdravotnictví je orgán Poslanecké sněmovny, který mezi prvním a druhým čtením projednává zejména návrhy zákonů o zdravotní péči, léčivech, veřejném zdravotním pojištění, financování zdravotnických zařízení a prevenci. SlantIndex odděluje formální usnesení výboru od postojů jeho jednotlivých členů a jejich politických stran.",
+      "about": "https://www.psp.cz/sqw/hp.sqw?k=3200&o=10",
+      "finding": "Ekonomické skóre +1 patří Výboru pro zdravotnictví a platí od zveřejnění usnesení č. 50 dne 4. září 2026. Výbor doporučil schválit vládní návrh, který jednorázově zvyšoval platbu státu za státní pojištěnce a příjmy veřejného zdravotního pojištění přibližně o 21 miliard Kč. Jde o omezené zvýšení veřejných výdajů a přerozdělování v jednom systému, nikoli o široký návrh změny celkových daní, proto +1, ne +2. Kulturní posudek je zveřejněn jako nedostatečný: prověřené oficiální vymezení působnosti a usnesení č. 50 nedokládají společné stanovisko výboru ke změně osobních práv nebo závazných společenských pravidel. Skóre ani nedostatek podkladů se automaticky nepřenášejí na Jiřího Maška, Zdenku Němečkovou Crkvenjaš, Václava Pláteníka, Jana Sílu ani jejich strany. Vydání Kulatého stolu z 2. listopadu 2026 uvádí hosty podle stran a nedokládá mandát mluvit za výbor; posudek výboru se proto na jejich účast nepoužije. Výbor nemá samostatné logo s doloženým oprávněním k převzetí; profil proto záměrně nezobrazuje znak Poslanecké sněmovny jako logo výboru.",
+      "publication": "https://www.psp.cz/sqw/text/tiskt.sqw?ct=235&ct1=1&o=10",
+      "example": {
+        "date": "2026-11-02",
+        "show": "Kulatý stůl",
+        "topic": "Úhradová vyhláška, regionální nemocnice a platby za státní pojištěnce",
+        "url": "https://radiozurnal.rozhlas.cz/kulaty-stul-je-uhradova-vyhlaska-nastavena-realisticky-a-ma-se-zdravotni-pece-9654091"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-09-04",
+          "document": "Výbor pro zdravotnictví · usnesení č. 50 ke sněmovnímu tisku 235/0",
+          "url": "https://www.psp.cz/sqw/text/tiskt.sqw?ct=235&ct1=1&o=10",
+          "reason": "Schválené ekonomické skóre +1 platí od 4. září 2026, kdy bylo usnesení č. 50 zveřejněno jako sněmovní tisk 235/1. Výbor doporučil Sněmovně souhlasit s návrhem, který zvyšoval vyměřovací základ pro platbu státu za státní pojištěnce z 16 206 na 18 362 Kč a výdaje státního rozpočtu i příjmy systému veřejného zdravotního pojištění přibližně o 21 miliard Kč. Jde o doložené, ale omezené zvýšení veřejných výdajů a přerozdělování v jediném systému, proto +1. Podklad neurčuje zdroj dodatečných příjmů ani obecnou změnu celkových daní a současně počítá s provozními úsporami zdravotních pojišťoven, takže nestačí pro +2. Skóre patří formálnímu usnesení výboru; nepřenáší se na jednotlivé členy a použije se jen při doloženém zastupování výboru a ekonomické relevanci konkrétní účasti."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-09-04",
+          "document": "Poslanecká sněmovna · působnost Výboru pro zdravotnictví a usnesení č. 50",
+          "url": "https://www.psp.cz/sqw/hp.sqw?k=3200&o=10",
+          "reason": "Schválený kulturní posudek je nedostatečný. Oficiální popis působnosti výboru vyjmenovává zdravotní péči, léčiva, zdravotní pojištění, financování zařízení a prevenci. Prověřené usnesení č. 50 řeší výhradně pojistné a financování. Tyto podklady nedokládají společný návrh výboru rozšířit nebo omezit osobní právo, osobní volbu či závazné společenské pravidlo; nulu ani jiné číselné skóre proto nelze přidělit. Samotné pořádání seminářů pod záštitou výboru není schváleným stanoviskem výboru. Závěr patří výboru a nepřenáší se na jeho členy ani jejich strany."
+        }
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "id": "vybor-pro-zdravotnictvi-poslanecke-snemovny-economic-2026-09",
+      "subject": "vybor-pro-zdravotnictvi-poslanecke-snemovny",
+      "organization": "Výbor pro zdravotnictví Poslanecké sněmovny",
+      "axis": "economic",
+      "score": 1,
+      "since": "2026-09-04",
+      "until": null,
+      "decision": "approved",
+      "status": "scored",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "36de244",
+      "reviewedAt": "2026-12-09",
+      "reason": "Výbor usnesením č. 50 doporučil Sněmovně souhlasit s návrhem, který zvyšoval platbu státu za státní pojištěnce a příjmy veřejného zdravotního pojištění přibližně o 21 miliard Kč. Jde o omezené zvýšení veřejných výdajů a přerozdělování v jednom systému, které odpovídá hodnotě +1.",
+      "counterevidence": "Vládní návrh současně uváděl plánované provozní úspory zdravotních pojišťoven přibližně 3 miliardy Kč a šlo o dočasnou stabilizaci jediného systému. Usnesení neurčuje zdroj dodatečných příjmů ani obecné zvýšení celkových daní či široké přerozdělování, proto podklad nestačí pro +2. Pozdější pozměňovací návrh na nižší zvýšení výbor při přijetí usnesení č. 50 neprojednával.",
+      "evidence": {
+        "author": "Kamal Farhan, zastupující zpravodaj Výboru pro zdravotnictví",
+        "date": "2026-09-23",
+        "locator": "Stenozáznam 31. schůze Poslanecké sněmovny, druhé čtení tisku 235, odstavec po popisu usnesení č. 50",
+        "quote": "Výbor doporučuje Poslanecké sněmovně vyslovit s vládním návrhem zákona souhlas.",
+        "url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/s031114.htm"
+      },
+      "evidenceHash": "5aed6ec99572672bda63fb6849d4ae9daf6bb9c392ad64b5a75be7afb7e8ee89"
+    },
+    {
+      "id": "vybor-pro-zdravotnictvi-poslanecke-snemovny-cultural-insufficient-2026-09",
+      "subject": "vybor-pro-zdravotnictvi-poslanecke-snemovny",
+      "organization": "Výbor pro zdravotnictví Poslanecké sněmovny",
+      "axis": "cultural",
+      "score": null,
+      "since": "2026-09-04",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "36de244",
+      "reviewedAt": "2026-12-09",
+      "reason": "Oficiální vymezení působnosti výboru a prověřené usnesení č. 50 dokládají práci se zdravotnickými zákony a financováním, nikoli společný návrh změnit osobní právo, osobní volbu nebo závazné společenské pravidlo. Bez takového podkladu nelze kulturní skóre přidělit.",
+      "counterevidence": "Výbor a jeho členové se věnují také tématům práv pacientů a zaštiťují odborné akce. Samotná oblast činnosti, záštita nebo stanovisko jednotlivého člena však podle metodiky není formálním postojem výboru a nemůže založit kulturní skóre.",
+      "evidence": {
+        "author": "Poslanecká sněmovna Parlamentu České republiky",
+        "date": "2026-12-09",
+        "locator": "Oficiální profil Výboru pro zdravotnictví, oddíl O výboru",
+        "quote": "Výbor projednává zákony týkající se zejména problematiky zdravotní péče, léčiv, zdravotního pojištění a financování zdravotnických zařízení, prevence atd.",
+        "url": "https://www.psp.cz/sqw/hp.sqw?k=3200&o=10"
+      },
+      "evidenceHash": "19985c7af421694da98d6b24d4c38de5327abcc144bf7f03096f20ec95abf028"
+    }
+  ]
+}
