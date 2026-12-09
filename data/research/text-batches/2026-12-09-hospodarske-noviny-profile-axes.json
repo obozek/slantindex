@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-09",
+  "institutions": [
+    {
+      "id": "hospodarske-noviny",
+      "name": "Hospodářské noviny",
+      "kind": "Deník",
+      "description": "Český celostátní deník vydavatelství Economia. Vedle všeobecného zpravodajství klade důraz na analýzy a komentáře, ekonomiku, podnikání, finanční trhy a servis pro podnikatele.",
+      "about": "https://www.economia.cz/tistene/",
+      "publication": "https://www.economia.cz/kodexy/",
+      "logoRules": "https://www.economia.cz/loga-produktu-ke-stazeni/",
+      "finding": "Na ekonomické i kulturní ose je pro Hospodářské noviny zveřejněn dokončený posudek Nedostatek podkladů. Etický kodex Economia dokládá podporu demokracie a tržní společnosti založené na svobodné konkurenci a odmítnutí názorů směřujících k diskriminaci či potlačování lidských práv. Jde o redakční hodnoty a pravidla práce, nikoli o konkrétní návrh redakce změnit celkovou výši daní, veřejných výdajů, přerozdělování nebo rozsah zákonných osobních práv. Oba stavy patří Hospodářským novinám, nikoli automaticky Martinu Ehlovi, Michaele Ryšavé ani Ondřeji Houskovi. Jejich doložené vazby jsou pracoviště a profesní role; texty ČRo je neuvádějí jako zástupce kolektivního stanoviska redakce. Profil zachovává dříve doložené logo z Wikimedia Commons s licencí Public domain. Portréty na autorských stránkách se nepřebírají, protože právo k jejich dalšímu zveřejnění nebylo doloženo.",
+      "example": {
+        "date": "2026-12-03",
+        "show": "Ranní Plus",
+        "topic": "Polské obranné výdaje a státní vlastnictví v obranném průmyslu",
+        "url": "https://plus.rozhlas.cz/v-polsku-drzi-stat-90-procent-obranneho-prumyslu-cechy-nepovazuji-za-silne-9660699"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-01-16",
+          "document": "Economia · Etický kodex pro redakce titulů Economia, oddíl Nezávislost",
+          "url": "https://www.economia.cz/kodexy/",
+          "reason": "Dokončený ekonomický posudek je zveřejněn jako Nedostatek podkladů. Kodex uvádí podporu tržní společnosti založené na svobodné konkurenci a oficiální popis HN zdůrazňuje ekonomické a podnikatelské zpravodajství. Ani jeden zdroj ale neobsahuje kolektivní návrh Hospodářských novin zvýšit, snížit nebo zachovat celkovou úroveň daní, veřejných výdajů či přerozdělování. Redakční zaměření ani obecná podpora trhu proto nestačí ke skóre −2 až +2 ani k 0."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-01-16",
+          "document": "Economia · Etický kodex pro redakce titulů Economia, oddíly Nezávislost a Ochrana soukromí",
+          "url": "https://www.economia.cz/kodexy/",
+          "reason": "Dokončený kulturní posudek je zveřejněn jako Nedostatek podkladů. Kodex odmítá poskytovat prostor názorům směřujícím k diskriminaci či potlačování lidských práv a stanoví pravidla ochrany soukromí. To jsou redakční hodnoty a profesní povinnosti, nikoli konkrétní kolektivní návrh rozšířit, zachovat nebo omezit zákonná osobní práva či pravidla soukromé volby. Podklad proto nestačí ani ke skóre 0."
+        }
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "id": "hospodarske-noviny-economic-insufficient-2026",
+      "subject": "hospodarske-noviny",
+      "organization": "Hospodářské noviny",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-01-16",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "83a18e6",
+      "reviewedAt": "2026-12-09",
+      "reason": "Kodex Economia dokládá, že tituly vydavatelství podporují tržní společnost založenou na svobodné konkurenci. Neuvádí však kolektivní návrh Hospodářských novin na změnu celkové výše daní, veřejných výdajů nebo přerozdělování. Proto nelze poctivě přidělit číselné ekonomické skóre ani 0.",
+      "counterevidence": "Ekonomické a podnikatelské zaměření deníku ani obecná podpora trhu neurčují směr a rozsah fiskální politiky. Názory jednotlivých komentátorů nebo hostů se bez výslovného institucionálního přijetí nepřevádějí na redakci.",
+      "evidence": {
+        "author": "Představenstvo Economia, a.s.",
+        "date": "2026-01-16",
+        "url": "https://www.economia.cz/kodexy/",
+        "quote": "Tituly Economia podporují demokracii a tržní společnost založenou na svobodné konkurenci.",
+        "locator": "Etický kodex pro redakce titulů Economia, oddíl Nezávislost"
+      },
+      "evidenceHash": "b256f1f5e2df8195a37d455045f5beb4addf27b2cc8187687289bc6d6a0a1d72"
+    },
+    {
+      "id": "hospodarske-noviny-cultural-insufficient-2026",
+      "subject": "hospodarske-noviny",
+      "organization": "Hospodářské noviny",
+      "axis": "cultural",
+      "score": null,
+      "since": "2026-01-16",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "83a18e6",
+      "reviewedAt": "2026-12-09",
+      "reason": "Kodex Economia odmítá obsah směřující k diskriminaci či potlačování lidských práv a upravuje ochranu soukromí. Neobsahuje ale konkrétní kolektivní návrh Hospodářských novin na změnu zákonných osobních práv nebo pravidel soukromé volby. Redakční hodnoty a profesní povinnosti proto nestačí k číselnému kulturnímu skóre ani k 0.",
+      "counterevidence": "Odmítnutí diskriminace a ochrana soukromí ukazují hodnotovou orientaci redakční práce. Bez konkrétní navrhované právní změny, jejího rozsahu a kolektivního přijetí je metodika neumožňuje převést na +1 nebo +2.",
+      "evidence": {
+        "author": "Představenstvo Economia, a.s.",
+        "date": "2026-01-16",
+        "url": "https://www.economia.cz/kodexy/",
+        "quote": "Tituly Economia odmítají poskytovat prostor extremistickým názorům, které směřují k diskriminaci či potlačování lidských práv.",
+        "locator": "Etický kodex pro redakce titulů Economia, oddíl Nezávislost"
+      },
+      "evidenceHash": "7467ce5320101797d1340ad1b8285db263a3b8d0b95ff13a14bd31bbcff51d57"
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "martin-ehl",
+      "description": "Hlavní analytik Hospodářských novin, kde působí dvě desetiletí a dvanáct let vedl zahraniční oddělení. Zaměřuje se na střední Evropu, globalizaci, ekonomiku, byznys, zahraniční a obrannou politiku; je absolventem politologie na Masarykově univerzitě."
+    },
+    {
+      "id": "michaela-rysava",
+      "description": "Zástupkyně šéfredaktora a vedoucí domácího oddělení Hospodářských novin. V doloženém vydání Vinohradské 12 vystoupila jako novinářka k pravidlům a nákladům školního stravování, nikoli jako zástupkyně kolektivního stanoviska redakce."
+    },
+    {
+      "id": "ondrej-houska",
+      "description": "Redaktor Hospodářských novin zaměřený na Evropskou unii a českou evropskou politiku. Pět let působil jako bruselský zpravodaj, vystudoval historii a je spoluautorem podcastu Bruselský diktát."
+    }
+  ],
+  "profileSources": [
+    {
+      "subject": "martin-ehl",
+      "author": "Hospodářské noviny",
+      "date": "2026-12-09",
+      "url": "https://hn.cz/autori/martin-ehl-15436080",
+      "quote": "Martin Ehl je hlavním analytikem Hospodářských novin, kde působí již 20 let.",
+      "locator": "Oficiální autorský profil, ověřeno 9. 12. 2026"
+    },
+    {
+      "subject": "michaela-rysava",
+      "author": "Hospodářské noviny",
+      "date": "2026-12-09",
+      "url": "https://hn.cz/autori/michaela-rysava-19617760",
+      "quote": "Michaela Ryšavá je zástupkyní šéfredaktora a vedoucí domácího oddělení Hospodářských novin.",
+      "locator": "Oficiální autorský profil, ověřeno 9. 12. 2026"
+    },
+    {
+      "subject": "ondrej-houska",
+      "author": "Hospodářské noviny",
+      "date": "2026-12-09",
+      "url": "https://hn.cz/autori/ondrej-houska-16216160",
+      "quote": "Ondřej Houska je redaktorem Hospodářských novin, kde se zaměřuje na Evropskou unii a českou evropskou politiku.",
+      "locator": "Oficiální autorský profil, ověřeno 9. 12. 2026"
+    }
+  ]
+}
