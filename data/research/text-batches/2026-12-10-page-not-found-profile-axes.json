@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-10",
+  "institutions": [
+    {
+      "id": "page-not-found",
+      "name": "Page Not Found",
+      "kind": "České digitální médium",
+      "description": "České digitální médium vydávané společností Firma na nápady s.r.o. Publikuje původní reportáže, investigace a multimediální obsah a část provozu financuje čtenářským Klubem 404. Vydavatelství rovným dílem vlastní Apolena Rychlíková a Jakub Zelenka, kteří jsou podle tiráže také šéfredaktory.",
+      "about": "https://pagenotfound.cz/tiraz",
+      "publication": "https://pagenotfound.cz/klub",
+      "finding": "Tiráž dokládá vydavatele, padesátiprocentní podíly Apoleny Rychlíkové a Jakuba Zelenky i jejich šéfredaktorské funkce. Klub 404 popisuje čtenářskou podporu a cíl budovat svobodný a nezávislý mediální prostor. Tyto podklady ale neobsahují kolektivní návrh změnit celkovou úroveň daní, veřejných výdajů či přerozdělování ani konkrétní návrh změnit zákonné osobní právo. Na obou osách je proto zveřejněn dokončený posudek Nedostatek podkladů bez číselného skóre. Osobní výroky Apoleny Rychlíkové ani Adély Károlyové se na médium nepřenášejí. Logo zveřejňujeme z Wikimedia Commons s atribucí Firma na nápady s.r.o. a licencí CC BY 4.0.",
+      "example": {
+        "date": "2026-12-07",
+        "show": "Vinohradská 12",
+        "topic": "Investigace Page Not Found o ochraně dětí na internetu",
+        "url": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-10",
+          "document": "Page Not Found · Klub 404 a tiráž, ověřeno 10. 12. 2026",
+          "url": "https://pagenotfound.cz/klub",
+          "reason": "Dokončený ekonomický posudek je zveřejněn jako Nedostatek podkladů. Členské příspěvky, dary, inzerce a zveřejněná vlastnická struktura popisují financování média, nikoli návrh Page Not Found pro celkovou úroveň daní, veřejných výdajů nebo přerozdělování. Z podkladu nelze odvodit skóre −2 až +2 ani 0."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-10",
+          "document": "Page Not Found · Klub 404, ověřeno 10. 12. 2026",
+          "url": "https://pagenotfound.cz/klub",
+          "reason": "Dokončený kulturní posudek je zveřejněn jako Nedostatek podkladů. Cíl budovat svobodný a nezávislý mediální prostor je redakční mise, ne konkrétní kolektivní návrh změnit zákonné osobní právo, rovné zacházení nebo závazné pravidlo soukromé volby. Podklad proto nestačí ani ke skóre 0."
+        }
+      ]
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "adela-karolyova",
+      "description": "Novinářka a spoluautorka investigativní série Page Not Found o internetovém fóru se sexuálně násilným obsahem vůči dětem. Český rozhlas ji 7. prosince 2026 uvedl jako hostku ze serveru Page Not Found; v rozhovoru popisovala vlastní infiltraci a limity policejních postupů, nevystupovala jako mluvčí kolektivního politického stanoviska redakce."
+    }
+  ],
+  "affiliations": [
+    {
+      "guest": "apolena-rychlikova",
+      "institution": "page-not-found",
+      "role": "Spolumajitelka a šéfredaktorka; ČRo ji 7. prosince 2026 uvedl jako hostku ze serveru Page Not Found",
+      "checked": "2026-12-10",
+      "source": "https://pagenotfound.cz/tiraz",
+      "label": "Page Not Found · tiráž a vlastnická struktura"
+    },
+    {
+      "guest": "adela-karolyova",
+      "institution": "page-not-found",
+      "role": "Spoluautorka investigativní série; ČRo ji 7. prosince 2026 uvedl jako hostku ze serveru Page Not Found",
+      "checked": "2026-12-10",
+      "source": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd",
+      "label": "iROZHLAS · představení hostek Vinohradské 12"
+    }
+  ],
+  "images": {
+    "page-not-found": {
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_m%C3%A9dia_Page_not_found.png",
+      "credit": "Firma na nápady s.r.o.",
+      "license": "CC BY 4.0",
+      "image": "/profily/page-not-found.png",
+      "retrievalSource": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Logo_m%C3%A9dia_Page_not_found.png",
+      "original": true,
+      "alt": "Logo média Page Not Found"
+    }
+  },
+  "assessments": [
+    {
+      "id": "page-not-found-economic-insufficient-2026",
+      "subject": "page-not-found",
+      "organization": "Page Not Found",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-12-10",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "c1842c1",
+      "reviewedAt": "2026-12-10",
+      "reason": "Klub 404 žádá čtenářskou podporu pro provoz pomalé žurnalistiky a tiráž uvádí dary a inzerci. Jde o popis financování konkrétního média, nikoli o kolektivní návrh změnit celkovou výši daní, veřejných výdajů nebo přerozdělování. Číselné ekonomické skóre ani 0 proto nelze doložit.",
+      "counterevidence": "Tiráž uvádí podporu nadace, inzerci, dary i veřejnou podporu kreativního voucheru. Tyto jednotlivé příjmy neurčují obecný fiskální postoj média. Názory jednotlivých autorů v komentářích se bez výslovného kolektivního přijetí na Page Not Found nepřenášejí.",
+      "evidence": {
+        "author": "Redakce Page Not Found",
+        "date": "2026-12-10",
+        "url": "https://pagenotfound.cz/klub",
+        "quote": "Pro nastartování pomalé žurnalistiky potřebujeme vaši podporu.",
+        "locator": "Klub 404 Found · úvod nabídky členství; aktuální znění ověřeno 10. 12. 2026"
+      },
+      "evidenceHash": "6c87601810e7d68c320e9b0d4b6b12728ee5559bac48ac25b6dfbbd301060a1b"
+    },
+    {
+      "id": "page-not-found-cultural-insufficient-2026",
+      "subject": "page-not-found",
+      "organization": "Page Not Found",
+      "axis": "cultural",
+      "score": null,
+      "since": "2026-12-10",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "c1842c1",
+      "reviewedAt": "2026-12-10",
+      "reason": "Page Not Found vyjadřuje redakční ambici budovat svobodný, nezávislý a poctivý mediální prostor. Neformuluje však konkrétní kolektivní návrh změnit zákonné osobní právo, rovné zacházení nebo závazné pravidlo soukromé volby. Bez takového návrhu nelze přidělit kulturní skóre ani 0.",
+      "counterevidence": "Investigativní a komentářové texty média se věnují právům a společenským pravidlům, ale jsou podepsané konkrétními autory. Bez výslovného redakčního přijetí nejsou kolektivním návrhem instituce a nemohou založit její skóre.",
+      "evidence": {
+        "author": "Redakce Page Not Found",
+        "date": "2026-12-10",
+        "url": "https://pagenotfound.cz/klub",
+        "quote": "budovat svobodný, nezávislý a poctivý prostor",
+        "locator": "Klub 404 Found · úvod nabídky členství; aktuální znění ověřeno 10. 12. 2026"
+      },
+      "evidenceHash": "6c4715db0368640357355a0490f0cda08d9a85bbb39d473fcd20d4107e5957cc"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/vinohradska-12/jeden-email-20-minut-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily-dukazy",
+      "date": "2026-12-07",
+      "person": "Adéla Károlyová",
+      "subject": "adela-karolyova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd",
+      "quote": "Z mého osobního pohledu se na tomhle příkladě ukazuje, že nějaké systémové řešení úplně neexistuje",
+      "reason": "Úplný text rozhovoru zachycuje Károlyové popis infiltrace, důkazů a procesních podmínek policejního agenta. Neobsahuje její návrh k daním, veřejným výdajům ani přerozdělování, proto je příspěvek doloženě mimo ekonomickou osu.",
+      "author": "Adéla Károlyová v rozhovoru Matěje Skalického (Vinohradská 12)",
+      "revision": 2,
+      "previousRevision": 1,
+      "reviewedAt": "2026-12-10",
+      "origin": "automated",
+      "ruleVersion": "c1842c1",
+      "correctionReason": "Původní záznam vycházel jen z anotace. Zveřejněný úplný přepis nyní dovoluje doložit, že hostčin příspěvek neobsahuje ekonomický návrh.",
+      "correctionSource": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/vinohradska-12/jeden-email-20-minut-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily-dukazy",
+      "date": "2026-12-07",
+      "person": "Adéla Károlyová",
+      "subject": "adela-karolyova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd",
+      "quote": "policie má určité postupy, které musí dodržovat",
+      "reason": "Károlyová popisuje existující procesní podmínky policejního agenta a závěry investigace; nenavrhuje rozšířit ani omezit osobní práva, rovné zacházení či pravidla soukromé volby. Příspěvek je proto doloženě mimo kulturní osu.",
+      "author": "Adéla Károlyová v rozhovoru Matěje Skalického (Vinohradská 12)",
+      "revision": 2,
+      "previousRevision": 1,
+      "reviewedAt": "2026-12-10",
+      "origin": "automated",
+      "ruleVersion": "c1842c1",
+      "correctionReason": "Původní záznam vycházel jen z anotace. Úplný přepis odlišuje popis platného policejního postupu od normativního návrhu pro kulturní osu.",
+      "correctionSource": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/vinohradska-12/jeden-email-20-minut-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily-dukazy",
+      "date": "2026-12-07",
+      "person": "Apolena Rychlíková",
+      "subject": "apolena-rychlikova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd",
+      "quote": "důkazy, které Adéla uvnitř nasbírala, se kompletně předaly na okresní státní zastupitelství a policii",
+      "reason": "Úplný text zachycuje Rychlíkové popis investigace, předání důkazů a policejního prověřování. Neobsahuje její návrh k daním, veřejným výdajům ani přerozdělování, proto je příspěvek doloženě mimo ekonomickou osu.",
+      "author": "Apolena Rychlíková v rozhovoru Matěje Skalického (Vinohradská 12)",
+      "revision": 2,
+      "previousRevision": 1,
+      "reviewedAt": "2026-12-10",
+      "origin": "automated",
+      "ruleVersion": "c1842c1",
+      "correctionReason": "Původní záznam vycházel jen z anotace. Zveřejněný úplný přepis nyní dovoluje doložit, že hostčin příspěvek neobsahuje ekonomický návrh.",
+      "correctionSource": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/vinohradska-12/jeden-email-20-minut-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily-dukazy",
+      "date": "2026-12-07",
+      "person": "Apolena Rychlíková",
+      "subject": "apolena-rychlikova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "excluded",
+      "assessment": null,
+      "source": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd",
+      "scopeSource": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd",
+      "quote": "agenti často narážejí i na limity toho, do jaké míry můžou interagovat s dalšími uživateli",
+      "reason": "Rychlíková vysvětluje současné procesní limity práce policejních agentů; neformuluje návrh rozšířit ani omezit osobní práva, rovné zacházení či pravidla soukromé volby. Příspěvek je proto doloženě mimo kulturní osu.",
+      "author": "Apolena Rychlíková v rozhovoru Matěje Skalického (Vinohradská 12)",
+      "revision": 2,
+      "previousRevision": 1,
+      "reviewedAt": "2026-12-10",
+      "origin": "automated",
+      "ruleVersion": "c1842c1",
+      "correctionReason": "Původní záznam vycházel jen z anotace. Úplný přepis odlišuje popis platných procesních omezení od normativního návrhu pro kulturní osu.",
+      "correctionSource": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd"
+    }
+  ]
+}

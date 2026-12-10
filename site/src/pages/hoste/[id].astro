@@ -92,9 +92,18 @@ const assessmentLabel = (position: (typeof publicAssessments)[string]) => {
 <div class="axis-heading"><Dial compact axis={axis} value={personal?.[1].score ?? null} id={person.id+"-"+axis}/><div>
 <h3>{axisName[axis]}</h3><small>{personal ? <a href={"/posudek/" + personal[0] + "/"}>{personal[1].score === null ? statuses[personal[1].status] : scoreLabel + " " + signed(personal[1].score)}</a> : "Bez schváleného skóre"}</small></div></div>
 {person.appearances.map((a, appearanceIndex) => {
+  const axisDecision = appearanceDecisions(person.name, a).find(decision => decision.axis === axis);
   const evidence = axis === "cultural" ? a.culturalEvidence : a.economicEvidence;
-  return <div id={`osa-${axis}-vystoupeni-${appearanceIndex}`}><p>{a[axis]}</p>{evidence
-    ? <p>{evidence.quote && <><q>{evidence.quote}</q> — {evidence.author}. </>}<a href={evidence.url}>{evidence.locator}</a> · {dateText(evidence.date)}</p>
+  const reason = axisDecision?.reason ?? a[axis];
+  const currentEvidence = axisDecision ? {
+    quote: axisDecision.quote,
+    author: axisDecision.author,
+    url: axisDecision.scopeSource ?? axisDecision.source,
+    locator: axisDecision.status === "excluded" ? "Doklad k vyřazení" : "Doklad k posouzení",
+    date: axisDecision.date,
+  } : evidence;
+  return <div id={`osa-${axis}-vystoupeni-${appearanceIndex}`}><p>{reason}</p>{currentEvidence
+    ? <p>{currentEvidence.quote && <><q>{currentEvidence.quote}</q> — {currentEvidence.author}. </>}<a href={currentEvidence.url}>{currentEvidence.locator}</a> · {dateText(currentEvidence.date)}</p>
     : <a href={a.url}>{a.show} · {dateText(a.date)}</a>}</div>;
 })}</article>;
 })}</div></section>
