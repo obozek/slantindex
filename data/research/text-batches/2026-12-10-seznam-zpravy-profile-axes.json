@@ -1,0 +1,315 @@
+{
+  "date": "2026-12-10",
+  "institutions": [
+    {
+      "id": "seznam-zpravy",
+      "name": "Seznam Zprávy",
+      "kind": "Zpravodajské médium",
+      "description": "České digitální zpravodajské médium vydávané společností Seznam Zprávy, a. s. Redakce publikuje původní zpravodajství, investigace, komentáře, analýzy a vlastní pořady; za redakční obsah odpovídá samostatná vydavatelská společnost.",
+      "about": "https://www.seznamzpravy.cz/clanek/redakce-seznam-33526",
+      "publication": "https://www.seznamzpravy.cz/clanek/redakce-redakcni-eticky-kodex-247186",
+      "logoRules": "https://o-seznam.cz/ke-stazeni/loga/",
+      "finding": "Na ekonomické i kulturní ose je pro Seznam Zprávy zveřejněn dokončený posudek Nedostatek podkladů. Redakční kodex je závazný pro redakce společnosti, odděluje fakta od názorů, staví na demokratických hodnotách a principech tržní společnosti a odmítá diskriminaci i potlačování základních práv a svobod. Neobsahuje však konkrétní kolektivní návrh změnit celkovou úroveň daní, veřejných výdajů či přerozdělování ani návrh rozšířit nebo omezit konkrétní zákonné osobní právo. Tyto institucionální posudky se nepřenášejí na Lucii Stuchlíkovou, Jindřicha Šídla, Lukáše Valáška, Filipa Harzera ani Martina Nováka; jejich pracovní příslušnost je kontext, nikoli zastupování redakce. Stránka s logy povoluje použití partnerům a ostatní žádá o souhlas, proto logo bez takového souhlasu nepřebíráme.",
+      "example": {
+        "date": "2026-11-02",
+        "show": "Osobnost Plus",
+        "topic": "Protesty, financování médií veřejné služby a domácí politika",
+        "url": "https://plus.rozhlas.cz/stuchlikova-chystane-demonstrace-si-vlada-vyrobila-sama-klempir-je-pro-babise-9653864"
+      },
+      "axisNotes": [
+        {
+          "axis": "economic",
+          "date": "2026-12-10",
+          "document": "Seznam Zprávy · Redakční etický kodex, ověřeno 10. 12. 2026",
+          "url": "https://www.seznamzpravy.cz/clanek/redakce-redakcni-eticky-kodex-247186",
+          "reason": "Dokončený ekonomický posudek je zveřejněn jako Nedostatek podkladů. Kodex uvádí principy tržní společnosti, nezávislost na obchodních zájmech a pravidla pro střet zájmů. Neobsahuje ale kolektivní návrh redakce zvýšit, snížit nebo zachovat celkovou úroveň daní, veřejných výdajů či přerozdělování. Obecný hodnotový rámec proto nestačí ke skóre −2 až +2 ani k 0."
+        },
+        {
+          "axis": "cultural",
+          "date": "2026-12-10",
+          "document": "Seznam Zprávy · Redakční etický kodex, ověřeno 10. 12. 2026",
+          "url": "https://www.seznamzpravy.cz/clanek/redakce-redakcni-eticky-kodex-247186",
+          "reason": "Dokončený kulturní posudek je zveřejněn jako Nedostatek podkladů. Kodex odmítá diskriminaci a potlačování základních práv a svobod a stanoví profesní pravidla ochrany soukromí. Neformuluje však konkrétní kolektivní návrh změnit zákonné osobní právo, rovné zacházení nebo závazné pravidlo soukromé volby. Podklad proto nestačí ani ke skóre 0."
+        }
+      ]
+    }
+  ],
+  "guestProfiles": [
+    {
+      "id": "lucie-stuchlikova",
+      "name": "Lucie Stuchlíková",
+      "description": "Politická reportérka a komentátorka Seznam Zpráv, která se věnuje české politice a spoluautorsky připravuje podcast Vlevo dole. V Osobnosti Plus vystupovala jako novinářská analytička, nikoli jako mluvčí redakce.",
+      "appearances": [
+        {
+          "date": "2026-11-02",
+          "show": "Osobnost Plus",
+          "topic": "Protesty, financování médií veřejné služby a domácí politika",
+          "url": "https://plus.rozhlas.cz/stuchlikova-chystane-demonstrace-si-vlada-vyrobila-sama-klempir-je-pro-babise-9653864",
+          "archiveUrl": "https://www.mujrozhlas.cz/osobnost-plus/stuchlikova-chystane-demonstrace-si-vlada-vyrobila-sama-klempir-je-pro-babise",
+          "institution": "seznam-zpravy",
+          "workplace": "Seznam Zprávy",
+          "affiliationRole": "Politická reportérka a spoluautorka podcastu Vlevo dole",
+          "roleNote": "ČRo uvádí Stuchlíkovou jako jedinou hostku, politickou reportérku a spoluautorku podcastu Vlevo dole; Barbora Tachecí byla moderátorka a spoluautorka textu, redakční zkratka ntu druhý autor. Stuchlíková analyzovala kroky vlády, nevystupovala jako mluvčí Seznam Zpráv. Textový program dokládá premiéru 2. listopadu v 10:34 a dvě reprízy, 2. listopadu v 17:33 a 4. listopadu v 5:30.",
+          "professionalSource": {
+            "label": "Seznam Zprávy · autorský profil Lucie Stuchlíkové",
+            "url": "https://www.seznamzpravy.cz/autor/lucie-stuchlikova-7"
+          },
+          "economic": "Stuchlíková popisuje vládní sliby, financování médií veřejné služby a politickou proveditelnost zrušení poplatků. Zveřejněný text ale neobsahuje její vlastní návrh na změnu celkové úrovně daní, veřejných výdajů nebo přerozdělování, proto číselné skóre ani 0 nelze doložit.",
+          "economicEvidence": {
+            "author": "Lucie Stuchlíková v rozhovoru Barbory Tachecí a ntu (ČRo Plus)",
+            "date": "2026-11-02",
+            "locator": "Oddíl Babišův sentiment",
+            "quote": "sliby, na které nemá moc velký vliv",
+            "url": "https://plus.rozhlas.cz/stuchlikova-chystane-demonstrace-si-vlada-vyrobila-sama-klempir-je-pro-babise-9653864"
+          },
+          "cultural": "Rozhovor se dotýká nezávislosti médií, protestu a změn pravidel pro veřejnoprávní média. Stuchlíková hodnotí politickou strategii aktérů, ale zveřejněný text jí nepřipisuje konkrétní návrh rozšířit nebo omezit zákonné osobní právo či pravidlo soukromé volby. Podklad proto nestačí k číselnému skóre ani 0.",
+          "culturalEvidence": {
+            "author": "Lucie Stuchlíková v rozhovoru Barbory Tachecí a ntu (ČRo Plus)",
+            "date": "2026-11-02",
+            "locator": "Pasáž o roli ministra kultury",
+            "quote": "prosazování změn v České televizi a Českém rozhlase",
+            "url": "https://plus.rozhlas.cz/stuchlikova-chystane-demonstrace-si-vlada-vyrobila-sama-klempir-je-pro-babise-9653864"
+          }
+        }
+      ]
+    }
+  ],
+  "guestProfilePatches": [
+    {
+      "id": "lukas-valasek",
+      "description": "Investigativní reportér Seznam Zpráv zaměřený na veřejné zakázky, střet zájmů, ruský a čínský vliv a obchodní modely spojené s dezinformacemi. V Interview Plus analyzoval výběr předsedy ÚOHS; jeho osobní závěry nejsou bez výslovného přijetí stanoviskem redakce."
+    },
+    {
+      "id": "jindrich-sidlo",
+      "description": "Politický komentátor Seznam Zpráv, spoluzakladatel a moderátor satirického pořadu Šťastné pondělí a člen redakční rady. V ČRo vystupoval jako komentátor; pracovní příslušnost sama nepřenáší institucionální posudek na jeho osobní postoje."
+    },
+    {
+      "id": "filip-harzer",
+      "description": "Reportér zahraniční rubriky Seznam Zpráv zaměřený na střední Evropu, zejména Polsko a Slovensko. Pokrývá volby, konflikty, krizové situace a společenské nálady; v ČRo analyzoval spor o polský ústavní soud."
+    },
+    {
+      "id": "martin-novak",
+      "description": "Editor a reportér zahraniční rubriky Seznam Zpráv se zkušeností z Iráku a Ukrajiny. Je autorem a spoluautorem knih o Rusku, Blízkém východě a Ukrajině; v Interview Plus analyzoval vývoj války a význam Slovjansku."
+    }
+  ],
+  "assessments": [
+    {
+      "id": "seznam-zpravy-economic-insufficient-2026",
+      "subject": "seznam-zpravy",
+      "organization": "Seznam Zprávy",
+      "axis": "economic",
+      "score": null,
+      "since": "2026-12-10",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "eee419f",
+      "reviewedAt": "2026-12-10",
+      "reason": "Redakční kodex staví na demokratických hodnotách a principech tržní společnosti a upravuje nezávislost na obchodních zájmech. Neobsahuje však kolektivní návrh Seznam Zpráv na změnu celkové výše daní, veřejných výdajů nebo přerozdělování. Proto nelze poctivě přidělit číselné ekonomické skóre ani 0.",
+      "counterevidence": "Odkaz na principy tržní společnosti je obecný hodnotový rámec a kodex řeší financování některých pracovních cest. Ani jedno neurčuje směr či rozsah fiskální politiky a nemůže být převedeno na záporné ekonomické skóre.",
+      "evidence": {
+        "author": "Seznam Zprávy",
+        "date": "2026-12-10",
+        "url": "https://www.seznamzpravy.cz/clanek/redakce-redakcni-eticky-kodex-247186",
+        "quote": "Stavíme na demokratických hodnotách a principech tržní společnosti.",
+        "locator": "Pravidla našeho přístupu k obsahu; aktuální znění ověřeno 10. 12. 2026"
+      },
+      "evidenceHash": "b08ad55dc59812c23bd26ddae41fc8003da8090bb4ad6dc1801f5b18d6b44b95"
+    },
+    {
+      "id": "seznam-zpravy-cultural-insufficient-2026",
+      "subject": "seznam-zpravy",
+      "organization": "Seznam Zprávy",
+      "axis": "cultural",
+      "score": null,
+      "since": "2026-12-10",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "eee419f",
+      "reviewedAt": "2026-12-10",
+      "reason": "Kodex odmítá diskriminaci a potlačování základních práv a svobod a stanoví pravidla ochrany soukromí při novinářské práci. Neobsahuje konkrétní kolektivní návrh redakce na změnu zákonných osobních práv, rovného zacházení nebo pravidel soukromé volby. Obecné hodnoty a profesní postupy proto nestačí k číselnému kulturnímu skóre ani k 0.",
+      "counterevidence": "Výslovná ochrana práv a odmítnutí diskriminace ukazují hodnotový rámec redakce. Bez konkrétní navrhované právní změny, jejího rozsahu a kolektivního přijetí jej metodika neumožňuje převést na +1 nebo +2.",
+      "evidence": {
+        "author": "Seznam Zprávy",
+        "date": "2026-12-10",
+        "url": "https://www.seznamzpravy.cz/clanek/redakce-redakcni-eticky-kodex-247186",
+        "quote": "V obsahu netolerujeme diskriminaci, potlačování základních práv a svobod.",
+        "locator": "Pravidla našeho přístupu k obsahu; aktuální znění ověřeno 10. 12. 2026"
+      },
+      "evidenceHash": "a3453afd17bb2f8cbf0296ea02f71a6f3bc56ea6f894b41bd3e9026097f3ffab"
+    },
+    {
+      "id": "lucie-stuchlikova-economic-insufficient-2026-11",
+      "subject": "lucie-stuchlikova",
+      "organization": null,
+      "axis": "economic",
+      "score": null,
+      "since": "2026-11-02",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "eee419f",
+      "reviewedAt": "2026-12-10",
+      "reason": "Stuchlíková rozebírá politickou proveditelnost slibů levných hypoték, energií a zrušení poplatků za média veřejné služby. Zveřejněný text jí ale nepřipisuje vlastní návrh změnit celkovou úroveň daní, veřejných výdajů nebo přerozdělování. Analýza cizích kroků proto nestačí k číselnému osobnímu ekonomickému skóre ani k 0.",
+      "counterevidence": "Téma financování veřejnoprávních médií může mít rozpočtové dopady, ale Stuchlíková zde popisuje strategii vlády. Pracovní příslušnost k Seznam Zprávám nepřenáší na osobu případné stanovisko redakce ani opačně.",
+      "evidence": {
+        "author": "Lucie Stuchlíková v rozhovoru Barbory Tachecí a ntu (ČRo Plus)",
+        "date": "2026-11-02",
+        "url": "https://plus.rozhlas.cz/stuchlikova-chystane-demonstrace-si-vlada-vyrobila-sama-klempir-je-pro-babise-9653864",
+        "quote": "sliby, na které nemá moc velký vliv",
+        "locator": "Oddíl Babišův sentiment"
+      },
+      "evidenceHash": "59a8d71b1a9625e0dbe9e5d07b818e98e4d6a9ecdfe7a68e51b0f415d00a768c"
+    },
+    {
+      "id": "lucie-stuchlikova-cultural-insufficient-2026-11",
+      "subject": "lucie-stuchlikova",
+      "organization": null,
+      "axis": "cultural",
+      "score": null,
+      "since": "2026-11-02",
+      "until": null,
+      "decision": "approved",
+      "status": "insufficient",
+      "publishable": true,
+      "revision": 1,
+      "origin": "automated",
+      "model": "Codex",
+      "ruleVersion": "eee419f",
+      "reviewedAt": "2026-12-10",
+      "reason": "Stuchlíková hodnotí politickou strategii kolem změn ve veřejnoprávních médiích, jejich nezávislosti a protestů. Zveřejněný text jí však nepřipisuje konkrétní návrh rozšířit, zachovat nebo omezit zákonné osobní právo či pravidlo soukromé volby. Podklad proto nestačí k číselnému osobnímu kulturnímu skóre ani k 0.",
+      "counterevidence": "Obava o nezávislost médií může ukazovat demokratický hodnotový rámec. Kulturní osa ale vyžaduje doložený návrh konkrétní změny práv či osobní volby, nikoli obecné hodnocení institucionální nezávislosti.",
+      "evidence": {
+        "author": "Lucie Stuchlíková v rozhovoru Barbory Tachecí a ntu (ČRo Plus)",
+        "date": "2026-11-02",
+        "url": "https://plus.rozhlas.cz/stuchlikova-chystane-demonstrace-si-vlada-vyrobila-sama-klempir-je-pro-babise-9653864",
+        "quote": "prosazování změn v České televizi a Českém rozhlase",
+        "locator": "Pasáž o roli ministra kultury"
+      },
+      "evidenceHash": "e4510c07ea8ef37c78812f3b69c7c6547e4d72a8326b4d14a8abd3f8f1d901c4"
+    }
+  ],
+  "reviewedAppearances": [
+    {
+      "edition": "https://www.mujrozhlas.cz/osobnost-plus/stuchlikova-chystane-demonstrace-si-vlada-vyrobila-sama-klempir-je-pro-babise",
+      "date": "2026-11-02",
+      "person": "Lucie Stuchlíková",
+      "subject": "lucie-stuchlikova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "economic",
+      "status": "relevant",
+      "assessment": "lucie-stuchlikova-economic-insufficient-2026-11",
+      "source": "https://plus.rozhlas.cz/stuchlikova-chystane-demonstrace-si-vlada-vyrobila-sama-klempir-je-pro-babise-9653864",
+      "scopeSource": "https://plus.rozhlas.cz/stuchlikova-chystane-demonstrace-si-vlada-vyrobila-sama-klempir-je-pro-babise-9653864",
+      "quote": "sliby, na které nemá moc velký vliv",
+      "reason": "Rozhovor se věnuje slibům levných hypoték a energií i změně financování veřejnoprávních médií. Jde o ekonomicky relevantní analýzu, ale zveřejněný text neobsahuje vlastní fiskální návrh Stuchlíkové, proto zůstává bez číselného skóre.",
+      "author": "Lucie Stuchlíková v rozhovoru Barbory Tachecí a ntu (ČRo Plus)",
+      "revision": 1,
+      "reviewedAt": "2026-12-10",
+      "ruleVersion": "eee419f",
+      "origin": "automated"
+    },
+    {
+      "edition": "https://www.mujrozhlas.cz/osobnost-plus/stuchlikova-chystane-demonstrace-si-vlada-vyrobila-sama-klempir-je-pro-babise",
+      "date": "2026-11-02",
+      "person": "Lucie Stuchlíková",
+      "subject": "lucie-stuchlikova",
+      "capacity": "expert",
+      "organization": null,
+      "axis": "cultural",
+      "status": "relevant",
+      "assessment": "lucie-stuchlikova-cultural-insufficient-2026-11",
+      "source": "https://plus.rozhlas.cz/stuchlikova-chystane-demonstrace-si-vlada-vyrobila-sama-klempir-je-pro-babise-9653864",
+      "scopeSource": "https://plus.rozhlas.cz/stuchlikova-chystane-demonstrace-si-vlada-vyrobila-sama-klempir-je-pro-babise-9653864",
+      "quote": "prosazování změn v České televizi a Českém rozhlase",
+      "reason": "Rozhovor řeší nezávislost veřejnoprávních médií, protesty a politické změny pravidel. Téma je veřejně hodnotové, ale text nedokládá vlastní návrh Stuchlíkové na změnu konkrétního osobního práva nebo soukromé volby, proto zůstává bez číselného skóre.",
+      "author": "Lucie Stuchlíková v rozhovoru Barbory Tachecí a ntu (ČRo Plus)",
+      "revision": 1,
+      "reviewedAt": "2026-12-10",
+      "ruleVersion": "eee419f",
+      "origin": "automated"
+    }
+  ],
+  "profileSources": [
+    {
+      "subject": "lucie-stuchlikova",
+      "author": "Seznam Zprávy",
+      "date": "2026-12-10",
+      "url": "https://www.seznamzpravy.cz/autor/lucie-stuchlikova-7",
+      "quote": "Věnuje se zpravodajství o politicích a politice.",
+      "locator": "Oficiální autorský profil, ověřeno 10. 12. 2026"
+    },
+    {
+      "subject": "lukas-valasek",
+      "author": "Seznam Zprávy",
+      "date": "2026-12-10",
+      "url": "https://www.seznamzpravy.cz/autor/lukas-valasek-1332",
+      "quote": "Jako investigativní novinář například rozkrýval manipulace zakázek v prezidentském sídle.",
+      "locator": "Oficiální autorský profil, ověřeno 10. 12. 2026"
+    },
+    {
+      "subject": "jindrich-sidlo",
+      "author": "Seznam Zprávy",
+      "date": "2026-12-10",
+      "url": "https://www.seznamzpravy.cz/autor/jindrich-sidlo-54",
+      "quote": "V médiích se pohybuje od roku 1992, v Seznam Zprávách od jejich samého počátku v roce 2016.",
+      "locator": "Oficiální autorský profil, ověřeno 10. 12. 2026"
+    },
+    {
+      "subject": "filip-harzer",
+      "author": "Seznam Zprávy",
+      "date": "2026-12-10",
+      "url": "https://www.seznamzpravy.cz/autor/filip-harzer-649",
+      "quote": "Reportér zahraniční rubriky.",
+      "locator": "Oficiální autorský profil, ověřeno 10. 12. 2026"
+    },
+    {
+      "subject": "martin-novak",
+      "author": "Seznam Zprávy",
+      "date": "2026-12-10",
+      "url": "https://www.seznamzpravy.cz/autor/martin-novak-1759",
+      "quote": "Před nástupem do Seznam Zpráv v dubnu 2025 strávil několik let jako reportér Aktuálně.cz.",
+      "locator": "Oficiální autorský profil, ověřeno 10. 12. 2026"
+    }
+  ],
+  "credits": {
+    "https://plus.rozhlas.cz/stuchlikova-chystane-demonstrace-si-vlada-vyrobila-sama-klempir-je-pro-babise-9653864": {
+      "presenter": "Barbora Tachecí",
+      "presenterSource": "https://plus.rozhlas.cz/stuchlikova-chystane-demonstrace-si-vlada-vyrobila-sama-klempir-je-pro-babise-9653864",
+      "byline": [
+        "Barbora Tachecí",
+        "ntu"
+      ],
+      "bylineSource": "https://plus.rozhlas.cz/stuchlikova-chystane-demonstrace-si-vlada-vyrobila-sama-klempir-je-pro-babise-9653864",
+      "creditSource": "https://plus.rozhlas.cz/stuchlikova-chystane-demonstrace-si-vlada-vyrobila-sama-klempir-je-pro-babise-9653864",
+      "guests": [
+        "Lucie Stuchlíková"
+      ]
+    }
+  },
+  "images": {
+    "lucie-stuchlikova": {
+      "source": "https://commons.wikimedia.org/wiki/File:Lucie_Stuchl%C3%ADkov%C3%A1_(cropped).jpg",
+      "retrievalSource": "https://upload.wikimedia.org/wikipedia/commons/6/63/Lucie_Stuchl%C3%ADkov%C3%A1_%28cropped%29.jpg",
+      "credit": "IchheisseJJ · 2025",
+      "license": "CC0 1.0",
+      "original": true,
+      "image": "/profily/lucie-stuchlikova.jpg",
+      "alt": "Lucie Stuchlíková na venkovním portrétu z roku 2025"
+    }
+  }
+}
